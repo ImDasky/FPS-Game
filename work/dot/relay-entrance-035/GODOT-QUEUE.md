@@ -4,16 +4,21 @@ Godot 4 is the engine for private ImDasky/FPS-Game. The source of truth is this 
 
 Only root integrates, exclusively on `work/relay-entrance-035`. Main is read-only until Ben personally verifies the exact revision and explicitly approves it. Six distinct lanes use isolated files/worktrees and send root a completion or blocker message immediately. Include ID, revision/files, commands and verified results, control failures, limitations, and proposed next task. Root checks evidence, updates this queue, and dispatches the next eligible task without waiting for user reporting. Do not duplicate a live claim. The silent 20-minute coordinator is a backstop, not the only dispatch mechanism. User-facing updates are only the separate 45-minute status slot.
 
-| Task | Owner | Initial state | Output toward pilot |
+| Task | Owner | State | Output toward pilot |
 |---|---|---|---|
-| G01 | godot_plan | assigned | Map v7 dependencies to Godot with evidence and acceptance intact. |
-| G02 | godot_import | assigned | Real Godot mesh import/reopen, dimensions and orientation; fail an intentional wrong scale. |
-| G03 | godot_scene | assigned | Relay-derived graybox, approach and explicit collision, preserving the stock art and marking fixture limits. |
-| G04 | godot_player | assigned | Minimal Godot first-person controller; define capsule/eye and prove collision using the chosen fixture. |
-| G05 | godot_boot | assigned | Loopback-only Godot headless authority and two real clients in a detached smoke. |
-| G06 | godot_qa | assigned | Independent replay of engine evidence, compare controls and reject overclaims. |
+| G01 | godot_plan | delivered; G12 assigned | Map v7 dependencies to Godot with evidence and acceptance intact. |
+| G02 | godot_import | independently replayed; G11 assigned | Real Godot mesh import/reopen, dimensions and orientation; fail an intentional wrong scale. |
+| G03 | godot_scene | graybox loads; final scene QA ongoing | Relay-derived graybox, approach and explicit collision, preserving the stock art and marking fixture limits. |
+| G04 | godot_player | 15 checks passed; G13 assigned | Minimal Godot first-person controller; define capsule/eye and prove collision using the chosen fixture. |
+| G05 | godot_boot | two loopback clients passed; G08 prep assigned | Loopback-only Godot headless authority and two real clients in a detached smoke. |
+| G06 | godot_qa | route/import replay delivered; additional QA ongoing | Independent replay of engine evidence, compare controls and reject overclaims. |
 
 ## Next eligible work
+
+- G11: verify matching Godot export templates and reopen native export if installed; preflight explicit blocker otherwise.
+- G12: detached objective readiness/entry scene fixture tied to Relay markers; no claim of human F01 approval.
+- G13: validate reset and per-player isolation; distinguish synthetic input from display/device testing.
+- G08 prep: independent authority lifecycle seam while scene integration finishes; no claim of actual multiplayer mapping.
 
 - G07 after G02+G03+G04: assemble and walk the Relay slice in Godot, using sightline/clearance results only as hypotheses. Verify both approaches, blocked control, spawn/reset and a readable objective; capture real player-height views. Distinguish fixture limits from player-scale or human approval.
 - G08 after G05+G07: attach authority to the playable slice, verify two separate local clients, replicated presence and match start/end. Detached prereq work does not count as acceptance of locked v7 nodes.

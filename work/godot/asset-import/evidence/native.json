@@ -1,0 +1,132 @@
+{
+  "engine": "4.8-stable (official)",
+  "passed": true,
+  "platform": "Linux",
+  "records": {
+    "backwards": {
+      "back_top_mm": 36.0,
+      "front_top_mm": 40.0,
+      "gates": {
+        "base_triangles": true,
+        "chip_on_correct_edge": false,
+        "volume": true,
+        "world_bounds": true
+      },
+      "import_winding_signed_mm3": -287469.699535647,
+      "max_mm": [
+        120.0,
+        40.0,
+        0.0
+      ],
+      "min_mm": [
+        0.0,
+        0.0,
+        -60.0
+      ],
+      "triangles": 59760,
+      "verdict": "reject",
+      "volume_mm3": 287469.699535647
+    },
+    "control": {
+      "back_top_mm": 40.0,
+      "front_top_mm": 40.0,
+      "gates": {
+        "base_triangles": true,
+        "chip_on_correct_edge": true,
+        "volume": true,
+        "world_bounds": true
+      },
+      "import_winding_signed_mm3": -287999.999765373,
+      "max_mm": [
+        120.0,
+        40.0,
+        0.0
+      ],
+      "min_mm": [
+        0.0,
+        0.0,
+        -60.0
+      ],
+      "triangles": 59760,
+      "verdict": "accept",
+      "volume_mm3": 287999.999765373
+    },
+    "jamb": {
+      "back_top_mm": 40.0,
+      "front_top_mm": 36.0,
+      "gates": {
+        "base_triangles": true,
+        "chip_on_correct_edge": true,
+        "volume": true,
+        "world_bounds": true
+      },
+      "import_winding_signed_mm3": -287469.699531682,
+      "max_mm": [
+        120.0,
+        40.0,
+        0.0
+      ],
+      "min_mm": [
+        0.0,
+        0.0,
+        -60.0
+      ],
+      "triangles": 59760,
+      "verdict": "accept",
+      "volume_mm3": 287469.699531682
+    },
+    "wrong_units": {
+      "back_top_mm": 399.999969482422,
+      "front_top_mm": 399.999969482422,
+      "gates": {
+        "base_triangles": true,
+        "chip_on_correct_edge": false,
+        "volume": false,
+        "world_bounds": false
+      },
+      "import_winding_signed_mm3": -287469645.246326,
+      "max_mm": [
+        1199.99987792969,
+        399.999969482422,
+        0.0
+      ],
+      "min_mm": [
+        0.0,
+        0.0,
+        -599.999938964844
+      ],
+      "triangles": 59760,
+      "verdict": "reject",
+      "volume_mm3": 287469645.246326
+    }
+  },
+  "scope": "Offline native Godot imported synthetic geometry. No Relay map, collision, game, export, human, or performance proof.",
+  "source_obj_sha256": {
+    "control": "a97c26e26bc447ba7dfd848376d5806a60876f54784b88fab1ef75f2f68c19ba",
+    "jamb": "a01954b69bd29b625411d3ca8ec9121cbf9b1d130d3da91effa0bb70d730b1ad"
+  },
+  "tolerances": {
+    "absolute_volume_mm3": 1.0,
+    "position_mm": 0.03
+  },
+  "transfer_glb_sha256": {
+    "backwards": "a5db7d6e429cbb98ab514f9a8254b2f0dba5ff8f364a11830ac4d42b3f156309",
+    "control": "b07e098039d2ec1b224cd552e5986f10e2c913091e420dc7782dce8ffd8fde23",
+    "jamb": "752be9f33550e1ec301bdc14baab223a6cc317e4d8ae7e75cc8123d602e777d5",
+    "wrong_units": "ba60b6a3c1ad085e72061bf20c43f116a28b2170cf5d34fbbd18d88c914e161f"
+  },
+  "two_fresh_readbacks_identical": true,
+  "units": "metres in Godot, measured world-space millimetres here",
+  "world_bounds_mm": [
+    [
+      0,
+      0,
+      -60
+    ],
+    [
+      120,
+      40,
+      0
+    ]
+  ]
+}
