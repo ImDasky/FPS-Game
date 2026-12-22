@@ -1,0 +1,70 @@
+{
+  "axis": "OBJ: X right, Y inward, Z up. Authored mm x 0.001 => meters.",
+  "base": "be942a2dde57232413cd92770fc3d3f1032d11c0",
+  "blender": "4.3.2",
+  "positive": {
+    "control": {
+      "blend_sha256": "1c234a0fe8c768a3060750292be34b18646cd49b44e3cfa1747bc64cef3bd24b",
+      "checks": {
+        "axis_extents_within_0_002_mm": true,
+        "closed_topology": true,
+        "loss_within_0_2_mm3": true
+      },
+      "input_sha256": "a97c26e26bc447ba7dfd848376d5806a60876f54784b88fab1ef75f2f68c19ba",
+      "raw": {
+        "extent_mm": [
+          120.00001,
+          60.0,
+          40.0
+        ],
+        "geom_signature": "94c40d3d9dcfdb118e196a1aba73e8df558191f8fbffaa8792c008ad608938e4",
+        "manifold_edge_errors": 0,
+        "triangles": 59760,
+        "vertices": 29882,
+        "volume_mm3": 288000.0433
+      }
+    },
+    "jamb": {
+      "blend_sha256": "fd10b9f0629d23ac286663508fa25c50d2f9bef9533a2c954c8277755336431e",
+      "checks": {
+        "axis_extents_within_0_002_mm": true,
+        "closed_topology": true,
+        "loss_within_0_2_mm3": true
+      },
+      "input_sha256": "a01954b69bd29b625411d3ca8ec9121cbf9b1d130d3da91effa0bb70d730b1ad",
+      "raw": {
+        "extent_mm": [
+          120.00001,
+          60.0,
+          40.0
+        ],
+        "geom_signature": "dd25d7383a4c13b38165ca401f417c0e5c869ebb4342fbba5c53ee58ca63ef5d",
+        "manifold_edge_errors": 0,
+        "triangles": 59760,
+        "vertices": 29882,
+        "volume_mm3": 287469.7421
+      }
+    }
+  },
+  "wrong_units": {
+    "blend_sha256": "8d3d153a6a97b494a60a90f76419415e6193731d9658fc7c0f5d0c1be9a2dc1d",
+    "checks": {
+      "axis_extents_within_0_002_mm": false,
+      "closed_topology": true,
+      "loss_within_0_2_mm3": false
+    },
+    "detected": true,
+    "raw": {
+      "extent_mm": [
+        1199.99997,
+        599.99999,
+        399.99999
+      ],
+      "geom_signature": "bb603648d80a63d59e132d0ebf6795af0a78c0a051fe251555aad05894980d9a",
+      "manifold_edge_errors": 0,
+      "triangles": 59760,
+      "vertices": 29882,
+      "volume_mm3": 287469648.2008
+    }
+  }
+}
