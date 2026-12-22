@@ -60,7 +60,7 @@ func _wire_signals(n:Node)->void:
 		n.player_removed.connect(func(peer:int)->void:_emit("authority_remove",{"id":peer}))
 	if src.ends_with("/relay_session_link.gd"):
 		n.state_observed.connect(_session_frame)
-	if src.ends_with("/relay_motion_link.gd"):
+	if src.ends_with("/relay_motion_link.gd") or src.ends_with("/relay_epoch_motion_link.gd"):
 		n.intent_observed.connect(func(peer:int,axes:Vector2)->void:_emit("authority_axes",{"id":peer,"axes":[axes.x,axes.y]}))
 		n.poses_observed.connect(func(frame:int,poses:Dictionary)->void:
 			client_frame_id=frame

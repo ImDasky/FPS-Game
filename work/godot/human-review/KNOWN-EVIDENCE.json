@@ -1,0 +1,106 @@
+{
+  "task": "G27 / F01 preparation only",
+  "review_state": "waiting for actual human receiving review",
+  "repository": {
+    "branch": "work/relay-entrance-035",
+    "scope_pin_commit": "820e9890dd2606af7da98e21634ce109edbd417d",
+    "pilot_track": {
+      "path": "work/dot/relay-entrance-035/PILOT-TRACK.md",
+      "git_blob": "1f3652d5c40de40af92a13409b2ecbfee5af0090"
+    },
+    "profile": {
+      "path": "work/godot/planner/godot_pilot.py",
+      "git_blob": "7fb06706bce4e7036e30d444a66d7c92e5430910"
+    }
+  },
+  "planner": {
+    "id": "F01",
+    "requires_human": true,
+    "required_slots": [
+      "baseline",
+      "candidate",
+      "counterexample",
+      "receiving_test"
+    ],
+    "empty_state_pin_info_only": "4c4e11e5fecb2d4562669a0495bc3c3967c66f68dc5e57492dec313a8f83c22b",
+    "empty_state_version": "unversioned",
+    "current_regressions": [],
+    "note": "Recompute actual selected version/state input pin immediately before author/reviewer decision; this is not a receipt."
+  },
+  "g23_support": {
+    "scope": "source-composed headless loopback fixture; holds and physics only",
+    "checks": "All three raw state traces exactly agree in each independent trial; capture in positive only.",
+    "artifacts": [
+      {
+        "path_in_bundle": "result.json",
+        "sha256": "019a71d7b4221a9d83ccc3880d1502c681e28652c7b50ca95ba71e9611a67d11"
+      },
+      {
+        "path_in_bundle": "candidate/0-authority.log",
+        "sha256": "9b7e69f27220f94dbf34ec61daadbc3a1ba6673b6b037f7d8c4456d01d48915d"
+      },
+      {
+        "path_in_bundle": "candidate/1-client.log",
+        "sha256": "d0fb90e77d1fb92acf95c1c10aad8403516b36b6e57a6008a4525dfbf13c837b"
+      },
+      {
+        "path_in_bundle": "candidate/2-client.log",
+        "sha256": "ebe47b5f62fbd1166554bda2a7cc855193e7e5586743a676e02c3675863f04e4"
+      },
+      {
+        "path_in_bundle": "blocked/0-authority.log",
+        "sha256": "fd1022abc16fa31a094817fb00ca94986eaed5c36d234b70c040d7bd4216d9d6"
+      },
+      {
+        "path_in_bundle": "blocked/1-client.log",
+        "sha256": "fa592a747c531b9de903d7ad11446e65c65cca8df33c965669547429a53430ec"
+      },
+      {
+        "path_in_bundle": "blocked/2-client.log",
+        "sha256": "cc083f9fd517ab242ad3e3ad115dabd2d62017d6dd5324b484ca8ad329424689"
+      }
+    ],
+    "g22_independent": {
+      "report": "result.json",
+      "sha256": "783bda6bf6512b0363e9e78a65c6456e006951fb1e9862518325c1d2f3cd227c",
+      "verified": "Fresh normal and blocked with exact same input hash set and outcome/echo kinds. Movement timing allowed to vary."
+    }
+  },
+  "g25_candidate_preflight": {
+    "scope": "owner-run headless default-receiver scripted native controls, not evidence of actual first-person visuals or human route choice",
+    "engine": "4.8.stable.official.6b1d9928d",
+    "main": "res://receiving/relay_game.tscn",
+    "manifest_file": "source_manifest.json",
+    "manifest_sha256": "9b10c781e5a93ef271995c4cc75e22d70006795b3086275f8d502bd7f25412d6",
+    "owner_report": "G25-default-receiver.json",
+    "report_sha256": "d39c80487daea8d13cbc88eb68a5df28da303078df1fedbf9c8d73d7f94b0383",
+    "exact_config_sha256": "8069e6938be52056f49cccf5b2231a54a6840b8a76a169bb62da166dfd219a91",
+    "exact_receiving_scene_sha256": "371c50665be1a3fde47e7e18c5b9f1b6a355c9271192780eaf06135771bc084f",
+    "exact_receiving_script_sha256": "3b7584b11983a75dc3d03443afb227284583481fd487017a2c9ffdb2d6f50a56",
+    "owner_report_summary": {
+      "main": "res://receiving/relay_game.tscn",
+      "observed_ids": [
+        686978704,
+        694217131
+      ],
+      "objective_tick": 281,
+      "round_winner": 2,
+      "active_sender_receipts": 2,
+      "checkpoint_frame": 94,
+      "old_epoch_discards": 1,
+      "native_keys": "D then W, normal local G21 events",
+      "next_round_started": false
+    },
+    "g22_independent": {
+      "report": "g22-g25-default-independent.json",
+      "sha256": "47ee6365c43867f6bef5b8e773cf6dac763c5193fec7dc1d0863533485a61804",
+      "verified": "Same pinned manifest, default loader, scoreboard result, both receipts and reset under scripted native input; network timing and IDs can vary. No rendered visual or human result."
+    }
+  },
+  "still_blocked": [
+    "Authorized interactive Godot display for the exact pinned default receiver",
+    "Matched playable cue-suppression negative with unchanged geometry and objective mechanics",
+    "Separate versioned planner receipt only after factual human sign-off",
+    "Independent visual receiving record and actual human decision after unaided candidate + negative runs"
+  ]
+}
