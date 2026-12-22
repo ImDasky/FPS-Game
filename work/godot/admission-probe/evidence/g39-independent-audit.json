@@ -1,0 +1,62 @@
+{
+  "independent_capacity_checks": {
+    "active_clients_received_exact_20_seat_roster": 20,
+    "actual_both_queued_when_occupied": 19,
+    "admitted_lobby_seats": 20,
+    "all_transport_ids_disconnected": 21,
+    "balance_at_full": [
+      10,
+      10
+    ],
+    "budget_observed": {
+      "initial_available_mib": 8626,
+      "observed_peak_live_threads": 110,
+      "observed_peak_processes": 22,
+      "observed_peak_summed_rss_mib": 1815.5
+    },
+    "capacity_reason_delivered": "Match full. 20 of 20 seats are occupied.",
+    "complete_ordinary_reply_receipts": 21,
+    "decision_order": [
+      1068493385,
+      2116812191
+    ],
+    "final_ledger_revision": 40,
+    "observed_runtime_seconds": 17.005,
+    "ordinary_after_leaves": [
+      [
+        10,
+        10
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        9,
+        9
+      ]
+    ],
+    "ordinary_clients": 21,
+    "roster_empty_and_no_ghost": true,
+    "same_physics_tick": 757
+  },
+  "native_permissive_control": {
+    "expected_two_seat_oracle_would_fail": true,
+    "native_control_processes": 4,
+    "ordinary_peers_unexpectedly_admitted": 3,
+    "planted_limit": 3,
+    "target_for_disagreement": 2
+  },
+  "offline_perturbation_checks": {
+    "fake_separated_scheduler": "not serialized in the same actual owner tick after both joins",
+    "ghost_on_full_snapshot": "invalid role ID or team",
+    "phantom_second_pending": "both independent joins not in the boundary batch"
+  },
+  "scope": "Detached Godot headless loopback admission only, no map/match, 20-player gameplay, visual frame, WAN/perf or planner acceptance.",
+  "source_file_hashes": {
+    "admission_ledger.gd": "24021458144ff07423349c6819b4d225f333b6fd9478c5d146b898a163bea1ba",
+    "admission_probe.gd": "87cf983cc7cbad7fdb4d068fe3a21fd70845b85d44f0a8fd8140357b92929826",
+    "admission_probe.tscn": "40d765e68439d95d38e967011136b715662b5318ed8fbee95643c68e6d71f457",
+    "project.godot": "bdeca1303e88b6121fb9c8e5eca63eeeaaae624c65dd878777bec2d96e379464"
+  }
+}
