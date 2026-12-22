@@ -1,0 +1,13 @@
+# Independent QA / Relay 05 static swept-envelope test
+
+Input: detached source-rebuilt stock SHA-256 4744651b2e198ac81400397f34c4008f8a046754f32261aa839246c7261f805e, based on pinned ImDasky/FPS-Game main be942a2dde57232413cd92770fc3d3f1032d11c0. The historical native LFS file was not reopened. No scene, repository or published asset changed.
+
+Fresh producer-algorithm rerun in Blender 4.3.2 exactly reproduced `sweep.json` SHA-256 3dd570bed19c1396022e525f0b60174e7fe6e6857a2982caa31e2d276d616dad. All 13 analytical cases over three vertex orderings and the separate 360-case convex optimization cross-check reproduced `analytical.json` SHA-256 cb35dd28b305f3562da42c057a182c152477390455cce8cba60b08c43f29fdf2. At each side position the 84 original thin rays clear. The centered bad placement blocks 56/84 and each of the 21 tested station/gauge pairs makes visual contact.
+
+The signed margin at the outer test stripe is calculated against the actual screen, not against a render overlay. Separate native rays at Y=−4.452 and Z=.338 m start on the wide swept spine, whose lower Z is .335 m. They reach the unique visible fastener at X=±.793 m (−107.0 mm margin) and, tracing just the visible core in its object space, X=±.8655 m (−34.5 mm margin). The producer's first inset witness Z=.330 m was 5 mm below the wide spine; this corrected ray confirms the conclusion without geometric extrapolation. Neither object is a runtime collider, and the signed margins are not penetration solves.
+
+Independent full-segment triangle-AABB lower bounds had zero candidate AABBs at the narrow outer sweep (.18 m and the same spine's .1929 m corroboration) or centerwide (.30 m), both side placements. There were no potentially overlapping non-mesh proxies in these checks. The .1929 corroboration lower-bounds the original narrow body's closest clearance at 12.9 mm; the full solver plus native surface witness yield approximately 13 mm. Candidate AABBs would be inconclusive, not contacts.
+
+The producer's overhead comparison is a fair explanation of the fixed stripe and differently sized diagnostic gauges (`relay-clearance-comparison.jpg`, SHA 174b9b5412ac2edeb9fd923d0b710d8fb058627fdc03680a048899b297cb43f6). Dashed line, footprint rails and dots are native-render annotation. It is not a player camera, frame-rate or gameplay result.
+
+**Disposition:** retain as a static visual-geometry counterexample to interpreting a thin path ray as body clearance. Do not alter the stock screen, adopt either radius/height or claim collision/navigation/full route until real units, floor following, engine representation and the human scale gate are verified. No planner receipt or approval.
