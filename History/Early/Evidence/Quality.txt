@@ -1,0 +1,139 @@
+{
+  "scope": "Numbers from synthetic test pieces. Whole swatch statistics include joins. Limits are test-only.",
+  "whole_panels": {
+    "asphalt": {
+      "relief": 3.7128952194629905,
+      "broad": 2.6641379460718175,
+      "fine": 1.9898665829252469,
+      "tilt_deg": 0.06482598189336784
+    },
+    "brick": {
+      "relief": 7.474653386086447,
+      "broad": 6.0017136422865995,
+      "fine": 2.7373387303597303,
+      "tilt_deg": 0.6915634500991029
+    },
+    "concrete": {
+      "relief": 1.782403590935965,
+      "broad": 1.3908602762347417,
+      "fine": 0.9381626314128957,
+      "tilt_deg": 0.11649484993850097
+    },
+    "metal": {
+      "relief": 2.2540603254114577,
+      "broad": 2.36109237427882,
+      "fine": 0.27958369897406277,
+      "tilt_deg": 0.07864971200713468
+    },
+    "plaster": {
+      "relief": 3.9516020022291434,
+      "broad": 3.515273000848757,
+      "fine": 0.8127019270843393,
+      "tilt_deg": 0.5011531556402792
+    },
+    "polymer": {
+      "relief": 1.8603840218442516,
+      "broad": 1.8235058395474717,
+      "fine": 0.4116406925120726,
+      "tilt_deg": 1.8875399576557897e-09
+    },
+    "stone": {
+      "relief": 6.95358763204905,
+      "broad": 5.517041151902012,
+      "fine": 2.7213363378447823,
+      "tilt_deg": 0.1687737471120048
+    },
+    "timber": {
+      "relief": 2.596841314678165,
+      "broad": 2.5357958157595566,
+      "fine": 1.4754463920476377,
+      "tilt_deg": 0.7841256211869203
+    }
+  },
+  "controls": {
+    "flat interior from the box design": {
+      "results": {
+        "roi": {
+          "relief": 0.0,
+          "broad": 0.0,
+          "fine": 0.0,
+          "tilt_deg": 0.0
+        }
+      },
+      "failures": [
+        "roi.relief",
+        "roi.broad"
+      ],
+      "expected": "reject"
+    },
+    "tilt without shape": {
+      "results": {
+        "roi": {
+          "relief": 7.668900323665184e-07,
+          "broad": 5.9217377520690024e-08,
+          "fine": 8.127656028047309e-07,
+          "tilt_deg": 1.7183580054245902
+        }
+      },
+      "failures": [
+        "roi.relief",
+        "roi.broad"
+      ],
+      "expected": "reject"
+    },
+    "high frequency noise without shape": {
+      "results": {
+        "roi": {
+          "relief": 1.0000000000000124,
+          "broad": 1.614880425679485e-06,
+          "fine": 1.0000006292653882,
+          "tilt_deg": 1.152867406366586e-14
+        }
+      },
+      "failures": [
+        "roi.broad"
+      ],
+      "expected": "reject"
+    },
+    "revised brick interior": {
+      "results": {
+        "roi": {
+          "relief": 1.9366384549414035,
+          "broad": 1.6312178725733941,
+          "fine": 0.6182786630886139,
+          "tilt_deg": 1.592930333909109
+        }
+      },
+      "failures": [],
+      "expected": "pass"
+    },
+    "molded quiet land": {
+      "results": {
+        "roi": {
+          "relief": 6.8833827526759706e-15,
+          "broad": 6.564756594466221e-15,
+          "fine": 2.8762192822922694e-16,
+          "tilt_deg": 5.278689863531987e-15
+        }
+      },
+      "failures": [],
+      "expected": "pass"
+    },
+    "damaged quiet land": {
+      "results": {
+        "roi": {
+          "relief": 0.5009006212769453,
+          "broad": 0.40002100291141096,
+          "fine": 0.13362067254017435,
+          "tilt_deg": 0.015273291748012972
+        }
+      },
+      "failures": [
+        "roi.relief",
+        "roi.broad",
+        "roi.fine"
+      ],
+      "expected": "reject"
+    }
+  }
+}

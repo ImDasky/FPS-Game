@@ -1,0 +1,80 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Depot 07 · Environmental history</title>
+<style>
+*{box-sizing:border-box}body{background:#101718;color:#e9ece8;margin:0;font:16px/1.55 system-ui,sans-serif;--orange:#ffaf72;--muted:#a8bab7;--border:#354243}
+main,nav{width:min(1240px,94%);margin:auto}nav{display:flex;justify-content:space-between;gap:14px;padding:18px 0;border-bottom:1px solid var(--border)}
+.tag,nav,label,.tagline{font:600 12px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.1em}.tag,nav strong,.tagline{color:var(--orange)}
+nav span{color:var(--muted)}h1,h2,h3{margin:0;letter-spacing:-.04em;line-height:1.09}h1{font-size:clamp(28px,4vw,50px)}h2{font-size:clamp(24px,3vw,36px)}
+p{color:#bbcbc8;margin:10px 0 0;max-width:78ch}
+.heading,.tools{display:flex;align-items:center;gap:18px;justify-content:space-between;flex-wrap:wrap}.heading{margin:26px 0 18px}
+button,select{appearance:none;color:#d4dfde;border:1px solid #4d6160;background:#192627;padding:10px 15px;cursor:pointer;border-radius:5px;font:600 14px/1.2 system-ui}
+button:hover,select:hover{border-color:#dfefed}button[aria-pressed=true]{color:#0f201e;background:#c2e4da;border-color:#c2e4da}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
+.bar{display:flex;gap:6px;flex-wrap:wrap}.scope{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:1800/958;background:#293533;touch-action:pan-y;cursor:ew-resize;user-select:none;border-radius:7px}
+.scope img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;pointer-events:none}
+#left{clip-path:inset(0 calc(100% - var(--x)) 0 0)}#rule{position:absolute;left:var(--x);height:100%;border-left:2px solid white;filter:drop-shadow(0 0 3px #222)}
+#rule:after{content:'‹  ›';white-space:pre;position:absolute;top:50%;transform:translate(-50%,-50%);color:#112526;background:white;border-radius:25px;padding:4px 10px;font-weight:bold}
+.stamp{position:absolute;top:13px;left:13px;border-radius:4px;background:#0e1516e8;padding:7px 12px;font-size:13px;color:#fff}#rs{right:13px;left:auto}
+.tools{gap:13px;margin:12px 0}.tools label{display:flex;align-items:center;gap:9px;color:var(--muted)}select{padding-right:28px;background:linear-gradient(45deg,transparent 50%,#acc2bd 50%) right 13px top 16px/6px 6px no-repeat,#1d292a}
+input{flex:1;min-width:50px;accent-color:var(--orange)}.note{display:flex;align-items:flex-start;gap:16px;margin:15px 0;color:#cad6d2}.note .tag{white-space:nowrap;padding-top:3px}
+section{margin-top:42px;padding-top:24px;border-top:1px solid var(--border)}
+.map,.cards{display:grid;grid-template-columns:2.1fr 1fr;gap:24px;align-items:start;margin-top:17px}
+canvas{width:100%;display:block;border:1px solid var(--border);background:#182424;border-radius:5px}
+aside{padding:20px;background:#1a2627;border-radius:6px}aside p{font-size:15px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:22px}
+.stats div{border-left:2px solid #66857e;padding-left:14px;color:var(--muted);font-size:14px}
+.stats b{display:block;color:#efeee6;font-size:25px}
+.cards{grid-template-columns:1fr 1.7fr}.cards button{text-align:left;font-weight:500}.cards .bar{display:grid}
+ol{padding-left:1.4em}li{padding:10px 0 15px 5px;border-bottom:1px solid var(--border)}li::marker{color:var(--orange)}li span{display:block;color:#b3c5c1;font-size:14px}
+footer{border-top:1px solid var(--border);margin-top:42px;padding:24px 0 60px;color:#9cafaa;font-size:14px}
+@media(max-width:780px){.map,.cards{grid-template-columns:1fr}.cards .bar{max-height:218px;overflow:auto}.stats{grid-template-columns:1fr 1fr}.note{display:block}.heading{margin-top:20px}.tools label{flex:1;flex-wrap:wrap;gap:2px}.tools input{order:4;flex-basis:100%}select,button{font-size:13px;padding:9px}.stamp{font-size:11px;top:6px;left:5px;padding:4px 8px}#rs{right:5px}.bar{gap:4px}nav{font-size:10px}#rule:after{font-size:12px}aside{padding:15px}}
+</style>
+<nav><strong>DOT &nbsp; / &nbsp; Surface lab &nbsp; 03.3</strong><span>Depot 07 &nbsp; · &nbsp; Synthetic study</span></nav>
+<main>
+<div class="heading"><div><h1>One leak, four wall sections</h1><p>Follow the stain through five replacement bricks and down to the apron.</p></div>
+<div class="bar" id="views"></div></div>
+<div id="scope" class="scope" style="--x:36%"><img id="right" alt="Right comparison"><img id="left" alt="Left comparison"><div id="rule"></div><div id="ls" class="stamp"></div><div id="rs" class="stamp"></div></div>
+<div class="tools"><label>Left<select id="a"></select></label><input id="slide" type="range" min="0" max="100" value="36" aria-label="Comparison divider"><button id="swap">Swap</button><label>Right<select id="b"></select></label></div>
+<div class="note"><div class="tag">Inspection</div><div id="hint" aria-live="polite"></div></div>
+<section><div class="tag">01 &nbsp; / &nbsp; Mechanism</div><div class="heading"><h2>What changed, and where?</h2><div class="bar" id="fields"></div></div>
+<div class="map"><div><canvas id="map" width="751" height="351" aria-label="Elevation with two dashed module boundaries and the selected scalar field"></canvas><p style="font-size:13px">Straight elevation · 3,000 × 1,400 mm · Dashed lines show mesh cuts. Brightness is relative within each field.</p></div><aside><div class="tag" id="mt"></div><p id="md"></p><p>These diagrams come from the numerical model. The rendered cameras above use perspective.</p></aside></div>
+<div class="stats"><div><b>217</b>Installed positions</div><div><b>5</b>Replaced units</div><div><b>0</b>Unrelated depth changes</div><div><b>203</b>Full bricks searched for a copied relief</div></div>
+</section>
+<section><div class="tag">02 &nbsp; / &nbsp; Work orders</div><div class="heading"><h2>The 20 assembly stages</h2></div><p>Choose a stage to inspect its six cards. DOT releases one card at a time per available lane. All production approvals remain open.</p>
+<div class="cards"><div class="bar" id="tasks"></div><aside id="detail"></aside></div></section>
+<footer>Original study · Blender Cycles · 12 registered render plates. The clay override is limited to the wall. The metalwork and floor remain as context. Views are compressed for inspection. The full PNGs, numerical controls and project scripts are in the production package. No game build was run.</footer>
+</main>
+<script>
+const plates=@@PLATES@@, raw=@@FIELDS@@, stages=@@STAGES@@, cards=@@CARDS@@;
+const el=k=>document.getElementById(k), choices={clay:'Wall relief',bypass:'No leak',dry:'Dry residue',rain:'Fresh rain'};
+let cam='wide';
+for(let k of ['a','b']){for(const [id,title] of Object.entries(choices))el(k).add(new Option(title,id));el(k).onchange=render}
+el('a').value='bypass';el('b').value='rain';
+function pick(root,items,fn,initial){
+ const pane=el(root);for(const [id,label] of Object.entries(items)){
+ const btn=document.createElement('button');btn.textContent=label;btn.onclick=()=>{for(const x of pane.children)x.setAttribute('aria-pressed',x===btn?'true':'false');fn(id)};pane.appendChild(btn)}
+ pane.children[Object.keys(items).indexOf(initial)].click()
+}
+function render(){
+ let a=el('a').value,b=el('b').value;
+ for(const [img,k,id] of [['left','ls',a],['right','rs',b]]){el(img).src=plates[id+'-'+cam];el(k).textContent=choices[id];el(img).alt=cam+' · '+choices[id]}
+ el('hint').textContent=(a===b?'Both sides match. Select a different state to compare. ': 'Drag the divider across the image. ')+({wide:'The metal lap at the top is the source. The teal band carries a separate horizontal scrape.',near:'Compare dry residue and fresh rain. The replacements interrupt the old stain, but fresh moisture can cross them.',foot:'The water reaches the floor. Fragments under the chip persist when the leak is disabled.'})[cam];
+}
+pick('views',{wide:'Whole wall',near:'Repair',foot:'At ground level'},v=>{cam=v;render()},'wide')
+el('swap').onclick=()=>{const v=el('a').value;el('a').value=el('b').value;el('b').value=v;render()}
+const scope=el('scope'),slide=el('slide');slide.oninput=()=>scope.style.setProperty('--x',slide.value+'%');
+function move(e){let r=scope.getBoundingClientRect();slide.value=(e.clientX-r.left)/r.width*100;slide.oninput()}
+scope.onpointerdown=e=>{scope.setPointerCapture(e.pointerId);move(e)};scope.onpointermove=e=>{if(scope.hasPointerCapture(e.pointerId))move(e)};
+const fields={before:['Old path','The first episode follows the original relief. This shows instantaneous throughput before the repair.'],repair:['Repair','Five units receive a new physical surface. The replacement spans both the horizontal and vertical cuts.'],memory:['Dry deposit','Old deposits remain on older units. The fully replaced interiors have zero old deposit. The blended edge is measured separately.'],after:['New path','The second episode uses the revised relief. Colour tracks throughput, including flow over the new units.'],active:['Uptake','The porous receiver absorbs a portion of the new pulse. Its support differs from surface film.'],film:['Film','A distinct interface changes the reflected highlight. The path remains eligible over the newer stock.'],off:['Source off','Turning the source off removes active throughput. The gray background is physical relief.'],shift:['Move +470 mm','Only the numerical emitter moved. The downstream distribution moved with it. The original cut is now dry.'],wear:['Contact','The low horizontal scrape comes from a separate swept contact. It remains when the leak is disabled.'],cut:['Material loss','The cavity is carved into the signed depth. It owns a set of cosmetic fragments on the floor.']};
+const bg=atob(raw.form);
+pick('fields',Object.fromEntries(Object.entries(fields).map(([k,v])=>[k,v[0]])),k=>{
+ el('mt').textContent=fields[k][0];el('md').textContent=fields[k][1];
+ const val=atob(raw[k]),ctx=el('map').getContext('2d'),d=ctx.createImageData(751,351);
+ for(let i=0;i<val.length;i++){const g=bg.charCodeAt(i)*.5,t=Math.sqrt(val.charCodeAt(i)/255),col=['repair','wear','cut','memory'].includes(k)?[255,160,81]:[83,233,223];
+ for(let j=0;j<3;j++)d.data[4*i+j]=(g+j*4)*(1-t)+col[j]*t;d.data[4*i+3]=255}
+ ctx.putImageData(d,0,0);ctx.beginPath();ctx.setLineDash([5,5]);ctx.moveTo(375.5,0);ctx.lineTo(375.5,351);ctx.moveTo(0,175.5);ctx.lineTo(751,175.5);ctx.strokeStyle='#ffffffbb';ctx.stroke()
+},'memory')
+pick('tasks',Object.fromEntries(Object.entries(stages).map(([k,v],i)=>[k,String(i+1).padStart(2,'0')+'   '+v.name])),k=>{
+ const t=stages[k];el('detail').innerHTML='<div class="tag">site.h_'+k+' · Lane '+t.lane+(t.human?' · Human review':'')+'</div><h3 style="margin-top:10px">'+t.name+'</h3><p>Requires '+t.deps.join(', ')+'</p><ol>'+t.cards.map(id=>'<li><b>'+cards[id].title+'</b><br>'+cards[id].procedure+'<span>Return '+cards[id].evidence.toLowerCase()+'</span></li>').join('')+'</ol><div class="tag">Reject this failure</div><p>'+t.reject+'</p>'
+},'brief')
+</script></html>

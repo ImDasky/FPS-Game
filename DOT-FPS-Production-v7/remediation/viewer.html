@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freight A · Depot inspection</title>
+<style>
+:root{color-scheme:dark;--ink:#f2f1e9;--dim:#a7b9bd;--gold:#ffbd64;--teal:#8ed7c9;--red:#ff997c;--bg:#101719;--panel:#182124;--line:#344246;--mono:ui-monospace,'Cascadia Code',Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:auto;padding:0 clamp(16px,3.7vw,62px) 38px;max-width:1510px;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+button,select,input{font:inherit;color:inherit;max-width:100%}
+button,select{cursor:pointer}
+button,select,input[type=search]{background:var(--panel);padding:9px 14px;border:1px solid #415156;border-radius:5px;font-size:14px;font-weight:550}
+button:hover:not(:disabled),select:hover{border-color:var(--gold);color:var(--gold)}
+button[aria-pressed=true],button[aria-pressed=true]:hover{background:var(--gold);color:#1a1a14;border-color:var(--gold)}
+button:disabled{opacity:.35;cursor:default}
+input[type=range]{accent-color:var(--gold);padding:0;margin:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+header,.hstack,.brand,.modes,.sectiontop,.pages,.strip,.controls,footer{display:flex;align-items:center;flex-wrap:wrap;gap:9px}
+header,.sectiontop,.pages,.controls,footer{justify-content:space-between}
+header{padding:17px 0;border-bottom:1px solid var(--line);gap:14px}
+.brand{font-size:18px;font-weight:750;letter-spacing:-.02em}
+.mark{background:repeating-linear-gradient(-60deg,var(--gold) 0px 6px,transparent 6px 10px);width:32px;height:19px;clip-path:polygon(28% 0,100% 0,72% 100%,0 100%)}
+.brand i{height:18px;border-left:1px solid #556469;margin:0 6px}
+.brand span{font-weight:500;font-size:15px;letter-spacing:.01em}
+.micro,.sectionno,.tag,.status{font:600 12px/1.45 var(--mono);letter-spacing:.085em;text-transform:uppercase;color:var(--dim)}
+.status{display:flex;align-items:center;gap:9px;color:var(--gold)}
+.status:before{content:'';display:inline-block;width:7px;height:7px;border-radius:100%;background:currentColor}
+.modes{gap:5px}.modes button{border:1px solid transparent;background:none;color:var(--dim);padding:7px 13px}
+.modes button[aria-pressed=true],.modes button[aria-pressed=true]:hover{border-color:var(--line);color:var(--ink);background:#263337}
+section{padding:26px 0 10px}
+[hidden]{display:none!important}
+.sectionno{color:var(--gold)}
+h1,h2,h3{margin:0;line-height:1.16;letter-spacing:-.035em;font-weight:640}
+h1,h2{font-size:clamp(28px,3vw,43px);margin:5px 0}h3{font-size:21px}
+p{color:var(--dim);margin:7px 0 13px;max-width:79ch}
+strong{color:var(--ink)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) 255px;gap:clamp(15px,2vw,33px);margin:15px 0}
+figure{margin:0;aspect-ratio:8/5;position:relative;overflow:hidden;border-radius:5px;isolation:isolate;background:#080f10;user-select:none}
+figure img,#clip,#swipe{display:block;position:absolute;inset:0;width:100%;height:100%;margin:0}
+figure img{pointer-events:none;transform-origin:var(--ox,50%) var(--oy,50%);transform:scale(var(--zoom,1))}
+#clip{clip-path:inset(0 50% 0 0)}
+#pin{position:absolute;top:0;bottom:0;width:2px;left:50%;background:#fff1d7;box-shadow:0 0 4px #0008;transform:translateX(-50%)}
+#pin:after{content:'↔';display:block;position:absolute;top:50%;width:36px;line-height:36px;border-radius:50%;color:#172024;background:#fff1d7;text-align:center;transform:translate(-47%,-50%);font-weight:700;font-size:19px}
+#swipe{opacity:0;cursor:ew-resize;touch-action:pan-y}
+figure:focus-within{outline:2px solid var(--gold);outline-offset:3px}
+.tag{position:absolute;top:14px;left:14px;background:#101719dc;color:#fff;padding:6px 11px;border-radius:3px;letter-spacing:.045em;pointer-events:none}
+#tag2{left:auto;right:14px;color:var(--gold)}
+.controls{padding:14px 0;gap:13px}
+.strip{gap:0;flex-wrap:nowrap}.strip button{border-radius:0;margin-left:-1px;padding:7px 14px;font-size:13px}
+.strip button:first-child{border-radius:5px 0 0 5px;margin-left:0}.strip button:last-child{border-radius:0 5px 5px 0}
+.strip button[aria-pressed=true]{position:relative}
+.hint{font-size:13px;color:var(--dim);margin:0}
+.guide{display:flex;align-items:flex-start;gap:15px;padding:14px 0;border-top:1px solid var(--line)}
+.guide p{color:#c6d1d3;margin:0;max-width:70ch;flex:1}
+.link{font-size:14px;color:var(--teal);padding:0;border:0;background:none}
+.index{border-left:1px solid var(--line);padding-left:20px;min-width:0}
+.index .micro{margin-bottom:9px;display:block}
+#views{display:grid;gap:3px}
+#views button{padding:7px 10px;text-align:left;display:flex;align-items:center;gap:15px;border-color:transparent;background:transparent;white-space:nowrap;font-weight:500}
+#views button span{font:12px var(--mono);opacity:.75}
+#views button:hover{background:#202f32}
+#views button[aria-pressed=true]{background:#34403e;color:var(--gold);font-weight:700;box-shadow:inset 3px 0 var(--gold)}
+#views button:nth-child(10),#views button:nth-child(13),#views button:nth-child(15){margin-top:6px}
+footer{border-top:1px solid var(--line);margin-top:15px;padding-top:16px;font-size:13px;color:var(--dim)}
+.controlbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;background:var(--panel);border:1px solid var(--line);padding:17px 20px;border-radius:6px;margin:19px 0}
+.controlbar label{display:flex;align-items:center;gap:15px;min-width:0;flex:1}
+output{color:var(--gold);font-weight:650;white-space:nowrap}
+#width{flex:1;min-width:95px}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.plan{border:1px solid var(--line);border-radius:6px;background:var(--panel);padding:20px;min-width:0}
+.plan .metric{font-weight:600;letter-spacing:-.04em;font-size:33px}
+.plan svg{display:block;width:100%;margin:10px 0}
+.plan .edge{border-top:1px solid var(--line);color:var(--dim);font-size:13px;padding-top:13px;overflow-wrap:anywhere}
+.ok{color:var(--teal)}.fail{color:var(--red)}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--dim);margin:12px 0 20px}
+.legend span:before{content:'';display:inline-block;width:11px;height:11px;border-radius:2px;background:var(--sw);margin-right:6px}
+.filters{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:18px 0 12px}
+.filters label{font-size:13px;color:var(--dim);display:grid;gap:5px;flex:1;min-width:144px}
+.filters label:first-child{flex:2;min-width:225px}.filters :is(input,select){color:var(--ink);width:100%;height:42px}
+.buttons{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.buttons button{font-size:13px;color:var(--teal);background:transparent;border:1px solid var(--line)}
+.pages{margin:8px 0 12px;font-size:14px}.pages button{padding:5px 10px}
+.tablebox{overflow:auto;border:1px solid var(--line);border-radius:5px;max-height:55vh}
+table{border-collapse:collapse;width:100%;text-align:left;font-size:14px;min-width:795px}
+thead{position:sticky;top:0;background:#243237;z-index:1;color:#c7d6d9}
+td,th{padding:10px 13px;border-bottom:1px solid var(--line);font-weight:460}
+td:first-child,td:nth-child(5){font:13px var(--mono)}
+td:first-child{color:#ffe0b2}td:nth-child(5){color:var(--dim)}tbody tr:hover{background:#1b282a}
+details{margin:12px 0 16px;padding:12px 15px;background:#192528;border-radius:4px}
+summary{cursor:pointer;color:var(--teal);font-size:14px}
+li{margin-top:7px;color:#c2d0d0}li::marker{color:var(--gold)}
+#blank{padding:18px}a{color:var(--teal)}
+@media(max-width:1020px){.status{display:none}.index{padding-left:12px}.split{grid-template-columns:minmax(0,1fr) 199px}#views button{font-size:13px;padding:6px 7px;gap:9px}.guide{flex-direction:column;gap:7px}.controlbar label{flex-basis:100%}}
+@media(max-width:800px){.split{display:flex;flex-direction:column;gap:8px}.index{padding:14px 0;border-left:0;border-top:1px solid var(--line)}#views{grid-template-columns:1fr 1fr}#views button:nth-child(n){margin-top:0}.plans{grid-template-columns:1fr}.brand i{margin:0 2px}.brand span{font-size:14px}.modes{width:100%;justify-content:flex-start;gap:3px}.modes button{font-size:13px;padding:7px 10px}header{gap:10px;padding:12px 0}.tag{top:8px;left:8px;font-size:10px;padding:4px 7px}#tag2{right:8px}section{padding-top:17px}.guide p{font-size:14px}.strip button{padding:7px 10px}.plan{padding:14px}#views button{white-space:normal}#views{gap:4px}.controlbar label{flex-wrap:wrap;gap:8px}.controlbar{padding:12px}.micro,.sectionno{font-size:11px}}
+@media(max-width:480px){.sectiontop>.hstack{gap:6px}.sectiontop>.hstack button:not(.link){padding:7px 10px}#pos{width:100%}.controls .hint{display:none}#pin:after{width:28px;line-height:28px;font-size:16px}.modes button{font-size:12px;padding:7px 8px}.controls{gap:8px}.strip button{padding:7px 9px;font-size:12px}.filters label:first-child{min-width:100%}.filters label{min-width:130px}.plan .metric{font-size:28px}}
+</style>
+</head>
+<body>
+<header>
+<div class="brand"><div class="mark"></div>DOT<i></i><span>Freight A &nbsp; / &nbsp; 03.5</span></div>
+<nav class="modes" aria-label="Review mode">
+<button id="m0" onclick="mode(0)">Compare</button>
+<button id="m1" onclick="mode(1)">Route clearance</button>
+<button id="m2" onclick="mode(2)">Parts register</button>
+</nav>
+<span class="status">Review pending</span>
+</header>
+<main>
+<section id="s0">
+<div class="sectiontop">
+<div><div class="sectionno" id="pos"></div><h1 id="heading"></h1></div>
+<div class="hstack"><button onclick="view(current-1)" aria-label="Previous view">←</button><button onclick="view(current+1)" aria-label="Next view">→</button></div>
+</div>
+<div class="split">
+<div>
+<figure id="frame">
+<img id="after" alt="Repaired assembly"><div id="clip"><img id="before" alt="Previous assembly"></div>
+<span id="tag1" class="tag">Before</span><span id="tag2" class="tag">After</span><div id="pin"></div>
+<input id="swipe" type="range" min="0" max="100" value="50" aria-label="Previous view visible, percent" oninput="wipe(this.value)">
+</figure>
+<div class="controls">
+<div class="strip"><button id="w100" onclick="wipe(100)">Before</button><button id="w50" onclick="wipe(50)">Split</button><button id="w0" onclick="wipe(0)">After</button></div>
+<span class="hint" id="gesture">Drag the divider to compare</span>
+<div class="strip"><button id="z1" onclick="zoom(1)">1×</button><button id="z2" onclick="zoom(2)">2×</button><button id="z3" onclick="zoom(3)">3×</button></div>
+</div>
+<div class="guide"><p id="explain"></p><button class="link" id="familyLink" onclick="preset(catalog[current][3],'all','')"></button></div>
+</div>
+<aside class="index"><span class="micro">Camera index</span><nav id="views" aria-label="Select camera">__NAV__</nav></aside>
+</div>
+</section>
+<section hidden id="s1">
+<div class="sectiontop"><div><div class="sectionno">Layout A &nbsp; / &nbsp; Straight routes</div><h2>Room past the crates</h2></div>
+<div class="strip"><button id="service" onclick="gate('service')">04 &nbsp; Service</button><button id="freight" onclick="gate('freight')">03 &nbsp; Freight</button></div></div>
+<p id="routeintro"></p>
+<div class="controlbar">
+<label for="width">Test width <input type="range" id="width" min="400" max="1200" step="10" value="680" oninput="plot()"><output id="mm"></output></label>
+<div class="strip"><button id="best" onclick="alignBand(true)">Widest lane</button><button id="middle" onclick="alignBand(false)">Door centre</button></div>
+<button class="link" id="goCamera" onclick="mode(0);view(which==='service'?10:11)">See return view ↗</button>
+</div>
+<div class="plans"><div class="plan" id="plan0"></div><div class="plan" id="plan1"></div></div>
+<div class="legend"><span style="--sw:#738387">Object bounds</span><span style="--sw:#58907f">Widest straight lane</span><span style="--sw:#96ead9">Test width fits</span><span style="--sw:#fa9b7e">Overlap</span></div>
+<p>Each plan looks down from above. The street is on the left. The highlighted lane follows the same lateral position for the full seven metres. Try moving the test width to the door centre to see where the cargo gets in the way.</p>
+<details><summary>How the measurement works</summary><p>For each Blender scene, the test projects the bounding boxes of directly visible parts onto the width of the doorway, from 1.5 m outside to 5.5 m inside and from 20 to 1,800 mm above the datum. It finds the widest remaining strip. The vertical axis shows the opening width, enlarged for readability. Lower on the plan is to your right when entering.</p><p>The 680 mm starting width is an illustration. Bounds can include empty space. This check omits the floor, movement, turns, collision channels and the rear wall beyond the route. It cannot establish in-game traversal.</p></details>
+</section>
+<section hidden id="s2">
+<div class="sectiontop"><div><div class="sectionno">20 families &nbsp; / &nbsp; All on hold</div><h2>Parts register</h2></div><button onclick="downloadCSV()">Export filtered CSV ↓</button></div>
+<p>7,529 parts in the repaired scene and 495 removed names. Search the Blender names, material slots, mapping labels or task IDs. Changes compare the window build with the yard repair.</p>
+<div class="filters">
+<label>Search<input type="search" id="q" placeholder="Try End board.036" oninput="filter()"></label>
+<label>Family<select id="fam" onchange="filter()"><option value="all">All families</option>__OPTIONS__</select></label>
+<label>Change<select id="delta" onchange="filter()"><option value="all">All names</option><option value="current">Current only</option><option value="added">Added</option><option value="revised">Revised</option><option value="same">Unchanged</option><option value="removed">Removed</option></select></label>
+<button onclick="preset('all','all','')">Reset</button>
+</div>
+<div class="buttons">
+<button onclick="preset('lining','revised','service profiles')">6 service profiles</button>
+<button onclick="preset('ground','added','Basin film')">Water surfaces</button>
+<button onclick="preset('interior','current','End board')">Crate ends</button>
+<button onclick="preset('all','removed','')">495 removals</button>
+<button onclick="preset('all','revised','placement')">30 moved or scaled</button>
+</div>
+<details id="criteria" hidden><summary id="task"></summary><ol id="steps"></ol></details>
+<div class="pages"><span id="count" aria-live="polite"></span><div class="hstack"><button id="prev" onclick="page(-1)">← Previous</button><span id="pagenum"></span><button id="next" onclick="page(1)">Next →</button></div></div>
+<div class="tablebox" id="scroll"><table><thead><tr><th>Blender name</th><th>Family</th><th>Change</th><th>Measured difference</th><th>Sheet</th><th>Material slots</th></tr></thead><tbody id="rows"></tbody></table><div hidden id="blank">No matching parts. Try a shorter search or reset the filters.</div></div>
+<p class="hint">“Unchanged” means matching local shape, placement and finish records for the same name. Additions and removals can include renames. A blank sheet means there is no recorded sheet label. Export includes the previous finish, task and review state.</p>
+</section>
+</main>
+<footer><span>DOT &nbsp; / &nbsp; Depot assembly &nbsp; · &nbsp; v7</span><span>Blender 4.3.2 &nbsp; · &nbsp; Static review &nbsp; · &nbsp; Engine checks pending</span></footer>
+<script>
+'use strict'
+const catalog=__CAT__, images=__IMAGES__, data=__DATA__, criteria=__CRITERIA__, routes=__ROUTES__;
+const $=id=>document.getElementById(id), txt=(id,str)=>$(id).textContent=str, press=(id,on)=>$(id).setAttribute('aria-pressed',String(on));
+const num=n=>n.toLocaleString('en-US',{maximumFractionDigits:2}), clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
+let current=0,mag=1,xp=50,yp=50,which='service',best=true,selected=[],pg=0;
+function mode(i){
+  for(let j=0;j<3;j++){press('m'+j,j===i);$('s'+j).hidden=j!==i}
+  window.scrollTo(0,0);
+}
+function view(i){
+  current=(i+catalog.length)%catalog.length;
+  const [key,label,guide,fam]=catalog[current];
+  const stem=key+(key.endsWith('-clay')?'':'-'), prev=['corner','office'].includes(key)?'Detail':'Window';
+  $('before').src=images[stem+'before'];$('after').src=images[stem+'after'];
+  $('before').alt=label+' · '+prev+' build';$('after').alt=label+' · Yard repair';
+  txt('heading',label);txt('explain',guide);txt('tag1',prev+' build');txt('tag2','Yard repair');
+  txt('pos','View '+String(1+current).padStart(2,'0')+' / '+catalog.length+'   ·   '+(key.endsWith('clay')?'Neutral clay':'Finished'));
+  txt('familyLink','Inspect '+fam+' →');
+  catalog.forEach((v,i)=>press('n'+i,i===current));
+  wipe(50);zoom(1);
+}
+function wipe(v){
+  v=clamp(+v,0,100);$('swipe').value=v;
+  $('clip').style.clipPath='inset(0 '+(100-v)+'% 0 0)';$('pin').style.left=v+'%';$('pin').hidden=v===0||v===100;
+  $('tag1').hidden=v<28;$('tag2').hidden=v>72;
+  for(const x of [0,50,100])press('w'+x,v===x);
+}
+function zoom(z){
+  mag=z;xp=yp=50;pan(0,0);
+  for(const x of [1,2,3])press('z'+x,z===x);
+  $('frame').style.setProperty('--zoom',z);
+  txt('gesture',z===1?'Drag the divider to compare':'Drag the image to pan');
+  $('swipe').style.touchAction=z===1?'pan-y':'none';
+}
+function pan(dx,dy){
+  xp=clamp(xp+dx,0,100);yp=clamp(yp+dy,0,100);
+  $('frame').style.setProperty('--ox',xp+'%');$('frame').style.setProperty('--oy',yp+'%');
+}
+let drag=null;
+const swipe=$('swipe');
+swipe.addEventListener('pointerdown',e=>{
+  if(mag===1)return;
+  e.preventDefault();
+  swipe.focus({preventScroll:true});
+  const box=swipe.getBoundingClientRect();
+  drag={x:e.clientX,y:e.clientY,split:!$('pin').hidden&&Math.abs(e.clientX-box.left-box.width*swipe.value/100)<22};
+  swipe.setPointerCapture(e.pointerId);
+});
+swipe.addEventListener('pointermove',e=>{
+  if(!drag||mag===1)return;
+  const b=swipe.getBoundingClientRect();
+  if(drag.split)wipe(Math.round((e.clientX-b.left)*100/b.width));
+  else pan((drag.x-e.clientX)*100/b.width/(mag-1),(drag.y-e.clientY)*100/b.height/(mag-1));
+  drag.x=e.clientX;drag.y=e.clientY;
+});
+swipe.addEventListener('lostpointercapture',()=>drag=null);
+swipe.addEventListener('mousedown',e=>{if(mag>1)e.preventDefault()});
+document.addEventListener('keydown',e=>{
+  if(!$('s0').hidden&&e.target.tagName!=='INPUT'&&!e.metaKey&&!e.altKey&&!e.ctrlKey){
+    if(e.key==='ArrowLeft')view(current-1);
+    if(e.key==='ArrowRight')view(current+1);
+  }
+});
+function gate(id){which=id;press('service',which==='service');press('freight',which==='freight');plot()}
+function alignBand(b){best=b;press('best',best);press('middle',!best);plot()}
+function plot(){
+  const width=+$('width').value;txt('mm',num(width)+' mm');
+  const sizes=[];
+  ['window','candidate'].forEach((key,i)=>{
+    const bay=routes[key].bays[which], [l,r]=bay.x, lane=bay.lanes[0];
+    const centre=best?lane.center:(l+r)/2;
+    const a=centre-width/2,b=centre+width/2;
+    const fit=bay.lanes.find(g=>a>=g.x[0]&&b<=g.x[1]);
+    sizes.push(lane.width);
+    const u=y=>10+clamp((y+1500)*500/7000,0,500);
+    const v=x=>31+clamp((x-l)*176/(r-l),0,176);
+    const color=fit?'#96ead9':'#fa9b7e';
+    let region='<svg viewBox="0 0 520 238" role="img" aria-label="Overhead plan of '+which+' bay. The widest straight strip is '+num(lane.width)+' millimetres.">';
+    region+='<rect x="10" y="31" width="500" height="176" fill="#101719"/>';
+    function rect(lo,hi,start,end,col,opacity){
+      if(v(hi)<=v(lo)||u(end)<=u(start))return;
+      region+='<rect x="'+u(start)+'" width="'+(u(end)-u(start))+'" y="'+v(lo)+'" height="'+(v(hi)-v(lo))+'" fill="'+col+'" opacity="'+opacity+'"/>';
+    }
+    rect(...lane.x,-1500,5500,'#58907f',.47);
+    for(const [part,x0,x1,y0,y1] of bay.boxes)rect(x0,x1,y0,y1,'#738387',1);
+    rect(a,b,-1500,5500,color,.25);
+    for(const x of [a,b])region+='<path d="M10 '+v(x)+'h500" stroke="'+color+'" stroke-width="2" fill="none"/>';
+    region+='<path d="M10 '+v(centre)+'h500" stroke="'+color+'" stroke-width="1.5" stroke-dasharray="6 5"/>';
+    region+='<path d="M'+u(0)+' 23V214" stroke="#ffbd64" stroke-width="2"/>';
+    region+='<g fill="#c4d2d4" font-family="monospace" font-size="13"><text x="10" y="18">STREET</text><text x="'+u(0)+'" y="18" text-anchor="middle" fill="#ffbd64">DOOR</text><text x="510" y="18" text-anchor="end">REAR</text><text x="10" y="228">−1.5 m</text><text x="510" y="228" text-anchor="end">+5.5 m</text></g></svg>';
+    const target=$('plan'+i);
+    target.innerHTML='<div class="micro">'+(i?'After &nbsp; / &nbsp; Yard repair':'Before &nbsp; / &nbsp; Window build')+'</div><div class="metric">'+num(lane.width)+' mm</div><div class="hint">Widest straight lane</div>'+region+
+      '<p class="'+(fit?'ok':'fail')+'">'+(fit?'Fits with '+num(Math.min(a-fit.x[0],fit.x[1]-b))+' mm minimum side margin.':best?'Too wide by '+num(width-lane.width)+' mm.':'The centred strip intersects object bounds.')+'</p><div class="edge"></div>';
+    target.querySelector('.edge').textContent='Lane edges · '+lane.edges.join('  /  ');
+  });
+  txt('routeintro','The '+num(routes.candidate.bays[which].opening)+' mm opening stayed fixed. The widest straight lane grew by '+num(sizes[1]-sizes[0])+' mm. Adjust the test width to compare both builds.');
+}
+function preset(f,d,q){$('fam').value=f;$('delta').value=d;$('q').value=q;filter();mode(2)}
+function filter(){
+  const f=$('fam').value,d=$('delta').value,q=$('q').value.trim().toLowerCase();
+  selected=data.filter(r=>(f==='all'||r[1]===f)&&(d==='all'||d===r[2]||d==='current'&&r[2]!=='removed')&&
+    (q==='service profiles'?/^service\.[LR]\.(core|boot|lip)$/.test(r[0]):!q||r.join(' ').toLowerCase().includes(q)));
+  $('criteria').hidden=f==='all';
+  $('steps').replaceChildren();
+  if(f!=='all'){
+    txt('task','yard.qa_'+f.replaceAll(' ','_')+'   ·   Inspection criteria');
+    for(const line of criteria[f]){const li=document.createElement('li');li.textContent=line;$('steps').append(li)}
+  }
+  pg=0;page(0);
+}
+function page(step){
+  const limit=70,total=Math.max(1,Math.ceil(selected.length/limit));
+  pg=clamp(pg+step,0,total-1);const start=pg*limit,stop=Math.min(selected.length,start+limit);
+  txt('count',num(selected.length)+' matches'+(selected.length?'   ·   '+num(start+1)+'–'+num(stop):''));
+  txt('pagenum',(pg+1)+' / '+total);
+  $('prev').disabled=pg===0;$('next').disabled=pg===total-1;
+  $('rows').replaceChildren();$('blank').hidden=selected.length>0;
+  for(const r of selected.slice(start,stop)){
+    const row=$('rows').insertRow();
+    for(const s of [r[0],r[1],r[2],r[7]||'—',r[4]||'—',r[3]||'—'])row.insertCell().textContent=s;
+    row.cells[2].className=({added:'ok',revised:'ok',removed:'fail'})[r[2]]||'';
+  }
+  $('scroll').scrollTop=0;
+}
+function downloadCSV(){
+  const quote=x=>'"'+String(x).replaceAll('"','""')+'"';
+  const lines=[['part','family','delta','material slots','mapping','role','task','changed fields','previous materials','previous mapping','decision'],...selected.map(row=>[...row,'HOLD'])];
+  const url=URL.createObjectURL(new Blob([lines.map(r=>r.map(quote).join(',')).join('\r\n')+'\r\n'],{type:'text/csv;charset=utf-8'}));
+  const a=document.createElement('a');a.href=url;a.download='Freight-A-selection.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);
+}
+filter();gate('service');alignBand(true);view(1);mode(0);
+</script>
+</body>
+</html>

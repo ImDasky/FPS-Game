@@ -1,0 +1,1059 @@
+{
+  "branch": "01 Reference acquisition and classification",
+  "revision": "1.0",
+  "date": "2026-12-20",
+  "status": "Proposed project workflow. No task completion is implied.",
+  "roles": {
+    "D": "DOT, coordinator and sole publisher",
+    "C": "1 • Context and construction researcher",
+    "M": "2 • Materials and capture specialist",
+    "G": "3 • Measurement and time media analyst",
+    "P": "4 • Provenance and access researcher",
+    "L": "5 • Catalog and metadata maintainer",
+    "V": "6 • Independent verification specialist",
+    "H": "Authorized human lead or field operator"
+  },
+  "concurrency_limit": 6,
+  "phases": {
+    "01": {
+      "name": "Commission the reference",
+      "question": "Which decision will this change?"
+    },
+    "02": {
+      "name": "Inventory and select a route",
+      "question": "What do we already know?"
+    },
+    "03": {
+      "name": "Search and verify sources",
+      "question": "Who made this and what does it show?"
+    },
+    "04": {
+      "name": "Plan and conduct a field session",
+      "question": "Could a missing view be captured before leaving?"
+    },
+    "05": {
+      "name": "Acquire calibrated geometry and material evidence",
+      "question": "Which values can be measured?"
+    },
+    "06": {
+      "name": "Acquire time-dependent evidence",
+      "question": "Can a second specialist reconstruct the event?"
+    },
+    "07": {
+      "name": "Ingest and preserve lineage",
+      "question": "Can the selected evidence be found again?"
+    },
+    "08": {
+      "name": "Classify and annotate",
+      "question": "What is observable and what is interpretation?"
+    },
+    "09": {
+      "name": "Challenge the evidence",
+      "question": "Would a second person reach the same conclusion?"
+    },
+    "10": {
+      "name": "Issue a versioned reference pack",
+      "question": "What may the next person do?"
+    }
+  },
+  "routes": {
+    "reuse": [],
+    "desk": [
+      "03"
+    ],
+    "field": [
+      "04"
+    ],
+    "survey": [
+      "04",
+      "05"
+    ],
+    "time": [
+      "06"
+    ]
+  },
+  "common_phases": [
+    "01",
+    "02",
+    "07",
+    "08",
+    "09",
+    "10"
+  ],
+  "join_at_N01": {
+    "reuse": [
+      "I03",
+      "I08"
+    ],
+    "desk": [
+      "W08"
+    ],
+    "field": [
+      "F09"
+    ],
+    "survey": [
+      "F09",
+      "G08"
+    ],
+    "time": [
+      "T07"
+    ]
+  },
+  "when_survey": {
+    "F09": [
+      "G07"
+    ]
+  },
+  "instructions": [
+    "Instantiate per decision and revision. Select routes before using the planning tool. To change them start a new run or recheck every affected join.",
+    "A phase defines a group, not a mandatory barrier. For irrelevant subtests submit an explicit scope exclusion with a reviewer. Never count that as supporting evidence.",
+    "A12 can proceed alongside desk research. Physical sessions and actual publication require the human decisions indicated. H may represent different people.",
+    "Every completed checkpoint needs a retrievable output. Checks for different sources can be batched. A rejected claim is a valid research outcome.",
+    "No external messaging, bookings, purchasing or collection is performed by these files."
+  ],
+  "handoff_fields": [
+    "run_id",
+    "task_id",
+    "question_ids",
+    "pinned_inputs",
+    "readable_sources",
+    "exclusive_output_path",
+    "acceptance_check",
+    "reviewer",
+    "time_limit",
+    "blocked_reason",
+    "artifact",
+    "next_action"
+  ],
+  "nodes": [
+    {
+      "id": "A01",
+      "phase": "01",
+      "title": "Name the consumer",
+      "actor": "D",
+      "requires": [],
+      "procedure": "Identify one future work product, owner and revision. Split incompatible requests.",
+      "evidence": "Consumer ID and pending decision"
+    },
+    {
+      "id": "A02",
+      "phase": "01",
+      "title": "Define the action",
+      "actor": "D",
+      "requires": [
+        "A01"
+      ],
+      "procedure": "Write the observable verb, contact point and crucial instant in the encounter.",
+      "evidence": "One sentence with a camera and an action"
+    },
+    {
+      "id": "A03",
+      "phase": "01",
+      "title": "Fix the camera envelope",
+      "actor": "G",
+      "requires": [
+        "A02"
+      ],
+      "procedure": "Record eye height, near and far views, FOV axis, resolution, aspect ratio and motion. Label guesses.",
+      "evidence": "View IDs with settings or explicit assumptions"
+    },
+    {
+      "id": "A04",
+      "phase": "01",
+      "title": "Estimate visibility",
+      "actor": "G",
+      "requires": [
+        "A03"
+      ],
+      "procedure": "Project the feature into pixels at each view. Flag grazing angles, zoom, temporal filtering and occlusion for an engine check.",
+      "evidence": "Screen footprint and verification route"
+    },
+    {
+      "id": "A05",
+      "phase": "01",
+      "title": "Define the world",
+      "actor": "C",
+      "requires": [
+        "A02"
+      ],
+      "procedure": "Name function, construction family, place, era, climate, recent events and maintenance. Mark open choices.",
+      "evidence": "World brief and exclusions"
+    },
+    {
+      "id": "A06",
+      "phase": "01",
+      "title": "Break down the scene",
+      "actor": "C",
+      "requires": [
+        "A05"
+      ],
+      "procedure": "Separate site, structure, assembly, component, material, feature and physical cause. Mark scene-specific versus reusable detail.",
+      "evidence": "Subject tree with parent IDs"
+    },
+    {
+      "id": "A07",
+      "phase": "01",
+      "title": "Separate physical signals",
+      "actor": "M",
+      "requires": [
+        "A06",
+        "A04"
+      ],
+      "procedure": "Split silhouette, relief, color, reflection, fine grain and accumulated wear. Mark irrelevant channels with reasons.",
+      "evidence": "Channel-to-question table"
+    },
+    {
+      "id": "A08",
+      "phase": "01",
+      "title": "Capture contrast cases",
+      "actor": "C",
+      "requires": [
+        "A06"
+      ],
+      "procedure": "Select intact, usual, unusual and misleading examples to seek. Describe why an extreme should be excluded.",
+      "evidence": "Control and counterexample list"
+    },
+    {
+      "id": "A09",
+      "phase": "01",
+      "title": "Write unknowns",
+      "actor": "M",
+      "requires": [
+        "A07"
+      ],
+      "procedure": "Ask one answerable question per feature. Separate what exists, how large, what caused it and how to depict it.",
+      "evidence": "Independent question IDs with units where applicable"
+    },
+    {
+      "id": "A10",
+      "phase": "01",
+      "title": "Define acceptance",
+      "actor": "D",
+      "requires": [
+        "A09",
+        "A08"
+      ],
+      "procedure": "For each question set eligible evidence, source independence, reviewer, threshold and actions permitted. Mark blocking versus exploratory.",
+      "evidence": "Acceptance rows fixed before search"
+    },
+    {
+      "id": "A11",
+      "phase": "01",
+      "title": "Set a stopping rule",
+      "actor": "D",
+      "requires": [
+        "A10"
+      ],
+      "procedure": "Bound research rounds and time. State the next action for a missing measurement, rights issue, creative choice or contradiction.",
+      "evidence": "Search budget and fallback owners"
+    },
+    {
+      "id": "A12",
+      "phase": "01",
+      "title": "Review the brief",
+      "actor": "H",
+      "requires": [
+        "A11"
+      ],
+      "procedure": "Approve the intended moment and the risk of approximation. Record unresolved choices. Branches with provisional assumptions stay exploratory.",
+      "evidence": "Dated scope decision"
+    },
+    {
+      "id": "I01",
+      "phase": "02",
+      "title": "Assign stable identifiers",
+      "actor": "L",
+      "requires": [
+        "A10"
+      ],
+      "procedure": "Reserve project, brief, question, session, source and observation IDs. Check uniqueness.",
+      "evidence": "Registry revision"
+    },
+    {
+      "id": "I02",
+      "phase": "02",
+      "title": "Normalize vocabulary",
+      "actor": "L",
+      "requires": [
+        "I01"
+      ],
+      "procedure": "Map aliases to canonical concepts. Retain ambiguous raw labels and region-specific meanings.",
+      "evidence": "Vocabulary revision and synonym tests"
+    },
+    {
+      "id": "I03",
+      "phase": "02",
+      "title": "Search accepted internal sources",
+      "actor": "L",
+      "requires": [
+        "I02"
+      ],
+      "procedure": "Query by feature, action, material, state and view. Verify status, parent versions and allowed use.",
+      "evidence": "Shortlist plus search log"
+    },
+    {
+      "id": "I04",
+      "phase": "02",
+      "title": "Inspect prior rejects",
+      "actor": "L",
+      "requires": [
+        "I03"
+      ],
+      "procedure": "Distinguish expired terms, bad capture, duplicate, wrong subject and a prior use that differed from this one.",
+      "evidence": "Rejection reasons retained"
+    },
+    {
+      "id": "I05",
+      "phase": "02",
+      "title": "Find similar originals",
+      "actor": "P",
+      "requires": [
+        "I03"
+      ],
+      "procedure": "Group repeated captures, croppings and mirrors by origin. Compare identifiers and content checks where available.",
+      "evidence": "Provisional independent source groups"
+    },
+    {
+      "id": "I06",
+      "phase": "02",
+      "title": "Create a gap list",
+      "actor": "D",
+      "requires": [
+        "I04",
+        "I05",
+        "A11"
+      ],
+      "procedure": "For each question say what is missing and which downstream decision is blocked. Eliminate redundant acquisitions.",
+      "evidence": "Ranked coverage gaps"
+    },
+    {
+      "id": "I07",
+      "phase": "02",
+      "title": "Select acquisition routes",
+      "actor": "D",
+      "requires": [
+        "I06"
+      ],
+      "procedure": "Choose internal reuse, publications, field capture, calibrated capture, time media or an explicit concept study. Select several if warranted.",
+      "evidence": "One route set per request and an owner"
+    },
+    {
+      "id": "I08",
+      "phase": "02",
+      "title": "Check access boundaries",
+      "actor": "P",
+      "requires": [
+        "I07"
+      ],
+      "procedure": "Define allowed viewing, recording, retention, transformations, transfer, attribution and permitted project uses. Flag external or restricted work for the authorized owner.",
+      "evidence": "Access record for each route"
+    },
+    {
+      "id": "W01",
+      "phase": "03",
+      "title": "Build query families",
+      "actor": "C",
+      "requires": [
+        "I08"
+      ],
+      "procedure": "Combine subject, synonym, building function, era, material, condition and view. Draft separate queries for contradictory evidence.",
+      "evidence": "Queries mapped to questions"
+    },
+    {
+      "id": "W02",
+      "phase": "03",
+      "title": "Search technical sources",
+      "actor": "C",
+      "requires": [
+        "W01"
+      ],
+      "procedure": "Locate manufacturer data, drawings, surveys and specifications. Capture exact edition and size convention.",
+      "evidence": "Document links with figure or section"
+    },
+    {
+      "id": "W03",
+      "phase": "03",
+      "title": "Search appearance sources",
+      "actor": "M",
+      "requires": [
+        "W01"
+      ],
+      "procedure": "Seek clear material studies with dimensions, reference lighting, comparable condition and context. Distinguish render from capture.",
+      "evidence": "Candidate links with method and gaps"
+    },
+    {
+      "id": "W04",
+      "phase": "03",
+      "title": "Search context",
+      "actor": "C",
+      "requires": [
+        "W01"
+      ],
+      "procedure": "Find a wide view, adjacent assemblies, operational history and a plausible comparator. Preserve place-specific differences.",
+      "evidence": "Context links and explanation"
+    },
+    {
+      "id": "W05",
+      "phase": "03",
+      "title": "Find originals",
+      "actor": "P",
+      "requires": [
+        "W02",
+        "W03",
+        "W04"
+      ],
+      "procedure": "Resolve reposts to creators or issuing institutions. Log title, locator, access date, attribution and versions. Record failed searches too.",
+      "evidence": "Origin register or explicit unresolved flag"
+    },
+    {
+      "id": "W06",
+      "phase": "03",
+      "title": "Check terms per object",
+      "actor": "P",
+      "requires": [
+        "W05"
+      ],
+      "procedure": "Separate a product file, preview, enclosed third-party work, API and site copy. Record permitted actions and evidence for each.",
+      "evidence": "Per-object use matrix"
+    },
+    {
+      "id": "W07",
+      "phase": "03",
+      "title": "Inspect the actual item",
+      "actor": "C",
+      "requires": [
+        "W06"
+      ],
+      "procedure": "Open the cited region or timestamp. Distinguish text about a file, a preview and the original bytes. Record unreadable items as gaps.",
+      "evidence": "Inspection mode and precise pointer"
+    },
+    {
+      "id": "W08",
+      "phase": "03",
+      "title": "Retain minimum material",
+      "actor": "L",
+      "requires": [
+        "W07"
+      ],
+      "procedure": "Store approved bytes only when needed. Otherwise retain a locator and original observation with access status. Never promote a thumbnail to original.",
+      "evidence": "Locator or authorized file plus provenance"
+    },
+    {
+      "id": "F01",
+      "phase": "04",
+      "title": "Scout a comparable site",
+      "actor": "C",
+      "requires": [
+        "I08",
+        "A12"
+      ],
+      "procedure": "Select subject, access route, likely condition, timing and alternate location. Identify restrictions and access owner.",
+      "evidence": "Site candidate and fallback"
+    },
+    {
+      "id": "F02",
+      "phase": "04",
+      "title": "Confirm scope of permissions",
+      "actor": "P",
+      "requires": [
+        "F01"
+      ],
+      "procedure": "Record site and participant approvals, allowed equipment, storage and release scope as applicable. Stop unauthorized capture.",
+      "evidence": "Permission record tied to session"
+    },
+    {
+      "id": "F03",
+      "phase": "04",
+      "title": "Define shot IDs",
+      "actor": "M",
+      "requires": [
+        "F02"
+      ],
+      "procedure": "Link each requested take to one question, view, scale, state, operator and repeat trigger.",
+      "evidence": "Prioritized shot list"
+    },
+    {
+      "id": "F04",
+      "phase": "04",
+      "title": "Prepare equipment and storage",
+      "actor": "L",
+      "requires": [
+        "F03"
+      ],
+      "procedure": "Check camera, lens, scale, chart, recorder, adequate media, time sync, labels and recovery copies. Reserve session ID.",
+      "evidence": "Kit checklist and clock offset"
+    },
+    {
+      "id": "F05",
+      "phase": "04",
+      "title": "Make a trial pass",
+      "actor": "H",
+      "requires": [
+        "F04"
+      ],
+      "procedure": "Record slate and test sample. Check focus, clipping, orientation, noise, time base and storage on the real files.",
+      "evidence": "Pass or repeat note"
+    },
+    {
+      "id": "F06",
+      "phase": "04",
+      "title": "Capture context",
+      "actor": "H",
+      "requires": [
+        "F05"
+      ],
+      "procedure": "Record approach, adjacent structures, orientation, conditions and operating context. Cross-reference the selected bay.",
+      "evidence": "Overview and location sketch"
+    },
+    {
+      "id": "F07",
+      "phase": "04",
+      "title": "Bridge wide to close",
+      "actor": "H",
+      "requires": [
+        "F06"
+      ],
+      "procedure": "Photograph the bay, jamb and defect with a common landmark at every change in scale. Keep side and up direction.",
+      "evidence": "Nested sequence with matching landmarks"
+    },
+    {
+      "id": "F08",
+      "phase": "04",
+      "title": "Capture controls",
+      "actor": "H",
+      "requires": [
+        "F07"
+      ],
+      "procedure": "Record intact and affected areas with consistent framing, lighting and condition. Include a normal example alongside exceptional damage.",
+      "evidence": "Paired control IDs"
+    },
+    {
+      "id": "F09",
+      "phase": "04",
+      "title": "Close the session",
+      "actor": "H",
+      "requires": [
+        "F08"
+      ],
+      "procedure": "Review backs, edges, missed viewpoints and corrupt files. Reshoot where possible. Log remaining gaps and verify copies before clearing media. For surveys, wait for the provisional reconstruction check where available before leaving.",
+      "evidence": "Session log and recovery check"
+    },
+    {
+      "id": "G01",
+      "phase": "05",
+      "title": "Select a stable patch",
+      "actor": "M",
+      "requires": [
+        "F07"
+      ],
+      "procedure": "Mark a planar area or rigid subject. Record movement, gloss, repeated texture and risks to reconstruction.",
+      "evidence": "Patch ID with boundaries and limitations"
+    },
+    {
+      "id": "G02",
+      "phase": "05",
+      "title": "Set scale",
+      "actor": "H",
+      "requires": [
+        "G01"
+      ],
+      "procedure": "Place a known span in plane and a second independent check span when feasible. Measure multiple units and joints separately.",
+      "evidence": "Endpoint IDs, units and uncertainty"
+    },
+    {
+      "id": "G03",
+      "phase": "05",
+      "title": "Record illumination",
+      "actor": "H",
+      "requires": [
+        "G01"
+      ],
+      "procedure": "Record a neutral target and color chart under matching light, exposure settings and capture profile. Repeat on light changes.",
+      "evidence": "Chart image and lighting ID"
+    },
+    {
+      "id": "G04",
+      "phase": "05",
+      "title": "Capture the face",
+      "actor": "H",
+      "requires": [
+        "G02",
+        "G03"
+      ],
+      "procedure": "Shoot the least-oblique useful frame, plus clean and comparison views. Avoid clipped channels and directional contamination.",
+      "evidence": "Original face and control frames"
+    },
+    {
+      "id": "G05",
+      "phase": "05",
+      "title": "Capture response",
+      "actor": "H",
+      "requires": [
+        "G04"
+      ],
+      "procedure": "Record opposite grazing directions or controlled separated reflection views. Label which pass isolates which information.",
+      "evidence": "Paired observations, limits on inference"
+    },
+    {
+      "id": "G06",
+      "phase": "05",
+      "title": "Collect scan coverage",
+      "actor": "H",
+      "requires": [
+        "G04"
+      ],
+      "procedure": "Move the camera, keep overlap, cover both sides of returns and fill blind spots. Keep moving people out. Preserve intrinsics and order.",
+      "evidence": "Sequence IDs and camera path"
+    },
+    {
+      "id": "G07",
+      "phase": "05",
+      "title": "Check reconstruction",
+      "actor": "G",
+      "requires": [
+        "G06"
+      ],
+      "procedure": "Inspect alignment, holes, duplicate features and a withheld known length. Reject a plausible fit with unexplained drift.",
+      "evidence": "Alignment and independent length residual"
+    },
+    {
+      "id": "G08",
+      "phase": "05",
+      "title": "Assess measurable outputs",
+      "actor": "M",
+      "requires": [
+        "G05",
+        "G07"
+      ],
+      "procedure": "Assign separate verdicts for length, relief, color and response. Document any artist estimate. Return gaps to a new capture pass. A missing pass must be logged. A measured dimension alone does not require all imaging channels.",
+      "evidence": "Channel-specific evidence report"
+    },
+    {
+      "id": "T01",
+      "phase": "06",
+      "title": "Define the event",
+      "actor": "G",
+      "requires": [
+        "I08",
+        "A12"
+      ],
+      "procedure": "Name initial state, contact, release, recovery and variations in speed, direction, weight or medium.",
+      "evidence": "Event sheet with state boundaries"
+    },
+    {
+      "id": "T02",
+      "phase": "06",
+      "title": "Verify recording scope",
+      "actor": "P",
+      "requires": [
+        "T01"
+      ],
+      "procedure": "Confirm consent, permitted performance and sound uses, bystander treatment and retention. Exclude unresolved takes.",
+      "evidence": "Session access decision"
+    },
+    {
+      "id": "T03",
+      "phase": "06",
+      "title": "Set up synchronization",
+      "actor": "H",
+      "requires": [
+        "T02"
+      ],
+      "procedure": "Record sync cue, true time base, distances, direction, sensor and microphone configuration, speed changes and clock drift.",
+      "evidence": "Sync details and test clip"
+    },
+    {
+      "id": "T04",
+      "phase": "06",
+      "title": "Record the action",
+      "actor": "H",
+      "requires": [
+        "T03"
+      ],
+      "procedure": "Capture approach through recovery. Keep full motion readable and add detail coverage where the same event can be matched.",
+      "evidence": "Uncut motion takes and coverage list"
+    },
+    {
+      "id": "T05",
+      "phase": "06",
+      "title": "Record isolated layers",
+      "actor": "H",
+      "requires": [
+        "T03"
+      ],
+      "procedure": "Record room tone, source action, variation and relevant perspectives. Label perspective, gain and processing.",
+      "evidence": "Audio takes with take IDs"
+    },
+    {
+      "id": "T06",
+      "phase": "06",
+      "title": "Annotate time",
+      "actor": "G",
+      "requires": [
+        "T04",
+        "T05"
+      ],
+      "procedure": "Identify events in source time, sync matching angles and note uncertainty or speed ramps. Mark edited or mixed examples separately.",
+      "evidence": "Timestamp or sample ranges"
+    },
+    {
+      "id": "T07",
+      "phase": "06",
+      "title": "Review playback",
+      "actor": "V",
+      "requires": [
+        "T06"
+      ],
+      "procedure": "Verify repeated contacts, transients, clipped events, drift and camera perspective. Describe the transfer limits to game timing.",
+      "evidence": "Event comparison and gap list"
+    },
+    {
+      "id": "N01",
+      "phase": "07",
+      "title": "Register sources",
+      "actor": "L",
+      "requires": [
+        "I08"
+      ],
+      "procedure": "Collect the selected route outputs. Preserve the original title, creator, origin ID, capture versus access date and original technical metadata.",
+      "evidence": "Source register, including missing fields"
+    },
+    {
+      "id": "N02",
+      "phase": "07",
+      "title": "Verify the originals",
+      "actor": "L",
+      "requires": [
+        "N01"
+      ],
+      "procedure": "Where files are permitted, verify decodability, dimensions, counts and a content digest. For link-only sources verify the locator and inspectable section.",
+      "evidence": "Inventory and integrity status"
+    },
+    {
+      "id": "N03",
+      "phase": "07",
+      "title": "Check sensitive fields",
+      "actor": "P",
+      "requires": [
+        "N01"
+      ],
+      "procedure": "Identify faces, plates, location, personal data and contractual restrictions. Limit access and keep private data off public boards.",
+      "evidence": "Retention and preview rules"
+    },
+    {
+      "id": "N04",
+      "phase": "07",
+      "title": "Preserve versions",
+      "actor": "L",
+      "requires": [
+        "N02",
+        "N03"
+      ],
+      "procedure": "Keep approved originals unchanged. For each derivative record parents, revisions, crop or timing, color processing, editor and tool.",
+      "evidence": "Parent links and transformation record"
+    },
+    {
+      "id": "N05",
+      "phase": "07",
+      "title": "Detect duplicate families",
+      "actor": "L",
+      "requires": [
+        "N04"
+      ],
+      "procedure": "Use byte equality, shared issue IDs, common features, timing and manual comparison. Keep scan sequence frames together. Avoid false merging.",
+      "evidence": "Canonical group IDs and related sources"
+    },
+    {
+      "id": "N06",
+      "phase": "07",
+      "title": "Inspect fidelity",
+      "actor": "G",
+      "requires": [
+        "N04"
+      ],
+      "procedure": "At intended use size check occlusion, compression, clipping, manipulation, focus and missing edges. For time media check sync and missing intervals.",
+      "evidence": "Per-region defects and salvageable uses"
+    },
+    {
+      "id": "N07",
+      "phase": "07",
+      "title": "Review inherited limits",
+      "actor": "P",
+      "requires": [
+        "N05",
+        "N06"
+      ],
+      "procedure": "Review each contributing source and approval scope. Hold any unverified planned action. Restrict or replace the disputed component.",
+      "evidence": "Action-by-action permissions and review date"
+    },
+    {
+      "id": "C01",
+      "phase": "08",
+      "title": "Classify medium",
+      "actor": "L",
+      "requires": [
+        "N07"
+      ],
+      "procedure": "Distinguish photo, render, drawing, text, sound, motion, scan and generated study. Assign acquisition method independently.",
+      "evidence": "Medium and evidence type"
+    },
+    {
+      "id": "C02",
+      "phase": "08",
+      "title": "Locate the subject",
+      "actor": "C",
+      "requires": [
+        "C01"
+      ],
+      "procedure": "Tag site, assembly, component, material and feature at the smallest useful level. Keep object identity and context together.",
+      "evidence": "Canonical subject path and raw name"
+    },
+    {
+      "id": "C03",
+      "phase": "08",
+      "title": "Classify the view",
+      "actor": "M",
+      "requires": [
+        "C01"
+      ],
+      "procedure": "Record angle, framing, scale confidence, lighting direction, conditions, time, camera or listener perspective.",
+      "evidence": "View facets and explicit unknowns"
+    },
+    {
+      "id": "C04",
+      "phase": "08",
+      "title": "Isolate a region",
+      "actor": "M",
+      "requires": [
+        "C02",
+        "C03"
+      ],
+      "procedure": "Use page and section, normalized coordinates on an oriented image, clip timecode or scan selection. Link the wide parent view.",
+      "evidence": "Reproducible observation locator"
+    },
+    {
+      "id": "C05",
+      "phase": "08",
+      "title": "Describe the observation",
+      "actor": "M",
+      "requires": [
+        "C04"
+      ],
+      "procedure": "Record one observable property, magnitude or relationship without attributing a cause. Distinguish source-reported quantities from personal measurements.",
+      "evidence": "Atomic observation"
+    },
+    {
+      "id": "C06",
+      "phase": "08",
+      "title": "Validate each quantity",
+      "actor": "G",
+      "requires": [
+        "C05"
+      ],
+      "procedure": "Keep original units and definition. Record endpoints, transformations, tolerance, uncertainty and independent check if required.",
+      "evidence": "Measurement note or a reason to withhold numbers"
+    },
+    {
+      "id": "C07",
+      "phase": "08",
+      "title": "Separate inference",
+      "actor": "C",
+      "requires": [
+        "C05"
+      ],
+      "procedure": "Describe plausible causes, at least one alternative where ambiguous and a discriminating follow-up observation.",
+      "evidence": "Hypothesis and falsifier"
+    },
+    {
+      "id": "C08",
+      "phase": "08",
+      "title": "Set scope of use",
+      "actor": "G",
+      "requires": [
+        "C06",
+        "C07"
+      ],
+      "procedure": "Choose inspiration, context, shape, dimension, appearance, response, motion, sound or source data. Explicitly state unsupported claims.",
+      "evidence": "Observation-to-question mapping"
+    },
+    {
+      "id": "C09",
+      "phase": "08",
+      "title": "Normalize without losing context",
+      "actor": "L",
+      "requires": [
+        "C08"
+      ],
+      "procedure": "Enforce valid vocabulary, resolve aliases, retain the creator term and split multi-subject records as needed.",
+      "evidence": "Indexed annotations"
+    },
+    {
+      "id": "QA01",
+      "phase": "09",
+      "title": "Reopen the evidence",
+      "actor": "V",
+      "requires": [
+        "C09"
+      ],
+      "procedure": "A different worker locates the exact region from the ID alone. Compare against the original, independent of the first caption.",
+      "evidence": "Independent reading or failed lookup"
+    },
+    {
+      "id": "QA02",
+      "phase": "09",
+      "title": "Challenge false precision",
+      "actor": "V",
+      "requires": [
+        "QA01"
+      ],
+      "procedure": "Check unit definitions, projection, color management, timing, artifacts and unsupported causal claims. Recalculate a high-impact measurement.",
+      "evidence": "Corrections and repeatability notes"
+    },
+    {
+      "id": "QA03",
+      "phase": "09",
+      "title": "Test independence",
+      "actor": "P",
+      "requires": [
+        "C09"
+      ],
+      "procedure": "Check parent captures, mirrors and derived maps. Separate source families from multiple observations of one specimen.",
+      "evidence": "Counts by source group and specimen"
+    },
+    {
+      "id": "QA04",
+      "phase": "09",
+      "title": "Resolve conflicts",
+      "actor": "C",
+      "requires": [
+        "QA03",
+        "QA02"
+      ],
+      "procedure": "Compare region, era, product, capture method and state. Keep plausible alternatives separate. Escalate unresolved critical differences.",
+      "evidence": "Contradiction register with owner"
+    },
+    {
+      "id": "QA05",
+      "phase": "09",
+      "title": "Check representativeness",
+      "actor": "V",
+      "requires": [
+        "QA04"
+      ],
+      "procedure": "Compare reference candidates to intact, typical and extreme cases. Reject mismatched viewpoints and unjustified extrapolation.",
+      "evidence": "Preferred, limiting and excluded examples"
+    },
+    {
+      "id": "QA06",
+      "phase": "09",
+      "title": "Compute coverage",
+      "actor": "D",
+      "requires": [
+        "QA05"
+      ],
+      "procedure": "For each question count eligible independent groups, record missing channels, permitted actions and conflicts separately.",
+      "evidence": "Pass, partial, blocked or excluded by question"
+    },
+    {
+      "id": "QA07",
+      "phase": "09",
+      "title": "Route gaps",
+      "actor": "D",
+      "requires": [
+        "QA06"
+      ],
+      "procedure": "Create a new scoped request for missing proof, or request a documented estimate or design decision. Release unaffected work independently.",
+      "evidence": "Linked follow-up ID with specific acquisition target"
+    },
+    {
+      "id": "P01",
+      "phase": "10",
+      "title": "Assemble the board",
+      "actor": "L",
+      "requires": [
+        "QA07"
+      ],
+      "procedure": "Arrange original context, assembly, feature, intact control, adverse example and unresolved comparison. Use links where copies are not approved.",
+      "evidence": "Board with stable IDs and captions"
+    },
+    {
+      "id": "P02",
+      "phase": "10",
+      "title": "Build the technical sheet",
+      "actor": "M",
+      "requires": [
+        "QA07"
+      ],
+      "procedure": "Preserve measured, reported, computed, assumed and unknown values separately. Include units, tolerances, session boundaries and exclusions.",
+      "evidence": "Technical sheet with provenance"
+    },
+    {
+      "id": "P03",
+      "phase": "10",
+      "title": "Translate evidence to choices",
+      "actor": "C",
+      "requires": [
+        "P01",
+        "P02"
+      ],
+      "procedure": "Label artistic choices. Select what to preserve, simplify and avoid at each gameplay distance. Keep a blind test view separate.",
+      "evidence": "Art-direction proposal"
+    },
+    {
+      "id": "P04",
+      "phase": "10",
+      "title": "Run a retrieval test",
+      "actor": "V",
+      "requires": [
+        "P03"
+      ],
+      "procedure": "Ask a fresh worker to find an approved item, reject a deceptive near match and explain the unresolved gap. Confirm no restricted material escapes.",
+      "evidence": "Search results with expected inclusions and exclusions"
+    },
+    {
+      "id": "P05",
+      "phase": "10",
+      "title": "Decide the art direction",
+      "actor": "H",
+      "requires": [
+        "P04",
+        "A12"
+      ],
+      "procedure": "The lead records decisions by use. Record partial approval without silently upgrading missing observations or granting unrelated rights.",
+      "evidence": "Decision, reviewer, revision and open exceptions"
+    },
+    {
+      "id": "P06",
+      "phase": "10",
+      "title": "Publish the permitted subset",
+      "actor": "D",
+      "requires": [
+        "P05"
+      ],
+      "procedure": "Pin manifest, observation and reviewer revisions. Dispatch only consumers with all blocking requirements accepted for the requested action.",
+      "evidence": "Versioned release or a documented hold"
+    },
+    {
+      "id": "P07",
+      "phase": "10",
+      "title": "Record downstream dependencies",
+      "actor": "L",
+      "requires": [
+        "P06"
+      ],
+      "procedure": "Link each consumption to question, observation, source revision, permissions and specific downstream asset or study.",
+      "evidence": "Reverse index for future changes"
+    },
+    {
+      "id": "P08",
+      "phase": "10",
+      "title": "Test invalidation",
+      "actor": "D",
+      "requires": [
+        "P07"
+      ],
+      "procedure": "Simulate a superseded source or withdrawal. Hold impacted decisions and rebuild their consumer list. Preserve unrelated decisions.",
+      "evidence": "Change-impact report and next review event"
+    }
+  ]
+}

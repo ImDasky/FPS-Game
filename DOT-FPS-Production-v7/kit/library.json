@@ -1,0 +1,13 @@
+{
+ "version":"freight.1", "units":"mm", "grid":200, "course":100, "height":3400, "seat":100,
+ "stock":{
+  "west":{"kind":"return","span":2600,"depth":220,"outlet":1580,"wash":0.52,"seed":14},
+  "desk":{"kind":"window","span":3600,"depth":220,"hole":[2200,1400,1100],"outlet":338,"wash":0.92,"seed":20},
+  "freight":{"kind":"gate","span":4800,"depth":220,"hole":[2000,2400,0],"outlet":3840,"wash":0.38,"seed":34,"mark":"03"},
+  "service":{"kind":"gate","span":3600,"depth":260,"hole":[1200,2200,0],"outlet":3060,"wash":0.84,"seed":57,"mark":"04"},
+  "east":{"kind":"return","span":3000,"depth":220,"outlet":480,"wash":1.0,"seed":92}
+ },
+ "A":{"run":["west","desk","freight","service","east"],"edit":{}},
+ "B":{"run":["west","service","desk","freight","east"],"edit":{"service":{"hole":[1400,2300,0],"depth":320}}},
+ "baseline":"junction/lab/data/model.json"
+}

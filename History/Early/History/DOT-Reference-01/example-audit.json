@@ -1,0 +1,373 @@
+{
+  "tasks": 59,
+  "ready": [
+    {
+      "id": "A01",
+      "phase": "01",
+      "title": "Name the consumer",
+      "actor": "D",
+      "requires": [],
+      "procedure": "Identify one future work product, owner and revision. Split incompatible requests.",
+      "evidence": "Consumer ID and pending decision"
+    }
+  ],
+  "questions": {
+    "Q01": {
+      "eligible": [
+        "E01"
+      ],
+      "reasons": {},
+      "groups": [
+        "OH2407"
+      ],
+      "approved": [],
+      "status": "REVIEW",
+      "next": "Independent review"
+    },
+    "Q02": {
+      "eligible": [
+        "E02"
+      ],
+      "reasons": {},
+      "groups": [
+        "DOBSON10"
+      ],
+      "approved": [],
+      "status": "REVIEW",
+      "next": "Independent review"
+    },
+    "Q03": {
+      "eligible": [
+        "E03"
+      ],
+      "reasons": {},
+      "groups": [
+        "LYNN8"
+      ],
+      "approved": [],
+      "status": "REVIEW",
+      "next": "Independent review"
+    },
+    "Q04": {
+      "eligible": [
+        "E04"
+      ],
+      "reasons": {},
+      "groups": [
+        "TN10"
+      ],
+      "approved": [],
+      "status": "REVIEW",
+      "next": "Independent review"
+    },
+    "Q05": {
+      "eligible": [
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "reasons": {},
+      "groups": [
+        "PH-brick_wall_001",
+        "PH-brick_wall_005",
+        "PH-red_brick"
+      ],
+      "approved": [],
+      "status": "REVIEW",
+      "next": "Independent review"
+    },
+    "Q06": {
+      "eligible": [],
+      "reasons": {
+        "E08": [
+          "wrong evidence type"
+        ]
+      },
+      "groups": [],
+      "approved": [],
+      "status": "GAP",
+      "next": "Acquire a scaled profile or a calibrated reconstruction with check length at the chosen specimen."
+    },
+    "Q07": {
+      "eligible": [],
+      "reasons": {
+        "E09": [
+          "wrong evidence type"
+        ]
+      },
+      "groups": [],
+      "approved": [],
+      "status": "GAP",
+      "next": "Collect a controlled clean sample, profile, chart and processing record."
+    },
+    "Q08": {
+      "eligible": [],
+      "reasons": {
+        "E10": [
+          "wrong evidence type"
+        ]
+      },
+      "groups": [],
+      "approved": [],
+      "status": "GAP",
+      "next": "Obtain linked context and detail images of the same bay and document alternative causes."
+    },
+    "Q09": {
+      "eligible": [],
+      "reasons": {
+        "E11": [
+          "wrong evidence type",
+          "action outside recorded scope",
+          "asset file or clearance record missing"
+        ]
+      },
+      "groups": [],
+      "approved": [],
+      "status": "GAP",
+      "next": "Identify the exact original, match the license to it and inspect files and channels. A preview cannot qualify."
+    },
+    "Q10": {
+      "eligible": [],
+      "reasons": {},
+      "groups": [],
+      "approved": [],
+      "status": "GAP",
+      "next": "Compare matched playbacks with and without a target in the project camera."
+    },
+    "Q11": {
+      "eligible": [
+        "E12"
+      ],
+      "reasons": {},
+      "groups": [
+        "PH-terms"
+      ],
+      "approved": [],
+      "status": "REVIEW",
+      "next": "Independent review"
+    }
+  },
+  "blocked_by": {
+    "K01 • concept study only": [
+      "Q01",
+      "Q02"
+    ],
+    "K04 • sliding alternative only": [
+      "Q03"
+    ],
+    "L1 • unit terminology only": [
+      "Q04"
+    ],
+    "R3 • compare appearance only": [
+      "Q05"
+    ],
+    "D2 • measured chip": [
+      "Q06"
+    ],
+    "S1 • calibrated clay": [
+      "Q07"
+    ],
+    "D5 • documented runoff": [
+      "Q08"
+    ],
+    "B08 • source-file derivative": [
+      "Q09",
+      "Q11"
+    ],
+    "B11 • visibility approval": [
+      "Q10"
+    ]
+  },
+  "matches": [],
+  "requires": {
+    "A01": [],
+    "A02": [
+      "A01"
+    ],
+    "A03": [
+      "A02"
+    ],
+    "A04": [
+      "A03"
+    ],
+    "A05": [
+      "A02"
+    ],
+    "A06": [
+      "A05"
+    ],
+    "A07": [
+      "A04",
+      "A06"
+    ],
+    "A08": [
+      "A06"
+    ],
+    "A09": [
+      "A07"
+    ],
+    "A10": [
+      "A08",
+      "A09"
+    ],
+    "A11": [
+      "A10"
+    ],
+    "A12": [
+      "A11"
+    ],
+    "I01": [
+      "A10"
+    ],
+    "I02": [
+      "I01"
+    ],
+    "I03": [
+      "I02"
+    ],
+    "I04": [
+      "I03"
+    ],
+    "I05": [
+      "I03"
+    ],
+    "I06": [
+      "A11",
+      "I04",
+      "I05"
+    ],
+    "I07": [
+      "I06"
+    ],
+    "I08": [
+      "I07"
+    ],
+    "W01": [
+      "I08"
+    ],
+    "W02": [
+      "W01"
+    ],
+    "W03": [
+      "W01"
+    ],
+    "W04": [
+      "W01"
+    ],
+    "W05": [
+      "W02",
+      "W03",
+      "W04"
+    ],
+    "W06": [
+      "W05"
+    ],
+    "W07": [
+      "W06"
+    ],
+    "W08": [
+      "W07"
+    ],
+    "N01": [
+      "I08",
+      "W08"
+    ],
+    "N02": [
+      "N01"
+    ],
+    "N03": [
+      "N01"
+    ],
+    "N04": [
+      "N02",
+      "N03"
+    ],
+    "N05": [
+      "N04"
+    ],
+    "N06": [
+      "N04"
+    ],
+    "N07": [
+      "N05",
+      "N06"
+    ],
+    "C01": [
+      "N07"
+    ],
+    "C02": [
+      "C01"
+    ],
+    "C03": [
+      "C01"
+    ],
+    "C04": [
+      "C02",
+      "C03"
+    ],
+    "C05": [
+      "C04"
+    ],
+    "C06": [
+      "C05"
+    ],
+    "C07": [
+      "C05"
+    ],
+    "C08": [
+      "C06",
+      "C07"
+    ],
+    "C09": [
+      "C08"
+    ],
+    "QA01": [
+      "C09"
+    ],
+    "QA02": [
+      "QA01"
+    ],
+    "QA03": [
+      "C09"
+    ],
+    "QA04": [
+      "QA02",
+      "QA03"
+    ],
+    "QA05": [
+      "QA04"
+    ],
+    "QA06": [
+      "QA05"
+    ],
+    "QA07": [
+      "QA06"
+    ],
+    "P01": [
+      "QA07"
+    ],
+    "P02": [
+      "QA07"
+    ],
+    "P03": [
+      "P01",
+      "P02"
+    ],
+    "P04": [
+      "P03"
+    ],
+    "P05": [
+      "A12",
+      "P04"
+    ],
+    "P06": [
+      "P05"
+    ],
+    "P07": [
+      "P06"
+    ],
+    "P08": [
+      "P07"
+    ]
+  }
+}

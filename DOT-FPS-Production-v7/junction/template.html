@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gate 03 • Assembly inspection</title>
+<style>
+*{box-sizing:border-box}
+body{--muted:#abbcb9;--line:#344442;--accent:#fdaf69;--pale:#adf1df;background:#101716;color:#f2f2e9;font:16px/1.55 system-ui,sans-serif;margin:0 auto;width:min(1200px,94%)}
+header,.pair,.tabs,section,.lab,.metric{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header{padding:20px 0 16px;border-bottom:1px solid var(--line)}small,.k,header,.chooser span{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase}
+.k,header strong,summary b,small{color:var(--accent)}p,header span,li span{color:var(--muted)}
+h1,h2,h3{letter-spacing:-.042em;line-height:1.08;margin:0}h1{font-size:clamp(30px,4vw,49px)}h2{font-size:clamp(25px,3vw,34px)}
+h3{font-size:21px}p{margin:8px 0 0;max-width:78ch}.pair{margin:24px 0 18px}.pair p{font-size:16px}
+.chooser,.bar{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.tabs{margin:0 0 14px}
+label,button{cursor:pointer}.bar label,button{border:1px solid #526762;color:#deebe5;padding:8px 14px;border-radius:5px;font:600 14px/1.35 system-ui;background:#192421}
+label:hover,button:hover{border-color:var(--pale)}
+.viewer>input{width:1px;height:1px;opacity:0;position:absolute}
+#finish:checked~.tabs [for=finish],#clay:checked~.tabs [for=clay],@@ACTIVE@@{color:#172823;background:var(--pale);border-color:var(--pale)}
+.viewer>input:focus-visible~.tabs label{outline:1px solid var(--accent)}
+.shot{display:none;position:relative}.shot img{display:none;width:100%;height:auto;aspect-ratio:1.6;background:#182321;border-radius:6px}
+@@VISIBLE@@{display:block}
+#finish:checked~.shot .lit,#clay:checked~.shot .neutral{display:block}
+.caption{margin:13px 0 0;display:flex;align-items:flex-start;gap:20px}.caption .k{white-space:nowrap;padding-top:3px}
+.metric{display:grid;grid-template-columns:repeat(4,1fr);margin:26px 0;gap:15px}.metric div{border-left:2px solid #587970;padding:0 13px;color:var(--muted);font-size:14px}.metric b{display:block;font-size:25px;line-height:1.35;color:#f4f4e9;letter-spacing:-.04em}
+section{display:block;border-top:1px solid var(--line);margin-top:34px;padding-top:24px}h2{margin-top:9px}
+.lab{display:grid;grid-template-columns:1fr 2.15fr;margin-top:20px;align-items:stretch}
+.panel,.diagram{background:#1b2826;border:1px solid var(--line);border-radius:7px;padding:20px}.diagram{background:#14211f}
+input[type=range]{width:100%;accent-color:var(--accent);margin:16px 0 9px}output{color:var(--pale);font-weight:700}.mini{font-size:14px}
+button[aria-pressed=true]{background:var(--pale);color:#13231f}.panel .bar{margin:14px 0}
+svg{display:block;width:100%;height:auto;max-height:340px;font:500 17px system-ui;fill:#d5e1dc}
+.ink{fill:#142120}.num{fill:var(--pale);font:600 19px ui-monospace,monospace}
+#result,#fit{font-size:17px;color:var(--pale);font-weight:600}.bad{color:var(--accent)!important}
+details{margin:10px 0;padding:14px 18px;background:#172421;border:1px solid var(--line);border-radius:6px}summary{cursor:pointer;font-weight:600}summary b{margin-inline:10px}ol{margin-bottom:10px}li{padding:7px 0 8px}li span{display:block;font-size:14px}li::marker{color:var(--accent)}footer{color:var(--muted);margin:30px 0 44px;font-size:14px}code{color:var(--pale)}
+@media(max-width:780px){.lab{grid-template-columns:1fr}.metric{grid-template-columns:1fr 1fr}.caption{display:block}.tabs,.bar{gap:6px}.bar label,button{padding:7px;font-size:13px}.panel,.diagram{padding:12px}header{font-size:10px}svg{font-size:19px}.num{font-size:20px}.metric b{font-size:22px}details{padding:10px}li{font-size:15px}ol{padding-left:24px}}
+</style></head><body>
+<header><strong>DOT &nbsp; / &nbsp; 03.4 &nbsp; • &nbsp; Assembly lab</strong><span>Depot &nbsp; / &nbsp; Gate 03</span></header>
+<div class="pair"><div><h1>Building around the opening</h1><p>Inspect the same entrance with its finished surfaces and with a neutral clay material.</p></div></div>
+<div class="viewer">
+@@RADIOS@@
+<input type="radio" name="finish" id="finish" checked><input type="radio" name="finish" id="clay">
+<div class="tabs"><div class="bar">@@TABS@@</div><div class="bar"><label for="finish">Finished</label><label for="clay">Clay</label></div></div>
+@@SHOTS@@
+</div>
+<div class="metric"><div><b>2,000 × 2,400</b>Clear width and height in mm</div><div><b>1,303</b>Paired boundary vertices</div><div><b>528 / 528</b>Matching sightline outcomes</div><div><b>0.5 mm</b>Screw recess below tread</div></div>
+<section><small>01 &nbsp; / &nbsp; Receiving surfaces</small><h2>Where does the water land?</h2>
+<p>The outlet sits 84 mm in front of the opening. Change the sill projection to see when a falling drop misses the steel. This section is a calculation. The camera views above show the nominal build.</p>
+<div class="lab"><div class="panel"><label for="nose">Sill projection &nbsp; <output id="distance">120 mm</output></label>
+<input id="nose" type="range" min="40" max="240" value="120" step="1">
+<div class="bar"><button onclick="setNose(60)">60</button><button onclick="setNose(120)">120</button><button onclick="setNose(220)">220</button></div>
+<div class="k">Active outlet</div>
+<div class="bar"><button id="L" aria-pressed="true" onclick="outlet('L')">Left</button><button id="R" aria-pressed="false" onclick="outlet('R')">Right</button><button id="off" aria-pressed="false" onclick="outlet('off')">Sealed</button></div>
+<p id="result" aria-live="polite">First contact on steel</p><p id="coords" class="mini"></p></div>
+<div class="diagram">
+<svg viewBox="0 0 700 310" role="img" aria-label="Vertical section through the sill. Exterior to the left. Drop path in turquoise.">
+<defs><pattern id="concrete" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#3b4a47"/><path d="M0 14L14 0" stroke="#55635e"/></pattern></defs>
+<text x="25" y="29">EXTERIOR</text><text x="570" y="29">INTERIOR</text>
+<path d="M20 93H680" stroke="#9aa8a3" stroke-dasharray="5,6"/><text x="28" y="80">Floor datum</text>
+<rect x="20" y="201" width="660" height="49" fill="url(#concrete)"/>
+<rect x="520" y="93" width="160" height="108" fill="#879b98"/><text class="ink" x="551" y="151">Threshold</text>
+<polygon id="wedge" fill="#d79350" stroke="#ffd094" points="520,93 292,165 292,201 520,201"/>
+<g id="route"><path id="trail" d="M360.4 28V143.4L292 165V201" stroke="#84ead4" stroke-width="4" fill="none"/><circle id="hit" cx="360.4" cy="143.4" r="7" fill="#b5ffed"/><text id="drop" class="num" x="238" y="49">L</text></g>
+<path id="measure" stroke="#e0ac73" stroke-width="1.6" fill="none"/><text id="size" y="295" text-anchor="middle" fill="#fed399">120 mm</text><text x="35" y="233">Apron</text>
+</svg><p class="mini">Vertical dimensions enlarged. The route uses a bare wedge, a vertical drop and a fixed toe 12 mm below the interior floor. The apron sits 18 mm below it.</p></div></div></section>
+<section><small>02 &nbsp; / &nbsp; Independent fit</small><h2>Can the installed parts still fit?</h2>
+<p>The opening is fixed. Here the lining width and cut position can vary within their own allowances. Change only the placement error to test the remaining gap at both extremes.</p>
+<div class="lab"><div class="panel"><label for="offset">Placement allowance &nbsp; <output id="tol">±1.25 mm</output></label><input id="offset" type="range" min="0" max="4" step=".05" value="1.25">
+<div class="bar"><button onclick="setOffset(1.25)">Nominal</button><button onclick="setOffset(2.5)">Plant failure</button></div>
+<p id="fit" aria-live="polite"></p><p class="mini">Illustrative game-art limits of 6–14 mm. The cut adds ±1.75 mm and the lining contributes ±0.75 mm.</p></div>
+<div class="diagram">
+<svg viewBox="0 0 700 246" role="img" aria-label="Plan section and interval showing the lining, closure and worst-case joint width">
+<rect x="23" y="24" width="145" height="60" fill="#c97b58"/><rect x="168" y="24" width="42" height="60" fill="#edd5a2"/><rect x="210" y="24" width="378" height="60" fill="#5c918a"/>
+<path d="M588 14V105" stroke="white" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="51" y="60" class="ink">Masonry</text><text x="327" y="60" class="ink">90 mm lining</text><text x="600" y="60">Clear</text>
+<path d="M189 87V102H132" stroke="#efd290" fill="none"/><text x="32" y="111">10 mm gap</text>
+<path d="M60 177H640" stroke="#526965" stroke-width="16"/><path d="M234 177H466" stroke="#5fa48d" stroke-width="16"/>
+<path id="spread" stroke="#f4eace" stroke-width="4"/><circle id="min" cy="177" r="8" fill="#ffe0ad"/><circle id="max" cy="177" r="8" fill="#ffe0ad"/>
+<text class="num" x="350" y="148" text-anchor="middle" id="range"></text><text x="56" y="220">0</text><text x="228" y="220">6</text><text x="337" y="220">10</text><text x="452" y="220">14</text><text x="595" y="220">20 mm</text>
+</svg></div></div></section>
+<section><small>03 &nbsp; / &nbsp; DOT work orders</small><h2>22 stages, one operation at a time</h2>
+<p>Each entry contains six dispatchable cards and a failure to plant. All production decisions remain open.</p>
+@@STAGES@@</section>
+<footer>Original synthetic study • The sightline test compares blocked and clear classifications on 528 finite segments in Blender. Movement, target readability and cooked game behaviour require separate verification. The section controls are simplified models.</footer>
+<script>
+const $=id=>document.getElementById(id)
+let side='L'
+function outlet(s){side=s;for(const id of ['L','R','off'])$(id).setAttribute('aria-pressed',id===s?'true':'false');redraw()}
+function setNose(n){$('nose').value=n;redraw()}
+function setOffset(n){$('offset').value=n;fit()}
+function redraw(){
+ const n=Number($('nose').value),p=520-1.9*n,x=520-1.9*84,steel=n>=84,y=steel?93+72*84/n:201;
+ $('distance').textContent=n+' mm';$('size').textContent=n+' mm';$('size').setAttribute('x',(p+520)/2)
+ $('wedge').setAttribute('points','520,93 '+p+',165 '+p+',201 520,201')
+ $('trail').setAttribute('d','M'+x+' 28V'+y+(steel?'L'+p+' 165V201':''))
+ $('hit').setAttribute('cy',y);$('route').setAttribute('visibility',side==='off'?'hidden':'visible')
+ $('measure').setAttribute('d','M'+p+' 255v15M'+p+' 262H520M520 255v15')
+ $('drop').textContent=side==='L'?'Left port':'Right port'
+ $('result').textContent=side==='off'?'No active drop':steel?'First contact on steel':'First contact on apron'
+ $('coords').textContent=side==='off'?'Both ports are closed.':('X '+(side==='L'?1490:3310)+' mm · contact height '+(steel?-12*84/n:-18).toFixed(2)+' mm · outlet at '+(steel?n:84)+' mm from the face.')
+}
+function fit(){
+ const t=Number($('offset').value),a=7.5-t,b=12.5+t,ok=a>=6&&b<=14
+ $('min').setAttribute('cx',60+a*29);$('max').setAttribute('cx',60+b*29);$('spread').setAttribute('d','M'+(60+a*29)+' 177H'+(60+b*29))
+ $('tol').textContent='±'+t.toFixed(2)+' mm';$('range').textContent=a.toFixed(2)+' to '+b.toFixed(2)+' mm'
+ $('fit').textContent=ok?'Within the test limits':'Hold for a fit correction';$('fit').className=ok?'':'bad'
+}
+$('nose').oninput=redraw;$('offset').oninput=fit;redraw();fit()
+</script></body></html>

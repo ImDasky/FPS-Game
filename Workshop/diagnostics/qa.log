@@ -1,0 +1,11 @@
+Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 02:14:25)
+Read blend: "/Users/ben/Documents/ChatGPT/FPS Game/Workshop/Freight-A-Forge.blend"
+Traceback (most recent call last):
+  File "/Users/ben/Documents/ChatGPT/FPS Game/Workshop/qa.py", line 25, in <module>
+    assert 'EMISSION' not in types and {'FRESNEL','BSDF_TRANSPARENT','BSDF_ANISOTROPIC'}<=types,types
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'SEPXYZ', 'BSDF_DIFFUSE', 'MIX_SHADER', 'VECT_MATH', 'TEX_NOISE', 'MAP_RANGE', 'MIX_RGB', 'OBJECT_INFO', 'BSDF_GLOSSY', 'TEX_COORD', 'MATH', 'BSDF_TRANSPARENT', 'OUTPUT_MATERIAL', 'BUMP', 'FRESNEL'}
+
+Error: script failed, file: 'Workshop/qa.py', exiting.
+
+Blender quit

@@ -1,0 +1,1366 @@
+{
+  "title": "DOT • Original multiplayer FPS pilot",
+  "version": "0.3",
+  "scope": "Production research. Proposed dependencies for one slice and a reuse trial. No game work has run.",
+  "assumptions": [
+    "PC first",
+    "UE5 C++ pilot with a dedicated server",
+    "20 players maximum, two teams of up to 10",
+    "One infantry objective, respawns, one rifle, one full graybox and two dressed encounters",
+    "No vehicles or systemic destruction in the pilot"
+  ],
+  "worker_limit": 6,
+  "workers": "Up to six concurrent subagents plus DOT, subject to a capability check. Specialties are assigned per job. Human reviewers are external.",
+  "streams": {
+    "Setup": "Prove a worker can make and verify a change",
+    "Network": "Establish a real session and capacity boundary",
+    "Movement": "Turn dimensions into a playable test range",
+    "Combat": "Make one shot correct and legible",
+    "Presentation": "Give the same shot a readable identity",
+    "Match": "Test a full layout in simple geometry",
+    "Brick": "Build an editable surface with a shared pattern",
+    "Kit": "Protect game geometry as the scene gains detail",
+    "Slice": "Check the complete encounter and repeat it"
+  },
+  "specialties": {
+    "Lead": "Creative lead and producer",
+    "Net": "Multiplayer engineering",
+    "QA": "Test engineering and profiling",
+    "Play": "Gameplay and UI",
+    "World": "Level design and modular geometry",
+    "Art": "Art, rigging or technical art per deliverable",
+    "Tools": "Build and editor automation",
+    "Sound": "Audio",
+    "Review": "Human playtest or creative review, coordinated by DOT"
+  },
+  "policy": {
+    "readiness": "All predecessor revisions accepted, required tools available, disjoint write scope reserved and checks specified. Hold tasks affected by changed inputs.",
+    "review": "Require independent evidence review for all work. Human review additionally required where specified. A blocked or unrun check is never a pass.",
+    "before_dispatch": [
+      "base_revision",
+      "input_versions",
+      "write_allowlist",
+      "excluded_changes",
+      "reviewer",
+      "test_recipe",
+      "budget",
+      "stop_condition"
+    ],
+    "before_acceptance": [
+      "candidate_revision",
+      "source_paths",
+      "evidence_uris",
+      "observed_results",
+      "test_environment",
+      "known_limits",
+      "review_decision",
+      "rollback_revision"
+    ],
+    "states": [
+      "planned",
+      "ready",
+      "working",
+      "submitted",
+      "rework",
+      "blocked",
+      "accepted",
+      "stale"
+    ],
+    "required_controls": [
+      "baseline",
+      "counterexample",
+      "candidate",
+      "downstream_check"
+    ],
+    "binding": "These are pilot defaults. Run dot.py to resolve the full task graph, including material gates. Bind a new material before its first consuming task.",
+    "response": "03.2 requires measured response, owner and event evidence, reopened channel bytes and a cooked readback before reuse."
+  },
+  "tasks": [
+    {
+      "id": "F01",
+      "stream": "Setup",
+      "specialty": "Lead",
+      "title": "Define the pilot",
+      "requires": [],
+      "acceptance": "One-page brief identifies player fantasy, match loop, visual target, exclusions and three reasons to reject a build. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Signed brief",
+      "review": "human",
+      "status": "planned",
+      "challenge": "A beautiful map with no readable route to the objective."
+    },
+    {
+      "id": "F02",
+      "stream": "Setup",
+      "specialty": "Tools",
+      "title": "Verify execution access",
+      "requires": [],
+      "acceptance": "Record actual model and effort if visible, simultaneous worker count tested, checkout, tool licenses, GPU, build and capture capabilities. Flag unknowns. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Runner inventory and probe logs",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "A worker claims an editor it cannot open. Run one real import and retrieve its output."
+    },
+    {
+      "id": "F03",
+      "stream": "Setup",
+      "specialty": "Tools",
+      "title": "Pin the toolchain",
+      "requires": [
+        "F02"
+      ],
+      "acceptance": "A fresh checkout builds an empty C++ client and dedicated server with recorded engine, compiler and plugin versions. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Build log and manifest",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Clean build without the creator's plugin cache."
+    },
+    {
+      "id": "F04",
+      "stream": "Setup",
+      "specialty": "QA",
+      "title": "Specify measurement conditions",
+      "requires": [
+        "F01",
+        "F02"
+      ],
+      "acceptance": "Name client and server hardware, resolution, settings, target frame and tick times, memory and network budgets, run length and headroom. Unset values block performance approval. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Versioned budget sheet",
+      "review": "human",
+      "status": "planned",
+      "challenge": "Report percentiles on a saturated encounter, including a slow client. Reject an average-only verdict."
+    },
+    {
+      "id": "F05",
+      "stream": "Setup",
+      "specialty": "Lead",
+      "title": "Set the shared scale",
+      "requires": [
+        "F01"
+      ],
+      "acceptance": "Diagram locks world units, grid, capsule, eye heights, speed, camera field of view, door and cover heights, trace channels and world texture scale. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Dimensioned test drawing",
+      "review": "human",
+      "status": "planned",
+      "challenge": "Overlay the same ruler in model, import, collision and first-person view."
+    },
+    {
+      "id": "F06",
+      "stream": "Setup",
+      "specialty": "Art",
+      "title": "Set the visual target",
+      "requires": [
+        "F01"
+      ],
+      "acceptance": "Choose cleared reference images, light direction, surface wear, contrast limits and two reject examples. Annotate what each comparison tests. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Reference board and provenance",
+      "review": "human",
+      "status": "planned",
+      "challenge": "A close-up that looks convincing only in one light. Add the same scene in neutral and opposing light."
+    },
+    {
+      "id": "F07",
+      "stream": "Setup",
+      "specialty": "Tools",
+      "title": "Separate workspaces",
+      "requires": [
+        "F03"
+      ],
+      "acceptance": "Two workers can build disjoint changes. A deliberate duplicate binary path reservation is rejected before editing. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Isolation test log",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Two writers claim a binary path. Verify that the second reservation fails."
+    },
+    {
+      "id": "F08",
+      "stream": "Setup",
+      "specialty": "QA",
+      "title": "Build a fixed camera fixture",
+      "requires": [
+        "F03",
+        "F05"
+      ],
+      "acceptance": "Render a scale target in neutral and grazing light with locked exposure. Match repeated captures within recorded tolerances. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Camera manifest and baseline images",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Alter exposure on one image. The comparison must be rejected before judging surfaces."
+    },
+    {
+      "id": "F09",
+      "stream": "Setup",
+      "specialty": "Tools",
+      "title": "Test the evidence pipeline",
+      "requires": [
+        "F07",
+        "F08"
+      ],
+      "acceptance": "Import a generated cube, capture in engine and retrieve evidence by revision. An intentionally wrong scale fails. Rebuild from clean state. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Passing and failing CI runs",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "A missing texture, wrong unit scale and flipped height ramp must each fail independently."
+    },
+    {
+      "id": "N01",
+      "stream": "Network",
+      "specialty": "Net",
+      "title": "Start the server",
+      "requires": [
+        "F09"
+      ],
+      "acceptance": "Empty packaged server registers its build and map, reports readiness, then exits cleanly on request. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Process log",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "A server starts but registers the wrong map or build."
+    },
+    {
+      "id": "N02",
+      "stream": "Network",
+      "specialty": "Net",
+      "title": "Connect two clients",
+      "requires": [
+        "N01"
+      ],
+      "acceptance": "Separate packaged client processes see the same two unique participants on the server. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Three correlated logs",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Replay a connection with inconsistent participant identity. Verify both clients agree on the roster."
+    },
+    {
+      "id": "N03",
+      "stream": "Network",
+      "specialty": "Net",
+      "title": "Cap admission at 20",
+      "requires": [
+        "N02"
+      ],
+      "acceptance": "Race two joiners for the final slot. Exactly one succeeds, the other sees a full message and no ghost record remains. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Join trace for 21 attempts",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Race two join requests for slot 20. Rejected requests cannot leave ghost players."
+    },
+    {
+      "id": "N04",
+      "stream": "Network",
+      "specialty": "Net",
+      "title": "Release a seat",
+      "requires": [
+        "N03"
+      ],
+      "acceptance": "Disconnect and time out one client separately. Verify the configured rejoin policy and that a new user can eventually occupy the freed slot. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Roster timeline",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Disconnect mid-respawn and try rejoining around timeout."
+    },
+    {
+      "id": "N05",
+      "stream": "Network",
+      "specialty": "Net",
+      "title": "Balance the teams",
+      "requires": [
+        "N03"
+      ],
+      "acceptance": "For the pilot assignment policy, 20 solo players form two teams of ten. Exercise odd counts and departures. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Roster fixtures",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Join with an odd roster and leave the larger side during a round."
+    },
+    {
+      "id": "N06",
+      "stream": "Network",
+      "specialty": "QA",
+      "title": "Calibrate network conditions",
+      "requires": [
+        "N02",
+        "F04"
+      ],
+      "acceptance": "Capture actual round-trip time, jitter and loss for clean, typical and stressed profiles. Check the simulator does not double the intended delay. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Profile definitions and measured traces",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Simulated delay differs from measured round trip. Reject the mislabeled profile."
+    },
+    {
+      "id": "N07",
+      "stream": "Network",
+      "specialty": "QA",
+      "title": "Establish idle capacity",
+      "requires": [
+        "N03",
+        "N06"
+      ],
+      "acceptance": "Launch 20 independent client connections and record server tick, bandwidth and CPU for the agreed interval. Identify load-generator saturation. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Idle baseline with machine allocation",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "An overloaded test host reports apparent server lag. Isolate driver and server traces."
+    },
+    {
+      "id": "P01",
+      "stream": "Movement",
+      "specialty": "World",
+      "title": "Build a metric range",
+      "requires": [
+        "F05",
+        "F09"
+      ],
+      "acceptance": "A straight run, stairs, doorway, corner and two cover heights match the approved drawing. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Measured map and top view",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "A thin trim projects through a clean cover proxy. Overlay the actual imported geometry."
+    },
+    {
+      "id": "P02",
+      "stream": "Movement",
+      "specialty": "Play",
+      "title": "Implement ground movement",
+      "requires": [
+        "P01",
+        "N02"
+      ],
+      "acceptance": "Replay a start, stop and turn over a fixed distance. Owner and observer converge on the server position. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Position curves",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Reverse input at a step with delay. Compare owning client, observer and server."
+    },
+    {
+      "id": "P03",
+      "stream": "Movement",
+      "specialty": "Play",
+      "title": "Set camera and crouch",
+      "requires": [
+        "P02"
+      ],
+      "acceptance": "Eye height and capsule agree in both poses. Low ceilings prevent standing and the camera stays out of walls. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Pose captures and collision checks",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "A crouch transition intersects ceiling trim or sees over cover before the camera clears it."
+    },
+    {
+      "id": "P04",
+      "stream": "Movement",
+      "specialty": "Play",
+      "title": "Tune sprint transitions",
+      "requires": [
+        "P02"
+      ],
+      "acceptance": "Measure time to speed and release. Input changes across frame rates stay in tolerance. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Speed plots",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Sprint, stop and resume at low and high frame rates. Compare distances."
+    },
+    {
+      "id": "P05",
+      "stream": "Movement",
+      "specialty": "QA",
+      "title": "Verify remote peeking",
+      "requires": [
+        "P03",
+        "P04",
+        "N06"
+      ],
+      "acceptance": "Film both clients at a marked corner, align timestamps and report corrections and visibility timing by network profile. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Paired clips with position traces",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Compare both sides of a corner peek on the same clock. Reject owner-only clips."
+    },
+    {
+      "id": "C01",
+      "stream": "Combat",
+      "specialty": "Play",
+      "title": "Specify one rifle",
+      "requires": [
+        "F01",
+        "F05"
+      ],
+      "acceptance": "Define trigger, aim, cadence, ammo, reload commit, cancel, damage and recovery states. Identify instant local cues and server-confirmed outcomes. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "State chart and test cases",
+      "review": "human",
+      "status": "planned",
+      "challenge": "A proposed timing target has no defined measurement origin."
+    },
+    {
+      "id": "C02",
+      "stream": "Combat",
+      "specialty": "Net",
+      "title": "Identify shot events",
+      "requires": [
+        "C01",
+        "N02"
+      ],
+      "acceptance": "Assign per-shooter sequence numbers. Preserve one identity through input, decision and feedback, including replayed requests. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Correlated event log",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Replay an event ID twice. Confirm one authoritative outcome."
+    },
+    {
+      "id": "C03",
+      "stream": "Combat",
+      "specialty": "Play",
+      "title": "Enforce shot eligibility",
+      "requires": [
+        "C02"
+      ],
+      "acceptance": "Server rejects invalid cadence, no ammo and repeated events. One accepted shot consumes one round. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Boundary and duplicate tests",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Start a reload on the last round and request a conflicting shot. Compare client and server state."
+    },
+    {
+      "id": "C04",
+      "stream": "Combat",
+      "specialty": "Play",
+      "title": "Resolve a shot at cover",
+      "requires": [
+        "P03",
+        "C03"
+      ],
+      "acceptance": "Record eye ray and muzzle obstruction. A solid corner blocks a shot when the approved obstruction rule says it should. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Debug overlay and expected hit table",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Compare authoritative hit traces against visible corners at two graphics tiers."
+    },
+    {
+      "id": "C05",
+      "stream": "Combat",
+      "specialty": "Net",
+      "title": "Test moving targets under delay",
+      "requires": [
+        "C04",
+        "N06"
+      ],
+      "acceptance": "Implement the selected bounded hit-time policy. Compare known crossing paths and history limits under network profiles. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Time-aligned hit traces",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Repeat a crossing target with controlled delay and loss. Require synchronized input and outcome."
+    },
+    {
+      "id": "C06",
+      "stream": "Combat",
+      "specialty": "Play",
+      "title": "Apply damage once",
+      "requires": [
+        "C05"
+      ],
+      "acceptance": "Only approved hits change health. Simultaneous lethal events produce one death per victim, observed by both clients. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Damage ledger",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Duplicate damage notification must not score twice."
+    },
+    {
+      "id": "C07",
+      "stream": "Combat",
+      "specialty": "Play",
+      "title": "Implement reload and cancel",
+      "requires": [
+        "C03"
+      ],
+      "acceptance": "Interrupt immediately before and after ammo commit, then repeat under latency. No extra rounds appear. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Inventory timeline",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Cancel on each side of the ammo transfer frame. Check one consistent inventory."
+    },
+    {
+      "id": "C08",
+      "stream": "Combat",
+      "specialty": "Play",
+      "title": "Tune aim and sprint exit",
+      "requires": [
+        "P04",
+        "C03"
+      ],
+      "acceptance": "Input to first eligible shot and sight alignment match the state chart at multiple frame rates. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Frame-stepped clip",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Transition to aiming while sprinting. Compare sight alignment and valid input on the same frame."
+    },
+    {
+      "id": "C09",
+      "stream": "Combat",
+      "specialty": "Play",
+      "title": "Tune recoil and return",
+      "requires": [
+        "C08"
+      ],
+      "acceptance": "Compare short taps and a held burst. Measure view recovery and impact distribution separately. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Aim curves and target images",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "A different frame rate changes recovery duration. Compare time curves."
+    },
+    {
+      "id": "C10",
+      "stream": "Combat",
+      "specialty": "QA",
+      "title": "Verify the duel",
+      "requires": [
+        "C06",
+        "C07",
+        "C09",
+        "P05"
+      ],
+      "acceptance": "Resolve stationary, moving, interrupted reload and near-cover cases from both perspectives. Every outcome matches the fixture or has a recorded defect. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Two-client replay pack",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Record a disputed shot from both ends and explain the exact outcome without presentation effects."
+    },
+    {
+      "id": "V01",
+      "stream": "Presentation",
+      "specialty": "Art",
+      "title": "Block first-person shapes",
+      "requires": [
+        "C01",
+        "F06",
+        "F09"
+      ],
+      "acceptance": "An original rifle and hands fit the camera and clear the sight picture at each supported field of view. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "First-person contact sheet",
+      "review": "human",
+      "status": "planned",
+      "challenge": "Check the untextured silhouette at the widest and tightest camera settings."
+    },
+    {
+      "id": "V02",
+      "stream": "Presentation",
+      "specialty": "Art",
+      "title": "Align rig and sights",
+      "requires": [
+        "V01",
+        "C08"
+      ],
+      "acceptance": "Hand sockets, sights, muzzle and aim point agree through aim transitions and sprint exit. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Socket overlay",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "At pose extremes verify hand contact, sight line and sockets after changing scale."
+    },
+    {
+      "id": "V03",
+      "stream": "Presentation",
+      "specialty": "Art",
+      "title": "Animate fire and recovery",
+      "requires": [
+        "V02",
+        "C09"
+      ],
+      "acceptance": "Fire motion follows accepted timing without moving the intended aim twice or obscuring repeat shots. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Side-by-side recoil captures",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Strip particles and camera shake. Verify the recoil pose and return timing on their own."
+    },
+    {
+      "id": "V04",
+      "stream": "Presentation",
+      "specialty": "Art",
+      "title": "Animate reload interruption",
+      "requires": [
+        "V02",
+        "C07"
+      ],
+      "acceptance": "Hands and magazine agree with ammo commit on normal and cancelled transitions. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Slow-motion sequence",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Step across every interrupt window. Check hand, prop and inventory alignment before and after."
+    },
+    {
+      "id": "V05",
+      "stream": "Presentation",
+      "specialty": "Art",
+      "title": "Build the remote combat pose",
+      "requires": [
+        "P03",
+        "V01"
+      ],
+      "acceptance": "Stand, crouch and aim silhouettes agree with the tested hit volume and team identification rules. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Observer clip with hit-volume overlay",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Check crouch silhouette and pose phase against the authoritative capsule in motion."
+    },
+    {
+      "id": "V06",
+      "stream": "Presentation",
+      "specialty": "Sound",
+      "title": "Sync the owner shot",
+      "requires": [
+        "C02",
+        "F09"
+      ],
+      "acceptance": "A single local report starts on input for eligible shots. Reconciliation introduces no second sound. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Waveform against shot IDs",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Mute all but the local event. Reconcile input, playback and server confirmation. No duplicate report."
+    },
+    {
+      "id": "V07",
+      "stream": "Presentation",
+      "specialty": "Sound",
+      "title": "Shape the remote report",
+      "requires": [
+        "V06",
+        "P01"
+      ],
+      "acceptance": "Listeners discriminate the test directions and indoor versus outdoor shots without clipping the agreed mix. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Listener test and loudness capture",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Blind front/back and range tests with ambience on and off. Check mono compatibility."
+    },
+    {
+      "id": "V08",
+      "stream": "Presentation",
+      "specialty": "Art",
+      "title": "Set muzzle and impact effects",
+      "requires": [
+        "V02",
+        "C04"
+      ],
+      "acceptance": "Muzzle flashes align with the rig. Impacts match surface and position without masking the next target. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Burst clip on light and dark surfaces",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Disable bloom and motion blur. Compare event location, occlusion and target contrast in daylight and darkness."
+    },
+    {
+      "id": "V09",
+      "stream": "Presentation",
+      "specialty": "Play",
+      "title": "Show confirmed hit feedback",
+      "requires": [
+        "C06"
+      ],
+      "acceptance": "A miss or denied shot never produces a confirmed hit cue. Count confirmed events on both clients. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "HUD capture and event diff",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Inject a denied event. Verify that predicted feedback cannot impersonate confirmation."
+    },
+    {
+      "id": "V11",
+      "stream": "Presentation",
+      "specialty": "Art",
+      "title": "Finish the rifle surfaces",
+      "requires": [
+        "V02",
+        "F06"
+      ],
+      "acceptance": "Check silhouette, marked controls, metal and polymer response, UV seams and wear at the closest reload pose on the target display. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Lit close-ups and editable mesh",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Use neutral turntable, reflected line and grazing close-up at reload. Reject detail that is painted into a silhouette."
+    },
+    {
+      "id": "V12",
+      "stream": "Presentation",
+      "specialty": "Art",
+      "title": "Finish hands and gloves",
+      "requires": [
+        "V02",
+        "V04"
+      ],
+      "acceptance": "Check finger contacts, glove seams, deformations and material response at the reload extremes. No visible interpenetration on the review path. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Contact sheet and rig source",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Untextured glove contact sheet at finger extremes. Reject seam sliding, clipping and unchanging folds."
+    },
+    {
+      "id": "V13",
+      "stream": "Presentation",
+      "specialty": "Art",
+      "title": "Finish one remote character",
+      "requires": [
+        "V05",
+        "F06"
+      ],
+      "acceptance": "An original outfit reads against both backgrounds and both team variants. Verify rig deformation and silhouette at distance transitions. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Turntable and distance clips",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Compare distant moving silhouettes on two backgrounds across LOD changes and team swaps."
+    },
+    {
+      "id": "V10",
+      "stream": "Presentation",
+      "specialty": "Review",
+      "title": "Judge the complete shot",
+      "requires": [
+        "V11",
+        "V12",
+        "V13",
+        "C10",
+        "V03",
+        "V04",
+        "V05",
+        "V07",
+        "V08",
+        "V09"
+      ],
+      "acceptance": "Blind reviewers predict outcomes from unlabelled clips. Compare against server events and separate clarity faults from logic faults. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Decision and timecoded notes",
+      "review": "human",
+      "status": "planned",
+      "challenge": "Replay the same event with sound muted, effects disabled and then all layers enabled."
+    },
+    {
+      "id": "M01",
+      "stream": "Match",
+      "specialty": "World",
+      "title": "Sketch two route options",
+      "requires": [
+        "P01",
+        "F01"
+      ],
+      "acceptance": "Each plan marks spawns, objective, first-contact areas, flank, fallback and intended travel times. State the tradeoff to test. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Annotated overheads",
+      "review": "human",
+      "status": "planned",
+      "challenge": "Swap sides and identify the first plausible contact on both routes."
+    },
+    {
+      "id": "M02",
+      "stream": "Match",
+      "specialty": "World",
+      "title": "Build the cheaper layout hypothesis",
+      "requires": [
+        "M01",
+        "P04"
+      ],
+      "acceptance": "One complete small graybox includes both bases and the objective. Mark every intended route and label encounter spaces. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Playable graybox and route IDs",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Run the graybox with production movement values. Reject routes supported only by editor flight."
+    },
+    {
+      "id": "M03",
+      "stream": "Match",
+      "specialty": "QA",
+      "title": "Audit sightlines and travel",
+      "requires": [
+        "M02",
+        "P03"
+      ],
+      "acceptance": "Measure sprint and walk times, lines of sight from spawns, cover peeks and any dominant angle. Flag exceptions against the brief. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Route table and ray overlay",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Check the longest and shortest sightlines while crouching and moving."
+    },
+    {
+      "id": "M04",
+      "stream": "Match",
+      "specialty": "Play",
+      "title": "Score one objective",
+      "requires": [
+        "N05",
+        "M02"
+      ],
+      "acceptance": "Only the server advances capture and score. Empty, contested and simultaneous arrivals follow the pilot rules. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Objective timeline",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Split opposing entrants across the objective boundary on the same tick."
+    },
+    {
+      "id": "M05",
+      "stream": "Match",
+      "specialty": "Play",
+      "title": "Choose a respawn",
+      "requires": [
+        "C06",
+        "M03",
+        "N05"
+      ],
+      "acceptance": "Test direct sight, recent deaths, nearby enemies and all-sites-unsafe fallback. Log why each location wins. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Candidate scores and fallback replay",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Replay a spawn with one unsafe candidate and one obstructed escape."
+    },
+    {
+      "id": "M06",
+      "stream": "Match",
+      "specialty": "Play",
+      "title": "Complete two rounds",
+      "requires": [
+        "M04",
+        "M05"
+      ],
+      "acceptance": "Join, spawn, die, return, score, end and restart. Clear old state and show results to each client. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Round-transition log",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Compare late join, respawn and scoreboard after a round transition."
+    },
+    {
+      "id": "M07",
+      "stream": "Match",
+      "specialty": "QA",
+      "title": "Instrument match events",
+      "requires": [
+        "M06"
+      ],
+      "acceptance": "Reconstruct a sample life from spawn through first contact, damage and death using round, team, area and timestamps. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Event schema and reconstructed life",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Reconstruct one disputed life from logs. Reject an unexplained missing event."
+    },
+    {
+      "id": "M08",
+      "stream": "Match",
+      "specialty": "QA",
+      "title": "Exercise a full match under load",
+      "requires": [
+        "M07",
+        "N07",
+        "C10",
+        "N04",
+        "M12"
+      ],
+      "acceptance": "20 clients move, fire, contest, respawn and restart. Replace one connection. Compare ticks, traffic and discrepancies to budget. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Active-load report and traces",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Run 20 active connections. Compare both overloaded and quiet locations using actual budgets."
+    },
+    {
+      "id": "M09",
+      "stream": "Match",
+      "specialty": "Review",
+      "title": "Observe a small human session",
+      "requires": [
+        "M07",
+        "C10",
+        "V05",
+        "M12"
+      ],
+      "acceptance": "Players try both sides. Record places they stop, unexpected deaths, confusing objectives and repeatable sightline problems. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Annotated 2v2 or 4v4 footage",
+      "review": "human",
+      "status": "planned",
+      "challenge": "Hide the map author's route labels. Record mistaken turns and confused callouts."
+    },
+    {
+      "id": "M10",
+      "stream": "Match",
+      "specialty": "Review",
+      "title": "Run a 10v10 graybox session",
+      "requires": [
+        "M09",
+        "M08"
+      ],
+      "acceptance": "Swap sides and compare route choice, first contact, spawn exposure, objective pressure and reports of unfair deaths. Record sample sizes. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Match notes, heatmaps and issue list",
+      "review": "human",
+      "status": "planned",
+      "challenge": "Swap teams in a human 10v10 test. Record the difference between side and skill effects."
+    },
+    {
+      "id": "M11",
+      "stream": "Match",
+      "specialty": "Review",
+      "title": "Retest the disputed route",
+      "requires": [
+        "M10"
+      ],
+      "acceptance": "Change one variable or test the alternate layout. Repeat affected checks. Record the selected layout and protected gameplay edges. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Before and after evidence with approval",
+      "review": "human",
+      "status": "planned",
+      "challenge": "Change one route variable. Repeat the disputed approach before accepting a repair."
+    },
+    {
+      "id": "M12",
+      "stream": "Match",
+      "specialty": "Play",
+      "title": "Present the match loop",
+      "requires": [
+        "M06",
+        "V09",
+        "N03"
+      ],
+      "acceptance": "Players can distinguish team, objective status, respawn, round end and full lobby. Check legibility without color alone and at target resolutions. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "HUD states and join flow",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Disable color cues, test small and large displays, and trigger a full lobby in long localized strings."
+    },
+    {
+      "id": "B01",
+      "stream": "Brick",
+      "specialty": "Art",
+      "title": "Choose a brick reference",
+      "requires": [
+        "F05",
+        "F06",
+        "F02"
+      ],
+      "acceptance": "Document dimensions, joint width, bond, age, intended wetness, source rights and what must stay quiet behind targets. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Annotated sample",
+      "review": "human",
+      "status": "planned",
+      "challenge": "A single frontal photo cannot establish relief. Require scale, profile and a second location."
+    },
+    {
+      "id": "B02",
+      "stream": "Brick",
+      "specialty": "Art",
+      "title": "Make a repeating bond",
+      "requires": [
+        "B01"
+      ],
+      "acceptance": "One editable graph emits brick IDs and a mortar mask at the chosen scale. A 3 by 3 repeat has no broken courses. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Graph, seed and tile sheet",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "A half brick changes width. Keep unrelated host records and verify end conditions."
+    },
+    {
+      "id": "B03",
+      "stream": "Brick",
+      "specialty": "Art",
+      "title": "Sculpt the large height changes",
+      "requires": [
+        "B02"
+      ],
+      "acceptance": "Use the same mask for recessed mortar, face offsets and softened edges. Check physical depth and wrapping. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Height master and profile",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Subtract a best-fit plane. Reject tilted flat faces and uniform deep mortar channels for the selected worn stock."
+    },
+    {
+      "id": "B04",
+      "stream": "Brick",
+      "specialty": "Art",
+      "title": "Add small-scale relief",
+      "requires": [
+        "B03",
+        "F09"
+      ],
+      "acceptance": "Limit chips and pores by material masks. Compare filtered views with detail disabled. No crawling highlights at the test distances. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Detail layer and motion comparison",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Hide base color, reverse key light and test sample phase. Reject fine noise masking flat form."
+    },
+    {
+      "id": "B05",
+      "stream": "Brick",
+      "specialty": "Art",
+      "title": "Derive the tangent normal",
+      "requires": [
+        "B04"
+      ],
+      "acceptance": "Bake from the height master using the engine convention. Rotating light confirms raised faces and recessed joints. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Normal output and lit turntable",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Use an asymmetric step and a known normal direction. Catch an inverted channel after import."
+    },
+    {
+      "id": "B06",
+      "stream": "Brick",
+      "specialty": "Art",
+      "title": "Build clean base color",
+      "requires": [
+        "B02"
+      ],
+      "acceptance": "Use brick IDs for restrained variation and separate mortar. Remove directional light, cast shadows and conspicuous repeats. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Flat color sheet",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Rotate the light. Reject a directional shadow embedded in the pigment."
+    },
+    {
+      "id": "B07",
+      "stream": "Brick",
+      "specialty": "Art",
+      "title": "Build roughness variation",
+      "requires": [
+        "B03",
+        "F09"
+      ],
+      "acceptance": "Vary mortar, faces and worn edges. Grazing light reveals plausible contrast without wet-looking dry patches. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Roughness sheet and lit strip",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Move a reflected strip across a repaired area. Reject one gloss level or a copied grayscale albedo."
+    },
+    {
+      "id": "B08",
+      "stream": "Brick",
+      "specialty": "Art",
+      "title": "Package the material",
+      "requires": [
+        "B05",
+        "B06",
+        "B07"
+      ],
+      "acceptance": "Rebuild all outputs from one pinned graph and seed. Document channel layout, color spaces, compression, physical repeat and nonmetal setting. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Editable source and output manifest",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Omit one dependency. Confirm rebuild stops. Compare remeshed peaks and maximum error."
+    },
+    {
+      "id": "B09",
+      "stream": "Brick",
+      "specialty": "Tools",
+      "title": "Import into the reference level",
+      "requires": [
+        "B08",
+        "F09"
+      ],
+      "acceptance": "Verify color and data inputs, scale, normal orientation, mip behavior, dependencies and memory against the manifest. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Import report",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Compare the cooked asset with the master. Detect a dropped normal, wrong sampler or changed unit."
+    },
+    {
+      "id": "B10",
+      "stream": "Brick",
+      "specialty": "QA",
+      "title": "Check the long wall",
+      "requires": [
+        "B09",
+        "F04"
+      ],
+      "acceptance": "Inspect a tiled run at 0.5, 3 and 15 m, moving and still, under two lights. Compare cost to plain wall. Flag repetitions or shimmer. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Contact sheet, flyby and cost delta",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Insert an identical repeated patch at the same bond phase. Find it under two lights and during a sprint."
+    },
+    {
+      "id": "B11",
+      "stream": "Brick",
+      "specialty": "Review",
+      "title": "Judge player visibility",
+      "requires": [
+        "B10",
+        "V13"
+      ],
+      "acceptance": "Use matched trials with target present and absent at the corner. Compare identification errors and timing against plain wall and reference. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Blind results with accept or rework decision",
+      "review": "human",
+      "status": "planned",
+      "challenge": "Show and hide targets at three ranges. Reject a one-sided loss of contrast caused by the new detail."
+    },
+    {
+      "id": "K01",
+      "stream": "Kit",
+      "specialty": "World",
+      "title": "Define modular interfaces",
+      "requires": [
+        "P01",
+        "F06"
+      ],
+      "acceptance": "Specify grid spans, origins, edge heights, UV scale, shared trim, snap tolerances and collision conventions for three modules. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Kit drawing",
+      "review": "human",
+      "status": "planned",
+      "challenge": "Join the same socket to a straight unit, return and end. Reject a mirrored pivot error."
+    },
+    {
+      "id": "K02",
+      "stream": "Kit",
+      "specialty": "World",
+      "title": "Build a straight segment",
+      "requires": [
+        "K01"
+      ],
+      "acceptance": "Two copies snap without gaps or doubled faces. Collision matches the test wall. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Mesh source and snap test",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Compare an extended run. Reject moving wear on unrelated surviving parts."
+    },
+    {
+      "id": "K03",
+      "stream": "Kit",
+      "specialty": "World",
+      "title": "Build a corner return",
+      "requires": [
+        "K01"
+      ],
+      "acceptance": "Both orientations meet the kit grid. No new player snag or unplanned line of sight. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Corner test",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Inspect both silhouettes and UV direction across a return in glancing light."
+    },
+    {
+      "id": "K04",
+      "stream": "Kit",
+      "specialty": "World",
+      "title": "Build a doorway",
+      "requires": [
+        "K01"
+      ],
+      "acceptance": "Clear opening matches graybox. Crouch, sprint and shot traces agree with the original opening. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Traversal and trace report",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Check jamb and lintel from both directions. Compare capsule, camera, trim and shot tests."
+    },
+    {
+      "id": "K05",
+      "stream": "Kit",
+      "specialty": "Art",
+      "title": "Fit surfaces across seams",
+      "requires": [
+        "K02",
+        "K03",
+        "K04",
+        "B10"
+      ],
+      "acceptance": "Courses and trim align on straight sections and corners. Edge wear follows exposed geometry. Broken silhouettes use geometry where needed. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Assembled kit under rotating light",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "A reflected stripe or joint continues across an incompatible corner. Measure contact and phase."
+    },
+    {
+      "id": "K06",
+      "stream": "Kit",
+      "specialty": "World",
+      "title": "Dress one contested corner",
+      "requires": [
+        "K05",
+        "M11",
+        "B11"
+      ],
+      "acceptance": "Use the approved kit on one side of the objective. Keep a graybox toggle. No approved peek, collision plane or route changes silently. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Geometry diff and comparison clip",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Disable dressing and compare the contestable opening, collision and cue visibility."
+    },
+    {
+      "id": "K07",
+      "stream": "Kit",
+      "specialty": "Art",
+      "title": "Light the encounter",
+      "requires": [
+        "K06"
+      ],
+      "acceptance": "Both approaches preserve target contrast under the approved exposure. Check dark-to-light transitions while moving. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Paired route captures",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Swap baked and dynamic light states. Test the darkest route and exposure transitions."
+    },
+    {
+      "id": "K08",
+      "stream": "Kit",
+      "specialty": "Art",
+      "title": "Add a single landmark",
+      "requires": [
+        "K07"
+      ],
+      "acceptance": "Players can describe the location from either side. Added clutter stays out of the critical silhouette band. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Callout test and wide angles",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Remove the landmark. Verify a callout improvement without changing available cover."
+    },
+    {
+      "id": "K09",
+      "stream": "Kit",
+      "specialty": "Sound",
+      "title": "Mix movement and impacts",
+      "requires": [
+        "K06",
+        "V07"
+      ],
+      "acceptance": "Footsteps follow the surface and impacts read as masonry. A burst does not bury nearby movement beyond the mix target. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Multiplayer listener recordings",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Cross material boundaries at speed. Confirm surface, step sound and impact stay synchronized."
+    },
+    {
+      "id": "S01",
+      "stream": "Slice",
+      "specialty": "QA",
+      "title": "Compare art and graybox",
+      "requires": [
+        "K08",
+        "K09",
+        "V10",
+        "M12"
+      ],
+      "acceptance": "Replay the same route on both revisions. Check collisions, shot paths, silhouette identification, camera, audio and frame times. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Aligned A/B evidence",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Compare the same player route before and after dressing. Review both directions and graphics tiers."
+    },
+    {
+      "id": "S02",
+      "stream": "Slice",
+      "specialty": "QA",
+      "title": "Repeat full-load tests",
+      "requires": [
+        "S01",
+        "M08"
+      ],
+      "acceptance": "Retest 20 active clients with the dressed corner in view. Profile a representative rendered client separately from the load generators. Verify capacity, churn and restart. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Trace bundle and change from baseline",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "Compare loaded server and rendered client timings independently. Reject a claim based on idle performance."
+    },
+    {
+      "id": "S03",
+      "stream": "Slice",
+      "specialty": "Review",
+      "title": "Review the playable slice",
+      "requires": [
+        "S02"
+      ],
+      "acceptance": "Human 10v10 session with a side swap. Judge feel, visibility, audio direction, spawn fairness and performance on the integrated build. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Signed scorecard with failures and sample size",
+      "review": "human",
+      "status": "planned",
+      "challenge": "Include a side swap, unfamiliar players and a deliberately disputed sightline."
+    },
+    {
+      "id": "S04",
+      "stream": "Slice",
+      "specialty": "Tools",
+      "title": "Reproduce on a clean machine",
+      "requires": [
+        "S03"
+      ],
+      "acceptance": "Restore the pinned inputs, rebuild and replay smoke checks. No missing local dependencies, manual rescue or untracked assets. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Build manifest and replay comparison",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "On a fresh checkout remove cached dependencies. Reproduce the same asset and event outcome."
+    },
+    {
+      "id": "S05",
+      "stream": "Slice",
+      "specialty": "World",
+      "title": "Build a second encounter from the kit",
+      "requires": [
+        "S04"
+      ],
+      "acceptance": "A fresh worker uses the documented kit on a different corner. Track hours, custom exceptions and manual fixes. Repeat seam, timing and visibility checks. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Reuse report and second playable area",
+      "review": "independent",
+      "status": "planned",
+      "challenge": "A second author must adapt the kit without repainting or editing the core generator."
+    },
+    {
+      "id": "S06",
+      "stream": "Slice",
+      "specialty": "Review",
+      "title": "Decide whether to expand",
+      "requires": [
+        "S05"
+      ],
+      "acceptance": "Repeat integrated checks for the second space. Compare quality, cost and rework against predeclared thresholds. Approve, revise the process or reduce scope. Test the stated failure case and inspect the result in the receiving context.",
+      "evidence": "Decision record and ranked next experiments",
+      "review": "human",
+      "status": "planned",
+      "challenge": "Reapply the rejection suite to the second encounter. Retain the last approved revision when reuse fails."
+    }
+  ],
+  "bindings": {
+    "brick": [
+      "B09",
+      "K05"
+    ],
+    "metal": [
+      "K04"
+    ],
+    "polymer": [
+      "V11"
+    ],
+    "fabric": [
+      "V12",
+      "V13"
+    ]
+  },
+  "reference_routes": {
+    "brick": [
+      "reuse",
+      "desk"
+    ],
+    "concrete": [
+      "reuse",
+      "desk"
+    ],
+    "plaster": [
+      "reuse",
+      "desk"
+    ],
+    "asphalt": [
+      "reuse",
+      "desk"
+    ],
+    "timber": [
+      "reuse",
+      "desk"
+    ],
+    "metal": [
+      "reuse",
+      "desk"
+    ],
+    "stone": [
+      "reuse",
+      "desk"
+    ],
+    "polymer": [
+      "reuse",
+      "desk"
+    ],
+    "glass": [
+      "reuse",
+      "desk"
+    ],
+    "fabric": [
+      "reuse",
+      "desk"
+    ],
+    "rubber": [
+      "reuse",
+      "desk"
+    ],
+    "soil": [
+      "reuse",
+      "desk"
+    ]
+  },
+  "extra_questions": {}
+}

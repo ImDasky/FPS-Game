@@ -1,0 +1,149 @@
+# DOT / Depot · FPS production system v2
+
+**Start with the review, then run the plan.** This is a local production planner, a set of original test pieces and a regression suite for a proposed 20-player FPS. No worker, Unreal server, external model or publishing service is connected. Use Python 3.11 or later. Development checks used Python 3.12, NumPy 2.3.5, SciPy 1.17 and Pillow 13. Blender 4.3.2 is needed only for the Blender operations. Extract the complete folder before running commands from its root.
+
+- **Physical-Surfaces-031.md** explains the manufacturing decisions, pass conditions, studio references and twelve stock-specific sequences.
+- **Regressions.md** lists a concrete way to fail each of the original 82 pilot tasks. **regressions.json** binds six recurring defects to all applicable material stages and named pilot jobs.
+- **studies/Surface-Studies.blend** includes eight physical meshes with 24 packed textures. Use the camera view and inspect the surfaces under changing light. **studies/Surfaces.png**, **Neutral.png** and **Reverse.png** share framing.
+- **examples/** contains the old boxes in images, revised master and GLB evidence. **review/build.py** creates the offline HTML viewer. A prebuilt copy is available separately.
+- **plans/** holds read-only graph exports and incomplete JSON forms. **dot.py** recomputes the live graph and is the authoritative entry point. The individual branch utilities only plan or test their own module.
+- **documentation/** keeps previous research and observations with their old paths clearly labeled. The earlier pilot list in **pilot-v1.json** is for comparison. Use **pilot.json** for new work.
+
+## Quick check
+
+Use a clean Python environment. Install the dependencies if needed. The verification utility runs the four test suites in separate processes. No engine or network access is required by the tests.
+
+```sh
+python -m pip install -r requirements.txt
+python verify.py
+python dot.py
+python dot.py --next
+python dot.py brick --next
+python quality.py
+python recheck.py
+python review/build.py
+```
+
+Open the resulting DOT-Surface-Review.html locally. The PNGs and work cards are embedded. External research links open only when selected. The same test data can be inspected directly in the supplied PNGs, Markdown and JSON files.
+
+The initial plan shows 134 tasks, zero approvals and 24 open questions. DOT can define the pilot while lane E verifies execution access. The default working assumptions are PC, UE5 C++, dedicated server, up to ten per side, one infantry objective, a single rifle, graybox and two dressed encounters. Vehicles and systemic destruction are outside this pilot. Nothing in the study establishes a shipping performance budget.
+
+## Choose the smallest useful scope
+
+| Command | Scope |
+|---|---|
+| `python dot.py --graph` | 82 original tasks and four 13-stage material workflows. All 134 lead to S06 |
+| `python dot.py all --graph` | 238 tasks for an explicit all-family review. Avoid this for day-to-day work |
+| `python dot.py timber,concrete --graph` | Two independent workflows without pilot or external release |
+| `python dot.py --cards` | The indexed set of 543 reusable checkpoint definitions |
+| `python dot.py --json` | Ready packets, unresolved references, held receipts, input pins and waiting dependencies |
+| `python ref01/check.py --catalog reference/catalog.json --json` | Detailed reasons each observation qualifies or fails |
+| `python dot.py --hold S01 --json` | Simulate a source hold for this run. Persist a real hold in the source catalog |
+
+The default graph contains 1,546 references to earlier checkpoints across the four families. These are applications of reusable checks, not a target count of unique assets. Use the same approved evidence where consumer, input, revision, dimensions and scope still fit. State why it transfers. Author only the missing part.
+
+The default bindings are fired brick to opening import B09 and seam fit K05, coated steel to doorway K04, molded polymer to V11, and woven fabric to V12 and V13. The B09 import is an intermediate validation step. Approval for reuse comes later. The other eight families remain available on demand.
+
+To add a family to a consumer, edit a project copy and pass it with `--project`. For instance, add `"concrete": ["K03"]` to bindings to stage a concrete return before K03. Test the graph after editing. The depot pilot requires its brick branch. A standalone material target works independently. The all-family command additionally holds S06 for every unbound family.
+
+## DOT operating procedure
+
+1. Start a new state for one scope. Copy state-example.json to a new run folder as state.json. Keep the evidence for that run beneath the same folder. Do not mix state for unrelated target lists.
+2. Record the actual input revision in versions for each task before issuing work. Include external file digests, project revision, target platform, renderer, plugin versions, worker capability and test fixture version in a revisioned manifest. Use its immutable identifier as the version string. A value of unversioned cannot be approved.
+3. Run `python dot.py concrete --state run/state.json --next`. For each available lane reserve its source paths and evidence scope, name the reviewer and set a time and cost limit. Issue **one** packet. Hold work when access, a reference, a budget or a tool is missing. Replan after every merge.
+4. A one_checkpoint packet contains the local objective, specific inherited checkpoint, evidence requirement and a pin. The original role is provenance from the earlier branch. The actor on the integrated row owns the lane. DOT must respect any human action required by the original procedure. Human judgment cannot be delegated to a field in a file.
+5. Store the completed card in the work record. Use the optional helper below to check ordering and output a new state. Preserve the previous snapshot and update the authoritative copy through a single writer. Partial work never releases a dependency.
+6. When the action is submit_evidence, get the blank receipt, provide the required files and run each local and inherited regression. A reviewer inspects the original artifact, the deliberately bad specimen, the candidate and its next consumer. A person must also approve every row marked human. Keep the signed decisions outside the planner.
+7. Put the complete, independently reviewed receipt in receipts under the task ID. Re-run with `--json`. A held receipt has no effect on dependent approvals. Fix the owning input, rerun the smallest reproducer, then follow the affected branch to the consumer. Never refresh a pin merely to silence a failure.
+8. Only the designated owner can publish an approved revision for its stated use. The script always returns published false, including when every local receipt is present.
+
+Typical state before the first card, with a placeholder version to replace with a real revision identifier.
+
+```json
+{
+  "versions": {"concrete.intake": "REPLACE_WITH_REAL_INPUT_MANIFEST_ID"},
+  "work": {},
+  "receipts": {}
+}
+```
+
+Example command forms for a POSIX shell. Supply the pin from the current packet, and a real record location. Do not redirect over the input state. Compare the new snapshot and merge it only if the input snapshot is unchanged.
+
+```sh
+python dot.py concrete --state run/state.json --next
+python checkpoint.py concrete run/state.json concrete.intake 01/A01 "$INPUT_PIN" "$RECORD_LOCATION" > run/next-state.json
+python dot.py concrete --state run/next-state.json --next
+python dot.py concrete --state run/next-state.json --draft concrete.intake > run/intake-draft.json
+```
+
+The helper supports `--na "reason"` for an inapplicable card with a specific record and review. It also accepts --project and --catalog. Do not issue an exception for a failed check or an unavailable tool. A producer cannot waive every inherited card. The helper creates no approvals. The draft can be generated early for inspection. Pending entries must be resolved before it becomes a receipt.
+
+### Review contract
+
+- The actor mapping limits each batch to lanes A through F plus DOT. Lane A handles gameplay or placement, B networking or primitives, C world construction, D presentation and wear, E tooling and intake, F QA and review. A lane is not proof of identity. An external coordinator must enforce one active assignment per lane between polls and prevent simultaneous writes. The planner has no worker lease service.
+- A receipt carries author, reviewer, revision, decision, scope, input_pin, accepted, human, files, checks and trials. The producer and reviewer must be different. An affirmative human flag requires an actual external decision. Do not use a model's self-assessment as acceptance.
+- Each file record has a relative path and the SHA-256 digest of its actual bytes. File sets are exact and checked for existence, containment, hash and duplicate content within that submission. Use the suggested evidence/task-ID folder. Do not reference remote URLs in place of files. Store a reference manifest for evidence held elsewhere.
+- Each checkpoint record needs result pass or not_applicable, record and an exception reason if applicable. Preserve the record or its signed index in a hashed handoff file. A work entry uses the same structure under work[task].checks and includes input_pin. Its keys must be the completed prefix of the ordered checkpoint list.
+- Every task has a local trial. Additional rows inherited from regressions.json require their own trials. Fill in observed behavior, environment and rollback plus the three results. If the deliberately wrong case is missed, stop. A held result is never a pass.
+- General pilot rows require four distinct evidence files named baseline, counterexample, candidate and receiving_test. Include the original task-specific evidence in the candidate or receiving packet. On an early planning job the receiving test may be a downstream worker demonstrating that they can use the brief.
+- DOT validates structure and selected measured signals. It cannot establish source truth, verify authorship, see that an opaque file is an actual game capture, or prove a visual feature caused an observed shadow. A signed review and trusted build logs remain necessary. The temporary synthetic receipts inside tests have no production standing.
+
+### Depth and rendering contracts
+
+Use the files in plans ending in Template.json. Blank values and false approvals are deliberate. Renaming a file to a requested evidence label does not convert it. Use JSON for structured records, PNG for each neutral frame and NPZ for depth data. Extensions in the stored paths may differ from the labels.
+
+- **basis** uses physical millimeters. Record a nonempty basis linking the stock and reference revision, family and intent from materials.json, positive grid pitch, filter sigma in mm at least one pitch, and an approved maximum sampling error percentage. Each named inspection zone defines a feature or quiet role, low and high bounds for broad, fine and relief spans, maximum tilt in degrees and P95 and peak depth errors in mm. A feature needs a positive broad lower bound. Selective work needs feature and quiet zones. Optical work needs a quiet zone and separate optical evidence.
+- **form** supplies a 2D finite float array called depth, scalar pitch and matching boolean arrays keyed by zone. Use an NPZ archive with no other members. Use the same datum, positive direction out of the face, row order, physical extent, camera rig and masks through transfer and cook. Each mask needs 64 or more samples spanning two axes. Keep interior, edge and joint masks distinct. Use a separate diagnostic view for hidden geometry.
+- **manifest** shares a rig ID, specimen, receiver, mm units and numeric exposure across neutral left, right and grazing views. The left and right horizontal key signs must oppose each other at matched viewing angles. Grazing is steeper and at least 60° from the surface normal in this fixture. Record the actual settings. Capture all three with applied geometry retained, color maps and bump disabled. Link the three image digests and the depth archive digest. The validator decodes distinct nonblank PNGs of equal pixel dimensions. Inspect their content independently.
+- **transfer** requires an exchange file, corresponding reduced_depth, sample_sweep and corner evidence. Provide at least two integer resolutions and two distinct subtexel phases in [0,1). Every combination needs a recorded nonnegative absolute error percentage, zero mask leaks and zero unstable IDs. Record the reference quantity and normalization in the basis. Sweep results are reported by the external producer. Registered depth and transfer errors are recomputed locally.
+- **cook** must bind a build and platform to the exact exchange digest, imported depth, motion evidence, performance evidence and gameplay proxy. Capture the real cooked data. Blender import cannot fill this gate.
+- **repeat** needs an actual second context, a planted copy that was found, at least two windows, a stable override test and zero unexplained repeats. Keep the visual findings and the seed map separate until after the blind trial.
+- **decision** includes the inspection, receiving route and rollback. Approval is narrow. A close-up front surface does not authorize an exposed corner or a distant LOD on a second platform.
+
+To create the physical file, use arrays measured or decoded on the agreed grid. The mask name face must match a zone in the limits record.
+
+```python
+import numpy as np
+np.savez_compressed("depth.npz", depth=height_mm.astype("float32"),
+                    pitch=float(pitch_mm), face=face_mask.astype(bool))
+```
+
+### References and changes
+
+The integrated catalog in reference/catalog.json includes the earlier questions, the primitive requests and three stock-specific questions per family. FORM needs a measurement or specification. CONTEXT needs two independent origins. RESPONSE needs calibrated evidence. The empty or incomplete records are intentional. The earlier ref01/templates.md gives the capture forms. Reference routes in pilot.json start with existing sources and desk research. Add field, survey or time to the relevant route list when acquiring new material. Replan before collecting or accepting.
+
+Physical observations may not descend from a generated study or a rendered preview. A second crop of one photo is still one origin. A new brief revision requires fresh reviews. A changed source, withdrawn parent, missing permission, changed recipe or different evidence invalidates relevant cards or receipts and their descendants. Track external dependencies in versions. A changed planner or core audit invalidates the run's pins. The runner hashes selected bundled generators and current card definitions. It does not watch an external workspace.
+
+The default example uses original generated signals. If using a supplier file, add Q09 and Q11 under extra_questions for B08 or the first affected job, record rights for the exact action and require them before derivation. For a documented moisture pattern add Q08 and R08 to brick.history. Add Q01 and Q02 at K01 when choosing that specific canopy and lintel. Select Q03 only for the sliding-door alternative. For a new claim add a new typed question and link its ID. A reference introduction or external link alone is insufficient.
+
+### Turn a discovered defect into a permanent test
+
+1. Freeze the smallest failure, the last accepted comparison and the real receiving result. Preserve the original input revision.
+2. Assign ownership at the earliest incorrect cause. Distinguish reference ambiguity, wrong primitive, incorrect placement, bad bake, altered import and integration errors.
+3. Add a unique rule in regressions.json. Include id, owner, fault, control, receiver, applicable stages and explicit tasks. A stage rule applies to future families using that stage. A named task rule only follows the listed work. Add the local challenge in pilot.json for new tasks.
+4. Add the failing unit test for a measurable defect or a blind visual protocol with a negative control for a perceptual one. Verify that the old failure is caught and that a legitimate control survives. Repair the cause and rerun.
+5. Replan. Confirm relevant pins changed, unrelated work is still valid and no disconnected tasks exist. Repeat review in the next context and an independent second use. Retain the old reject.
+
+For example, a crack that floats across a moved jamb belongs to placement and HOST-01. A good source notch that vanishes in a mip belongs to transfer and BAKE-01. If added detail hides a player from only one approach, route it to READ-01 and the layout review even when the underlying surface is correct.
+
+## Reproduce the studies
+
+Use a working copy. The rendering script writes the sheets and packed scene in place. The study generators are demonstrations and do not issue receipts. The earlier negative control can only be staged through the explicit legacy flag. The current opening exporter averages subpixel coverage. The coverage-candidate folder and sampling report preserve the preceding experiment.
+
+```sh
+python tools/forge.py fresh-opening
+python tools/area_sampling.py
+python brick/skin.py brick/relief
+python brick/diagnose.py brick/relief
+python brick/transfer.py brick/relief brick/transfer
+python studies/samples.py brick/relief
+blender -b --factory-startup -t 8 --python-exit-code 1 -P studies/render.py -- 32 Surfaces Neutral Reverse
+```
+
+The masonry rebuild reads the frozen tools/example files for a stable comparison, independently of fresh-opening. See brick/README.md for the prior and revised render plates. The studies are single-valued surfaces. Timber end grain, steel returns, glove deformation, panel backs and gameplay collision require their own receiving geometry. The eight Blender samples cannot demonstrate all twelve family workflows.
+
+The current generator intentionally clips some projected normals on the reduced brick. The worst decoded height discrepancy is at X 3 mm, Z 429 mm in the cutout. Inspect the matching edge and neighbor on a return before choosing a gameplay representation. Neither the model nor any of the resulting measurements are approved production tolerances.
+
+## Next pilot exercise
+
+Use a short depot corner with a masonry return and coated steel jamb. Keep the same opening in the graybox and dressed copy. First build one real contact section. Then place the revised brick master and the rejected boxes in the fixed rig. Preserve an intentionally smooth steel patch as a control. Test both approaches and a planted duplicate. The next system milestone is a verified engine import and a repeated route in a second encounter. The 20-player load and human playtests remain pending.

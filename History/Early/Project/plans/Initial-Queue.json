@@ -1,0 +1,1687 @@
+{
+  "target": "pilot",
+  "planned": 206,
+  "accepted": 0,
+  "ready": [
+    {
+      "id": "F01",
+      "title": "Define the pilot",
+      "actor": "DOT",
+      "requires": [],
+      "procedure": "One-page brief identifies player fantasy, match loop, visual target, exclusions and three reasons to reject a build. Test the stated failure case and inspect the result in the receiving context. Return Signed brief.",
+      "files": [
+        "baseline",
+        "candidate",
+        "counterexample",
+        "receiving_test"
+      ],
+      "challenge": "A beautiful map with no readable route to the objective.",
+      "family": null,
+      "questions": [],
+      "human": true,
+      "cards": [],
+      "scope": "evidence/F01/",
+      "discipline": "Lead",
+      "regressions": [],
+      "input_pin": "f042d5fb273626d4068377958573d794c38c0b206b76e8603cb91385b490d8d3",
+      "input_version": "unversioned"
+    },
+    {
+      "id": "F02",
+      "title": "Verify execution access",
+      "actor": "E",
+      "requires": [],
+      "procedure": "Record actual model and effort if visible, simultaneous worker count tested, checkout, tool licenses, GPU, build and capture capabilities. Flag unknowns. Test the stated failure case and inspect the result in the receiving context. Return Runner inventory and probe logs.",
+      "files": [
+        "baseline",
+        "candidate",
+        "counterexample",
+        "receiving_test"
+      ],
+      "challenge": "A worker claims an editor it cannot open. Run one real import and retrieve its output.",
+      "family": null,
+      "questions": [],
+      "human": false,
+      "cards": [],
+      "scope": "evidence/F02/",
+      "discipline": "Tools",
+      "regressions": [],
+      "input_pin": "69f14e405f4d4aa28b97f82f45bad63dfb5e94176e38d0e5eac5b813b6bc7e15",
+      "input_version": "unversioned"
+    }
+  ],
+  "reference_gaps": {
+    "brick.FORM": {
+      "status": "GAP",
+      "next": "Measure a run across whole and partial units, then a joint cross-section and side profile. Identify stock, laying pattern and a repair."
+    },
+    "brick.CONTEXT": {
+      "status": "GAP",
+      "next": "Seat each unit against a common course datum with bounded setback and lean. Pin jamb clearances before fitting the end pieces."
+    },
+    "Q04": {
+      "status": "REVIEW",
+      "next": "Independent review"
+    },
+    "Q06": {
+      "status": "GAP",
+      "next": "Acquire a scaled profile or a calibrated reconstruction with check length at the chosen specimen."
+    },
+    "R01": {
+      "status": "GAP",
+      "next": "Dimensioned elevation or a measured run with endpoints and a second span. Compare pitch to nominal and actual face dimensions."
+    },
+    "R02": {
+      "status": "GAP",
+      "next": "Two independently located runs with metadata on proximity and scale. Estimate patch sizes and identify genuinely protected areas."
+    },
+    "R03": {
+      "status": "GAP",
+      "next": "Cross-section or a scaled end profile with host dimensions. Separate clear opening from outside dimensions."
+    },
+    "R04": {
+      "status": "GAP",
+      "next": "Section normal to the bed joint, reference plane and second measurement. Report sign, depth and shoulder width separately."
+    },
+    "R05": {
+      "status": "GAP",
+      "next": "Annotated host with intact comparison, corners and protected transitions. Map eligibility against material ID and gameplay exclusion."
+    },
+    "R07": {
+      "status": "GAP",
+      "next": "Face, two obliques and intact neighbor of the same identified break. Confirm the break reaches a real edge and distinguish deposits."
+    },
+    "R10": {
+      "status": "GAP",
+      "next": "Scaled close-up or drawing with run direction, pitch, start and stop. Compare manufactured grooves with subsequent scratches."
+    },
+    "metal.FORM": {
+      "status": "GAP",
+      "next": "Record sheet gauge where known, folds, fasteners, protective finish, exposed metal and oxidation separately. Use a long reflected line."
+    },
+    "metal.CONTEXT": {
+      "status": "GAP",
+      "next": "Seat fasteners on the supported plane. Restrict dents to the local span. Mark protected fittings and sliding interfaces."
+    },
+    "polymer.FORM": {
+      "status": "GAP",
+      "next": "Identify resin finish, pull direction, part split, thickness changes, fastening bosses and hand-contact zones. Record a smooth land."
+    },
+    "polymer.CONTEXT": {
+      "status": "GAP",
+      "next": "Place mold features in local tooling coordinates. Put sink only over an evidenced mass change. Maintain clear fastener access."
+    },
+    "fabric.FORM": {
+      "status": "GAP",
+      "next": "Identify warp, weft, yarn spacing, seam allowance, layers, load and two extreme poses. Include an unstretched control."
+    },
+    "fabric.CONTEXT": {
+      "status": "GAP",
+      "next": "Map flow to the cut pattern. Maintain scale and direction across deformation. Break continuity only at a real seam."
+    },
+    "metal.RESPONSE": {
+      "status": "GAP",
+      "next": "Acquire an unlit color control and a matched multi-angle light or reflection series for Coated sheet steel"
+    },
+    "metal.LOBE": {
+      "status": "GAP",
+      "next": "Three or more angles, radiometric scale, light extent and registered sample. Sweep a tall reflection across the folded seam and dent. Compare paint, bare steel and porous oxide peaks independently."
+    },
+    "metal.STACK": {
+      "status": "GAP",
+      "next": "Record an actual or specified section and owner order. Separate paint, primer, conductive steel, oxide and deposit. Treat a clear wet interface as a second lobe."
+    },
+    "polymer.RESPONSE": {
+      "status": "GAP",
+      "next": "Acquire an unlit color control and a matched multi-angle light or reflection series for Injection-molded housing"
+    },
+    "polymer.LOBE": {
+      "status": "GAP",
+      "next": "Three or more angles, radiometric scale, light extent and registered sample. Compare hand-polished regions to untouched texture using a reflected stripe. Test gloss change without color change."
+    },
+    "polymer.STACK": {
+      "status": "GAP",
+      "next": "Record an actual or specified section and owner order. Separate bulk resin, molded grip, opaque marking, insert and any real top finish. Keep precision lands individually addressable."
+    },
+    "fabric.RESPONSE": {
+      "status": "GAP",
+      "next": "Acquire an unlit color control and a matched multi-angle light or reflection series for Woven fabric"
+    },
+    "fabric.LOBE": {
+      "status": "GAP",
+      "next": "Three or more angles, radiometric scale, light extent and registered sample. Rotate the yarn under a grazing strip and measure the broad sheen. Compare worn touch points in the same pose."
+    },
+    "fabric.STACK": {
+      "status": "GAP",
+      "next": "Record an actual or specified section and owner order. Separate cloth body, yarn directions, stitching, printed area, reinforcement and exposed lining."
+    },
+    "brick.RESPONSE": {
+      "status": "GAP",
+      "next": "Acquire an unlit color control and a matched multi-angle light or reflection series for Fired clay and mortar"
+    },
+    "brick.LOBE": {
+      "status": "GAP",
+      "next": "Three or more angles, radiometric scale, light extent and registered sample. Sweep a narrow strip across vitrified skin, fresh break and mortar. Fit separately before assigning within-unit variance."
+    },
+    "brick.STACK": {
+      "status": "GAP",
+      "next": "Record an actual or specified section and owner order. Distinguish fired skin, exposed body, bedding, lime squeeze and old residue. Use the 03.1 joint field and pinned event."
+    },
+    "metal.CHANGE": {
+      "status": "GAP",
+      "next": "Identify a matched control and the actual event or documented absence. Trace a scratch through the panel and a separate streak under the upper fastener. Exclude the protected mounting face."
+    },
+    "polymer.CHANGE": {
+      "status": "GAP",
+      "next": "Identify a matched control and the actual event or documented absence. Use actual handling and holster contact. Freeze the seam and verify that moving a part moves its contact mark."
+    },
+    "fabric.CHANGE": {
+      "status": "GAP",
+      "next": "Identify a matched control and the actual event or documented absence. Bind abrasion to contact in the rest frame. Update compression by pose without sliding old stains."
+    },
+    "R06": {
+      "status": "GAP",
+      "next": "Macro sample with known span, scale target, illumination and an intact control. Report pore widths, density, resolution and glare."
+    },
+    "Q07": {
+      "status": "GAP",
+      "next": "Collect a controlled clean sample, profile, chart and processing record."
+    },
+    "brick.CHANGE": {
+      "status": "GAP",
+      "next": "Identify a matched control and the actual event or documented absence. Trace a leaky joint from above and a separate impact from the retained chip event. Keep the adjoining protected jamb unchanged."
+    },
+    "Q10": {
+      "status": "GAP",
+      "next": "Compare matched playbacks with and without a target in the project camera."
+    }
+  },
+  "held": {},
+  "waiting": {
+    "F05": {
+      "prerequisites": [
+        "F01"
+      ],
+      "questions": []
+    },
+    "F06": {
+      "prerequisites": [
+        "F01"
+      ],
+      "questions": []
+    },
+    "F03": {
+      "prerequisites": [
+        "F02"
+      ],
+      "questions": []
+    },
+    "F04": {
+      "prerequisites": [
+        "F01",
+        "F02"
+      ],
+      "questions": []
+    },
+    "C01": {
+      "prerequisites": [
+        "F01",
+        "F05"
+      ],
+      "questions": []
+    },
+    "B01": {
+      "prerequisites": [
+        "F05",
+        "F06",
+        "F02"
+      ],
+      "questions": []
+    },
+    "brick.intake": {
+      "prerequisites": [
+        "F05",
+        "F06"
+      ],
+      "questions": []
+    },
+    "metal.intake": {
+      "prerequisites": [
+        "F05",
+        "F06"
+      ],
+      "questions": []
+    },
+    "polymer.intake": {
+      "prerequisites": [
+        "F05",
+        "F06"
+      ],
+      "questions": []
+    },
+    "fabric.intake": {
+      "prerequisites": [
+        "F05",
+        "F06"
+      ],
+      "questions": []
+    },
+    "F07": {
+      "prerequisites": [
+        "F03"
+      ],
+      "questions": []
+    },
+    "F08": {
+      "prerequisites": [
+        "F03",
+        "F05",
+        "F06"
+      ],
+      "questions": []
+    },
+    "brick.basis": {
+      "prerequisites": [
+        "brick.intake",
+        "B01"
+      ],
+      "questions": [
+        "brick.FORM",
+        "brick.CONTEXT",
+        "Q04",
+        "Q06",
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R07",
+        "R10"
+      ]
+    },
+    "metal.basis": {
+      "prerequisites": [
+        "metal.intake"
+      ],
+      "questions": [
+        "metal.FORM",
+        "metal.CONTEXT"
+      ]
+    },
+    "polymer.basis": {
+      "prerequisites": [
+        "polymer.intake"
+      ],
+      "questions": [
+        "polymer.FORM",
+        "polymer.CONTEXT"
+      ]
+    },
+    "fabric.basis": {
+      "prerequisites": [
+        "fabric.intake"
+      ],
+      "questions": [
+        "fabric.FORM",
+        "fabric.CONTEXT"
+      ]
+    },
+    "F09": {
+      "prerequisites": [
+        "F07",
+        "F08"
+      ],
+      "questions": []
+    },
+    "B02": {
+      "prerequisites": [
+        "B01",
+        "brick.basis"
+      ],
+      "questions": []
+    },
+    "brick.parts": {
+      "prerequisites": [
+        "brick.basis"
+      ],
+      "questions": []
+    },
+    "metal.parts": {
+      "prerequisites": [
+        "metal.basis"
+      ],
+      "questions": []
+    },
+    "polymer.parts": {
+      "prerequisites": [
+        "polymer.basis"
+      ],
+      "questions": []
+    },
+    "fabric.parts": {
+      "prerequisites": [
+        "fabric.basis"
+      ],
+      "questions": []
+    },
+    "N01": {
+      "prerequisites": [
+        "F09"
+      ],
+      "questions": []
+    },
+    "P01": {
+      "prerequisites": [
+        "F05",
+        "F09"
+      ],
+      "questions": []
+    },
+    "V01": {
+      "prerequisites": [
+        "C01",
+        "F06",
+        "F09"
+      ],
+      "questions": []
+    },
+    "brick.profile": {
+      "prerequisites": [
+        "brick.parts",
+        "B02"
+      ],
+      "questions": []
+    },
+    "brick.placement": {
+      "prerequisites": [
+        "brick.parts"
+      ],
+      "questions": []
+    },
+    "metal.profile": {
+      "prerequisites": [
+        "metal.parts"
+      ],
+      "questions": []
+    },
+    "metal.placement": {
+      "prerequisites": [
+        "metal.parts"
+      ],
+      "questions": []
+    },
+    "polymer.profile": {
+      "prerequisites": [
+        "polymer.parts"
+      ],
+      "questions": []
+    },
+    "polymer.placement": {
+      "prerequisites": [
+        "polymer.parts"
+      ],
+      "questions": []
+    },
+    "fabric.profile": {
+      "prerequisites": [
+        "fabric.parts"
+      ],
+      "questions": []
+    },
+    "fabric.placement": {
+      "prerequisites": [
+        "fabric.parts"
+      ],
+      "questions": []
+    },
+    "N02": {
+      "prerequisites": [
+        "N01"
+      ],
+      "questions": []
+    },
+    "M01": {
+      "prerequisites": [
+        "P01",
+        "F01"
+      ],
+      "questions": []
+    },
+    "K01": {
+      "prerequisites": [
+        "P01",
+        "F06"
+      ],
+      "questions": []
+    },
+    "brick.joint": {
+      "prerequisites": [
+        "brick.profile",
+        "brick.placement"
+      ],
+      "questions": []
+    },
+    "metal.joint": {
+      "prerequisites": [
+        "metal.profile",
+        "metal.placement"
+      ],
+      "questions": []
+    },
+    "polymer.joint": {
+      "prerequisites": [
+        "polymer.profile",
+        "polymer.placement"
+      ],
+      "questions": []
+    },
+    "fabric.joint": {
+      "prerequisites": [
+        "fabric.profile",
+        "fabric.placement"
+      ],
+      "questions": []
+    },
+    "N03": {
+      "prerequisites": [
+        "N02"
+      ],
+      "questions": []
+    },
+    "N06": {
+      "prerequisites": [
+        "N02",
+        "F04"
+      ],
+      "questions": []
+    },
+    "P02": {
+      "prerequisites": [
+        "P01",
+        "N02"
+      ],
+      "questions": []
+    },
+    "C02": {
+      "prerequisites": [
+        "C01",
+        "N02"
+      ],
+      "questions": []
+    },
+    "K02": {
+      "prerequisites": [
+        "K01"
+      ],
+      "questions": []
+    },
+    "K03": {
+      "prerequisites": [
+        "K01"
+      ],
+      "questions": []
+    },
+    "brick.history": {
+      "prerequisites": [
+        "brick.joint"
+      ],
+      "questions": []
+    },
+    "metal.history": {
+      "prerequisites": [
+        "metal.joint"
+      ],
+      "questions": []
+    },
+    "polymer.history": {
+      "prerequisites": [
+        "polymer.joint"
+      ],
+      "questions": []
+    },
+    "fabric.history": {
+      "prerequisites": [
+        "fabric.joint"
+      ],
+      "questions": []
+    },
+    "N04": {
+      "prerequisites": [
+        "N03"
+      ],
+      "questions": []
+    },
+    "N05": {
+      "prerequisites": [
+        "N03"
+      ],
+      "questions": []
+    },
+    "N07": {
+      "prerequisites": [
+        "N03",
+        "N06"
+      ],
+      "questions": []
+    },
+    "P03": {
+      "prerequisites": [
+        "P02"
+      ],
+      "questions": []
+    },
+    "P04": {
+      "prerequisites": [
+        "P02"
+      ],
+      "questions": []
+    },
+    "C03": {
+      "prerequisites": [
+        "C02"
+      ],
+      "questions": []
+    },
+    "V06": {
+      "prerequisites": [
+        "C02",
+        "F09"
+      ],
+      "questions": []
+    },
+    "B03": {
+      "prerequisites": [
+        "B02",
+        "F08",
+        "brick.history"
+      ],
+      "questions": []
+    },
+    "metal.form": {
+      "prerequisites": [
+        "metal.history",
+        "F09"
+      ],
+      "questions": []
+    },
+    "polymer.form": {
+      "prerequisites": [
+        "polymer.history",
+        "F09"
+      ],
+      "questions": []
+    },
+    "fabric.form": {
+      "prerequisites": [
+        "fabric.history",
+        "F09"
+      ],
+      "questions": []
+    },
+    "V05": {
+      "prerequisites": [
+        "P03",
+        "V01"
+      ],
+      "questions": []
+    },
+    "P05": {
+      "prerequisites": [
+        "P03",
+        "P04",
+        "N06"
+      ],
+      "questions": []
+    },
+    "M02": {
+      "prerequisites": [
+        "M01",
+        "P04"
+      ],
+      "questions": []
+    },
+    "C04": {
+      "prerequisites": [
+        "P03",
+        "C03"
+      ],
+      "questions": []
+    },
+    "C07": {
+      "prerequisites": [
+        "C03"
+      ],
+      "questions": []
+    },
+    "C08": {
+      "prerequisites": [
+        "P04",
+        "C03"
+      ],
+      "questions": []
+    },
+    "V07": {
+      "prerequisites": [
+        "V06",
+        "P01"
+      ],
+      "questions": []
+    },
+    "brick.form": {
+      "prerequisites": [
+        "brick.history",
+        "B03",
+        "F09"
+      ],
+      "questions": []
+    },
+    "metal.r_contract": {
+      "prerequisites": [
+        "metal.form"
+      ],
+      "questions": []
+    },
+    "polymer.r_contract": {
+      "prerequisites": [
+        "polymer.form"
+      ],
+      "questions": []
+    },
+    "fabric.r_contract": {
+      "prerequisites": [
+        "fabric.form"
+      ],
+      "questions": []
+    },
+    "M03": {
+      "prerequisites": [
+        "M02",
+        "P03"
+      ],
+      "questions": []
+    },
+    "M04": {
+      "prerequisites": [
+        "N05",
+        "M02"
+      ],
+      "questions": []
+    },
+    "C05": {
+      "prerequisites": [
+        "C04",
+        "N06"
+      ],
+      "questions": []
+    },
+    "C09": {
+      "prerequisites": [
+        "C08"
+      ],
+      "questions": []
+    },
+    "V02": {
+      "prerequisites": [
+        "V01",
+        "C08"
+      ],
+      "questions": []
+    },
+    "brick.r_contract": {
+      "prerequisites": [
+        "brick.form"
+      ],
+      "questions": []
+    },
+    "metal.r_capture": {
+      "prerequisites": [
+        "metal.r_contract"
+      ],
+      "questions": [
+        "metal.RESPONSE",
+        "metal.LOBE"
+      ]
+    },
+    "metal.r_ids": {
+      "prerequisites": [
+        "metal.r_contract"
+      ],
+      "questions": [
+        "metal.STACK"
+      ]
+    },
+    "polymer.r_capture": {
+      "prerequisites": [
+        "polymer.r_contract"
+      ],
+      "questions": [
+        "polymer.RESPONSE",
+        "polymer.LOBE"
+      ]
+    },
+    "polymer.r_ids": {
+      "prerequisites": [
+        "polymer.r_contract"
+      ],
+      "questions": [
+        "polymer.STACK"
+      ]
+    },
+    "fabric.r_capture": {
+      "prerequisites": [
+        "fabric.r_contract"
+      ],
+      "questions": [
+        "fabric.RESPONSE",
+        "fabric.LOBE"
+      ]
+    },
+    "fabric.r_ids": {
+      "prerequisites": [
+        "fabric.r_contract"
+      ],
+      "questions": [
+        "fabric.STACK"
+      ]
+    },
+    "C06": {
+      "prerequisites": [
+        "C05"
+      ],
+      "questions": []
+    },
+    "V03": {
+      "prerequisites": [
+        "V02",
+        "C09"
+      ],
+      "questions": []
+    },
+    "V04": {
+      "prerequisites": [
+        "V02",
+        "C07"
+      ],
+      "questions": []
+    },
+    "V08": {
+      "prerequisites": [
+        "V02",
+        "C04"
+      ],
+      "questions": []
+    },
+    "brick.r_capture": {
+      "prerequisites": [
+        "brick.r_contract"
+      ],
+      "questions": [
+        "brick.RESPONSE",
+        "brick.LOBE"
+      ]
+    },
+    "brick.r_ids": {
+      "prerequisites": [
+        "brick.r_contract"
+      ],
+      "questions": [
+        "brick.STACK"
+      ]
+    },
+    "metal.r_pigment": {
+      "prerequisites": [
+        "metal.r_capture",
+        "metal.r_ids"
+      ],
+      "questions": []
+    },
+    "metal.r_optics": {
+      "prerequisites": [
+        "metal.r_capture",
+        "metal.r_ids"
+      ],
+      "questions": []
+    },
+    "metal.r_relief": {
+      "prerequisites": [
+        "metal.r_ids",
+        "metal.r_capture"
+      ],
+      "questions": []
+    },
+    "metal.r_event": {
+      "prerequisites": [
+        "metal.r_ids"
+      ],
+      "questions": [
+        "metal.CHANGE"
+      ]
+    },
+    "polymer.r_pigment": {
+      "prerequisites": [
+        "polymer.r_capture",
+        "polymer.r_ids"
+      ],
+      "questions": []
+    },
+    "polymer.r_optics": {
+      "prerequisites": [
+        "polymer.r_capture",
+        "polymer.r_ids"
+      ],
+      "questions": []
+    },
+    "polymer.r_relief": {
+      "prerequisites": [
+        "polymer.r_ids",
+        "polymer.r_capture"
+      ],
+      "questions": []
+    },
+    "polymer.r_event": {
+      "prerequisites": [
+        "polymer.r_ids"
+      ],
+      "questions": [
+        "polymer.CHANGE"
+      ]
+    },
+    "fabric.r_pigment": {
+      "prerequisites": [
+        "fabric.r_capture",
+        "fabric.r_ids"
+      ],
+      "questions": []
+    },
+    "fabric.r_optics": {
+      "prerequisites": [
+        "fabric.r_capture",
+        "fabric.r_ids"
+      ],
+      "questions": []
+    },
+    "fabric.r_relief": {
+      "prerequisites": [
+        "fabric.r_ids",
+        "fabric.r_capture"
+      ],
+      "questions": []
+    },
+    "fabric.r_event": {
+      "prerequisites": [
+        "fabric.r_ids"
+      ],
+      "questions": [
+        "fabric.CHANGE"
+      ]
+    },
+    "C10": {
+      "prerequisites": [
+        "C06",
+        "C07",
+        "C09",
+        "P05"
+      ],
+      "questions": []
+    },
+    "V09": {
+      "prerequisites": [
+        "C06"
+      ],
+      "questions": []
+    },
+    "M05": {
+      "prerequisites": [
+        "C06",
+        "M03",
+        "N05"
+      ],
+      "questions": []
+    },
+    "B04": {
+      "prerequisites": [
+        "B03",
+        "F09",
+        "brick.form",
+        "brick.r_ids"
+      ],
+      "questions": [
+        "R06"
+      ]
+    },
+    "brick.r_pigment": {
+      "prerequisites": [
+        "brick.r_capture",
+        "brick.r_ids"
+      ],
+      "questions": [
+        "Q07"
+      ]
+    },
+    "brick.r_optics": {
+      "prerequisites": [
+        "brick.r_capture",
+        "brick.r_ids"
+      ],
+      "questions": []
+    },
+    "brick.r_relief": {
+      "prerequisites": [
+        "brick.r_ids",
+        "brick.r_capture"
+      ],
+      "questions": [
+        "R06"
+      ]
+    },
+    "brick.r_event": {
+      "prerequisites": [
+        "brick.r_ids"
+      ],
+      "questions": [
+        "brick.CHANGE"
+      ]
+    },
+    "metal.r_lobe": {
+      "prerequisites": [
+        "metal.r_optics",
+        "metal.r_relief"
+      ],
+      "questions": []
+    },
+    "metal.r_edge": {
+      "prerequisites": [
+        "metal.r_ids",
+        "metal.r_relief"
+      ],
+      "questions": []
+    },
+    "polymer.r_lobe": {
+      "prerequisites": [
+        "polymer.r_optics",
+        "polymer.r_relief"
+      ],
+      "questions": []
+    },
+    "polymer.r_edge": {
+      "prerequisites": [
+        "polymer.r_ids",
+        "polymer.r_relief"
+      ],
+      "questions": []
+    },
+    "fabric.r_lobe": {
+      "prerequisites": [
+        "fabric.r_optics",
+        "fabric.r_relief"
+      ],
+      "questions": []
+    },
+    "fabric.r_edge": {
+      "prerequisites": [
+        "fabric.r_ids",
+        "fabric.r_relief"
+      ],
+      "questions": []
+    },
+    "M06": {
+      "prerequisites": [
+        "M04",
+        "M05"
+      ],
+      "questions": []
+    },
+    "B06": {
+      "prerequisites": [
+        "B02",
+        "brick.form",
+        "brick.r_pigment"
+      ],
+      "questions": [
+        "Q07"
+      ]
+    },
+    "B05": {
+      "prerequisites": [
+        "B04",
+        "brick.r_relief"
+      ],
+      "questions": []
+    },
+    "brick.r_lobe": {
+      "prerequisites": [
+        "brick.r_optics",
+        "brick.r_relief"
+      ],
+      "questions": []
+    },
+    "brick.r_edge": {
+      "prerequisites": [
+        "brick.r_ids",
+        "brick.r_relief"
+      ],
+      "questions": []
+    },
+    "metal.r_coating": {
+      "prerequisites": [
+        "metal.r_edge",
+        "metal.r_optics"
+      ],
+      "questions": []
+    },
+    "metal.r_dust": {
+      "prerequisites": [
+        "metal.r_event",
+        "metal.r_edge"
+      ],
+      "questions": []
+    },
+    "polymer.r_coating": {
+      "prerequisites": [
+        "polymer.r_edge",
+        "polymer.r_optics"
+      ],
+      "questions": []
+    },
+    "polymer.r_dust": {
+      "prerequisites": [
+        "polymer.r_event",
+        "polymer.r_edge"
+      ],
+      "questions": []
+    },
+    "fabric.r_coating": {
+      "prerequisites": [
+        "fabric.r_edge",
+        "fabric.r_optics"
+      ],
+      "questions": []
+    },
+    "fabric.r_dust": {
+      "prerequisites": [
+        "fabric.r_event",
+        "fabric.r_edge"
+      ],
+      "questions": []
+    },
+    "M07": {
+      "prerequisites": [
+        "M06"
+      ],
+      "questions": []
+    },
+    "M12": {
+      "prerequisites": [
+        "M06",
+        "V09",
+        "N03"
+      ],
+      "questions": []
+    },
+    "B07": {
+      "prerequisites": [
+        "B03",
+        "F09",
+        "brick.form",
+        "brick.r_lobe"
+      ],
+      "questions": []
+    },
+    "brick.r_coating": {
+      "prerequisites": [
+        "brick.r_edge",
+        "brick.r_optics"
+      ],
+      "questions": []
+    },
+    "brick.r_dust": {
+      "prerequisites": [
+        "brick.r_event",
+        "brick.r_edge"
+      ],
+      "questions": []
+    },
+    "metal.r_water": {
+      "prerequisites": [
+        "metal.r_event",
+        "metal.r_coating"
+      ],
+      "questions": []
+    },
+    "polymer.r_water": {
+      "prerequisites": [
+        "polymer.r_event",
+        "polymer.r_coating"
+      ],
+      "questions": []
+    },
+    "fabric.r_water": {
+      "prerequisites": [
+        "fabric.r_event",
+        "fabric.r_coating"
+      ],
+      "questions": []
+    },
+    "M08": {
+      "prerequisites": [
+        "M07",
+        "N07",
+        "C10",
+        "N04",
+        "M12"
+      ],
+      "questions": []
+    },
+    "M09": {
+      "prerequisites": [
+        "M07",
+        "C10",
+        "V05",
+        "M12"
+      ],
+      "questions": []
+    },
+    "brick.r_water": {
+      "prerequisites": [
+        "brick.r_event",
+        "brick.r_coating"
+      ],
+      "questions": []
+    },
+    "metal.r_mix": {
+      "prerequisites": [
+        "metal.r_pigment",
+        "metal.r_lobe",
+        "metal.r_dust",
+        "metal.r_water",
+        "metal.r_coating"
+      ],
+      "questions": []
+    },
+    "polymer.r_mix": {
+      "prerequisites": [
+        "polymer.r_pigment",
+        "polymer.r_lobe",
+        "polymer.r_dust",
+        "polymer.r_water",
+        "polymer.r_coating"
+      ],
+      "questions": []
+    },
+    "fabric.r_mix": {
+      "prerequisites": [
+        "fabric.r_pigment",
+        "fabric.r_lobe",
+        "fabric.r_dust",
+        "fabric.r_water",
+        "fabric.r_coating"
+      ],
+      "questions": []
+    },
+    "M10": {
+      "prerequisites": [
+        "M09",
+        "M08"
+      ],
+      "questions": []
+    },
+    "brick.r_mix": {
+      "prerequisites": [
+        "brick.r_pigment",
+        "brick.r_lobe",
+        "brick.r_dust",
+        "brick.r_water",
+        "brick.r_coating",
+        "B04",
+        "B05",
+        "B06",
+        "B07"
+      ],
+      "questions": []
+    },
+    "metal.r_angles": {
+      "prerequisites": [
+        "metal.r_mix"
+      ],
+      "questions": []
+    },
+    "polymer.r_angles": {
+      "prerequisites": [
+        "polymer.r_mix"
+      ],
+      "questions": []
+    },
+    "fabric.r_angles": {
+      "prerequisites": [
+        "fabric.r_mix"
+      ],
+      "questions": []
+    },
+    "M11": {
+      "prerequisites": [
+        "M10"
+      ],
+      "questions": []
+    },
+    "brick.r_angles": {
+      "prerequisites": [
+        "brick.r_mix"
+      ],
+      "questions": []
+    },
+    "metal.r_filter": {
+      "prerequisites": [
+        "metal.r_angles"
+      ],
+      "questions": []
+    },
+    "polymer.r_filter": {
+      "prerequisites": [
+        "polymer.r_angles"
+      ],
+      "questions": []
+    },
+    "fabric.r_filter": {
+      "prerequisites": [
+        "fabric.r_angles"
+      ],
+      "questions": []
+    },
+    "brick.r_filter": {
+      "prerequisites": [
+        "brick.r_angles"
+      ],
+      "questions": []
+    },
+    "metal.r_pack": {
+      "prerequisites": [
+        "metal.r_filter"
+      ],
+      "questions": []
+    },
+    "polymer.r_pack": {
+      "prerequisites": [
+        "polymer.r_filter"
+      ],
+      "questions": []
+    },
+    "fabric.r_pack": {
+      "prerequisites": [
+        "fabric.r_filter"
+      ],
+      "questions": []
+    },
+    "brick.r_pack": {
+      "prerequisites": [
+        "brick.r_filter"
+      ],
+      "questions": []
+    },
+    "metal.finish": {
+      "prerequisites": [
+        "metal.form",
+        "metal.r_pack"
+      ],
+      "questions": []
+    },
+    "polymer.finish": {
+      "prerequisites": [
+        "polymer.form",
+        "polymer.r_pack"
+      ],
+      "questions": []
+    },
+    "fabric.finish": {
+      "prerequisites": [
+        "fabric.form",
+        "fabric.r_pack"
+      ],
+      "questions": []
+    },
+    "brick.finish": {
+      "prerequisites": [
+        "brick.form",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "brick.r_pack"
+      ],
+      "questions": [
+        "R06",
+        "Q07"
+      ]
+    },
+    "metal.transfer": {
+      "prerequisites": [
+        "metal.finish"
+      ],
+      "questions": []
+    },
+    "polymer.transfer": {
+      "prerequisites": [
+        "polymer.finish"
+      ],
+      "questions": []
+    },
+    "fabric.transfer": {
+      "prerequisites": [
+        "fabric.finish"
+      ],
+      "questions": []
+    },
+    "B08": {
+      "prerequisites": [
+        "B05",
+        "B06",
+        "B07",
+        "brick.finish"
+      ],
+      "questions": []
+    },
+    "metal.cook": {
+      "prerequisites": [
+        "metal.transfer"
+      ],
+      "questions": []
+    },
+    "polymer.cook": {
+      "prerequisites": [
+        "polymer.transfer"
+      ],
+      "questions": []
+    },
+    "fabric.cook": {
+      "prerequisites": [
+        "fabric.transfer"
+      ],
+      "questions": []
+    },
+    "brick.transfer": {
+      "prerequisites": [
+        "brick.finish",
+        "B08"
+      ],
+      "questions": []
+    },
+    "metal.r_runtime": {
+      "prerequisites": [
+        "metal.cook",
+        "metal.r_pack"
+      ],
+      "questions": []
+    },
+    "polymer.r_runtime": {
+      "prerequisites": [
+        "polymer.cook",
+        "polymer.r_pack"
+      ],
+      "questions": []
+    },
+    "fabric.r_runtime": {
+      "prerequisites": [
+        "fabric.cook",
+        "fabric.r_pack"
+      ],
+      "questions": []
+    },
+    "B09": {
+      "prerequisites": [
+        "B08",
+        "F09",
+        "brick.transfer"
+      ],
+      "questions": []
+    },
+    "metal.repeat": {
+      "prerequisites": [
+        "metal.cook",
+        "metal.r_runtime"
+      ],
+      "questions": []
+    },
+    "polymer.repeat": {
+      "prerequisites": [
+        "polymer.cook",
+        "polymer.r_runtime"
+      ],
+      "questions": []
+    },
+    "fabric.repeat": {
+      "prerequisites": [
+        "fabric.cook",
+        "fabric.r_runtime"
+      ],
+      "questions": []
+    },
+    "brick.cook": {
+      "prerequisites": [
+        "brick.transfer",
+        "B09"
+      ],
+      "questions": []
+    },
+    "metal.r_encounter": {
+      "prerequisites": [
+        "metal.repeat",
+        "metal.r_runtime"
+      ],
+      "questions": []
+    },
+    "polymer.r_encounter": {
+      "prerequisites": [
+        "polymer.repeat",
+        "polymer.r_runtime"
+      ],
+      "questions": []
+    },
+    "fabric.r_encounter": {
+      "prerequisites": [
+        "fabric.repeat",
+        "fabric.r_runtime"
+      ],
+      "questions": []
+    },
+    "B10": {
+      "prerequisites": [
+        "B09",
+        "F04",
+        "brick.cook"
+      ],
+      "questions": []
+    },
+    "brick.r_runtime": {
+      "prerequisites": [
+        "brick.cook",
+        "brick.r_pack"
+      ],
+      "questions": []
+    },
+    "metal.decision": {
+      "prerequisites": [
+        "metal.repeat",
+        "metal.r_encounter"
+      ],
+      "questions": []
+    },
+    "polymer.decision": {
+      "prerequisites": [
+        "polymer.repeat",
+        "polymer.r_encounter"
+      ],
+      "questions": []
+    },
+    "fabric.decision": {
+      "prerequisites": [
+        "fabric.repeat",
+        "fabric.r_encounter"
+      ],
+      "questions": []
+    },
+    "brick.repeat": {
+      "prerequisites": [
+        "brick.cook",
+        "B10",
+        "brick.r_runtime"
+      ],
+      "questions": []
+    },
+    "K04": {
+      "prerequisites": [
+        "K01",
+        "metal.decision"
+      ],
+      "questions": []
+    },
+    "V11": {
+      "prerequisites": [
+        "V02",
+        "F06",
+        "polymer.decision"
+      ],
+      "questions": []
+    },
+    "V12": {
+      "prerequisites": [
+        "V02",
+        "V04",
+        "fabric.decision"
+      ],
+      "questions": []
+    },
+    "V13": {
+      "prerequisites": [
+        "V05",
+        "F06",
+        "fabric.decision"
+      ],
+      "questions": []
+    },
+    "brick.r_encounter": {
+      "prerequisites": [
+        "brick.repeat",
+        "brick.r_runtime"
+      ],
+      "questions": []
+    },
+    "V10": {
+      "prerequisites": [
+        "V11",
+        "V12",
+        "V13",
+        "C10",
+        "V03",
+        "V04",
+        "V05",
+        "V07",
+        "V08",
+        "V09"
+      ],
+      "questions": []
+    },
+    "B11": {
+      "prerequisites": [
+        "B10",
+        "V13",
+        "brick.repeat"
+      ],
+      "questions": []
+    },
+    "brick.decision": {
+      "prerequisites": [
+        "brick.repeat",
+        "B11",
+        "brick.r_encounter"
+      ],
+      "questions": [
+        "Q10"
+      ]
+    },
+    "K05": {
+      "prerequisites": [
+        "K02",
+        "K03",
+        "K04",
+        "B10",
+        "brick.decision"
+      ],
+      "questions": []
+    },
+    "K06": {
+      "prerequisites": [
+        "K05",
+        "M11",
+        "B11"
+      ],
+      "questions": []
+    },
+    "K07": {
+      "prerequisites": [
+        "K06"
+      ],
+      "questions": []
+    },
+    "K09": {
+      "prerequisites": [
+        "K06",
+        "V07"
+      ],
+      "questions": []
+    },
+    "K08": {
+      "prerequisites": [
+        "K07"
+      ],
+      "questions": []
+    },
+    "S01": {
+      "prerequisites": [
+        "K08",
+        "K09",
+        "V10",
+        "M12"
+      ],
+      "questions": []
+    },
+    "S02": {
+      "prerequisites": [
+        "S01",
+        "M08"
+      ],
+      "questions": []
+    },
+    "S03": {
+      "prerequisites": [
+        "S02"
+      ],
+      "questions": []
+    },
+    "S04": {
+      "prerequisites": [
+        "S03"
+      ],
+      "questions": []
+    },
+    "S05": {
+      "prerequisites": [
+        "S04"
+      ],
+      "questions": []
+    },
+    "S06": {
+      "prerequisites": [
+        "S05",
+        "S03",
+        "S04"
+      ],
+      "questions": []
+    }
+  },
+  "eligible_pins": {
+    "F01": "f042d5fb273626d4068377958573d794c38c0b206b76e8603cb91385b490d8d3",
+    "F02": "69f14e405f4d4aa28b97f82f45bad63dfb5e94176e38d0e5eac5b813b6bc7e15"
+  },
+  "review_complete": false,
+  "published": false,
+  "scope": "Offline planner. Revisions, reviews and observations need trusted owners. No external execution or release."
+}

@@ -1,0 +1,65 @@
+{
+  "conditions": "Fixed grid of 256 by 256 candidate locations, one 1600 mm square test patch, nearest reads after 2 by 2 box filtering. Strict > 0.5 comparison. Analytical test uses 0 < inward margin <= 12 mm.",
+  "results": [
+    {
+      "width": 256,
+      "mean_weight": 0.3125,
+      "fraction_over_half": 0.3125,
+      "fraction_equal_half": 0.0,
+      "reference_anchors": 20480,
+      "mask_anchors": 20480,
+      "missed": 0,
+      "outside": 0
+    },
+    {
+      "width": 128,
+      "mean_weight": 0.3125,
+      "fraction_over_half": 0.03125,
+      "fraction_equal_half": 0.5625,
+      "reference_anchors": 20480,
+      "mask_anchors": 2048,
+      "missed": 18944,
+      "outside": 512
+    },
+    {
+      "width": 64,
+      "mean_weight": 0.3125,
+      "fraction_over_half": 0.0,
+      "fraction_equal_half": 0.625,
+      "reference_anchors": 20480,
+      "mask_anchors": 0,
+      "missed": 20480,
+      "outside": 0
+    },
+    {
+      "width": 32,
+      "mean_weight": 0.3125,
+      "fraction_over_half": 0.0,
+      "fraction_equal_half": 0.0,
+      "reference_anchors": 20480,
+      "mask_anchors": 0,
+      "missed": 20480,
+      "outside": 0
+    },
+    {
+      "width": 16,
+      "mean_weight": 0.3125,
+      "fraction_over_half": 0.0,
+      "fraction_equal_half": 0.0,
+      "reference_anchors": 20480,
+      "mask_anchors": 0,
+      "missed": 20480,
+      "outside": 0
+    },
+    {
+      "width": 8,
+      "mean_weight": 0.3125,
+      "fraction_over_half": 0.0,
+      "fraction_equal_half": 0.0,
+      "reference_anchors": 20480,
+      "mask_anchors": 0,
+      "missed": 20480,
+      "outside": 0
+    }
+  ]
+}

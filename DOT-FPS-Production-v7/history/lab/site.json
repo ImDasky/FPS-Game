@@ -1,0 +1,17 @@
+{
+ "id":"depot.west.07",
+ "scope":"Synthetic side wall fixture. All distances are millimetres. Sequence indexes are authored episodes, not measured dates.",
+ "width":3000,"height":1400,"cut_x":1500,"cut_z":700,"seed":773,
+ "lots":[[0,"A",1.0],[6,"B",0.82],[10,"C",1.08]],
+ "paint_to":434,"panel":[360,650,1040,1190],
+ "events":[
+  {"id":"liner","tick":0,"kind":"install"},
+  {"id":"sign","tick":1,"kind":"paint"},
+  {"id":"seep","tick":2,"kind":"leak","source":"coping-lap-07","x":1468,"wind":0.058,"dose":1.0},
+  {"id":"rub","tick":3,"kind":"contact","x":2210,"z":320},
+  {"id":"renew","tick":4,"kind":"repair","cells":["08.07","08.08","09.07","07.07","07.08"]},
+  {"id":"loss","tick":5,"kind":"spall","x":2170,"z":842,"radius":41,"receiver":"apron"},
+  {"id":"rain","tick":6,"kind":"pulse","source":"coping-lap-07","x":1468,"wind":0.058,"dose":0.86},
+  {"id":"clear","tick":7,"kind":"dry"}
+ ]
+}

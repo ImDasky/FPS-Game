@@ -1,0 +1,60 @@
+# Original project files
+
+Located 54 of 54 named files. Each link opens the local copy. The inventory includes the parent backup and the separate depot overview.
+
+| File | Bytes |
+|---|---:|
+| [FPS-Production-Research.md](../History/Originals/FPS-Production-Research.md) | 31,872 |
+| [FPS-Pilot.json](../History/Originals/FPS-Pilot.json) | 37,996 |
+| [FPS-Source-Asset-Workshop.md](../History/Originals/FPS-Source-Asset-Workshop.md) | 14,355 |
+| [FPS-Reference-01.md](../History/Originals/FPS-Reference-01.md) | 59,313 |
+| [DOT-Reference-01.zip](../History/Originals/DOT-Reference-01.zip) | 45,699 |
+| [FPS-Primitives-02.md](../History/Originals/FPS-Primitives-02.md) | 60,595 |
+| [DOT-Primitives-02.zip](../History/Originals/DOT-Primitives-02.zip) | 7,660,991 |
+| [FPS-Primitive-Fields.png](../History/Originals/FPS-Primitive-Fields.png) | 434,532 |
+| [FPS-Procedural-Tools-03.md](../History/Originals/FPS-Procedural-Tools-03.md) | 62,855 |
+| [DOT-Procedural-Tools-03.zip](../History/Originals/DOT-Procedural-Tools-03.zip) | 3,599,378 |
+| [FPS-Depot-03.png](../History/Originals/FPS-Depot-03.png) | 2,721,111 |
+| [Brick-Comparison.html](../History/Originals/Brick-Comparison.html) | 28,366,480 |
+| [Original-Clay.png](../History/Originals/Original-Clay.png) | 1,526,270 |
+| [Revised-Clay.png](../History/Originals/Revised-Clay.png) | 1,800,587 |
+| [Depot-Relief.glb](../History/Originals/Depot-Relief.glb) | 27,025,276 |
+| [Brick-Relief.png](../History/Originals/Brick-Relief.png) | 2,581,040 |
+| [DOT-Brick-Workflow-031.md](../History/Originals/DOT-Brick-Workflow-031.md) | 15,025 |
+| [DOT-Brick-Relief-031.zip](../History/Originals/DOT-Brick-Relief-031.zip) | 213,851,906 |
+| [DOT-Surface-Review.html](../History/Originals/DOT-Surface-Review.html) | 30,262,886 |
+| [DOT-FPS-Production-v2.zip](../History/Originals/DOT-FPS-Production-v2.zip) | 133,982,479 |
+| [Physical-Surfaces-031.md](../History/Originals/Physical-Surfaces-031.md) | 43,336 |
+| [Surface-Studies.png](../History/Originals/Surface-Studies.png) | 3,194,513 |
+| [Response-Lab-032.html](../History/Originals/Response-Lab-032.html) | 24,368,486 |
+| [Material-Response-032.md](../History/Originals/Material-Response-032.md) | 85,669 |
+| [DOT-FPS-Production-v3.zip](../History/Originals/DOT-FPS-Production-v3.zip) | 242,834,272 |
+| [Response-Study-032.png](../History/Originals/Response-Study-032.png) | 1,866,101 |
+| [DOT-FPS-Continue-032.zip](../History/Archives/DOT-FPS-Continue-032.zip) | 496,157,625 |
+| [History-Lab-033.html](../History/Originals/History-Lab-033.html) | 13,554,563 |
+| [History-Study-033.png](../History/Originals/History-Study-033.png) | 4,567,956 |
+| [Environmental-History-033.md](../History/Originals/Environmental-History-033.md) | 63,758 |
+| [DOT-FPS-Production-v4.zip](../History/Archives/DOT-FPS-Production-v4.zip) | 364,300,154 |
+| [Junction-Lab-034.html](../History/Originals/Junction-Lab-034.html) | 6,367,071 |
+| [Physical-Assembly-034.md](../History/Originals/Physical-Assembly-034.md) | 59,158 |
+| [Gate-03-Assembly.blend](../History/Layouts/Gate-03-Assembly.blend) | 144,216,361 |
+| [Junction-Study-034.png](../History/Originals/Junction-Study-034.png) | 4,906,005 |
+| [DOT-FPS-Production-v5.zip](../History/Archives/DOT-FPS-Production-v5.zip) | 403,003,590 |
+| [Kit-Lab-035.html](../History/Originals/Kit-Lab-035.html) | 8,491,129 |
+| [Modular-Architecture-035.md](../History/Originals/Modular-Architecture-035.md) | 61,555 |
+| [Freight-Yard-Scenes-035.zip](../History/Archives/Freight-Yard-Scenes-035.zip) | 427,610,117 |
+| [Kit-Study-035.png](../History/Originals/Kit-Study-035.png) | 5,833,108 |
+| [DOT-FPS-Production-v6.zip](../History/Archives/DOT-FPS-Production-v6.zip) | 449,053,896 |
+| [Depot-Detail-Lab.html](../History/Depot-Detail-Workshop/Depot-Detail-Lab.html) | 10,817,131 |
+| [DOT-Visual-Review.md](../History/Depot-Detail-Workshop/DOT-Visual-Review.md) | 23,378 |
+| [Depot-Detail-Workshop.zip](../History/Archives/Depot-Detail-Workshop.zip) | 327,996,555 |
+| [Depot-Part-Review.html](../History/DOT-Window-Workshop/Depot-Part-Review.html) | 8,410,904 |
+| [DOT-Part-Audit.md](../History/DOT-Window-Workshop/DOT-Part-Audit.md) | 12,195 |
+| [DOT-Window-Workshop.zip](../History/Archives/DOT-Window-Workshop.zip) | 452,708,477 |
+| [Depot-Remediation.html](../DOT-FPS-Production-v7/remediation/Depot-Remediation.html) | 17,063,010 |
+| [Freight-A-Clearance.png](../DOT-FPS-Production-v7/remediation/Freight-A-Clearance.png) | 4,332,026 |
+| [Freight-Repaired-A.blend](../Freight-Repaired-A.blend) | 529,830,871 |
+| [DOT-FPS-Production-v7.zip](../DOT-FPS-Production-v7.zip) | 530,598,019 |
+| [Depot-Detail-Study.png](../History/Depot-Detail-Workshop/Depot-Detail-Study.png) | 5,877,348 |
+| [Window-Frame-Study.png](../History/DOT-Window-Workshop/Window-Frame-Study.png) | 4,728,246 |
+| [Depot-Remediation.png](../DOT-FPS-Production-v7/remediation/Depot-Remediation.png) | 7,211,746 |

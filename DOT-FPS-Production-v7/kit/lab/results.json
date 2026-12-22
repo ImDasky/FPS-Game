@@ -1,0 +1,66 @@
+{
+  "transfer": {
+    "changed": [
+      "service"
+    ],
+    "stable": [
+      "desk",
+      "east",
+      "freight",
+      "west"
+    ],
+    "moved": [
+      "desk",
+      "freight",
+      "service"
+    ]
+  },
+  "stress": {
+    "layouts": 72,
+    "tested": "b03c4d82efa6c7f6e7bd10c3d63676f4f62e969e79909894494a42cb963da94b"
+  },
+  "A": {
+    "gates": {
+      "freight": {
+        "rays": 528,
+        "clear": 252,
+        "blocked": 276,
+        "screws": 9
+      },
+      "service": {
+        "rays": 528,
+        "clear": 252,
+        "blocked": 276,
+        "screws": 6
+      }
+    },
+    "pairs": 3404,
+    "peak_mm": 0.000476837158203125,
+    "faces": 2975714,
+    "sha256": "5ae07fcf3436e6aaef0196fa3d794ca9573e1f706417e18f0ad5d664c49d26d4",
+    "wrapped": 34,
+    "panels": 5
+  },
+  "B": {
+    "gates": {
+      "service": {
+        "rays": 528,
+        "clear": 228,
+        "blocked": 300,
+        "screws": 7
+      },
+      "freight": {
+        "rays": 528,
+        "clear": 252,
+        "blocked": 276,
+        "screws": 9
+      }
+    },
+    "pairs": 3404,
+    "peak_mm": 0.0003116730070906074,
+    "faces": 2937016,
+    "sha256": "b02aecee3251b9f2bb272c0a5712787674505de221e396a410278f2571a9659e",
+    "wrapped": 34,
+    "panels": 5
+  }
+}

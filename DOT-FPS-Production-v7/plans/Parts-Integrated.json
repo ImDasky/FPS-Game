@@ -1,0 +1,1392 @@
+{
+  "yard.qa_ground": {
+    "id": "yard.qa_ground",
+    "title": "03.5 • Inspect ground",
+    "actor": "F",
+    "requires": [
+      "yard.k_fit",
+      "yard.k_view"
+    ],
+    "procedure": "Reconcile every part with the reopened A scene. Record the six specialist checks, supply group evidence and resolve all removals.",
+    "files": [
+      "ledger"
+    ],
+    "challenge": "Delete the grade change. A fixed puddle must fail. Repeat in a moving player view.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/qa_ground/01",
+      "03.5/qa_ground/02",
+      "03.5/qa_ground/03",
+      "03.5/qa_ground/04",
+      "03.5/qa_ground/05",
+      "03.5/qa_ground/06"
+    ],
+    "scope": "evidence/yard.qa_ground/",
+    "discipline": "Assembly",
+    "part_review": {
+      "group": "ground",
+      "counts": {
+        "added": 835,
+        "revised": 6,
+        "removed": 435,
+        "same": 1
+      },
+      "scene": "991f83b836e5e33e82449c33b5166fbf6ee06de1b277dd552cfd2625dfa3b7b0",
+      "draft": "python -B -m remediation.bridge --draft \"ground\"",
+      "preserved": false
+    },
+    "regressions": [
+      {
+        "id": "PART-SCOPE",
+        "owner": "assembly",
+        "tasks": [
+          "yard.qa_ground",
+          "yard.qa_barriers",
+          "yard.qa_lining",
+          "yard.qa_interior",
+          "yard.qa_services",
+          "yard.qa_roof",
+          "yard.qa_upper_glass",
+          "yard.qa_lights",
+          "yard.qa_signs",
+          "yard.qa_context",
+          "yard.qa_masonry",
+          "yard.qa_concrete",
+          "yard.qa_switch",
+          "yard.qa_meter",
+          "yard.qa_window",
+          "yard.qa_office_trim",
+          "yard.qa_room",
+          "yard.qa_reflection",
+          "yard.qa_vents",
+          "yard.qa_structure"
+        ],
+        "fault": "A wide view hides an omitted or orphaned component.",
+        "control": "Omit one part or supply a duplicate capture under a new filename. Require the submission to fail.",
+        "receiver": "Reopen the saved revision, reconcile both sides and retest the downstream use."
+      },
+      {
+        "id": "PART-WATER",
+        "owner": "assembly",
+        "tasks": [
+          "yard.qa_ground"
+        ],
+        "fault": "The puddle remains after its basin has been filled.",
+        "control": "Set the paving to the flat control. Any wet face fails.",
+        "receiver": "Reopen the saved revision, reconcile both sides and retest the downstream use."
+      }
+    ]
+  },
+  "yard.qa_barriers": {
+    "id": "yard.qa_barriers",
+    "title": "03.5 • Inspect barriers",
+    "actor": "F",
+    "requires": [
+      "yard.k_fit",
+      "yard.k_view"
+    ],
+    "procedure": "Reconcile every part with the reopened A scene. Record the six specialist checks, supply group evidence and resolve all removals.",
+    "files": [
+      "ledger"
+    ],
+    "challenge": "Swap impact side. A dent that leaves its abrasion behind must fail.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/qa_barriers/01",
+      "03.5/qa_barriers/02",
+      "03.5/qa_barriers/03",
+      "03.5/qa_barriers/04",
+      "03.5/qa_barriers/05",
+      "03.5/qa_barriers/06"
+    ],
+    "scope": "evidence/yard.qa_barriers/",
+    "discipline": "Assembly",
+    "part_review": {
+      "group": "barriers",
+      "counts": {
+        "same": 12,
+        "added": 176,
+        "removed": 24,
+        "revised": 2
+      },
+      "scene": "991f83b836e5e33e82449c33b5166fbf6ee06de1b277dd552cfd2625dfa3b7b0",
+      "draft": "python -B -m remediation.bridge --draft \"barriers\"",
+      "preserved": false
+    },
+    "regressions": [
+      {
+        "id": "PART-SCOPE",
+        "owner": "assembly",
+        "tasks": [
+          "yard.qa_ground",
+          "yard.qa_barriers",
+          "yard.qa_lining",
+          "yard.qa_interior",
+          "yard.qa_services",
+          "yard.qa_roof",
+          "yard.qa_upper_glass",
+          "yard.qa_lights",
+          "yard.qa_signs",
+          "yard.qa_context",
+          "yard.qa_masonry",
+          "yard.qa_concrete",
+          "yard.qa_switch",
+          "yard.qa_meter",
+          "yard.qa_window",
+          "yard.qa_office_trim",
+          "yard.qa_room",
+          "yard.qa_reflection",
+          "yard.qa_vents",
+          "yard.qa_structure"
+        ],
+        "fault": "A wide view hides an omitted or orphaned component.",
+        "control": "Omit one part or supply a duplicate capture under a new filename. Require the submission to fail.",
+        "receiver": "Reopen the saved revision, reconcile both sides and retest the downstream use."
+      }
+    ]
+  },
+  "yard.qa_lining": {
+    "id": "yard.qa_lining",
+    "title": "03.5 • Inspect lining",
+    "actor": "F",
+    "requires": [
+      "yard.k_fit",
+      "yard.k_view"
+    ],
+    "procedure": "Reconcile every part with the reopened A scene. Record the six specialist checks, supply group evidence and resolve all removals.",
+    "files": [
+      "ledger"
+    ],
+    "challenge": "Hide colored trim. Retain the reveal and exact passage in clay and both travel directions.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/qa_lining/01",
+      "03.5/qa_lining/02",
+      "03.5/qa_lining/03",
+      "03.5/qa_lining/04",
+      "03.5/qa_lining/05",
+      "03.5/qa_lining/06"
+    ],
+    "scope": "evidence/yard.qa_lining/",
+    "discipline": "Assembly",
+    "part_review": {
+      "group": "lining",
+      "counts": {
+        "added": 160,
+        "same": 125,
+        "revised": 42
+      },
+      "scene": "991f83b836e5e33e82449c33b5166fbf6ee06de1b277dd552cfd2625dfa3b7b0",
+      "draft": "python -B -m remediation.bridge --draft \"lining\"",
+      "preserved": false
+    },
+    "regressions": [
+      {
+        "id": "PART-SCOPE",
+        "owner": "assembly",
+        "tasks": [
+          "yard.qa_ground",
+          "yard.qa_barriers",
+          "yard.qa_lining",
+          "yard.qa_interior",
+          "yard.qa_services",
+          "yard.qa_roof",
+          "yard.qa_upper_glass",
+          "yard.qa_lights",
+          "yard.qa_signs",
+          "yard.qa_context",
+          "yard.qa_masonry",
+          "yard.qa_concrete",
+          "yard.qa_switch",
+          "yard.qa_meter",
+          "yard.qa_window",
+          "yard.qa_office_trim",
+          "yard.qa_room",
+          "yard.qa_reflection",
+          "yard.qa_vents",
+          "yard.qa_structure"
+        ],
+        "fault": "A wide view hides an omitted or orphaned component.",
+        "control": "Omit one part or supply a duplicate capture under a new filename. Require the submission to fail.",
+        "receiver": "Reopen the saved revision, reconcile both sides and retest the downstream use."
+      }
+    ]
+  },
+  "yard.qa_interior": {
+    "id": "yard.qa_interior",
+    "title": "03.5 • Inspect interior",
+    "actor": "F",
+    "requires": [
+      "yard.k_fit",
+      "yard.k_view"
+    ],
+    "procedure": "Reconcile every part with the reopened A scene. Record the six specialist checks, supply group evidence and resolve all removals.",
+    "files": [
+      "ledger"
+    ],
+    "challenge": "Cover the facade while reviewing interior crops. Reject repeated crate clusters or ambiguous targets.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/qa_interior/01",
+      "03.5/qa_interior/02",
+      "03.5/qa_interior/03",
+      "03.5/qa_interior/04",
+      "03.5/qa_interior/05",
+      "03.5/qa_interior/06"
+    ],
+    "scope": "evidence/yard.qa_interior/",
+    "discipline": "Assembly",
+    "part_review": {
+      "group": "interior",
+      "counts": {
+        "added": 1462,
+        "revised": 79,
+        "removed": 6,
+        "same": 42
+      },
+      "scene": "991f83b836e5e33e82449c33b5166fbf6ee06de1b277dd552cfd2625dfa3b7b0",
+      "draft": "python -B -m remediation.bridge --draft \"interior\"",
+      "preserved": false
+    },
+    "regressions": [
+      {
+        "id": "PART-SCOPE",
+        "owner": "assembly",
+        "tasks": [
+          "yard.qa_ground",
+          "yard.qa_barriers",
+          "yard.qa_lining",
+          "yard.qa_interior",
+          "yard.qa_services",
+          "yard.qa_roof",
+          "yard.qa_upper_glass",
+          "yard.qa_lights",
+          "yard.qa_signs",
+          "yard.qa_context",
+          "yard.qa_masonry",
+          "yard.qa_concrete",
+          "yard.qa_switch",
+          "yard.qa_meter",
+          "yard.qa_window",
+          "yard.qa_office_trim",
+          "yard.qa_room",
+          "yard.qa_reflection",
+          "yard.qa_vents",
+          "yard.qa_structure"
+        ],
+        "fault": "A wide view hides an omitted or orphaned component.",
+        "control": "Omit one part or supply a duplicate capture under a new filename. Require the submission to fail.",
+        "receiver": "Reopen the saved revision, reconcile both sides and retest the downstream use."
+      },
+      {
+        "id": "PART-LANE",
+        "owner": "assembly",
+        "tasks": [
+          "yard.qa_interior",
+          "yard.k_view",
+          "yard.k_runtime"
+        ],
+        "fault": "The door fits while the load behind it occupies the lane.",
+        "control": "Place a fence across the corridor and bisect the widest lane with a post. Inspect the actual movement envelope in both directions.",
+        "receiver": "Reopen the saved revision, reconcile both sides and retest the downstream use."
+      }
+    ]
+  },
+  "yard.qa_services": {
+    "id": "yard.qa_services",
+    "title": "03.5 • Inspect services",
+    "actor": "F",
+    "requires": [
+      "yard.k_fit",
+      "yard.k_view"
+    ],
+    "procedure": "Reconcile every part with the reopened A scene. Record the six specialist checks, supply group evidence and resolve all removals.",
+    "files": [
+      "ledger"
+    ],
+    "challenge": "Remove an attachment. A floating clamp or persistent active stain must fail.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/qa_services/01",
+      "03.5/qa_services/02",
+      "03.5/qa_services/03",
+      "03.5/qa_services/04",
+      "03.5/qa_services/05",
+      "03.5/qa_services/06"
+    ],
+    "scope": "evidence/yard.qa_services/",
+    "discipline": "Assembly",
+    "part_review": {
+      "group": "services",
+      "counts": {
+        "added": 276,
+        "revised": 55,
+        "same": 239
+      },
+      "scene": "991f83b836e5e33e82449c33b5166fbf6ee06de1b277dd552cfd2625dfa3b7b0",
+      "draft": "python -B -m remediation.bridge --draft \"services\"",
+      "preserved": false
+    },
+    "regressions": [
+      {
+        "id": "PART-SCOPE",
+        "owner": "assembly",
+        "tasks": [
+          "yard.qa_ground",
+          "yard.qa_barriers",
+          "yard.qa_lining",
+          "yard.qa_interior",
+          "yard.qa_services",
+          "yard.qa_roof",
+          "yard.qa_upper_glass",
+          "yard.qa_lights",
+          "yard.qa_signs",
+          "yard.qa_context",
+          "yard.qa_masonry",
+          "yard.qa_concrete",
+          "yard.qa_switch",
+          "yard.qa_meter",
+          "yard.qa_window",
+          "yard.qa_office_trim",
+          "yard.qa_room",
+          "yard.qa_reflection",
+          "yard.qa_vents",
+          "yard.qa_structure"
+        ],
+        "fault": "A wide view hides an omitted or orphaned component.",
+        "control": "Omit one part or supply a duplicate capture under a new filename. Require the submission to fail.",
+        "receiver": "Reopen the saved revision, reconcile both sides and retest the downstream use."
+      }
+    ]
+  },
+  "yard.qa_roof": {
+    "id": "yard.qa_roof",
+    "title": "03.5 • Inspect roof",
+    "actor": "F",
+    "requires": [
+      "yard.k_fit",
+      "yard.k_view"
+    ],
+    "procedure": "Reconcile every part with the reopened A scene. Record the six specialist checks, supply group evidence and resolve all removals.",
+    "files": [
+      "ledger"
+    ],
+    "challenge": "Review the silhouette from a lower route and a reciprocal high view with the wall hidden.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/qa_roof/01",
+      "03.5/qa_roof/02",
+      "03.5/qa_roof/03",
+      "03.5/qa_roof/04",
+      "03.5/qa_roof/05",
+      "03.5/qa_roof/06"
+    ],
+    "scope": "evidence/yard.qa_roof/",
+    "discipline": "Assembly",
+    "part_review": {
+      "group": "roof",
+      "counts": {
+        "same": 18,
+        "added": 446,
+        "revised": 87
+      },
+      "scene": "991f83b836e5e33e82449c33b5166fbf6ee06de1b277dd552cfd2625dfa3b7b0",
+      "draft": "python -B -m remediation.bridge --draft \"roof\"",
+      "preserved": false
+    },
+    "regressions": [
+      {
+        "id": "PART-SCOPE",
+        "owner": "assembly",
+        "tasks": [
+          "yard.qa_ground",
+          "yard.qa_barriers",
+          "yard.qa_lining",
+          "yard.qa_interior",
+          "yard.qa_services",
+          "yard.qa_roof",
+          "yard.qa_upper_glass",
+          "yard.qa_lights",
+          "yard.qa_signs",
+          "yard.qa_context",
+          "yard.qa_masonry",
+          "yard.qa_concrete",
+          "yard.qa_switch",
+          "yard.qa_meter",
+          "yard.qa_window",
+          "yard.qa_office_trim",
+          "yard.qa_room",
+          "yard.qa_reflection",
+          "yard.qa_vents",
+          "yard.qa_structure"
+        ],
+        "fault": "A wide view hides an omitted or orphaned component.",
+        "control": "Omit one part or supply a duplicate capture under a new filename. Require the submission to fail.",
+        "receiver": "Reopen the saved revision, reconcile both sides and retest the downstream use."
+      }
+    ]
+  },
+  "yard.qa_upper_glass": {
+    "id": "yard.qa_upper_glass",
+    "title": "03.5 • Inspect upper glass",
+    "actor": "F",
+    "requires": [
+      "yard.k_fit",
+      "yard.k_view"
+    ],
+    "procedure": "Reconcile every part with the reopened A scene. Record the six specialist checks, supply group evidence and resolve all removals.",
+    "files": [
+      "ledger"
+    ],
+    "challenge": "Pan the camera across two spans. Reject static sky color or repeating tint blocks.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/qa_upper_glass/01",
+      "03.5/qa_upper_glass/02",
+      "03.5/qa_upper_glass/03",
+      "03.5/qa_upper_glass/04",
+      "03.5/qa_upper_glass/05",
+      "03.5/qa_upper_glass/06"
+    ],
+    "scope": "evidence/yard.qa_upper_glass/",
+    "discipline": "Assembly",
+    "part_review": {
+      "group": "upper glass",
+      "counts": {
+        "same": 999
+      },
+      "scene": "991f83b836e5e33e82449c33b5166fbf6ee06de1b277dd552cfd2625dfa3b7b0",
+      "draft": "python -B -m remediation.bridge --draft \"upper glass\"",
+      "preserved": true
+    },
+    "regressions": [
+      {
+        "id": "PART-SCOPE",
+        "owner": "assembly",
+        "tasks": [
+          "yard.qa_ground",
+          "yard.qa_barriers",
+          "yard.qa_lining",
+          "yard.qa_interior",
+          "yard.qa_services",
+          "yard.qa_roof",
+          "yard.qa_upper_glass",
+          "yard.qa_lights",
+          "yard.qa_signs",
+          "yard.qa_context",
+          "yard.qa_masonry",
+          "yard.qa_concrete",
+          "yard.qa_switch",
+          "yard.qa_meter",
+          "yard.qa_window",
+          "yard.qa_office_trim",
+          "yard.qa_room",
+          "yard.qa_reflection",
+          "yard.qa_vents",
+          "yard.qa_structure"
+        ],
+        "fault": "A wide view hides an omitted or orphaned component.",
+        "control": "Omit one part or supply a duplicate capture under a new filename. Require the submission to fail.",
+        "receiver": "Reopen the saved revision, reconcile both sides and retest the downstream use."
+      }
+    ]
+  },
+  "yard.qa_lights": {
+    "id": "yard.qa_lights",
+    "title": "03.5 • Inspect lights",
+    "actor": "F",
+    "requires": [
+      "yard.k_fit",
+      "yard.k_view"
+    ],
+    "procedure": "Reconcile every part with the reopened A scene. Record the six specialist checks, supply group evidence and resolve all removals.",
+    "files": [
+      "ledger"
+    ],
+    "challenge": "Turn off emission. Reject floating lights or permanent light painted on the wall.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/qa_lights/01",
+      "03.5/qa_lights/02",
+      "03.5/qa_lights/03",
+      "03.5/qa_lights/04",
+      "03.5/qa_lights/05",
+      "03.5/qa_lights/06"
+    ],
+    "scope": "evidence/yard.qa_lights/",
+    "discipline": "Assembly",
+    "part_review": {
+      "group": "lights",
+      "counts": {
+        "added": 134,
+        "revised": 12,
+        "same": 10
+      },
+      "scene": "991f83b836e5e33e82449c33b5166fbf6ee06de1b277dd552cfd2625dfa3b7b0",
+      "draft": "python -B -m remediation.bridge --draft \"lights\"",
+      "preserved": false
+    },
+    "regressions": [
+      {
+        "id": "PART-SCOPE",
+        "owner": "assembly",
+        "tasks": [
+          "yard.qa_ground",
+          "yard.qa_barriers",
+          "yard.qa_lining",
+          "yard.qa_interior",
+          "yard.qa_services",
+          "yard.qa_roof",
+          "yard.qa_upper_glass",
+          "yard.qa_lights",
+          "yard.qa_signs",
+          "yard.qa_context",
+          "yard.qa_masonry",
+          "yard.qa_concrete",
+          "yard.qa_switch",
+          "yard.qa_meter",
+          "yard.qa_window",
+          "yard.qa_office_trim",
+          "yard.qa_room",
+          "yard.qa_reflection",
+          "yard.qa_vents",
+          "yard.qa_structure"
+        ],
+        "fault": "A wide view hides an omitted or orphaned component.",
+        "control": "Omit one part or supply a duplicate capture under a new filename. Require the submission to fail.",
+        "receiver": "Reopen the saved revision, reconcile both sides and retest the downstream use."
+      }
+    ]
+  },
+  "yard.qa_signs": {
+    "id": "yard.qa_signs",
+    "title": "03.5 • Inspect signs",
+    "actor": "F",
+    "requires": [
+      "yard.k_fit",
+      "yard.k_view"
+    ],
+    "procedure": "Reconcile every part with the reopened A scene. Record the six specialist checks, supply group evidence and resolve all removals.",
+    "files": [
+      "ledger"
+    ],
+    "challenge": "Swap the bay order. Verify legibility from both approaches and exclude accidental mirrored text.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/qa_signs/01",
+      "03.5/qa_signs/02",
+      "03.5/qa_signs/03",
+      "03.5/qa_signs/04",
+      "03.5/qa_signs/05",
+      "03.5/qa_signs/06"
+    ],
+    "scope": "evidence/yard.qa_signs/",
+    "discipline": "Assembly",
+    "part_review": {
+      "group": "signs",
+      "counts": {
+        "same": 34,
+        "added": 28,
+        "revised": 1
+      },
+      "scene": "991f83b836e5e33e82449c33b5166fbf6ee06de1b277dd552cfd2625dfa3b7b0",
+      "draft": "python -B -m remediation.bridge --draft \"signs\"",
+      "preserved": false
+    },
+    "regressions": [
+      {
+        "id": "PART-SCOPE",
+        "owner": "assembly",
+        "tasks": [
+          "yard.qa_ground",
+          "yard.qa_barriers",
+          "yard.qa_lining",
+          "yard.qa_interior",
+          "yard.qa_services",
+          "yard.qa_roof",
+          "yard.qa_upper_glass",
+          "yard.qa_lights",
+          "yard.qa_signs",
+          "yard.qa_context",
+          "yard.qa_masonry",
+          "yard.qa_concrete",
+          "yard.qa_switch",
+          "yard.qa_meter",
+          "yard.qa_window",
+          "yard.qa_office_trim",
+          "yard.qa_room",
+          "yard.qa_reflection",
+          "yard.qa_vents",
+          "yard.qa_structure"
+        ],
+        "fault": "A wide view hides an omitted or orphaned component.",
+        "control": "Omit one part or supply a duplicate capture under a new filename. Require the submission to fail.",
+        "receiver": "Reopen the saved revision, reconcile both sides and retest the downstream use."
+      }
+    ]
+  },
+  "yard.qa_context": {
+    "id": "yard.qa_context",
+    "title": "03.5 • Inspect context",
+    "actor": "F",
+    "requires": [
+      "yard.k_fit",
+      "yard.k_view"
+    ],
+    "procedure": "Reconcile every part with the reopened A scene. Record the six specialist checks, supply group evidence and resolve all removals.",
+    "files": [
+      "ledger"
+    ],
+    "challenge": "Walk the boundary. Promote anything reachable to its proper foreground family.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/qa_context/01",
+      "03.5/qa_context/02",
+      "03.5/qa_context/03",
+      "03.5/qa_context/04",
+      "03.5/qa_context/05",
+      "03.5/qa_context/06"
+    ],
+    "scope": "evidence/yard.qa_context/",
+    "discipline": "Assembly",
+    "part_review": {
+      "group": "context",
+      "counts": {
+        "revised": 201,
+        "added": 635,
+        "same": 14,
+        "removed": 30
+      },
+      "scene": "991f83b836e5e33e82449c33b5166fbf6ee06de1b277dd552cfd2625dfa3b7b0",
+      "draft": "python -B -m remediation.bridge --draft \"context\"",
+      "preserved": false
+    },
+    "regressions": [
+      {
+        "id": "PART-SCOPE",
+        "owner": "assembly",
+        "tasks": [
+          "yard.qa_ground",
+          "yard.qa_barriers",
+          "yard.qa_lining",
+          "yard.qa_interior",
+          "yard.qa_services",
+          "yard.qa_roof",
+          "yard.qa_upper_glass",
+          "yard.qa_lights",
+          "yard.qa_signs",
+          "yard.qa_context",
+          "yard.qa_masonry",
+          "yard.qa_concrete",
+          "yard.qa_switch",
+          "yard.qa_meter",
+          "yard.qa_window",
+          "yard.qa_office_trim",
+          "yard.qa_room",
+          "yard.qa_reflection",
+          "yard.qa_vents",
+          "yard.qa_structure"
+        ],
+        "fault": "A wide view hides an omitted or orphaned component.",
+        "control": "Omit one part or supply a duplicate capture under a new filename. Require the submission to fail.",
+        "receiver": "Reopen the saved revision, reconcile both sides and retest the downstream use."
+      }
+    ]
+  },
+  "yard.qa_masonry": {
+    "id": "yard.qa_masonry",
+    "title": "03.5 • Inspect masonry",
+    "actor": "F",
+    "requires": [
+      "yard.k_fit",
+      "yard.k_view"
+    ],
+    "procedure": "Reconcile every part with the reopened A scene. Record the six specialist checks, supply group evidence and resolve all removals.",
+    "files": [
+      "ledger"
+    ],
+    "challenge": "Inspect baking and mips at player distance. Reject any loss of established broad relief.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/qa_masonry/01",
+      "03.5/qa_masonry/02",
+      "03.5/qa_masonry/03",
+      "03.5/qa_masonry/04",
+      "03.5/qa_masonry/05",
+      "03.5/qa_masonry/06"
+    ],
+    "scope": "evidence/yard.qa_masonry/",
+    "discipline": "Assembly",
+    "part_review": {
+      "group": "masonry",
+      "counts": {
+        "same": 12
+      },
+      "scene": "991f83b836e5e33e82449c33b5166fbf6ee06de1b277dd552cfd2625dfa3b7b0",
+      "draft": "python -B -m remediation.bridge --draft \"masonry\"",
+      "preserved": true
+    },
+    "regressions": [
+      {
+        "id": "PART-SCOPE",
+        "owner": "assembly",
+        "tasks": [
+          "yard.qa_ground",
+          "yard.qa_barriers",
+          "yard.qa_lining",
+          "yard.qa_interior",
+          "yard.qa_services",
+          "yard.qa_roof",
+          "yard.qa_upper_glass",
+          "yard.qa_lights",
+          "yard.qa_signs",
+          "yard.qa_context",
+          "yard.qa_masonry",
+          "yard.qa_concrete",
+          "yard.qa_switch",
+          "yard.qa_meter",
+          "yard.qa_window",
+          "yard.qa_office_trim",
+          "yard.qa_room",
+          "yard.qa_reflection",
+          "yard.qa_vents",
+          "yard.qa_structure"
+        ],
+        "fault": "A wide view hides an omitted or orphaned component.",
+        "control": "Omit one part or supply a duplicate capture under a new filename. Require the submission to fail.",
+        "receiver": "Reopen the saved revision, reconcile both sides and retest the downstream use."
+      }
+    ]
+  },
+  "yard.qa_concrete": {
+    "id": "yard.qa_concrete",
+    "title": "03.5 • Inspect concrete",
+    "actor": "F",
+    "requires": [
+      "yard.k_fit",
+      "yard.k_view"
+    ],
+    "procedure": "Reconcile every part with the reopened A scene. Record the six specialist checks, supply group evidence and resolve all removals.",
+    "files": [
+      "ledger"
+    ],
+    "challenge": "Compare material-only and actual displacement under reversed light. Reject texture-only pits.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/qa_concrete/01",
+      "03.5/qa_concrete/02",
+      "03.5/qa_concrete/03",
+      "03.5/qa_concrete/04",
+      "03.5/qa_concrete/05",
+      "03.5/qa_concrete/06"
+    ],
+    "scope": "evidence/yard.qa_concrete/",
+    "discipline": "Assembly",
+    "part_review": {
+      "group": "concrete",
+      "counts": {
+        "same": 12
+      },
+      "scene": "991f83b836e5e33e82449c33b5166fbf6ee06de1b277dd552cfd2625dfa3b7b0",
+      "draft": "python -B -m remediation.bridge --draft \"concrete\"",
+      "preserved": true
+    },
+    "regressions": [
+      {
+        "id": "PART-SCOPE",
+        "owner": "assembly",
+        "tasks": [
+          "yard.qa_ground",
+          "yard.qa_barriers",
+          "yard.qa_lining",
+          "yard.qa_interior",
+          "yard.qa_services",
+          "yard.qa_roof",
+          "yard.qa_upper_glass",
+          "yard.qa_lights",
+          "yard.qa_signs",
+          "yard.qa_context",
+          "yard.qa_masonry",
+          "yard.qa_concrete",
+          "yard.qa_switch",
+          "yard.qa_meter",
+          "yard.qa_window",
+          "yard.qa_office_trim",
+          "yard.qa_room",
+          "yard.qa_reflection",
+          "yard.qa_vents",
+          "yard.qa_structure"
+        ],
+        "fault": "A wide view hides an omitted or orphaned component.",
+        "control": "Omit one part or supply a duplicate capture under a new filename. Require the submission to fail.",
+        "receiver": "Reopen the saved revision, reconcile both sides and retest the downstream use."
+      }
+    ]
+  },
+  "yard.qa_switch": {
+    "id": "yard.qa_switch",
+    "title": "03.5 • Inspect switch",
+    "actor": "F",
+    "requires": [
+      "yard.k_fit",
+      "yard.k_view"
+    ],
+    "procedure": "Reconcile every part with the reopened A scene. Record the six specialist checks, supply group evidence and resolve all removals.",
+    "files": [
+      "ledger"
+    ],
+    "challenge": "Remove text and use neutral clay. Reject a rectangular handle, unsupported stack or arbitrary wear.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/qa_switch/01",
+      "03.5/qa_switch/02",
+      "03.5/qa_switch/03",
+      "03.5/qa_switch/04",
+      "03.5/qa_switch/05",
+      "03.5/qa_switch/06"
+    ],
+    "scope": "evidence/yard.qa_switch/",
+    "discipline": "Assembly",
+    "part_review": {
+      "group": "switch",
+      "counts": {
+        "same": 123
+      },
+      "scene": "991f83b836e5e33e82449c33b5166fbf6ee06de1b277dd552cfd2625dfa3b7b0",
+      "draft": "python -B -m remediation.bridge --draft \"switch\"",
+      "preserved": true
+    },
+    "regressions": [
+      {
+        "id": "PART-SCOPE",
+        "owner": "assembly",
+        "tasks": [
+          "yard.qa_ground",
+          "yard.qa_barriers",
+          "yard.qa_lining",
+          "yard.qa_interior",
+          "yard.qa_services",
+          "yard.qa_roof",
+          "yard.qa_upper_glass",
+          "yard.qa_lights",
+          "yard.qa_signs",
+          "yard.qa_context",
+          "yard.qa_masonry",
+          "yard.qa_concrete",
+          "yard.qa_switch",
+          "yard.qa_meter",
+          "yard.qa_window",
+          "yard.qa_office_trim",
+          "yard.qa_room",
+          "yard.qa_reflection",
+          "yard.qa_vents",
+          "yard.qa_structure"
+        ],
+        "fault": "A wide view hides an omitted or orphaned component.",
+        "control": "Omit one part or supply a duplicate capture under a new filename. Require the submission to fail.",
+        "receiver": "Reopen the saved revision, reconcile both sides and retest the downstream use."
+      }
+    ]
+  },
+  "yard.qa_meter": {
+    "id": "yard.qa_meter",
+    "title": "03.5 • Inspect meter",
+    "actor": "F",
+    "requires": [
+      "yard.k_fit",
+      "yard.k_view"
+    ],
+    "procedure": "Reconcile every part with the reopened A scene. Record the six specialist checks, supply group evidence and resolve all removals.",
+    "files": [
+      "ledger"
+    ],
+    "challenge": "Reverse the light. Confirm visible openings read as recesses and the dial remains identifiable.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/qa_meter/01",
+      "03.5/qa_meter/02",
+      "03.5/qa_meter/03",
+      "03.5/qa_meter/04",
+      "03.5/qa_meter/05",
+      "03.5/qa_meter/06"
+    ],
+    "scope": "evidence/yard.qa_meter/",
+    "discipline": "Assembly",
+    "part_review": {
+      "group": "meter",
+      "counts": {
+        "same": 186
+      },
+      "scene": "991f83b836e5e33e82449c33b5166fbf6ee06de1b277dd552cfd2625dfa3b7b0",
+      "draft": "python -B -m remediation.bridge --draft \"meter\"",
+      "preserved": true
+    },
+    "regressions": [
+      {
+        "id": "PART-SCOPE",
+        "owner": "assembly",
+        "tasks": [
+          "yard.qa_ground",
+          "yard.qa_barriers",
+          "yard.qa_lining",
+          "yard.qa_interior",
+          "yard.qa_services",
+          "yard.qa_roof",
+          "yard.qa_upper_glass",
+          "yard.qa_lights",
+          "yard.qa_signs",
+          "yard.qa_context",
+          "yard.qa_masonry",
+          "yard.qa_concrete",
+          "yard.qa_switch",
+          "yard.qa_meter",
+          "yard.qa_window",
+          "yard.qa_office_trim",
+          "yard.qa_room",
+          "yard.qa_reflection",
+          "yard.qa_vents",
+          "yard.qa_structure"
+        ],
+        "fault": "A wide view hides an omitted or orphaned component.",
+        "control": "Omit one part or supply a duplicate capture under a new filename. Require the submission to fail.",
+        "receiver": "Reopen the saved revision, reconcile both sides and retest the downstream use."
+      }
+    ]
+  },
+  "yard.qa_window": {
+    "id": "yard.qa_window",
+    "title": "03.5 • Inspect window",
+    "actor": "F",
+    "requires": [
+      "yard.k_fit",
+      "yard.k_view"
+    ],
+    "procedure": "Reconcile every part with the reopened A scene. Record the six specialist checks, supply group evidence and resolve all removals.",
+    "files": [
+      "ledger"
+    ],
+    "challenge": "Move the observer laterally. Reject opaque fill or misleading views into a non-playable area.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/qa_window/01",
+      "03.5/qa_window/02",
+      "03.5/qa_window/03",
+      "03.5/qa_window/04",
+      "03.5/qa_window/05",
+      "03.5/qa_window/06"
+    ],
+    "scope": "evidence/yard.qa_window/",
+    "discipline": "Assembly",
+    "part_review": {
+      "group": "window",
+      "counts": {
+        "same": 268
+      },
+      "scene": "991f83b836e5e33e82449c33b5166fbf6ee06de1b277dd552cfd2625dfa3b7b0",
+      "draft": "python -B -m remediation.bridge --draft \"window\"",
+      "preserved": true
+    },
+    "regressions": [
+      {
+        "id": "PART-SCOPE",
+        "owner": "assembly",
+        "tasks": [
+          "yard.qa_ground",
+          "yard.qa_barriers",
+          "yard.qa_lining",
+          "yard.qa_interior",
+          "yard.qa_services",
+          "yard.qa_roof",
+          "yard.qa_upper_glass",
+          "yard.qa_lights",
+          "yard.qa_signs",
+          "yard.qa_context",
+          "yard.qa_masonry",
+          "yard.qa_concrete",
+          "yard.qa_switch",
+          "yard.qa_meter",
+          "yard.qa_window",
+          "yard.qa_office_trim",
+          "yard.qa_room",
+          "yard.qa_reflection",
+          "yard.qa_vents",
+          "yard.qa_structure"
+        ],
+        "fault": "A wide view hides an omitted or orphaned component.",
+        "control": "Omit one part or supply a duplicate capture under a new filename. Require the submission to fail.",
+        "receiver": "Reopen the saved revision, reconcile both sides and retest the downstream use."
+      }
+    ]
+  },
+  "yard.qa_office_trim": {
+    "id": "yard.qa_office_trim",
+    "title": "03.5 • Inspect office trim",
+    "actor": "F",
+    "requires": [
+      "yard.k_fit",
+      "yard.k_view"
+    ],
+    "procedure": "Reconcile every part with the reopened A scene. Record the six specialist checks, supply group evidence and resolve all removals.",
+    "files": [
+      "ledger"
+    ],
+    "challenge": "Hide caulk and inspect for unsupported edges. Reject bent or floating hardware.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/qa_office_trim/01",
+      "03.5/qa_office_trim/02",
+      "03.5/qa_office_trim/03",
+      "03.5/qa_office_trim/04",
+      "03.5/qa_office_trim/05",
+      "03.5/qa_office_trim/06"
+    ],
+    "scope": "evidence/yard.qa_office_trim/",
+    "discipline": "Assembly",
+    "part_review": {
+      "group": "office trim",
+      "counts": {
+        "same": 453
+      },
+      "scene": "991f83b836e5e33e82449c33b5166fbf6ee06de1b277dd552cfd2625dfa3b7b0",
+      "draft": "python -B -m remediation.bridge --draft \"office trim\"",
+      "preserved": true
+    },
+    "regressions": [
+      {
+        "id": "PART-SCOPE",
+        "owner": "assembly",
+        "tasks": [
+          "yard.qa_ground",
+          "yard.qa_barriers",
+          "yard.qa_lining",
+          "yard.qa_interior",
+          "yard.qa_services",
+          "yard.qa_roof",
+          "yard.qa_upper_glass",
+          "yard.qa_lights",
+          "yard.qa_signs",
+          "yard.qa_context",
+          "yard.qa_masonry",
+          "yard.qa_concrete",
+          "yard.qa_switch",
+          "yard.qa_meter",
+          "yard.qa_window",
+          "yard.qa_office_trim",
+          "yard.qa_room",
+          "yard.qa_reflection",
+          "yard.qa_vents",
+          "yard.qa_structure"
+        ],
+        "fault": "A wide view hides an omitted or orphaned component.",
+        "control": "Omit one part or supply a duplicate capture under a new filename. Require the submission to fail.",
+        "receiver": "Reopen the saved revision, reconcile both sides and retest the downstream use."
+      }
+    ]
+  },
+  "yard.qa_room": {
+    "id": "yard.qa_room",
+    "title": "03.5 • Inspect room",
+    "actor": "F",
+    "requires": [
+      "yard.k_fit",
+      "yard.k_view"
+    ],
+    "procedure": "Reconcile every part with the reopened A scene. Record the six specialist checks, supply group evidence and resolve all removals.",
+    "files": [
+      "ledger"
+    ],
+    "challenge": "Blank the window reflection. Ensure the observed depth survives camera motion.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/qa_room/01",
+      "03.5/qa_room/02",
+      "03.5/qa_room/03",
+      "03.5/qa_room/04",
+      "03.5/qa_room/05",
+      "03.5/qa_room/06"
+    ],
+    "scope": "evidence/yard.qa_room/",
+    "discipline": "Assembly",
+    "part_review": {
+      "group": "room",
+      "counts": {
+        "same": 124,
+        "revised": 18,
+        "added": 49
+      },
+      "scene": "991f83b836e5e33e82449c33b5166fbf6ee06de1b277dd552cfd2625dfa3b7b0",
+      "draft": "python -B -m remediation.bridge --draft \"room\"",
+      "preserved": false
+    },
+    "regressions": [
+      {
+        "id": "PART-SCOPE",
+        "owner": "assembly",
+        "tasks": [
+          "yard.qa_ground",
+          "yard.qa_barriers",
+          "yard.qa_lining",
+          "yard.qa_interior",
+          "yard.qa_services",
+          "yard.qa_roof",
+          "yard.qa_upper_glass",
+          "yard.qa_lights",
+          "yard.qa_signs",
+          "yard.qa_context",
+          "yard.qa_masonry",
+          "yard.qa_concrete",
+          "yard.qa_switch",
+          "yard.qa_meter",
+          "yard.qa_window",
+          "yard.qa_office_trim",
+          "yard.qa_room",
+          "yard.qa_reflection",
+          "yard.qa_vents",
+          "yard.qa_structure"
+        ],
+        "fault": "A wide view hides an omitted or orphaned component.",
+        "control": "Omit one part or supply a duplicate capture under a new filename. Require the submission to fail.",
+        "receiver": "Reopen the saved revision, reconcile both sides and retest the downstream use."
+      }
+    ]
+  },
+  "yard.qa_reflection": {
+    "id": "yard.qa_reflection",
+    "title": "03.5 • Inspect reflection",
+    "actor": "F",
+    "requires": [
+      "yard.k_fit",
+      "yard.k_view"
+    ],
+    "procedure": "Reconcile every part with the reopened A scene. Record the six specialist checks, supply group evidence and resolve all removals.",
+    "files": [
+      "ledger"
+    ],
+    "challenge": "Disable the stand-in before engine handoff. Reject an empty or implausible actual environment.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/qa_reflection/01",
+      "03.5/qa_reflection/02",
+      "03.5/qa_reflection/03",
+      "03.5/qa_reflection/04",
+      "03.5/qa_reflection/05",
+      "03.5/qa_reflection/06"
+    ],
+    "scope": "evidence/yard.qa_reflection/",
+    "discipline": "Assembly",
+    "part_review": {
+      "group": "reflection",
+      "counts": {
+        "same": 19
+      },
+      "scene": "991f83b836e5e33e82449c33b5166fbf6ee06de1b277dd552cfd2625dfa3b7b0",
+      "draft": "python -B -m remediation.bridge --draft \"reflection\"",
+      "preserved": true
+    },
+    "regressions": [
+      {
+        "id": "PART-SCOPE",
+        "owner": "assembly",
+        "tasks": [
+          "yard.qa_ground",
+          "yard.qa_barriers",
+          "yard.qa_lining",
+          "yard.qa_interior",
+          "yard.qa_services",
+          "yard.qa_roof",
+          "yard.qa_upper_glass",
+          "yard.qa_lights",
+          "yard.qa_signs",
+          "yard.qa_context",
+          "yard.qa_masonry",
+          "yard.qa_concrete",
+          "yard.qa_switch",
+          "yard.qa_meter",
+          "yard.qa_window",
+          "yard.qa_office_trim",
+          "yard.qa_room",
+          "yard.qa_reflection",
+          "yard.qa_vents",
+          "yard.qa_structure"
+        ],
+        "fault": "A wide view hides an omitted or orphaned component.",
+        "control": "Omit one part or supply a duplicate capture under a new filename. Require the submission to fail.",
+        "receiver": "Reopen the saved revision, reconcile both sides and retest the downstream use."
+      }
+    ]
+  },
+  "yard.qa_vents": {
+    "id": "yard.qa_vents",
+    "title": "03.5 • Inspect vents",
+    "actor": "F",
+    "requires": [
+      "yard.k_fit",
+      "yard.k_view"
+    ],
+    "procedure": "Reconcile every part with the reopened A scene. Record the six specialist checks, supply group evidence and resolve all removals.",
+    "files": [
+      "ledger"
+    ],
+    "challenge": "Reverse light and look along the blades. Reject a filled face with painted black lines.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/qa_vents/01",
+      "03.5/qa_vents/02",
+      "03.5/qa_vents/03",
+      "03.5/qa_vents/04",
+      "03.5/qa_vents/05",
+      "03.5/qa_vents/06"
+    ],
+    "scope": "evidence/yard.qa_vents/",
+    "discipline": "Assembly",
+    "part_review": {
+      "group": "vents",
+      "counts": {
+        "added": 92,
+        "same": 2,
+        "revised": 22
+      },
+      "scene": "991f83b836e5e33e82449c33b5166fbf6ee06de1b277dd552cfd2625dfa3b7b0",
+      "draft": "python -B -m remediation.bridge --draft \"vents\"",
+      "preserved": false
+    },
+    "regressions": [
+      {
+        "id": "PART-SCOPE",
+        "owner": "assembly",
+        "tasks": [
+          "yard.qa_ground",
+          "yard.qa_barriers",
+          "yard.qa_lining",
+          "yard.qa_interior",
+          "yard.qa_services",
+          "yard.qa_roof",
+          "yard.qa_upper_glass",
+          "yard.qa_lights",
+          "yard.qa_signs",
+          "yard.qa_context",
+          "yard.qa_masonry",
+          "yard.qa_concrete",
+          "yard.qa_switch",
+          "yard.qa_meter",
+          "yard.qa_window",
+          "yard.qa_office_trim",
+          "yard.qa_room",
+          "yard.qa_reflection",
+          "yard.qa_vents",
+          "yard.qa_structure"
+        ],
+        "fault": "A wide view hides an omitted or orphaned component.",
+        "control": "Omit one part or supply a duplicate capture under a new filename. Require the submission to fail.",
+        "receiver": "Reopen the saved revision, reconcile both sides and retest the downstream use."
+      }
+    ]
+  },
+  "yard.qa_structure": {
+    "id": "yard.qa_structure",
+    "title": "03.5 • Inspect structure",
+    "actor": "F",
+    "requires": [
+      "yard.k_fit",
+      "yard.k_view"
+    ],
+    "procedure": "Reconcile every part with the reopened A scene. Record the six specialist checks, supply group evidence and resolve all removals.",
+    "files": [
+      "ledger"
+    ],
+    "challenge": "Hide the skins to expose floating footings. Check a planted gap and an intact section.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/qa_structure/01",
+      "03.5/qa_structure/02",
+      "03.5/qa_structure/03",
+      "03.5/qa_structure/04",
+      "03.5/qa_structure/05",
+      "03.5/qa_structure/06"
+    ],
+    "scope": "evidence/yard.qa_structure/",
+    "discipline": "Assembly",
+    "part_review": {
+      "group": "structure",
+      "counts": {
+        "added": 3,
+        "same": 12,
+        "revised": 3
+      },
+      "scene": "991f83b836e5e33e82449c33b5166fbf6ee06de1b277dd552cfd2625dfa3b7b0",
+      "draft": "python -B -m remediation.bridge --draft \"structure\"",
+      "preserved": false
+    },
+    "regressions": [
+      {
+        "id": "PART-SCOPE",
+        "owner": "assembly",
+        "tasks": [
+          "yard.qa_ground",
+          "yard.qa_barriers",
+          "yard.qa_lining",
+          "yard.qa_interior",
+          "yard.qa_services",
+          "yard.qa_roof",
+          "yard.qa_upper_glass",
+          "yard.qa_lights",
+          "yard.qa_signs",
+          "yard.qa_context",
+          "yard.qa_masonry",
+          "yard.qa_concrete",
+          "yard.qa_switch",
+          "yard.qa_meter",
+          "yard.qa_window",
+          "yard.qa_office_trim",
+          "yard.qa_room",
+          "yard.qa_reflection",
+          "yard.qa_vents",
+          "yard.qa_structure"
+        ],
+        "fault": "A wide view hides an omitted or orphaned component.",
+        "control": "Omit one part or supply a duplicate capture under a new filename. Require the submission to fail.",
+        "receiver": "Reopen the saved revision, reconcile both sides and retest the downstream use."
+      }
+    ]
+  }
+}

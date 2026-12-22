@@ -1,0 +1,1269 @@
+{
+  "yard.k_survey": {
+    "id": "yard.k_survey",
+    "title": "03.5 • Collect kit evidence",
+    "actor": "E",
+    "requires": [
+      "K01",
+      "F05",
+      "F06"
+    ],
+    "procedure": "Collect kit evidence. Issue only one card. Keep first-site edits isolated. Return measured evidence and a separate reject.",
+    "files": [
+      "index",
+      "rights",
+      "pairs"
+    ],
+    "challenge": "A stitched elevation is treated as multiple independent buildings.",
+    "family": null,
+    "questions": [],
+    "human": false,
+    "cards": [
+      "03.5/survey/01",
+      "03.5/survey/02",
+      "03.5/survey/03",
+      "03.5/survey/04",
+      "03.5/survey/05",
+      "03.5/survey/06"
+    ],
+    "scope": "evidence/yard.k_survey/",
+    "discipline": "Assembly",
+    "kit": {
+      "revision": "7be5ce88a1d931a3f94187b64de3d8f365efcfbb2bda14cc85931ca7e082ee8e",
+      "units": "mm",
+      "source": "kit/library.json",
+      "scope": "Freight yard A and B"
+    },
+    "acquire_for": {
+      "yard.k_brief": [
+        "KIT.RHYTHM",
+        "KIT.MODULE",
+        "KIT.TURN",
+        "KIT.GLAZE",
+        "KIT.STACK",
+        "KIT.STOP",
+        "KIT.WEAR",
+        "KIT.MARK"
+      ]
+    },
+    "regressions": []
+  },
+  "yard.k_brief": {
+    "id": "yard.k_brief",
+    "title": "03.5 • Approve a limited kit brief",
+    "actor": "F",
+    "requires": [
+      "yard.k_survey"
+    ],
+    "procedure": "Approve a limited kit brief. Issue only one card. Keep first-site edits isolated. Return measured evidence and a separate reject.",
+    "files": [
+      "brief",
+      "exclusions",
+      "witness"
+    ],
+    "challenge": "A single attractive elevation defines the entire module library.",
+    "family": null,
+    "questions": [
+      "KIT.RHYTHM",
+      "KIT.MODULE",
+      "KIT.TURN",
+      "KIT.GLAZE",
+      "KIT.STACK",
+      "KIT.STOP",
+      "KIT.WEAR",
+      "KIT.MARK"
+    ],
+    "human": true,
+    "cards": [
+      "03.5/brief/01",
+      "03.5/brief/02",
+      "03.5/brief/03",
+      "03.5/brief/04",
+      "03.5/brief/05",
+      "03.5/brief/06"
+    ],
+    "scope": "evidence/yard.k_brief/",
+    "discipline": "Assembly",
+    "kit": {
+      "revision": "7be5ce88a1d931a3f94187b64de3d8f365efcfbb2bda14cc85931ca7e082ee8e",
+      "units": "mm",
+      "source": "kit/library.json",
+      "scope": "Freight yard A and B"
+    },
+    "regressions": []
+  },
+  "yard.k_metrics": {
+    "id": "yard.k_metrics",
+    "title": "03.5 • Freeze the interface grid",
+    "actor": "A",
+    "requires": [
+      "yard.k_brief",
+      "P01"
+    ],
+    "procedure": "Freeze the interface grid. Issue only one card. Keep first-site edits isolated. Return measured evidence and a separate reject.",
+    "files": [
+      "contract",
+      "route",
+      "challenge"
+    ],
+    "challenge": "The nominal bay width doubles as interior free space.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/metrics/01",
+      "03.5/metrics/02",
+      "03.5/metrics/03",
+      "03.5/metrics/04",
+      "03.5/metrics/05",
+      "03.5/metrics/06"
+    ],
+    "scope": "evidence/yard.k_metrics/",
+    "discipline": "Assembly",
+    "kit": {
+      "revision": "7be5ce88a1d931a3f94187b64de3d8f365efcfbb2bda14cc85931ca7e082ee8e",
+      "units": "mm",
+      "source": "kit/library.json",
+      "scope": "Freight yard A and B"
+    },
+    "regressions": [
+      {
+        "id": "KIT-SPAN",
+        "owner": "modular",
+        "tasks": [
+          "yard.k_metrics",
+          "yard.k_slots",
+          "yard.k_solve",
+          "yard.k_proof"
+        ],
+        "fault": "A remainder hides in scaled stock.",
+        "control": "Insert 10 mm in one end. Reject without rescaling.",
+        "receiver": "Reopen a corrected revision and independently retest the next dependent use."
+      }
+    ]
+  },
+  "yard.k_slots": {
+    "id": "yard.k_slots",
+    "title": "03.5 • Set roles and allowed neighbours",
+    "actor": "C",
+    "requires": [
+      "yard.k_metrics"
+    ],
+    "procedure": "Set roles and allowed neighbours. Issue only one card. Keep first-site edits isolated. Return measured evidence and a separate reject.",
+    "files": [
+      "symbols",
+      "adjacency",
+      "illegal"
+    ],
+    "challenge": "A repeated interior slot closes over the last corner.",
+    "family": null,
+    "questions": [],
+    "human": false,
+    "cards": [
+      "03.5/slots/01",
+      "03.5/slots/02",
+      "03.5/slots/03",
+      "03.5/slots/04",
+      "03.5/slots/05",
+      "03.5/slots/06"
+    ],
+    "scope": "evidence/yard.k_slots/",
+    "discipline": "Assembly",
+    "kit": {
+      "revision": "7be5ce88a1d931a3f94187b64de3d8f365efcfbb2bda14cc85931ca7e082ee8e",
+      "units": "mm",
+      "source": "kit/library.json",
+      "scope": "Freight yard A and B"
+    },
+    "regressions": [
+      {
+        "id": "KIT-SPAN",
+        "owner": "modular",
+        "tasks": [
+          "yard.k_metrics",
+          "yard.k_slots",
+          "yard.k_solve",
+          "yard.k_proof"
+        ],
+        "fault": "A remainder hides in scaled stock.",
+        "control": "Insert 10 mm in one end. Reject without rescaling.",
+        "receiver": "Reopen a corrected revision and independently retest the next dependent use."
+      }
+    ]
+  },
+  "yard.k_solve": {
+    "id": "yard.k_solve",
+    "title": "03.5 • Prove the layout arithmetic",
+    "actor": "E",
+    "requires": [
+      "yard.k_slots"
+    ],
+    "procedure": "Prove the layout arithmetic. Issue only one card. Keep first-site edits isolated. Return measured evidence and a separate reject.",
+    "files": [
+      "layout",
+      "trials",
+      "near_miss"
+    ],
+    "challenge": "The generator hides a residual span by scaling the last pier.",
+    "family": null,
+    "questions": [],
+    "human": false,
+    "cards": [
+      "03.5/solve/01",
+      "03.5/solve/02",
+      "03.5/solve/03",
+      "03.5/solve/04",
+      "03.5/solve/05",
+      "03.5/solve/06"
+    ],
+    "scope": "evidence/yard.k_solve/",
+    "discipline": "Assembly",
+    "kit": {
+      "revision": "7be5ce88a1d931a3f94187b64de3d8f365efcfbb2bda14cc85931ca7e082ee8e",
+      "units": "mm",
+      "source": "kit/library.json",
+      "scope": "Freight yard A and B"
+    },
+    "regressions": [
+      {
+        "id": "KIT-SPAN",
+        "owner": "modular",
+        "tasks": [
+          "yard.k_metrics",
+          "yard.k_slots",
+          "yard.k_solve",
+          "yard.k_proof"
+        ],
+        "fault": "A remainder hides in scaled stock.",
+        "control": "Insert 10 mm in one end. Reject without rescaling.",
+        "receiver": "Reopen a corrected revision and independently retest the next dependent use."
+      }
+    ]
+  },
+  "yard.k_proof": {
+    "id": "yard.k_proof",
+    "title": "03.5 • Build the graybox stress fixtures",
+    "actor": "C",
+    "requires": [
+      "yard.k_solve",
+      "K02",
+      "K03"
+    ],
+    "procedure": "Build the graybox stress fixtures. Issue only one card. Keep first-site edits isolated. Return measured evidence and a separate reject.",
+    "files": [
+      "fixtures",
+      "closure",
+      "rejected"
+    ],
+    "challenge": "Three straight tests pass but the kit drifts at a return.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/proof/01",
+      "03.5/proof/02",
+      "03.5/proof/03",
+      "03.5/proof/04",
+      "03.5/proof/05",
+      "03.5/proof/06"
+    ],
+    "scope": "evidence/yard.k_proof/",
+    "discipline": "Assembly",
+    "kit": {
+      "revision": "7be5ce88a1d931a3f94187b64de3d8f365efcfbb2bda14cc85931ca7e082ee8e",
+      "units": "mm",
+      "source": "kit/library.json",
+      "scope": "Freight yard A and B"
+    },
+    "regressions": [
+      {
+        "id": "KIT-SPAN",
+        "owner": "modular",
+        "tasks": [
+          "yard.k_metrics",
+          "yard.k_slots",
+          "yard.k_solve",
+          "yard.k_proof"
+        ],
+        "fault": "A remainder hides in scaled stock.",
+        "control": "Insert 10 mm in one end. Reject without rescaling.",
+        "receiver": "Reopen a corrected revision and independently retest the next dependent use."
+      }
+    ]
+  },
+  "yard.k_stock": {
+    "id": "yard.k_stock",
+    "title": "03.5 • Manufacture the unit library",
+    "actor": "B",
+    "requires": [
+      "yard.k_proof",
+      "brick.decision"
+    ],
+    "procedure": "Manufacture the unit library. Issue only one card. Keep first-site edits isolated. Return measured evidence and a separate reject.",
+    "files": [
+      "lot",
+      "units",
+      "rejected"
+    ],
+    "challenge": "Several hundred IDs reference a single flat source.",
+    "family": null,
+    "questions": [],
+    "human": false,
+    "cards": [
+      "03.5/stock/01",
+      "03.5/stock/02",
+      "03.5/stock/03",
+      "03.5/stock/04",
+      "03.5/stock/05",
+      "03.5/stock/06"
+    ],
+    "scope": "evidence/yard.k_stock/",
+    "discipline": "Assembly",
+    "kit": {
+      "revision": "7be5ce88a1d931a3f94187b64de3d8f365efcfbb2bda14cc85931ca7e082ee8e",
+      "units": "mm",
+      "source": "kit/library.json",
+      "scope": "Freight yard A and B"
+    },
+    "regressions": [
+      {
+        "id": "KIT-CLONE",
+        "owner": "modular",
+        "tasks": [
+          "yard.k_stock",
+          "yard.k_variation",
+          "yard.k_repeat",
+          "yard.k_review"
+        ],
+        "fault": "A rare landmark repeats with a different gain.",
+        "control": "Plant a recolored copy among independent patches.",
+        "receiver": "Reopen a corrected revision and independently retest the next dependent use."
+      }
+    ]
+  },
+  "yard.k_wall": {
+    "id": "yard.k_wall",
+    "title": "03.5 • Cut the bay without shrinking its stock",
+    "actor": "B",
+    "requires": [
+      "yard.k_stock",
+      "yard.k_solve"
+    ],
+    "procedure": "Cut the bay without shrinking its stock. Issue only one card. Keep first-site edits isolated. Return measured evidence and a separate reject.",
+    "files": [
+      "panels",
+      "closures",
+      "reject"
+    ],
+    "challenge": "A half-unit is stretched or the lintel cuts through mortar.",
+    "family": null,
+    "questions": [],
+    "human": false,
+    "cards": [
+      "03.5/wall/01",
+      "03.5/wall/02",
+      "03.5/wall/03",
+      "03.5/wall/04",
+      "03.5/wall/05",
+      "03.5/wall/06"
+    ],
+    "scope": "evidence/yard.k_wall/",
+    "discipline": "Assembly",
+    "kit": {
+      "revision": "7be5ce88a1d931a3f94187b64de3d8f365efcfbb2bda14cc85931ca7e082ee8e",
+      "units": "mm",
+      "source": "kit/library.json",
+      "scope": "Freight yard A and B"
+    },
+    "regressions": [
+      {
+        "id": "KIT-CUT",
+        "owner": "modular",
+        "tasks": [
+          "yard.k_wall",
+          "yard.k_open",
+          "yard.k_window",
+          "yard.k_trim"
+        ],
+        "fault": "A cut steals access or leaves a sliver.",
+        "control": "Compare the original opening with a lining pushed inward.",
+        "receiver": "Reopen a corrected revision and independently retest the next dependent use."
+      }
+    ]
+  },
+  "yard.k_turn": {
+    "id": "yard.k_turn",
+    "title": "03.5 • Make both corner hands",
+    "actor": "C",
+    "requires": [
+      "yard.k_wall",
+      "gate.j_turn"
+    ],
+    "procedure": "Make both corner hands. Issue only one card. Keep first-site edits isolated. Return measured evidence and a separate reject.",
+    "files": [
+      "frames",
+      "wraps",
+      "failure"
+    ],
+    "challenge": "Mirroring geometry reverses a tangent or flips the numbers.",
+    "family": null,
+    "questions": [],
+    "human": false,
+    "cards": [
+      "03.5/turn/01",
+      "03.5/turn/02",
+      "03.5/turn/03",
+      "03.5/turn/04",
+      "03.5/turn/05",
+      "03.5/turn/06"
+    ],
+    "scope": "evidence/yard.k_turn/",
+    "discipline": "Assembly",
+    "kit": {
+      "revision": "7be5ce88a1d931a3f94187b64de3d8f365efcfbb2bda14cc85931ca7e082ee8e",
+      "units": "mm",
+      "source": "kit/library.json",
+      "scope": "Freight yard A and B"
+    },
+    "regressions": [
+      {
+        "id": "KIT-HAND",
+        "owner": "modular",
+        "tasks": [
+          "yard.k_turn",
+          "yard.k_fit",
+          "yard.k_transfer"
+        ],
+        "fault": "A mirrored basis flips markings.",
+        "control": "Invert a local axis without updating the handed frame.",
+        "receiver": "Reopen a corrected revision and independently retest the next dependent use."
+      }
+    ]
+  },
+  "yard.k_open": {
+    "id": "yard.k_open",
+    "title": "03.5 • Make a fixed and a variable doorway",
+    "actor": "B",
+    "requires": [
+      "yard.k_wall",
+      "gate.j_decision"
+    ],
+    "procedure": "Make a fixed and a variable doorway. Issue only one card. Keep first-site edits isolated. Return measured evidence and a separate reject.",
+    "files": [
+      "profiles",
+      "gauges",
+      "failures"
+    ],
+    "challenge": "Changing the wall depth stretches hardware and narrows the passage.",
+    "family": null,
+    "questions": [],
+    "human": false,
+    "cards": [
+      "03.5/open/01",
+      "03.5/open/02",
+      "03.5/open/03",
+      "03.5/open/04",
+      "03.5/open/05",
+      "03.5/open/06"
+    ],
+    "scope": "evidence/yard.k_open/",
+    "discipline": "Assembly",
+    "kit": {
+      "revision": "7be5ce88a1d931a3f94187b64de3d8f365efcfbb2bda14cc85931ca7e082ee8e",
+      "units": "mm",
+      "source": "kit/library.json",
+      "scope": "Freight yard A and B"
+    },
+    "regressions": [
+      {
+        "id": "KIT-CUT",
+        "owner": "modular",
+        "tasks": [
+          "yard.k_wall",
+          "yard.k_open",
+          "yard.k_window",
+          "yard.k_trim"
+        ],
+        "fault": "A cut steals access or leaves a sliver.",
+        "control": "Compare the original opening with a lining pushed inward.",
+        "receiver": "Reopen a corrected revision and independently retest the next dependent use."
+      }
+    ]
+  },
+  "yard.k_window": {
+    "id": "yard.k_window",
+    "title": "03.5 • Manufacture the glazed infill",
+    "actor": "D",
+    "requires": [
+      "yard.k_wall",
+      "glass.decision",
+      "metal.decision",
+      "rubber.decision"
+    ],
+    "procedure": "Manufacture the glazed infill. Issue only one card. Keep first-site edits isolated. Return measured evidence and a separate reject.",
+    "files": [
+      "frame",
+      "panes",
+      "optical"
+    ],
+    "challenge": "The transparent-looking panel is accidentally treated as a passage.",
+    "family": null,
+    "questions": [],
+    "human": false,
+    "cards": [
+      "03.5/window/01",
+      "03.5/window/02",
+      "03.5/window/03",
+      "03.5/window/04",
+      "03.5/window/05",
+      "03.5/window/06"
+    ],
+    "scope": "evidence/yard.k_window/",
+    "discipline": "Assembly",
+    "kit": {
+      "revision": "7be5ce88a1d931a3f94187b64de3d8f365efcfbb2bda14cc85931ca7e082ee8e",
+      "units": "mm",
+      "source": "kit/library.json",
+      "scope": "Freight yard A and B"
+    },
+    "regressions": [
+      {
+        "id": "KIT-CUT",
+        "owner": "modular",
+        "tasks": [
+          "yard.k_wall",
+          "yard.k_open",
+          "yard.k_window",
+          "yard.k_trim"
+        ],
+        "fault": "A cut steals access or leaves a sliver.",
+        "control": "Compare the original opening with a lining pushed inward.",
+        "receiver": "Reopen a corrected revision and independently retest the next dependent use."
+      }
+    ]
+  },
+  "yard.k_trim": {
+    "id": "yard.k_trim",
+    "title": "03.5 • Close posts, beams and rooflines",
+    "actor": "B",
+    "requires": [
+      "yard.k_turn",
+      "yard.k_open",
+      "yard.k_window",
+      "concrete.decision"
+    ],
+    "procedure": "Close posts, beams and rooflines. Issue only one card. Keep first-site edits isolated. Return measured evidence and a separate reject.",
+    "files": [
+      "trim",
+      "section",
+      "challenge"
+    ],
+    "challenge": "The cap fills a visible gap while the structural edge remains open.",
+    "family": null,
+    "questions": [],
+    "human": false,
+    "cards": [
+      "03.5/trim/01",
+      "03.5/trim/02",
+      "03.5/trim/03",
+      "03.5/trim/04",
+      "03.5/trim/05",
+      "03.5/trim/06"
+    ],
+    "scope": "evidence/yard.k_trim/",
+    "discipline": "Assembly",
+    "kit": {
+      "revision": "7be5ce88a1d931a3f94187b64de3d8f365efcfbb2bda14cc85931ca7e082ee8e",
+      "units": "mm",
+      "source": "kit/library.json",
+      "scope": "Freight yard A and B"
+    },
+    "regressions": [
+      {
+        "id": "KIT-CUT",
+        "owner": "modular",
+        "tasks": [
+          "yard.k_wall",
+          "yard.k_open",
+          "yard.k_window",
+          "yard.k_trim"
+        ],
+        "fault": "A cut steals access or leaves a sliver.",
+        "control": "Compare the original opening with a lining pushed inward.",
+        "receiver": "Reopen a corrected revision and independently retest the next dependent use."
+      }
+    ]
+  },
+  "yard.k_service": {
+    "id": "yard.k_service",
+    "title": "03.5 • Locate pipes, fixtures and markings",
+    "actor": "D",
+    "requires": [
+      "yard.k_trim",
+      "gate.j_utility"
+    ],
+    "procedure": "Locate pipes, fixtures and markings. Issue only one card. Keep first-site edits isolated. Return measured evidence and a separate reject.",
+    "files": [
+      "sockets",
+      "keepouts",
+      "collision"
+    ],
+    "challenge": "A downpipe clips the second gate number.",
+    "family": null,
+    "questions": [],
+    "human": false,
+    "cards": [
+      "03.5/service/01",
+      "03.5/service/02",
+      "03.5/service/03",
+      "03.5/service/04",
+      "03.5/service/05",
+      "03.5/service/06"
+    ],
+    "scope": "evidence/yard.k_service/",
+    "discipline": "Assembly",
+    "kit": {
+      "revision": "7be5ce88a1d931a3f94187b64de3d8f365efcfbb2bda14cc85931ca7e082ee8e",
+      "units": "mm",
+      "source": "kit/library.json",
+      "scope": "Freight yard A and B"
+    },
+    "regressions": [
+      {
+        "id": "KIT-MARK",
+        "owner": "modular",
+        "tasks": [
+          "yard.k_service",
+          "yard.k_variation",
+          "yard.k_fit"
+        ],
+        "fault": "A fixture hides a route marker.",
+        "control": "Place the service pipe at 620 mm and require rejection.",
+        "receiver": "Reopen a corrected revision and independently retest the next dependent use."
+      }
+    ]
+  },
+  "yard.k_variation": {
+    "id": "yard.k_variation",
+    "title": "03.5 • Compose site history without clones",
+    "actor": "D",
+    "requires": [
+      "yard.k_service",
+      "site.h_contract"
+    ],
+    "procedure": "Compose site history without clones. Issue only one card. Keep first-site edits isolated. Return measured evidence and a separate reject.",
+    "files": [
+      "bank",
+      "controls",
+      "routes"
+    ],
+    "challenge": "Global noise conceals repeated damage or a wet mark loses its parent.",
+    "family": null,
+    "questions": [],
+    "human": false,
+    "cards": [
+      "03.5/variation/01",
+      "03.5/variation/02",
+      "03.5/variation/03",
+      "03.5/variation/04",
+      "03.5/variation/05",
+      "03.5/variation/06"
+    ],
+    "scope": "evidence/yard.k_variation/",
+    "discipline": "Assembly",
+    "kit": {
+      "revision": "7be5ce88a1d931a3f94187b64de3d8f365efcfbb2bda14cc85931ca7e082ee8e",
+      "units": "mm",
+      "source": "kit/library.json",
+      "scope": "Freight yard A and B"
+    },
+    "regressions": [
+      {
+        "id": "KIT-MARK",
+        "owner": "modular",
+        "tasks": [
+          "yard.k_service",
+          "yard.k_variation",
+          "yard.k_fit"
+        ],
+        "fault": "A fixture hides a route marker.",
+        "control": "Place the service pipe at 620 mm and require rejection.",
+        "receiver": "Reopen a corrected revision and independently retest the next dependent use."
+      },
+      {
+        "id": "KIT-CLONE",
+        "owner": "modular",
+        "tasks": [
+          "yard.k_stock",
+          "yard.k_variation",
+          "yard.k_repeat",
+          "yard.k_review"
+        ],
+        "fault": "A rare landmark repeats with a different gain.",
+        "control": "Plant a recolored copy among independent patches.",
+        "receiver": "Reopen a corrected revision and independently retest the next dependent use."
+      }
+    ]
+  },
+  "yard.k_merge": {
+    "id": "yard.k_merge",
+    "title": "03.5 • Assemble one connected frontage",
+    "actor": "E",
+    "requires": [
+      "yard.k_variation",
+      "yard.k_proof"
+    ],
+    "procedure": "Assemble one connected frontage. Issue only one card. Keep first-site edits isolated. Return measured evidence and a separate reject.",
+    "files": [
+      "scene",
+      "manifest",
+      "assembly"
+    ],
+    "challenge": "One final transform or a merged material hides the identity of a child.",
+    "family": null,
+    "questions": [],
+    "human": false,
+    "cards": [
+      "03.5/merge/01",
+      "03.5/merge/02",
+      "03.5/merge/03",
+      "03.5/merge/04",
+      "03.5/merge/05",
+      "03.5/merge/06"
+    ],
+    "scope": "evidence/yard.k_merge/",
+    "discipline": "Assembly",
+    "kit": {
+      "revision": "7be5ce88a1d931a3f94187b64de3d8f365efcfbb2bda14cc85931ca7e082ee8e",
+      "units": "mm",
+      "source": "kit/library.json",
+      "scope": "Freight yard A and B"
+    },
+    "regressions": [
+      {
+        "id": "KIT-EDIT",
+        "owner": "modular",
+        "tasks": [
+          "yard.k_merge",
+          "yard.k_reorder",
+          "yard.k_transfer",
+          "yard.k_release"
+        ],
+        "fault": "A local override changes the original.",
+        "control": "Modify the freight definition during a service edit.",
+        "receiver": "Reopen a corrected revision and independently retest the next dependent use."
+      }
+    ]
+  },
+  "yard.k_fit": {
+    "id": "yard.k_fit",
+    "title": "03.5 • Measure the reopened assembly",
+    "actor": "E",
+    "requires": [
+      "yard.k_merge"
+    ],
+    "procedure": "Measure the reopened assembly. Issue only one card. Keep first-site edits isolated. Return measured evidence and a separate reject.",
+    "files": [
+      "readback",
+      "edges",
+      "defect"
+    ],
+    "challenge": "Correct source points hide a shifted object in the saved file.",
+    "family": null,
+    "questions": [],
+    "human": false,
+    "cards": [
+      "03.5/fit/01",
+      "03.5/fit/02",
+      "03.5/fit/03",
+      "03.5/fit/04",
+      "03.5/fit/05",
+      "03.5/fit/06"
+    ],
+    "scope": "evidence/yard.k_fit/",
+    "discipline": "Assembly",
+    "kit": {
+      "revision": "7be5ce88a1d931a3f94187b64de3d8f365efcfbb2bda14cc85931ca7e082ee8e",
+      "units": "mm",
+      "source": "kit/library.json",
+      "scope": "Freight yard A and B"
+    },
+    "regressions": [
+      {
+        "id": "KIT-HAND",
+        "owner": "modular",
+        "tasks": [
+          "yard.k_turn",
+          "yard.k_fit",
+          "yard.k_transfer"
+        ],
+        "fault": "A mirrored basis flips markings.",
+        "control": "Invert a local axis without updating the handed frame.",
+        "receiver": "Reopen a corrected revision and independently retest the next dependent use."
+      },
+      {
+        "id": "KIT-MARK",
+        "owner": "modular",
+        "tasks": [
+          "yard.k_service",
+          "yard.k_variation",
+          "yard.k_fit"
+        ],
+        "fault": "A fixture hides a route marker.",
+        "control": "Place the service pipe at 620 mm and require rejection.",
+        "receiver": "Reopen a corrected revision and independently retest the next dependent use."
+      }
+    ]
+  },
+  "yard.k_view": {
+    "id": "yard.k_view",
+    "title": "03.5 • Check both approaches",
+    "actor": "A",
+    "requires": [
+      "yard.k_merge"
+    ],
+    "procedure": "Check both approaches. Issue only one card. Keep first-site edits isolated. Return measured evidence and a separate reject.",
+    "files": [
+      "rays",
+      "routes",
+      "failure"
+    ],
+    "challenge": "Hidden proxies accidentally supply the visible silhouette.",
+    "family": null,
+    "questions": [],
+    "human": false,
+    "cards": [
+      "03.5/view/01",
+      "03.5/view/02",
+      "03.5/view/03",
+      "03.5/view/04",
+      "03.5/view/05",
+      "03.5/view/06"
+    ],
+    "scope": "evidence/yard.k_view/",
+    "discipline": "Assembly",
+    "kit": {
+      "revision": "7be5ce88a1d931a3f94187b64de3d8f365efcfbb2bda14cc85931ca7e082ee8e",
+      "units": "mm",
+      "source": "kit/library.json",
+      "scope": "Freight yard A and B"
+    },
+    "regressions": [
+      {
+        "id": "KIT-PLAY",
+        "owner": "modular",
+        "tasks": [
+          "yard.k_view",
+          "yard.k_runtime",
+          "yard.k_second"
+        ],
+        "fault": "Only the beauty pass was checked.",
+        "control": "Swap the two site builds or omit one travel direction.",
+        "receiver": "Reopen a corrected revision and independently retest the next dependent use."
+      },
+      {
+        "id": "PART-LANE",
+        "owner": "assembly",
+        "tasks": [
+          "yard.qa_interior",
+          "yard.k_view",
+          "yard.k_runtime"
+        ],
+        "fault": "The door fits while the load behind it occupies the lane.",
+        "control": "Place a fence across the corridor and bisect the widest lane with a post. Inspect the actual movement envelope in both directions.",
+        "receiver": "Reopen the saved revision, reconcile both sides and retest the downstream use."
+      }
+    ]
+  },
+  "yard.k_repeat": {
+    "id": "yard.k_repeat",
+    "title": "03.5 • Find repetition and visual drift",
+    "actor": "F",
+    "requires": [
+      "yard.k_merge"
+    ],
+    "procedure": "Find repetition and visual drift. Issue only one card. Keep first-site edits isolated. Return measured evidence and a separate reject.",
+    "files": [
+      "blind",
+      "crops",
+      "flags"
+    ],
+    "challenge": "A repeated rust mark survives because its color changed.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/repeat/01",
+      "03.5/repeat/02",
+      "03.5/repeat/03",
+      "03.5/repeat/04",
+      "03.5/repeat/05",
+      "03.5/repeat/06"
+    ],
+    "scope": "evidence/yard.k_repeat/",
+    "discipline": "Assembly",
+    "kit": {
+      "revision": "7be5ce88a1d931a3f94187b64de3d8f365efcfbb2bda14cc85931ca7e082ee8e",
+      "units": "mm",
+      "source": "kit/library.json",
+      "scope": "Freight yard A and B"
+    },
+    "regressions": [
+      {
+        "id": "KIT-CLONE",
+        "owner": "modular",
+        "tasks": [
+          "yard.k_stock",
+          "yard.k_variation",
+          "yard.k_repeat",
+          "yard.k_review"
+        ],
+        "fault": "A rare landmark repeats with a different gain.",
+        "control": "Plant a recolored copy among independent patches.",
+        "receiver": "Reopen a corrected revision and independently retest the next dependent use."
+      }
+    ]
+  },
+  "yard.k_review": {
+    "id": "yard.k_review",
+    "title": "03.5 • Release a specific kit candidate",
+    "actor": "F",
+    "requires": [
+      "yard.k_fit",
+      "yard.k_view",
+      "yard.k_repeat",
+      "yard.qa_ground",
+      "yard.qa_barriers",
+      "yard.qa_lining",
+      "yard.qa_interior",
+      "yard.qa_services",
+      "yard.qa_roof",
+      "yard.qa_upper_glass",
+      "yard.qa_lights",
+      "yard.qa_signs",
+      "yard.qa_context",
+      "yard.qa_masonry",
+      "yard.qa_concrete",
+      "yard.qa_switch",
+      "yard.qa_meter",
+      "yard.qa_window",
+      "yard.qa_office_trim",
+      "yard.qa_room",
+      "yard.qa_reflection",
+      "yard.qa_vents",
+      "yard.qa_structure"
+    ],
+    "procedure": "Release a specific kit candidate. Issue only one card. Keep first-site edits isolated. Return measured evidence and a separate reject.",
+    "files": [
+      "decision",
+      "contacts",
+      "restrictions"
+    ],
+    "challenge": "One polished camera hides the back of the terminal.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/review/01",
+      "03.5/review/02",
+      "03.5/review/03",
+      "03.5/review/04",
+      "03.5/review/05",
+      "03.5/review/06"
+    ],
+    "scope": "evidence/yard.k_review/",
+    "discipline": "Assembly",
+    "kit": {
+      "revision": "7be5ce88a1d931a3f94187b64de3d8f365efcfbb2bda14cc85931ca7e082ee8e",
+      "units": "mm",
+      "source": "kit/library.json",
+      "scope": "Freight yard A and B"
+    },
+    "regressions": [
+      {
+        "id": "KIT-CLONE",
+        "owner": "modular",
+        "tasks": [
+          "yard.k_stock",
+          "yard.k_variation",
+          "yard.k_repeat",
+          "yard.k_review"
+        ],
+        "fault": "A rare landmark repeats with a different gain.",
+        "control": "Plant a recolored copy among independent patches.",
+        "receiver": "Reopen a corrected revision and independently retest the next dependent use."
+      }
+    ]
+  },
+  "yard.k_runtime": {
+    "id": "yard.k_runtime",
+    "title": "03.5 • Verify the cooked first site",
+    "actor": "A",
+    "requires": [
+      "yard.k_review",
+      "gate.j_receiver"
+    ],
+    "procedure": "Verify the cooked first site. Issue only one card. Keep first-site edits isolated. Return measured evidence and a separate reject.",
+    "files": [
+      "runtime",
+      "captures",
+      "fail"
+    ],
+    "challenge": "One actor blocks a channel in the game while the art scene looks open.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/runtime/01",
+      "03.5/runtime/02",
+      "03.5/runtime/03",
+      "03.5/runtime/04",
+      "03.5/runtime/05",
+      "03.5/runtime/06"
+    ],
+    "scope": "evidence/yard.k_runtime/",
+    "discipline": "Assembly",
+    "kit": {
+      "revision": "7be5ce88a1d931a3f94187b64de3d8f365efcfbb2bda14cc85931ca7e082ee8e",
+      "units": "mm",
+      "source": "kit/library.json",
+      "scope": "Freight yard A and B"
+    },
+    "regressions": [
+      {
+        "id": "KIT-PLAY",
+        "owner": "modular",
+        "tasks": [
+          "yard.k_view",
+          "yard.k_runtime",
+          "yard.k_second"
+        ],
+        "fault": "Only the beauty pass was checked.",
+        "control": "Swap the two site builds or omit one travel direction.",
+        "receiver": "Reopen a corrected revision and independently retest the next dependent use."
+      },
+      {
+        "id": "PART-LANE",
+        "owner": "assembly",
+        "tasks": [
+          "yard.qa_interior",
+          "yard.k_view",
+          "yard.k_runtime"
+        ],
+        "fault": "The door fits while the load behind it occupies the lane.",
+        "control": "Place a fence across the corridor and bisect the widest lane with a post. Inspect the actual movement envelope in both directions.",
+        "receiver": "Reopen the saved revision, reconcile both sides and retest the downstream use."
+      }
+    ]
+  },
+  "yard.k_reorder": {
+    "id": "yard.k_reorder",
+    "title": "03.5 • Reassemble for a second site",
+    "actor": "C",
+    "requires": [
+      "yard.k_runtime",
+      "S05"
+    ],
+    "procedure": "Reassemble for a second site. Issue only one card. Keep first-site edits isolated. Return measured evidence and a separate reject.",
+    "files": [
+      "layout",
+      "isolation",
+      "rollback"
+    ],
+    "challenge": "The second location depends on a hand-edited duplicate.",
+    "family": null,
+    "questions": [],
+    "human": false,
+    "cards": [
+      "03.5/reorder/01",
+      "03.5/reorder/02",
+      "03.5/reorder/03",
+      "03.5/reorder/04",
+      "03.5/reorder/05",
+      "03.5/reorder/06"
+    ],
+    "scope": "evidence/yard.k_reorder/",
+    "discipline": "Assembly",
+    "kit": {
+      "revision": "7be5ce88a1d931a3f94187b64de3d8f365efcfbb2bda14cc85931ca7e082ee8e",
+      "units": "mm",
+      "source": "kit/library.json",
+      "scope": "Freight yard A and B"
+    },
+    "regressions": [
+      {
+        "id": "KIT-EDIT",
+        "owner": "modular",
+        "tasks": [
+          "yard.k_merge",
+          "yard.k_reorder",
+          "yard.k_transfer",
+          "yard.k_release"
+        ],
+        "fault": "A local override changes the original.",
+        "control": "Modify the freight definition during a service edit.",
+        "receiver": "Reopen a corrected revision and independently retest the next dependent use."
+      }
+    ]
+  },
+  "yard.k_transfer": {
+    "id": "yard.k_transfer",
+    "title": "03.5 • Verify the second saved scene",
+    "actor": "E",
+    "requires": [
+      "yard.k_reorder"
+    ],
+    "procedure": "Verify the second saved scene. Issue only one card. Keep first-site edits isolated. Return measured evidence and a separate reject.",
+    "files": [
+      "scene",
+      "readback",
+      "comparison"
+    ],
+    "challenge": "Only the first bay was tested after a depth change.",
+    "family": null,
+    "questions": [],
+    "human": false,
+    "cards": [
+      "03.5/transfer/01",
+      "03.5/transfer/02",
+      "03.5/transfer/03",
+      "03.5/transfer/04",
+      "03.5/transfer/05",
+      "03.5/transfer/06"
+    ],
+    "scope": "evidence/yard.k_transfer/",
+    "discipline": "Assembly",
+    "kit": {
+      "revision": "7be5ce88a1d931a3f94187b64de3d8f365efcfbb2bda14cc85931ca7e082ee8e",
+      "units": "mm",
+      "source": "kit/library.json",
+      "scope": "Freight yard A and B"
+    },
+    "regressions": [
+      {
+        "id": "KIT-HAND",
+        "owner": "modular",
+        "tasks": [
+          "yard.k_turn",
+          "yard.k_fit",
+          "yard.k_transfer"
+        ],
+        "fault": "A mirrored basis flips markings.",
+        "control": "Invert a local axis without updating the handed frame.",
+        "receiver": "Reopen a corrected revision and independently retest the next dependent use."
+      },
+      {
+        "id": "KIT-EDIT",
+        "owner": "modular",
+        "tasks": [
+          "yard.k_merge",
+          "yard.k_reorder",
+          "yard.k_transfer",
+          "yard.k_release"
+        ],
+        "fault": "A local override changes the original.",
+        "control": "Modify the freight definition during a service edit.",
+        "receiver": "Reopen a corrected revision and independently retest the next dependent use."
+      }
+    ]
+  },
+  "yard.k_second": {
+    "id": "yard.k_second",
+    "title": "03.5 • Verify the second encounter on target",
+    "actor": "A",
+    "requires": [
+      "yard.k_transfer",
+      "gate.j_reuse"
+    ],
+    "procedure": "Verify the second encounter on target. Issue only one card. Keep first-site edits isolated. Return measured evidence and a separate reject.",
+    "files": [
+      "runtime",
+      "captures",
+      "holdout"
+    ],
+    "challenge": "The second site receives approval from the first site timing.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/second/01",
+      "03.5/second/02",
+      "03.5/second/03",
+      "03.5/second/04",
+      "03.5/second/05",
+      "03.5/second/06"
+    ],
+    "scope": "evidence/yard.k_second/",
+    "discipline": "Assembly",
+    "kit": {
+      "revision": "7be5ce88a1d931a3f94187b64de3d8f365efcfbb2bda14cc85931ca7e082ee8e",
+      "units": "mm",
+      "source": "kit/library.json",
+      "scope": "Freight yard A and B"
+    },
+    "regressions": [
+      {
+        "id": "KIT-PLAY",
+        "owner": "modular",
+        "tasks": [
+          "yard.k_view",
+          "yard.k_runtime",
+          "yard.k_second"
+        ],
+        "fault": "Only the beauty pass was checked.",
+        "control": "Swap the two site builds or omit one travel direction.",
+        "receiver": "Reopen a corrected revision and independently retest the next dependent use."
+      }
+    ]
+  },
+  "yard.k_release": {
+    "id": "yard.k_release",
+    "title": "03.5 • Bound library reuse",
+    "actor": "F",
+    "requires": [
+      "yard.k_second",
+      "site.h_reuse"
+    ],
+    "procedure": "Bound library reuse. Issue only one card. Keep first-site edits isolated. Return measured evidence and a separate reject.",
+    "files": [
+      "registry",
+      "verdict",
+      "rollback"
+    ],
+    "challenge": "A short successful frontage releases arbitrary architecture.",
+    "family": null,
+    "questions": [],
+    "human": true,
+    "cards": [
+      "03.5/release/01",
+      "03.5/release/02",
+      "03.5/release/03",
+      "03.5/release/04",
+      "03.5/release/05",
+      "03.5/release/06"
+    ],
+    "scope": "evidence/yard.k_release/",
+    "discipline": "Assembly",
+    "kit": {
+      "revision": "7be5ce88a1d931a3f94187b64de3d8f365efcfbb2bda14cc85931ca7e082ee8e",
+      "units": "mm",
+      "source": "kit/library.json",
+      "scope": "Freight yard A and B"
+    },
+    "regressions": [
+      {
+        "id": "KIT-EDIT",
+        "owner": "modular",
+        "tasks": [
+          "yard.k_merge",
+          "yard.k_reorder",
+          "yard.k_transfer",
+          "yard.k_release"
+        ],
+        "fault": "A local override changes the original.",
+        "control": "Modify the freight definition during a service edit.",
+        "receiver": "Reopen a corrected revision and independently retest the next dependent use."
+      }
+    ]
+  }
+}

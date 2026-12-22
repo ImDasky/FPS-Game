@@ -1,0 +1,1310 @@
+{
+  "targets": "depot",
+  "brief": "DEPOT-01",
+  "bundle_pin": "e79cc7440fdce65674fb6e51d913367102dae52d7d29bf3915390b3d379f0c8a",
+  "primitive_families": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "07",
+    "08"
+  ],
+  "reference_gaps": {
+    "Q04": {
+      "question": "How do nominal and specified unit dimensions differ?",
+      "status": "REVIEW",
+      "next": "Independent review",
+      "obtain": "Check the exact row, axes and intended joint convention.",
+      "families": [
+        "01"
+      ]
+    },
+    "R01": {
+      "question": "Which unit pitch, joint and bond belong to the chosen bay?",
+      "status": "GAP",
+      "next": "Dimensioned elevation or a measured run with endpoints and a second span. Compare pitch to nominal and actual face dimensions.",
+      "obtain": "Dimensioned elevation or a measured run with endpoints and a second span. Compare pitch to nominal and actual face dimensions.",
+      "families": [
+        "01"
+      ]
+    },
+    "R02": {
+      "question": "What distribution describes comparable units?",
+      "status": "GAP",
+      "next": "Two independently located runs with metadata on proximity and scale. Estimate patch sizes and identify genuinely protected areas.",
+      "obtain": "Two independently located runs with metadata on proximity and scale. Estimate patch sizes and identify genuinely protected areas.",
+      "families": [
+        "02"
+      ]
+    },
+    "R03": {
+      "question": "Which edge section and radius meet the original frame?",
+      "status": "GAP",
+      "next": "Cross-section or a scaled end profile with host dimensions. Separate clear opening from outside dimensions.",
+      "obtain": "Cross-section or a scaled end profile with host dimensions. Separate clear opening from outside dimensions.",
+      "families": [
+        "03"
+      ]
+    },
+    "R04": {
+      "question": "What relief separates clay faces and joints?",
+      "status": "GAP",
+      "next": "Section normal to the bed joint, reference plane and second measurement. Report sign, depth and shoulder width separately.",
+      "obtain": "Section normal to the bed joint, reference plane and second measurement. Report sign, depth and shoulder width separately.",
+      "families": [
+        "04"
+      ]
+    },
+    "R05": {
+      "question": "Which edge regions permit losses and which must stay intact?",
+      "status": "GAP",
+      "next": "Annotated host with intact comparison, corners and protected transitions. Map eligibility against material ID and gameplay exclusion.",
+      "obtain": "Annotated host with intact comparison, corners and protected transitions. Map eligibility against material ID and gameplay exclusion.",
+      "families": [
+        "05"
+      ]
+    },
+    "Q06": {
+      "question": "What is the exact cut depth at the selected jamb?",
+      "status": "GAP",
+      "next": "Acquire a scaled profile or a calibrated reconstruction with check length at the chosen specimen.",
+      "obtain": "Acquire a scaled profile or a calibrated reconstruction with check length at the chosen specimen.",
+      "families": [
+        "07"
+      ]
+    },
+    "R07": {
+      "question": "Which negative outline and facet family match the substrate?",
+      "status": "GAP",
+      "next": "Face, two obliques and intact neighbor of the same identified break. Confirm the break reaches a real edge and distinguish deposits.",
+      "obtain": "Face, two obliques and intact neighbor of the same identified break. Confirm the break reaches a real edge and distinguish deposits.",
+      "families": [
+        "07"
+      ]
+    },
+    "Q08": {
+      "question": "Where is moisture damage specifically present?",
+      "status": "GAP",
+      "next": "Obtain linked context and detail images of the same bay and document alternative causes.",
+      "obtain": "Obtain linked context and detail images of the same bay and document alternative causes.",
+      "families": [
+        "08"
+      ]
+    },
+    "R08": {
+      "question": "Where would trace deposits travel and stop?",
+      "status": "GAP",
+      "next": "Overview and defect linked to a verified drainage path with dry control. Document interruptions and identify any designed extrapolation.",
+      "obtain": "Overview and defect linked to a verified drainage path with dry control. Document interruptions and identify any designed extrapolation.",
+      "families": [
+        "08"
+      ]
+    }
+  },
+  "context_checks": {
+    "Q01": {
+      "status": "REVIEW",
+      "next": "Independent review"
+    },
+    "Q02": {
+      "status": "REVIEW",
+      "next": "Independent review"
+    },
+    "Q07": {
+      "status": "GAP",
+      "next": "Collect a controlled clean sample, profile, chart and processing record."
+    },
+    "Q10": {
+      "status": "GAP",
+      "next": "Compare matched playbacks with and without a target in the project camera."
+    }
+  },
+  "upstream_required": 219,
+  "upstream_accepted": 0,
+  "upstream_complete": false,
+  "prerequisites": {
+    "01": [
+      "00"
+    ],
+    "02": [
+      "01",
+      "05"
+    ],
+    "03": [
+      "01"
+    ],
+    "04": [
+      "01"
+    ],
+    "05": [
+      "01"
+    ],
+    "07": [
+      "02",
+      "04",
+      "05"
+    ],
+    "08": [
+      "02",
+      "05"
+    ],
+    "09": [
+      "04",
+      "05",
+      "07",
+      "08"
+    ],
+    "10": [
+      "01",
+      "03"
+    ],
+    "00": [],
+    "12": [
+      "09",
+      "10"
+    ],
+    "13": [
+      "12"
+    ]
+  },
+  "requires": {
+    "03.00.01": [],
+    "03.00.02": [
+      "03.00.01"
+    ],
+    "03.00.03": [
+      "03.00.02"
+    ],
+    "03.00.04": [
+      "03.00.03"
+    ],
+    "03.00.05": [
+      "03.00.04"
+    ],
+    "03.00.06": [
+      "03.00.05"
+    ],
+    "03.00.07": [
+      "03.00.06"
+    ],
+    "03.00.08": [
+      "03.00.07"
+    ],
+    "03.00.09": [
+      "03.00.08"
+    ],
+    "03.01.01": [
+      "03.00.09"
+    ],
+    "03.01.02": [
+      "03.01.01"
+    ],
+    "03.01.03": [
+      "03.01.02"
+    ],
+    "03.01.04": [
+      "03.01.03"
+    ],
+    "03.01.05": [
+      "03.01.04"
+    ],
+    "03.01.06": [
+      "03.01.05"
+    ],
+    "03.01.07": [
+      "03.01.06"
+    ],
+    "03.01.08": [
+      "03.01.07"
+    ],
+    "03.02.01": [
+      "03.01.08",
+      "03.05.08"
+    ],
+    "03.02.02": [
+      "03.02.01"
+    ],
+    "03.02.03": [
+      "03.02.02"
+    ],
+    "03.02.04": [
+      "03.02.03"
+    ],
+    "03.02.05": [
+      "03.02.04"
+    ],
+    "03.02.06": [
+      "03.02.05"
+    ],
+    "03.02.07": [
+      "03.02.06"
+    ],
+    "03.02.08": [
+      "03.02.07"
+    ],
+    "03.03.01": [
+      "03.01.08"
+    ],
+    "03.03.02": [
+      "03.03.01"
+    ],
+    "03.03.03": [
+      "03.03.02"
+    ],
+    "03.03.04": [
+      "03.03.03"
+    ],
+    "03.03.05": [
+      "03.03.04"
+    ],
+    "03.03.06": [
+      "03.03.05"
+    ],
+    "03.03.07": [
+      "03.03.06"
+    ],
+    "03.03.08": [
+      "03.03.07"
+    ],
+    "03.04.01": [
+      "03.01.08"
+    ],
+    "03.04.02": [
+      "03.04.01"
+    ],
+    "03.04.03": [
+      "03.04.02"
+    ],
+    "03.04.04": [
+      "03.04.03"
+    ],
+    "03.04.05": [
+      "03.04.04"
+    ],
+    "03.04.06": [
+      "03.04.05"
+    ],
+    "03.04.07": [
+      "03.04.06"
+    ],
+    "03.04.08": [
+      "03.04.07"
+    ],
+    "03.05.01": [
+      "03.01.08"
+    ],
+    "03.05.02": [
+      "03.05.01"
+    ],
+    "03.05.03": [
+      "03.05.02"
+    ],
+    "03.05.04": [
+      "03.05.03"
+    ],
+    "03.05.05": [
+      "03.05.04"
+    ],
+    "03.05.06": [
+      "03.05.05"
+    ],
+    "03.05.07": [
+      "03.05.06"
+    ],
+    "03.05.08": [
+      "03.05.07"
+    ],
+    "03.07.01": [
+      "03.02.08",
+      "03.04.08",
+      "03.05.08"
+    ],
+    "03.07.02": [
+      "03.07.01"
+    ],
+    "03.07.03": [
+      "03.07.02"
+    ],
+    "03.07.04": [
+      "03.07.03"
+    ],
+    "03.07.05": [
+      "03.07.04"
+    ],
+    "03.07.06": [
+      "03.07.05"
+    ],
+    "03.07.07": [
+      "03.07.06"
+    ],
+    "03.07.08": [
+      "03.07.07"
+    ],
+    "03.08.01": [
+      "03.02.08",
+      "03.05.08"
+    ],
+    "03.08.02": [
+      "03.08.01"
+    ],
+    "03.08.03": [
+      "03.08.02"
+    ],
+    "03.08.04": [
+      "03.08.03"
+    ],
+    "03.08.05": [
+      "03.08.04"
+    ],
+    "03.08.06": [
+      "03.08.05"
+    ],
+    "03.08.07": [
+      "03.08.06"
+    ],
+    "03.08.08": [
+      "03.08.07"
+    ],
+    "03.09.01": [
+      "03.04.08",
+      "03.05.08",
+      "03.07.08",
+      "03.08.08"
+    ],
+    "03.09.02": [
+      "03.09.01"
+    ],
+    "03.09.03": [
+      "03.09.02"
+    ],
+    "03.09.04": [
+      "03.09.03"
+    ],
+    "03.09.05": [
+      "03.09.04"
+    ],
+    "03.09.06": [
+      "03.09.05"
+    ],
+    "03.09.07": [
+      "03.09.06"
+    ],
+    "03.09.08": [
+      "03.09.07"
+    ],
+    "03.10.01": [
+      "03.01.08",
+      "03.03.08"
+    ],
+    "03.10.02": [
+      "03.10.01"
+    ],
+    "03.10.03": [
+      "03.10.02"
+    ],
+    "03.10.04": [
+      "03.10.03"
+    ],
+    "03.10.05": [
+      "03.10.04"
+    ],
+    "03.10.06": [
+      "03.10.05"
+    ],
+    "03.10.07": [
+      "03.10.06"
+    ],
+    "03.10.08": [
+      "03.10.07"
+    ],
+    "03.12.01": [
+      "03.09.08",
+      "03.10.08"
+    ],
+    "03.12.02": [
+      "03.12.01"
+    ],
+    "03.12.03": [
+      "03.12.02"
+    ],
+    "03.12.04": [
+      "03.12.03"
+    ],
+    "03.12.05": [
+      "03.12.04"
+    ],
+    "03.12.06": [
+      "03.12.05"
+    ],
+    "03.12.07": [
+      "03.12.06"
+    ],
+    "03.12.08": [
+      "03.12.07"
+    ],
+    "03.12.09": [
+      "03.12.08"
+    ],
+    "03.12.10": [
+      "03.12.09"
+    ],
+    "03.13.01": [
+      "03.12.10"
+    ],
+    "03.13.02": [
+      "03.13.01"
+    ],
+    "03.13.03": [
+      "03.13.02"
+    ],
+    "03.13.04": [
+      "03.13.03"
+    ],
+    "03.13.05": [
+      "03.13.04"
+    ],
+    "03.13.06": [
+      "03.13.05"
+    ],
+    "03.13.07": [
+      "03.13.06"
+    ],
+    "03.13.08": [
+      "03.13.07"
+    ],
+    "03.13.09": [
+      "03.13.08"
+    ],
+    "03.13.10": [
+      "03.13.09"
+    ]
+  },
+  "work_orders": {
+    "03.00.01": {
+      "id": "03.00.01",
+      "name": "Name the repeated operation",
+      "procedure": "Identify two consumers or a costly edit that justifies a tool. Time one manual baseline first.",
+      "evidence": "Example input pair and one change request",
+      "family": "00",
+      "actor": "DOT"
+    },
+    "03.00.02": {
+      "id": "03.00.02",
+      "name": "Describe the invariant",
+      "procedure": "In one sentence say what must survive every edit. Identify the gameplay, visual and source owners.",
+      "evidence": "Protected geometry, timing and output list",
+      "family": "00",
+      "actor": "DOT"
+    },
+    "03.00.03": {
+      "id": "03.00.03",
+      "name": "Resolve branch 01",
+      "procedure": "Request observed facts, measurements or a signed design assumption. Check use scope and revision per claim.",
+      "evidence": "Reference questions with status",
+      "family": "00",
+      "actor": "E"
+    },
+    "03.00.04": {
+      "id": "03.00.04",
+      "name": "Resolve branch 02",
+      "procedure": "Bind the smallest compatible primitive interface. Verify pivot, orientation, physical domain, range and border.",
+      "evidence": "Pinned dependency record",
+      "family": "00",
+      "actor": "E"
+    },
+    "03.00.05": {
+      "id": "03.00.05",
+      "name": "Choose the execution site",
+      "procedure": "Compare offline bake, editor generation and runtime generation. Prefer the cheapest stage that supports the requested edit.",
+      "evidence": "Site choice with latency and platform reasons",
+      "family": "00",
+      "actor": "DOT"
+    },
+    "03.00.06": {
+      "id": "03.00.06",
+      "name": "Specify controls",
+      "procedure": "Expose intent, units, valid range, default, failure behavior and invalidation for each input. Keep implementation constants private.",
+      "evidence": "Editable recipe and validation examples",
+      "family": "00",
+      "actor": "DOT"
+    },
+    "03.00.07": {
+      "id": "03.00.07",
+      "name": "Separate authorship",
+      "procedure": "Define protected regions, authored exceptions, procedural defaults and rejected conflicts. Give each write target a single owner.",
+      "evidence": "Override precedence and ownership table",
+      "family": "00",
+      "actor": "DOT"
+    },
+    "03.00.08": {
+      "id": "03.00.08",
+      "name": "Freeze adversarial fixtures",
+      "procedure": "Keep an empty, smallest, ordinary, changed-host, extreme, malformed and held-out case. Reserve comparisons before authoring.",
+      "evidence": "Verifier-owned fixture manifest",
+      "family": "00",
+      "actor": "F"
+    },
+    "03.00.09": {
+      "id": "03.00.09",
+      "name": "Plan staging",
+      "procedure": "Choose candidate path, review revision, known working version and rollback. Determine limits for time, memory and output count.",
+      "evidence": "Bounded work packet",
+      "family": "00",
+      "actor": "DOT"
+    },
+    "03.01.01": {
+      "id": "03.01.01",
+      "name": "Read the datum",
+      "procedure": "Resolve a common origin and tangent axes. Document any origin rebasing and negative coordinates.",
+      "evidence": "Origin and axis control",
+      "family": "01",
+      "actor": "A"
+    },
+    "03.01.02": {
+      "id": "03.01.02",
+      "name": "Separate pitch from face",
+      "procedure": "Compute module pitch, joint allowance and actual face size separately. Check the unit to engine conversion.",
+      "evidence": "Dimension worksheet",
+      "family": "01",
+      "actor": "A"
+    },
+    "03.01.03": {
+      "id": "03.01.03",
+      "name": "Resolve the repeat",
+      "procedure": "Derive parity, phase and minimum repeat. For a finite assembly define end treatment explicitly.",
+      "evidence": "Valid and rejected layouts",
+      "family": "01",
+      "actor": "A"
+    },
+    "03.01.04": {
+      "id": "03.01.04",
+      "name": "Reserve persistent keys",
+      "procedure": "Derive the key from the owning bay, row and uncut column. Avoid dependence on list order.",
+      "evidence": "ID map including boundary pieces",
+      "family": "01",
+      "actor": "A"
+    },
+    "03.01.05": {
+      "id": "03.01.05",
+      "name": "Subtract openings",
+      "procedure": "Clip the unit interval to solids before insetting joints. Specify behavior for tiny remnants and unsupported cuts.",
+      "evidence": "Clipped interval table",
+      "family": "01",
+      "actor": "A"
+    },
+    "03.01.06": {
+      "id": "03.01.06",
+      "name": "Build local coordinates",
+      "procedure": "Preserve the original cell coordinates as well as the surviving face rectangle for partial units.",
+      "evidence": "Full and clipped unit probes",
+      "family": "01",
+      "actor": "A"
+    },
+    "03.01.07": {
+      "id": "03.01.07",
+      "name": "Check topology",
+      "procedure": "Compare occupied area against the footprint less openings and joints. Reject duplicate IDs and unintended bridges.",
+      "evidence": "Coverage and exclusion report",
+      "family": "01",
+      "actor": "A"
+    },
+    "03.01.08": {
+      "id": "03.01.08",
+      "name": "Edit one dimension",
+      "procedure": "Extend the right edge by three pitches and inspect every old key. Identify which hosts actually changed.",
+      "evidence": "Host-by-host difference record",
+      "family": "01",
+      "actor": "A"
+    },
+    "03.02.01": {
+      "id": "03.02.01",
+      "name": "Define the domain",
+      "procedure": "Give each candidate a host, stable key, physical footprint and optional source group. Set a maximum per host.",
+      "evidence": "Candidate table",
+      "family": "02",
+      "actor": "B"
+    },
+    "03.02.02": {
+      "id": "03.02.02",
+      "name": "Assign random streams",
+      "procedure": "Give inclusion, center, size, turn and tint separate labels. Version the mapping from seed to value.",
+      "evidence": "Stream dictionary and fixed-value tests",
+      "family": "02",
+      "actor": "B"
+    },
+    "03.02.03": {
+      "id": "03.02.03",
+      "name": "Define density",
+      "procedure": "Separate probability, population cap and spacing. Pick either an expected proportion or exact count and declare the trade-off.",
+      "evidence": "Density contract with empty and full fixtures",
+      "family": "02",
+      "actor": "B"
+    },
+    "03.02.04": {
+      "id": "03.02.04",
+      "name": "Compute rank",
+      "procedure": "Evaluate at stable host coordinates. Do not advance a shared stream when a neighbor is edited.",
+      "evidence": "Score repeatability and order reversal",
+      "family": "02",
+      "actor": "B"
+    },
+    "03.02.05": {
+      "id": "03.02.05",
+      "name": "Apply exclusions",
+      "procedure": "Check footprint against protected geometry. Reject contradictions with authored placements before producing work.",
+      "evidence": "Candidates grouped by rejection reason",
+      "family": "02",
+      "actor": "B"
+    },
+    "03.02.06": {
+      "id": "03.02.06",
+      "name": "Resolve conflicts",
+      "procedure": "For variable footprints, use deterministic tie breaks and check neighboring cells across a boundary. Restrict to one per cell when that suffices.",
+      "evidence": "Pairwise or partition proof",
+      "family": "02",
+      "actor": "B"
+    },
+    "03.02.07": {
+      "id": "03.02.07",
+      "name": "Persist the result",
+      "procedure": "Write host, position, orientation, size, seed version and decision before rasterization or instancing.",
+      "evidence": "Reusable placement table",
+      "family": "02",
+      "actor": "B"
+    },
+    "03.02.08": {
+      "id": "03.02.08",
+      "name": "Challenge locality",
+      "procedure": "Change one exclusion, a seed and the requested density independently. Inspect retained elements and count collateral edits.",
+      "evidence": "Locality and nesting report",
+      "family": "02",
+      "actor": "B"
+    },
+    "03.03.01": {
+      "id": "03.03.01",
+      "name": "Choose the section",
+      "procedure": "Identify visible contour, highlights, contact and collision. Use a box for a simple interval or a named profile for a sweep.",
+      "evidence": "Section ID and use restrictions",
+      "family": "03",
+      "actor": "C"
+    },
+    "03.03.02": {
+      "id": "03.03.02",
+      "name": "Normalize the local frame",
+      "procedure": "Set forward, up, outward, handedness and start pivot. Convert units once at the tool boundary.",
+      "evidence": "One-meter witness and flipped-profile case",
+      "family": "03",
+      "actor": "C"
+    },
+    "03.03.03": {
+      "id": "03.03.03",
+      "name": "Build the guide",
+      "procedure": "Order endpoints, resolve reversals, check singular tangents and retain meaningful corners. Reject a path shorter than its own stops.",
+      "evidence": "Guide diagnostics",
+      "family": "03",
+      "actor": "C"
+    },
+    "03.03.04": {
+      "id": "03.03.04",
+      "name": "Propagate the frame",
+      "procedure": "For a path keep a stable transported frame. Explicitly choose the behavior at a corner or abrupt tangent reversal.",
+      "evidence": "Corner and twist views",
+      "family": "03",
+      "actor": "C"
+    },
+    "03.03.05": {
+      "id": "03.03.05",
+      "name": "Join and terminate",
+      "procedure": "Classify caps, inside and outside corners and sockets. Resolve mitres or create documented compatible replacements.",
+      "evidence": "Corner fixture pair",
+      "family": "03",
+      "actor": "C"
+    },
+    "03.03.06": {
+      "id": "03.03.06",
+      "name": "Assign surface coordinates",
+      "procedure": "Preserve density per physical length and resolve phase on adjoining sections. Give data faces an unambiguous coordinate space.",
+      "evidence": "Checker and orientation render",
+      "family": "03",
+      "actor": "C"
+    },
+    "03.03.07": {
+      "id": "03.03.07",
+      "name": "Separate gameplay geometry",
+      "procedure": "Generate a clean proxy description or consume an immutable one. Detail displacement cannot silently change it.",
+      "evidence": "Proxy fingerprint and envelope tests",
+      "family": "03",
+      "actor": "C"
+    },
+    "03.03.08": {
+      "id": "03.03.08",
+      "name": "Transfer to a second span",
+      "procedure": "Compare cross-section, tangent direction and opening bounds. Test a corner separately from a longer straight host.",
+      "evidence": "Second-host report",
+      "family": "03",
+      "actor": "C"
+    },
+    "03.04.01": {
+      "id": "03.04.01",
+      "name": "Set the height datum",
+      "procedure": "Mark the intact plane and decide how values above or below it are encoded. Keep units with each layer.",
+      "evidence": "Signed test ramp",
+      "family": "04",
+      "actor": "C"
+    },
+    "03.04.02": {
+      "id": "03.04.02",
+      "name": "Fit primary relief",
+      "procedure": "Use physical distances and section widths. Build the macro shape without weather or microstructure.",
+      "evidence": "Primary cross-section",
+      "family": "04",
+      "actor": "C"
+    },
+    "03.04.03": {
+      "id": "03.04.03",
+      "name": "Reserve range",
+      "procedure": "Choose a common amplitude across presets. Flag overflow before encoding. Avoid normalizing each bake independently.",
+      "evidence": "Decode table and saturated negative fixture",
+      "family": "04",
+      "actor": "C"
+    },
+    "03.04.04": {
+      "id": "03.04.04",
+      "name": "Compose layers",
+      "procedure": "Use a declared operation for subtraction, addition, interpolation or replacement. Compare overlapping duplicates.",
+      "evidence": "Two-layer truth table",
+      "family": "04",
+      "actor": "C"
+    },
+    "03.04.05": {
+      "id": "03.04.05",
+      "name": "Set the boundary",
+      "procedure": "Define whether the edge wraps, clamps or extends to zero. Avoid leaking through a void or material transition.",
+      "evidence": "Boundary probes",
+      "family": "04",
+      "actor": "C"
+    },
+    "03.04.06": {
+      "id": "03.04.06",
+      "name": "Convert for shading",
+      "procedure": "Use separate lateral sample sizes on both axes. Check tangent convention with a known ramp under rotating light.",
+      "evidence": "World-unit scale and orientation evidence",
+      "family": "04",
+      "actor": "C"
+    },
+    "03.04.07": {
+      "id": "03.04.07",
+      "name": "Inspect distance behavior",
+      "procedure": "Recompute after lowering target resolution and changing view distance. A silhouette must use actual geometry where needed.",
+      "evidence": "Before and after profile",
+      "family": "04",
+      "actor": "C"
+    },
+    "03.04.08": {
+      "id": "03.04.08",
+      "name": "Hand over a reversible layer",
+      "procedure": "Return the neutral plane and depth contribution separately. Confirm zero strength restores the baseline.",
+      "evidence": "Identity and reversibility test",
+      "family": "04",
+      "actor": "C"
+    },
+    "03.05.01": {
+      "id": "03.05.01",
+      "name": "Inventory signal types",
+      "procedure": "Label discrete ID, boolean condition, coverage, physical distance, eligibility and visual influence.",
+      "evidence": "Type contract",
+      "family": "05",
+      "actor": "A"
+    },
+    "03.05.02": {
+      "id": "03.05.02",
+      "name": "Construct ownership",
+      "procedure": "Compute the solid footprint, then regions, part IDs and material interfaces. Resolve exact boundaries consistently.",
+      "evidence": "Owner lookup and empty case",
+      "family": "05",
+      "actor": "A"
+    },
+    "03.05.03": {
+      "id": "03.05.03",
+      "name": "Expand the protected region",
+      "procedure": "Apply a physical buffer around the opening. Add user boxes. Respect axes across coordinate transformations.",
+      "evidence": "World-space overlay",
+      "family": "05",
+      "actor": "A"
+    },
+    "03.05.04": {
+      "id": "03.05.04",
+      "name": "Test full support",
+      "procedure": "Reject an overlapping stamp even if its center is outside the forbidden zone. Use a conservative box first.",
+      "evidence": "Grazing contact and overlap cases",
+      "family": "05",
+      "actor": "A"
+    },
+    "03.05.05": {
+      "id": "03.05.05",
+      "name": "Apply precedence",
+      "procedure": "Resolve contradiction, protection, explicit exclusions, explicit pins and defaults in that order. Capture failure reasons.",
+      "evidence": "Conflict table",
+      "family": "05",
+      "actor": "A"
+    },
+    "03.05.06": {
+      "id": "03.05.06",
+      "name": "Build presentation weights",
+      "procedure": "Convert permitted effects into filtered blend data only after placement. Keep exact eligibility separate.",
+      "evidence": "Weight and owner comparison",
+      "family": "05",
+      "actor": "A"
+    },
+    "03.05.07": {
+      "id": "03.05.07",
+      "name": "Review leakage",
+      "procedure": "Test joints, openings, atlas boundary, colored edges and extreme mips. Treat a colored halo as an error even if averages match.",
+      "evidence": "Maximum leakage and location",
+      "family": "05",
+      "actor": "A"
+    },
+    "03.05.08": {
+      "id": "03.05.08",
+      "name": "Freeze consumer rules",
+      "procedure": "Publish address mode, neutral value, precision, permitted sampler and interpretation. Reject threshold lookup of filtered identity.",
+      "evidence": "Import witness",
+      "family": "05",
+      "actor": "A"
+    },
+    "03.07.01": {
+      "id": "03.07.01",
+      "name": "Bind substrate and failure mode",
+      "procedure": "Choose eligible material and break type. Establish the maximum amount of permitted removal.",
+      "evidence": "Break-to-host compatibility",
+      "family": "07",
+      "actor": "D"
+    },
+    "03.07.02": {
+      "id": "03.07.02",
+      "name": "Align the pivot",
+      "procedure": "Map edge tangent, inward direction and height sign. Test both orientations and reject an inverted solid.",
+      "evidence": "Local frame probes",
+      "family": "07",
+      "actor": "D"
+    },
+    "03.07.03": {
+      "id": "03.07.03",
+      "name": "Select anchors",
+      "procedure": "Read stable candidate records. Preserve explicit support limits, exclusions, suppressed IDs and artist locks.",
+      "evidence": "Accepted and rejected sites",
+      "family": "07",
+      "actor": "D"
+    },
+    "03.07.04": {
+      "id": "03.07.04",
+      "name": "Evaluate the shape",
+      "procedure": "Evaluate a source field at physical coordinates. Apply size and orientation without stretching when the host grows.",
+      "evidence": "Section against original stencil",
+      "family": "07",
+      "actor": "D"
+    },
+    "03.07.05": {
+      "id": "03.07.05",
+      "name": "Combine cuts",
+      "procedure": "Use the intended overlap operator and cap the allowable cut. Double application must satisfy the documented rule.",
+      "evidence": "Overlap fixture",
+      "family": "07",
+      "actor": "D"
+    },
+    "03.07.06": {
+      "id": "03.07.06",
+      "name": "Derive associated signals",
+      "procedure": "Compute fresh interior, transition and dust influence from the same missing volume. Return zero when removal is off.",
+      "evidence": "No-orphan-mask assertion",
+      "family": "07",
+      "actor": "D"
+    },
+    "03.07.07": {
+      "id": "03.07.07",
+      "name": "Choose rendering representation",
+      "procedure": "Use a bump for shallow surface detail. Provide explicit mesh and collision review if the transform changes a gameplay contour.",
+      "evidence": "Representation decision",
+      "family": "07",
+      "actor": "D"
+    },
+    "03.07.08": {
+      "id": "03.07.08",
+      "name": "Check the variant",
+      "procedure": "Apply depth-only, seed-only and extension edits. Find any supposedly invariant anchor that moved.",
+      "evidence": "Diff with affected host explanations",
+      "family": "07",
+      "actor": "D"
+    },
+    "03.08.01": {
+      "id": "03.08.01",
+      "name": "Describe cause and state",
+      "procedure": "Separate a documented effect from a fictional event. Identify source, route, receiver and shielding.",
+      "evidence": "Condition brief and basis",
+      "family": "08",
+      "actor": "D"
+    },
+    "03.08.02": {
+      "id": "03.08.02",
+      "name": "Establish axes",
+      "procedure": "Define gravity and the host plane. Transform local drains into a consistent authoring frame.",
+      "evidence": "Top and side witnesses",
+      "family": "08",
+      "actor": "D"
+    },
+    "03.08.03": {
+      "id": "03.08.03",
+      "name": "Trace the carrier",
+      "procedure": "Generate the broad route independent of fine grain. Decide diversion or termination at blockages.",
+      "evidence": "Plain path and obstacle examples",
+      "family": "08",
+      "actor": "D"
+    },
+    "03.08.04": {
+      "id": "03.08.04",
+      "name": "Shape the profile",
+      "procedure": "Control reach, width and deposit gradient. Keep strength separate from route generation.",
+      "evidence": "Cross-sections at three distances",
+      "family": "08",
+      "actor": "D"
+    },
+    "03.08.05": {
+      "id": "03.08.05",
+      "name": "Introduce breakup",
+      "procedure": "Use a separately controlled correlated field. Compare with carrier-only output and test repeats.",
+      "evidence": "Before and after patches",
+      "family": "08",
+      "actor": "D"
+    },
+    "03.08.06": {
+      "id": "03.08.06",
+      "name": "Apply constraints",
+      "procedure": "Clip at voids and protected areas. Audit a local exception without recalculating unrelated selectors.",
+      "evidence": "Mask leakage report",
+      "family": "08",
+      "actor": "D"
+    },
+    "03.08.07": {
+      "id": "03.08.07",
+      "name": "Keep histories separate",
+      "procedure": "Distinguish wet appearance, old deposit, rust and coating loss. Do not reuse a dark stain as a wetness measurement.",
+      "evidence": "Comparison matrix",
+      "family": "08",
+      "actor": "D"
+    },
+    "03.08.08": {
+      "id": "03.08.08",
+      "name": "Review distribution",
+      "procedure": "Inspect three successive bays and the dry control. Reject repetitive marks or visual competition at sightlines.",
+      "evidence": "Art review and local corrections",
+      "family": "08",
+      "actor": "D"
+    },
+    "03.09.01": {
+      "id": "03.09.01",
+      "name": "Bind two base states",
+      "procedure": "Take an intact surface and an exposed surface. Name which input owns the original substrate, paint film and exposed interior.",
+      "evidence": "Identity tests for both endpoints",
+      "family": "09",
+      "actor": "D"
+    },
+    "03.09.02": {
+      "id": "03.09.02",
+      "name": "Align frames",
+      "procedure": "Convert both materials to the same physical units, UV direction and tangent convention. Record any deliberate scale shift.",
+      "evidence": "Checker, ramp and tangent witness",
+      "family": "09",
+      "actor": "D"
+    },
+    "03.09.03": {
+      "id": "03.09.03",
+      "name": "Order the operations",
+      "procedure": "Draw a small causal stack. Decide whether the cut reveals an existing stain, removes it or receives a later deposit.",
+      "evidence": "Layer order and event history",
+      "family": "09",
+      "actor": "D"
+    },
+    "03.09.04": {
+      "id": "03.09.04",
+      "name": "Choose the blend law",
+      "procedure": "Specify per-channel math for color, roughness, normals, height and coverage. Check transitions for invalid values or loss of normal length.",
+      "evidence": "Transition profiles and specular sweep",
+      "family": "09",
+      "actor": "D"
+    },
+    "03.09.05": {
+      "id": "03.09.05",
+      "name": "Compose the edge",
+      "procedure": "Use the coarse selection to locate the effect, relative height for the boundary and a bounded fine signal for breakup. Retain a fine-off comparison.",
+      "evidence": "Magnified boundary with and without detail",
+      "family": "09",
+      "actor": "D"
+    },
+    "03.09.06": {
+      "id": "03.09.06",
+      "name": "Respect exclusions",
+      "procedure": "Clip only signals the constraint owns. Confirm a quiet zone still has ordinary base material.",
+      "evidence": "Independent overlay and difference image",
+      "family": "09",
+      "actor": "D"
+    },
+    "03.09.07": {
+      "id": "03.09.07",
+      "name": "Create the low-cost version",
+      "procedure": "Remove secondary samples first. Compare silhouette, color grouping and target contrast under the same light and view.",
+      "evidence": "Matched views and shader cost change",
+      "family": "09",
+      "actor": "D"
+    },
+    "03.09.08": {
+      "id": "03.09.08",
+      "name": "Retarget",
+      "procedure": "Change the receiving surface without changing the damage event table. Flag every manual adjustment to the interpretation or range.",
+      "evidence": "Second consumer and exceptions",
+      "family": "09",
+      "actor": "D"
+    },
+    "03.10.01": {
+      "id": "03.10.01",
+      "name": "Write the fit contract",
+      "procedure": "Register datum, bounds, socket transforms, compatible sides, symmetry and minimum clear interval. Mark optional modules.",
+      "evidence": "Module manifest and clearance owner",
+      "family": "10",
+      "actor": "C"
+    },
+    "03.10.02": {
+      "id": "03.10.02",
+      "name": "Partition structure",
+      "procedure": "Reserve opening, support, header, left and right returns. Establish which regions may resize and which must stay fixed.",
+      "evidence": "Dimensioned structural plan",
+      "family": "10",
+      "actor": "C"
+    },
+    "03.10.03": {
+      "id": "03.10.03",
+      "name": "Solve substitutions",
+      "procedure": "Choose full units and approved end pieces. Reject unsupported gaps. Do not stretch hardware to make the math fit.",
+      "evidence": "Part counts, end condition and any unsolved interval",
+      "family": "10",
+      "actor": "C"
+    },
+    "03.10.04": {
+      "id": "03.10.04",
+      "name": "Construct the shell",
+      "procedure": "Place proxy, main silhouette and major trim before small detail. Check transforms in the receiving coordinate system.",
+      "evidence": "Geometry-only inspection",
+      "family": "10",
+      "actor": "C"
+    },
+    "03.10.05": {
+      "id": "03.10.05",
+      "name": "Attach authored details",
+      "procedure": "Place signed-off hero anchors, then secondary items. Enforce socket fit and the no-crossing envelope of every part.",
+      "evidence": "Attachment and overlap report",
+      "family": "10",
+      "actor": "C"
+    },
+    "03.10.06": {
+      "id": "03.10.06",
+      "name": "Check neighbors",
+      "procedure": "Join two modules, inspect mismatched depths, caps, seams and duplicated details. Test an end, a corner and a mirrored alternative where permitted.",
+      "evidence": "Neighbor fixture including a rejected case",
+      "family": "10",
+      "actor": "C"
+    },
+    "03.10.07": {
+      "id": "03.10.07",
+      "name": "Compare edits",
+      "procedure": "Change opening size or bay length. Diff the set of affected parts and preserve surviving overrides. Flag missing hosts explicitly.",
+      "evidence": "Change set and orphan list",
+      "family": "10",
+      "actor": "C"
+    },
+    "03.10.08": {
+      "id": "03.10.08",
+      "name": "Hand off the proxy",
+      "procedure": "Publish gameplay-relevant dimensions and identifiers separately from render meshes. Require engine import and comparison before use in play.",
+      "evidence": "Proxy record and integration ticket",
+      "family": "10",
+      "actor": "C"
+    },
+    "03.12.01": {
+      "id": "03.12.01",
+      "name": "Freeze the job",
+      "procedure": "Resolve chosen graph terminals, source identities, tool versions, overrides, preset and consumer. Reject stale dependencies.",
+      "evidence": "Immutable build request",
+      "family": "12",
+      "actor": "E"
+    },
+    "03.12.02": {
+      "id": "03.12.02",
+      "name": "Classify channels",
+      "procedure": "Assign each output to metric scalar, color, vector, boolean or identity. Give units, neutral, encoding, range and sampler.",
+      "evidence": "Output contract and decode example",
+      "family": "12",
+      "actor": "E"
+    },
+    "03.12.03": {
+      "id": "03.12.03",
+      "name": "Set sampling",
+      "procedure": "Choose physical span, orientation, texel-center convention, dilation and boundary rules. Review samples per smallest feature.",
+      "evidence": "Sampling worksheet and risk marks",
+      "family": "12",
+      "actor": "E"
+    },
+    "03.12.04": {
+      "id": "03.12.04",
+      "name": "Make controls first",
+      "procedure": "Bake a known signed slope, alternating IDs, a zero field and a hard edge. Import or decode them through the same path.",
+      "evidence": "Decoded control table",
+      "family": "12",
+      "actor": "E"
+    },
+    "03.12.05": {
+      "id": "03.12.05",
+      "name": "Solve once",
+      "procedure": "Save persistent host and event data independently from each resolution. Record diagnostics and reasons for dropped events.",
+      "evidence": "Geometry and placement manifest",
+      "family": "12",
+      "actor": "E"
+    },
+    "03.12.06": {
+      "id": "03.12.06",
+      "name": "Bake channels",
+      "procedure": "Use one coordinate transform for all layers. Reject nonfinite values, unauthorized saturation, fringe leakage and incompatible shapes.",
+      "evidence": "Per-channel ranges, dimensions and error locations",
+      "family": "12",
+      "actor": "E"
+    },
+    "03.12.07": {
+      "id": "03.12.07",
+      "name": "Build the consumer format",
+      "procedure": "Keep archival data separate. Apply intended packing, compression, mips and geometry representation to disposable output.",
+      "evidence": "Target profile and derived files",
+      "family": "12",
+      "actor": "E"
+    },
+    "03.12.08": {
+      "id": "03.12.08",
+      "name": "Reopen in isolation",
+      "procedure": "Load without the author machine or cached links. Confirm dimensions, every dependency and reconstruction at sample points.",
+      "evidence": "Reload report, checksums and missing-dependency test",
+      "family": "12",
+      "actor": "E"
+    },
+    "03.12.09": {
+      "id": "03.12.09",
+      "name": "Compare rebuilds",
+      "procedure": "Build in a second fresh directory. Compare canonical data exactly where deterministic. Use stated numeric tolerances for rendered comparisons.",
+      "evidence": "Difference report and approved tolerance basis",
+      "family": "12",
+      "actor": "E"
+    },
+    "03.12.10": {
+      "id": "03.12.10",
+      "name": "Stage for review",
+      "procedure": "Keep an immutable known-good revision, proposed revision, dependency list and rollback path. Never replace approved content as a side effect of a bake.",
+      "evidence": "Candidate manifest and restore rehearsal",
+      "family": "12",
+      "actor": "E"
+    },
+    "03.13.01": {
+      "id": "03.13.01",
+      "name": "Prepare the independent fixtures",
+      "procedure": "Retrieve the verifier's hidden case. Include malformed, nominal, near-boundary, max-cost and empty variants. Keep a previously failed case.",
+      "evidence": "Versioned fixture list and prior reject",
+      "family": "13",
+      "actor": "F"
+    },
+    "03.13.02": {
+      "id": "03.13.02",
+      "name": "Test repeatability",
+      "procedure": "Repeat the same recipe with different scheduling, worker order and cache state where applicable. Compare host data before pixels.",
+      "evidence": "Rebuild checks and environment log",
+      "family": "13",
+      "actor": "F"
+    },
+    "03.13.03": {
+      "id": "03.13.03",
+      "name": "Test single edits",
+      "procedure": "Change depth, density, individual exclusion, seed, resolution and host span one at a time. Declare the allowed changes before comparing.",
+      "evidence": "Per-edit changed and unchanged sets",
+      "family": "13",
+      "actor": "F"
+    },
+    "03.13.04": {
+      "id": "03.13.04",
+      "name": "Test interactions",
+      "procedure": "Sweep selected inputs in combination. Include coincident boundaries and degeneracies. Minimize a failure to the smallest reproducible recipe.",
+      "evidence": "Sweep results and failing recipe",
+      "family": "13",
+      "actor": "F"
+    },
+    "03.13.05": {
+      "id": "03.13.05",
+      "name": "Measure spatial quality",
+      "procedure": "Check coverage, directional bias, clustering, seam continuity and repeated features at the asset's real scale. Compare against measured or approved targets.",
+      "evidence": "Distribution differences and representative crops",
+      "family": "13",
+      "actor": "F"
+    },
+    "03.13.06": {
+      "id": "03.13.06",
+      "name": "Test art direction",
+      "procedure": "Compare a baseline, rejected variant and new candidate in fixed exposure, lighting and camera. Hide method labels until reviewers commit.",
+      "evidence": "Recorded visual decision with regions and reasons",
+      "family": "13",
+      "actor": "F"
+    },
+    "03.13.07": {
+      "id": "03.13.07",
+      "name": "Test in motion",
+      "procedure": "Inspect traversal, aiming, rapid turns and transitions under the real renderer. Record objectionable frequency bands, temporal breakup and readability.",
+      "evidence": "Motion captures and defect positions",
+      "family": "13",
+      "actor": "F"
+    },
+    "03.13.08": {
+      "id": "03.13.08",
+      "name": "Test integration",
+      "procedure": "Compare proxy, visual contact, target visibility, movement and authoritative collision. Select the smallest encounter that exercises the affected feature.",
+      "evidence": "Client, server and platform comparison",
+      "family": "13",
+      "actor": "F"
+    },
+    "03.13.09": {
+      "id": "03.13.09",
+      "name": "Measure cost and adoption",
+      "procedure": "Record author time, repair time, build cost and target frame, memory and streaming impact. Have another operator make an edit unaided.",
+      "evidence": "Manual comparison and bottleneck report",
+      "family": "13",
+      "actor": "F"
+    },
+    "03.13.10": {
+      "id": "03.13.10",
+      "name": "Record disposition",
+      "procedure": "Route failure to the earliest invalid assumption. Record accepted use, limitations, version and review owner. Require a recorded human release decision.",
+      "evidence": "Revision-specific disposition and recovery instructions",
+      "family": "13",
+      "actor": "F"
+    }
+  },
+  "steps": 101,
+  "accepted": 0,
+  "eligible_batch": [
+    {
+      "id": "03.00.01",
+      "name": "Name the repeated operation",
+      "procedure": "Identify two consumers or a costly edit that justifies a tool. Time one manual baseline first.",
+      "evidence": "Example input pair and one change request",
+      "family": "00",
+      "actor": "DOT",
+      "input_pin": "8fbf5131da21121c61d71d0bfde8d1a5ed04b9acaf9ae441024bcb1a0c0453ce"
+    }
+  ],
+  "held": {},
+  "review_complete": false,
+  "scope": "Read-only planning. Reviews and files require external verification. Studies do not satisfy production gates."
+}
