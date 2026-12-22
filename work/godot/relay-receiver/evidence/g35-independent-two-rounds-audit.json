@@ -1,0 +1,116 @@
+{
+  "independent": {
+    "actual_render_export_human_or_20_seat_proof": false,
+    "no_third_round": true,
+    "production_manifest_files": 16,
+    "round_one_intent_rejected_while_round_two_active": true,
+    "round_one_result_rejected_before_actual_round_two_receipt": true,
+    "rounds": {
+      "1": {
+        "body_route_samples": 39,
+        "capture_tick": 280,
+        "frame": 94,
+        "fresh_roster_removed": true,
+        "matching_cameras": 2,
+        "post_reset_epochs": {
+          "2064649655": 4,
+          "86832841": 3
+        },
+        "pre_reset_epochs": {
+          "2064649655": 2,
+          "86832841": 1
+        },
+        "reset_confirmed_tick": 283,
+        "reset_id": 1,
+        "reset_receipts": 2,
+        "result_receipts": 2,
+        "round_open_tick": 0,
+        "round_owner": 86832841,
+        "score": {
+          "hold_ticks": 60,
+          "holding_team": 2,
+          "objective_phase": "captured",
+          "round_id": 1,
+          "score_team1": 0,
+          "score_team2": 1,
+          "server_tick": 280,
+          "session_phase": "active",
+          "team1_present": 0,
+          "team2_present": 1,
+          "teams": [
+            {
+              "peer_id": 86832841,
+              "team": 2
+            },
+            {
+              "peer_id": 2064649655,
+              "team": 1
+            }
+          ],
+          "winner": 2
+        },
+        "score_team": 2,
+        "settled_feet_m": [
+          -0.600000023841858,
+          0.0,
+          -3.25110745429993
+        ]
+      },
+      "2": {
+        "body_route_samples": 39,
+        "capture_tick": 568,
+        "frame": 190,
+        "fresh_roster_removed": true,
+        "matching_cameras": 2,
+        "post_reset_epochs": {
+          "2064649655": 8,
+          "86832841": 7
+        },
+        "pre_reset_epochs": {
+          "2064649655": 6,
+          "86832841": 5
+        },
+        "reset_confirmed_tick": 569,
+        "reset_id": 2,
+        "reset_receipts": 2,
+        "result_receipts": 2,
+        "round_open_tick": 284,
+        "round_owner": 2064649655,
+        "score": {
+          "hold_ticks": 60,
+          "holding_team": 1,
+          "objective_phase": "captured",
+          "round_id": 2,
+          "score_team1": 1,
+          "score_team2": 0,
+          "server_tick": 568,
+          "session_phase": "active",
+          "team1_present": 1,
+          "team2_present": 0,
+          "teams": [
+            {
+              "peer_id": 86832841,
+              "team": 2
+            },
+            {
+              "peer_id": 2064649655,
+              "team": 1
+            }
+          ],
+          "winner": 1
+        },
+        "score_team": 1,
+        "settled_feet_m": [
+          -0.117777749896049,
+          0.0,
+          -3.31777405738831
+        ]
+      }
+    },
+    "same_two_loopback_peers_both_rounds": true
+  },
+  "offline_invalid_evidence_controls": {
+    "fake_camera_owner": "remote presentation ownership",
+    "old_round_two_result": "client score receipt old or changed"
+  }
+}

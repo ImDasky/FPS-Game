@@ -1,0 +1,83 @@
+{
+  "original_sha256": "c9be9b60e108ec8bd489c472cd53cd66da20d8d39070ebe142820cafe81efb45",
+  "task": "G29",
+  "engine": "4.8-stable (official)",
+  "actual_binds": [
+    {
+      "role": "authority",
+      "pid": 6,
+      "bindings": [
+        [
+          "127.0.0.1",
+          42992
+        ]
+      ]
+    },
+    {
+      "role": "client",
+      "pid": 13,
+      "bindings": [
+        [
+          "127.0.0.1",
+          49685
+        ]
+      ]
+    },
+    {
+      "role": "client",
+      "pid": 20,
+      "bindings": [
+        [
+          "127.0.0.1",
+          53248
+        ]
+      ]
+    }
+  ],
+  "exit_codes": [
+    0,
+    0,
+    0
+  ],
+  "summary": {
+    "main": "res://receiving/relay_game.tscn",
+    "observed_ids": [
+      86832841,
+      2064649655
+    ],
+    "rounds": [
+      {
+        "round_id": 1,
+        "winning_team": 2,
+        "scoring_peer": 86832841,
+        "capture_tick": 280,
+        "reset_id": 1,
+        "pose_frame": 94,
+        "score_receipts": 2,
+        "reset_receipts": 2
+      },
+      {
+        "round_id": 2,
+        "winning_team": 1,
+        "scoring_peer": 2064649655,
+        "capture_tick": 568,
+        "reset_id": 2,
+        "pose_frame": 190,
+        "score_receipts": 2,
+        "reset_receipts": 2
+      }
+    ],
+    "old_round_intents_discarded": 1,
+    "old_round_results_ignored": 1,
+    "within_round_old_intents_discarded": 2,
+    "same_enet_session": true,
+    "third_round_started": false
+  },
+  "manifest_sha256": "4b52935481f0c4940003588152e1b01cc5c7faeb3d2a5d8c25d70fff48814b73",
+  "test_driver_sha256": "2d79ec3e5ad979369e8aae81c28906534c38ae822cab22cd5d1d2c6b285dd391",
+  "limits": [
+    "source default game, not packaged export",
+    "native inputs scripted by a disposable read-only override",
+    "no actual graphics capture, human play feel, arbitrary rematch count, combat, public host, or 20-player claim"
+  ]
+}

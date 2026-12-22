@@ -30,3 +30,5 @@ The new scope is one additional round (two in total); **no arbitrary rematches**
 Baseline one-round source/project remains unedited. Independently review the staged candidate, and integrate only the authorised review branch.
 
 The earlier single-round runtime and the exact composed no-score control belong to Git revision 97372bca. Use a clean checkout at that revision for replaying those older pinned receipts, not the new 16-file receiver. The G29 native replay does not upgrade formal v7 approvals.
+
+**Current source pin:** the independently tested G35 intermission correction preserves the first-round score and tells the remaining player that the next round was canceled. The manifest now selects that correction. The [Linux export tooling](../linux-export/README.md) distinguishes a normal release boot from the scripted release test; its first packaged proof was the previous G29 pin and is not proof of the G35 revision until separately repeated.

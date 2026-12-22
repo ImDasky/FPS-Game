@@ -1,0 +1,62 @@
+--- a/game/receiving/relay_game.gd
++++ b/game/receiving/relay_game.gd
+@@ -318,12 +318,12 @@
+ 	if frame.session_phase=="active" and frame.objective_phase=="captured":
+ 		objective_seen_before_receipt.emit(frame.duplicate(true))
+ 		_confirm_result.rpc_id(1,frame.duplicate(true))
+-	var label:="Round %d  |  Team %d  |  Score %d : %d"%[int(frame.round_id),_local_team(frame),frame.score_team1,frame.score_team2]
+ 	if frame.session_phase=="ended":
+-		var outcome:="Session ended." if frame.winner==0 else "Team %d captured Relay."%frame.winner
+-		var suffix:="  Next round starts shortly." if frame.winner!=0 and _round_id<ROUNDS else "  Close the window to leave."
+-		_set_hud(label+"\n"+outcome+suffix)
+-	elif frame.objective_phase=="neutral":
++		var suffix:="Next round starts shortly." if frame.winner!=0 and _round_id<ROUNDS else "Close the window to leave."
++		_set_terminal_hud(frame,suffix)
++		return
++	var label:=_score_line(frame)
++	if frame.objective_phase=="neutral":
+ 		_set_hud(label+"\nReach the marked zone beyond the doors.\nClick to look · WASD to move · Esc releases mouse")
+ 	elif frame.objective_phase=="holding":
+ 		_set_hud(label+"\nTeam %d is holding the zone."%frame.holding_team)
+@@ -332,6 +332,24 @@
+ 	else:
+ 		_set_hud(label+"\nTeam %d captured Relay."%frame.winner)
+ 
++func _score_line(frame:Dictionary) -> String:
++	return "Round %d  |  Team %d  |  Score %d : %d"%[int(frame.round_id),_local_team(frame),frame.score_team1,frame.score_team2]
++
++func _set_terminal_hud(frame:Dictionary,suffix:String) -> void:
++	var outcome:="Session ended." if frame.winner==0 else "Team %d captured Relay."%frame.winner
++	_set_hud(_score_line(frame)+"\n"+outcome+"  "+suffix)
++
++# The authority owns the intermission decision. Clients do not receive
++# each other's ENet departure signals with server_relay disabled.
++@rpc("authority","call_remote","reliable")
++func _receive_intermission_cancelled(ended_round:int) -> void:
++	if _role!="client" or multiplayer.get_remote_sender_id()!=1 or ended_round!=_round_id or ended_round<1 or ended_round>=ROUNDS or _phase!="ENDED":
++		return
++	if _goal_frame.get("round_id",0)!=ended_round or _goal_frame.get("session_phase","")!="ended" or _goal_frame.get("winner",0)==0:
++		return
++	_set_terminal_hud(_goal_frame,"Next round canceled because the other player left.")
++	_log("intermission_cancelled",{"ended_round_id":ended_round})
++
+ func _local_team(frame:Dictionary) -> int:
+ 	for row:Dictionary in frame.teams:
+ 		if row.peer_id==multiplayer.get_unique_id():return row.team
+@@ -387,8 +405,15 @@
+ func _peer_left(id:int) -> void:
+ 	if _role!="authority":return
+ 	_log("peer_left",{"id":id})
++	var cancelled_intermission:=_next_round_at>0 and _phase=="ENDED" and _round_id<ROUNDS and _restart_ids.has(id)
+ 	_next_round_at=0 # A missing participant cancels the pending second round.
+-	# The scoped link ends an active window on departure. No replacement policy.'
++	if cancelled_intermission:
++		var remaining:=multiplayer.get_peers()
++		for peer_id in _restart_ids:
++			if peer_id!=id and remaining.has(peer_id):
++				_receive_intermission_cancelled.rpc_id(peer_id,_round_id)
++				_log("intermission_cancelled",{"ended_round_id":_round_id,"departed_id":id,"surviving_id":peer_id})
++	# The scoped link ends an active window on departure. No replacement policy.
+ 	if multiplayer.get_peers().is_empty():
+ 		_log("exit",{"code":0,"reason":"all private peers left"})
+ 		get_tree().quit()

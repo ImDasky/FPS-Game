@@ -1,0 +1,257 @@
+{
+  "task": "G33",
+  "reviewed_source_commit": "3b9a27f4",
+  "engine": "4.8.stable.official.6b1d9928d",
+  "editor_sha256": "282e94c68452b889e85f8ce42bc08ddc3bab8fce0633c567ddd4856c02e1942a",
+  "receiver_manifest_sha256": "5948187690bad6edab5280a611db0db474d0877019a4dd19836955570d340cd4",
+  "g11_strict_probe_sha256": "762ca0608404178835b9fd5710f9d4b0094435fef1918db5998564954d0ba819",
+  "template_sha256": {
+    "debug": "468475c29585905444a5d2e3bd46eddce28e047f0f1609f2f05a873d8e29616a",
+    "release": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535"
+  },
+  "raw_evidence_sha256": "b739c69a90d33317f3cd6f47c9e857e09c8726031a8c2938baf2a88bf6c1fe34",
+  "packs": {
+    "production": {
+      "native_pck_inventory": {
+        "authority_motion_present": true,
+        "autoload_keys": [],
+        "code": 0,
+        "config_keys": 8,
+        "default_main_setting_present": true,
+        "driver_present": false,
+        "expected": "production",
+        "main_scene_present": true,
+        "override_present": false,
+        "world_scene_present": true
+      },
+      "source_scene": "existing G29 source proof, not a substitute for either packaged test",
+      "binary_only_command_args": [
+        [
+          "relay-linux",
+          "--headless",
+          "--",
+          "--role=authority",
+          "--port=42159"
+        ],
+        [
+          "relay-linux",
+          "--headless",
+          "--",
+          "--role=client",
+          "--port=42159",
+          "--bind-port=60140"
+        ],
+        [
+          "relay-linux",
+          "--headless",
+          "--",
+          "--role=client",
+          "--port=42159",
+          "--bind-port=33769"
+        ]
+      ],
+      "stdout_readback": "private terminal; no runtime settings override",
+      "artifacts": [
+        {
+          "name": "relay-linux",
+          "sha256": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
+          "bytes": 75827976
+        },
+        {
+          "name": "relay-linux.pck",
+          "sha256": "fffe698c4b20ec905bc29f979813d70be86eb7116c5883ef20d8c962f7551af2",
+          "bytes": 84724
+        }
+      ],
+      "udp_bindings": [
+        {
+          "role": "authority",
+          "pid": 271,
+          "bindings": [
+            [
+              "127.0.0.1",
+              42159
+            ]
+          ]
+        },
+        {
+          "role": "client",
+          "pid": 279,
+          "bindings": [
+            [
+              "127.0.0.1",
+              60140
+            ]
+          ]
+        },
+        {
+          "role": "client",
+          "pid": 287,
+          "bindings": [
+            [
+              "127.0.0.1",
+              33769
+            ]
+          ]
+        }
+      ],
+      "observation": {
+        "booted_active_with_two_clients": true,
+        "ids": [
+          322253364,
+          689853530
+        ],
+        "no_scripted_driver": true,
+        "test_stops_processes_after_readback": true,
+        "human_display_verified": false
+      },
+      "clean_application_exits": null
+    },
+    "diagnostic": {
+      "native_pck_inventory": {
+        "authority_motion_present": true,
+        "autoload_keys": [
+          "autoload/RelayNativeDriver"
+        ],
+        "code": 0,
+        "config_keys": 10,
+        "default_main_setting_present": true,
+        "driver_present": true,
+        "expected": "diagnostic",
+        "main_scene_present": true,
+        "override_present": false,
+        "world_scene_present": true
+      },
+      "source_scene": "existing G29 source proof, not a substitute for either packaged test",
+      "binary_only_command_args": [
+        [
+          "relay-diagnostic-linux",
+          "--headless",
+          "--",
+          "--role=authority",
+          "--port=59042"
+        ],
+        [
+          "relay-diagnostic-linux",
+          "--headless",
+          "--",
+          "--role=client",
+          "--port=59042",
+          "--bind-port=37832"
+        ],
+        [
+          "relay-diagnostic-linux",
+          "--headless",
+          "--",
+          "--role=client",
+          "--port=59042",
+          "--bind-port=60295"
+        ]
+      ],
+      "stdout_readback": "private terminal; no runtime settings override",
+      "artifacts": [
+        {
+          "name": "relay-diagnostic-linux",
+          "sha256": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
+          "bytes": 75827976
+        },
+        {
+          "name": "relay-diagnostic-linux.pck",
+          "sha256": "ce736c3af51bd1e489ce05cb9ec635479a414199b4f5dec331f91ac8eec322b3",
+          "bytes": 88824
+        }
+      ],
+      "udp_bindings": [
+        {
+          "role": "authority",
+          "pid": 549,
+          "bindings": [
+            [
+              "127.0.0.1",
+              59042
+            ]
+          ]
+        },
+        {
+          "role": "client",
+          "pid": 557,
+          "bindings": [
+            [
+              "127.0.0.1",
+              37832
+            ]
+          ]
+        },
+        {
+          "role": "client",
+          "pid": 565,
+          "bindings": [
+            [
+              "127.0.0.1",
+              60295
+            ]
+          ]
+        }
+      ],
+      "observation": {
+        "main": "res://receiving/relay_game.tscn",
+        "observed_ids": [
+          1025571599,
+          1491980013
+        ],
+        "rounds": [
+          {
+            "round_id": 1,
+            "winning_team": 2,
+            "scoring_peer": 1025571599,
+            "capture_tick": 281,
+            "reset_id": 1,
+            "pose_frame": 94,
+            "score_receipts": 2,
+            "reset_receipts": 2
+          },
+          {
+            "round_id": 2,
+            "winning_team": 1,
+            "scoring_peer": 1491980013,
+            "capture_tick": 568,
+            "reset_id": 2,
+            "pose_frame": 190,
+            "score_receipts": 2,
+            "reset_receipts": 2
+          }
+        ],
+        "old_round_intents_discarded": 1,
+        "old_round_results_ignored": 1,
+        "within_round_old_intents_discarded": 2,
+        "same_enet_session": true,
+        "third_round_started": false
+      },
+      "clean_application_exits": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "diagnostic_pack_rejected_as_production": {
+    "authority_motion_present": true,
+    "autoload_keys": [
+      "autoload/RelayNativeDriver"
+    ],
+    "code": 1,
+    "config_keys": 10,
+    "default_main_setting_present": true,
+    "driver_present": true,
+    "expected": "production",
+    "main_scene_present": true,
+    "override_present": false,
+    "world_scene_present": true
+  },
+  "limits": [
+    "production graphics and human controls not assessed",
+    "diagnostic export is not production delivery",
+    "no other platform, public connectivity, or 20-player claim",
+    "exact G29 pre-G35; production headless bootstrap independent from diagnostic scripted input"
+  ]
+}
