@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "task": "G25",
+  "default_scene": "res://receiving/relay_game.tscn",
+  "engine_test": "Godot 4.8.stable.official.6b1d9928d",
+  "physics_tick_hz": 60,
+  "transport": {
+    "host": "127.0.0.1",
+    "protocol": "UDP/ENet",
+    "role_ports": "3 distinct runtime-assigned ephemeral IPv4 loopback ports: one authority destination and one explicit bind-port per client. No wildcard, DNS, NAT or external host option."
+  },
+  "files": [
+    {
+      "source": "godot-boot/receive/project.godot",
+      "path": "project.godot",
+      "owner": "receiving config",
+      "sha256": "8069e6938be52056f49cccf5b2231a54a6840b8a76a169bb62da166dfd219a91"
+    },
+    {
+      "source": "godot-boot/receive/receiving/relay_game.tscn",
+      "path": "receiving/relay_game.tscn",
+      "owner": "default receiving scene",
+      "sha256": "371c50665be1a3fde47e7e18c5b9f1b6a355c9271192780eaf06135771bc084f"
+    },
+    {
+      "source": "godot-boot/receive/receiving/relay_game.gd",
+      "path": "receiving/relay_game.gd",
+      "owner": "receiving composition",
+      "sha256": "3b7584b11983a75dc3d03443afb227284583481fd487017a2c9ffdb2d6f50a56"
+    },
+    {
+      "source": "godot-integration/scenes/relay_slice.tscn",
+      "path": "scenes/relay_slice.tscn",
+      "owner": "G03/G07 pinned receiving graybox",
+      "sha256": "5502dda0d7aec2dce03c1f241e2eb14e678e2e865987b5c6b0a37b3d203e2e27"
+    },
+    {
+      "source": "godot-integration/player/relay_player.tscn",
+      "path": "player/relay_player.tscn",
+      "owner": "G04/G07 pinned player",
+      "sha256": "6692fda46f00568f8713e1bd462920eadb1478a6a3f5be14ee8d08fcf0d875e6"
+    },
+    {
+      "source": "godot-integration/player/relay_player.gd",
+      "path": "player/relay_player.gd",
+      "owner": "G04/G07 pinned movement",
+      "sha256": "1e9cf7240105b5e26e66c9f25085c4ce7c3d62346eeb66f25f28e2be5f035f7a"
+    },
+    {
+      "source": "godot-boot/authority_prep/relay_session.gd",
+      "path": "authority_prep/relay_session.gd",
+      "owner": "G08 seat/session owner",
+      "sha256": "3bbbcd00f66f44aa7f553827d40760d3d883a6d80a53caaca8a6f0f7f5b9fb65"
+    },
+    {
+      "source": "godot-boot/authority_prep/relay_session_link.gd",
+      "path": "authority_prep/relay_session_link.gd",
+      "owner": "G08 read/ready wire",
+      "sha256": "c40c9cc0b22880a01e5a826982a102134bcf085161fd2a84d73838a861fc1953"
+    },
+    {
+      "source": "godot-player-reset/player/relay_checkpoint.gd",
+      "path": "player/relay_checkpoint.gd",
+      "owner": "G13 checkpoint placer",
+      "sha256": "99beb6ceda350a0aea34805a82709928dd38d321f6c6643324caa4773871eae4"
+    },
+    {
+      "source": "godot-player-round/movement_probe/relay_epoch_motion_link.gd",
+      "path": "movement_probe/relay_epoch_motion_link.gd",
+      "owner": "G24 G16-compatible authority movement",
+      "sha256": "00d60a67cef10477b38560c26895fa1ef388395b2c5884b45102e3fb6f551683"
+    },
+    {
+      "source": "godot-plan/g12/objective/relay_objective.gd",
+      "path": "objective/relay_objective.gd",
+      "owner": "G12 scorer",
+      "sha256": "3e08f265d4ab56273b580f38d7e1837c1102858820def11e7874a6da64a47e8f"
+    },
+    {
+      "source": "godot-plan/g19/authority/relay_objective_authority.gd",
+      "path": "authority/relay_objective_authority.gd",
+      "owner": "G19 server scorer owner",
+      "sha256": "a8c30d6c62eaf84b66f487e96b7a20afa96f75728daa2dd6b5153b46cb817ff0"
+    },
+    {
+      "source": "godot-plan/g23/authority/relay_objective_wire.gd",
+      "path": "authority/relay_objective_wire.gd",
+      "owner": "G23 read-only result wire",
+      "sha256": "aaf300ab383833b1977cb4269691445612c4ebc32c19b121493c9e0f6f0cfa6e"
+    },
+    {
+      "source": "godot-boot/interactive/relay_local_view.gd",
+      "path": "interactive/relay_local_view.gd",
+      "owner": "G21 input and first-person camera",
+      "sha256": "acaa0474c574a16a84e6281d0ed7c40b3ef3fb1287e484f40cfabd7d1ff8dfe8"
+    },
+    {
+      "source": "godot-boot/interactive/relay_remote_avatar.gd",
+      "path": "interactive/relay_remote_avatar.gd",
+      "owner": "G21 noncolliding remote proxy",
+      "sha256": "c9dcfa556372b596661626a1b30fea0198b2a94d7ad577402afcbd4bf2cfab5e"
+    }
+  ],
+  "diagnostics": {
+    "not_runtime": [
+      "verify/relay_native_driver.gd",
+      "override.cfg"
+    ],
+    "caps": "Local Linux runner. Diagnostic only autoload observes/injects ordinary G21 control events; runtime scorer and game default scene are identical.",
+    "sha256": "de23bbbfb1f6c1d1dada10254ad515f32c2c7d2934412990e84720bec31523b8"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "base_commit": "820e9890dd2606af7da98e21634ce109edbd417d",
+  "dispatch": false,
+  "empty_state_provisional_input_pin": "7a92229fbca6d22342b7b2f1f1f2f9552c5a4d5146bd116ef251b345c9b21377",
+  "inspected_stage": {
+    "actor": "E",
+    "cards": [],
+    "challenge": "A worker claims an editor it cannot open. Run one real import and retrieve its output.",
+    "discipline": "Tools",
+    "family": null,
+    "files": [
+      "baseline",
+      "candidate",
+      "counterexample",
+      "receiving_test"
+    ],
+    "human": false,
+    "id": "F02",
+    "procedure": "Record actual model and effort if visible, simultaneous worker count tested, checkout, tool licenses, GPU, build and capture capabilities. Flag unknowns. Test the stated failure case and inspect the result in the receiving context. Import an original control asset in Godot, reopen it and retrieve measured output and the deliberately wrong-scale result. Distinguish editor, headless, renderer and export-template access; do not count Blender as engine proof. Return Runner inventory and probe logs.",
+    "questions": [],
+    "regressions": [],
+    "requires": [],
+    "scope": "evidence/F02/",
+    "title": "Verify execution access"
+  },
+  "profile_git_blob": "7fb06706bce4e7036e30d444a66d7c92e5430910",
+  "provisional_pin_is_not_a_receipt_input": true,
+  "readiness": {
+    "accepted": 0,
+    "changed_graph_rows": [
+      "F01",
+      "F02",
+      "F03",
+      "B09"
+    ],
+    "engine_executed": false,
+    "exact_actor_edges_and_human_flags_match_for_all_nodes": true,
+    "planned": 385,
+    "ready": [
+      "F01",
+      "F02"
+    ],
+    "ready_nodes_get_new_pins": true,
+    "reference_gaps": 78,
+    "released": false,
+    "scope": "Planner replay only; not a Godot import, export, playtest or approval."
+  },
+  "review_status": "draft evidence for independent review; Dot owns decisions",
+  "submitted_or_written_state": false
+}

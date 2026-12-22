@@ -1,0 +1,326 @@
+{
+  "asset_sha256": "c91b60c2e775d579a2224999d27a8c4a62cbb762193506c098d7b36e3f4df571",
+  "collision_injection_detected_without_geometry_change": true,
+  "gates_passed": false,
+  "import_parameter": "meshes/force_disable_compression=false",
+  "intact_readback_identical_across_two_processes": true,
+  "mirror_detected_without_bounds_or_triangle_change": true,
+  "native": {
+    "foreign_body": {
+      "compressed_surfaces": 18,
+      "engine": "4.8-stable (official)",
+      "gates": {
+        "aggregate_bounds": true,
+        "per_mesh_bounds_and_support_anchors": false,
+        "triangle_count": true,
+        "visuals_contain_no_physics": false
+      },
+      "landmark_bbox_centers": [
+        {
+          "max_delta_m": 2.2828578951639145e-05,
+          "native_bbox_center_m": [
+            2.41635000705719,
+            1.5169499516487148,
+            0.29199999570846547
+          ],
+          "node": "StockFacade/Facade_002_LIFT",
+          "source": "05 / Tie-hole concrete LIFT",
+          "source_bbox_center_m": [
+            2.416339635848999,
+            1.5169271230697632,
+            0.29200002551078796
+          ]
+        },
+        {
+          "max_delta_m": 2.3007392882634647e-05,
+          "native_bbox_center_m": [
+            2.41569995880127,
+            1.17094999551773,
+            0.29199999570846547
+          ],
+          "node": "StockFacade/Facade_003_STOP",
+          "source": "05 / Tie-hole concrete STOP",
+          "source_bbox_center_m": [
+            2.4157052040100098,
+            1.1709269881248474,
+            0.29200002551078796
+          ]
+        },
+        {
+          "max_delta_m": 4.088878631991477e-05,
+          "native_bbox_center_m": [
+            0.002499997615813987,
+            3.97934997081757,
+            0.438999980688095
+          ],
+          "node": "StockShell/Shell_002_RELAY_05",
+          "source": "05 / Bunker slab RELAY   /   05",
+          "source_bbox_center_m": [
+            0.0025127828121185303,
+            3.97930908203125,
+            0.4390000104904175
+          ]
+        }
+      ],
+      "matched_meshes": 50,
+      "max_m": [
+        6.03249979019165,
+        4.30550003051758,
+        0.599999964237213
+      ],
+      "max_matched_component_delta_m": 9.616285562064064e-05,
+      "meshes": 52,
+      "min_m": [
+        -6.03249979019165,
+        -0.527999997138977,
+        -10.5
+      ],
+      "native_physics_nodes": [
+        {
+          "node": "PlantedCollider_NOT_ART",
+          "type": "StaticBody3D"
+        },
+        {
+          "node": "PlantedCollider_NOT_ART/@CollisionShape3D@3",
+          "type": "CollisionShape3D"
+        }
+      ],
+      "nearest_unmatched_pairs": [],
+      "triangles": 39172,
+      "unmatched_native_nodes": [
+        "StockFacade/Facade_011",
+        "StockShell/Shell_016"
+      ],
+      "unmatched_sources": [
+        "05 / Tie-hole concrete.008",
+        "05 / Bunker slab.014"
+      ]
+    },
+    "intact": {
+      "compressed_surfaces": 18,
+      "engine": "4.8-stable (official)",
+      "gates": {
+        "aggregate_bounds": true,
+        "per_mesh_bounds_and_support_anchors": false,
+        "triangle_count": true,
+        "visuals_contain_no_physics": true
+      },
+      "landmark_bbox_centers": [
+        {
+          "max_delta_m": 2.2828578951639145e-05,
+          "native_bbox_center_m": [
+            2.41635000705719,
+            1.5169499516487148,
+            0.29199999570846547
+          ],
+          "node": "StockFacade/Facade_002_LIFT",
+          "source": "05 / Tie-hole concrete LIFT",
+          "source_bbox_center_m": [
+            2.416339635848999,
+            1.5169271230697632,
+            0.29200002551078796
+          ]
+        },
+        {
+          "max_delta_m": 2.3007392882634647e-05,
+          "native_bbox_center_m": [
+            2.41569995880127,
+            1.17094999551773,
+            0.29199999570846547
+          ],
+          "node": "StockFacade/Facade_003_STOP",
+          "source": "05 / Tie-hole concrete STOP",
+          "source_bbox_center_m": [
+            2.4157052040100098,
+            1.1709269881248474,
+            0.29200002551078796
+          ]
+        },
+        {
+          "max_delta_m": 4.088878631991477e-05,
+          "native_bbox_center_m": [
+            0.002499997615813987,
+            3.97934997081757,
+            0.438999980688095
+          ],
+          "node": "StockShell/Shell_002_RELAY_05",
+          "source": "05 / Bunker slab RELAY   /   05",
+          "source_bbox_center_m": [
+            0.0025127828121185303,
+            3.97930908203125,
+            0.4390000104904175
+          ]
+        }
+      ],
+      "matched_meshes": 50,
+      "max_m": [
+        6.03249979019165,
+        4.30550003051758,
+        0.599999964237213
+      ],
+      "max_matched_component_delta_m": 9.616285562064064e-05,
+      "meshes": 52,
+      "min_m": [
+        -6.03249979019165,
+        -0.527999997138977,
+        -10.5
+      ],
+      "native_physics_nodes": [],
+      "nearest_unmatched_pairs": [
+        {
+          "max_bound_delta_m": 4.5239925384132906e-05,
+          "max_support_delta_m": 0.00010514467954170215,
+          "nearest_same_count_node": "StockFacade/Facade_011",
+          "source": "05 / Tie-hole concrete.008"
+        },
+        {
+          "max_bound_delta_m": 3.194808959738893e-05,
+          "max_support_delta_m": 0.00014083087444295705,
+          "nearest_same_count_node": "StockShell/Shell_016",
+          "source": "05 / Bunker slab.014"
+        }
+      ],
+      "triangles": 39172,
+      "unmatched_native_nodes": [
+        "StockFacade/Facade_011",
+        "StockShell/Shell_016"
+      ],
+      "unmatched_sources": [
+        "05 / Tie-hole concrete.008",
+        "05 / Bunker slab.014"
+      ]
+    },
+    "mirror_z": {
+      "compressed_surfaces": 18,
+      "engine": "4.8-stable (official)",
+      "gates": {
+        "aggregate_bounds": true,
+        "per_mesh_bounds_and_support_anchors": false,
+        "triangle_count": true,
+        "visuals_contain_no_physics": true
+      },
+      "landmark_bbox_centers": [],
+      "matched_meshes": 6,
+      "max_m": [
+        6.03249979019165,
+        4.30550003051758,
+        0.600000381469727
+      ],
+      "max_matched_component_delta_m": 7.389068603291804e-05,
+      "meshes": 52,
+      "min_m": [
+        -6.03249979019165,
+        -0.527999997138977,
+        -10.5
+      ],
+      "native_physics_nodes": [],
+      "nearest_unmatched_pairs": [],
+      "triangles": 39172,
+      "unmatched_native_nodes": [
+        "StockFacade/Facade_001",
+        "StockFacade/Facade_002_LIFT",
+        "StockFacade/Facade_003_STOP",
+        "StockFacade/Facade_004",
+        "StockFacade/Facade_005",
+        "StockFacade/Facade_006",
+        "StockFacade/Facade_007",
+        "StockFacade/Facade_008",
+        "StockFacade/Facade_009",
+        "StockFacade/Facade_010",
+        "StockFacade/Facade_011",
+        "StockFacade/Facade_012",
+        "StockFacade/Facade_013",
+        "StockFacade/Facade_014",
+        "StockFacade/Facade_015",
+        "StockFacade/Facade_016",
+        "StockFacade/Facade_017",
+        "StockFacade/Facade_018",
+        "StockFacade/Facade_019",
+        "StockFacade/Facade_020",
+        "StockFacade/Facade_021",
+        "StockFacade/Facade_022",
+        "StockFacade/Facade_023",
+        "StockFacade/Facade_024",
+        "StockFacade/Facade_025",
+        "StockFacade/Facade_026",
+        "StockFacade/Facade_027",
+        "StockFacade/Facade_028",
+        "StockFacade/Facade_029",
+        "StockFacade/Facade_030",
+        "StockFacade/Facade_031",
+        "StockShell/Shell_002_RELAY_05",
+        "StockShell/Shell_004",
+        "StockShell/Shell_005",
+        "StockShell/Shell_006",
+        "StockShell/Shell_009",
+        "StockShell/Shell_012",
+        "StockShell/Shell_013",
+        "StockShell/Shell_014",
+        "StockShell/Shell_015",
+        "StockShell/Shell_016",
+        "StockShell/Shell_017",
+        "StockShell/Shell_018",
+        "StockShell/Shell_019",
+        "StockShell/Shell_020",
+        "StockShell/Shell_021"
+      ],
+      "unmatched_sources": [
+        "05 / Tie-hole concrete",
+        "05 / Tie-hole concrete LIFT",
+        "05 / Tie-hole concrete STOP",
+        "05 / Tie-hole concrete.001",
+        "05 / Tie-hole concrete.002",
+        "05 / Tie-hole concrete.003",
+        "05 / Tie-hole concrete.004",
+        "05 / Tie-hole concrete.005",
+        "05 / Tie-hole concrete.006",
+        "05 / Tie-hole concrete.007",
+        "05 / Tie-hole concrete.008",
+        "05 / Tie-hole concrete.009",
+        "05 / Tie-hole concrete.010",
+        "05 / Tie-hole concrete.011",
+        "05 / Tie-hole concrete.012",
+        "05 / Tie-hole concrete.013",
+        "05 / Tie-hole concrete.014",
+        "05 / Tie-hole concrete.015",
+        "05 / Tie-hole concrete.016",
+        "05 / Tie-hole concrete.017",
+        "05 / Tie-hole concrete.018",
+        "05 / Tie-hole concrete.019",
+        "05 / Tie-hole concrete.020",
+        "05 / Tie-hole concrete.021",
+        "05 / Tie-hole concrete.022",
+        "05 / Tie-hole concrete.023",
+        "05 / Tie-hole concrete.024",
+        "05 / Tie-hole concrete.025",
+        "05 / Tie-hole concrete.026",
+        "05 / Tie-hole concrete.027",
+        "05 / Tie-hole concrete.028",
+        "05 / Bunker slab RELAY   /   05",
+        "05 / Bunker slab.002",
+        "05 / Bunker slab.003",
+        "05 / Bunker slab.004",
+        "05 / Bunker slab.007",
+        "05 / Bunker slab.010",
+        "05 / Bunker slab.011",
+        "05 / Bunker slab.012",
+        "05 / Bunker slab.013",
+        "05 / Bunker slab.014",
+        "05 / Bunker slab.015",
+        "05 / Bunker slab.016",
+        "05 / Bunker slab.017",
+        "05 / Bunker slab.018",
+        "05 / Bunker slab.019"
+      ]
+    }
+  },
+  "portability": {
+    "embedded_images": 0,
+    "meshes": 52
+  },
+  "reference_sha256": "793231abdca4dc02dbd9373fa87e44f93d93dc57656aa6026b00b6917a30e2df",
+  "scope": "Visual geometry and imported node isolation only; no collision equivalence, materials, rendering, or human review.",
+  "source_sha256": "4744651b2e198ac81400397f34c4008f8a046754f32261aa839246c7261f805e",
+  "source_triangles": 39172,
+  "threshold_m": 0.0001
+}

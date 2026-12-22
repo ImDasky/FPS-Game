@@ -1,0 +1,5201 @@
+{
+  "task": "G25",
+  "engine": "4.8-stable (official)",
+  "invocations": [
+    [
+      "/usr/local/bin/godot",
+      "--path",
+      "<clean-stage>",
+      "--headless",
+      "--",
+      "--role=authority",
+      "--port=49340"
+    ],
+    [
+      "/usr/local/bin/godot",
+      "--path",
+      "<clean-stage>",
+      "--headless",
+      "--",
+      "--role=client",
+      "--port=49340",
+      "--bind-port=34927"
+    ],
+    [
+      "/usr/local/bin/godot",
+      "--path",
+      "<clean-stage>",
+      "--headless",
+      "--",
+      "--role=client",
+      "--port=49340",
+      "--bind-port=49425"
+    ]
+  ],
+  "actual_binds": [
+    {
+      "role": "authority",
+      "pid": 7,
+      "bindings": [
+        [
+          "127.0.0.1",
+          49340
+        ]
+      ]
+    },
+    {
+      "role": "client",
+      "pid": 14,
+      "bindings": [
+        [
+          "127.0.0.1",
+          34927
+        ]
+      ]
+    },
+    {
+      "role": "client",
+      "pid": 21,
+      "bindings": [
+        [
+          "127.0.0.1",
+          49425
+        ]
+      ]
+    }
+  ],
+  "exit_codes": [
+    0,
+    0,
+    0
+  ],
+  "summary": {
+    "main": "res://receiving/relay_game.tscn",
+    "observed_ids": [
+      1139182686,
+      1526296335
+    ],
+    "objective_tick": 279,
+    "round_winner": 2,
+    "active_sender_receipts": 2,
+    "checkpoint_frame": 94,
+    "old_epoch_discards": 1,
+    "native_keys": "D then W, normal local G21 events",
+    "next_round_started": false
+  },
+  "manifest_sha256": "9b10c781e5a93ef271995c4cc75e22d70006795b3086275f8d502bd7f25412d6",
+  "test_driver_sha256": "de23bbbfb1f6c1d1dada10254ad515f32c2c7d2934412990e84720bec31523b8",
+  "records": [
+    [
+      {
+        "configured_main": "res://receiving/relay_game.tscn",
+        "engine": "4.8-stable (official)",
+        "event": "bound",
+        "host": "127.0.0.1",
+        "main": "res://receiving/relay_game.tscn",
+        "port": 49340,
+        "role": "authority"
+      },
+      {
+        "event": "ready",
+        "id": 1,
+        "map": "res://scenes/relay_slice.tscn",
+        "objective": [
+          0.0,
+          0.0,
+          -3.09999990463257
+        ],
+        "role": "authority"
+      },
+      {
+        "event": "session",
+        "ids": [],
+        "phase": "WAITING",
+        "role": "authority"
+      },
+      {
+        "event": "spawn",
+        "id": 1139182686,
+        "pose": [
+          -0.600000023841858,
+          0.0,
+          9.0
+        ],
+        "role": "authority",
+        "slot": 0
+      },
+      {
+        "event": "spawn",
+        "id": 1526296335,
+        "pose": [
+          0.600000023841858,
+          0.0,
+          9.0
+        ],
+        "role": "authority",
+        "slot": 1
+      },
+      {
+        "event": "session",
+        "ids": [
+          1139182686,
+          1526296335
+        ],
+        "phase": "ACTIVE",
+        "role": "authority"
+      },
+      {
+        "data": {
+          "hold_ticks": 0,
+          "holding_team": 0,
+          "objective_phase": "neutral",
+          "round_id": 1,
+          "score_team1": 0,
+          "score_team2": 0,
+          "server_tick": 1,
+          "session_phase": "active",
+          "team1_present": 0,
+          "team2_present": 0,
+          "teams": [
+            {
+              "peer_id": 1139182686,
+              "team": 2
+            },
+            {
+              "peer_id": 1526296335,
+              "team": 1
+            }
+          ],
+          "winner": 0
+        },
+        "event": "objective",
+        "role": "authority"
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              0.600000023841858,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 6
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              0.600000023841858,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 12
+      },
+      {
+        "axes": [
+          1.0,
+          0.0
+        ],
+        "event": "authority_axes",
+        "id": 1526296335,
+        "role": "authority",
+        "tick": 13
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              0.699999988079071,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              2.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 18
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.03333342075348,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              4.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 24
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.43333375453949,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              4.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 30
+      },
+      {
+        "axes": [
+          0.0,
+          0.0
+        ],
+        "event": "authority_axes",
+        "id": 1526296335,
+        "role": "authority",
+        "tick": 30
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.64666712284088,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.800000131130219,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 36
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 42
+      },
+      {
+        "axes": [
+          0.0,
+          1.0
+        ],
+        "event": "authority_axes",
+        "id": 1139182686,
+        "role": "authority",
+        "tick": 42
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              8.85999870300293
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -2.40000009536743
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 48
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              8.49999809265137
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 54
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              8.09999847412109
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 60
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              7.69999885559082
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 66
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              7.29999923706055
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 72
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              6.89999961853027
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 78
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              6.5
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 84
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              6.10000038146973
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 90
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              5.70000076293945
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 96
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              5.30000114440918
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 102
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              4.90000152587891
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 108
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              4.50000190734863
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 114
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              4.10000228881836
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 120
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              3.70000267028809
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 126
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              3.30000305175781
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 132
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              2.90000343322754
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 138
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              2.50000381469727
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 144
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              2.10000419616699
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 150
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              1.70000398159027
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 156
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              1.30000364780426
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 162
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              0.900003433227539
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 168
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              0.500003457069397
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 174
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              0.100003473460674
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 180
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              -0.29999652504921
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 186
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              -0.699996531009674
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 192
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              -1.09999656677246
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 198
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              -1.49999690055847
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 204
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              -1.89999723434448
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 210
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              -2.29999709129333
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 216
+      },
+      {
+        "data": {
+          "hold_ticks": 1,
+          "holding_team": 2,
+          "objective_phase": "holding",
+          "round_id": 1,
+          "score_team1": 0,
+          "score_team2": 0,
+          "server_tick": 220,
+          "session_phase": "active",
+          "team1_present": 0,
+          "team2_present": 1,
+          "teams": [
+            {
+              "peer_id": 1139182686,
+              "team": 2
+            },
+            {
+              "peer_id": 1526296335,
+              "team": 1
+            }
+          ],
+          "winner": 0
+        },
+        "event": "objective",
+        "role": "authority"
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              -2.69999670982361
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 222
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              -3.09999632835388
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -4.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 228
+      },
+      {
+        "axes": [
+          0.0,
+          0.0
+        ],
+        "event": "authority_axes",
+        "id": 1139182686,
+        "role": "authority",
+        "tick": 230
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              -3.41110730171204
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              -1.86666679382324
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 234
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              -3.45110726356506
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 240
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              -3.45110726356506
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 246
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              -3.45110726356506
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 252
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              -3.45110726356506
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 258
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              -3.45110726356506
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 264
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              -3.45110726356506
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 270
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              -3.45110726356506
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 276
+      },
+      {
+        "data": {
+          "hold_ticks": 60,
+          "holding_team": 2,
+          "objective_phase": "captured",
+          "round_id": 1,
+          "score_team1": 0,
+          "score_team2": 1,
+          "server_tick": 279,
+          "session_phase": "active",
+          "team1_present": 0,
+          "team2_present": 1,
+          "teams": [
+            {
+              "peer_id": 1139182686,
+              "team": 2
+            },
+            {
+              "peer_id": 1526296335,
+              "team": 1
+            }
+          ],
+          "winner": 2
+        },
+        "event": "objective",
+        "role": "authority"
+      },
+      {
+        "data": {
+          "hold_ticks": 60,
+          "holding_team": 2,
+          "objective_phase": "captured",
+          "round_id": 1,
+          "score_team1": 0,
+          "score_team2": 1,
+          "server_tick": 279,
+          "session_phase": "active",
+          "team1_present": 0,
+          "team2_present": 1,
+          "teams": [
+            {
+              "peer_id": 1139182686,
+              "team": 2
+            },
+            {
+              "peer_id": 1526296335,
+              "team": 1
+            }
+          ],
+          "winner": 2
+        },
+        "event": "award",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              -3.45110726356506
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              1.6511116027832,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "zone": [
+          0.0,
+          0.0,
+          -3.09999990463257
+        ]
+      },
+      {
+        "data": {
+          "hold_ticks": 60,
+          "holding_team": 2,
+          "objective_phase": "captured",
+          "round_id": 1,
+          "score_team1": 0,
+          "score_team2": 1,
+          "server_tick": 279,
+          "session_phase": "active",
+          "team1_present": 0,
+          "team2_present": 1,
+          "teams": [
+            {
+              "peer_id": 1139182686,
+              "team": 2
+            },
+            {
+              "peer_id": 1526296335,
+              "team": 1
+            }
+          ],
+          "winner": 2
+        },
+        "event": "score_receipt",
+        "id": 1526296335,
+        "role": "authority"
+      },
+      {
+        "data": {
+          "hold_ticks": 60,
+          "holding_team": 2,
+          "objective_phase": "captured",
+          "round_id": 1,
+          "score_team1": 0,
+          "score_team2": 1,
+          "server_tick": 279,
+          "session_phase": "active",
+          "team1_present": 0,
+          "team2_present": 1,
+          "teams": [
+            {
+              "peer_id": 1139182686,
+              "team": 2
+            },
+            {
+              "peer_id": 1526296335,
+              "team": 1
+            }
+          ],
+          "winner": 2
+        },
+        "event": "score_receipt",
+        "id": 1139182686,
+        "role": "authority"
+      },
+      {
+        "data": {
+          "epochs": {
+            "1139182686": 3,
+            "1526296335": 4
+          },
+          "frame": 94,
+          "ids": [
+            1139182686,
+            1526296335
+          ],
+          "normal_movement_steps": 0,
+          "poses": {
+            "1139182686": [
+              -0.600000023841858,
+              0.0,
+              9.0
+            ],
+            "1526296335": [
+              0.600000023841858,
+              0.0,
+              9.0
+            ]
+          },
+          "previous_epochs": {
+            "1139182686": 1,
+            "1526296335": 2
+          },
+          "reset_id": 1,
+          "round_id": 1
+        },
+        "event": "reset_applied",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              0.600000023841858,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 281
+      },
+      {
+        "event": "authority_poses",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              0.600000023841858,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 282
+      },
+      {
+        "current": 3,
+        "event": "old_epoch_discarded",
+        "id": 1139182686,
+        "previous": 1,
+        "role": "authority"
+      },
+      {
+        "data": {
+          "epochs": {
+            "1139182686": 3,
+            "1526296335": 4
+          },
+          "frame": 94,
+          "ids": [
+            1139182686,
+            1526296335
+          ],
+          "normal_movement_steps": 0,
+          "poses": {
+            "1139182686": [
+              -0.600000023841858,
+              0.0,
+              9.0
+            ],
+            "1526296335": [
+              0.600000023841858,
+              0.0,
+              9.0
+            ]
+          },
+          "previous_epochs": {
+            "1139182686": 1,
+            "1526296335": 2
+          },
+          "receipt_ids": [
+            1139182686,
+            1526296335
+          ],
+          "reset_id": 1,
+          "round_id": 1
+        },
+        "event": "reset_confirmed",
+        "positions": {
+          "1139182686": {
+            "feet": [
+              -0.600000023841858,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "1526296335": {
+            "feet": [
+              0.600000023841858,
+              0.0,
+              9.0
+            ],
+            "grounded": true,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "role": "authority",
+        "tick": 282
+      },
+      {
+        "event": "removed",
+        "id": 1139182686,
+        "role": "authority"
+      },
+      {
+        "event": "removed",
+        "id": 1526296335,
+        "role": "authority"
+      },
+      {
+        "data": {
+          "hold_ticks": 60,
+          "holding_team": 2,
+          "objective_phase": "captured",
+          "round_id": 1,
+          "score_team1": 0,
+          "score_team2": 1,
+          "server_tick": 279,
+          "session_phase": "ended",
+          "team1_present": 0,
+          "team2_present": 0,
+          "teams": [],
+          "terminal_reason": "objective captured; checkpoints restored",
+          "winner": 2
+        },
+        "event": "objective",
+        "role": "authority"
+      },
+      {
+        "event": "session",
+        "ids": [],
+        "phase": "ENDED",
+        "role": "authority"
+      },
+      {
+        "event": "peer_left",
+        "id": 1526296335,
+        "role": "authority"
+      },
+      {
+        "event": "peer_left",
+        "id": 1139182686,
+        "role": "authority"
+      },
+      {
+        "code": 0,
+        "event": "exit",
+        "reason": "all private peers left",
+        "role": "authority"
+      }
+    ],
+    [
+      {
+        "configured_main": "res://receiving/relay_game.tscn",
+        "engine": "4.8-stable (official)",
+        "event": "bound",
+        "host": "127.0.0.1",
+        "main": "res://receiving/relay_game.tscn",
+        "port": 34927,
+        "role": "client"
+      },
+      {
+        "event": "hud",
+        "role": "client",
+        "text": "Relay \u00b7 connecting to local authority\u2026"
+      },
+      {
+        "event": "connected",
+        "id": 1526296335,
+        "role": "client"
+      },
+      {
+        "event": "hud",
+        "role": "client",
+        "text": "Relay \u00b7 waiting for the second local player\u2026"
+      },
+      {
+        "event": "session",
+        "ids": [],
+        "phase": "WAITING",
+        "role": "client"
+      },
+      {
+        "event": "session",
+        "ids": [
+          1139182686,
+          1526296335
+        ],
+        "phase": "ACTIVE",
+        "role": "client"
+      },
+      {
+        "camera": "/root/RelayGame/PeerView_1526296335/LocalView/FirstPersonCamera",
+        "event": "view_bound",
+        "eye_m": 1.55,
+        "local_id": 1526296335,
+        "remote_id": 1139182686,
+        "remote_meshes": 7,
+        "remote_style": "coral",
+        "role": "client"
+      },
+      {
+        "data": {
+          "hold_ticks": 0,
+          "holding_team": 0,
+          "objective_phase": "neutral",
+          "round_id": 1,
+          "score_team1": 0,
+          "score_team2": 0,
+          "server_tick": 1,
+          "session_phase": "active",
+          "team1_present": 0,
+          "team2_present": 0,
+          "teams": [
+            {
+              "peer_id": 1139182686,
+              "team": 2
+            },
+            {
+              "peer_id": 1526296335,
+              "team": 1
+            }
+          ],
+          "winner": 0
+        },
+        "event": "objective",
+        "role": "client"
+      },
+      {
+        "event": "hud",
+        "role": "client",
+        "text": "Round 1  |  Team 1  |  Score 0 : 0\nReach the marked zone beyond the doors.\nClick to look \u00b7 WASD to move \u00b7 Esc releases mouse"
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          0.600000023841858,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 2,
+        "id": 1526296335,
+        "key_events": 0,
+        "mouse_events": 1,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          0.600000023841858,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          0.600000023841858,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 4,
+        "id": 1526296335,
+        "key_events": 0,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          0.600000023841858,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          0.699999988079071,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 6,
+        "id": 1526296335,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          0.699999988079071,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.03333342075348,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 8,
+        "id": 1526296335,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.03333342075348,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.43333375453949,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 10,
+        "id": 1526296335,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.43333375453949,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.64666712284088,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 12,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.64666712284088,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 14,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 16,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          8.85999870300293
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 18,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          8.49999809265137
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 20,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          8.09999847412109
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 22,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          7.69999885559082
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 24,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          7.29999923706055
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 26,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          6.89999961853027
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 28,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          6.5
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 30,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          6.10000038146973
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 32,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          5.70000076293945
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 34,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          5.30000114440918
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 36,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          4.90000152587891
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 38,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          4.50000190734863
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 40,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          4.10000228881836
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 42,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          3.70000267028809
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 44,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          3.30000305175781
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 46,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          2.90000343322754
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 48,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          2.50000381469727
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 50,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          2.10000419616699
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 52,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          1.70000398159027
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 54,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          1.30000364780426
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 56,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          0.900003433227539
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 58,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          0.500003457069397
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 60,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          0.100003473460674
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 62,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          -0.29999652504921
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 64,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          -0.699996531009674
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 66,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          -1.09999656677246
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 68,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          -1.49999690055847
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 70,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          -1.89999723434448
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 72,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          -2.29999709129333
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "data": {
+          "hold_ticks": 1,
+          "holding_team": 2,
+          "objective_phase": "holding",
+          "round_id": 1,
+          "score_team1": 0,
+          "score_team2": 0,
+          "server_tick": 220,
+          "session_phase": "active",
+          "team1_present": 0,
+          "team2_present": 1,
+          "teams": [
+            {
+              "peer_id": 1139182686,
+              "team": 2
+            },
+            {
+              "peer_id": 1526296335,
+              "team": 1
+            }
+          ],
+          "winner": 0
+        },
+        "event": "objective",
+        "role": "client"
+      },
+      {
+        "event": "hud",
+        "role": "client",
+        "text": "Round 1  |  Team 1  |  Score 0 : 0\nTeam 2 is holding the zone."
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 74,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          -2.69999670982361
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 76,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          -3.09999632835388
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 78,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          -3.41110730171204
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 80,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          -3.45110726356506
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 82,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          -3.45110726356506
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 84,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          -3.45110726356506
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 86,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          -3.45110726356506
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 88,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          -3.45110726356506
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 90,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          -3.45110726356506
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          1.6511116027832,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 92,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          -3.45110726356506
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "data": {
+          "hold_ticks": 60,
+          "holding_team": 2,
+          "objective_phase": "captured",
+          "round_id": 1,
+          "score_team1": 0,
+          "score_team2": 1,
+          "server_tick": 279,
+          "session_phase": "active",
+          "team1_present": 0,
+          "team2_present": 1,
+          "teams": [
+            {
+              "peer_id": 1139182686,
+              "team": 2
+            },
+            {
+              "peer_id": 1526296335,
+              "team": 1
+            }
+          ],
+          "winner": 2
+        },
+        "event": "objective",
+        "role": "client"
+      },
+      {
+        "event": "hud",
+        "role": "client",
+        "text": "Round 1  |  Team 1  |  Score 0 : 1\nTeam 2 captured Relay."
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          0.600000023841858,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 94,
+        "id": 1526296335,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          -0.600000023841858,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1139182686,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          0.600000023841858,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera": [
+          0.600000023841858,
+          1.54999995231628,
+          9.0
+        ],
+        "camera_owned": true,
+        "data": {
+          "frame": 94,
+          "ids": [
+            1139182686,
+            1526296335
+          ],
+          "local_epoch": 4,
+          "poses": {
+            "1139182686": [
+              -0.600000023841858,
+              0.0,
+              9.0
+            ],
+            "1526296335": [
+              0.600000023841858,
+              0.0,
+              9.0
+            ]
+          },
+          "previous_local_epoch": 2,
+          "reset_id": 1,
+          "round_id": 1
+        },
+        "event": "reset_visible",
+        "held_inputs": 0,
+        "id": 1526296335,
+        "role": "client"
+      },
+      {
+        "data": {
+          "hold_ticks": 60,
+          "holding_team": 2,
+          "objective_phase": "captured",
+          "round_id": 1,
+          "score_team1": 0,
+          "score_team2": 1,
+          "server_tick": 279,
+          "session_phase": "ended",
+          "team1_present": 0,
+          "team2_present": 0,
+          "teams": [],
+          "terminal_reason": "objective captured; checkpoints restored",
+          "winner": 2
+        },
+        "event": "objective",
+        "role": "client"
+      },
+      {
+        "event": "hud",
+        "role": "client",
+        "text": "Round 1  |  Team 1  |  Score 0 : 1\nTeam 2 captured Relay.  Close the window to leave."
+      },
+      {
+        "event": "session",
+        "ids": [],
+        "phase": "ENDED",
+        "role": "client"
+      }
+    ],
+    [
+      {
+        "configured_main": "res://receiving/relay_game.tscn",
+        "engine": "4.8-stable (official)",
+        "event": "bound",
+        "host": "127.0.0.1",
+        "main": "res://receiving/relay_game.tscn",
+        "port": 49425,
+        "role": "client"
+      },
+      {
+        "event": "hud",
+        "role": "client",
+        "text": "Relay \u00b7 connecting to local authority\u2026"
+      },
+      {
+        "event": "connected",
+        "id": 1139182686,
+        "role": "client"
+      },
+      {
+        "event": "hud",
+        "role": "client",
+        "text": "Relay \u00b7 waiting for the second local player\u2026"
+      },
+      {
+        "event": "session",
+        "ids": [],
+        "phase": "WAITING",
+        "role": "client"
+      },
+      {
+        "event": "session",
+        "ids": [
+          1139182686,
+          1526296335
+        ],
+        "phase": "ACTIVE",
+        "role": "client"
+      },
+      {
+        "camera": "/root/RelayGame/PeerView_1139182686/LocalView/FirstPersonCamera",
+        "event": "view_bound",
+        "eye_m": 1.55,
+        "local_id": 1139182686,
+        "remote_id": 1526296335,
+        "remote_meshes": 8,
+        "remote_style": "teal",
+        "role": "client"
+      },
+      {
+        "data": {
+          "hold_ticks": 0,
+          "holding_team": 0,
+          "objective_phase": "neutral",
+          "round_id": 1,
+          "score_team1": 0,
+          "score_team2": 0,
+          "server_tick": 1,
+          "session_phase": "active",
+          "team1_present": 0,
+          "team2_present": 0,
+          "teams": [
+            {
+              "peer_id": 1139182686,
+              "team": 2
+            },
+            {
+              "peer_id": 1526296335,
+              "team": 1
+            }
+          ],
+          "winner": 0
+        },
+        "event": "objective",
+        "role": "client"
+      },
+      {
+        "event": "hud",
+        "role": "client",
+        "text": "Round 1  |  Team 2  |  Score 0 : 0\nReach the marked zone beyond the doors.\nClick to look \u00b7 WASD to move \u00b7 Esc releases mouse"
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 2,
+        "id": 1139182686,
+        "key_events": 0,
+        "mouse_events": 1,
+        "other": [
+          0.600000023841858,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": true,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 4,
+        "id": 1139182686,
+        "key_events": 0,
+        "mouse_events": 2,
+        "other": [
+          0.600000023841858,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 6,
+        "id": 1139182686,
+        "key_events": 0,
+        "mouse_events": 2,
+        "other": [
+          0.699999988079071,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 8,
+        "id": 1139182686,
+        "key_events": 0,
+        "mouse_events": 2,
+        "other": [
+          1.03333342075348,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 10,
+        "id": 1139182686,
+        "key_events": 0,
+        "mouse_events": 2,
+        "other": [
+          1.43333375453949,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 12,
+        "id": 1139182686,
+        "key_events": 0,
+        "mouse_events": 2,
+        "other": [
+          1.64666712284088,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 14,
+        "id": 1139182686,
+        "key_events": 0,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          8.85999870300293
+        ],
+        "frame": 16,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          8.85999870300293
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          8.49999809265137
+        ],
+        "frame": 18,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          8.49999809265137
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          8.09999847412109
+        ],
+        "frame": 20,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          8.09999847412109
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          7.69999885559082
+        ],
+        "frame": 22,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          7.69999885559082
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          7.29999923706055
+        ],
+        "frame": 24,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          7.29999923706055
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          6.89999961853027
+        ],
+        "frame": 26,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          6.89999961853027
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          6.5
+        ],
+        "frame": 28,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          6.5
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          6.10000038146973
+        ],
+        "frame": 30,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          6.10000038146973
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          5.70000076293945
+        ],
+        "frame": 32,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          5.70000076293945
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          5.30000114440918
+        ],
+        "frame": 34,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          5.30000114440918
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          4.90000152587891
+        ],
+        "frame": 36,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          4.90000152587891
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          4.50000190734863
+        ],
+        "frame": 38,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          4.50000190734863
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          4.10000228881836
+        ],
+        "frame": 40,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          4.10000228881836
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          3.70000267028809
+        ],
+        "frame": 42,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          3.70000267028809
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          3.30000305175781
+        ],
+        "frame": 44,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          3.30000305175781
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          2.90000343322754
+        ],
+        "frame": 46,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          2.90000343322754
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          2.50000381469727
+        ],
+        "frame": 48,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          2.50000381469727
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          2.10000419616699
+        ],
+        "frame": 50,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          2.10000419616699
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          1.70000398159027
+        ],
+        "frame": 52,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          1.70000398159027
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          1.30000364780426
+        ],
+        "frame": 54,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          1.30000364780426
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          0.900003433227539
+        ],
+        "frame": 56,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          0.900003433227539
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          0.500003457069397
+        ],
+        "frame": 58,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          0.500003457069397
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          0.100003473460674
+        ],
+        "frame": 60,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          0.100003473460674
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          -0.29999652504921
+        ],
+        "frame": 62,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          -0.29999652504921
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          -0.699996531009674
+        ],
+        "frame": 64,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          -0.699996531009674
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          -1.09999656677246
+        ],
+        "frame": 66,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          -1.09999656677246
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          -1.49999690055847
+        ],
+        "frame": 68,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          -1.49999690055847
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          -1.89999723434448
+        ],
+        "frame": 70,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          -1.89999723434448
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          -2.29999709129333
+        ],
+        "frame": 72,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          -2.29999709129333
+        ]
+      },
+      {
+        "data": {
+          "hold_ticks": 1,
+          "holding_team": 2,
+          "objective_phase": "holding",
+          "round_id": 1,
+          "score_team1": 0,
+          "score_team2": 0,
+          "server_tick": 220,
+          "session_phase": "active",
+          "team1_present": 0,
+          "team2_present": 1,
+          "teams": [
+            {
+              "peer_id": 1139182686,
+              "team": 2
+            },
+            {
+              "peer_id": 1526296335,
+              "team": 1
+            }
+          ],
+          "winner": 0
+        },
+        "event": "objective",
+        "role": "client"
+      },
+      {
+        "event": "hud",
+        "role": "client",
+        "text": "Round 1  |  Team 2  |  Score 0 : 0\nTeam 2 is holding the zone."
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          -2.69999670982361
+        ],
+        "frame": 74,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          -2.69999670982361
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          -3.09999632835388
+        ],
+        "frame": 76,
+        "id": 1139182686,
+        "key_events": 1,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          -3.09999632835388
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          -3.41110730171204
+        ],
+        "frame": 78,
+        "id": 1139182686,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          -3.41110730171204
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          -3.45110726356506
+        ],
+        "frame": 80,
+        "id": 1139182686,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          -3.45110726356506
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          -3.45110726356506
+        ],
+        "frame": 82,
+        "id": 1139182686,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          -3.45110726356506
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          -3.45110726356506
+        ],
+        "frame": 84,
+        "id": 1139182686,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          -3.45110726356506
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          -3.45110726356506
+        ],
+        "frame": 86,
+        "id": 1139182686,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          -3.45110726356506
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          -3.45110726356506
+        ],
+        "frame": 88,
+        "id": 1139182686,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          -3.45110726356506
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          -3.45110726356506
+        ],
+        "frame": 90,
+        "id": 1139182686,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          -3.45110726356506
+        ]
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          -3.45110726356506
+        ],
+        "frame": 92,
+        "id": 1139182686,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          1.6511116027832,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          -3.45110726356506
+        ]
+      },
+      {
+        "data": {
+          "hold_ticks": 60,
+          "holding_team": 2,
+          "objective_phase": "captured",
+          "round_id": 1,
+          "score_team1": 0,
+          "score_team2": 1,
+          "server_tick": 279,
+          "session_phase": "active",
+          "team1_present": 0,
+          "team2_present": 1,
+          "teams": [
+            {
+              "peer_id": 1139182686,
+              "team": 2
+            },
+            {
+              "peer_id": 1526296335,
+              "team": 1
+            }
+          ],
+          "winner": 2
+        },
+        "event": "objective",
+        "role": "client"
+      },
+      {
+        "event": "hud",
+        "role": "client",
+        "text": "Round 1  |  Team 2  |  Score 0 : 1\nTeam 2 captured Relay."
+      },
+      {
+        "camera_matches_root": true,
+        "event": "client_poses",
+        "eye": [
+          -0.600000023841858,
+          1.54999995231628,
+          9.0
+        ],
+        "frame": 94,
+        "id": 1139182686,
+        "key_events": 2,
+        "mouse_events": 2,
+        "other": [
+          0.600000023841858,
+          0.0,
+          9.0
+        ],
+        "remote_id": 1526296335,
+        "remote_in_view": false,
+        "remote_visible": true,
+        "role": "client",
+        "self": [
+          -0.600000023841858,
+          0.0,
+          9.0
+        ]
+      },
+      {
+        "camera": [
+          -0.600000023841858,
+          1.54999995231628,
+          9.0
+        ],
+        "camera_owned": true,
+        "data": {
+          "frame": 94,
+          "ids": [
+            1139182686,
+            1526296335
+          ],
+          "local_epoch": 3,
+          "poses": {
+            "1139182686": [
+              -0.600000023841858,
+              0.0,
+              9.0
+            ],
+            "1526296335": [
+              0.600000023841858,
+              0.0,
+              9.0
+            ]
+          },
+          "previous_local_epoch": 1,
+          "reset_id": 1,
+          "round_id": 1
+        },
+        "event": "reset_visible",
+        "held_inputs": 0,
+        "id": 1139182686,
+        "role": "client"
+      },
+      {
+        "data": {
+          "hold_ticks": 60,
+          "holding_team": 2,
+          "objective_phase": "captured",
+          "round_id": 1,
+          "score_team1": 0,
+          "score_team2": 1,
+          "server_tick": 279,
+          "session_phase": "ended",
+          "team1_present": 0,
+          "team2_present": 0,
+          "teams": [],
+          "terminal_reason": "objective captured; checkpoints restored",
+          "winner": 2
+        },
+        "event": "objective",
+        "role": "client"
+      },
+      {
+        "event": "hud",
+        "role": "client",
+        "text": "Round 1  |  Team 2  |  Score 0 : 1\nTeam 2 captured Relay.  Close the window to leave."
+      },
+      {
+        "event": "session",
+        "ids": [],
+        "phase": "ENDED",
+        "role": "client"
+      }
+    ]
+  ],
+  "diagnostic_inputs": [
+    [
+      {
+        "actions": [
+          {
+            "type": "click"
+          },
+          {
+            "type": "aim_other"
+          }
+        ],
+        "event": "native_actions",
+        "seq": 1
+      },
+      {
+        "actions": [
+          {
+            "type": "look_forward"
+          }
+        ],
+        "event": "native_actions",
+        "seq": 2
+      },
+      {
+        "actions": [
+          {
+            "down": true,
+            "key": "D",
+            "type": "key"
+          }
+        ],
+        "event": "native_actions",
+        "seq": 3
+      },
+      {
+        "actions": [
+          {
+            "down": false,
+            "key": "D",
+            "type": "key"
+          }
+        ],
+        "event": "native_actions",
+        "seq": 4
+      },
+      {
+        "event": "quit"
+      }
+    ],
+    [
+      {
+        "actions": [
+          {
+            "type": "click"
+          },
+          {
+            "type": "aim_other"
+          }
+        ],
+        "event": "native_actions",
+        "seq": 1
+      },
+      {
+        "actions": [
+          {
+            "type": "look_forward"
+          }
+        ],
+        "event": "native_actions",
+        "seq": 2
+      },
+      {
+        "epoch": 1,
+        "event": "hold_one_sample"
+      },
+      {
+        "actions": [
+          {
+            "down": true,
+            "key": "W",
+            "save_old": true,
+            "type": "key"
+          }
+        ],
+        "event": "native_actions",
+        "seq": 3
+      },
+      {
+        "actions": [
+          {
+            "down": false,
+            "key": "W",
+            "type": "key"
+          }
+        ],
+        "event": "native_actions",
+        "seq": 4
+      },
+      {
+        "event": "old_intent_released",
+        "new": 3,
+        "old": 1,
+        "status": 0
+      },
+      {
+        "event": "quit"
+      }
+    ]
+  ],
+  "limits": [
+    "source default game, not packaged export",
+    "native inputs scripted by a disposable read-only override",
+    "no actual graphics capture, human play feel, rematch, combat, public host, or 20-player claim"
+  ]
+}

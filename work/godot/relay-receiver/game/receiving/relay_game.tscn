@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/relay_slice.tscn" id="1"]
+[ext_resource type="Script" path="res://receiving/relay_game.gd" id="2"]
+
+[node name="RelayGame" type="Node3D"]
+script = ExtResource("2")
+[node name="RelaySlice" parent="." instance=ExtResource("1")]

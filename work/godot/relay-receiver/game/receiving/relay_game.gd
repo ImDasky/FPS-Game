@@ -1,0 +1,371 @@
+extends Node3D
+## Single default local Relay receiver. No Internet host, game-logic client RPC, or fixture subclass.
+const Session := preload("res://authority_prep/relay_session.gd")
+const Link := preload("res://authority_prep/relay_session_link.gd")
+const Motion := preload("res://movement_probe/relay_epoch_motion_link.gd")
+const Objective := preload("res://objective/relay_objective.gd")
+const GoalOwner := preload("res://authority/relay_objective_authority.gd")
+const GoalWire := preload("res://authority/relay_objective_wire.gd")
+const Player := preload("res://player/relay_player.tscn")
+const LocalView := preload("res://interactive/relay_local_view.gd")
+const Remote := preload("res://interactive/relay_remote_avatar.gd")
+const LOOPBACK := "127.0.0.1"
+signal checkpoint_seen_before_receipt(report: Dictionary)
+
+const TEAM_POLICY := [2,1] # Explicit two-player pilot assignments, not balance approval.
+
+var _enet := ENetMultiplayerPeer.new()
+var _role := ""
+var _game_port := 0
+var _local_port := 0
+var _connected := false
+var _declared := false
+var _stopping := false
+var _tick := 0
+var _received_frame := 0
+var _phase := "WAITING"
+var _next_finish := ""
+var _last_axes := Vector2.ZERO
+var _test_ready_flag := OS.get_environment("RELAY_READY_FLAG")
+var _session: Node
+var _link: Node
+var _motion: Node
+var _objective: Node3D
+var _goal_owner: Node
+var _wire: Node
+var _bodies: Dictionary = {}
+var _replicas: Dictionary = {}
+var _view: Node3D
+var _other_id := 0
+var _hud: Label
+var _goal_frame: Dictionary = {}
+var _expected_result: Dictionary = {}
+var _result_receipts: Array[int] = []
+var _checkpoint_queued := false
+@onready var _goal := $RelaySlice/Markers/EndCenter as Marker3D
+
+func _ready() -> void:
+	_make_hud()
+	_make_goal_indicator()
+	var args: Dictionary = {}
+	for raw in OS.get_cmdline_user_args():
+		var parts := raw.trim_prefix("--").split("=",true,1)
+		if not raw.begins_with("--") or parts.size()!=2 or not parts[0] in ["role","port","bind-port"] or args.has(parts[0]):
+			_fail("invalid localhost launcher arguments");return
+		args[parts[0]]=parts[1]
+	if args.is_empty():
+		_set_hud("Relay local pilot\nStart both players with the provided localhost launcher.")
+		set_process(false);set_physics_process(false)
+		return
+	_role=str(args.get("role",""))
+	var port_text:=str(args.get("port",""));var local_text:=str(args.get("bind-port",""))
+	if not _role in ["authority","client"] or not port_text.is_valid_int() or (_role=="client" and not local_text.is_valid_int()) or (_role=="authority" and args.has("bind-port")):
+		_fail("invalid role or port");return
+	_game_port=int(port_text);_local_port=int(local_text)
+	if _game_port<1024 or _game_port>65535 or (_role=="client" and (_local_port<1024 or _local_port>65535 or _local_port==_game_port)):
+		_fail("each socket needs a valid explicit and distinct loopback port");return
+	(multiplayer_api()).server_relay=false
+	_enet.set_bind_ip(LOOPBACK)
+	var err:=_enet.create_server(_game_port,2) if _role=="authority" else _enet.create_client(LOOPBACK,_game_port,0,0,0,_local_port)
+	if err!=OK:_fail("ENet could not bind");return
+	multiplayer.multiplayer_peer=_enet
+	_link=_mount(Link,"RelaySessionLink")
+	_motion=_mount(Motion,"RelayMotion")
+	_wire=_mount(GoalWire,"RelayObjectiveWire")
+	_link.state_observed.connect(_on_session_frame)
+	_motion.poses_observed.connect(_on_positions)
+	_motion.intent_observed.connect(_on_ingress)
+	_motion.reset_applied.connect(_reset_applied)
+	_motion.reset_observed.connect(_reset_visible)
+	_motion.reset_confirmed.connect(_reset_confirmed)
+	_motion.reset_fault.connect(_reset_fault)
+	_motion.stale_intent_discarded.connect(func(id:int,previous:int,current:int):
+		_log("old_epoch_discarded",{"id":id,"previous":previous,"current":current})
+	)
+	_wire.state_observed.connect(_on_objective)
+	multiplayer.peer_disconnected.connect(_peer_left)
+	multiplayer.connected_to_server.connect(_connected_to_authority)
+	multiplayer.connection_failed.connect(func():_fail("could not connect to localhost authority"))
+	multiplayer.server_disconnected.connect(func():
+		_clear_replicas()
+		_set_hud("The local authority closed.")
+		_log("authority_disconnected",{})
+	)
+	if _role=="authority" and not _prepare_round():return
+	_log("bound",{"host":LOOPBACK,"port":_game_port if _role=="authority" else _local_port,"main":scene_file_path,
+		"configured_main":ProjectSettings.get_setting("application/run/main_scene"),"engine":Engine.get_version_info()["string"]})
+	if _role=="authority":_log("ready",{"id":1,"map":$RelaySlice.scene_file_path,"objective":_xyz(_goal.global_position)})
+	else:_set_hud("Relay · connecting to local authority…")
+
+
+func multiplayer_api() -> SceneMultiplayer:
+	return multiplayer as SceneMultiplayer
+
+func _mount(script: GDScript,label:String) -> Node:
+	var instance:Node=script.new()
+	instance.name=label
+	add_child(instance)
+	return instance
+
+func _prepare_round() -> bool:
+	_session=_mount(Session,"RelaySession")
+	_objective=_mount(Objective,"RelayObjective") as Node3D
+	_goal_owner=_mount(GoalOwner,"RelayObjectiveAuthority")
+	_objective.center_marker_path=_objective.get_path_to(_goal)
+	var starts: Array[Transform3D]=[$RelaySlice/Markers/StartLeft.global_transform,$RelaySlice/Markers/StartRight.global_transform]
+	if _session.configure(starts)!=OK or _link.bind_authority(_session)!=OK or _goal_owner.bind_session(_session,_objective,1,PackedInt32Array(TEAM_POLICY))!=OK or _wire.bind_authority(_goal_owner)!=OK:
+		_fail("authority could not wire the round");return false
+	_session.player_spawned.connect(_spawn_body)
+	_session.player_removed.connect(_remove_body)
+	_goal_owner.score_committed.connect(_capture_awarded)
+	return true
+
+func _capture_awarded(frame:Dictionary) -> void:
+	_expected_result=frame.duplicate(true)
+	_log("award",{"data":frame,"positions":_positions(),"zone":_xyz(_goal.global_position)})
+
+@rpc("any_peer","call_remote","reliable")
+func _confirm_result(frame:Dictionary) -> void:
+	if _role!="authority" or _expected_result.is_empty() or frame!=_expected_result:return
+	var peer_id:=multiplayer.get_remote_sender_id()
+	if not _bodies.has(peer_id) or not multiplayer.get_peers().has(peer_id) or _result_receipts.has(peer_id):return
+	_result_receipts.append(peer_id)
+	_log("score_receipt",{"id":peer_id,"data":frame})
+	if _result_receipts.size()==2:
+		if _motion.queue_round_checkpoint(int(frame.round_id))!=OK:_fail("authority could not queue checkpoint");return
+		_checkpoint_queued=true
+
+func _reset_report(report:Dictionary) -> Dictionary:
+	var readback:=report.duplicate(true)
+	var poses:Dictionary={}
+	for id in report.poses:
+		poses[str(id)]=_xyz(report.poses[id])
+	readback["poses"]=poses
+	return readback
+
+func _reset_applied(report:Dictionary) -> void:
+	_log("reset_applied",{"data":_reset_report(report),"positions":_positions(),"tick":_tick})
+
+func _reset_visible(report:Dictionary) -> void:
+	if _role!="client" or not is_instance_valid(_view) or report.frame!=_received_frame:
+		_fail("checkpoint lacks current owned camera and pose frame");return
+	_view.release_controls()
+	_view.rotation=Vector3.ZERO
+	_view.camera.rotation=Vector3.ZERO
+	_last_axes=Vector2.ZERO
+	var observed:Dictionary={}
+	for id in _replicas:
+		observed[id]=_replicas[id].global_position
+	var me:=multiplayer.get_unique_id()
+	var eye:Camera3D=_view.camera
+	var camera_ok:bool=get_viewport().get_camera_3d()==eye and _replicas[me].is_ancestor_of(eye) and eye.global_position.distance_to(observed[me]+Vector3.UP*LocalView.EYE)<0.001
+	if not camera_ok or not _view.held.is_empty():
+		_fail("client checkpoint did not restore camera or clear input");return
+	_log("reset_visible",{"data":_reset_report(report),"id":me,"camera_owned":camera_ok,
+		"camera":_xyz(eye.global_position),"held_inputs":_view.held.size()})
+	# The normal launcher has no listeners. A private QA autoload may observe before ACK.
+	checkpoint_seen_before_receipt.emit(report.duplicate(true))
+	if _motion.acknowledge_checkpoint(report.round_id,report.reset_id,observed)!=OK:
+		_fail("client checkpoint receipt failed")
+
+func _reset_confirmed(report:Dictionary) -> void:
+	if _role!="authority":return
+	_log("reset_confirmed",{"data":_reset_report(report),"positions":_positions(),"tick":_tick})
+	_next_finish="objective captured; checkpoints restored"
+
+func _reset_fault(reason:String) -> void:
+	if _role=="authority" and _session.snapshot().phase=="ENDED":
+		_log("checkpoint_interrupted",{"reason":reason})
+	else:_fail(reason)
+
+func _connected_to_authority() -> void:
+	_connected=true
+	_log("connected",{"id":multiplayer.get_unique_id()})
+	_set_hud("Relay · waiting for the second local player…")
+
+func _spawn_body(peer_id:int,slot:int,spawn:Transform3D) -> void:
+	var actor:=Player.instantiate() as CharacterBody3D
+	actor.name="Peer_%d"%peer_id
+	actor.set("local_input_enabled",false)
+	add_child(actor);actor.global_transform=spawn
+	_bodies[peer_id]=actor
+	if _motion.register_body(peer_id,actor)!=OK or _goal_owner.register_body(peer_id,actor)!=OK:
+		_fail("body could not be assigned to motion and objective authority");return
+	_log("spawn",{"id":peer_id,"slot":slot,"pose":_xyz(spawn.origin)})
+
+func _remove_body(peer_id:int) -> void:
+	if not _bodies.has(peer_id):return
+	var actor:CharacterBody3D=_bodies[peer_id]
+	_motion.unregister_body(peer_id)
+	_bodies.erase(peer_id)
+	remove_child(actor);actor.queue_free()
+	_log("removed",{"id":peer_id})
+
+func _on_session_frame(data:Dictionary) -> void:
+	_phase=str(data.phase)
+	var ids:Array=[]
+	for seat:Dictionary in data.seats:ids.append(int(seat.peer_id))
+	_log("session",{"phase":_phase,"ids":ids})
+	if _role=="authority":return
+	if _phase=="ENDED":
+		_clear_replicas()
+		return
+	if _phase!="ACTIVE" or not _replicas.is_empty():return
+	var me:=multiplayer.get_unique_id()
+	for seat:Dictionary in data.seats:
+		var id:int=seat.peer_id
+		var root:=Node3D.new();root.name="PeerView_%d"%id
+		add_child(root);root.global_transform=seat.spawn;_replicas[id]=root
+		if id==me:
+			_view=LocalView.new();_view.name="LocalView";_view.base_frame=seat.spawn.basis
+			root.add_child(_view)
+		else:
+			_other_id=id
+			var other:=Remote.new();other.name="RemotePresentation"
+			root.add_child(other);other.build(seat.slot)
+	if not is_instance_valid(_view) or not _replicas.has(_other_id):
+		_fail("missing local or remote presentation");return
+	var avatar:Node3D=_replicas[_other_id].get_node("RemotePresentation")
+	_log("view_bound",{"local_id":me,"remote_id":_other_id,"camera":str(_view.camera.get_path()),
+		"remote_style":str(avatar.style),"remote_meshes":avatar.get_child_count(),"eye_m":LocalView.EYE})
+	if DisplayServer.get_name()!="headless":
+		DisplayServer.window_set_title("Relay · local player %s"%("coral" if _other_id==ids[1] else "teal"))
+
+func _clear_replicas() -> void:
+	if is_instance_valid(_view):_view.release_controls()
+	_view=null;_other_id=0;_last_axes=Vector2.ZERO
+	for anchor:Node3D in _replicas.values():
+		remove_child(anchor);anchor.queue_free()
+	_replicas.clear()
+
+func _on_positions(label:int,positions:Dictionary) -> void:
+	if _role!="client" or _phase!="ACTIVE" or _view==null:return
+	if positions.size()!=2 or not positions.has_all(_replicas.keys()):_fail("authority pose set changed");return
+	for id in _replicas:
+		_replicas[id].global_position=positions[id]
+	_received_frame=label
+	if label%2==0:_client_probe()
+
+func _client_probe() -> void:
+	var id:=multiplayer.get_unique_id()
+	var cam:Camera3D=_view.camera
+	var my_root:Node3D=_replicas[id]
+	var other_root:Node3D=_replicas[_other_id]
+	var avatar:Node3D=other_root.get_node("RemotePresentation")
+	_log("client_poses",{"id":id,"remote_id":_other_id,"frame":_received_frame,"self":_xyz(my_root.global_position),
+		"other":_xyz(other_root.global_position),"eye":_xyz(cam.global_position),
+		"camera_matches_root":get_viewport().get_camera_3d()==cam and my_root.is_ancestor_of(cam) and not other_root.is_ancestor_of(cam),
+		"remote_visible":avatar.is_visible_in_tree(),"remote_in_view":cam.is_position_in_frustum(other_root.global_position+Vector3.UP*1.1),
+		"mouse_events":_view.observed_mouse_events,"key_events":_view.observed_key_events})
+
+func _on_ingress(id:int,axes:Vector2) -> void:
+	_log("authority_axes",{"id":id,"axes":[axes.x,axes.y],"tick":_tick})
+
+func _positions() -> Dictionary:
+	var result:Dictionary={}
+	for id in _bodies:
+		var p:CharacterBody3D=_bodies[id]
+		result[str(id)]={"feet":_xyz(p.global_position),"velocity":_xyz(p.velocity),"grounded":p.is_on_floor()}
+	return result
+
+func _on_objective(frame:Dictionary) -> void:
+	_goal_frame=frame.duplicate(true)
+	_log("objective",{"data":frame})
+	if _role!="client":return
+	if frame.session_phase=="active" and frame.objective_phase=="captured":
+		_confirm_result.rpc_id(1,frame.duplicate(true))
+	var label:="Round %d  |  Team %d  |  Score %d : %d"%[int(frame.round_id),_local_team(frame),frame.score_team1,frame.score_team2]
+	if frame.session_phase=="ended":
+		var outcome:="Session ended." if frame.winner==0 else "Team %d captured Relay."%frame.winner
+		_set_hud(label+"\n"+outcome+"  Close the window to leave.")
+	elif frame.objective_phase=="neutral":
+		_set_hud(label+"\nReach the marked zone beyond the doors.\nClick to look · WASD to move · Esc releases mouse")
+	elif frame.objective_phase=="holding":
+		_set_hud(label+"\nTeam %d is holding the zone."%frame.holding_team)
+	elif frame.objective_phase=="contested":
+		_set_hud(label+"\nObjective contested.")
+	else:
+		_set_hud(label+"\nTeam %d captured Relay."%frame.winner)
+
+func _local_team(frame:Dictionary) -> int:
+	for row:Dictionary in frame.teams:
+		if row.peer_id==multiplayer.get_unique_id():return row.team
+	return _cached_team
+
+var _cached_team:=0
+func _set_hud(message:String) -> void:
+	if not is_instance_valid(_hud) or _hud.text==message:return
+	_hud.text=message
+	_log("hud",{"text":message})
+	if _role=="client" and not _goal_frame.is_empty() and not _goal_frame.teams.is_empty():
+		_cached_team=_local_team(_goal_frame)
+
+func _process(_delta:float) -> void:
+	if _stopping or _role!="client":return
+	if _connected and not _declared and (_test_ready_flag.is_empty() or FileAccess.file_exists(_test_ready_flag)):
+		_declared=true
+		if _link.signal_client_ready()!=OK:_fail("client ready failed")
+	if is_instance_valid(_view) and _motion.has_local_input_epoch() and _goal_frame.get("winner",0)==0:
+		var want:Vector2=_view.desired_axes()
+		if not want.is_equal_approx(_last_axes):
+			_last_axes=want
+			if _motion.send_local_axes(want)!=OK:_fail("client input was not accepted for sending")
+
+func _physics_process(delta:float) -> void:
+	if _role!="authority" or _stopping or _bodies.size()!=2:return
+	_tick+=1
+	if not _next_finish.is_empty():
+		var reason:=_next_finish;_next_finish=""
+		if _session.end_round(reason)!=OK:_fail("authority could not close scored round");return
+		_link.publish()
+		return
+	if _expected_result.is_empty() or _checkpoint_queued:
+		_motion.step_authority(delta)
+	if _tick%3==0 and _expected_result.is_empty():_motion.publish_positions()
+	if _tick%6==0:_log("authority_poses",{"tick":_tick,"positions":_positions()})
+	if _expected_result.is_empty() and _goal_owner.sample_after_movement(_tick)!=OK:
+		_fail("objective authority failed to sample live bodies")
+
+func _peer_left(id:int) -> void:
+	if _role!="authority":return
+	_log("peer_left",{"id":id})
+	# G08's own link already ends on an active departure. Stop only once no clients remain.
+	if multiplayer.get_peers().is_empty():
+		_log("exit",{"code":0,"reason":"all private peers left"})
+		get_tree().quit()
+
+func _make_hud() -> void:
+	var layer:=CanvasLayer.new();add_child(layer)
+	_hud=Label.new();_hud.name="RelayStatus";_hud.position=Vector2(24,20)
+	_hud.add_theme_color_override("font_color",Color("#f2e9d8"))
+	_hud.add_theme_color_override("font_shadow_color",Color("#161c21"))
+	_hud.add_theme_constant_override("shadow_offset_x",1)
+	_hud.add_theme_constant_override("shadow_offset_y",2)
+	_hud.add_theme_font_size_override("font_size",22)
+	layer.add_child(_hud)
+
+func _make_goal_indicator() -> void:
+	var mat:=StandardMaterial3D.new();mat.shading_mode=BaseMaterial3D.SHADING_MODE_UNSHADED
+	mat.albedo_color=Color("#aab9aa")
+	for x in [-.65,.65]:
+		for z in [-.55,.55]:
+			var mesh:=BoxMesh.new();mesh.size=Vector3(.14,.009,.14)
+			var corner:=MeshInstance3D.new();corner.mesh=mesh;corner.material_override=mat
+			_goal.add_child(corner);corner.position=Vector3(x,.012,z)
+
+func _log(event:String,fields:Dictionary) -> void:
+	var r:=fields.duplicate(true);r["event"]=event;r["role"]=_role
+	print("G25 "+JSON.stringify(r))
+
+func _fail(problem:String) -> void:
+	if _stopping:return
+	_stopping=true
+	_log("exit",{"code":3,"reason":problem})
+	get_tree().quit(3)
+
+func _xyz(p:Vector3) -> Array:
+	return [p.x,p.y,p.z]
+
+func _exit_tree() -> void:
+	if _enet.get_connection_status()!=MultiplayerPeer.CONNECTION_DISCONNECTED:
+		_enet.close()
