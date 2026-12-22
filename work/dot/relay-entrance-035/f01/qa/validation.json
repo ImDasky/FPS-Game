@@ -1,0 +1,133 @@
+{
+  "verdict": "mechanical and registration checks passed; planted route-readability failure not detected in the identity-blinded AI pair. Human signoff not attempted.",
+  "native_input_sha256": "4744651b2e198ac81400397f34c4008f8a046754f32261aa839246c7261f805e",
+  "reopened_report_sha256": "993d9b072030b453609cdf101ec7517b8dd44378e077bcf8d5cc4586538f5461",
+  "producer_report_sha256": "20aadc1884dc1dde429fd9367957e5ae9b00152015e0b45389cd85c4c6aac8bf",
+  "blender": "4.3.2",
+  "fixed_state_same_all_three": true,
+  "fixed_instances": 4918,
+  "camera": {
+    "name": "Entry",
+    "matrix": [
+      [
+        0.9982019,
+        0.0020519,
+        -0.0599059,
+        -0.49
+      ],
+      [
+        -0.0599411,
+        0.0341702,
+        -0.9976169,
+        -8.4200001
+      ],
+      [
+        -0.0,
+        0.9994139,
+        0.0342317,
+        1.63
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "lens_mm": 28.0,
+    "sensor_width_mm": 36.0,
+    "sensor_fit": "AUTO",
+    "clips_m": [
+      0.012000000104308128,
+      260.0
+    ],
+    "shift": [
+      0.0,
+      0.0
+    ]
+  },
+  "render": {
+    "engine": "CYCLES",
+    "device": "CPU",
+    "samples": 32,
+    "seed": 44,
+    "denoised": false,
+    "adaptive": false,
+    "bounces": 4,
+    "res": [
+      1024,
+      640
+    ],
+    "display": [
+      "AgX",
+      "AgX - Medium High Contrast",
+      -0.3799999952316284
+    ],
+    "view_layer": "ViewLayer"
+  },
+  "native_threshold": {
+    "door_center": {
+      "hit": false,
+      "position_m": null,
+      "object": null
+    },
+    "left_frontage_below_window": {
+      "hit": true,
+      "position_m": [
+        -3.5350001,
+        -0.1115001,
+        1.35
+      ],
+      "object": "05 / Tie-hole concrete.001"
+    }
+  },
+  "images": {
+    "aligned": {
+      "center_px_independent": [
+        513.204705565575,
+        160.9999267734567
+      ],
+      "projection_half_open": [
+        491,
+        150,
+        536,
+        172
+      ],
+      "delta_native_bbox_any": [
+        490,
+        150,
+        537,
+        172
+      ],
+      "pixels_any_code_from_stock": 1013,
+      "pixels_over_six_codes_from_stock": 995,
+      "outside_two_pixel_guard_any_diff": 0,
+      "sha256": "c5cdc2ff43a47a5bd0c2e6d4630de61bb8d9f5ff5abe9b15ad62efbeb7e3da60"
+    },
+    "misleading": {
+      "center_px_independent": [
+        148.90650799684448,
+        157.38379059164205
+      ],
+      "projection_half_open": [
+        125,
+        146,
+        173,
+        168
+      ],
+      "delta_native_bbox_any": [
+        124,
+        145,
+        173,
+        169
+      ],
+      "pixels_any_code_from_stock": 1093,
+      "pixels_over_six_codes_from_stock": 1056,
+      "outside_two_pixel_guard_any_diff": 0,
+      "sha256": "fe1f63cefb6da40baea5db4eb9a3129848cb2ab955f3f680351643df803d9f11"
+    }
+  },
+  "aligned_vs_misleading_changed_any": 2106,
+  "outside_combined_2px_guards_any_code_delta": 0,
+  "limits": "Scenes are source rebuilt. This is geometry, registration and an AI still-image reaction; not a test of runtime controls, game movement, combat or human signoff."
+}

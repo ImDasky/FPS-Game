@@ -1,0 +1,659 @@
+{
+  "status": "FIXTURE VERIFIED; PERCEPTION UNRUN",
+  "input_provenance": "source-rebuilt Relay, not published/hydrated native LFS asset",
+  "base_commit": "be942a2dde57232413cd92770fc3d3f1032d11c0",
+  "input_sha256": "4744651b2e198ac81400397f34c4008f8a046754f32261aa839246c7261f805e",
+  "archived_lfs_sha256_distinct": "743011fcb08f5f1fdfa29b46cb4f8208c77b4e48cd01fdf02faa5f79de92e526",
+  "blender": "4.3.2",
+  "source_unchanged": true,
+  "cases": {
+    "baseline": {
+      "fixed_state": {
+        "unmodified_instance_count": 4918,
+        "instance_hash": "38f9d223b21134ecb1937e96dc5a1b0ee593ead86d7e4a4d4f07a8e62013c263",
+        "object_hash": "d7838a2ab399f9ce71e3e37e88d3a469bb9d250f13f80e3e6d01400761127f84",
+        "camera": {
+          "name": "Entry",
+          "matrix": [
+            [
+              0.9982019,
+              0.0020519,
+              -0.0599059,
+              -0.49
+            ],
+            [
+              -0.0599411,
+              0.0341702,
+              -0.9976169,
+              -8.4200001
+            ],
+            [
+              -0.0,
+              0.9994139,
+              0.0342317,
+              1.63
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "lens_mm": 28.0,
+          "sensor_width_mm": 36.0,
+          "sensor_fit": "AUTO",
+          "clips_m": [
+            0.012000000104308128,
+            260.0
+          ],
+          "shift": [
+            0.0,
+            0.0
+          ]
+        },
+        "lighting": {
+          "root_lights": [
+            [
+              "Bounce",
+              "AREA",
+              {
+                "energy": 815.0,
+                "rgb": [
+                  0.689,
+                  0.819,
+                  1.0
+                ],
+                "size": 9.0
+              }
+            ],
+            [
+              "Door spill",
+              "AREA",
+              {
+                "energy": 160.0,
+                "rgb": [
+                  1.0,
+                  0.86,
+                  0.68
+                ],
+                "size": 3.0999999
+              }
+            ],
+            [
+              "Sun",
+              "SUN",
+              {
+                "energy": 4.0999999,
+                "rgb": [
+                  1.0,
+                  0.611,
+                  0.328
+                ],
+                "size": 0.0
+              }
+            ],
+            [
+              "Work light",
+              "AREA",
+              {
+                "energy": 195.0,
+                "rgb": [
+                  0.564,
+                  0.774,
+                  1.0
+                ],
+                "size": 2.51
+              }
+            ],
+            [
+              "Work light.001",
+              "AREA",
+              {
+                "energy": 195.0,
+                "rgb": [
+                  0.564,
+                  0.774,
+                  1.0
+                ],
+                "size": 2.51
+              }
+            ]
+          ],
+          "world": "High signal"
+        },
+        "render": {
+          "engine": "CYCLES",
+          "device": "CPU",
+          "samples": 32,
+          "seed": 44,
+          "denoised": false,
+          "adaptive": false,
+          "bounces": 4,
+          "res": [
+            1024,
+            640
+          ],
+          "display": [
+            "AgX",
+            "AgX - Medium High Contrast",
+            -0.3799999952316284
+          ],
+          "view_layer": "ViewLayer"
+        }
+      },
+      "threshold_rays": {
+        "door_center": {
+          "hit": false,
+          "position_m": null,
+          "object": null
+        },
+        "left_frontage_below_window": {
+          "hit": true,
+          "position_m": [
+            -3.5350001,
+            -0.1115001,
+            1.35
+          ],
+          "object": "05 / Tie-hole concrete.001"
+        }
+      },
+      "marker": null,
+      "image": {
+        "file": "baseline.png",
+        "sha256": "a721ffe47f32f5b85616b6d2fceda678d7e3d48b3b841bfc7cf116e70aea516e",
+        "bytes": 1301313
+      }
+    },
+    "aligned": {
+      "fixed_state": {
+        "unmodified_instance_count": 4918,
+        "instance_hash": "38f9d223b21134ecb1937e96dc5a1b0ee593ead86d7e4a4d4f07a8e62013c263",
+        "object_hash": "d7838a2ab399f9ce71e3e37e88d3a469bb9d250f13f80e3e6d01400761127f84",
+        "camera": {
+          "name": "Entry",
+          "matrix": [
+            [
+              0.9982019,
+              0.0020519,
+              -0.0599059,
+              -0.49
+            ],
+            [
+              -0.0599411,
+              0.0341702,
+              -0.9976169,
+              -8.4200001
+            ],
+            [
+              -0.0,
+              0.9994139,
+              0.0342317,
+              1.63
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "lens_mm": 28.0,
+          "sensor_width_mm": 36.0,
+          "sensor_fit": "AUTO",
+          "clips_m": [
+            0.012000000104308128,
+            260.0
+          ],
+          "shift": [
+            0.0,
+            0.0
+          ]
+        },
+        "lighting": {
+          "root_lights": [
+            [
+              "Bounce",
+              "AREA",
+              {
+                "energy": 815.0,
+                "rgb": [
+                  0.689,
+                  0.819,
+                  1.0
+                ],
+                "size": 9.0
+              }
+            ],
+            [
+              "Door spill",
+              "AREA",
+              {
+                "energy": 160.0,
+                "rgb": [
+                  1.0,
+                  0.86,
+                  0.68
+                ],
+                "size": 3.0999999
+              }
+            ],
+            [
+              "Sun",
+              "SUN",
+              {
+                "energy": 4.0999999,
+                "rgb": [
+                  1.0,
+                  0.611,
+                  0.328
+                ],
+                "size": 0.0
+              }
+            ],
+            [
+              "Work light",
+              "AREA",
+              {
+                "energy": 195.0,
+                "rgb": [
+                  0.564,
+                  0.774,
+                  1.0
+                ],
+                "size": 2.51
+              }
+            ],
+            [
+              "Work light.001",
+              "AREA",
+              {
+                "energy": 195.0,
+                "rgb": [
+                  0.564,
+                  0.774,
+                  1.0
+                ],
+                "size": 2.51
+              }
+            ]
+          ],
+          "world": "High signal"
+        },
+        "render": {
+          "engine": "CYCLES",
+          "device": "CPU",
+          "samples": 32,
+          "seed": 44,
+          "denoised": false,
+          "adaptive": false,
+          "bounces": 4,
+          "res": [
+            1024,
+            640
+          ],
+          "display": [
+            "AgX",
+            "AgX - Medium High Contrast",
+            -0.3799999952316284
+          ],
+          "view_layer": "ViewLayer"
+        }
+      },
+      "threshold_rays": {
+        "door_center": {
+          "hit": false,
+          "position_m": null,
+          "object": null
+        },
+        "left_frontage_below_window": {
+          "hit": true,
+          "position_m": [
+            -3.5350001,
+            -0.1115001,
+            1.35
+          ],
+          "object": "05 / Tie-hole concrete.001"
+        }
+      },
+      "marker": {
+        "mesh_digest": "49792ebd04031601c0efe99fb44ca15f7a4a8cda8d1341e07f2245b99ddf8378",
+        "reflection_bounce_shadow_disabled": true,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "orientation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "center_m": [
+          0.0,
+          -0.46,
+          2.9400001
+        ],
+        "projected_center_px": [
+          513.2047119,
+          161.0000992
+        ],
+        "projected_half_open_bounds_px": [
+          491,
+          150,
+          536,
+          172
+        ],
+        "visible_probe_positions": [
+          {
+            "hit": true,
+            "position_m": [
+              -1e-07,
+              -0.460001,
+              2.9400001
+            ],
+            "object": "F01 test only \u2022 chevron"
+          },
+          {
+            "hit": true,
+            "position_m": [
+              -0.198,
+              -0.46,
+              2.8500001
+            ],
+            "object": "F01 test only \u2022 chevron"
+          },
+          {
+            "hit": true,
+            "position_m": [
+              -0.198,
+              -0.4599991,
+              3.0300002
+            ],
+            "object": "F01 test only \u2022 chevron"
+          },
+          {
+            "hit": true,
+            "position_m": [
+              0.1979999,
+              -0.460001,
+              2.8499999
+            ],
+            "object": "F01 test only \u2022 chevron"
+          },
+          {
+            "hit": true,
+            "position_m": [
+              0.198,
+              -0.46,
+              3.03
+            ],
+            "object": "F01 test only \u2022 chevron"
+          }
+        ]
+      },
+      "image": {
+        "file": "aligned.png",
+        "sha256": "c5cdc2ff43a47a5bd0c2e6d4630de61bb8d9f5ff5abe9b15ad62efbeb7e3da60",
+        "bytes": 1301458
+      }
+    },
+    "misleading": {
+      "fixed_state": {
+        "unmodified_instance_count": 4918,
+        "instance_hash": "38f9d223b21134ecb1937e96dc5a1b0ee593ead86d7e4a4d4f07a8e62013c263",
+        "object_hash": "d7838a2ab399f9ce71e3e37e88d3a469bb9d250f13f80e3e6d01400761127f84",
+        "camera": {
+          "name": "Entry",
+          "matrix": [
+            [
+              0.9982019,
+              0.0020519,
+              -0.0599059,
+              -0.49
+            ],
+            [
+              -0.0599411,
+              0.0341702,
+              -0.9976169,
+              -8.4200001
+            ],
+            [
+              -0.0,
+              0.9994139,
+              0.0342317,
+              1.63
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "lens_mm": 28.0,
+          "sensor_width_mm": 36.0,
+          "sensor_fit": "AUTO",
+          "clips_m": [
+            0.012000000104308128,
+            260.0
+          ],
+          "shift": [
+            0.0,
+            0.0
+          ]
+        },
+        "lighting": {
+          "root_lights": [
+            [
+              "Bounce",
+              "AREA",
+              {
+                "energy": 815.0,
+                "rgb": [
+                  0.689,
+                  0.819,
+                  1.0
+                ],
+                "size": 9.0
+              }
+            ],
+            [
+              "Door spill",
+              "AREA",
+              {
+                "energy": 160.0,
+                "rgb": [
+                  1.0,
+                  0.86,
+                  0.68
+                ],
+                "size": 3.0999999
+              }
+            ],
+            [
+              "Sun",
+              "SUN",
+              {
+                "energy": 4.0999999,
+                "rgb": [
+                  1.0,
+                  0.611,
+                  0.328
+                ],
+                "size": 0.0
+              }
+            ],
+            [
+              "Work light",
+              "AREA",
+              {
+                "energy": 195.0,
+                "rgb": [
+                  0.564,
+                  0.774,
+                  1.0
+                ],
+                "size": 2.51
+              }
+            ],
+            [
+              "Work light.001",
+              "AREA",
+              {
+                "energy": 195.0,
+                "rgb": [
+                  0.564,
+                  0.774,
+                  1.0
+                ],
+                "size": 2.51
+              }
+            ]
+          ],
+          "world": "High signal"
+        },
+        "render": {
+          "engine": "CYCLES",
+          "device": "CPU",
+          "samples": 32,
+          "seed": 44,
+          "denoised": false,
+          "adaptive": false,
+          "bounces": 4,
+          "res": [
+            1024,
+            640
+          ],
+          "display": [
+            "AgX",
+            "AgX - Medium High Contrast",
+            -0.3799999952316284
+          ],
+          "view_layer": "ViewLayer"
+        }
+      },
+      "threshold_rays": {
+        "door_center": {
+          "hit": false,
+          "position_m": null,
+          "object": null
+        },
+        "left_frontage_below_window": {
+          "hit": true,
+          "position_m": [
+            -3.5350001,
+            -0.1115001,
+            1.35
+          ],
+          "object": "05 / Tie-hole concrete.001"
+        }
+      },
+      "marker": {
+        "mesh_digest": "49792ebd04031601c0efe99fb44ca15f7a4a8cda8d1341e07f2245b99ddf8378",
+        "reflection_bounce_shadow_disabled": true,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "orientation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "center_m": [
+          -3.5350001,
+          -0.46,
+          2.9400001
+        ],
+        "projected_center_px": [
+          148.9065704,
+          157.3839951
+        ],
+        "projected_half_open_bounds_px": [
+          125,
+          146,
+          173,
+          168
+        ],
+        "visible_probe_positions": [
+          {
+            "hit": true,
+            "position_m": [
+              -3.5350001,
+              -0.46,
+              2.9400001
+            ],
+            "object": "F01 test only \u2022 chevron"
+          },
+          {
+            "hit": true,
+            "position_m": [
+              -3.7329998,
+              -0.460001,
+              2.8499999
+            ],
+            "object": "F01 test only \u2022 chevron"
+          },
+          {
+            "hit": true,
+            "position_m": [
+              -3.7329998,
+              -0.460001,
+              3.0299997
+            ],
+            "object": "F01 test only \u2022 chevron"
+          },
+          {
+            "hit": true,
+            "position_m": [
+              -3.3370001,
+              -0.46,
+              2.8500001
+            ],
+            "object": "F01 test only \u2022 chevron"
+          },
+          {
+            "hit": true,
+            "position_m": [
+              -3.3369999,
+              -0.4600005,
+              3.0299997
+            ],
+            "object": "F01 test only \u2022 chevron"
+          }
+        ]
+      },
+      "image": {
+        "file": "misleading.png",
+        "sha256": "fe1f63cefb6da40baea5db4eb9a3129848cb2ab955f3f680351643df803d9f11",
+        "bytes": 1301632
+      }
+    }
+  },
+  "perceptual_observation": null,
+  "human_acceptance": false,
+  "planner_changed": false,
+  "limits": "Placement rays verify this threshold segment only. No movement, gameplay, engine, player readability or match evidence.",
+  "rendered_pixel_change": {
+    "aligned": {
+      "threshold_raw_rgb": 0.025,
+      "inside_changed": 995,
+      "outside_changed": 0,
+      "max_rgb_outside": 0.0,
+      "max_rgb_in_cue_roi": 0.8117647767066956
+    },
+    "misleading": {
+      "threshold_raw_rgb": 0.025,
+      "inside_changed": 1056,
+      "outside_changed": 0,
+      "max_rgb_outside": 0.0,
+      "max_rgb_in_cue_roi": 0.7921569347381592
+    }
+  },
+  "blind_case_key_not_for_reviewer": {
+    "A.png": "aligned",
+    "B.png": "misleading"
+  }
+}

@@ -1,0 +1,64 @@
+Offline F02 revision 2. These are not native Unreal results.
+
+Red control: the exact-decimal test on the unchanged revision-1 guard failed two subtests (119.99 and 120.01 cm on the planted negative's X axis, exit 1).
+======================================================================
+FAIL: test_decimal_endpoints_are_inclusive_on_all_axes (test_relay_f02_guard.ScaleGuard.test_decimal_endpoints_are_inclusive_on_all_axes) (role='negative', axis=0, sign=-1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_relay_f02_guard.py", line 57, in test_decimal_endpoints_are_inclusive_on_all_axes
+    self.assertTrue(result["passed"])
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_decimal_endpoints_are_inclusive_on_all_axes (test_relay_f02_guard.ScaleGuard.test_decimal_endpoints_are_inclusive_on_all_axes) (role='negative', axis=0, sign=1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_relay_f02_guard.py", line 57, in test_decimal_endpoints_are_inclusive_on_all_axes
+    self.assertTrue(result["passed"])
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 1 test in 0.003s
+
+FAILED (failures=2)
+
+Green: 13 tests against revision 2 (exit 0).
+test_axis_permutation_rejects_duplicates_wrong_sign_type_and_length (test_relay_f02_guard.ScaleGuard.test_axis_permutation_rejects_duplicates_wrong_sign_type_and_length) ... ok
+test_decimal_endpoints_are_inclusive_on_all_axes (test_relay_f02_guard.ScaleGuard.test_decimal_endpoints_are_inclusive_on_all_axes) ... ok
+test_empty_or_invalid_mesh_cannot_count_as_negative (test_relay_f02_guard.ScaleGuard.test_empty_or_invalid_mesh_cannot_count_as_negative) ... ok
+test_expected_pair_actual_extent_not_half_extent (test_relay_f02_guard.ScaleGuard.test_expected_pair_actual_extent_not_half_extent) ... ok
+test_immediately_outside_each_representable_endpoint_is_rejected (test_relay_f02_guard.ScaleGuard.test_immediately_outside_each_representable_endpoint_is_rejected) ... ok
+test_non_matching_error_does_not_credit_planted_failure (test_relay_f02_guard.ScaleGuard.test_non_matching_error_does_not_credit_planted_failure) ... ok
+test_nonfinite_endpoints_are_not_valid_evidence (test_relay_f02_guard.ScaleGuard.test_nonfinite_endpoints_are_not_valid_evidence) ... ok
+test_origin_shift_does_not_count_as_rejection_of_scale (test_relay_f02_guard.ScaleGuard.test_origin_shift_does_not_count_as_rejection_of_scale) ... ok
+test_package_namespace_cannot_escape (test_relay_f02_guard.ScaleGuard.test_package_namespace_cannot_escape) ... ok
+test_padding_cannot_fake_bounds_of_geometry (test_relay_f02_guard.ScaleGuard.test_padding_cannot_fake_bounds_of_geometry) ... ok
+test_signed_axis_mapping_is_not_a_sorted_size (test_relay_f02_guard.ScaleGuard.test_signed_axis_mapping_is_not_a_sorted_size) ... ok
+test_tolerance_applies_per_axis_to_both_fixtures (test_relay_f02_guard.ScaleGuard.test_tolerance_applies_per_axis_to_both_fixtures) ... ok
+test_wrong_role_and_same_scale_are_not_positive_evidence (test_relay_f02_guard.ScaleGuard.test_wrong_role_and_same_scale_are_not_positive_evidence) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.004s
+
+OK
+Parsed all sources with Python 3.11 grammar.
+UnrealEditor unavailable on PATH
+UnrealEditor-Cmd unavailable on PATH
+UnrealBuildTool unavailable on PATH
+unreal module: None
+
+Independent QA filesystem test reviewed and rerun against the unchanged editor adapter in revision 2.
+QA test SHA-256: c9caaec42a663535f5374a960360d98de8cfaae5dde51c7bb1da790d0523a1eb.
+Inert text files only; the test executes an explicit AST allowlist of filesystem helpers without importing unreal. No valid .uasset or .ubulk package was created or loaded.
+PASS regular allowlisted files, hashes and sizes ['SM_F02_Positive.uasset', 'SM_F02_Positive.ubulk', 'SM_F02_WrongUnits.uasset', 'SM_F02_WrongUnits.ubulk']
+BLOCK unexpected extra native name EvidenceError Missing or unexpected receiver files.
+BLOCK missing one primary EvidenceError Missing or unexpected receiver files.
+BLOCK empty asset EvidenceError Missing or empty SM_F02_WrongUnits.uasset
+BLOCK symlinked asset folder EvidenceError Scoped path is aliased.
+BLOCK symlinked primary package EvidenceError Scoped path is aliased.
+BLOCK report overwrite FileExistsError [Errno 17] File exists: '<inert-temp>/raw-report.json'
+BLOCK symlinked report EvidenceError Scoped path is aliased.
+BLOCK aliased report ancestor EvidenceError Scoped path is aliased.
+F02 pure IO guards PASS; no Unreal module, packages or acceptance exercised.
+
+Adapter source is byte-identical to revision 1; both OBJ pins stay unchanged. No Unreal runner, install, EULA action, engine import, approval or remote write.
