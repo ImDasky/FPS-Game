@@ -7,7 +7,7 @@ This candidate extends the one default-entry source receiver at `97372bca362328a
 Linux; Python 3.10+ and official Godot 4.8:
 
 ```sh
-# Candidate runtime staged from the 16 hash-locked inputs:
+# Candidate runtime staged from the 18 hash-locked inputs:
 python3 launcher/launch_relay.py --project game --stage /tmp/relay-g29-stage
 # Three real Godot processes, configured default res://receiving/relay_game.tscn
 python3 launcher/launch_relay.py --project /tmp/relay-g29-stage --mode verify --report /tmp/relay-g29.json
@@ -29,6 +29,8 @@ The new scope is one additional round (two in total); **no arbitrary rematches**
 
 Baseline one-round source/project remains unedited. Independently review the staged candidate, and integrate only the authorised review branch.
 
-The earlier single-round runtime and the exact composed no-score control belong to Git revision 97372bca. Use a clean checkout at that revision for replaying those older pinned receipts, not the new 16-file receiver. The G29 native replay does not upgrade formal v7 approvals.
+The earlier single-round runtime and the exact composed no-score control belong to Git revision 97372bca. Use a clean checkout at that revision for replaying those older pinned receipts, not the new new receiver. The G29 native replay does not upgrade formal v7 approvals.
 
 **Current source pin:** the independently tested G35 intermission correction preserves the first-round score and tells the remaining player that the next round was canceled. The manifest now selects that correction. The [Linux export tooling](../linux-export/README.md) distinguishes a normal release boot from the scripted release test; it contains separate evidence for both the pre-fix and exact current G35 source pin. Packaged graphical play and the packaged departure path remain unverified.
+
+**Latest source (G44/G45, 18 files):** live accepted lobby team now owns Relay’s actual spawn marker, scoreboard and presentation, never numeric network slot. Both normal ready arrival orders, rematch, source intermission and collision-only no-score passed independently. This revision's Linux package must be separately retested. See [integration scope](G44-LIVE-SEATS.md) and [independent replays](g45/README.md). Use a worktree at f26b6b9 for exact older G35/Linux receipts, and 97372bca for original G25 controls. The current runtime is still the two-player objective pilot.

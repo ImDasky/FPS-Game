@@ -1,12 +1,12 @@
 extends Node3D
 ## Single default local Relay receiver. No Internet host, game-logic client RPC, or fixture subclass.
-const Session := preload("res://authority_prep/relay_session.gd")
+const Lobby := preload("res://lobby/admission_ledger.gd")
+const SeatHandoff := preload("res://authority_prep/relay_seat_handoff.gd")
 const Link := preload("res://authority_prep/relay_round_link.gd")
 const Motion := preload("res://movement_probe/relay_epoch_motion_link.gd")
 const Objective := preload("res://objective/relay_objective.gd")
 const GoalOwner := preload("res://authority/relay_objective_authority.gd")
 const GoalWire := preload("res://authority/relay_round_objective_wire.gd")
-const Player := preload("res://player/relay_player.tscn")
 const LocalView := preload("res://interactive/relay_local_view.gd")
 const Remote := preload("res://interactive/relay_remote_avatar.gd")
 const LOOPBACK := "127.0.0.1"
@@ -15,7 +15,7 @@ signal objective_seen_before_receipt(frame: Dictionary)
 
 const ROUNDS := 2
 const INTERMISSION_MS := 1800
-const TEAM_POLICY := [2,1] # Explicit two-player pilot assignments, not balance approval.
+const LOBBY_CAPACITY := 2 # Same two authored Relay starts and two loopback peers.
 
 var _enet := ENetMultiplayerPeer.new()
 var _role := ""
@@ -34,6 +34,10 @@ var _next_finish := ""
 var _last_axes := Vector2.ZERO
 var _test_ready_flag := OS.get_environment("RELAY_READY_FLAG")
 var _session: Node
+var _lobby: RefCounted
+var _seat_handoff: Node
+var _round_readies: Array[int]=[]
+var _accepted_teams: Dictionary={}
 var _link: Node
 var _motion: Node
 var _objective: Node3D
@@ -72,7 +76,7 @@ func _ready() -> void:
 		_fail("each socket needs a valid explicit and distinct loopback port");return
 	(multiplayer_api()).server_relay=false
 	_enet.set_bind_ip(LOOPBACK)
-	var err:=_enet.create_server(_game_port,2) if _role=="authority" else _enet.create_client(LOOPBACK,_game_port,0,0,0,_local_port)
+	var err:=_enet.create_server(_game_port,LOBBY_CAPACITY) if _role=="authority" else _enet.create_client(LOOPBACK,_game_port,0,0,0,_local_port)
 	if err!=OK:_fail("ENet could not bind");return
 	multiplayer.multiplayer_peer=_enet
 	_link=_mount(Link,"RelaySessionLink")
@@ -80,6 +84,7 @@ func _ready() -> void:
 	_wire=_mount(GoalWire,"RelayObjectiveWire")
 	_link.state_observed.connect(_on_session_frame)
 	_link.round_opened.connect(_round_opened)
+	_link.ready_received.connect(_ready_from_peer)
 	_motion.poses_observed.connect(_on_positions)
 	_motion.intent_observed.connect(_on_ingress)
 	_motion.reset_applied.connect(_reset_applied)
@@ -99,7 +104,9 @@ func _ready() -> void:
 		_set_hud("The local authority closed.")
 		_log("authority_disconnected",{})
 	)
-	if _role=="authority" and not _prepare_round(1):return
+	if _role=="authority":
+		_lobby=Lobby.new(LOBBY_CAPACITY)
+		if not _prepare_round(1):return
 	_log("bound",{"host":LOOPBACK,"port":_game_port if _role=="authority" else _local_port,"main":scene_file_path,
 		"configured_main":ProjectSettings.get_setting("application/run/main_scene"),"engine":Engine.get_version_info()["string"]})
 	if _role=="authority":_log("ready",{"id":1,"map":$RelaySlice.scene_file_path,"objective":_xyz(_goal.global_position)})
@@ -116,37 +123,29 @@ func _mount(script: GDScript,label:String) -> Node:
 	return instance
 
 func _prepare_round(round_id:int) -> bool:
-	# A new round owns no prior players, score or ACKs. Keep motion and wire
-	# objects themselves live so old epochs and objective ticks stay fenced.
-	var old_session:=_session
-	var old_goal:=_objective
-	var old_owner:=_goal_owner
-	if old_owner!=null and (_wire.release_ended_authority(old_owner)!=OK or not _bodies.is_empty()):
+	# Keep the connection's admitted seats, the motion epoch link and the
+	# score wire. The next G08/score owners are fresh, after the old ones end.
+	if _goal_owner!=null and (_wire.release_ended_authority(_goal_owner)!=OK or not _bodies.is_empty()):
 		_fail("prior round was not terminal");return false
+	for prior in [_seat_handoff,_objective,_goal_owner]:
+		if is_instance_valid(prior):
+			remove_child(prior);prior.queue_free()
+	_session=null
+	_seat_handoff=null
+	_objective=null
+	_goal_owner=null
 	_expected_result={}
 	_result_receipts.clear()
+	_round_readies.clear()
 	_checkpoint_queued=false
 	_next_finish=""
 	_goal_frame={}
-	_session=_mount(Session,"RelaySession%d"%round_id)
-	_objective=_mount(Objective,"RelayObjective%d"%round_id) as Node3D
-	_goal_owner=_mount(GoalOwner,"RelayObjectiveAuthority%d"%round_id)
-	_objective.center_marker_path=_objective.get_path_to(_goal)
-	var starts: Array[Transform3D]=[$RelaySlice/Markers/StartLeft.global_transform,$RelaySlice/Markers/StartRight.global_transform]
-	if _session.configure(starts)!=OK or _link.bind_round(_session,round_id)!=OK or _goal_owner.bind_session(_session,_objective,round_id,PackedInt32Array(TEAM_POLICY))!=OK or _wire.bind_authority(_goal_owner)!=OK:
-		_fail("authority could not wire the fresh round");return false
-	_session.player_spawned.connect(_spawn_body)
-	_session.player_removed.connect(_remove_body)
-	_goal_owner.score_committed.connect(_capture_awarded)
-	for prior in [old_session,old_goal,old_owner]:
-		if is_instance_valid(prior):
-			remove_child(prior);prior.queue_free()
-	_log("round_prepared",{"next_round_id":round_id,"server_tick":_tick,"fresh_session":_session.name,"fresh_scorer":_goal_owner.name})
-	_link.publish_open()
+	if _link.open_round(round_id)!=OK:
+		_fail("round does not have an available two-seat generation");return false
 	return true
 
 func _peer_joined(id:int) -> void:
-	if _role=="authority":
+	if _role=="authority" and (_round_id==1 or _restart_ids.has(id)):
 		_link.invite_connected_peer(id)
 
 func _round_opened(round_id:int) -> void:
@@ -154,9 +153,64 @@ func _round_opened(round_id:int) -> void:
 	_round_id=round_id
 	_phase="WAITING"
 	_goal_frame={}
+	_accepted_teams.clear()
+	_cached_team=0
 	_log("round_open",{"new_round_id":round_id,"server_tick":_tick})
 	if _role=="client":
 		_set_hud("Round %d · waiting for players…"%round_id)
+
+func _ready_from_peer(peer_id:int, round_id:int) -> void:
+	if _role!="authority" or round_id!=_round_id or _phase!="WAITING" or _round_readies.has(peer_id):
+		return
+	if round_id>1 and not _restart_ids.has(peer_id):
+		return
+	# The actual Godot sender has already been resolved by the round link.
+	# A fresh round needs readiness again, not a second lobby admission.
+	if not _lobby.contains(peer_id):
+		var decision:Dictionary=_lobby.admit(peer_id)
+		if not decision.accepted:
+			_log("lobby_refused",{"id":peer_id,"reason":decision.reason})
+			return
+		_log("lobby_admitted",{"id":peer_id,"team":decision.team,"ledger":_lobby.snapshot()})
+	_round_readies.append(peer_id)
+	var roster:Dictionary=_lobby.snapshot()
+	_log("seat_ready",{"id":peer_id,"revision":roster.revision,"actor_count":_bodies.size()})
+	if _round_readies.size()<LOBBY_CAPACITY:
+		_publish_session()
+		return
+	if not _bind_accepted_round(roster.revision):
+		return
+	_publish_session()
+
+func _bind_accepted_round(revision:int) -> bool:
+	_seat_handoff=_mount(SeatHandoff,"SeatHandoff%d"%_round_id)
+	_seat_handoff.actor_allocated.connect(_accept_authority_actor)
+	_seat_handoff.actor_released.connect(_release_authority_actor)
+	if _seat_handoff.bind_accepted_pair(_lobby,revision,$RelaySlice/Markers/StartLeft,$RelaySlice/Markers/StartRight)!=OK:
+		_fail("cannot freeze the accepted two-seat lobby generation");return false
+	_session=_seat_handoff.session_for_authority()
+	if _session==null:
+		_fail("accepted seats did not obtain a session");return false
+	_session.name="RelaySession%d"%_round_id
+	_objective=_mount(Objective,"RelayObjective%d"%_round_id) as Node3D
+	_goal_owner=_mount(GoalOwner,"RelayObjectiveAuthority%d"%_round_id)
+	_objective.center_marker_path=_objective.get_path_to(_goal)
+	var accepted_teams:PackedInt32Array=_seat_handoff.teams_by_authority_slot()
+	if _goal_owner.bind_session(_session,_objective,_round_id,accepted_teams)!=OK or _wire.bind_authority(_goal_owner)!=OK:
+		_fail("objective owner cannot use the accepted team of each sorted slot");return false
+	_goal_owner.score_committed.connect(_capture_awarded)
+	_log("round_prepared",{"next_round_id":_round_id,"server_tick":_tick,"fresh_session":_session.name,"fresh_scorer":_goal_owner.name,
+		"lobby_revision":revision,"teams_by_slot":Array(accepted_teams)})
+	for id:int in _round_readies:
+		if _seat_handoff.present_accepted_peer(id,revision)!=OK or _stopping:
+			_fail("native ready no longer matches a live accepted seat");return false
+	return _bodies.size()==LOBBY_CAPACITY
+
+func _publish_session() -> void:
+	var seated:Dictionary=_seat_handoff.snapshot() if is_instance_valid(_seat_handoff) else {}
+	var state:Dictionary={"round_id":_round_id,"phase":seated.get("phase","WAITING"),"seats":seated.get("participants",[]),"lobby":_lobby.snapshot()}
+	if _link.publish_state(state)!=OK:
+		_fail("could not publish the authority's generation-scoped roster")
 
 func _capture_awarded(frame:Dictionary) -> void:
 	_expected_result=frame.duplicate(true)
@@ -226,35 +280,61 @@ func _connected_to_authority() -> void:
 	_log("connected",{"id":multiplayer.get_unique_id()})
 	_set_hud("Relay · waiting for the second local player…")
 
-func _spawn_body(peer_id:int,slot:int,spawn:Transform3D) -> void:
-	var actor:=Player.instantiate() as CharacterBody3D
-	actor.name="Peer_%d"%peer_id
-	actor.set("local_input_enabled",false)
-	add_child(actor);actor.global_transform=spawn
+func _accept_authority_actor(peer_id:int,team:int,slot:int,actor:CharacterBody3D) -> void:
+	if _bodies.has(peer_id):
+		_fail("duplicate accepted-seat actor");return
 	_bodies[peer_id]=actor
 	if _motion.register_body(peer_id,actor)!=OK or _goal_owner.register_body(peer_id,actor)!=OK:
-		_fail("body could not be assigned to motion and objective authority");return
-	_log("spawn",{"id":peer_id,"slot":slot,"pose":_xyz(spawn.origin)})
+		_fail("accepted actor could not join motion and objective authority");return
+	_log("spawn",{"id":peer_id,"slot":slot,"team":team,"pose":_xyz(actor.global_position)})
 
-func _remove_body(peer_id:int) -> void:
-	if not _bodies.has(peer_id):return
-	var actor:CharacterBody3D=_bodies[peer_id]
-	_motion.unregister_body(peer_id)
+func _release_authority_actor(peer_id:int,team:int,slot:int) -> void:
+	if not _bodies.has(peer_id) or _motion.unregister_body(peer_id)!=OK:
+		_fail("accepted actor was not registered at retirement");return
 	_bodies.erase(peer_id)
-	remove_child(actor);actor.queue_free()
-	_log("removed",{"id":peer_id})
+	_log("removed",{"id":peer_id,"team":team,"slot":slot})
+
+func _seats_for_log(seats:Array) -> Array[Dictionary]:
+	var out:Array[Dictionary]=[]
+	for seat:Dictionary in seats:
+		out.append({"peer_id":seat.peer_id,"slot":seat.slot,"team":seat.team,"spawn":_xyz(seat.spawn.origin)})
+	return out
+
+func _team_style(team:int) -> String:
+	return "teal" if team==1 else "coral"
+
+func _teams_in_active_state(data:Dictionary) -> Dictionary:
+	var teams:Dictionary={}
+	if data.seats.size()!=LOBBY_CAPACITY or data.lobby.seats.size()!=LOBBY_CAPACITY:
+		return {}
+	for row:Dictionary in data.lobby.seats:
+		var id:=int(row.peer_id)
+		var team:=int(row.team)
+		if id<=1 or teams.has(id) or team not in [1,2] or teams.values().has(team):return {}
+		teams[id]=team
+	for i in range(data.seats.size()):
+		var seat:Dictionary=data.seats[i]
+		var marker:Marker3D=$RelaySlice/Markers/StartRight if seat.team==1 else $RelaySlice/Markers/StartLeft
+		if seat.slot!=i or not teams.has(seat.peer_id) or teams[seat.peer_id]!=seat.team or seat.spawn!=marker.global_transform:
+			return {}
+	if not teams.has(multiplayer.get_unique_id()):return {}
+	return teams
 
 func _on_session_frame(data:Dictionary) -> void:
 	_phase=str(data.phase)
 	var ids:Array=[]
 	for seat:Dictionary in data.seats:ids.append(int(seat.peer_id))
-	_log("session",{"phase":_phase,"ids":ids})
+	_log("session",{"phase":_phase,"ids":ids,"seats":_seats_for_log(data.seats),"lobby":data.lobby})
 	if _role=="authority":return
 	if _phase=="ENDED":
 		_clear_replicas()
 		return
 	if _phase!="ACTIVE" or not _replicas.is_empty():return
+	_accepted_teams=_teams_in_active_state(data)
+	if _accepted_teams.size()!=LOBBY_CAPACITY:
+		_fail("active roster is not the accepted teams and authored origins");return
 	var me:=multiplayer.get_unique_id()
+	_cached_team=int(_accepted_teams[me])
 	for seat:Dictionary in data.seats:
 		var id:int=seat.peer_id
 		var root:=Node3D.new();root.name="PeerView_%d"%id
@@ -265,14 +345,19 @@ func _on_session_frame(data:Dictionary) -> void:
 		else:
 			_other_id=id
 			var other:=Remote.new();other.name="RemotePresentation"
-			root.add_child(other);other.build(seat.slot)
+			# G21 build() takes an art-variant index, NOT the sorted G08 slot.
+			root.add_child(other);other.build(1 if _accepted_teams[id]==1 else 0)
 	if not is_instance_valid(_view) or not _replicas.has(_other_id):
 		_fail("missing local or remote presentation");return
 	var avatar:Node3D=_replicas[_other_id].get_node("RemotePresentation")
+	var anchor_feet:Dictionary={}
+	for id in _replicas:
+		anchor_feet[str(id)]=_xyz(_replicas[id].global_position)
 	_log("view_bound",{"local_id":me,"remote_id":_other_id,"camera":str(_view.camera.get_path()),
+		"local_team":_cached_team,"remote_team":_accepted_teams[_other_id],"replica_feet":anchor_feet,
 		"remote_style":str(avatar.style),"remote_meshes":avatar.get_child_count(),"eye_m":LocalView.EYE})
 	if DisplayServer.get_name()!="headless":
-		DisplayServer.window_set_title("Relay · local player %s"%("coral" if _other_id==ids[1] else "teal"))
+		DisplayServer.window_set_title("Relay · Team %d (%s)"%[_cached_team,_team_style(_cached_team)])
 
 func _clear_replicas() -> void:
 	if is_instance_valid(_view):_view.release_controls()
@@ -315,6 +400,11 @@ func _on_objective(frame:Dictionary) -> void:
 	_goal_frame=frame.duplicate(true)
 	_log("objective",{"data":frame})
 	if _role!="client":return
+	if frame.session_phase=="active":
+		var teams:Dictionary={}
+		for member:Dictionary in frame.teams:teams[member.peer_id]=member.team
+		if teams!=_accepted_teams:
+			_fail("objective teams differ from the admitted presentation roster");return
 	if frame.session_phase=="active" and frame.objective_phase=="captured":
 		objective_seen_before_receipt.emit(frame.duplicate(true))
 		_confirm_result.rpc_id(1,frame.duplicate(true))
@@ -333,7 +423,7 @@ func _on_objective(frame:Dictionary) -> void:
 		_set_hud(label+"\nTeam %d captured Relay."%frame.winner)
 
 func _score_line(frame:Dictionary) -> String:
-	return "Round %d  |  Team %d  |  Score %d : %d"%[int(frame.round_id),_local_team(frame),frame.score_team1,frame.score_team2]
+	return "Round %d  |  Team %d  |  Score %d : %d"%[int(frame.round_id),_cached_team,frame.score_team1,frame.score_team2]
 
 func _set_terminal_hud(frame:Dictionary,suffix:String) -> void:
 	var outcome:="Session ended." if frame.winner==0 else "Team %d captured Relay."%frame.winner
@@ -350,18 +440,11 @@ func _receive_intermission_cancelled(ended_round:int) -> void:
 	_set_terminal_hud(_goal_frame,"Next round canceled because the other player left.")
 	_log("intermission_cancelled",{"ended_round_id":ended_round})
 
-func _local_team(frame:Dictionary) -> int:
-	for row:Dictionary in frame.teams:
-		if row.peer_id==multiplayer.get_unique_id():return row.team
-	return _cached_team
-
 var _cached_team:=0
 func _set_hud(message:String) -> void:
 	if not is_instance_valid(_hud) or _hud.text==message:return
 	_hud.text=message
 	_log("hud",{"text":message})
-	if _role=="client" and not _goal_frame.is_empty() and not _goal_frame.teams.is_empty():
-		_cached_team=_local_team(_goal_frame)
 
 func _process(_delta:float) -> void:
 	if _stopping:return
@@ -388,7 +471,7 @@ func _physics_process(delta:float) -> void:
 	if not _next_finish.is_empty():
 		var reason:=_next_finish;_next_finish=""
 		if _session.end_round(reason)!=OK:_fail("authority could not close scored round");return
-		_link.publish()
+		_publish_session()
 		if _round_id<ROUNDS and _result_receipts.size()==2 and not _expected_result.is_empty():
 			_restart_ids=multiplayer.get_peers()
 			_restart_ids.sort()
@@ -407,6 +490,16 @@ func _peer_left(id:int) -> void:
 	_log("peer_left",{"id":id})
 	var cancelled_intermission:=_next_round_at>0 and _phase=="ENDED" and _round_id<ROUNDS and _restart_ids.has(id)
 	_next_round_at=0 # A missing participant cancels the pending second round.
+	_round_readies.erase(id)
+	var left:bool=_lobby.leave(id)
+	if left:
+		_log("lobby_released",{"id":id,"ledger":_lobby.snapshot()})
+		if _phase=="ACTIVE":
+			if _seat_handoff.release_departure(id)!=OK:
+				_fail("accepted departure could not retire the two-seat authority");return
+			_publish_session()
+		elif _phase=="WAITING":
+			_publish_session()
 	if cancelled_intermission:
 		var remaining:=multiplayer.get_peers()
 		for peer_id in _restart_ids:

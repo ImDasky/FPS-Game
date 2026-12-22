@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "task": "G29",
+  "task": "G44",
   "default_scene": "res://receiving/relay_game.tscn",
   "engine_test": "Godot 4.8.stable.official.6b1d9928d",
   "physics_tick_hz": 60,
@@ -23,10 +23,10 @@
       "sha256": "371c50665be1a3fde47e7e18c5b9f1b6a355c9271192780eaf06135771bc084f"
     },
     {
-      "source": "godot-player-hud/game/receiving/relay_game.gd",
+      "source": "godot-player-live-seats/game/receiving/relay_game.gd",
       "path": "receiving/relay_game.gd",
       "owner": "receiving composition",
-      "sha256": "6201041f45c1d35563433a008b5c6c9e56d81f23d07a3c9ff51ec19e96d8b5c5"
+      "sha256": "d53fd14a95040a3d3acb4db13911506b6170e7063e9a6ec2999bc08afdf1e830"
     },
     {
       "source": "godot-boot/g29/game/scenes/relay_slice.tscn",
@@ -97,14 +97,26 @@
     {
       "path": "authority_prep/relay_round_link.gd",
       "owner": "G29 generation-scoped two-round ready/presentation",
-      "source": "godot-boot/g29/game/authority_prep/relay_round_link.gd",
-      "sha256": "79fcbfe7bdd444d621da0c390f5c218e6c2f412eecd9c5d1fe91284f6728adab"
+      "source": "godot-player-live-seats/game/authority_prep/relay_round_link.gd",
+      "sha256": "b60275140f6eed56eb46c861fd08ac5e16b958eb097ad7d4adf00113594aca36"
     },
     {
       "path": "authority/relay_round_objective_wire.gd",
       "owner": "G29 ended-only rebinding of authoritative G23",
       "source": "godot-boot/g29/game/authority/relay_round_objective_wire.gd",
       "sha256": "f049f43279776302f1b2808f2a371eed52e13dae8e8ed9bcc1975a9c8b15d883"
+    },
+    {
+      "path": "lobby/admission_ledger.gd",
+      "owner": "G38 exact lobby ledger",
+      "source": "godot-player-live-seats/game/lobby/admission_ledger.gd",
+      "sha256": "24021458144ff07423349c6819b4d225f333b6fd9478c5d146b898a163bea1ba"
+    },
+    {
+      "path": "authority_prep/relay_seat_handoff.gd",
+      "owner": "G41 authoritative seat handoff with G19 read accessors",
+      "source": "godot-player-live-seats/game/authority_prep/relay_seat_handoff.gd",
+      "sha256": "fcc98a24a3a0d9d6465d067f6e8f36cf6d4531cf5cb67384eecda04116718397"
     }
   ],
   "diagnostics": {
@@ -116,5 +128,5 @@
     "sha256": "2d79ec3e5ad979369e8aae81c28906534c38ae822cab22cd5d1d2c6b285dd391"
   },
   "baseline_commit": "97372bca362328a010de239895db37ef713ea768",
-  "baseline_manifest_sha256": "9b10c781e5a93ef271995c4cc75e22d70006795b3086275f8d502bd7f25412d6"
+  "baseline_manifest_sha256": "4b52935481f0c4940003588152e1b01cc5c7faeb3d2a5d8c25d70fff48814b73"
 }

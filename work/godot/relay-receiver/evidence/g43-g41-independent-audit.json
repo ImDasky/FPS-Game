@@ -1,0 +1,81 @@
+{
+  "native": {
+    "actual_engine_allocations": [
+      {
+        "feet_m": [
+          0.600000023841858,
+          0.0,
+          9.0
+        ],
+        "lobby_revision": 2,
+        "peer_id": 11,
+        "slot": 0,
+        "team": 1
+      },
+      {
+        "feet_m": [
+          -0.600000023841858,
+          0.0,
+          9.0
+        ],
+        "lobby_revision": 2,
+        "peer_id": 29,
+        "slot": 1,
+        "team": 2
+      },
+      {
+        "feet_m": [
+          0.600000023841858,
+          0.0,
+          9.0
+        ],
+        "lobby_revision": 4,
+        "peer_id": 11,
+        "slot": 0,
+        "team": 1
+      },
+      {
+        "feet_m": [
+          -0.600000023841858,
+          0.0,
+          9.0
+        ],
+        "lobby_revision": 4,
+        "peer_id": 43,
+        "slot": 1,
+        "team": 2
+      }
+    ],
+    "actual_engine_terminal_clears": 2,
+    "branch_input_commit": "15b02aebd119017cc21ec89adb5452387afcadc9",
+    "final_lobby_revision": 6,
+    "map_positions_by_authoritative_team": {
+      "1": [
+        0.6,
+        0.0,
+        9.0
+      ],
+      "2": [
+        -0.6,
+        0.0,
+        9.0
+      ]
+    },
+    "matching_committed_blobs": {
+      "authority_prep/relay_session.gd": "a1ade71bd2b450e16ed7fd29507ed463d9e266f5",
+      "lobby/admission_ledger.gd": "23b193e27129aa1f6bbba77788cddc2b8e8e8a01",
+      "player/relay_player.gd": "48d13a25dd6ac29926a2be4639c9efc7af7c6bb5",
+      "player/relay_player.tscn": "033f302b8a96afbc44e7ceab71b65c3f34960be9",
+      "scenes/relay_slice.tscn": "506719c677e4e5a6807621f6de33ba03e14971db"
+    },
+    "native_checks": 33,
+    "native_rejected_stale_duplicate_and_denied_before_body_allocation": true,
+    "support_only": "One headless native engine using offline/local fixture; no assigned real network client, default integration, package or official N04 acceptance."
+  },
+  "native_report_sha256": "f7bdb2894efaca652f3a3109dc11796cab44b9e4eabf0290ab611b176b0e3035",
+  "offline_readback_controls": {
+    "extra_signal_on_duplicate": "unexpected allocation/release signal cardinality",
+    "old_id_written_into_refill_actor": "nonaccepted peer allocated",
+    "swap_physical_side_by_slot": "numeric G08 slot substituted for team-side marker"
+  }
+}

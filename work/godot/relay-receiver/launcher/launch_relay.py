@@ -128,25 +128,54 @@ def validate(logs):
     ready=single(host,"ready")
     require(ready["map"]=="res://scenes/relay_slice.tscn" and close_vec(ready["objective"],[0,0,-3.1]),"wrong receiving map/marker")
     all_rows=[host,*clients]
+    admissions=many(host,"lobby_admitted")
+    require(len(admissions)==2 and [e["round_id"] for e in admissions]==[1,1] and
+            sorted(e["id"] for e in admissions)==ids and [e["team"] for e in admissions]==[1,2],
+            "each present source peer must receive exactly one real admission")
+    require([e["ledger"]["revision"] for e in admissions]==[1,2],
+            "lobby ledger did not make two separately observed grants")
+    by_team={e["team"]:e["id"] for e in admissions}
+    teams_by_id={e["id"]:e["team"] for e in admissions}
+    left,right=by_team[2],by_team[1]
+    ready=many(host,"seat_ready")
+    require(len(ready)==4 and all(r["actor_count"]==0 for r in ready) and
+            [r["round_id"] for r in ready]==[1,1,2,2] and [r["revision"] for r in ready]==[1,2,2,2],
+            "fresh ready must use the same admitted roster before actors exist")
+    require([e["id"] for e in ready[:2]]==[e["id"] for e in admissions] and
+            sorted(e["id"] for e in ready[2:])==ids,
+            "ready generations changed accepted identity")
     repeats=[]
     past_tick=-1
     past_frame=0
     past_reset_id=0
     prior_epoch={}
-    expected_spawns={ids[0]:[-.6,0,9],ids[1]:[.6,0,9]}
+    expected_spawns={left:[-.6,0,9],right:[.6,0,9]}
+    expected_lobby=[dict(peer_id=i,team=teams_by_id[i]) for i in ids]
     require([e["new_round_id"] for e in many(host,"round_open")]==[1,2],"unexpected round-generation flow")
     require([e["fresh_session"] for e in many(host,"round_prepared")]==["RelaySession1","RelaySession2"] and
             [e["fresh_scorer"] for e in many(host,"round_prepared")]==["RelayObjectiveAuthority1","RelayObjectiveAuthority2"],"receiving host reused old authority objects")
     for round_id in (1,2):
         logs_by_round=[[e for e in source if e["round_id"]==round_id] for source in all_rows]
         authority,*viewpoints=logs_by_round
-        initiator=ids[round_id-1]
-        stationary=ids[2-round_id]
+        initiator=left if round_id==1 else right
+        stationary=right if round_id==1 else left
         initial=single(authority,"round_open")["server_tick"]
         require(all(single(rows,"round_open")["new_round_id"]==round_id for rows in logs_by_round),"round was not announced to both sessions")
         starts=many(authority,"spawn")
         require([(e["id"],e["slot"]) for e in starts]==[(ids[0],0),(ids[1],1)] and
-                all(close_vec(e["pose"],expected_spawns[e["id"]]) for e in starts),"authority slot registration changed")
+                all(e["team"]==teams_by_id[e["id"]] and close_vec(e["pose"],expected_spawns[e["id"]]) for e in starts),
+                "authority slot must not reassign the accepted team or authored start")
+        prepared=single(authority,"round_prepared")
+        require(prepared["lobby_revision"]==2 and prepared["teams_by_slot"]==[teams_by_id[i] for i in ids],
+                "objective owner not bound to accepted team at each G08 slot")
+        authority_active=single([row for row in authority if row.get("phase")=="ACTIVE"],"session")
+        require(authority_active["lobby"]["revision"]==2 and authority_active["lobby"]["seats"]==expected_lobby and
+                authority_active["seats"]==[dict(peer_id=e["id"],slot=e["slot"],team=e["team"],spawn=e["pose"]) for e in starts],
+                "authority active roster did not reflect lobby/team/spawn")
+        require(all(single([row for row in view if row.get("phase")=="ACTIVE"],"session")["seats"]==authority_active["seats"] and
+                    single([row for row in view if row.get("phase")=="ACTIVE"],"session")["lobby"]==authority_active["lobby"]
+                    for view in viewpoints),"both native clients must observe same authoritative eligible roster")
+
         host_path=many(authority,"authority_poses")
         require(len(host_path)>15 and all(close_vec(b["feet"],expected_spawns[int(pid)]) for pid,b in host_path[0]["positions"].items()),"new bodies did not start at authored feet")
         routes=[r for r in host_path if r["positions"][str(initiator)]["feet"][2]<8.7 and r["positions"][str(initiator)]["feet"][2]>-3.5]
@@ -159,7 +188,9 @@ def validate(logs):
         require([r["objective_phase"] for r in timeline]==["neutral","holding","captured","captured"] and all(r["round_id"]==round_id for r in timeline),"objective state progression not round-scoped")
         require(timeline[0]["winner"]==0 and timeline[0]["score_team1"]==timeline[0]["score_team2"]==0 and
                 timeline[0]["hold_ticks"]==0 and timeline[0]["team1_present"]==timeline[0]["team2_present"]==0,"new scorer reused previous score/hold/occupancy")
-        require(timeline[-1]["session_phase"]=="ended" and timeline[-1]["teams"]==[],"no clear terminal objective roster")
+        require(timeline[-1]["session_phase"]=="ended" and timeline[-1]["teams"]==[] and
+                all(e["teams"]==expected_lobby for e in timeline[:-1]),
+                "fresh objective does not use live accepted teams or terminal roster is not clear")
         award=single(authority,"award")
         frame=award["data"]
         selected=award["positions"][str(initiator)]
@@ -199,7 +230,15 @@ def validate(logs):
             me=single(clients[k],"connected")["id"]
             other=ids[1-ids.index(me)]
             require(b["local_id"]==me and b["remote_id"]==other and f"PeerView_{me}/LocalView/FirstPersonCamera" in b["camera"],"fresh local camera not attached to owner")
-            require(b["remote_style"]==("coral" if other==ids[0] else "teal") and b["remote_meshes"]==(7 if other==ids[0] else 8),"fresh remote mesh identity changed")
+            require(b["local_team"]==teams_by_id[me] and b["remote_team"]==teams_by_id[other] and
+                    b["remote_style"]==("coral" if teams_by_id[other]==2 else "teal") and
+                    b["remote_meshes"]==(7 if teams_by_id[other]==2 else 8),
+                    "HUD/remote presentation used sorted slot instead of admitted side")
+            require(b["replica_feet"]=={str(e["id"]):e["pose"] for e in starts},
+                    "visual replica anchors did not actually spawn at declared positions")
+            title=f"Round {round_id}  |  Team {teams_by_id[me]}  |  Score"
+            require(any(e["text"].startswith(title) for e in many(view,"hud")),
+                    "the actual owned HUD did not name its admitted team")
             pose_samples=many(view,"client_poses")
             require(len(pose_samples)>15 and all(e["camera_matches_root"] and e["remote_visible"] and
                    close_vec(e["eye"],[e["self"][0],e["self"][1]+1.55,e["self"][2]]) for e in pose_samples),"camera/mesh ownership failed during actual play")
@@ -210,11 +249,11 @@ def validate(logs):
             require([e["data"] for e in many(view,"objective")]==timeline,"both clients must view the same two-round scoring chronology")
         if round_id==2:
             stale_in=[e for e in many(authority,"old_epoch_discarded") if authority.index(e)<authority.index(inp[0])]
-            require(len(stale_in)==1 and stale_in[0]["id"]==ids[0] and stale_in[0]["previous"]<prior_epoch[str(ids[0])]<stale_in[0]["current"],
+            require(len(stale_in)==1 and stale_in[0]["id"]==left and stale_in[0]["previous"]<prior_epoch[str(left)]<stale_in[0]["current"],
                     "round 1 ordinary command was not filtered while round 2 was live, before normal motion")
             stale_result=single(authority,"old_round_result_ignored")
-            require(stale_result["id"]==ids[0] and stale_result["submitted_round"]==1 and stale_result["expected_round"]==2 and stale_result["live_capture_waiting"] and
-                    authority.index(stale_result)<authority.index(next(r for r in receipts if r["id"]==ids[0])),
+            require(stale_result["id"]==left and stale_result["submitted_round"]==1 and stale_result["expected_round"]==2 and stale_result["live_capture_waiting"] and
+                    authority.index(stale_result)<authority.index(next(r for r in receipts if r["id"]==left)),
                     "matching ordinary round 1 result was not rejected before that client's legitimate round 2 result ACK")
         past_tick=frame["server_tick"]
         past_frame=fresh["data"]["frame"]
@@ -225,8 +264,15 @@ def validate(logs):
     require(sorted(e["id"] for e in many(host,"peer_left"))==ids and single(host,"exit")["code"]==0,"three-role teardown was not orderly")
     require(sum(len([v for v in q if v["event"]=="round1_intent_delivered_in_round2" and v["status"]==0]) for q in inputs)==1 and
             sum(len([v for v in q if v["event"]=="round1_result_delivered_in_round2" and v["status"]==0]) for q in inputs)==1,"delayed controls not sent by a real connected client")
+    departed=many(host,"lobby_released")
+    require(sorted(e["id"] for e in departed)==ids and [e["ledger"]["revision"] for e in departed]==[3,4] and
+            departed[-1]["ledger"]["seats"]==[],
+            "retired engine sessions did not leave an empty owner lobby")
     return {"main":MAIN,"observed_ids":ids,"rounds":repeats,"old_round_intents_discarded":1,"old_round_results_ignored":1,
-            "within_round_old_intents_discarded":2,"same_enet_session":True,"third_round_started":False}
+            "within_round_old_intents_discarded":2,"same_enet_session":True,"third_round_started":False,
+            "accepted_teams":teams_by_id,"teams_by_sorted_slot":[teams_by_id[i] for i in ids],
+            "accepted_ready_order":[e["id"] for e in admissions],"same_client_rosters_and_team_hud":True,
+            "lobby_revisions":[1,2,3,4],"final_lobby_empty":True}
 
 
 def verification(procs,logs,tmp):
@@ -250,7 +296,9 @@ def verification(procs,logs,tmp):
     await_data(lambda r:all(many(x,"view_bound") for x in r[1:]),"both clients own cameras")
     rows=[events(f) for f in logs]
     idx={single(rows[i],"connected")["id"]:i for i in (1,2)}
-    one,two=sorted(idx)
+    advertised={e["team"]:e["id"] for e in many(rows[0],"lobby_admitted")}
+    require(sorted(advertised.values())==sorted(idx),"physical controls must follow the actual admitted sides")
+    one,two=advertised[2],advertised[1] # authored left then right, not peer order
     for round_id,initiator in ((1,one),(2,two)):
         await_data(lambda r:all(rows_for(x,"view_bound",round_id) for x in r[1:]),f"both clients own fresh round {round_id} camera")
         for i in (1,2):send(i,{"type":"click"},{"type":"aim_other"})
@@ -301,6 +349,7 @@ def launch(args,manifest):
         if not base_env.get("XAUTHORITY") and (Path.home()/".Xauthority").is_file():
             base_env["XAUTHORITY"]=str(Path.home()/".Xauthority")
         flag=tmp/"actual_loopback_audit_passed"
+        ready_flags={i:tmp/f"verified_native_ready{i}" for i in (1,2)}
         base_env.update(RELAY_READY_FLAG=str(flag),GODOT_SILENCE_ROOT_WARNING="1")
         base_env.pop("RELAY_QA_COMMAND",None)
         reserved=[scope.enter_context(socket.socket(socket.AF_INET,socket.SOCK_DGRAM)) for _ in range(3)]
@@ -316,13 +365,30 @@ def launch(args,manifest):
                 options+=["--",f"--role={role}",f"--port={ports[0]}"]
                 if i:options.append(f"--bind-port={ports[i]}")
                 env=base_env.copy()
-                if args.mode=="verify" and i:env["RELAY_QA_COMMAND"]=str(tmp/f"command{i}.json")
+                if args.mode=="verify" and i:
+                    env["RELAY_QA_COMMAND"]=str(tmp/f"command{i}.json")
+                    env["RELAY_READY_FLAG"]=str(ready_flags[i])
                 ps.append(subprocess.Popen(options,env=env,stdout=scope.enter_context(path.open("w")),stderr=subprocess.STDOUT));commands.append(options)
                 wait_for(ps,logs,lambda r:many(r[i],"ready" if i==0 else "connected"),f"{role} became ready")
                 bindings=kernel_udp(ps[-1].pid)
                 require(bindings==[[HOST,ports[i]]],f"unexpected socket state for {role}")
                 actual_binds.append({"role":role,"pid":ps[-1].pid,"bindings":bindings})
-            flag.touch()
+            if args.mode=="verify":
+                # After auditing both bound sockets, let the selected real peer
+                # send ordinary Ready first. Test scheduling only: no ID spoofing
+                # or runtime assignment override.
+                rows=[events(f) for f in logs]
+                order=getattr(args,"ready_order","higher-first")
+                i_first,i_second=sorted((1,2),key=lambda i:single(rows[i],"connected")["id"],reverse=order=="higher-first")
+                first_id=single(rows[i_first],"connected")["id"]
+                ready_flags[i_first].touch()
+                wait_for(ps,logs,lambda r:len(many(r[0],"lobby_admitted"))==1 and not many(r[0],"spawn"),
+                         "first real Ready was admitted but no actor")
+                first=single(events(logs[0]),"lobby_admitted")
+                require(first["id"]==first_id and first["team"]==1,"actual Ready order was not exercised")
+                ready_flags[i_second].touch()
+            else:
+                flag.touch()
             if args.mode=="play":
                 print("Relay local pilot: focus a window, click, WASD to move, Esc releases mouse. Close both windows to quit.",flush=True)
                 while any(p.poll() is None for p in ps[1:]):time.sleep(.2)
@@ -330,7 +396,7 @@ def launch(args,manifest):
             outcome=verification(ps,logs,tmp)
             require(all(p.returncode==0 for p in ps),"nonzero process exit")
             require(not any("ERROR:" in l.read_text(errors="replace") for l in logs),"Godot errors in process logs")
-            return {"task":"G29","engine":single(events(logs[0]),"bound")["engine"],"invocations":[[v if v!=str(project) else "<clean-stage>" for v in c] for c in commands],
+            return {"task":"G44","engine":single(events(logs[0]),"bound")["engine"],"invocations":[[v if v!=str(project) else "<clean-stage>" for v in c] for c in commands],
                     "actual_binds":actual_binds,"exit_codes":[p.returncode for p in ps],"summary":outcome,
                     "manifest_sha256":digest(ROOT/"source_manifest.json"),"test_driver_sha256":digest(ROOT/"verify/relay_native_driver.gd"),
                     "records":[events(l) for l in logs],"diagnostic_inputs":[diagnostic(l) for l in logs[1:]],
@@ -352,6 +418,8 @@ if __name__=="__main__":
     parser.add_argument("--stage",type=Path,help="assemble production project only; never copy verification autoload")
     parser.add_argument("--mode",choices=("play","verify"),default="play")
     parser.add_argument("--godot",default=shutil.which("godot") or "godot")
+    parser.add_argument("--ready-order",choices=("lower-first","higher-first"),default="lower-first",
+                        help="test-only ordering of ordinary native Ready messages")
     parser.add_argument("--report",type=Path)
     cfg=parser.parse_args();manifest=load_manifest()
     if cfg.stage:

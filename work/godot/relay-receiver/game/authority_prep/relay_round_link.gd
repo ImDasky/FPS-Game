@@ -1,65 +1,83 @@
 extends Node
-## Persistent, generation-scoped local round link. The old one-round wire is not mounted here.
+## Existing generation-scoped local round transport, with lobby-owned ready.
+## Sender never supplies its peer ID, seat/team, position or score.
 signal round_opened(round_id: int)
 signal state_observed(state: Dictionary)
+signal ready_received(peer_id: int, round_id: int)
 
-var _owner: Node
+const SERVER_ID := 1
+const PHASES := ["WAITING","ACTIVE","ENDED"]
+
 var _round_id := 0
+var _phase := "ENDED"
 
-func bind_round(session: Node,round_id: int) -> Error:
-	if not multiplayer.is_server() or get_multiplayer_authority()!=1:
+
+func _owns() -> bool:
+	return multiplayer.is_server() and multiplayer.get_unique_id() == SERVER_ID and is_multiplayer_authority()
+
+
+func open_round(round_id: int) -> Error:
+	if not _owns():
 		return ERR_UNAUTHORIZED
-	if not is_instance_valid(session) or not session.is_inside_tree() or session.snapshot().phase!="WAITING" or round_id!=_round_id+1:
-		return ERR_INVALID_PARAMETER
-	if _owner!=null and _owner.snapshot().phase!="ENDED":
-		return ERR_ALREADY_IN_USE
-	if _owner==null:
-		multiplayer.peer_disconnected.connect(_peer_left)
-	_owner=session
-	_round_id=round_id
+	if _phase != "ENDED" or round_id != _round_id + 1:
+		return ERR_UNAVAILABLE
+	_round_id = round_id
+	_phase = "WAITING"
+	for peer_id in multiplayer.get_peers():
+		_receive_round_open.rpc_id(peer_id, round_id)
+	round_opened.emit(round_id)
 	return OK
 
-func publish_open() -> void:
-	if not multiplayer.is_server() or _owner==null or _owner.snapshot().phase!="WAITING":return
-	for remote in multiplayer.get_peers():
-		_receive_round_open.rpc_id(remote,_round_id)
-	round_opened.emit(_round_id)
 
-func invite_connected_peer(peer:int) -> void:
-	# The initial two clients join after round 1 is prepared. There is no active-round replacement.
-	if multiplayer.is_server() and _owner!=null and _owner.snapshot().phase=="WAITING" and multiplayer.get_peers().has(peer):
-		_receive_round_open.rpc_id(peer,_round_id)
+func invite_connected_peer(peer_id: int) -> void:
+	if _owns() and _phase == "WAITING" and _round_id > 0 and multiplayer.get_peers().has(peer_id):
+		_receive_round_open.rpc_id(peer_id, _round_id)
+
 
 func signal_client_ready() -> Error:
-	if multiplayer.is_server() or _round_id<1 or not multiplayer.multiplayer_peer or multiplayer.multiplayer_peer.get_connection_status()!=MultiplayerPeer.CONNECTION_CONNECTED:
+	if multiplayer.is_server() or _round_id < 1 or _phase != "WAITING" or not multiplayer.multiplayer_peer or multiplayer.multiplayer_peer.get_connection_status() != MultiplayerPeer.CONNECTION_CONNECTED:
 		return ERR_UNAVAILABLE
-	return rpc_id(1,&"_receive_ready",_round_id)
+	return rpc_id(SERVER_ID, &"_receive_ready", _round_id)
 
-@rpc("authority","call_remote","reliable")
-func _receive_round_open(round_id:int) -> void:
-	if multiplayer.is_server() or multiplayer.get_remote_sender_id()!=1 or round_id!=_round_id+1:return
-	_round_id=round_id
+
+@rpc("authority", "call_remote", "reliable")
+func _receive_round_open(round_id: int) -> void:
+	if multiplayer.is_server() or multiplayer.get_remote_sender_id() != SERVER_ID or _phase != "ENDED" or round_id != _round_id + 1:
+		return
+	_round_id = round_id
+	_phase = "WAITING"
 	round_opened.emit(round_id)
 
-@rpc("any_peer","call_remote","reliable")
-func _receive_ready(round_id:int) -> void:
-	if not multiplayer.is_server() or _owner==null or round_id!=_round_id:return
-	var sender:=multiplayer.get_remote_sender_id()
-	if sender<=1 or not multiplayer.get_peers().has(sender):return
-	if _owner.mark_peer_ready(sender)==OK:publish()
 
-func _peer_left(peer:int) -> void:
-	if multiplayer.is_server() and _owner!=null and _owner.remove_peer(peer)==OK:publish()
+@rpc("any_peer", "call_remote", "reliable")
+func _receive_ready(round_id: int) -> void:
+	if not _owns() or round_id != _round_id or _phase != "WAITING":
+		return
+	var sender := multiplayer.get_remote_sender_id()
+	if sender > SERVER_ID and multiplayer.get_peers().has(sender):
+		ready_received.emit(sender, round_id)
 
-func publish() -> void:
-	if not multiplayer.is_server() or _owner==null:return
-	var snapshot:Dictionary=_owner.snapshot()
-	snapshot["round_id"]=_round_id
-	for remote in multiplayer.get_peers():
-		_receive_state.rpc_id(remote,snapshot)
-	state_observed.emit(snapshot)
 
-@rpc("authority","call_remote","reliable")
-func _receive_state(state:Dictionary) -> void:
-	if multiplayer.is_server() or multiplayer.get_remote_sender_id()!=1 or state.get("round_id",0)!=_round_id:return
+func publish_state(state: Dictionary) -> Error:
+	if not _owns():
+		return ERR_UNAUTHORIZED
+	if not _valid_next(state):
+		return ERR_INVALID_DATA
+	_phase = state.phase
+	for peer_id in multiplayer.get_peers():
+		_receive_state.rpc_id(peer_id, state)
 	state_observed.emit(state)
+	return OK
+
+
+@rpc("authority", "call_remote", "reliable")
+func _receive_state(state: Dictionary) -> void:
+	if multiplayer.is_server() or multiplayer.get_remote_sender_id() != SERVER_ID or not _valid_next(state):
+		return
+	_phase = state.phase
+	state_observed.emit(state)
+
+
+func _valid_next(state: Dictionary) -> bool:
+	var next_phase: String = state.get("phase", "")
+	return state.get("round_id", 0) == _round_id and next_phase in PHASES and PHASES.find(next_phase) >= PHASES.find(_phase)

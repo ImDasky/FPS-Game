@@ -1,0 +1,120 @@
+{
+  "base_branch_revision": "f26b6b9681a9996dcc53e6bdb320de08df7e03d5",
+  "coverage": "Headless same Godot source scene with ordinary ENet ready, 2 clients. No package, external networking, 20-player, actual pixels/human or planner acceptance.",
+  "higher_ready": {
+    "actual_ready_guard_both_rounds": true,
+    "forced_native_ready_order": "higher-first",
+    "full_rounds": [
+      {
+        "accepted_checkpoint_receipts": 2,
+        "accepted_score_receipts": 2,
+        "capture_tick": 280,
+        "native_hud_owner_matches": 2,
+        "peer_id": 2001608590,
+        "physical_owner_team": 2,
+        "round_end_restore_frame": 94,
+        "round_id": 1
+      },
+      {
+        "accepted_checkpoint_receipts": 2,
+        "accepted_score_receipts": 2,
+        "capture_tick": 569,
+        "native_hud_owner_matches": 2,
+        "peer_id": 2068232795,
+        "physical_owner_team": 1,
+        "round_end_restore_frame": 190,
+        "round_id": 2
+      }
+    ],
+    "lobby_revisions": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "lobby_teardown": true,
+    "original_ready_ids": [
+      2068232795,
+      2001608590
+    ],
+    "teams_by_sorted_identity": [
+      2,
+      1
+    ]
+  },
+  "lower_ready": {
+    "actual_ready_guard_both_rounds": true,
+    "forced_native_ready_order": "lower-first",
+    "full_rounds": [
+      {
+        "accepted_checkpoint_receipts": 2,
+        "accepted_score_receipts": 2,
+        "capture_tick": 280,
+        "native_hud_owner_matches": 2,
+        "peer_id": 1388560968,
+        "physical_owner_team": 2,
+        "round_end_restore_frame": 94,
+        "round_id": 1
+      },
+      {
+        "accepted_checkpoint_receipts": 2,
+        "accepted_score_receipts": 2,
+        "capture_tick": 568,
+        "native_hud_owner_matches": 2,
+        "peer_id": 642121360,
+        "physical_owner_team": 1,
+        "round_end_restore_frame": 190,
+        "round_id": 2
+      }
+    ],
+    "lobby_revisions": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "lobby_teardown": true,
+    "original_ready_ids": [
+      642121360,
+      1388560968
+    ],
+    "teams_by_sorted_identity": [
+      1,
+      2
+    ]
+  },
+  "manifest": "4901f8f5c66e9c969b442ec3aea746e37d8a96c77caaced5ca68c8c16ab859d0",
+  "native_record_hashes": [
+    "40b8a61732d60a25e951ec384463733c57ce0a6bcd263713bac7ef32b4103237",
+    "9d827708ff3bcb48c63a32f874e3d5bae3d688b69ba0f45241871d7307041b29"
+  ],
+  "offline_wrong_replica_team": "admitted ownership/style lost in replica",
+  "production_delta": {
+    "added": [
+      "authority_prep/relay_seat_handoff.gd",
+      "lobby/admission_ledger.gd"
+    ],
+    "baseline_count": 16,
+    "candidate_count": 18,
+    "changed": [
+      "authority_prep/relay_round_link.gd",
+      "receiving/relay_game.gd"
+    ],
+    "unchanged_on_baseline": [
+      "authority/relay_objective_authority.gd",
+      "authority/relay_objective_wire.gd",
+      "authority/relay_round_objective_wire.gd",
+      "authority_prep/relay_session.gd",
+      "interactive/relay_local_view.gd",
+      "interactive/relay_remote_avatar.gd",
+      "movement_probe/relay_epoch_motion_link.gd",
+      "objective/relay_objective.gd",
+      "player/relay_checkpoint.gd",
+      "player/relay_player.gd",
+      "player/relay_player.tscn",
+      "project.godot",
+      "receiving/relay_game.tscn",
+      "scenes/relay_slice.tscn"
+    ]
+  }
+}

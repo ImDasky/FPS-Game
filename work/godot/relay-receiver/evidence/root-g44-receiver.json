@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "main": "res://receiving/relay_game.tscn",
+    "observed_ids": [
+      129831484,
+      630951536
+    ],
+    "rounds": [
+      {
+        "round_id": 1,
+        "winning_team": 2,
+        "scoring_peer": 630951536,
+        "capture_tick": 279,
+        "reset_id": 1,
+        "pose_frame": 94,
+        "score_receipts": 2,
+        "reset_receipts": 2
+      },
+      {
+        "round_id": 2,
+        "winning_team": 1,
+        "scoring_peer": 129831484,
+        "capture_tick": 569,
+        "reset_id": 2,
+        "pose_frame": 191,
+        "score_receipts": 2,
+        "reset_receipts": 2
+      }
+    ],
+    "old_round_intents_discarded": 1,
+    "old_round_results_ignored": 1,
+    "within_round_old_intents_discarded": 2,
+    "same_enet_session": true,
+    "third_round_started": false,
+    "accepted_teams": {
+      "129831484": 1,
+      "630951536": 2
+    },
+    "teams_by_sorted_slot": [
+      1,
+      2
+    ],
+    "accepted_ready_order": [
+      129831484,
+      630951536
+    ],
+    "same_client_rosters_and_team_hud": true,
+    "lobby_revisions": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "final_lobby_empty": true
+  },
+  "actual_binds": [
+    {
+      "role": "authority",
+      "pid": 8,
+      "bindings": [
+        [
+          "127.0.0.1",
+          48274
+        ]
+      ]
+    },
+    {
+      "role": "client",
+      "pid": 15,
+      "bindings": [
+        [
+          "127.0.0.1",
+          33461
+        ]
+      ]
+    },
+    {
+      "role": "client",
+      "pid": 22,
+      "bindings": [
+        [
+          "127.0.0.1",
+          52472
+        ]
+      ]
+    }
+  ],
+  "exit_codes": [
+    0,
+    0,
+    0
+  ],
+  "manifest_sha256": "4901f8f5c66e9c969b442ec3aea746e37d8a96c77caaced5ca68c8c16ab859d0",
+  "evidence_sha256": "c10372dd85802a191e0390cfeebb1904195b4b0941101d153e8803176bcfcc78"
+}
