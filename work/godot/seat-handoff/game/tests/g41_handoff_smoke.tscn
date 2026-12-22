@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://tests/g41_handoff_smoke.gd" id="1_smoke"]
+[ext_resource type="PackedScene" path="res://scenes/relay_slice.tscn" id="2_relay"]
+
+[node name="G41HandoffSmoke" type="Node3D"]
+script = ExtResource("1_smoke")
+
+[node name="RelaySlice" parent="." instance=ExtResource("2_relay")]

@@ -1,0 +1,1005 @@
+{
+  "task": "G40",
+  "engine": "4.8.stable.official.6b1d9928d",
+  "pinned_unchanged_g38_sources": {
+    "admission_ledger.gd": "24021458144ff07423349c6819b4d225f333b6fd9478c5d146b898a163bea1ba",
+    "admission_probe.gd": "87cf983cc7cbad7fdb4d068fe3a21fd70845b85d44f0a8fd8140357b92929826",
+    "admission_probe.tscn": "40d765e68439d95d38e967011136b715662b5318ed8fbee95643c68e6d71f457",
+    "project.godot": "bdeca1303e88b6121fb9c8e5eca63eeeaaae624c65dd878777bec2d96e379464"
+  },
+  "source_one_detector_sha256": "f3cc22488c75b5eed192b7d820dc9305faaa42c19aeff61cc9cdbdf81bbcfd69",
+  "switched_teams": false,
+  "initial_full_roster": {
+    "limit": 2,
+    "revision": 2,
+    "seats": [
+      {
+        "peer_id": 32796570,
+        "team": 2
+      },
+      {
+        "peer_id": 1333314543,
+        "team": 1
+      }
+    ],
+    "size": 2,
+    "teams": [
+      1,
+      1
+    ]
+  },
+  "first_refused_peer": 1740794754,
+  "ordinary_leaver": 32796570,
+  "unchanged_survivor": 1333314543,
+  "after_ordinary_absence": {
+    "limit": 2,
+    "revision": 3,
+    "seats": [
+      {
+        "peer_id": 1333314543,
+        "team": 1
+      }
+    ],
+    "size": 1,
+    "teams": [
+      1,
+      0
+    ]
+  },
+  "ordinary_vacancy_s": 1.2647,
+  "replacement_peer": 464855866,
+  "replacement_roster": {
+    "limit": 2,
+    "revision": 4,
+    "seats": [
+      {
+        "peer_id": 464855866,
+        "team": 2
+      },
+      {
+        "peer_id": 1333314543,
+        "team": 1
+      }
+    ],
+    "size": 2,
+    "teams": [
+      1,
+      1
+    ]
+  },
+  "real_peers_match_replacement_roster": true,
+  "offline_planted_stale_roster_rejected": true,
+  "all_departed_no_ghosts": true,
+  "actual_binds": [
+    {
+      "launch_index": 0,
+      "os_pid": 9,
+      "role": "authority",
+      "peer_id": 1,
+      "bindings": [
+        [
+          "127.0.0.1",
+          52659
+        ]
+      ]
+    },
+    {
+      "launch_index": 1,
+      "os_pid": 15,
+      "role": "client",
+      "peer_id": 1333314543,
+      "bindings": [
+        [
+          "127.0.0.1",
+          56486
+        ]
+      ]
+    },
+    {
+      "launch_index": 2,
+      "os_pid": 21,
+      "role": "client",
+      "peer_id": 32796570,
+      "bindings": [
+        [
+          "127.0.0.1",
+          58437
+        ]
+      ]
+    },
+    {
+      "launch_index": 3,
+      "os_pid": 27,
+      "role": "client",
+      "peer_id": 1740794754,
+      "bindings": [
+        [
+          "127.0.0.1",
+          56516
+        ]
+      ]
+    },
+    {
+      "launch_index": 4,
+      "os_pid": 33,
+      "role": "client",
+      "peer_id": 464855866,
+      "bindings": [
+        [
+          "127.0.0.1",
+          43255
+        ]
+      ]
+    }
+  ],
+  "resource_budget": {
+    "initial_available_mib": 8828,
+    "warmup": {
+      "warm_headless_processes": 4,
+      "largest_measured_rss_mib": 82.5,
+      "conservative_full_projection_mib": 413
+    },
+    "observed_peak_processes": 4,
+    "observed_peak_summed_rss_mib": 330.5,
+    "observed_peak_live_threads": 20,
+    "max_engine_processes": 5,
+    "hard_sum_rss_mib": 3200,
+    "hard_available_floor_mib": 1536,
+    "hard_elapsed_seconds": 85,
+    "headless_cap_fps": 25,
+    "worker_pool_max_threads": 1,
+    "performance_gate_claim": false,
+    "g40_max_concurrent_engines": 4,
+    "g40_max_summed_rss_mib": 800,
+    "g40_wall_deadline_s": 50,
+    "max_started_engines_including_replacement": 5
+  },
+  "exit_codes": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "native_logs": {
+    "0": [
+      {
+        "address": "127.0.0.1",
+        "build": "g38-admission-source",
+        "engine": "4.8-stable (official)",
+        "event": "bound",
+        "ms": 430,
+        "physics_frame": 0,
+        "port": 52659,
+        "role": "authority",
+        "scene": "res://admission_probe.tscn"
+      },
+      {
+        "authority_id": 1,
+        "event": "ready",
+        "fixture_boundary": 1,
+        "ledger_capacity": 2,
+        "ms": 430,
+        "physics_frame": 0,
+        "role": "authority",
+        "transport_capacity": 3
+      },
+      {
+        "event": "join_request",
+        "id": 1333314543,
+        "ms": 996,
+        "occupied_before": 0,
+        "physics_frame": 36,
+        "queued_count": 1,
+        "role": "authority"
+      },
+      {
+        "after": {
+          "limit": 2,
+          "revision": 1,
+          "seats": [
+            {
+              "peer_id": 1333314543,
+              "team": 1
+            }
+          ],
+          "size": 1,
+          "teams": [
+            1,
+            0
+          ]
+        },
+        "event": "decision",
+        "id": 1333314543,
+        "ms": 1035,
+        "physics_frame": 37,
+        "result": {
+          "accepted": true,
+          "message": "Seat accepted. Team 1.",
+          "reason": "admitted",
+          "team": 1
+        },
+        "role": "authority"
+      },
+      {
+        "data": {
+          "limit": 2,
+          "revision": 1,
+          "seats": [
+            {
+              "peer_id": 1333314543,
+              "team": 1
+            }
+          ],
+          "size": 1,
+          "teams": [
+            1,
+            0
+          ]
+        },
+        "event": "roster",
+        "ms": 1036,
+        "physics_frame": 37,
+        "role": "authority"
+      },
+      {
+        "accepted": true,
+        "event": "reply_ack",
+        "id": 1333314543,
+        "ms": 1075,
+        "physics_frame": 40,
+        "reason": "admitted",
+        "role": "authority"
+      },
+      {
+        "event": "join_request",
+        "id": 32796570,
+        "ms": 2078,
+        "occupied_before": 1,
+        "physics_frame": 100,
+        "queued_count": 1,
+        "role": "authority"
+      },
+      {
+        "event": "join_request",
+        "id": 1740794754,
+        "ms": 2156,
+        "occupied_before": 1,
+        "physics_frame": 105,
+        "queued_count": 2,
+        "role": "authority"
+      },
+      {
+        "before": {
+          "limit": 2,
+          "revision": 1,
+          "seats": [
+            {
+              "peer_id": 1333314543,
+              "team": 1
+            }
+          ],
+          "size": 1,
+          "teams": [
+            1,
+            0
+          ]
+        },
+        "event": "boundary_batch",
+        "ms": 2195,
+        "pending": [
+          32796570,
+          1740794754
+        ],
+        "physics_frame": 106,
+        "role": "authority"
+      },
+      {
+        "after": {
+          "limit": 2,
+          "revision": 2,
+          "seats": [
+            {
+              "peer_id": 32796570,
+              "team": 2
+            },
+            {
+              "peer_id": 1333314543,
+              "team": 1
+            }
+          ],
+          "size": 2,
+          "teams": [
+            1,
+            1
+          ]
+        },
+        "event": "decision",
+        "id": 32796570,
+        "ms": 2195,
+        "physics_frame": 106,
+        "result": {
+          "accepted": true,
+          "message": "Seat accepted. Team 2.",
+          "reason": "admitted",
+          "team": 2
+        },
+        "role": "authority"
+      },
+      {
+        "data": {
+          "limit": 2,
+          "revision": 2,
+          "seats": [
+            {
+              "peer_id": 32796570,
+              "team": 2
+            },
+            {
+              "peer_id": 1333314543,
+              "team": 1
+            }
+          ],
+          "size": 2,
+          "teams": [
+            1,
+            1
+          ]
+        },
+        "event": "roster",
+        "ms": 2195,
+        "physics_frame": 106,
+        "role": "authority"
+      },
+      {
+        "after": {
+          "limit": 2,
+          "revision": 2,
+          "seats": [
+            {
+              "peer_id": 32796570,
+              "team": 2
+            },
+            {
+              "peer_id": 1333314543,
+              "team": 1
+            }
+          ],
+          "size": 2,
+          "teams": [
+            1,
+            1
+          ]
+        },
+        "event": "decision",
+        "id": 1740794754,
+        "ms": 2195,
+        "physics_frame": 106,
+        "result": {
+          "accepted": false,
+          "message": "Match full. 2 of 2 seats are occupied.",
+          "reason": "full",
+          "team": 0
+        },
+        "role": "authority"
+      },
+      {
+        "accepted": false,
+        "event": "reply_ack",
+        "id": 1740794754,
+        "ms": 2236,
+        "physics_frame": 110,
+        "reason": "full",
+        "role": "authority"
+      },
+      {
+        "accepted": true,
+        "event": "reply_ack",
+        "id": 32796570,
+        "ms": 2236,
+        "physics_frame": 110,
+        "reason": "admitted",
+        "role": "authority"
+      },
+      {
+        "after": {
+          "limit": 2,
+          "revision": 2,
+          "seats": [
+            {
+              "peer_id": 32796570,
+              "team": 2
+            },
+            {
+              "peer_id": 1333314543,
+              "team": 1
+            }
+          ],
+          "size": 2,
+          "teams": [
+            1,
+            1
+          ]
+        },
+        "event": "disconnected",
+        "id": 1740794754,
+        "ms": 2315,
+        "physics_frame": 115,
+        "role": "authority",
+        "was_admitted": false
+      },
+      {
+        "after": {
+          "limit": 2,
+          "revision": 3,
+          "seats": [
+            {
+              "peer_id": 1333314543,
+              "team": 1
+            }
+          ],
+          "size": 1,
+          "teams": [
+            1,
+            0
+          ]
+        },
+        "event": "disconnected",
+        "id": 32796570,
+        "ms": 2475,
+        "physics_frame": 124,
+        "role": "authority",
+        "was_admitted": true
+      },
+      {
+        "data": {
+          "limit": 2,
+          "revision": 3,
+          "seats": [
+            {
+              "peer_id": 1333314543,
+              "team": 1
+            }
+          ],
+          "size": 1,
+          "teams": [
+            1,
+            0
+          ]
+        },
+        "event": "roster",
+        "ms": 2475,
+        "physics_frame": 124,
+        "role": "authority"
+      },
+      {
+        "event": "join_request",
+        "id": 464855866,
+        "ms": 4435,
+        "occupied_before": 1,
+        "physics_frame": 242,
+        "queued_count": 1,
+        "role": "authority"
+      },
+      {
+        "after": {
+          "limit": 2,
+          "revision": 4,
+          "seats": [
+            {
+              "peer_id": 464855866,
+              "team": 2
+            },
+            {
+              "peer_id": 1333314543,
+              "team": 1
+            }
+          ],
+          "size": 2,
+          "teams": [
+            1,
+            1
+          ]
+        },
+        "event": "decision",
+        "id": 464855866,
+        "ms": 4475,
+        "physics_frame": 243,
+        "result": {
+          "accepted": true,
+          "message": "Seat accepted. Team 2.",
+          "reason": "admitted",
+          "team": 2
+        },
+        "role": "authority"
+      },
+      {
+        "data": {
+          "limit": 2,
+          "revision": 4,
+          "seats": [
+            {
+              "peer_id": 464855866,
+              "team": 2
+            },
+            {
+              "peer_id": 1333314543,
+              "team": 1
+            }
+          ],
+          "size": 2,
+          "teams": [
+            1,
+            1
+          ]
+        },
+        "event": "roster",
+        "ms": 4475,
+        "physics_frame": 243,
+        "role": "authority"
+      },
+      {
+        "accepted": true,
+        "event": "reply_ack",
+        "id": 464855866,
+        "ms": 4516,
+        "physics_frame": 247,
+        "reason": "admitted",
+        "role": "authority"
+      },
+      {
+        "after": {
+          "limit": 2,
+          "revision": 5,
+          "seats": [
+            {
+              "peer_id": 1333314543,
+              "team": 1
+            }
+          ],
+          "size": 1,
+          "teams": [
+            1,
+            0
+          ]
+        },
+        "event": "disconnected",
+        "id": 464855866,
+        "ms": 4556,
+        "physics_frame": 249,
+        "role": "authority",
+        "was_admitted": true
+      },
+      {
+        "data": {
+          "limit": 2,
+          "revision": 5,
+          "seats": [
+            {
+              "peer_id": 1333314543,
+              "team": 1
+            }
+          ],
+          "size": 1,
+          "teams": [
+            1,
+            0
+          ]
+        },
+        "event": "roster",
+        "ms": 4556,
+        "physics_frame": 249,
+        "role": "authority"
+      },
+      {
+        "after": {
+          "limit": 2,
+          "revision": 6,
+          "seats": [],
+          "size": 0,
+          "teams": [
+            0,
+            0
+          ]
+        },
+        "event": "disconnected",
+        "id": 1333314543,
+        "ms": 4716,
+        "physics_frame": 259,
+        "role": "authority",
+        "was_admitted": true
+      },
+      {
+        "data": {
+          "limit": 2,
+          "revision": 6,
+          "seats": [],
+          "size": 0,
+          "teams": [
+            0,
+            0
+          ]
+        },
+        "event": "roster",
+        "ms": 4716,
+        "physics_frame": 259,
+        "role": "authority"
+      },
+      {
+        "event": "exit",
+        "ms": 4955,
+        "physics_frame": 273,
+        "reason": "empty lobby reached",
+        "role": "authority",
+        "status": 0
+      }
+    ],
+    "1": [
+      {
+        "address": "127.0.0.1",
+        "build": "g38-admission-source",
+        "engine": "4.8-stable (official)",
+        "event": "bound",
+        "ms": 385,
+        "physics_frame": 0,
+        "port": 56486,
+        "role": "client",
+        "scene": "res://admission_probe.tscn"
+      },
+      {
+        "event": "connected",
+        "id": 1333314543,
+        "ms": 430,
+        "physics_frame": 4,
+        "role": "client"
+      },
+      {
+        "event": "join_sent",
+        "id": 1333314543,
+        "ms": 468,
+        "physics_frame": 7,
+        "role": "client"
+      },
+      {
+        "event": "reply",
+        "id": 1333314543,
+        "ms": 588,
+        "physics_frame": 13,
+        "result": {
+          "accepted": true,
+          "message": "Seat accepted. Team 1.",
+          "reason": "admitted",
+          "team": 1
+        },
+        "role": "client"
+      },
+      {
+        "data": {
+          "limit": 2,
+          "revision": 1,
+          "seats": [
+            {
+              "peer_id": 1333314543,
+              "team": 1
+            }
+          ],
+          "size": 1,
+          "teams": [
+            1,
+            0
+          ]
+        },
+        "event": "roster",
+        "id": 1333314543,
+        "ms": 588,
+        "physics_frame": 13,
+        "role": "client"
+      },
+      {
+        "data": {
+          "limit": 2,
+          "revision": 2,
+          "seats": [
+            {
+              "peer_id": 32796570,
+              "team": 2
+            },
+            {
+              "peer_id": 1333314543,
+              "team": 1
+            }
+          ],
+          "size": 2,
+          "teams": [
+            1,
+            1
+          ]
+        },
+        "event": "roster",
+        "id": 1333314543,
+        "ms": 1748,
+        "physics_frame": 83,
+        "role": "client"
+      },
+      {
+        "data": {
+          "limit": 2,
+          "revision": 3,
+          "seats": [
+            {
+              "peer_id": 1333314543,
+              "team": 1
+            }
+          ],
+          "size": 1,
+          "teams": [
+            1,
+            0
+          ]
+        },
+        "event": "roster",
+        "id": 1333314543,
+        "ms": 2028,
+        "physics_frame": 100,
+        "role": "client"
+      },
+      {
+        "data": {
+          "limit": 2,
+          "revision": 4,
+          "seats": [
+            {
+              "peer_id": 464855866,
+              "team": 2
+            },
+            {
+              "peer_id": 1333314543,
+              "team": 1
+            }
+          ],
+          "size": 2,
+          "teams": [
+            1,
+            1
+          ]
+        },
+        "event": "roster",
+        "id": 1333314543,
+        "ms": 4029,
+        "physics_frame": 220,
+        "role": "client"
+      },
+      {
+        "data": {
+          "limit": 2,
+          "revision": 5,
+          "seats": [
+            {
+              "peer_id": 1333314543,
+              "team": 1
+            }
+          ],
+          "size": 1,
+          "teams": [
+            1,
+            0
+          ]
+        },
+        "event": "roster",
+        "id": 1333314543,
+        "ms": 4108,
+        "physics_frame": 225,
+        "role": "client"
+      },
+      {
+        "event": "exit",
+        "ms": 4228,
+        "physics_frame": 232,
+        "reason": "ordinary client leave",
+        "role": "client",
+        "status": 0
+      }
+    ],
+    "2": [
+      {
+        "address": "127.0.0.1",
+        "build": "g38-admission-source",
+        "engine": "4.8-stable (official)",
+        "event": "bound",
+        "ms": 368,
+        "physics_frame": 0,
+        "port": 58437,
+        "role": "client",
+        "scene": "res://admission_probe.tscn"
+      },
+      {
+        "event": "connected",
+        "id": 32796570,
+        "ms": 411,
+        "physics_frame": 3,
+        "role": "client"
+      },
+      {
+        "event": "join_sent",
+        "id": 32796570,
+        "ms": 933,
+        "physics_frame": 36,
+        "role": "client"
+      },
+      {
+        "event": "reply",
+        "id": 32796570,
+        "ms": 1092,
+        "physics_frame": 45,
+        "result": {
+          "accepted": true,
+          "message": "Seat accepted. Team 2.",
+          "reason": "admitted",
+          "team": 2
+        },
+        "role": "client"
+      },
+      {
+        "data": {
+          "limit": 2,
+          "revision": 2,
+          "seats": [
+            {
+              "peer_id": 32796570,
+              "team": 2
+            },
+            {
+              "peer_id": 1333314543,
+              "team": 1
+            }
+          ],
+          "size": 2,
+          "teams": [
+            1,
+            1
+          ]
+        },
+        "event": "roster",
+        "id": 32796570,
+        "ms": 1092,
+        "physics_frame": 45,
+        "role": "client"
+      },
+      {
+        "event": "exit",
+        "ms": 1332,
+        "physics_frame": 59,
+        "reason": "ordinary client leave",
+        "role": "client",
+        "status": 0
+      }
+    ],
+    "3": [
+      {
+        "address": "127.0.0.1",
+        "build": "g38-admission-source",
+        "engine": "4.8-stable (official)",
+        "event": "bound",
+        "ms": 399,
+        "physics_frame": 0,
+        "port": 56516,
+        "role": "client",
+        "scene": "res://admission_probe.tscn"
+      },
+      {
+        "event": "connected",
+        "id": 1740794754,
+        "ms": 449,
+        "physics_frame": 4,
+        "role": "client"
+      },
+      {
+        "event": "join_sent",
+        "id": 1740794754,
+        "ms": 484,
+        "physics_frame": 7,
+        "role": "client"
+      },
+      {
+        "event": "reply",
+        "id": 1740794754,
+        "ms": 603,
+        "physics_frame": 13,
+        "result": {
+          "accepted": false,
+          "message": "Match full. 2 of 2 seats are occupied.",
+          "reason": "full",
+          "team": 0
+        },
+        "role": "client"
+      },
+      {
+        "event": "exit",
+        "ms": 683,
+        "physics_frame": 18,
+        "reason": "ordinary client leave",
+        "role": "client",
+        "status": 0
+      }
+    ],
+    "4": [
+      {
+        "address": "127.0.0.1",
+        "build": "g38-admission-source",
+        "engine": "4.8-stable (official)",
+        "event": "bound",
+        "ms": 371,
+        "physics_frame": 0,
+        "port": 43255,
+        "role": "client",
+        "scene": "res://admission_probe.tscn"
+      },
+      {
+        "event": "connected",
+        "id": 464855866,
+        "ms": 416,
+        "physics_frame": 4,
+        "role": "client"
+      },
+      {
+        "event": "join_sent",
+        "id": 464855866,
+        "ms": 454,
+        "physics_frame": 7,
+        "role": "client"
+      },
+      {
+        "event": "reply",
+        "id": 464855866,
+        "ms": 574,
+        "physics_frame": 13,
+        "result": {
+          "accepted": true,
+          "message": "Seat accepted. Team 2.",
+          "reason": "admitted",
+          "team": 2
+        },
+        "role": "client"
+      },
+      {
+        "data": {
+          "limit": 2,
+          "revision": 4,
+          "seats": [
+            {
+              "peer_id": 464855866,
+              "team": 2
+            },
+            {
+              "peer_id": 1333314543,
+              "team": 1
+            }
+          ],
+          "size": 2,
+          "teams": [
+            1,
+            1
+          ]
+        },
+        "event": "roster",
+        "id": 464855866,
+        "ms": 574,
+        "physics_frame": 13,
+        "role": "client"
+      },
+      {
+        "event": "exit",
+        "ms": 614,
+        "physics_frame": 16,
+        "reason": "ordinary client leave",
+        "role": "client",
+        "status": 0
+      }
+    ]
+  },
+  "limitations": [
+    "N04 supporting small-cap Godot source fixture only; exact G38 policy and 2-seat test setup.",
+    "Ordinary client close only. Not ENet timeout, same-account reconnect/rejoin policy, in-round/respawn or receiving Relay game.",
+    "No package, performance, 20-seat replay, public socket, or formal N04 acceptance."
+  ]
+}

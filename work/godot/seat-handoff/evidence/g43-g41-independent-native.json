@@ -1,0 +1,269 @@
+{
+  "checks": {
+    "actual_spawn_mapping_follows_team_not_slot": true,
+    "authorized_departure_and_round_cleanup": true,
+    "bound_handoff_cannot_be_rebound": true,
+    "departed_and_refused_ids_do_not_gain_replacement_actor": true,
+    "duplicate_live_ready_does_not_allocate": true,
+    "final_departure_empty_round_and_lobby": true,
+    "first_reverse_ready_waits_without_actor": true,
+    "initial_actors_settle_grounded_at_assigned_markers": true,
+    "ledger_refusal_and_duplicate_do_not_change_revision": true,
+    "lobby_is_read_only_through_bind_and_spawn": true,
+    "local_authority_exercises_native_lifecycle_no_socket": true,
+    "mutable_readback_cannot_reassign_team": true,
+    "new_admitted_id_fills_only_vacancy": true,
+    "new_lobby_revision_cannot_cross_old_waiting_handoff": true,
+    "no_duplicate_departure_or_stale_ready": true,
+    "no_extra_allocations_or_duplicate_release": true,
+    "no_ghost_actor_and_new_survivor_body_with_same_team": true,
+    "offline_bridge_requires_explicit_fixture_permission": true,
+    "one_ready_per_peer": true,
+    "ordered_lobby_team_choices": true,
+    "refused_peer_cannot_receive_actor": true,
+    "replacement_actors_settle_at_original_two_markers": true,
+    "replacement_lobby_not_changed_by_second_allocation": true,
+    "replacement_revision_needs_two_fresh_ready_members": true,
+    "reversed_marker_inputs_are_rejected": true,
+    "second_ready_opens_two_actual_bodies": true,
+    "single_lobby_seat_cannot_open_two_actor_roster": true,
+    "stale_ready_rejected": true,
+    "stale_revision_cannot_bind": true,
+    "still_accepted_id_cannot_be_released": true,
+    "surviving_lobby_team_not_removed_or_reassigned": true,
+    "waiting_departure_drops_old_ready_without_spawning": true,
+    "waiting_generation_and_ready_control": true
+  },
+  "engine": "4.8-stable (official)",
+  "inputs": {
+    "g03_map": "5502dda0d7aec2dce03c1f241e2eb14e678e2e865987b5c6b0a37b3d203e2e27",
+    "g04_player_scene": "6692fda46f00568f8713e1bd462920eadb1478a6a3f5be14ee8d08fcf0d875e6",
+    "g04_player_script": "1e9cf7240105b5e26e66c9f25085c4ce7c3d62346eeb66f25f28e2be5f035f7a",
+    "g08_session": "3bbbcd00f66f44aa7f553827d40760d3d883a6d80a53caaca8a6f0f7f5b9fb65",
+    "ledger_script": "24021458144ff07423349c6819b4d225f333b6fd9478c5d146b898a163bea1ba"
+  },
+  "native_fixture_sha256": "32f6d02e94c27a4866ea17585ba8217ad914d7d982527e65d2d22d5064701616",
+  "offline_detector_controls": {
+    "substitute_departed_peer_for_replacement": "unaccepted or former peer allocated or released",
+    "swap_team_markers_by_numeric_slot": "lobby team allocated wrong authored side"
+  },
+  "scope": "headless local authority with OfflineMultiplayerPeer, prospective handoff only; no network, default receiver, package or 20-player gameplay change",
+  "source_sha256": "18700457f9783e013a3dec658f8091f9ddefc57c1bf694e81b96350b38ce79dc",
+  "status": "PASS",
+  "task": "G41",
+  "trace": {
+    "allocations": [
+      {
+        "body_class": "CharacterBody3D",
+        "owner": "FirstSeatOwner",
+        "peer_id": 11,
+        "position": [
+          0.600000023841858,
+          0.0,
+          9.0
+        ],
+        "slot": 0,
+        "team": 1
+      },
+      {
+        "body_class": "CharacterBody3D",
+        "owner": "FirstSeatOwner",
+        "peer_id": 29,
+        "position": [
+          -0.600000023841858,
+          0.0,
+          9.0
+        ],
+        "slot": 1,
+        "team": 2
+      },
+      {
+        "body_class": "CharacterBody3D",
+        "owner": "ReplacementSeatOwner",
+        "peer_id": 11,
+        "position": [
+          0.600000023841858,
+          0.0,
+          9.0
+        ],
+        "slot": 0,
+        "team": 1
+      },
+      {
+        "body_class": "CharacterBody3D",
+        "owner": "ReplacementSeatOwner",
+        "peer_id": 43,
+        "position": [
+          -0.600000023841858,
+          0.0,
+          9.0
+        ],
+        "slot": 1,
+        "team": 2
+      }
+    ],
+    "final_lobby": {
+      "limit": 2,
+      "revision": 6,
+      "seats": [],
+      "size": 0,
+      "teams": [
+        0,
+        0
+      ]
+    },
+    "first_full_lobby": {
+      "limit": 2,
+      "revision": 2,
+      "seats": [
+        {
+          "peer_id": 11,
+          "team": 1
+        },
+        {
+          "peer_id": 29,
+          "team": 2
+        }
+      ],
+      "size": 2,
+      "teams": [
+        1,
+        1
+      ]
+    },
+    "first_terminal": {
+      "actor_count": 0,
+      "lobby_revision": 2,
+      "participants": [],
+      "phase": "ENDED",
+      "ready": [],
+      "terminal_reason": "participant left"
+    },
+    "initial_authority_seats": {
+      "actor_count": 2,
+      "lobby_revision": 2,
+      "participants": [
+        {
+          "peer_id": 11,
+          "slot": 0,
+          "spawn": [
+            0.600000023841858,
+            0.0,
+            9.0
+          ],
+          "team": 1
+        },
+        {
+          "peer_id": 29,
+          "slot": 1,
+          "spawn": [
+            -0.600000023841858,
+            0.0,
+            9.0
+          ],
+          "team": 2
+        }
+      ],
+      "phase": "ACTIVE",
+      "ready": [],
+      "terminal_reason": ""
+    },
+    "releases": [
+      {
+        "owner": "FirstSeatOwner",
+        "peer_id": 11,
+        "slot": 0,
+        "team": 1
+      },
+      {
+        "owner": "FirstSeatOwner",
+        "peer_id": 29,
+        "slot": 1,
+        "team": 2
+      },
+      {
+        "owner": "ReplacementSeatOwner",
+        "peer_id": 11,
+        "slot": 0,
+        "team": 1
+      },
+      {
+        "owner": "ReplacementSeatOwner",
+        "peer_id": 43,
+        "slot": 1,
+        "team": 2
+      }
+    ],
+    "replacement_authority_seats": {
+      "actor_count": 2,
+      "lobby_revision": 4,
+      "participants": [
+        {
+          "peer_id": 11,
+          "slot": 0,
+          "spawn": [
+            0.600000023841858,
+            0.0,
+            9.0
+          ],
+          "team": 1
+        },
+        {
+          "peer_id": 43,
+          "slot": 1,
+          "spawn": [
+            -0.600000023841858,
+            0.0,
+            9.0
+          ],
+          "team": 2
+        }
+      ],
+      "phase": "ACTIVE",
+      "ready": [],
+      "terminal_reason": ""
+    },
+    "replacement_lobby": {
+      "limit": 2,
+      "revision": 4,
+      "seats": [
+        {
+          "peer_id": 11,
+          "team": 1
+        },
+        {
+          "peer_id": 43,
+          "team": 2
+        }
+      ],
+      "size": 2,
+      "teams": [
+        1,
+        1
+      ]
+    },
+    "second_terminal": {
+      "actor_count": 0,
+      "lobby_revision": 4,
+      "participants": [],
+      "phase": "ENDED",
+      "ready": [],
+      "terminal_reason": "participant left"
+    },
+    "vacancy": {
+      "limit": 2,
+      "revision": 3,
+      "seats": [
+        {
+          "peer_id": 11,
+          "team": 1
+        }
+      ],
+      "size": 1,
+      "teams": [
+        1,
+        0
+      ]
+    }
+  }
+}
