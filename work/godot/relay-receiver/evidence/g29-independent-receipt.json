@@ -1,0 +1,75 @@
+{
+  "sha256": "402d8fb699bd4559fffad8b104e3ca14374f28b90445fb60431ab5e11f8f294f",
+  "manifest_sha256": "5948187690bad6edab5280a611db0db474d0877019a4dd19836955570d340cd4",
+  "summary": {
+    "main": "res://receiving/relay_game.tscn",
+    "observed_ids": [
+      399683426,
+      1372375910
+    ],
+    "rounds": [
+      {
+        "round_id": 1,
+        "winning_team": 2,
+        "scoring_peer": 399683426,
+        "capture_tick": 280,
+        "reset_id": 1,
+        "pose_frame": 94,
+        "score_receipts": 2,
+        "reset_receipts": 2
+      },
+      {
+        "round_id": 2,
+        "winning_team": 1,
+        "scoring_peer": 1372375910,
+        "capture_tick": 569,
+        "reset_id": 2,
+        "pose_frame": 190,
+        "score_receipts": 2,
+        "reset_receipts": 2
+      }
+    ],
+    "old_round_intents_discarded": 1,
+    "old_round_results_ignored": 1,
+    "within_round_old_intents_discarded": 2,
+    "same_enet_session": true,
+    "third_round_started": false
+  },
+  "exit_codes": [
+    0,
+    0,
+    0
+  ],
+  "actual_binds": [
+    {
+      "role": "authority",
+      "pid": 7,
+      "bindings": [
+        [
+          "127.0.0.1",
+          41583
+        ]
+      ]
+    },
+    {
+      "role": "client",
+      "pid": 14,
+      "bindings": [
+        [
+          "127.0.0.1",
+          54592
+        ]
+      ]
+    },
+    {
+      "role": "client",
+      "pid": 21,
+      "bindings": [
+        [
+          "127.0.0.1",
+          38340
+        ]
+      ]
+    }
+  ]
+}

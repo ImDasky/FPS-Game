@@ -1,17 +1,20 @@
 extends Node3D
 ## Single default local Relay receiver. No Internet host, game-logic client RPC, or fixture subclass.
 const Session := preload("res://authority_prep/relay_session.gd")
-const Link := preload("res://authority_prep/relay_session_link.gd")
+const Link := preload("res://authority_prep/relay_round_link.gd")
 const Motion := preload("res://movement_probe/relay_epoch_motion_link.gd")
 const Objective := preload("res://objective/relay_objective.gd")
 const GoalOwner := preload("res://authority/relay_objective_authority.gd")
-const GoalWire := preload("res://authority/relay_objective_wire.gd")
+const GoalWire := preload("res://authority/relay_round_objective_wire.gd")
 const Player := preload("res://player/relay_player.tscn")
 const LocalView := preload("res://interactive/relay_local_view.gd")
 const Remote := preload("res://interactive/relay_remote_avatar.gd")
 const LOOPBACK := "127.0.0.1"
 signal checkpoint_seen_before_receipt(report: Dictionary)
+signal objective_seen_before_receipt(frame: Dictionary)
 
+const ROUNDS := 2
+const INTERMISSION_MS := 1800
 const TEAM_POLICY := [2,1] # Explicit two-player pilot assignments, not balance approval.
 
 var _enet := ENetMultiplayerPeer.new()
@@ -19,7 +22,10 @@ var _role := ""
 var _game_port := 0
 var _local_port := 0
 var _connected := false
-var _declared := false
+var _declared_round := 0
+var _round_id := 0
+var _next_round_at := 0
+var _restart_ids := PackedInt32Array()
 var _stopping := false
 var _tick := 0
 var _received_frame := 0
@@ -73,6 +79,7 @@ func _ready() -> void:
 	_motion=_mount(Motion,"RelayMotion")
 	_wire=_mount(GoalWire,"RelayObjectiveWire")
 	_link.state_observed.connect(_on_session_frame)
+	_link.round_opened.connect(_round_opened)
 	_motion.poses_observed.connect(_on_positions)
 	_motion.intent_observed.connect(_on_ingress)
 	_motion.reset_applied.connect(_reset_applied)
@@ -84,6 +91,7 @@ func _ready() -> void:
 	)
 	_wire.state_observed.connect(_on_objective)
 	multiplayer.peer_disconnected.connect(_peer_left)
+	multiplayer.peer_connected.connect(_peer_joined)
 	multiplayer.connected_to_server.connect(_connected_to_authority)
 	multiplayer.connection_failed.connect(func():_fail("could not connect to localhost authority"))
 	multiplayer.server_disconnected.connect(func():
@@ -91,7 +99,7 @@ func _ready() -> void:
 		_set_hud("The local authority closed.")
 		_log("authority_disconnected",{})
 	)
-	if _role=="authority" and not _prepare_round():return
+	if _role=="authority" and not _prepare_round(1):return
 	_log("bound",{"host":LOOPBACK,"port":_game_port if _role=="authority" else _local_port,"main":scene_file_path,
 		"configured_main":ProjectSettings.get_setting("application/run/main_scene"),"engine":Engine.get_version_info()["string"]})
 	if _role=="authority":_log("ready",{"id":1,"map":$RelaySlice.scene_file_path,"objective":_xyz(_goal.global_position)})
@@ -107,18 +115,48 @@ func _mount(script: GDScript,label:String) -> Node:
 	add_child(instance)
 	return instance
 
-func _prepare_round() -> bool:
-	_session=_mount(Session,"RelaySession")
-	_objective=_mount(Objective,"RelayObjective") as Node3D
-	_goal_owner=_mount(GoalOwner,"RelayObjectiveAuthority")
+func _prepare_round(round_id:int) -> bool:
+	# A new round owns no prior players, score or ACKs. Keep motion and wire
+	# objects themselves live so old epochs and objective ticks stay fenced.
+	var old_session:=_session
+	var old_goal:=_objective
+	var old_owner:=_goal_owner
+	if old_owner!=null and (_wire.release_ended_authority(old_owner)!=OK or not _bodies.is_empty()):
+		_fail("prior round was not terminal");return false
+	_expected_result={}
+	_result_receipts.clear()
+	_checkpoint_queued=false
+	_next_finish=""
+	_goal_frame={}
+	_session=_mount(Session,"RelaySession%d"%round_id)
+	_objective=_mount(Objective,"RelayObjective%d"%round_id) as Node3D
+	_goal_owner=_mount(GoalOwner,"RelayObjectiveAuthority%d"%round_id)
 	_objective.center_marker_path=_objective.get_path_to(_goal)
 	var starts: Array[Transform3D]=[$RelaySlice/Markers/StartLeft.global_transform,$RelaySlice/Markers/StartRight.global_transform]
-	if _session.configure(starts)!=OK or _link.bind_authority(_session)!=OK or _goal_owner.bind_session(_session,_objective,1,PackedInt32Array(TEAM_POLICY))!=OK or _wire.bind_authority(_goal_owner)!=OK:
-		_fail("authority could not wire the round");return false
+	if _session.configure(starts)!=OK or _link.bind_round(_session,round_id)!=OK or _goal_owner.bind_session(_session,_objective,round_id,PackedInt32Array(TEAM_POLICY))!=OK or _wire.bind_authority(_goal_owner)!=OK:
+		_fail("authority could not wire the fresh round");return false
 	_session.player_spawned.connect(_spawn_body)
 	_session.player_removed.connect(_remove_body)
 	_goal_owner.score_committed.connect(_capture_awarded)
+	for prior in [old_session,old_goal,old_owner]:
+		if is_instance_valid(prior):
+			remove_child(prior);prior.queue_free()
+	_log("round_prepared",{"next_round_id":round_id,"server_tick":_tick,"fresh_session":_session.name,"fresh_scorer":_goal_owner.name})
+	_link.publish_open()
 	return true
+
+func _peer_joined(id:int) -> void:
+	if _role=="authority":
+		_link.invite_connected_peer(id)
+
+func _round_opened(round_id:int) -> void:
+	if round_id!=_round_id+1:return
+	_round_id=round_id
+	_phase="WAITING"
+	_goal_frame={}
+	_log("round_open",{"new_round_id":round_id,"server_tick":_tick})
+	if _role=="client":
+		_set_hud("Round %d · waiting for players…"%round_id)
 
 func _capture_awarded(frame:Dictionary) -> void:
 	_expected_result=frame.duplicate(true)
@@ -126,9 +164,14 @@ func _capture_awarded(frame:Dictionary) -> void:
 
 @rpc("any_peer","call_remote","reliable")
 func _confirm_result(frame:Dictionary) -> void:
-	if _role!="authority" or _expected_result.is_empty() or frame!=_expected_result:return
+	if _role!="authority":return
 	var peer_id:=multiplayer.get_remote_sender_id()
-	if not _bodies.has(peer_id) or not multiplayer.get_peers().has(peer_id) or _result_receipts.has(peer_id):return
+	if not _bodies.has(peer_id) or not multiplayer.get_peers().has(peer_id):return
+	if typeof(frame.get("round_id"))==TYPE_INT and int(frame.round_id)<_round_id:
+		_log("old_round_result_ignored",{"id":peer_id,"submitted_round":frame.round_id,
+			"expected_round":_round_id,"live_capture_waiting":not _expected_result.is_empty()})
+		return
+	if _expected_result.is_empty() or frame!=_expected_result or _result_receipts.has(peer_id):return
 	_result_receipts.append(peer_id)
 	_log("score_receipt",{"id":peer_id,"data":frame})
 	if _result_receipts.size()==2:
@@ -273,11 +316,13 @@ func _on_objective(frame:Dictionary) -> void:
 	_log("objective",{"data":frame})
 	if _role!="client":return
 	if frame.session_phase=="active" and frame.objective_phase=="captured":
+		objective_seen_before_receipt.emit(frame.duplicate(true))
 		_confirm_result.rpc_id(1,frame.duplicate(true))
 	var label:="Round %d  |  Team %d  |  Score %d : %d"%[int(frame.round_id),_local_team(frame),frame.score_team1,frame.score_team2]
 	if frame.session_phase=="ended":
 		var outcome:="Session ended." if frame.winner==0 else "Team %d captured Relay."%frame.winner
-		_set_hud(label+"\n"+outcome+"  Close the window to leave.")
+		var suffix:="  Next round starts shortly." if frame.winner!=0 and _round_id<ROUNDS else "  Close the window to leave."
+		_set_hud(label+"\n"+outcome+suffix)
 	elif frame.objective_phase=="neutral":
 		_set_hud(label+"\nReach the marked zone beyond the doors.\nClick to look · WASD to move · Esc releases mouse")
 	elif frame.objective_phase=="holding":
@@ -301,9 +346,17 @@ func _set_hud(message:String) -> void:
 		_cached_team=_local_team(_goal_frame)
 
 func _process(_delta:float) -> void:
-	if _stopping or _role!="client":return
-	if _connected and not _declared and (_test_ready_flag.is_empty() or FileAccess.file_exists(_test_ready_flag)):
-		_declared=true
+	if _stopping:return
+	if _role=="authority":
+		if _next_round_at>0 and Time.get_ticks_msec()>=_next_round_at:
+			_next_round_at=0
+			var local_peers:=multiplayer.get_peers();local_peers.sort()
+			if local_peers==_restart_ids and _round_id<ROUNDS:
+				_prepare_round(_round_id+1)
+		return
+	if _role!="client":return
+	if _connected and _round_id>_declared_round and (_test_ready_flag.is_empty() or FileAccess.file_exists(_test_ready_flag)):
+		_declared_round=_round_id
 		if _link.signal_client_ready()!=OK:_fail("client ready failed")
 	if is_instance_valid(_view) and _motion.has_local_input_epoch() and _goal_frame.get("winner",0)==0:
 		var want:Vector2=_view.desired_axes()
@@ -318,6 +371,11 @@ func _physics_process(delta:float) -> void:
 		var reason:=_next_finish;_next_finish=""
 		if _session.end_round(reason)!=OK:_fail("authority could not close scored round");return
 		_link.publish()
+		if _round_id<ROUNDS and _result_receipts.size()==2 and not _expected_result.is_empty():
+			_restart_ids=multiplayer.get_peers()
+			_restart_ids.sort()
+			if _restart_ids.size()==2:
+				_next_round_at=Time.get_ticks_msec()+INTERMISSION_MS
 		return
 	if _expected_result.is_empty() or _checkpoint_queued:
 		_motion.step_authority(delta)
@@ -329,7 +387,8 @@ func _physics_process(delta:float) -> void:
 func _peer_left(id:int) -> void:
 	if _role!="authority":return
 	_log("peer_left",{"id":id})
-	# G08's own link already ends on an active departure. Stop only once no clients remain.
+	_next_round_at=0 # A missing participant cancels the pending second round.
+	# The scoped link ends an active window on departure. No replacement policy.'
 	if multiplayer.get_peers().is_empty():
 		_log("exit",{"code":0,"reason":"all private peers left"})
 		get_tree().quit()
@@ -354,7 +413,7 @@ func _make_goal_indicator() -> void:
 			_goal.add_child(corner);corner.position=Vector3(x,.012,z)
 
 func _log(event:String,fields:Dictionary) -> void:
-	var r:=fields.duplicate(true);r["event"]=event;r["role"]=_role
+	var r:=fields.duplicate(true);r["event"]=event;r["role"]=_role;r["round_id"]=_round_id
 	print("G25 "+JSON.stringify(r))
 
 func _fail(problem:String) -> void:

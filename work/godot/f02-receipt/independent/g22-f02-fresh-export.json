@@ -1,0 +1,87 @@
+{
+  "editor_executable_sha256": "282e94c68452b889e85f8ce42bc08ddc3bab8fce0633c567ddd4856c02e1942a",
+  "engine_version": "4.8.stable.official.6b1d9928d",
+  "fixture_sha256": {
+    "boot.gd": "781d68f150eb747140aaa302ef586a1bf55e4b3edea1592ee4508b32569e4655",
+    "boot.tscn": "c4a4113d04878cd2da0cf060f0ecb30efb5b97feede63995d7d0288a95a46a06",
+    "calibration.svg": "22b88adf1e94d3e390afeadad34cc3013744961c22fc5ea23974a7d9e4a6d02b",
+    "export_presets.cfg": "cfba75f768d7158d5b0b407181e6c20979f93f6b87741870caa85b70e21754b5",
+    "probe_payload.txt": "5a1121aeac1a64892fe7e89613f86cc7ba6f8af43f2315dc2c9384a169eb38fb",
+    "project.godot": "edba6f79682b9be6db27cf9ef944aa4fecdc8ba4cef58ddd2f08cb7662961a93"
+  },
+  "no_templates_negative": {
+    "debug": {
+      "diagnostics": [
+        "ERROR: Cannot export project with preset \"G11 Linux x86_64\" due to configuration errors:",
+        "No export template found at the expected path:",
+        "${SCRATCH}/empty/data/godot/export_templates/4.8.stable/linux_debug.x86_64",
+        "No export template found at the expected path:",
+        "${SCRATCH}/empty/data/godot/export_templates/4.8.stable/linux_release.x86_64",
+        "ERROR: Project export for preset \"G11 Linux x86_64\" failed."
+      ],
+      "exit": 1,
+      "files": [],
+      "missing_template_confirmed": true
+    },
+    "release": {
+      "diagnostics": [
+        "ERROR: Cannot export project with preset \"G11 Linux x86_64\" due to configuration errors:",
+        "No export template found at the expected path:",
+        "${SCRATCH}/empty/data/godot/export_templates/4.8.stable/linux_debug.x86_64",
+        "No export template found at the expected path:",
+        "${SCRATCH}/empty/data/godot/export_templates/4.8.stable/linux_release.x86_64",
+        "ERROR: Project export for preset \"G11 Linux x86_64\" failed."
+      ],
+      "exit": 1,
+      "files": [],
+      "missing_template_confirmed": true
+    }
+  },
+  "platform": "Linux x86_64",
+  "preflight_passed": true,
+  "scope": "Minimal synthetic Linux x86_64 export capability only. No playable Relay, network match, rendered client, or platform certification.",
+  "source_editor_boot": {
+    "commit": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+    "debug": true,
+    "editor": true,
+    "payload": "fps-godot-export-probe-v1",
+    "release": false,
+    "template": false,
+    "texture_px": [
+      8,
+      4
+    ],
+    "version": "4.8-stable (official)"
+  },
+  "standalone": {
+    "debug": {
+      "booted": false,
+      "reason": "absent",
+      "status": "blocked"
+    },
+    "release": {
+      "booted": false,
+      "reason": "absent",
+      "status": "blocked"
+    }
+  },
+  "template_inventory": {
+    "folder_exists": false,
+    "linux_x86_64": {
+      "debug": {
+        "bytes": null,
+        "filename": "linux_debug.x86_64",
+        "sha256": null,
+        "status": "absent"
+      },
+      "release": {
+        "bytes": null,
+        "filename": "linux_release.x86_64",
+        "sha256": null,
+        "status": "absent"
+      }
+    },
+    "version_folder": "4.8.stable",
+    "version_txt": null
+  }
+}

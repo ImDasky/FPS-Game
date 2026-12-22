@@ -1,15 +1,32 @@
-# Relay: Godot local source pilot
+# G29 candidate: two rounds under one Godot pilot session
 
-This is the single receiving project for the Godot Relay pilot, rather than a collection of separate demos. It combines the original-derived graybox, first-person input, two authority-owned avatars, one capture result and one checkpoint reset. Godot 4.8 official and Python 3 on Linux are the runner baseline. Localhost only; no hosted play, combat, second round, AAA art approval, or 20-player claim.
+This candidate extends the one default-entry source receiver at `97372bca362328a010de239895db37ef713ea768`. That baseline and its separate blocked-route result are unchanged. Do not stage a second map or parallel demo. This project keeps the same graybox/authoritative collisions, G04 body, G21 view and opponent mesh, G12/G19 scorer, G23 result format, and **exact G24** movement/checkpoint adapter. No public host option.
 
-From this directory:
+## Reproduce
+
+Linux; Python 3.10+ and official Godot 4.8:
 
 ```sh
-python3 launcher/launch_relay.py --project game --mode verify --report /tmp/relay-source-verification.json
-# For two local windows on a graphical Linux host:
-python3 launcher/launch_relay.py --project game --mode play
+# Candidate runtime staged from the 16 hash-locked inputs:
+python3 launcher/launch_relay.py --project game --stage /tmp/relay-g29-stage
+# Three real Godot processes, configured default res://receiving/relay_game.tscn
+python3 launcher/launch_relay.py --project /tmp/relay-g29-stage --mode verify --report /tmp/relay-g29.json
+# On a graphical Linux host, the same runtime without the optional scripted driver
+python3 launcher/launch_relay.py --project /tmp/relay-g29-stage --mode play
 ```
 
-The launcher stages 15 separately pinned runtime files to clean scratch. Verification runs the default game from project.godot in three native processes; a test-only input driver goes in the clean verify copy, never into the normal project. The Linux runner also checks the actual local UDP binds. Graphical play is a locally runnable review candidate, not verified display proof: the development runner could not create its graphical display sockets. Two native receipts show a single capture and checkpoint reset before terminal teardown; this does not prove a live rematch. No Linux export template was installed.
+The new scope is one additional round (two in total); **no arbitrary rematches**, additional mode, progression, map, character asset, weapon or connectivity feature. Play one normal local interaction, see the terminal score and checkpoint, then after a brief 1.8 s intermission the same participant pair receives a new round. Round scores reset; prior score isn't cumulative. The second terminal closes play until the windows close. A departure prevents re-opening that round automatically. Game-only file scope is in `launcher/source_manifest.json`. The launcher stages no test driver, private override or cache into a normal game.
 
-The optional transferred Relay façade remains separate from collision, the G03 graybox, and this gameplay build. See the branch's Dot-owned queue for remaining evidence and approval gates.
+## What is new
+
+- Fresh per-round G08 session and G12/G19 scorer nodes. The shared round link scopes ready/session messages to its current monotonically increasing round; it replaces the unscoped one-round link in this candidate only.
+- The objective wire retains the prior terminal frame and permits only authority to detach the ended scorer; the unchanged G23 receiver rules reject older frames. Capture ACK requires both the normal current round and exact current authority result. No client sends gameplay scores, bodies or positions.
+- The same G24 movement adapter stays alive, retaining pose frames and input epochs across the teardown. Both old bodies and client views are removed. A new epoch is granted to each peer only as its fresh body registers. Normal input in the new round is not an old held sample.
+
+## Actual source evidence
+
+`evidence/root-rematch.json` records both real captures, positional trajectories, same three Linux loopback-only process bindings, client views, and cleanup. Initial passed run captured Team 2 with the left player's real route at tick 280, then Team 1 with the right player moving left around the stock screen and physically walking into the same authored EndCenter at tick 568. Both clients saw identical per-round neutral, holding, captured, and ended records. Each result has both exact score and checkpoint acknowledgments; poses return to the same two original feet transforms and velocity is zero. A normal old round-1 input consciously delayed by the optional autoload was ignored with both new bodies still neutral; the round-1 result was rejected before the same peer's legitimate round-2 receipt. No visual preview, human feel, packaged export, WAN, fairness, or 20-seat result follows from these two source-run rounds.
+
+Baseline one-round source/project remains unedited. Independently review the staged candidate, and integrate only the authorised review branch.
+
+The earlier single-round runtime and the exact composed no-score control belong to Git revision 97372bca. Use a clean checkout at that revision for replaying those older pinned receipts, not the new 16-file receiver. The G29 native replay does not upgrade formal v7 approvals.

@@ -121,62 +121,112 @@ def wait_for(procs,logs,condition,label,timeout=12,allow_exit=False):
 
 def validate(logs):
     host,*clients=[events(x) for x in logs]
-    qa=[diagnostic(x) for x in logs[1:]]
-    ids=sorted(single(r,"connected")["id"] for r in clients)
-    require(len(ids)==len(set(ids))==2,"not two real IDs")
-    require(all(single(r,"bound")["main"]==single(r,"bound")["configured_main"]==MAIN for r in [host,*clients]),"did not launch configured default scene")
-    starter=single(host,"ready")
-    require(starter["map"]=="res://scenes/relay_slice.tscn" and close_vec(starter["objective"],[0,0,-3.1]),"wrong receiving objective")
-    slots={r["id"]:r for r in many(host,"spawn")}
-    require(list(slots)==ids and all(slots[k]["slot"]==i for i,k in enumerate(ids)),"2 assigned slots not stable")
-    for i,idx in enumerate(ids):
-        require(close_vec(slots[idx]["pose"],[-.6 if i==0 else .6,0,9]),"wrong authored start")
-    seqs=[many(host,"authority_poses"),*(many(c,"client_poses") for c in clients)]
-    require(all(len(x)>10 for x in seqs),"not enough pose evidence")
-    pre=single(host,"award")
-    score=pre["data"]
-    require(score["winner"]==2 and score["score_team2"]==1 and score["score_team1"]==0 and score["hold_ticks"]>=60,"missing single real objective")
-    require(abs(pre["positions"][str(ids[0])]["feet"][0]) <= .65001 and abs(pre["positions"][str(ids[0])]["feet"][2]+3.1)<=.55001 and pre["positions"][str(ids[0])]["grounded"],"award has no physical settled scorer in zone")
-    require(pre["positions"][str(ids[1])]["feet"][0]>.95 and abs(pre["positions"][str(ids[1])]["feet"][2]-9)<.01,"second owner did not exercise and remain separate")
-    initial=seqs[0][0]["positions"]
-    idle_walk=[r["positions"][str(ids[1])]["feet"] for r in seqs[0] if r["positions"][str(ids[0])]["feet"][2]<8.7 and r["tick"]<=score["server_tick"]]
-    require(idle_walk and all(close_vec(q,idle_walk[0]) for q in idle_walk),"incorrect cross-body movement")
-    require(close_vec(initial[str(ids[0])]["feet"],slots[ids[0]]["pose"]),"capture route did not start at left marker")
-    unique_input={x:[] for x in ids}
-    for inp in many(host,"authority_axes"):unique_input[inp["id"]].append(inp["axes"])
-    require(len(unique_input[ids[0]])==2 and abs(unique_input[ids[0]][0][0])<.001 and unique_input[ids[0]][0][1]>.999 and unique_input[ids[0]][1]==[0,0],"left turn/forward/release not derived from own source input")
-    require(len(unique_input[ids[1]])==2 and unique_input[ids[1]][0][0]>.999 and abs(unique_input[ids[1]][0][1])<.001 and unique_input[ids[1]][1]==[0,0],"right control tied to wrong owner")
-    require(sorted(r["id"] for r in many(host,"score_receipt"))==ids and all(r["data"]==score for r in many(host,"score_receipt")),"two exact score receipts missing")
-    applied=single(host,"reset_applied")
-    reset=single(host,"reset_confirmed")
-    require(reset["data"]["receipt_ids"]==ids and reset["data"]["normal_movement_steps"]==0,"two exact checkpoint acknowledgements missing")
-    require(reset["data"]["frame"]==applied["data"]["frame"] and reset["data"]["id"]==applied["data"]["id"] if "id" in reset["data"] else reset["data"]["reset_id"]==applied["data"]["reset_id"],"checkpoint wrote multiple IDs")
-    require(all(reset["data"]["epochs"][str(k)] > applied["data"]["previous_epochs"][str(k)] for k in ids),"epochs did not advance")
-    stale=single(host,"old_epoch_discarded")
-    require(stale["id"]==ids[0] and stale["previous"]==applied["data"]["previous_epochs"][str(ids[0])] and stale["current"]==applied["data"]["epochs"][str(ids[0])],"old normal input wasn't rejected after reset")
-    for idx in ids:
-        b=reset["positions"][str(idx)]
-        require(close_vec(b["feet"],slots[idx]["pose"]) and close_vec(b["velocity"],[0,0,0],.0001),"checkpoint changed spawn or velocity")
-    terminal=[r["data"] for r in many(host,"objective") if r["data"]["session_phase"]=="ended"]
-    require(len(terminal)==1 and terminal[0]["winner"]==score["winner"] and terminal[0]["teams"]==[],"terminal authority score/roster wrong")
-    host_timeline=[r["data"] for r in many(host,"objective")]
-    require([r["objective_phase"] for r in host_timeline]==["neutral","holding","captured","captured"],"objective path missing transition")
-    require(sorted(r["id"] for r in many(host,"removed"))==ids and sorted(r["id"] for r in many(host,"peer_left"))==ids and single(host,"exit")["code"]==0,"authority did not cleanly leave")
-    for i,client in enumerate(clients):
-        me=single(client,"connected")["id"];other=ids[1-ids.index(me)]
-        vb=single(client,"view_bound")
-        require(vb["local_id"]==me and vb["remote_id"]==other and ("PeerView_"+str(me)+"/LocalView/FirstPersonCamera") in vb["camera"],"wrong first person hierarchy")
-        require(vb["remote_style"]==("coral" if other==ids[0] else "teal") and vb["remote_meshes"]==(7 if other==ids[0] else 8),"remote representation not distinct")
-        require(all(x["camera_matches_root"] and x["remote_visible"] and close_vec(x["eye"],[x["self"][0],x["self"][1]+1.55,x["self"][2]]) for x in seqs[i+1]),"camera disconnected or showed own mesh instead")
-        require(any(x["remote_in_view"] and x["mouse_events"]>0 for x in seqs[i+1]),"client could not frame actual opposite body via native mouse")
-        view=single(client,"reset_visible")
-        require(view["id"]==me and view["camera_owned"] and view["held_inputs"]==0 and view["data"]["poses"]==reset["data"]["poses"],"client reset did not stay owned/neutral")
-        require([x["data"] for x in many(client,"objective")]==host_timeline,"client saw different objective")
-        require(len([x for x in many(client,"session") if x["phase"]=="ENDED" and x["ids"]==[]])==1,"terminal session outstanding")
-        require([x["event"] for x in qa[i]].count("quit")==1,"client quit not observed")
-    return {"main":MAIN,"observed_ids":ids,"objective_tick":score["server_tick"],"round_winner":score["winner"],
-            "active_sender_receipts":len(ids),"checkpoint_frame":reset["data"]["frame"],"old_epoch_discards":1,
-            "native_keys":"D then W, normal local G21 events","next_round_started":False}
+    inputs=[diagnostic(x) for x in logs[1:]]
+    ids=sorted(single(c,"connected")["id"] for c in clients)
+    require(len(set(ids))==2 and min(ids)>1,"same session must include two real client peers")
+    require(all(single(r,"bound")["main"]==single(r,"bound")["configured_main"]==MAIN for r in [host,*clients]),"does not run configured default scene")
+    ready=single(host,"ready")
+    require(ready["map"]=="res://scenes/relay_slice.tscn" and close_vec(ready["objective"],[0,0,-3.1]),"wrong receiving map/marker")
+    all_rows=[host,*clients]
+    repeats=[]
+    past_tick=-1
+    past_frame=0
+    past_reset_id=0
+    prior_epoch={}
+    expected_spawns={ids[0]:[-.6,0,9],ids[1]:[.6,0,9]}
+    require([e["new_round_id"] for e in many(host,"round_open")]==[1,2],"unexpected round-generation flow")
+    require([e["fresh_session"] for e in many(host,"round_prepared")]==["RelaySession1","RelaySession2"] and
+            [e["fresh_scorer"] for e in many(host,"round_prepared")]==["RelayObjectiveAuthority1","RelayObjectiveAuthority2"],"receiving host reused old authority objects")
+    for round_id in (1,2):
+        logs_by_round=[[e for e in source if e["round_id"]==round_id] for source in all_rows]
+        authority,*viewpoints=logs_by_round
+        initiator=ids[round_id-1]
+        stationary=ids[2-round_id]
+        initial=single(authority,"round_open")["server_tick"]
+        require(all(single(rows,"round_open")["new_round_id"]==round_id for rows in logs_by_round),"round was not announced to both sessions")
+        starts=many(authority,"spawn")
+        require([(e["id"],e["slot"]) for e in starts]==[(ids[0],0),(ids[1],1)] and
+                all(close_vec(e["pose"],expected_spawns[e["id"]]) for e in starts),"authority slot registration changed")
+        host_path=many(authority,"authority_poses")
+        require(len(host_path)>15 and all(close_vec(b["feet"],expected_spawns[int(pid)]) for pid,b in host_path[0]["positions"].items()),"new bodies did not start at authored feet")
+        routes=[r for r in host_path if r["positions"][str(initiator)]["feet"][2]<8.7 and r["positions"][str(initiator)]["feet"][2]>-3.5]
+        require(len(routes)>20,"missing actual authority-measured continuous approach")
+        all_idle=[r["positions"][str(stationary)]["feet"] for r in routes]
+        require(all(close_vec(pos,all_idle[0]) for pos in all_idle),"owner cross-talk or stale displacement")
+        if round_id==2:
+            require(close_vec(all_idle[0],expected_spawns[stationary]),"round 1 mover did not stay reset in round 2")
+        timeline=[r["data"] for r in many(authority,"objective")]
+        require([r["objective_phase"] for r in timeline]==["neutral","holding","captured","captured"] and all(r["round_id"]==round_id for r in timeline),"objective state progression not round-scoped")
+        require(timeline[0]["winner"]==0 and timeline[0]["score_team1"]==timeline[0]["score_team2"]==0 and
+                timeline[0]["hold_ticks"]==0 and timeline[0]["team1_present"]==timeline[0]["team2_present"]==0,"new scorer reused previous score/hold/occupancy")
+        require(timeline[-1]["session_phase"]=="ended" and timeline[-1]["teams"]==[],"no clear terminal objective roster")
+        award=single(authority,"award")
+        frame=award["data"]
+        selected=award["positions"][str(initiator)]
+        winner=3-round_id
+        require(award["data"]==timeline[2] and frame["winner"]==winner and frame["hold_ticks"]==60 and
+                frame["score_team1"]==int(winner==1) and frame["score_team2"]==int(winner==2) and frame["server_tick"]>initial>=past_tick,
+                "fresh score or monotonic tick invalid")
+        require(selected["grounded"] and abs(selected["feet"][0])<=.6501 and abs(selected["feet"][2]+3.1)<=.5501 and abs(selected["feet"][1])<=.25,"winner not grounded in physical zone")
+        require(all(many(rows,"session")[-1]["phase"]=="ENDED" and many(rows,"session")[-1]["ids"]==[] for rows in logs_by_round),"terminal session roster was not empty")
+        receipts=many(authority,"score_receipt")
+        require(sorted(e["id"] for e in receipts)==ids and all(e["data"]==frame for e in receipts),"new score not exactly acknowledged by same two peers")
+        started=single(authority,"reset_applied")
+        fresh=single(authority,"reset_confirmed")
+        require(all(fresh["data"][k]==started["data"][k] for k in ("frame","round_id","reset_id","poses","ids")) and
+                fresh["data"]["frame"]>past_frame and fresh["data"]["reset_id"]>past_reset_id and fresh["data"]["receipt_ids"]==ids and
+                fresh["data"]["normal_movement_steps"]==0,"checkpoint identity or receipt guard")
+        require(all(started["data"]["previous_epochs"][str(id)]>prior_epoch.get(str(id),0) and
+                    started["data"]["epochs"][str(id)]>started["data"]["previous_epochs"][str(id)] for id in ids),"motion epochs not monotonic across separate rounds")
+        for id in ids:
+            for record in (started,fresh):
+                actor=record["positions"][str(id)]
+                require(close_vec(actor["feet"],expected_spawns[id]) and close_vec(actor["velocity"],[0,0,0],.0001),"checkpoint moved from authored marker or retained velocity")
+        require(not many(authority[authority.index(started):],"authority_axes"),"movement still accepted after checkpoint")
+        require(sorted(e["id"] for e in many(authority,"removed"))==ids,"ghost body remained in round teardown")
+        local_old=[e for e in many(authority,"old_epoch_discarded") if authority.index(started)<authority.index(e)<authority.index(fresh)]
+        require(len(local_old)==1 and local_old[0]["id"]==initiator,"within-round ordinary delayed sample guard absent")
+        inp=many(authority,"authority_axes")
+        by=[e["axes"] for e in inp if e["id"]==initiator]
+        require(len(by)==(2 if round_id==1 else 4) and abs(by[-2][0])<.001 and by[-2][1]>.999 and by[-1]==[0,0],"normal W/neutral missing")
+        if round_id==1:
+            others=[e["axes"] for e in inp if e["id"]==stationary]
+            require(len(others)==2 and others[0][0]>.999 and abs(others[0][1])<.001 and others[1]==[0,0],"round 1 right-owner input not isolated")
+        else:
+            require(by[0][0]<-.999 and abs(by[0][1])<.001 and by[1]==[0,0] and not [e for e in inp if e["id"]==stationary],"round 2 native left detour and untouched other body not proven")
+        for k,view in enumerate(viewpoints):
+            b=single(view,"view_bound")
+            me=single(clients[k],"connected")["id"]
+            other=ids[1-ids.index(me)]
+            require(b["local_id"]==me and b["remote_id"]==other and f"PeerView_{me}/LocalView/FirstPersonCamera" in b["camera"],"fresh local camera not attached to owner")
+            require(b["remote_style"]==("coral" if other==ids[0] else "teal") and b["remote_meshes"]==(7 if other==ids[0] else 8),"fresh remote mesh identity changed")
+            pose_samples=many(view,"client_poses")
+            require(len(pose_samples)>15 and all(e["camera_matches_root"] and e["remote_visible"] and
+                   close_vec(e["eye"],[e["self"][0],e["self"][1]+1.55,e["self"][2]]) for e in pose_samples),"camera/mesh ownership failed during actual play")
+            require(any(e["remote_in_view"] and e["mouse_events"]>0 for e in pose_samples),"native local mouse did not frame remote proxy")
+            reset_view=single(view,"reset_visible")
+            require(reset_view["id"]==me and reset_view["camera_owned"] and reset_view["held_inputs"]==0 and
+                    reset_view["data"]["poses"]==fresh["data"]["poses"] and reset_view["data"]["frame"]==fresh["data"]["frame"],"client reset pose or epoch mismatch")
+            require([e["data"] for e in many(view,"objective")]==timeline,"both clients must view the same two-round scoring chronology")
+        if round_id==2:
+            stale_in=[e for e in many(authority,"old_epoch_discarded") if authority.index(e)<authority.index(inp[0])]
+            require(len(stale_in)==1 and stale_in[0]["id"]==ids[0] and stale_in[0]["previous"]<prior_epoch[str(ids[0])]<stale_in[0]["current"],
+                    "round 1 ordinary command was not filtered while round 2 was live, before normal motion")
+            stale_result=single(authority,"old_round_result_ignored")
+            require(stale_result["id"]==ids[0] and stale_result["submitted_round"]==1 and stale_result["expected_round"]==2 and stale_result["live_capture_waiting"] and
+                    authority.index(stale_result)<authority.index(next(r for r in receipts if r["id"]==ids[0])),
+                    "matching ordinary round 1 result was not rejected before that client's legitimate round 2 result ACK")
+        past_tick=frame["server_tick"]
+        past_frame=fresh["data"]["frame"]
+        past_reset_id=fresh["data"]["reset_id"]
+        prior_epoch=fresh["data"]["epochs"]
+        repeats.append({"round_id":round_id,"winning_team":winner,"scoring_peer":initiator,"capture_tick":past_tick,
+                        "reset_id":past_reset_id,"pose_frame":past_frame,"score_receipts":len(receipts),"reset_receipts":len(fresh["data"]["receipt_ids"])})
+    require(sorted(e["id"] for e in many(host,"peer_left"))==ids and single(host,"exit")["code"]==0,"three-role teardown was not orderly")
+    require(sum(len([v for v in q if v["event"]=="round1_intent_delivered_in_round2" and v["status"]==0]) for q in inputs)==1 and
+            sum(len([v for v in q if v["event"]=="round1_result_delivered_in_round2" and v["status"]==0]) for q in inputs)==1,"delayed controls not sent by a real connected client")
+    return {"main":MAIN,"observed_ids":ids,"rounds":repeats,"old_round_intents_discarded":1,"old_round_results_ignored":1,
+            "within_round_old_intents_discarded":2,"same_enet_session":True,"third_round_started":False}
 
 
 def verification(procs,logs,tmp):
@@ -185,32 +235,51 @@ def verification(procs,logs,tmp):
         serial[i]=serial.get(i,0)+1
         f=tmp/f"command{i}.json";new=f.with_suffix(".part")
         new.write_text(json.dumps({"seq":serial[i],"actions":actions}));new.replace(f)
-    def await_data(f,what,timeout=12,allow_exit=False):
-        return wait_for(procs,logs,f,what,timeout,allow_exit)
-    aim={"type":"aim_other"}
-    restore={"type":"look_forward"}
-    view_pair=await_data(lambda r:all(many(x,"view_bound") for x in r[1:]),"both clients own cameras")
-    for i in (1,2):send(i,{"type":"click"},aim)
-    await_data(lambda r:all(any(e["remote_in_view"] and e["mouse_events"]>0 for e in many(x,"client_poses")) for x in r[1:]),"both peers can see opposite avatar geometry")
-    for i in (1,2):send(i,restore)
-    await_data(lambda r:all(any(e["mouse_events"]>=2 for e in many(x,"client_poses")) for x in r[1:]),"both camera yaw settings restored")
+    def await_data(f,what,timeout=12):
+        return wait_for(procs,logs,f,what,timeout)
+    def rows_for(rows,event,round_id):
+        return [e for e in many(rows,event) if e["round_id"]==round_id]
+    def last_body(rows,pid,round_id):
+        moves=rows_for(rows[0],"authority_poses",round_id)
+        return moves[-1]["positions"][str(pid)] if moves else {"feet":[0,0,9],"velocity":[0,0,0]}
+    def stopped(rows,pid,round_id):
+        accepted=[m for m in rows_for(rows[0],"authority_axes",round_id) if m["id"]==pid]
+        return len(accepted)>=2 and accepted[-1]["axes"]==[0,0] and last_body(rows,pid,round_id)["velocity"]==[0,0,0]
+    def hold_key(i,name,down,**kwargs):
+        send(i,{"type":"key","key":name,"down":down,**kwargs})
+    await_data(lambda r:all(many(x,"view_bound") for x in r[1:]),"both clients own cameras")
     rows=[events(f) for f in logs]
-    ids={single(rows[i],"connected")["id"]:i for i in (1,2)}
-    one,two=sorted(ids)
-    send(ids[two],{"type":"key","key":"D","down":True})
-    def last_body(rows, pid):
-        moves=many(rows[0],"authority_poses")
-        return moves[-1]["positions"][str(pid)] if moves else {"feet":[0,0,0],"velocity":[0,0,0]}
-    await_data(lambda r:last_body(r,two)["feet"][0] > 1.25,"D moved only right participant")
-    send(ids[two],{"type":"key","key":"D","down":False})
-    def stopped(rows,pid):
-        a=[m for m in many(rows[0],"authority_axes") if m["id"]==pid]
-        return len(a)>=2 and a[-1]["axes"]==[0,0] and last_body(rows,pid)["velocity"]==[0,0,0]
-    await_data(lambda r:stopped(r,two),"right participant stopped")
-    send(ids[one],{"type":"key","key":"W","down":True,"save_old":True})
-    await_data(lambda r:last_body(r,one)["feet"][2] < -2.78,"left participant walked from marker into actual objective",14)
-    send(ids[one],{"type":"key","key":"W","down":False})
-    await_data(lambda r:all(any(m["data"]["session_phase"]=="ended" and m["data"]["winner"]==2 for m in many(x,"objective")) for x in r),"authority and clients agree on score and checkpoint then end",12)
+    idx={single(rows[i],"connected")["id"]:i for i in (1,2)}
+    one,two=sorted(idx)
+    for round_id,initiator in ((1,one),(2,two)):
+        await_data(lambda r:all(rows_for(x,"view_bound",round_id) for x in r[1:]),f"both clients own fresh round {round_id} camera")
+        for i in (1,2):send(i,{"type":"click"},{"type":"aim_other"})
+        await_data(lambda r:all(any(e["remote_in_view"] and e["mouse_events"]>0 for e in rows_for(x,"client_poses",round_id)) for x in r[1:]),
+                   f"both peers framed opposite avatar in round {round_id}")
+        for i in (1,2):send(i,{"type":"look_forward"})
+        await_data(lambda r:all(any(e["mouse_events"]>=2 for e in rows_for(x,"client_poses",round_id)) for x in r[1:]),"both cameras restored forward")
+        if round_id==1:
+            hold_key(idx[two],"D",True)
+            await_data(lambda r:last_body(r,two,1)["feet"][0]>1.25,"round 1 right participant D")
+            hold_key(idx[two],"D",False)
+            await_data(lambda r:stopped(r,two,1),"round 1 non-scorer stopped")
+        else:
+            send(idx[one],{"type":"deliver_later"})
+            await_data(lambda r:rows_for(r[0],"old_epoch_discarded",2),"deferred normal round 1 intent was filtered before new motion")
+            initial=rows_for(events(logs[0]),"authority_poses",2)[-1]["tick"]
+            await_data(lambda r:any(e["tick"]>=initial+12 and close_vec(e["positions"][str(one)]["feet"],[-.6,0,9]) and
+                       close_vec(e["positions"][str(two)]["feet"],[.6,0,9]) for e in rows_for(r[0],"authority_poses",2)),
+                       "stale input did not move either fresh body")
+            hold_key(idx[two],"A",True)
+            await_data(lambda r:last_body(r,two,2)["feet"][0]<.36,"right-slot authored detour around stock screen")
+            hold_key(idx[two],"A",False)
+            await_data(lambda r:stopped(r,two,2),"right seated owner reached walkable center stripe")
+        hold_key(idx[initiator],"W",True,save_old=True)
+        await_data(lambda r:last_body(r,initiator,round_id)["feet"][2]<-2.78,f"round {round_id} owner walked into EndCenter",14)
+        hold_key(idx[initiator],"W",False)
+        await_data(lambda r:all(any(m["data"]["session_phase"]=="ended" and m["data"]["winner"]==3-round_id
+                   for m in rows_for(x,"objective",round_id)) for x in r),
+                   f"round {round_id} identical score and checkpoint receipts",12)
     for i in (1,2):
         send(i,{"type":"quit"})
         procs[i].wait(timeout=8)
@@ -261,12 +330,12 @@ def launch(args,manifest):
             outcome=verification(ps,logs,tmp)
             require(all(p.returncode==0 for p in ps),"nonzero process exit")
             require(not any("ERROR:" in l.read_text(errors="replace") for l in logs),"Godot errors in process logs")
-            return {"task":"G25","engine":single(events(logs[0]),"bound")["engine"],"invocations":[[v if v!=str(project) else "<clean-stage>" for v in c] for c in commands],
+            return {"task":"G29","engine":single(events(logs[0]),"bound")["engine"],"invocations":[[v if v!=str(project) else "<clean-stage>" for v in c] for c in commands],
                     "actual_binds":actual_binds,"exit_codes":[p.returncode for p in ps],"summary":outcome,
                     "manifest_sha256":digest(ROOT/"source_manifest.json"),"test_driver_sha256":digest(ROOT/"verify/relay_native_driver.gd"),
                     "records":[events(l) for l in logs],"diagnostic_inputs":[diagnostic(l) for l in logs[1:]],
                     "limits":["source default game, not packaged export", "native inputs scripted by a disposable read-only override",
-                              "no actual graphics capture, human play feel, rematch, combat, public host, or 20-player claim"]}
+                              "no actual graphics capture, human play feel, arbitrary rematch count, combat, public host, or 20-player claim"]}
         finally:
             for p in ps:
                 if p.poll() is None:p.terminate()

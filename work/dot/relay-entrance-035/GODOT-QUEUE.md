@@ -59,3 +59,7 @@ Rollback for new proposals: `740091b079202bd8ffc29f4eaf32ff37fbbe50f5`; do not d
 Visual transfer: optional stock shell has indexed array bridge and an independent 52-mesh numerical import record; keep collision unchanged. No rendered pixel review from this runner. F02 packet submitted to Dot's inbox for independent review (no planner state altered). Remaining clean export blocked by missing matching templates.
 
 G29 rematch source experiment is next in isolation, G30 owns epoch review and G22 independent receiver replay. F01 review packet is prepared but not signed; a human coupled visual control in the exact receiver is still needed. G26 added a held Blender comparison of one stock material transfer, not a Godot display or approved art. Work branch only.
+
+## Verified two-round receiver
+
+Daily critical path now uses the same default game with two consecutive local rounds. Dot and G22 verified opposite winners through native scripted movement, both exact score/reset receipts twice, fresh per-round body/scorer and discarded prior-round intent and result. Keep source-only/local/headless limitations and the original G25 one-round/blocked replay at the pinned baseline revision. G34 independently checks ordinary departure during intermission; not yet observed. G32 minimal matching-template export probe and G33 gameplay package are separate; no formal F02 acceptance state was assigned. G31 review switch is staged against the earlier 15-file G25 visual-review source; no real human verdict or rendered Godot proof. No new art rollout and no main changes.

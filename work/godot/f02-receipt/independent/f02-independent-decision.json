@@ -1,0 +1,45 @@
+{
+  "status": "independently verified narrow capability evidence; not formal F02 acceptance",
+  "target": "FPS-Game/work/relay-entrance-035",
+  "reviewed_branch_revision": "e124dbd8c562a922df6a097b2fceabcea2b70b94",
+  "pinned_packet_planner_base": "820e9890dd2606af7da98e21634ce109edbd417d",
+  "packet_path": "work/godot/f02-receipt",
+  "main_check": "be942a2dde57232413cd92770fc3d3f1032d11c0",
+  "packet_tree": "c2efc270ebfa74c05dbe75c6f874651541eb76a5",
+  "packet_exact_git_blob_matches": 10,
+  "packet_sha256_sorted_compact_json": "3c045bf690c964d6d5c46a2d8a35bc8ee37e97d5b0dbfca35999cd38560a8c1b",
+  "checksum_manifest_sha256": "f74d89da0286d4e187c726be28701e99c6d99505747160c024ad67bef969533d",
+  "packet_verifier_evidence_files": 7,
+  "required_slots": ["baseline", "candidate", "counterexample", "receiving_test"],
+  "fresh_native": {
+    "report": "g22-f02-fresh-native.json",
+    "byte_matches_packet_data": true,
+    "sha256": "d161a513cd1a65d5aa9168c301bd4f1ec801c18a7d82ebc66dd58743c234170a",
+    "engine": "4.8.stable.official.6b1d9928d on Linux",
+    "observed": ["control accepted", "correctly oriented chip accepted", "10x scale rejected", "reversed chip with equal bounds and volume rejected", "two fresh readbacks identical"],
+    "scope": "synthetic source calibration pieces, real editor importer and headless reopen, not final engine art"
+  },
+  "fresh_export": {
+    "report": "g22-f02-fresh-export.json",
+    "byte_matches_packet_data": true,
+    "sha256": "35317e31c73548fa348497e671a690e7badc4c09d5cb2bc9dacf192993f1b7ee",
+    "strict_exit": 2,
+    "headless_editor_source_boot": true,
+    "release_export": "missing 4.8.stable Linux template; no file",
+    "debug_export": "missing 4.8.stable Linux template; no file"
+  },
+  "stock_overlay_review": {
+    "same_glb_across_surface_and_query_layers": "c91b60c2e775d579a2224999d27a8c4a62cbb762193506c098d7b36e3f4df571",
+    "native_g14_meshes": 52,
+    "native_g14_triangles": 39172,
+    "g14_corresponding_vertex_max_error_mm": 0.0,
+    "g14_original_proxy_casts_and_colliders_unchanged": true,
+    "g17_compression_disabled_query_guard": "PASS; visual nodes have zero physics; planted foreign body fails",
+    "g17_default_query_guard": "HELD, original default-compressed import retained",
+    "limits": "No stock Blender binary parity, material appearance, graphics capture, target hardware or playtest."
+  },
+  "qualification": "G25 actual default local session is newer separate headless source evidence outside F02 packet. No installed templates, real standalone client/server export, hardware measures, physical input hardware, 20 players, or human F01 approval.",
+  "versioned_state_assigned": false,
+  "official_state_written": false,
+  "primary_recommendation": "Preserve evidence in review lane; do not change graph state or unlock F03 from this artifact."
+}

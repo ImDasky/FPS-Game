@@ -1,0 +1,52 @@
+{
+  "archive_bytes": 1351038273,
+  "archive_etag": "\"36733beedb35e4191cf1c8cecd2b2e33\"",
+  "archive_metadata_range_bytes_read": 3678,
+  "binary_payload_received_bytes": 0,
+  "central_directory_sha256_observed": "1795941c9e2264a26690e65044b111ea4b98e61235ccb8f4e2fe51d515e0c5d7",
+  "checksums_note": "The quoted full pack SHA-256 is the published digest on both official GitHub repos. An ETag, an observed directory digest or published ZIP CRC32 does not verify that full archive SHA-256. Linux pair member hashes were not published separately in those release metadata. No payload received or executed.",
+  "editor_version": "4.8.stable.official.6b1d9928d",
+  "engine_source_commit": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+  "expected_manager_response_body_bytes_pair_before_retries": 60230725,
+  "full_archive_published_sha256": "b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78",
+  "full_archive_sha256_verified": false,
+  "local_free_bytes_observed": {
+    "tmp_tmpfs": 5212352512,
+    "workspace": 63031136256
+  },
+  "mirror_transport": "HEAD returned 200, Accept-Ranges bytes, exact archive length; both metadata GET requests returned exact 206 range and same ETag.",
+  "observed_archive_origin": "https://godot-releases.nbg1.your-objectstorage.com/4.8-stable/Godot_v4.8-stable_export_templates.tpz",
+  "official_mirror": "https://downloads.godotengine.org/?version=4.8&flavor=stable&slug=export_templates.tpz&platform=templates",
+  "official_mirrorlist": "https://godotengine.org/mirrorlist/4.8.stable.json",
+  "pair_compressed_bytes": 60099453,
+  "pair_uncompressed_bytes": 152671760,
+  "staging_and_run_status": "Not installed or staged; no F03 execution or acceptance.",
+  "template_entries": {
+    "templates/linux_debug.x86_64": {
+      "central_record_bytes": 98,
+      "compressed_bytes": 29828147,
+      "crc32": "9612a278",
+      "local_header_offset": 706338665,
+      "uncompressed_bytes": 76843784,
+      "zip_method": 8
+    },
+    "templates/linux_release.x86_64": {
+      "central_record_bytes": 100,
+      "compressed_bytes": 30271306,
+      "crc32": "ed7e099e",
+      "local_header_offset": 818517690,
+      "uncompressed_bytes": 75827976,
+      "zip_method": 8
+    },
+    "templates/version.txt": {
+      "central_record_bytes": 91,
+      "compressed_bytes": 11,
+      "crc32": "1a690813",
+      "local_header_offset": 967003619,
+      "uncompressed_bytes": 11,
+      "zip_method": 0
+    }
+  },
+  "version_config": "4.8.stable",
+  "zip_entries": 36
+}
