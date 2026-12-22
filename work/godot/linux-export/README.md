@@ -37,3 +37,9 @@ The first release launch caught the official path-override restriction without c
 - **Still outside the evidence:** G35 cancellation message fix, rendered packaged views, hands-on play, public/WAN connection, matchmaking, combat and capacity. No bytes were published or pushed.
 
 Raw evidence: `approved-3b9a27f4-linux/G33-packaged-evidence.json`, SHA-256 `b739c69a90d33317f3cd6f47c9e857e09c8726031a8c2938baf2a88bf6c1fe34`.
+
+## G35 exact-pin rerun
+
+The independently reviewed cancellation-message receiver is separately locked at manifest `4b52935481f0c4940003588152e1b01cc5c7faeb3d2a5d8c25d70fff48814b73`. Select its assembled receiver with `--receiver` and supply a separate receipt containing that exact `approved_receiver_manifest_sha256`. An otherwise valid receipt for the earlier pin was refused before export. All G29 artifacts and proof remain intact.
+
+The exact G35 normal archive passed the same real packaged three-process bootstrap and the zero-test-autoload audit. A separate G35 diagnostic release PCK passed both normal local rounds and all acknowledgments/old-round controls. The G35 **departure** path was verified independently in source, not repeated from the exported program in this lane. See `evidence/G33-G35-packaged-compact.json` for hashes, socket bindings, guards and results. The optional binaries stay private scratch and are not needed to commit these instructions/evidence.

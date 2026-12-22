@@ -21,7 +21,10 @@ from terminal_capture import launch_with_log
 HOME = Path(__file__).resolve().parent
 ENGINE = "4.8.stable.official.6b1d9928d"
 EDITOR_SHA = "282e94c68452b889e85f8ce42bc08ddc3bab8fce0633c567ddd4856c02e1942a"
-MANIFEST_SHA = "5948187690bad6edab5280a611db0db474d0877019a4dd19836955570d340cd4"
+REVIEWED_RECEIVERS = {
+    "5948187690bad6edab5280a611db0db474d0877019a4dd19836955570d340cd4": "3b9a27f4 G29 before intermission fix",
+    "4b52935481f0c4940003588152e1b01cc5c7faeb3d2a5d8c25d70fff48814b73": "G35 independently reviewed intermission fix",
+}
 RUNNER_SHA = "f0c87141c065419460d40e77fe63add342419fb1fa185028f97b4ac49bee666a"
 PAIR_SIZE = {"debug": 76_843_784, "release": 75_827_976}
 RELEASE_URL = "https://github.com/godotengine/godot-builds/releases/tag/4.8-stable"
@@ -54,11 +57,13 @@ def load_g29(base):
     launcher_dir = base.resolve() / "launcher"
     launcher = launcher_dir / "launch_relay.py"
     manifest_path = launcher_dir / "source_manifest.json"
-    require(sha(launcher) == RUNNER_SHA and sha(manifest_path) == MANIFEST_SHA, "G29 runner or manifest differs from reviewed baseline")
+    receiver_digest = sha(manifest_path)
+    require(sha(launcher) == RUNNER_SHA and receiver_digest in REVIEWED_RECEIVERS,
+            "runner or receiver manifest differs from an explicitly reviewed exact pin")
     spec = importlib.util.spec_from_file_location("relay_g29", launcher)
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
-    return mod, mod.load_manifest()
+    return mod, mod.load_manifest(), receiver_digest
 
 
 def read_receipt(receipt_path):
@@ -233,7 +238,7 @@ def actual_pack_processes(g29, exe, pack, tmp, diagnostic):
 
 
 def preflight(cfg):
-    mod, manifest = load_g29(cfg.receiver)
+    mod, manifest, receiver_digest = load_g29(cfg.receiver)
     with tempfile.TemporaryDirectory(prefix="relay-g33-preflight-") as name:
         tmp=Path(name)
         prod=staging(cfg.receiver,tmp/"clean-runtime",mod,manifest)
@@ -243,7 +248,7 @@ def preflight(cfg):
         diag_cfg=(tmp/"test-only/project.godot").read_text()
         require(diag_cfg.startswith(runtime_cfg) and diag_cfg.count("RelayNativeDriver")==1 and "RelayNativeDriver" not in runtime_cfg,
                 "diagnostic impure staging")
-        return {"task":"G33","state":"source/preset staging only","receiver_manifest":MANIFEST_SHA,
+        return {"task":"G33","state":"source/preset staging only","receiver_manifest":receiver_digest,
                 "production_stage":prod,"diagnostic_stage":diag,"gameplay_file_hashes":{r["path"]:r["sha256"] for r in manifest["files"]},
                 "export_attempted":False,"package_created":False,"positive_gate":"G32 verified official release/debug and separate explicit export/run approval"}
 
@@ -251,7 +256,9 @@ def preflight(cfg):
 def build(cfg):
     receipt,pair=read_receipt(cfg.receipt)
     require(platform.system()=="Linux" and platform.machine()=="x86_64","G33 supports only Linux x86_64")
-    mod, manifest=load_g29(cfg.receiver)
+    mod, manifest, receiver_digest=load_g29(cfg.receiver)
+    require(receipt.get("approved_receiver_manifest_sha256")==receiver_digest,
+            "blocked: template receipt does not approve executing this reviewed receiver revision")
     editor=Path(cfg.godot).resolve(strict=True)
     require(sha(editor)==EDITOR_SHA,"wrong exact local official Godot editor for pinned G29")
     require(cfg.output is not None and not cfg.output.exists(),"explicit new output directory required")
@@ -263,7 +270,8 @@ def build(cfg):
         audit_dir=tmp/"audit-project";audit_dir.mkdir()
         (audit_dir/"project.godot").write_text('config_version=5\n\n[application]\nconfig/name="Relay own-pack audit"\n')
         shutil.copyfile(HOME/"audit_own_pack.gd",audit_dir/"audit_own_pack.gd")
-        report={"task":"G33","engine":ENGINE,"editor_sha256":EDITOR_SHA,"receiver_manifest_sha256":MANIFEST_SHA,
+        report={"task":"G33","engine":ENGINE,"editor_sha256":EDITOR_SHA,"receiver_manifest_sha256":receiver_digest,
+                "reviewed_source_pin":REVIEWED_RECEIVERS[receiver_digest],
                 "approval_reference":receipt["approval_reference"],"template_sha256":{k:sha(v) for k,v in pair.items()},
                 "packs":{},"source_scope":"existing G29 source proof, not a substitute for either packaged test",
                 "remaining":["production graphics and human controls not assessed","diagnostic export is not production delivery",
@@ -289,6 +297,7 @@ def build(cfg):
             shutil.copy2(HOME/helper,cfg.output/helper)
         (cfg.output/"G33-packaged-evidence.json").write_text(json.dumps(report,indent=2)+"\n")
         return {"task":"G33","state":"Linux release and diagnostic packs emitted, audited and run separately",
+                "receiver_manifest_sha256":receiver_digest,"reviewed_source_pin":REVIEWED_RECEIVERS[receiver_digest],
                 "production_bootstrap":report["packs"]["production"]["native_packaged_processes"]["summary"],
                 "diagnostic_gameplay":report["packs"]["diagnostic"]["native_packaged_processes"]["summary"],
                 "report":str(cfg.output/"G33-packaged-evidence.json")}
