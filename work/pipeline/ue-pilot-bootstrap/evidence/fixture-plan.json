@@ -1,0 +1,91 @@
+{
+  "base": "be942a2dde57232413cd92770fc3d3f1032d11c0",
+  "negative": {
+    "bytes": 2350618,
+    "factor_applied_to_mm_source": "1.0",
+    "file": "SM_F02_WrongUnits.obj",
+    "obj_coordinate_bounds": {
+      "max": [
+        120.0,
+        60.0,
+        40.0
+      ],
+      "min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        120.0,
+        60.0,
+        40.0
+      ]
+    },
+    "sha256": "f86848a4e95dca315512b8f363bd6247940a5188721d60c50dd654024a17080f"
+  },
+  "positive": {
+    "bytes": 2269367,
+    "factor_applied_to_mm_source": "0.1",
+    "file": "SM_F02_Positive.obj",
+    "obj_coordinate_bounds": {
+      "max": [
+        12.0,
+        6.0,
+        4.0
+      ],
+      "min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        12.0,
+        6.0,
+        4.0
+      ]
+    },
+    "sha256": "f5dde013a653317bedf300f4ad409ffa8096c68995e77b294e280e0f793d9ba4"
+  },
+  "receiver_contract": {
+    "component_tolerance_cm": 0.01,
+    "expected_negative_size_in_authored_axis_order": [
+      120,
+      60,
+      40
+    ],
+    "expected_positive_size_in_authored_axis_order": [
+      12,
+      6,
+      4
+    ],
+    "units": "cm"
+  },
+  "scope": "Offline OBJ preparation only; Unreal import and readback not run.",
+  "source": {
+    "bounds_mm": {
+      "max": [
+        120.0,
+        60.0,
+        40.0
+      ],
+      "min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        120.0,
+        60.0,
+        40.0
+      ]
+    },
+    "bytes": 2260895,
+    "git_blob": "b9f82d3d30ddc4b4de22eddf75b290e97fafc1e8",
+    "path": "DOT-FPS-Production-v7/primitives/bench/jamb.obj",
+    "sha256": "a01954b69bd29b625411d3ca8ec9121cbf9b1d130d3da91effa0bb70d730b1ad"
+  },
+  "topology_in_both_before_import": {
+    "triangles": 59760,
+    "vertices": 29882
+  }
+}
