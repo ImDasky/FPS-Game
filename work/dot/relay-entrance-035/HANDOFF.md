@@ -3,6 +3,10 @@
 **Decision: HOLD. Baseline confirmed; no candidate integrated.**
 Pinned source and rollback: `be942a2dde57232413cd92770fc3d3f1032d11c0`. Work stays on `work/relay-entrance-035`; main, the original scene, stock, and approval records are unchanged.
 
+## Main is read-only until Ben approves
+
+All six lanes work in isolated scratch or local worktrees. The integrator records reviewable progress only on `work/relay-entrance-035`. Do not push, merge, or apply anything to `main` unless Ben has personally verified the proposed changes and explicitly approved integrating that revision. A passing test or a review by another worker is not permission.
+
 ## First checkpoint
 - Receiver: the concrete panel beside the two-button control box, between the ribbed door jamb and first barred window. Initial candidate scope: one short edge at the existing 6 mm panel joint; keep control hardware, opening, route and surrounding scene fixed.
 - Use [Relay Entry](../../../Range/contact/plates/relay-Entry.png) for the approach, [the original brick](../../../DOT-FPS-Production-v7/examples/relief-main.png) for physical quality, and [the placement proof](../../../Range/contact/proof.json) as the regression baseline. Relay Edge is the screen test, not this wall.
