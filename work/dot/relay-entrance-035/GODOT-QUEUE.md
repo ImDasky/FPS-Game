@@ -26,3 +26,11 @@ Only root integrates, exclusively on `work/relay-entrance-035`. Main is read-onl
 - G10: obtain actual human route/readability and complete-match evidence, set target budgets, and make a reviewable pilot. Do not expand visual scope before the first playable slice; preserve the held Relay seam until concrete review evidence justifies revision.
 
 The v7 dependency graph and human checks remain authoritative. When a lane is genuinely blocked, record the dependency and assign only work that advances a ready milestone. A compile, detached test or render is not a playable build or sign-off.
+
+## Checkpoint: executable Relay source pilot
+
+- G06/G15 independently replayed offline native walking and controls in the assembled entry scene. W/S tests use synthetic events, not a person or hardware; stock right side shows a real proxy collision and sideways deflection.
+- G08-prep reproduced one authority and two passive local clients. Bodies spawned on authored markers, stayed grounded, and cleared in terminal state. No client steering or rendered clients yet; G16 is assigned for minimal server-owned movement with each client controlling only its body.
+- G12 captures a provisional objective in two distinct local rounds in 237 ticks. A physical route blocker prevents access and fails the intended gates. Does not ship teams, a live multiplayer mode or human acceptance; G18 independent check assigned.
+- G11 found no matching Linux debug/release export templates. Source execution passed; no exported executable. Do not claim F03 complete.
+- G14/17 are preparing and independently checking a visual-only Relay facade transfer without changing graybox collision. G13 resets remain in work. No native Godot screenshot validated: display creation was blocked.

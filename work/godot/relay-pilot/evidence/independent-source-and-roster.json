@@ -1,0 +1,50 @@
+{
+  "native_connection_records": {
+    "clean_exits": 3,
+    "distinct_loopback_udp_sockets": 3,
+    "independent_processes": 3,
+    "offline_disagreeing_roster_rejected": true,
+    "successful_client_receipts": 2
+  },
+  "native_import_checked_against_source_solid": {
+    "control": {
+      "native_volume_difference_mm3": 0.00023462699027732015,
+      "obj_sha256": "a97c26e26bc447ba7dfd848376d5806a60876f54784b88fab1ef75f2f68c19ba",
+      "signed_column_integral_mm3": 288000.0,
+      "source_boundary_edge_count": 89640,
+      "source_bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          120.0,
+          60.0,
+          40.0
+        ]
+      ],
+      "triangles": 59760
+    },
+    "jamb": {
+      "native_volume_difference_mm3": 0.0003332457854412496,
+      "obj_sha256": "a01954b69bd29b625411d3ca8ec9121cbf9b1d130d3da91effa0bb70d730b1ad",
+      "signed_column_integral_mm3": 287469.6991984362,
+      "source_boundary_edge_count": 89640,
+      "source_bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          120.0,
+          60.0,
+          40.0
+        ]
+      ],
+      "triangles": 59760
+    }
+  },
+  "scope": "Transfer bench and two loopback clients only; not the live Relay scene, human play, export or 20-player tests."
+}

@@ -1,0 +1,207 @@
+{
+  "task": "G05",
+  "state": "two-client loopback source-fixture smoke passed",
+  "engine": "4.8-stable (official)",
+  "transport": "Godot high-level ENet/UDP; headless Linux; no wildcard bind",
+  "processes": [
+    {
+      "process": 0,
+      "pid": 8,
+      "role": "authority",
+      "bound": [
+        [
+          "127.0.0.1",
+          48015
+        ]
+      ]
+    },
+    {
+      "process": 1,
+      "pid": 15,
+      "role": "client",
+      "bound": [
+        [
+          "127.0.0.1",
+          38629
+        ]
+      ]
+    },
+    {
+      "process": 2,
+      "pid": 22,
+      "role": "client",
+      "bound": [
+        [
+          "127.0.0.1",
+          43530
+        ]
+      ]
+    }
+  ],
+  "observed_participants": [
+    94455777,
+    245509016
+  ],
+  "exit_codes": [
+    0,
+    0,
+    0
+  ],
+  "events": [
+    [
+      {
+        "address": "127.0.0.1",
+        "build": "g05.1",
+        "engine": "4.8-stable (official)",
+        "event": "bound",
+        "map": "relay-bootstrap-fixture",
+        "port": 48015,
+        "role": "authority"
+      },
+      {
+        "build": "g05.1",
+        "event": "ready",
+        "id": 1,
+        "map": "relay-bootstrap-fixture",
+        "role": "authority"
+      },
+      {
+        "event": "peer_ready",
+        "id": 94455777,
+        "role": "authority"
+      },
+      {
+        "event": "peer_ready",
+        "id": 245509016,
+        "role": "authority"
+      },
+      {
+        "build": "g05.1",
+        "event": "roster",
+        "ids": [
+          94455777,
+          245509016
+        ],
+        "map": "relay-bootstrap-fixture",
+        "role": "authority"
+      },
+      {
+        "event": "receipt",
+        "id": 94455777,
+        "role": "authority"
+      },
+      {
+        "event": "receipt",
+        "id": 245509016,
+        "role": "authority"
+      },
+      {
+        "event": "all_seen",
+        "ids": [
+          94455777,
+          245509016
+        ],
+        "role": "authority"
+      },
+      {
+        "event": "peer_left",
+        "id": 94455777,
+        "role": "authority"
+      },
+      {
+        "event": "peer_left",
+        "id": 245509016,
+        "role": "authority"
+      },
+      {
+        "code": 0,
+        "event": "exit",
+        "reason": "both clients released",
+        "role": "authority"
+      }
+    ],
+    [
+      {
+        "address": "127.0.0.1",
+        "build": "g05.1",
+        "engine": "4.8-stable (official)",
+        "event": "bound",
+        "map": "relay-bootstrap-fixture",
+        "port": 38629,
+        "role": "client"
+      },
+      {
+        "authority": 1,
+        "event": "connected",
+        "id": 245509016,
+        "role": "client"
+      },
+      {
+        "build": "g05.1",
+        "event": "roster",
+        "ids": [
+          94455777,
+          245509016
+        ],
+        "map": "relay-bootstrap-fixture",
+        "role": "client"
+      },
+      {
+        "event": "released",
+        "id": 245509016,
+        "role": "client"
+      },
+      {
+        "code": 0,
+        "event": "exit",
+        "reason": "released by authority",
+        "role": "client"
+      }
+    ],
+    [
+      {
+        "address": "127.0.0.1",
+        "build": "g05.1",
+        "engine": "4.8-stable (official)",
+        "event": "bound",
+        "map": "relay-bootstrap-fixture",
+        "port": 43530,
+        "role": "client"
+      },
+      {
+        "authority": 1,
+        "event": "connected",
+        "id": 94455777,
+        "role": "client"
+      },
+      {
+        "build": "g05.1",
+        "event": "roster",
+        "ids": [
+          94455777,
+          245509016
+        ],
+        "map": "relay-bootstrap-fixture",
+        "role": "client"
+      },
+      {
+        "event": "released",
+        "id": 94455777,
+        "role": "client"
+      },
+      {
+        "code": 0,
+        "event": "exit",
+        "reason": "released by authority",
+        "role": "client"
+      }
+    ]
+  ],
+  "planted_control": "duplicate client roster in offline record rejected",
+  "limits": [
+    "no exported game or dedicated-server package",
+    "no gameplay scene or replicated movement",
+    "no 20-player load, latency, bandwidth or fairness result",
+    "no plan gate promoted"
+  ]
+}
