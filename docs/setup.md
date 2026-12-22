@@ -14,6 +14,7 @@ Start from the [checkout instructions](../README.md). Use Git LFS and a GitHub a
 Run from the checkout root. The empty exclude pattern avoids inheriting an unrelated exclusion during full hydration.
 
 ```sh
+git lfs install --local
 git lfs ls-files
 git lfs pull --include="DOT-FPS-Production-v7/**"
 git lfs pull --include="Range/**,Workshop/Forge-Library.blend,DOT-FPS-Production-v7/examples/**"
@@ -39,7 +40,7 @@ node Range/check.cjs
 
 Full historical verification runs `.venv/bin/python -B Continuity/audit.py` in a **disposable fully hydrated checkout**. This script regenerates two indexes. Compare the result with the original. For Blender proof use the individual [Range](../Range/README.md), [Forge](../Workshop/README.md), [Mill](../Refinement/README.md) and [remediation](../DOT-FPS-Production-v7/remediation/README.md) procedures. Avoid rebuilding into the reference checkout. Isolate outputs per agent.
 
-If a file appears tiny, run `git lfs pull --include="relative/path"`, check the remote and compare its checksum. A missing LFS object, unavailable reference or unrun engine test must be recorded as unresolved. Never repair an import by substituting a similar asset or accepting a screenshot as mesh evidence.
+The clean local restore test reproduced every imported byte and all 54 historical deliverables. Without Git LFS configured, the Git tree check alone succeeded while the full check caught 138 unhydrated paths. If Git reports that it skipped checkout, run `git lfs install --local` in this clone and repeat the pull. If a file appears tiny, run `git lfs pull --include="relative/path"`, check the remote and compare its checksum. A missing LFS object, unavailable reference or unrun engine test must be recorded as unresolved. Never repair an import by substituting a similar asset or accepting a screenshot as mesh evidence.
 
 ## Adding game files later
 
