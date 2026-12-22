@@ -15,8 +15,8 @@ From the checkout root with Blender 4.3.2 (new output directory each time):
 sidecar=work/dot/relay-entrance-035/r1
 out=$(mktemp -d)
 blender -b --factory-startup --disable-autoexec -t 4 --python-exit-code 1 -P "$sidecar/build_fixture.py" -- --repo . --out "$out"
-blender -b "$out/relay-arris-fixture.blend" --disable-autoexec -t 4 --python-exit-code 1 -P "$sidecar/measure.py" -- --out "$out"
-blender -b "$out/relay-arris-fixture.blend" --disable-autoexec -t 4 --python-exit-code 1 -P "$sidecar/render.py" -- --out "$out/plates" --views reach-left reach-right
+blender --disable-autoexec -b "$out/relay-arris-fixture.blend" -t 4 --python-exit-code 1 -P "$sidecar/measure.py" -- --out "$out/geometry.json"
+blender --disable-autoexec -b "$out/relay-arris-fixture.blend" -t 4 --python-exit-code 1 -P "$sidecar/render.py" -- --out "$out/plates" --views reach-left reach-right
 blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 1 -P "$sidecar/qa/fixture_audit.py" -- . "$out/relay-arris-fixture.blend"
 ```
 
