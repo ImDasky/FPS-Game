@@ -1,0 +1,29 @@
+{
+  "schema": "fps-game/f03-static/v1",
+  "mode": "runner_availability",
+  "status": "blocked",
+  "planner_acceptance": false,
+  "planner_state_written": false,
+  "engine_executed": false,
+  "cannot_attest": [
+    "F02 authorization/acceptance or licensing",
+    "fidelity of externally authored clean-run, platform and target declarations",
+    "engine extraction of native receipt semantics, compilation, or target execution",
+    "N01 readiness, N02 roster, gameplay or transfer"
+  ],
+  "issues": [
+    {
+      "code": "BUILD_TOOL_NOT_FOUND_IN_CHECKED_LOCATIONS"
+    },
+    {
+      "code": "PROJECT_DESCRIPTOR_MISSING"
+    },
+    {
+      "code": "OUTPUT_DIRECTORY_MISSING"
+    }
+  ],
+  "build_tool_path_supplied": false,
+  "path_tool_candidate_present": false,
+  "project_path_supplied": false,
+  "output_path_supplied": false
+}

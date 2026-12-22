@@ -1,0 +1,278 @@
+{
+  "source_revision": "be942a2dde57232413cd92770fc3d3f1032d11c0",
+  "review_cutoff": "b635fe85a64065c718061c0e7796f20444e90c0a",
+  "scope": "Default unapproved planner state: read-only replay, no synthetic acceptance or state file. This is not a signed readiness record.",
+  "input_pins": {
+    "DOT-FPS-Production-v7/pilot.json": {
+      "git_blob": "5bdc8cf1ea4d26045870fad19a8d45ff89e5a3a8",
+      "sha256": "aa0128290b927e132b02fba9ab676567cc48e5c2cc6fe4c6ed348f634649db46"
+    },
+    "DOT-FPS-Production-v7/dot.py": {
+      "git_blob": "d2608ea7f7e8159c6c3e8b804151a48a2f99b4c7",
+      "sha256": "ccdd3765f4eef131abd410b6e79bd9305b903b33663a687c63cf934795b50eb3"
+    }
+  },
+  "totals": {
+    "planned": 385,
+    "accepted": 0,
+    "open_reference_questions": 78
+  },
+  "next": [
+    "F01",
+    "F02"
+  ],
+  "stages": {
+    "F01": {
+      "id": "F01",
+      "title": "Define the pilot",
+      "requires": [],
+      "challenge": "A beautiful map with no readable route to the objective.",
+      "human": true
+    },
+    "F02": {
+      "id": "F02",
+      "title": "Verify execution access",
+      "requires": [],
+      "challenge": "A worker claims an editor it cannot open. Run one real import and retrieve its output.",
+      "human": false
+    },
+    "F03": {
+      "id": "F03",
+      "title": "Pin the toolchain",
+      "requires": [
+        "F02"
+      ],
+      "challenge": "Clean build without the creator's plugin cache.",
+      "human": false,
+      "all_predecessors": [
+        "F02"
+      ],
+      "inspect_dispatch": false
+    },
+    "F04": {
+      "id": "F04",
+      "title": "Specify measurement conditions",
+      "requires": [
+        "F01",
+        "F02"
+      ],
+      "challenge": "Report percentiles on a saturated encounter, including a slow client. Reject an average-only verdict.",
+      "human": true
+    },
+    "F05": {
+      "id": "F05",
+      "title": "Set the shared scale",
+      "requires": [
+        "F01"
+      ],
+      "challenge": "Overlay the same ruler in model, import, collision and first-person view.",
+      "human": true
+    },
+    "F06": {
+      "id": "F06",
+      "title": "Set the visual target",
+      "requires": [
+        "F01"
+      ],
+      "challenge": "A close-up that looks convincing only in one light. Add the same scene in neutral and opposing light.",
+      "human": true
+    },
+    "F07": {
+      "id": "F07",
+      "title": "Separate workspaces",
+      "requires": [
+        "F03"
+      ],
+      "challenge": "Two writers claim a binary path. Verify that the second reservation fails.",
+      "human": false
+    },
+    "F08": {
+      "id": "F08",
+      "title": "Build a fixed camera fixture",
+      "requires": [
+        "F03",
+        "F05",
+        "F06"
+      ],
+      "challenge": "Alter exposure on one image. The comparison must be rejected before judging surfaces.",
+      "human": false
+    },
+    "F09": {
+      "id": "F09",
+      "title": "Test the evidence pipeline",
+      "requires": [
+        "F07",
+        "F08"
+      ],
+      "challenge": "A missing texture, wrong unit scale and flipped height ramp must each fail independently.",
+      "human": false
+    },
+    "M01": {
+      "id": "M01",
+      "title": "Sketch two route options",
+      "requires": [
+        "P01",
+        "F01"
+      ],
+      "challenge": "Swap sides and identify the first plausible contact on both routes.",
+      "human": true
+    },
+    "M02": {
+      "id": "M02",
+      "title": "Build the cheaper layout hypothesis",
+      "requires": [
+        "M01",
+        "P04"
+      ],
+      "challenge": "Run the graybox with production movement values. Reject routes supported only by editor flight.",
+      "human": false,
+      "all_predecessors": [
+        "F01",
+        "F02",
+        "F03",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "M01",
+        "N01",
+        "N02",
+        "P01",
+        "P02",
+        "P04"
+      ],
+      "inspect_dispatch": false
+    },
+    "M03": {
+      "id": "M03",
+      "title": "Audit sightlines and travel",
+      "requires": [
+        "M02",
+        "P03"
+      ],
+      "challenge": "Check the longest and shortest sightlines while crouching and moving.",
+      "human": false,
+      "all_predecessors": [
+        "F01",
+        "F02",
+        "F03",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "M01",
+        "M02",
+        "N01",
+        "N02",
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "inspect_dispatch": false
+    },
+    "N01": {
+      "id": "N01",
+      "title": "Start the server",
+      "requires": [
+        "F09"
+      ],
+      "challenge": "A server starts but registers the wrong map or build.",
+      "human": false,
+      "all_predecessors": [
+        "F01",
+        "F02",
+        "F03",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09"
+      ],
+      "inspect_dispatch": false
+    },
+    "N02": {
+      "id": "N02",
+      "title": "Connect two clients",
+      "requires": [
+        "N01"
+      ],
+      "challenge": "Replay a connection with inconsistent participant identity. Verify both clients agree on the roster.",
+      "human": false,
+      "all_predecessors": [
+        "F01",
+        "F02",
+        "F03",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "N01"
+      ],
+      "inspect_dispatch": false
+    },
+    "N03": {
+      "id": "N03",
+      "title": "Cap admission at 20",
+      "requires": [
+        "N02"
+      ],
+      "challenge": "Race two join requests for slot 20. Rejected requests cannot leave ghost players.",
+      "human": false
+    },
+    "P01": {
+      "id": "P01",
+      "title": "Build a metric range",
+      "requires": [
+        "F05",
+        "F09"
+      ],
+      "challenge": "A thin trim projects through a clean cover proxy. Overlay the actual imported geometry.",
+      "human": false
+    },
+    "P02": {
+      "id": "P02",
+      "title": "Implement ground movement",
+      "requires": [
+        "P01",
+        "N02"
+      ],
+      "challenge": "Reverse input at a step with delay. Compare owning client, observer and server.",
+      "human": false
+    },
+    "P03": {
+      "id": "P03",
+      "title": "Set camera and crouch",
+      "requires": [
+        "P02"
+      ],
+      "challenge": "A crouch transition intersects ceiling trim or sees over cover before the camera clears it.",
+      "human": false
+    },
+    "P04": {
+      "id": "P04",
+      "title": "Tune sprint transitions",
+      "requires": [
+        "P02"
+      ],
+      "challenge": "Sprint, stop and resume at low and high frame rates. Compare distances.",
+      "human": false
+    },
+    "S01": {
+      "id": "S01",
+      "title": "Compare art and graybox",
+      "requires": [
+        "K08",
+        "K09",
+        "V10",
+        "M12",
+        "site.h_play"
+      ],
+      "challenge": "Compare the same player route before and after dressing. Review both directions and graphics tiers.",
+      "human": false
+    }
+  }
+}
