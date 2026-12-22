@@ -1,5 +1,7 @@
 # DOT · FPS Game
 
+> **Review branch continuation:** Ben selected Godot 4, replacing the historical Unreal proposal below. Use [Dot's active queue](work/dot/relay-entrance-035/GODOT-QUEUE.md) and [Godot v7 profile](work/godot/planner/GODOT-PLAN.md). The original 03.5 art HOLD and approval requirements remain. Keep main unchanged until Ben personally verifies and approves the exact revision.
+
 **Resume at 03.5 on HOLD. Begin with [Relay 05 at first-person distance](Range/Review.html), [the fitted piece](Range/contact/Relay.blend) and [the production record](Range/README.md).** Ben flagged that the ten-site inventory still falls short of the brick. Keep the original modern infantry FPS brief, the 20-player maximum and the BF6/COD quality references attached to each task. Prioritise physical detail and legibility in play. The [150 draft collections](Range/Range-Library.zip) and [ten setting studies](Range/Environments.blend) are exploratory. They have no approval standing.
 
 **Prior 03.5 checkpoint, Freight A, Forge revision.** Open the [Forge review](Workshop/Review.html), [depot](Workshop/Freight-A-Forge.blend), [60-asset library](Workshop/Industrial-Library.zip) and [ten industrial assembly studies](Workshop/Assembly-Studies.blend). See the [build and review notes](Workshop/README.md). The [Mill parent](Refinement/Review.html) and [earlier forecourt trial](Forecourt/Review.html) are preserved.

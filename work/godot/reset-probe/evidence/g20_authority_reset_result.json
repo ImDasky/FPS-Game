@@ -1,0 +1,181 @@
+{
+  "clear_all_final_other_position_error_m": 2.3333425521850497,
+  "clear_all_first_affected_tick": 54,
+  "engine": "4.8-stable (official)",
+  "inputs": {
+    "g03_scene": "5502dda0d7aec2dce03c1f241e2eb14e678e2e865987b5c6b0a37b3d203e2e27",
+    "g04_player": "1e9cf7240105b5e26e66c9f25085c4ce7c3d62346eeb66f25f28e2be5f035f7a",
+    "g08_session": "3bbbcd00f66f44aa7f553827d40760d3d883a6d80a53caaca8a6f0f7f5b9fb65",
+    "g13_checkpoint": "99beb6ceda350a0aea34805a82709928dd38d321f6c6643324caa4773871eae4"
+  },
+  "matched_second_actor_ticks_vs_no_reset": 102,
+  "matched_second_actor_ticks_vs_retained_owner_command": 102,
+  "reports": {
+    "baseline": {
+      "applied_at": 54,
+      "arm": "baseline",
+      "checks": {
+        "active_roster_unchanged_until_end": true,
+        "actual_g08_departure_ends_and_clears_both_bodies": true,
+        "both_move_before_reset": true,
+        "checkpoint_requested_once_outside_physics": true,
+        "departing_actor_pending_checkpoint_never_applies": true,
+        "expected_reset_count_only_for_selected_owner": true,
+        "fresh_actor_intent_moves_after_checkpoint_window": true,
+        "fresh_command_accepted_after_checkpoint_window": true,
+        "immutable_slots_use_authored_left_and_right": true,
+        "local_authority_only": true,
+        "non_reset_actor_continues_through_owner_idle_window": true,
+        "old_intent_does_not_restart_reset_actor": true,
+        "one_ready_does_not_create_body": true,
+        "only_host_tick_drives_bodies": true,
+        "only_other_player_normal_step_on_checkpoint_tick": true,
+        "only_two_known_intents_accepted": true,
+        "other_continues_at_separate_intended_speed_on_reset_tick": true,
+        "queue_does_not_move_or_clear_until_physics": true,
+        "removed_owner_cannot_queue_checkpoints": true,
+        "reset_actor_cached_intent_cleared": true,
+        "reset_actor_pitch_and_velocity_cleared": true,
+        "reset_actor_reseated_at_its_own_marker": true,
+        "reset_applied_only_at_next_physics_tick": true,
+        "unknown_peer_cannot_queue_checkpoint": true,
+        "unrelated_actor_intent_not_cleared": true,
+        "unrelated_actor_pose_and_velocity_untouched_at_reset": true
+      },
+      "counts": {
+        "11": 1,
+        "29": 0
+      },
+      "metrics": {
+        "fresh_owner_displacement_m": 0.700009346008301,
+        "other_motion_on_reset_tick_m": 0.0500001907348633,
+        "other_progress_during_owner_idle_m": 1.25000476837158,
+        "owner_drift_before_fresh_command_m": 0.0
+      },
+      "queued_at": 53,
+      "second_trace_102_ticks_sha256": "dfc63c96a163cfcef9a979fca2a29f0f78202825ee5a910e8e370afba4f99af7",
+      "status": "PASS"
+    },
+    "clear-all-commands": {
+      "applied_at": 54,
+      "arm": "clear-all-commands",
+      "checks": {
+        "active_roster_unchanged_until_end": true,
+        "actual_g08_departure_ends_and_clears_both_bodies": true,
+        "both_move_before_reset": true,
+        "checkpoint_requested_once_outside_physics": true,
+        "departing_actor_pending_checkpoint_never_applies": true,
+        "expected_reset_count_only_for_selected_owner": true,
+        "fresh_actor_intent_moves_after_checkpoint_window": true,
+        "fresh_command_accepted_after_checkpoint_window": true,
+        "immutable_slots_use_authored_left_and_right": true,
+        "local_authority_only": true,
+        "non_reset_actor_continues_through_owner_idle_window": false,
+        "old_intent_does_not_restart_reset_actor": true,
+        "one_ready_does_not_create_body": true,
+        "only_host_tick_drives_bodies": true,
+        "only_other_player_normal_step_on_checkpoint_tick": true,
+        "only_two_known_intents_accepted": true,
+        "other_continues_at_separate_intended_speed_on_reset_tick": false,
+        "queue_does_not_move_or_clear_until_physics": true,
+        "removed_owner_cannot_queue_checkpoints": true,
+        "reset_actor_cached_intent_cleared": true,
+        "reset_actor_pitch_and_velocity_cleared": true,
+        "reset_actor_reseated_at_its_own_marker": true,
+        "reset_applied_only_at_next_physics_tick": true,
+        "unknown_peer_cannot_queue_checkpoint": true,
+        "unrelated_actor_intent_not_cleared": false,
+        "unrelated_actor_pose_and_velocity_untouched_at_reset": true
+      },
+      "counts": {
+        "11": 1,
+        "29": 0
+      },
+      "metrics": {
+        "fresh_owner_displacement_m": 0.700009346008301,
+        "other_motion_on_reset_tick_m": 0.0411109924316406,
+        "other_progress_during_owner_idle_m": 0.0755558013916016,
+        "owner_drift_before_fresh_command_m": 0.0
+      },
+      "queued_at": 53,
+      "second_trace_102_ticks_sha256": "bae19de5d91c37dca842b44e39c92a4283949ed17941a43dd69ff03e4b4bf726",
+      "status": "FAIL"
+    },
+    "no-reset": {
+      "applied_at": -1,
+      "arm": "no-reset",
+      "checks": {
+        "active_roster_unchanged_until_end": true,
+        "actual_g08_departure_ends_and_clears_both_bodies": true,
+        "both_move_before_reset": true,
+        "departing_actor_pending_checkpoint_never_applies": true,
+        "expected_reset_count_only_for_selected_owner": true,
+        "fresh_actor_intent_moves_after_checkpoint_window": true,
+        "fresh_command_accepted_after_checkpoint_window": true,
+        "immutable_slots_use_authored_left_and_right": true,
+        "local_authority_only": true,
+        "one_ready_does_not_create_body": true,
+        "only_host_tick_drives_bodies": true,
+        "only_two_known_intents_accepted": true,
+        "removed_owner_cannot_queue_checkpoints": true
+      },
+      "counts": {
+        "11": 0,
+        "29": 0
+      },
+      "metrics": {
+        "fresh_owner_displacement_m": 0.816725730895996
+      },
+      "queued_at": 53,
+      "second_trace_102_ticks_sha256": "dfc63c96a163cfcef9a979fca2a29f0f78202825ee5a910e8e370afba4f99af7",
+      "status": "PASS"
+    },
+    "retain-old-command": {
+      "applied_at": 54,
+      "arm": "retain-old-command",
+      "checks": {
+        "active_roster_unchanged_until_end": true,
+        "actual_g08_departure_ends_and_clears_both_bodies": true,
+        "both_move_before_reset": true,
+        "checkpoint_requested_once_outside_physics": true,
+        "departing_actor_pending_checkpoint_never_applies": true,
+        "expected_reset_count_only_for_selected_owner": true,
+        "fresh_actor_intent_moves_after_checkpoint_window": true,
+        "fresh_command_accepted_after_checkpoint_window": true,
+        "immutable_slots_use_authored_left_and_right": true,
+        "local_authority_only": true,
+        "non_reset_actor_continues_through_owner_idle_window": true,
+        "old_intent_does_not_restart_reset_actor": false,
+        "one_ready_does_not_create_body": true,
+        "only_host_tick_drives_bodies": true,
+        "only_other_player_normal_step_on_checkpoint_tick": true,
+        "only_two_known_intents_accepted": true,
+        "other_continues_at_separate_intended_speed_on_reset_tick": true,
+        "queue_does_not_move_or_clear_until_physics": true,
+        "removed_owner_cannot_queue_checkpoints": true,
+        "reset_actor_cached_intent_cleared": false,
+        "reset_actor_pitch_and_velocity_cleared": true,
+        "reset_actor_reseated_at_its_own_marker": true,
+        "reset_applied_only_at_next_physics_tick": true,
+        "unknown_peer_cannot_queue_checkpoint": true,
+        "unrelated_actor_intent_not_cleared": true,
+        "unrelated_actor_pose_and_velocity_untouched_at_reset": true
+      },
+      "counts": {
+        "11": 1,
+        "29": 0
+      },
+      "metrics": {
+        "fresh_owner_displacement_m": 0.833332538604736,
+        "other_motion_on_reset_tick_m": 0.0500001907348633,
+        "other_progress_during_owner_idle_m": 1.25000476837158,
+        "owner_drift_before_fresh_command_m": 1.36666774749756
+      },
+      "queued_at": 53,
+      "second_trace_102_ticks_sha256": "dfc63c96a163cfcef9a979fca2a29f0f78202825ee5a910e8e370afba4f99af7",
+      "status": "FAIL"
+    }
+  },
+  "scope": "one OfflineMultiplayerPeer authority; two G08 CharacterBody3D actors; no network peers, RPCs or real input",
+  "status": "pass"
+}

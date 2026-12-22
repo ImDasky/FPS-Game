@@ -1,0 +1,38 @@
+{
+  "offline_negative_controls": {
+    "swapped_remote_poses": "client final transform differs for a peer",
+    "wrong_input_duration": "did not end at rest according to input timings"
+  },
+  "positive": {
+    "both_clients_match_both_server_bodies": true,
+    "clean_loopback_sockets_and_exits": 3,
+    "matched_final_frame": 20,
+    "motion_law": {
+      "accel_m_s2": 24.0,
+      "brake_m_s2": 32.0,
+      "physics_hz": 60.0,
+      "speed_m_s": 4.0
+    },
+    "server_phases": [
+      {
+        "active_error_m": 1.1274549667206202e-06,
+        "active_input_ticks": 16,
+        "braking_ticks": 8,
+        "idle_drift_m": 0.0,
+        "observed_travel_m": 0.9844455718994105,
+        "predicted_travel_m": 0.9844444444444445,
+        "slot": 0
+      },
+      {
+        "active_error_m": 4.1219922741753123e-07,
+        "active_input_ticks": 16,
+        "braking_ticks": 8,
+        "idle_drift_m": 0.0,
+        "observed_travel_m": 0.984444856643672,
+        "predicted_travel_m": 0.9844444444444445,
+        "slot": 1
+      }
+    ]
+  },
+  "scope": "Real Godot same-host network and physics, scripted normal axes, two actors only. No full round, prediction/reconciliation, performance or hardware-input claim."
+}

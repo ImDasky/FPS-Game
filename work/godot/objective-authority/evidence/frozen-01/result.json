@@ -1,0 +1,840 @@
+{
+  "task": "G19-frozen",
+  "inputs": {
+    "project.godot": "54beedf0df80b3f7bcfe912c0e8a04e672a721f5b4797f494c6da2e43f3f8a34",
+    "authority_prep/relay_session.gd": "3bbbcd00f66f44aa7f553827d40760d3d883a6d80a53caaca8a6f0f7f5b9fb65",
+    "objective/relay_objective.gd": "3e08f265d4ab56273b580f38d7e1837c1102858820def11e7874a6da64a47e8f",
+    "authority/relay_objective_authority.gd": "a8c30d6c62eaf84b66f487e96b7a20afa96f75728daa2dd6b5153b46cb817ff0",
+    "tests/relay_objective_authority_smoke.gd": "ba7c42dcd966361ab7a087fafc1a8076b43974b7931cfd2434128c821cbc3696",
+    "tests/relay_objective_authority_smoke.tscn": "173dffdc54414b11c5229a13e5840f96afa4b30e07c8f4577dd00480d6c6a661",
+    "scenes/relay_slice.tscn": "5502dda0d7aec2dce03c1f241e2eb14e678e2e865987b5c6b0a37b3d203e2e27",
+    "player/relay_player.tscn": "6692fda46f00568f8713e1bd462920eadb1478a6a3f5be14ee8d08fcf0d875e6",
+    "player/relay_player.gd": "1e9cf7240105b5e26e66c9f25085c4ce7c3d62346eeb66f25f28e2be5f035f7a"
+  },
+  "runs": {
+    "candidate": {
+      "exit": 0,
+      "result": {
+        "checks": {
+          "disconnected_contender_ends_instead_of_free_score": true,
+          "fixture_clock_guards_do_not_mutate": true,
+          "g08_two_authored_bodies_registered": true,
+          "neutral_frozen_at_real_starts": true,
+          "no_reassignment_and_one_score_from_authority": true,
+          "one_ready_cannot_score": true,
+          "only_explicit_host_team_policy": true,
+          "provisional_team2_holding_at_last_tick": true,
+          "reject_active_roster_without_every_body": true,
+          "replica_cannot_sample": true,
+          "same_authority_tick_contested_instead_of_award": true,
+          "score_is_read_only_and_no_second_award": true,
+          "source_receiving_zone_at_endcenter": true,
+          "teams_from_copied_server_policy_not_peer_order_formula": true,
+          "terminal_capture_has_no_ghost_bodies": true,
+          "unsampled_terminal_does_not_invent_occupancy": true,
+          "waiting_cannot_sample": true
+        },
+        "engine": "4.8-stable (official)",
+        "f01_human_review": false,
+        "live_multiplayer_score_exercised": false,
+        "measured": {
+          "authority_timeline": [
+            {
+              "hold_ticks": 0,
+              "holding_team": 0,
+              "objective_phase": "neutral",
+              "round_id": 17,
+              "score_team1": 0,
+              "score_team2": 0,
+              "server_tick": 100,
+              "session_phase": "active",
+              "team1_present": 0,
+              "team2_present": 0,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 0
+            },
+            {
+              "hold_ticks": 1,
+              "holding_team": 2,
+              "objective_phase": "holding",
+              "round_id": 17,
+              "score_team1": 0,
+              "score_team2": 0,
+              "server_tick": 101,
+              "session_phase": "active",
+              "team1_present": 0,
+              "team2_present": 1,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 0
+            },
+            {
+              "hold_ticks": 2,
+              "holding_team": 2,
+              "objective_phase": "holding",
+              "round_id": 17,
+              "score_team1": 0,
+              "score_team2": 0,
+              "server_tick": 102,
+              "session_phase": "active",
+              "team1_present": 0,
+              "team2_present": 1,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 0
+            },
+            {
+              "hold_ticks": 2,
+              "holding_team": 2,
+              "objective_phase": "contested",
+              "round_id": 17,
+              "score_team1": 0,
+              "score_team2": 0,
+              "server_tick": 103,
+              "session_phase": "active",
+              "team1_present": 1,
+              "team2_present": 1,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 0
+            },
+            {
+              "hold_ticks": 1,
+              "holding_team": 1,
+              "objective_phase": "holding",
+              "round_id": 17,
+              "score_team1": 0,
+              "score_team2": 0,
+              "server_tick": 104,
+              "session_phase": "active",
+              "team1_present": 1,
+              "team2_present": 0,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 0
+            },
+            {
+              "hold_ticks": 2,
+              "holding_team": 1,
+              "objective_phase": "holding",
+              "round_id": 17,
+              "score_team1": 0,
+              "score_team2": 0,
+              "server_tick": 105,
+              "session_phase": "active",
+              "team1_present": 1,
+              "team2_present": 0,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 0
+            },
+            {
+              "hold_ticks": 3,
+              "holding_team": 1,
+              "objective_phase": "captured",
+              "round_id": 17,
+              "score_team1": 1,
+              "score_team2": 0,
+              "server_tick": 106,
+              "session_phase": "active",
+              "team1_present": 1,
+              "team2_present": 0,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 1
+            },
+            {
+              "hold_ticks": 3,
+              "holding_team": 1,
+              "objective_phase": "captured",
+              "round_id": 17,
+              "score_team1": 1,
+              "score_team2": 0,
+              "server_tick": 106,
+              "session_phase": "ended",
+              "team1_present": 0,
+              "team2_present": 0,
+              "teams": [],
+              "terminal_reason": "frozen objective complete",
+              "winner": 1
+            }
+          ],
+          "awards": [
+            {
+              "hold_ticks": 3,
+              "holding_team": 1,
+              "objective_phase": "captured",
+              "round_id": 17,
+              "score_team1": 1,
+              "score_team2": 0,
+              "server_tick": 106,
+              "session_phase": "active",
+              "team1_present": 1,
+              "team2_present": 0,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 1
+            }
+          ],
+          "disconnect_control": [
+            {
+              "hold_ticks": 0,
+              "holding_team": 0,
+              "objective_phase": "contested",
+              "round_id": 23,
+              "score_team1": 0,
+              "score_team2": 0,
+              "server_tick": 880,
+              "session_phase": "active",
+              "team1_present": 1,
+              "team2_present": 1,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 0
+            },
+            {
+              "hold_ticks": 0,
+              "holding_team": 0,
+              "objective_phase": "contested",
+              "round_id": 23,
+              "score_team1": 0,
+              "score_team2": 0,
+              "server_tick": 880,
+              "session_phase": "ended",
+              "team1_present": 0,
+              "team2_present": 0,
+              "teams": [],
+              "terminal_reason": "participant left",
+              "winner": 0
+            }
+          ]
+        },
+        "pass": true,
+        "planted_outside_both": false
+      }
+    },
+    "repeat": {
+      "exit": 0,
+      "result": {
+        "checks": {
+          "disconnected_contender_ends_instead_of_free_score": true,
+          "fixture_clock_guards_do_not_mutate": true,
+          "g08_two_authored_bodies_registered": true,
+          "neutral_frozen_at_real_starts": true,
+          "no_reassignment_and_one_score_from_authority": true,
+          "one_ready_cannot_score": true,
+          "only_explicit_host_team_policy": true,
+          "provisional_team2_holding_at_last_tick": true,
+          "reject_active_roster_without_every_body": true,
+          "replica_cannot_sample": true,
+          "same_authority_tick_contested_instead_of_award": true,
+          "score_is_read_only_and_no_second_award": true,
+          "source_receiving_zone_at_endcenter": true,
+          "teams_from_copied_server_policy_not_peer_order_formula": true,
+          "terminal_capture_has_no_ghost_bodies": true,
+          "unsampled_terminal_does_not_invent_occupancy": true,
+          "waiting_cannot_sample": true
+        },
+        "engine": "4.8-stable (official)",
+        "f01_human_review": false,
+        "live_multiplayer_score_exercised": false,
+        "measured": {
+          "authority_timeline": [
+            {
+              "hold_ticks": 0,
+              "holding_team": 0,
+              "objective_phase": "neutral",
+              "round_id": 17,
+              "score_team1": 0,
+              "score_team2": 0,
+              "server_tick": 100,
+              "session_phase": "active",
+              "team1_present": 0,
+              "team2_present": 0,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 0
+            },
+            {
+              "hold_ticks": 1,
+              "holding_team": 2,
+              "objective_phase": "holding",
+              "round_id": 17,
+              "score_team1": 0,
+              "score_team2": 0,
+              "server_tick": 101,
+              "session_phase": "active",
+              "team1_present": 0,
+              "team2_present": 1,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 0
+            },
+            {
+              "hold_ticks": 2,
+              "holding_team": 2,
+              "objective_phase": "holding",
+              "round_id": 17,
+              "score_team1": 0,
+              "score_team2": 0,
+              "server_tick": 102,
+              "session_phase": "active",
+              "team1_present": 0,
+              "team2_present": 1,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 0
+            },
+            {
+              "hold_ticks": 2,
+              "holding_team": 2,
+              "objective_phase": "contested",
+              "round_id": 17,
+              "score_team1": 0,
+              "score_team2": 0,
+              "server_tick": 103,
+              "session_phase": "active",
+              "team1_present": 1,
+              "team2_present": 1,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 0
+            },
+            {
+              "hold_ticks": 1,
+              "holding_team": 1,
+              "objective_phase": "holding",
+              "round_id": 17,
+              "score_team1": 0,
+              "score_team2": 0,
+              "server_tick": 104,
+              "session_phase": "active",
+              "team1_present": 1,
+              "team2_present": 0,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 0
+            },
+            {
+              "hold_ticks": 2,
+              "holding_team": 1,
+              "objective_phase": "holding",
+              "round_id": 17,
+              "score_team1": 0,
+              "score_team2": 0,
+              "server_tick": 105,
+              "session_phase": "active",
+              "team1_present": 1,
+              "team2_present": 0,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 0
+            },
+            {
+              "hold_ticks": 3,
+              "holding_team": 1,
+              "objective_phase": "captured",
+              "round_id": 17,
+              "score_team1": 1,
+              "score_team2": 0,
+              "server_tick": 106,
+              "session_phase": "active",
+              "team1_present": 1,
+              "team2_present": 0,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 1
+            },
+            {
+              "hold_ticks": 3,
+              "holding_team": 1,
+              "objective_phase": "captured",
+              "round_id": 17,
+              "score_team1": 1,
+              "score_team2": 0,
+              "server_tick": 106,
+              "session_phase": "ended",
+              "team1_present": 0,
+              "team2_present": 0,
+              "teams": [],
+              "terminal_reason": "frozen objective complete",
+              "winner": 1
+            }
+          ],
+          "awards": [
+            {
+              "hold_ticks": 3,
+              "holding_team": 1,
+              "objective_phase": "captured",
+              "round_id": 17,
+              "score_team1": 1,
+              "score_team2": 0,
+              "server_tick": 106,
+              "session_phase": "active",
+              "team1_present": 1,
+              "team2_present": 0,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 1
+            }
+          ],
+          "disconnect_control": [
+            {
+              "hold_ticks": 0,
+              "holding_team": 0,
+              "objective_phase": "contested",
+              "round_id": 23,
+              "score_team1": 0,
+              "score_team2": 0,
+              "server_tick": 880,
+              "session_phase": "active",
+              "team1_present": 1,
+              "team2_present": 1,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 0
+            },
+            {
+              "hold_ticks": 0,
+              "holding_team": 0,
+              "objective_phase": "contested",
+              "round_id": 23,
+              "score_team1": 0,
+              "score_team2": 0,
+              "server_tick": 880,
+              "session_phase": "ended",
+              "team1_present": 0,
+              "team2_present": 0,
+              "teams": [],
+              "terminal_reason": "participant left",
+              "winner": 0
+            }
+          ]
+        },
+        "pass": true,
+        "planted_outside_both": false
+      }
+    },
+    "planted": {
+      "exit": 1,
+      "result": {
+        "checks": {
+          "disconnected_contender_ends_instead_of_free_score": true,
+          "fixture_clock_guards_do_not_mutate": true,
+          "g08_two_authored_bodies_registered": true,
+          "neutral_frozen_at_real_starts": true,
+          "no_reassignment_and_one_score_from_authority": true,
+          "one_ready_cannot_score": true,
+          "only_explicit_host_team_policy": true,
+          "provisional_team2_holding_at_last_tick": true,
+          "reject_active_roster_without_every_body": true,
+          "replica_cannot_sample": true,
+          "same_authority_tick_contested_instead_of_award": false,
+          "score_is_read_only_and_no_second_award": true,
+          "source_receiving_zone_at_endcenter": true,
+          "teams_from_copied_server_policy_not_peer_order_formula": true,
+          "terminal_capture_has_no_ghost_bodies": true,
+          "unsampled_terminal_does_not_invent_occupancy": true,
+          "waiting_cannot_sample": true
+        },
+        "engine": "4.8-stable (official)",
+        "f01_human_review": false,
+        "live_multiplayer_score_exercised": false,
+        "measured": {
+          "authority_timeline": [
+            {
+              "hold_ticks": 0,
+              "holding_team": 0,
+              "objective_phase": "neutral",
+              "round_id": 17,
+              "score_team1": 0,
+              "score_team2": 0,
+              "server_tick": 100,
+              "session_phase": "active",
+              "team1_present": 0,
+              "team2_present": 0,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 0
+            },
+            {
+              "hold_ticks": 1,
+              "holding_team": 2,
+              "objective_phase": "holding",
+              "round_id": 17,
+              "score_team1": 0,
+              "score_team2": 0,
+              "server_tick": 101,
+              "session_phase": "active",
+              "team1_present": 0,
+              "team2_present": 1,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 0
+            },
+            {
+              "hold_ticks": 2,
+              "holding_team": 2,
+              "objective_phase": "holding",
+              "round_id": 17,
+              "score_team1": 0,
+              "score_team2": 0,
+              "server_tick": 102,
+              "session_phase": "active",
+              "team1_present": 0,
+              "team2_present": 1,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 0
+            },
+            {
+              "hold_ticks": 0,
+              "holding_team": 0,
+              "objective_phase": "neutral",
+              "round_id": 17,
+              "score_team1": 0,
+              "score_team2": 0,
+              "server_tick": 103,
+              "session_phase": "active",
+              "team1_present": 0,
+              "team2_present": 0,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 0
+            },
+            {
+              "hold_ticks": 1,
+              "holding_team": 1,
+              "objective_phase": "holding",
+              "round_id": 17,
+              "score_team1": 0,
+              "score_team2": 0,
+              "server_tick": 104,
+              "session_phase": "active",
+              "team1_present": 1,
+              "team2_present": 0,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 0
+            },
+            {
+              "hold_ticks": 2,
+              "holding_team": 1,
+              "objective_phase": "holding",
+              "round_id": 17,
+              "score_team1": 0,
+              "score_team2": 0,
+              "server_tick": 105,
+              "session_phase": "active",
+              "team1_present": 1,
+              "team2_present": 0,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 0
+            },
+            {
+              "hold_ticks": 3,
+              "holding_team": 1,
+              "objective_phase": "captured",
+              "round_id": 17,
+              "score_team1": 1,
+              "score_team2": 0,
+              "server_tick": 106,
+              "session_phase": "active",
+              "team1_present": 1,
+              "team2_present": 0,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 1
+            },
+            {
+              "hold_ticks": 3,
+              "holding_team": 1,
+              "objective_phase": "captured",
+              "round_id": 17,
+              "score_team1": 1,
+              "score_team2": 0,
+              "server_tick": 106,
+              "session_phase": "ended",
+              "team1_present": 0,
+              "team2_present": 0,
+              "teams": [],
+              "terminal_reason": "frozen objective complete",
+              "winner": 1
+            }
+          ],
+          "awards": [
+            {
+              "hold_ticks": 3,
+              "holding_team": 1,
+              "objective_phase": "captured",
+              "round_id": 17,
+              "score_team1": 1,
+              "score_team2": 0,
+              "server_tick": 106,
+              "session_phase": "active",
+              "team1_present": 1,
+              "team2_present": 0,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 1
+            }
+          ],
+          "disconnect_control": [
+            {
+              "hold_ticks": 0,
+              "holding_team": 0,
+              "objective_phase": "contested",
+              "round_id": 23,
+              "score_team1": 0,
+              "score_team2": 0,
+              "server_tick": 880,
+              "session_phase": "active",
+              "team1_present": 1,
+              "team2_present": 1,
+              "teams": [
+                {
+                  "peer_id": 17,
+                  "team": 2
+                },
+                {
+                  "peer_id": 41,
+                  "team": 1
+                }
+              ],
+              "winner": 0
+            },
+            {
+              "hold_ticks": 0,
+              "holding_team": 0,
+              "objective_phase": "contested",
+              "round_id": 23,
+              "score_team1": 0,
+              "score_team2": 0,
+              "server_tick": 880,
+              "session_phase": "ended",
+              "team1_present": 0,
+              "team2_present": 0,
+              "teams": [],
+              "terminal_reason": "participant left",
+              "winner": 0
+            }
+          ]
+        },
+        "pass": false,
+        "planted_outside_both": true
+      }
+    }
+  },
+  "candidate_replay_matches": true,
+  "scope": "native Godot no-socket frozen authority, not a live match"
+}

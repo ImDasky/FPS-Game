@@ -1,6 +1,6 @@
 # FPS Game
 
-An original infantry shooter for **up to 20 players**. This repository contains the DOT production planner, working generators, original assets, experiments, rejected controls and review evidence. The PC / UE5 C++ dedicated-server pilot is a proposal. There is no playable build yet.
+An original infantry shooter for **up to 20 players**. This repository contains the DOT production planner, working generators, original assets, experiments, rejected controls and review evidence. The original PC / UE5 proposal has been superseded on this review branch by a Godot 4 pilot. The source prototype is not a packaged game. See [Dot’s active queue](work/dot/relay-entrance-035/GODOT-QUEUE.md) for verified scope and open gates.
 
 ![Current close-range cover trial](Range/contact/plates/relay-Outer.png)
 
