@@ -55,3 +55,9 @@ Stages: editable Blender and headless Godot checks for standalone assets; no pro
 - G161 task pendant uses a real seated authored mount/diffuser and Relay source lamp as control in a detached bay. Higher sampled matched Blender and clean Godot preview verify standalone. Pin `272726545c386ae5366447cac16ffebdffc75db74cbb853576ba175cd77d501d`.
 - G162 expansion corner is a six-part outside wall assembly on a new stated authored test host, not the earlier blocked Relay plinth/roof or a scanned material claim. Pin `a810b5ff11a73efc5a1595527eb5b364a7b92ce81eb431e868be623ece33142d`.
 - G159 cleaner service-head comparison is a native 704×448, 96-sample Blender re-render of unchanged stock/formed materials, geometry and camera. It isn't a different asset, edited image, or a Godot frame.
+
+## 04:22 UTC · additional independent map-construction assets
+
+- G172 exterior service vent kit verifies true sleeve depth and 60 open angled paths through baffles in native Godot. It is standalone; all plausible existing stock openings surveyed by G182 lacked the required clear seat/cavity. Kit `4c163e582f5a2b69402d7d708ecc1e980adcfe7cb4ff6c941410adbbd9263078`.
+- G175 maintenance trolley is a separate interior prop with 130 editable parts, physical metal trays and four seated wheels, compared against the deliberately floated cart. Exact source kit `d5d164541a1807013362ab44e062e371866cc102238c036b0955716fe6bfab52`; use near source unchanged while G186 tests an 8 m LOD, not platform performance.
+- G178 precast tactile inset models 80 continuous cast domes and a fitted mortar bed. Authored metric demo and no certification or scene claim. Cold native 400 dome and 198 seating checks. Exact kit `b92838849d29e8040de9cf63ff6ae04edbca788add1a6d3f24ee75019b2e11d2`.

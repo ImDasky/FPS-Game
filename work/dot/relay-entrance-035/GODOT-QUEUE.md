@@ -215,3 +215,14 @@ Six roles active, no shared writes or default art/code promotion. Graphical and 
 | Player systems | **G179:** bounded optional standard gamepad path on exact stock, no device claim. | G169 arrow/WASD and local sensitivity work together; G173 optional Esc-release inline adjustment passes native focus, and G176 explicit isolated test profile restores a setting after restart without peer preference writes. No default/package promotion. |
 
 Next: finish standalone asset receipts and the walked synthetic objective; preserve 2-seat default, desktop/human graphics gate, and exact unapproved planner branch. Do not claim local prototype 2v2 is the shipped map or a four-human match.
+
+## Live dispatch · 2026-12-23 04:22 UTC
+
+- **Windows/doors G184:** original industrial personnel door on an authored frame bay. 45 mm true rim, 23 mm recess and clear rough-opening datum. First 72-sample standing view exists; opposed clay and cold native transfer pending. G170 exact existing glass holds; changing roughness alone could not reproduce original tinted-through response.
+- **Ground G187:** original clipped herringbone repair module on isolated bedding, after verified G178 tactile inset. First grazing views show real joints; three full prototypes shared across ten units, cold Godot counts pending. Source-only, no existing route or accessibility certification.
+- **Interior props G186:** separate 8 m trolley LOD; native Blender exported-mesh pair first comparison shows 99.72% silhouette agreement and 20,656→9,752 triangles. Close wrong-LOD and actual cold import still required, no runtime toggling.
+- **Exterior architecture G190:** measured exact east armored-wing .005/.006 native seats with original stock actually visible at 1.55 m. Building one folded shoe; separate from the held stock vent retrofit and roof. G172 verified as standalone; G182 found none of the existing candidate openings can seat it.
+- **Server G193:** detached actual Relay collider A-only experiment for two separately screened paired approaches, no official scene or cap change. G180 proved ordinary movement, 2+2 contest, exit and one award to four local clients in the **separate synthetic cell**. G188 proves four original targets, fresh epoch, stale input rejection and terminal receipts only in that synthetic test. G191 documents production two-seat assumptions and required layout approval; current Relay stays two seats.
+- **Player G192:** detached stock controller slope and landing check. G189 confirmed tested 60 mm square rise and same-height 1:4 ramp pass with unchanged walking ticks; tested 120/300 mm faces blocked. G185 optional local pad-only adjustment verified on synthetic events, not device or release. No controller/default caps changed.
+
+Next: finish six live independent tasks, verify same-stock visual evidence, and test real-layout fairness only in a detached fork. Formal approval, graphical quality, and person-run gameplay remain open.
