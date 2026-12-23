@@ -1,0 +1,84 @@
+{
+  "source": "original deterministic fictional quiet residential courtyard, seed761293, warm independent stereo urban bed and higher-air foliage-like swells; no recordings or physical/location model",
+  "duration_s": 32,
+  "rate": 48000,
+  "bits": 16,
+  "channels": 2,
+  "frames": 1536000,
+  "loop_end_exclusive": 1536000,
+  "sha256": "80c93b42e81f31a26d744e942474460cbe88e007d13b73506edbe0569d6d90b8",
+  "pcm_sha256": "f71a18650375d62e86ec78b9a10795ba4d527db8d471906d4be94f5719f21cd5",
+  "rms_dbfs": -32.00026672941015,
+  "peak_dbfs": -18.00473200316719,
+  "channel_rms_dbfs": [
+    -32.00414311322126,
+    -31.99639380245906
+  ],
+  "clip_count": 0,
+  "spectral_mono_mid": {
+    "median_Hz": 343.03125,
+    "below80_pct": 0.4731700416607269,
+    "150_800_pct": 82.58994114277138,
+    "above1000_pct": 7.612360807846924,
+    "above1500_pct": 4.287870400426976,
+    "largest_bin_pct": 0.07901377705866446
+  },
+  "spectral_stereo_sum": {
+    "median_Hz": 356.625,
+    "below80_pct": 0.43796630252228913,
+    "150_800_pct": 80.6914535609803,
+    "above1000_pct": 9.345690501744006,
+    "above1500_pct": 5.092263313912292,
+    "largest_bin_pct": 0.07312494749686267
+  },
+  "stereo_correlation": 0.8507317556928565,
+  "mono_fold_loss_db": -0.33686598266479617,
+  "1s_dynamic_db": 0.868617042468923,
+  "high_air_1s_window_ids": [
+    4,
+    5,
+    6,
+    7,
+    15,
+    16,
+    17,
+    18
+  ],
+  "low_air_1s_window_ids": [
+    0,
+    1,
+    10,
+    11,
+    22,
+    23,
+    30,
+    31
+  ],
+  "actual_air_highband": {
+    "high_1s_windows_fraction_mean": 0.144090765654268,
+    "low_1s_windows_fraction_mean": 0.02668969391254163,
+    "contrast_db": 7.322925559093938
+  },
+  "wrong_flat_air_highband": {
+    "high_1s_windows_fraction_mean": 0.06816762554362094,
+    "low_1s_windows_fraction_mean": 0.06587766402981511,
+    "contrast_db": 0.14839975621416532
+  },
+  "wrong_flat_pcm_sha256": "eff1e0be6f7ae42f9af907b4e17ecb4f588acaeb73d200062e7c734b106e7dc3",
+  "wrong_flat_residual_db": -18.084701064561656,
+  "seam_LSB": [
+    42,
+    36
+  ],
+  "adjacent_p99_LSB": [
+    220.0,
+    220.0
+  ],
+  "actual_20ms_RMS": [
+    0.02688644340594243,
+    0.025752381569357
+  ],
+  "wrong_gap_RMS": 0.0,
+  "wrong_duplicated_mono_correlation": 1.0,
+  "wrong_inverted_mono_fold_RMS": 0.0
+}
