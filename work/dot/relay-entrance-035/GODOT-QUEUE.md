@@ -1,5 +1,7 @@
 # Godot pilot queue
 
+**Current allocation: four art specialists, two game specialists.** See [the active brick-standard art pass](ART-PASS.md) for exact jobs, handoff and evidence. Earlier six-lane job tables below are historical snapshots, not active assignments.
+
 Godot 4 is the engine for private ImDasky/FPS-Game. The source of truth is this repository and its v7 plan; this is an execution overlay, not acceptance of any upstream gate. 4.8.stable.official.6b1d9928d is verified available in the current runner; exports and target hardware are unverified. Unreal artifacts are retained as historical evidence only.
 
 Only root integrates, exclusively on `work/relay-entrance-035`. Main is read-only until Ben personally verifies the exact revision and explicitly approves it. Six distinct lanes use isolated files/worktrees and send root a completion or blocker message immediately. Include ID, revision/files, commands and verified results, control failures, limitations, and proposed next task. Root checks evidence, updates this queue, and dispatches the next eligible task without waiting for user reporting. Do not duplicate a live claim. The silent 20-minute coordinator is a backstop, not the only dispatch mechanism. User-facing updates are only the separate 45-minute status slot.
