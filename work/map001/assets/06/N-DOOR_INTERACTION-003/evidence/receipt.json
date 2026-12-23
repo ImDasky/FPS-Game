@@ -1,0 +1,97 @@
+{
+  "asset_id": "N-DOOR_INTERACTION-003",
+  "scope": "original standalone library candidate; native Godot Dummy natural finite one-shot and local 3D distance only; device, actual door mechanism/operation, gameplay/map and independent approval unverified",
+  "producer_native_exit": 0,
+  "engine": "4.8.stable.official.6b1d9928d",
+  "source_and_evidence_sha256": {
+    "README.md": "93f58ae0b9677281fa1df5bc6fa224610d9c62c8741c6f91061dfeaf7e8cb313",
+    "source/synthesize_latchlike_cue.py": "0090b15e19b8838654a59f416d9ddeeccba4f508cd571aa9fbf66300bfeea869",
+    "production/project.godot": "ce19281a028b7fd753ce1ee859003b4e531c88f8cffb4c5ae763165fa78dab29",
+    "production/AudioLatchlikeCue.tscn": "90e72aafcb10fd4b38d2524d5e3879525b02f6e684ef142a7514aee3d8cefaa4",
+    "production/LatchlikeCueFixture.tscn": "33564865daec50cba44582f0440509bccfd50e08ec489547ec40a4c7cceede4b",
+    "production/verify_oneshot.gd": "929d1abe9322a420ea16c7bf8138f697c85f498996e2e57a36ed78f55265065f",
+    "production/audio/SFX_URB_LatchlikeCue_003.wav": "8ec24090f4c128aa9ce5c2a9b72401a73b51990d1402703a3c6f940c5750fe46",
+    "production/audio/SFX_URB_LatchlikeCue_003.wav.import": "1c103902d95bae364031ef3191b56cb73e1ef4c1572d4f193d9a3ef41f220e8f",
+    "evidence/audio-samples.json": "cea90329c34a341a710b6c47257717b7db08210fdbabe49a00281fd3198d7265",
+    "evidence/raw-reconstruction.json": "54d78f087391fa5993c476804bcc69f1f61a718e440db9bad406a590012d2499",
+    "evidence/waveform.png": "f5d7c6188ce15fbcb9e5e067884096727d7bd55d7b24cdcc340df66aee5c9f3f",
+    "evidence/native-import-initial.log": "52609204ecd11810bc891526e03882f7ced42b89bc11cb2558bb3f89249e6b00",
+    "evidence/native-import-final.log": "52609204ecd11810bc891526e03882f7ced42b89bc11cb2558bb3f89249e6b00",
+    "evidence/native.log": "f7d6d6d61d697278b066680131fa9557d268507537632084c3b12599165689a8",
+    "evidence/synthesis.log": "6701e594b7085df3cf740388f3a8a652c02c5280295435f68585fdc46f2f4223"
+  },
+  "actual_native_cache": {
+    "sha256": "56cce1340137a30aa41cf8bdd01197627fcc3528cb5b575c0c2e74361402422c",
+    "bytes": 79103,
+    "exact_pcm_offset": 347,
+    "pcm_bytes": 78720
+  },
+  "actual_native_observation": {
+    "actual_finish": [
+      {
+        "ms": 5229,
+        "playing": false
+      }
+    ],
+    "actual_frames": 40960,
+    "actual_peak": 0.0746486932039261,
+    "actual_playback_max": 0.770666658878326,
+    "after_finish": {
+      "drops": 0,
+      "frames": 49152,
+      "peak": 0.0,
+      "rms": 0.0
+    },
+    "distance_capture": [
+      {
+        "drops": 0,
+        "frames": 20480,
+        "peak": 0.0746486932039261,
+        "rms": 0.00873023154816785
+      },
+      {
+        "drops": 0,
+        "frames": 16384,
+        "peak": 0.00807059183716774,
+        "rms": 0.00101901197364622
+      },
+      {
+        "drops": 0,
+        "frames": 20480,
+        "peak": 0.0,
+        "rms": 0.0
+      }
+    ],
+    "failures": [],
+    "native_loop": 0,
+    "native_pcm_bytes": 78720,
+    "pass": true,
+    "pcm_sha256": "717be0c4927da1f9977b0496c8fb1783e9d927cf1d829ba8618e7d9b9f5672c5",
+    "scope": "detached native Godot Dummy digital nonloop one-shot; no device/game/actual door mechanism/operation or equipment model",
+    "stopped": {
+      "drops": 0,
+      "frames": 20480,
+      "peak": 0.0,
+      "rms": 0.0
+    },
+    "wrong_distance": [
+      {
+        "drops": 0,
+        "frames": 18944,
+        "peak": 0.0894238129258156,
+        "rms": 0.0104353802301559
+      },
+      {
+        "drops": 0,
+        "frames": 20480,
+        "peak": 0.0894238129258156,
+        "rms": 0.010036427327831
+      }
+    ],
+    "wrong_loop_wrap": [
+      0.804000020027161,
+      0.0693333297967911
+    ]
+  },
+  "measurement_scope": "distance windows differ in frames; validates ordering/far zero and disabled negative, not calibrated exact attenuation; finish ms absolute process clock, playback max observed separately"
+}

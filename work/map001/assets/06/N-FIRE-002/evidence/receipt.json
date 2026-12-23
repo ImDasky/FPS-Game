@@ -1,0 +1,113 @@
+{
+  "asset_id": "N-FIRE-002",
+  "scope": "original standalone library candidate; native Godot Dummy digital local 3D sparse loop/attenuation only; device, actual fire/combustion/material/operation, gameplay/map and independent approval unverified",
+  "producer_native_exit": 0,
+  "engine": "4.8.stable.official.6b1d9928d",
+  "source_and_evidence_sha256": {
+    "README.md": "95bb45c280d1938d38ede22c51a0380113773b45278f62e95cc8800f0f4d59d8",
+    "source/synthesize_decorative_crackle.py": "641c5e44979c130752b9b3c14073cbb118753f0d099bd9cda834a61f2f027d6a",
+    "production/project.godot": "422668638e6ac2cef927d76900e7bd429489bcb1865166d8cd00063f23cb9d3d",
+    "production/AudioDecorativeCrackle.tscn": "380457e3f82bed42d1135813f81dc06898f7f66bc9f46f1b0ba8ad7c23ef21e6",
+    "production/DecorativeCrackleFixture.tscn": "72d111b8e200c99d1d84e144bc0a02905ffd7cbe3677dd5d188a0c700fc919ba",
+    "production/verify_audio.gd": "6e577b55a82b738f51a8e847b8e1f68e15145611d2c3f71ed6ced215f0f1d272",
+    "production/audio/SFX_URB_DecorativeCrackle_002.wav": "aa4dcae9da298b7462b5b2c767aa000f9300b4f9dc1d755c8fc09e03bac69ff5",
+    "production/audio/SFX_URB_DecorativeCrackle_002.wav.import": "ea70573d7d9e02cff95e6755399b593040c453392d49e0cd61688fde6e9a1009",
+    "evidence/audio-samples.json": "bd98a9a95871fac2b0fc9640548e4a5c6cedcda3f9070f396f36ae74cc136a57",
+    "evidence/raw-reconstruction.json": "3be509a0c35921a25e39da592fa2bf29b8603930a5da1662c68499389e0bf5e5",
+    "evidence/waveform.png": "662beece57b6b74f1cc8e9d8d90b29409e843c79832bac59475c2894a2d94d8e",
+    "evidence/native-import-initial.log": "668b05054ac01e40c5fe26ba5bdfd5ff87b6227618d5959ac58720835c896abb",
+    "evidence/native-import-final.log": "668b05054ac01e40c5fe26ba5bdfd5ff87b6227618d5959ac58720835c896abb",
+    "evidence/native.log": "f0dccd8380f04273682df0452dd7c22fe6349652eeb01dd1dda9b5b50b0a697c",
+    "evidence/synthesis.log": "419e0d37b005f8899b32555c723df0232af901d8781a3706ecf61157003c97f8"
+  },
+  "actual_native_cache": {
+    "sha256": "288d33c675d7e2e9e2cc72cbedc005f40e4236b79a9a5af7a8f322d4be50b315",
+    "bytes": 1920407,
+    "exact_pcm_offset": 347,
+    "pcm_bytes": 1920000
+  },
+  "actual_native_observation": {
+    "actual_gap_capture": {
+      "discarded": 0,
+      "frames": 24576,
+      "peak": 0.0,
+      "rms": 0.0,
+      "signal_frames": 0
+    },
+    "actual_wrap": [
+      19.970666885376,
+      0.0560000017285347
+    ],
+    "captured_frames": 1044480,
+    "distance_capture": [
+      {
+        "discarded": 0,
+        "frames": 28672,
+        "peak": 0.0561090037226677,
+        "rms": 0.00330391161438406,
+        "signal_frames": 3922
+      },
+      {
+        "discarded": 0,
+        "frames": 28672,
+        "peak": 0.00988621916621923,
+        "rms": 0.000539032530106465,
+        "signal_frames": 3876
+      },
+      {
+        "discarded": 0,
+        "frames": 24576,
+        "peak": 0.000930254813283682,
+        "rms": 5.47057938868177e-05,
+        "signal_frames": 3369
+      },
+      {
+        "discarded": 0,
+        "frames": 24576,
+        "peak": 0.0,
+        "rms": 0.0,
+        "signal_frames": 0
+      }
+    ],
+    "failures": [],
+    "initial": {
+      "discarded": 0,
+      "frames": 8192,
+      "peak": 0.0,
+      "rms": 0.0,
+      "signal_frames": 0
+    },
+    "native_format": 1,
+    "native_pcm_bytes": 1920000,
+    "pass": true,
+    "pcm_sha256": "e534bdd4dc2850caf2f234de8bee1ee27c6bae81310435fc054032194c517f49",
+    "peak": 0.0723894760012627,
+    "quiet_frames": 1020954,
+    "scope": "actual detached Godot Dummy local digital sparse intermittent ambience; no device/game/actual fire/combustion/operation model",
+    "signal_frames": 23526,
+    "stopped": {
+      "discarded": 0,
+      "frames": 20480,
+      "peak": 0.0,
+      "rms": 0.0,
+      "signal_frames": 0
+    },
+    "wrong_disabled": [
+      {
+        "discarded": 0,
+        "frames": 28672,
+        "peak": 0.0645668730139732,
+        "rms": 0.0038667175059269,
+        "signal_frames": 3925
+      },
+      {
+        "discarded": 0,
+        "frames": 28672,
+        "peak": 0.0645668730139732,
+        "rms": 0.0038667175059269,
+        "signal_frames": 3925
+      }
+    ]
+  },
+  "measurement_scope": "full native quiet-frame threshold 1e-5 is not exact-zero claim for every quiet frame; separate gap, initial and stopped windows exact silence. Distance 1.2/4 arms 28672 frames, 8/12 arms24576 frames, ordering not calibrated exact coefficient."
+}

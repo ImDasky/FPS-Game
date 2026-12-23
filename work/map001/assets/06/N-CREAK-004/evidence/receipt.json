@@ -1,0 +1,97 @@
+{
+  "asset_id": "N-CREAK-004",
+  "scope": "original standalone library candidate; native Godot Dummy finite one-shot and local 3D distance only; device, actual material/mechanism/operation, gameplay/map and independent approval unverified",
+  "producer_native_exit": 0,
+  "engine": "4.8.stable.official.6b1d9928d",
+  "source_and_evidence_sha256": {
+    "README.md": "ef7b3463165457ef7263adce9d18177621a5330508d156a0e66de74ba4f9af18",
+    "source/synthesize_soft_crease.py": "1cddaa5af9cb899589978a3b5ce68f395a9e5f43e72c1dac14ed8a9eddfe9e35",
+    "production/project.godot": "1abf44dc779b1c625657dd8e824b4b3ad2e246fefbc196354679384a6e82eaf4",
+    "production/AudioSoftCrease.tscn": "456bd629c90c632eef52ee47d7eb44f1bd87b2239ed75ec17f7134919bc9c9d5",
+    "production/SoftCreaseFixture.tscn": "b10ce8965b54e9fe3792f2e28174cbf57f7024ddef8eb12aa97987867a9b461a",
+    "production/verify_oneshot.gd": "876ab2ba424e18f8d8192629302ec21d2e4eac05cb8614b72608eeecd86061d4",
+    "production/audio/SFX_URB_SoftCrease_004.wav": "80c297069ab3adb7a831a1525b061bb01875506253fc1c671eb7615fb4d289c2",
+    "production/audio/SFX_URB_SoftCrease_004.wav.import": "5c6f6a11169d4bf46d34c5ba9aaa41330d2f4a4aadeee4416f55ee3c3c777076",
+    "evidence/audio-samples.json": "b02f921eb466ea5c8670c51e233f87bb148a50924c03df7ce0e581950faf167b",
+    "evidence/raw-reconstruction.json": "d4ccd374321a0261b28b3ea7ad3ca38498bc0a79ec775cf14c2ac69a1ed0ea92",
+    "evidence/waveform.png": "b16c2e696e5cdb915aafce634343ba182be80c2780d86b342ec8cd2ac6fa8101",
+    "evidence/native-import-initial.log": "4e90595b55e1c05a465fb9e47f0bc1e9e3a42ce3af3dfc8c6b2a990793a8d53e",
+    "evidence/native-import-final.log": "4e90595b55e1c05a465fb9e47f0bc1e9e3a42ce3af3dfc8c6b2a990793a8d53e",
+    "evidence/native.log": "28d0c29f7c24b58596cf49c78ee9f0441bf90feb5ea57d8264f7f766546409ae",
+    "evidence/synthesis.log": "cefa2f2711ee07b0491595ae60b04e97341a594ff48b38f44cf47e35f3630f5e"
+  },
+  "actual_native_cache": {
+    "sha256": "f67a2e744ff160208107373814c83fb644ecb6b6d53b6d5958d655daad88b81a",
+    "bytes": 127103,
+    "exact_pcm_offset": 347,
+    "pcm_bytes": 126720
+  },
+  "actual_native_observation": {
+    "actual_finish": [
+      {
+        "ms": 5591,
+        "playing": false
+      }
+    ],
+    "actual_frames": 65536,
+    "actual_peak": 0.0538353137671947,
+    "actual_playback_max": 1.28266668319702,
+    "after_finish": {
+      "drops": 0,
+      "frames": 49152,
+      "peak": 0.0,
+      "rms": 0.0
+    },
+    "distance_capture": [
+      {
+        "drops": 0,
+        "frames": 16384,
+        "peak": 0.0533672086894512,
+        "rms": 0.00900449062221035
+      },
+      {
+        "drops": 0,
+        "frames": 20480,
+        "peak": 0.00806395895779133,
+        "rms": 0.00142257101045984
+      },
+      {
+        "drops": 0,
+        "frames": 16384,
+        "peak": 0.0,
+        "rms": 0.0
+      }
+    ],
+    "failures": [],
+    "native_loop": 0,
+    "native_pcm_bytes": 126720,
+    "pass": true,
+    "pcm_sha256": "0d1140cb8cb510f3dae251e0addee35e0a9e5eaed855af08b51696d2aaf34423",
+    "scope": "detached native Godot Dummy digital nonloop one-shot; no device/game/actual textile/material structure or equipment operation/model",
+    "stopped": {
+      "drops": 0,
+      "frames": 20480,
+      "peak": 0.0,
+      "rms": 0.0
+    },
+    "wrong_distance": [
+      {
+        "drops": 0,
+        "frames": 16384,
+        "peak": 0.0605750940740108,
+        "rms": 0.0102380983647025
+      },
+      {
+        "drops": 0,
+        "frames": 20480,
+        "peak": 0.0605750940740108,
+        "rms": 0.00916421185328407
+      }
+    ],
+    "wrong_loop_wrap": [
+      1.28266668319702,
+      0.0480000004172325
+    ]
+  },
+  "measurement_scope": "distance windows have unequal frames, verifies ordering/far zero and disabled-distance control, not exact calibrated coefficient; finish ms absolute process clock"
+}
