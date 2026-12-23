@@ -248,3 +248,14 @@ Current work all detached; next check release candidate comparison, physical art
 - **Player G217:** actual stock diagonal/release/turn doorway constraint; no speculative controller features. G215 opt-in contested explanation passed live two-client native paused/resumed hold; G214 no live numeric progress because threshold/tick updates not transmitted. G211 optional input and local cue composition passed one real local round separately from G216.
 
 Next: close native asset and source readiness, keep desktop visual/human gate explicit and independent. No approved four-player game, renderer parity, capacity change, or main merge.
+
+## Live dispatch · 2026-12-23 05:22 UTC
+
+- **Windows/doors G230:** physically open architectural privacy-screen lattice, all 247 cells native preflight open, same flat painted control rejects; distance/phase/readback pending. G220 upper transom frame verified, optical pane importer held.
+- **Ground G233:** one bounded rock-fracture/arris correction to G222 held mineral-strip prototype. Native density/seat gates passed but repeated tapered crowns and planar fan caps looked artificial. Pinned original, no new density/light/material or terrain. 
+- **Interior props G229:** original inert industrial safety-equipment visual and bracket, detached. G218 storage rack, 9,600 native triangles with 72 openings and seated supports, cold import passed.
+- **Exterior G236:** exact detached western A2 aperture readiness, only if original host and protected neighboring geometry can be isolated. G226 separate segmental brick arch verified, real radial bricks, mortar and deep jamb, no live map change. Do not touch eastern aperture or original protected stock.
+- **Server G235:** native fail-closed A2 visual-layout gate from pinned G200/G228. G224 synthetic six-owner (3+3) bounded admission passed, no actual match, no explicit seventh-owner full message. G228 measured original west/east cut regions contain 1,585/1,652 stock render triangles and old StartCenter lies inside proposed median. No live approval or capacity raise.
+- **Player G234:** host-only grounded presentation-state proof; G232 held feet-only animation inference (checkpoint moved a remote body 12.52 m without walking). G225 local FOV and G231 static team-band legend remain detached, actual readability/human graphics open.
+
+New coherent source-only stock 23/optional 32 pair checksum `08df2702e8fb68dbc10b20a8fc7c58a925f04c2f053a9ae8e1be71d947307f2b`: freshly extracted exact sources and both launch plans independently verified. See [unapplied review patch](../../godot/relay-gameplay-review/README.md). Neither this nor any asset kit is a release. Main is unchanged.
