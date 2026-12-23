@@ -10,14 +10,14 @@ func valid(es:Array)->bool:
  var end=0.
  for e in es:
   if not e is Vector3 or not e.is_finite():return false
-  if e.y<.60 or e.z<0. or e.z>.17 or e.x-e.y<end or e.x+e.y>PERIOD:return false
+  if e.y<.60 or e.z<0. or e.z>Vector3(0,0,.17).z or e.x-e.y<end or e.x+e.y>PERIOD:return false
   end=e.x+e.y
  return true
 func factor(at:float)->float:
  var t=fposmod(at,PERIOD);var s=1.
  for event in EVENTS:
   var d=t-event.x
-  if absf(d)<=event.y:s-=event.z*(.5+.5*cos(PI*d/event.y))
+  if absf(d)<=event.y:s-=minf(event.z,.17)*(.5+.5*cos(PI*d/event.y))
  return s
 func _ready():
  set_process(false);$Practical.light_energy=BASE
