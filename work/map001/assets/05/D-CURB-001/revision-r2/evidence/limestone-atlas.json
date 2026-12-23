@@ -1,0 +1,112 @@
+{
+  "provider": "Poly Haven Medieval Blocks 05, Rob Tuytel, CC0 actual chiseled limestone photo-based donor; 2m full 2048\u00b2 coverage (~0.9766mm px), geometry curb is original, not scanned curb",
+  "source_rectangles_xyxy_top_left": {
+    "A": [
+      896,
+      1064,
+      1176,
+      1272,
+      false
+    ],
+    "B": [
+      636,
+      454,
+      852,
+      656,
+      true
+    ],
+    "C": [
+      614,
+      1780,
+      835,
+      2016,
+      true
+    ],
+    "D": [
+      942,
+      1784,
+      1190,
+      1992,
+      false
+    ],
+    "E": [
+      206,
+      173,
+      426,
+      378,
+      false
+    ]
+  },
+  "orders": [
+    [
+      "B",
+      "A",
+      "C",
+      "D",
+      "E"
+    ],
+    [
+      "D",
+      "C",
+      "B",
+      "E",
+      "A"
+    ],
+    [
+      "E",
+      "A",
+      "D",
+      "B",
+      "C"
+    ],
+    [
+      "C",
+      "B",
+      "E",
+      "A",
+      "D"
+    ]
+  ],
+  "longitudinal_offsets_px": [
+    0,
+    17,
+    35,
+    48
+  ],
+  "overlap_px": 20,
+  "each_band_m": [
+    1,
+    0.2
+  ],
+  "atlas_resolution": [
+    1024,
+    1024
+  ],
+  "band_height_px": 205,
+  "slot_height_px": 256,
+  "gutter_px": 25,
+  "maps": {
+    "Base": {
+      "source_sha256": "a20187c2167708c3ec780db03e54c1e951a880f843198599fe69adb8f15e014e",
+      "atlas_sha256": "91d71147d14beb6b22f33ce7f65ed8c99edc5fdb8711f1ca262c827e2441802c",
+      "source_mode": "RGB"
+    },
+    "NormalGL": {
+      "source_sha256": "aa305968b44064d9fcbb2b0b95fdb9b10c63b278238c4a8e5fc8a9ddb86b7298",
+      "atlas_sha256": "319d738681a03daa2f0202decd999946f4248ed8eaf5261173367beec5ac233e",
+      "source_mode": "RGB"
+    },
+    "Roughness": {
+      "source_sha256": "83f1a3ff250dd8d3d45fcb0b104efb70d4639a7031d0aab6a4ae52cdefdb6a06",
+      "atlas_sha256": "4f105e8253502925ff3cea1e7a778734c2e3126b58f4f6ccae49433ba759dcb5",
+      "source_mode": "I;16"
+    },
+    "AO": {
+      "source_sha256": "b95f07ba0d85ee1c3abcb8960957da2f455c64df1d1a17fffc73b3a86c959266",
+      "atlas_sha256": "4089e5d21d6f1f821f8cb283ee5dd20608c9524d865e20c1333201a2d367dc3e",
+      "source_mode": "L"
+    }
+  },
+  "method": "Actual face-only aligned rectangular source patches, exact source texel scale. Different order/crop offsets per 1m strip; narrow linear-color/cross-channel blends; rotated GL tangent XY and renormalized normals; cross-face mirrored/edge-padded gutters. No donor mortar or photo source claim of complete curb.",
+  "base_color_derivation": "Original donor source, dampen broad ~30mm stain contrast 62% toward shared actual median in linear color only. Fine source variation and normal/roughness/AO unchanged; not a calibrated scan of curb."
+}
