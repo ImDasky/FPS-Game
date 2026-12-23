@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="AudioStream" path="res://audio/SFX_URB_DecorativeBasin_001.wav" id="1"]
+[node name="DecorativeBasin" type="AudioStreamPlayer3D"]
+stream = ExtResource("1")
+attenuation_model = 0
+unit_size = 1.5
+max_distance = 10.0
+volume_db = -5.0
+autoplay = false
