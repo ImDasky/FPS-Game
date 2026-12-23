@@ -1,0 +1,178 @@
+{
+  "asset_id": "K-ROOFING-002",
+  "producer": "03",
+  "independent_reviewer": "01",
+  "utc": "2026-12-23T21:34:54.289857+00:00",
+  "inputs_hashed": {
+    "producer_summary": "8223b730cb6255026da2a61f5852bc8a7027032fc5509cd03a0ec477c5b9ea48",
+    "original_source_register": "d7a29c30810281f6bd5a8636920f909deeb7199c6ac7b4b9420c0afc2caa1f7e",
+    "editable_blend": "5c8048280a4e1d5f35a560e6cb8e871cb6becb44a2234178dbbcdf50a3c6b8b3",
+    "native_producer": "8bd43d05f1a08e0b596752ea323699824c9effc1d4210e7db78a9daf5f85974d",
+    "native_independent": "939007d86ffb19bfe71e140b3d6490741ac3ede3a3cd980cf618349d4e02a4cf",
+    "source_constructor": "76c11a93484e40acf51b254afef07b0b59b5fa8239545aa7f7e24f8785f069d2"
+  },
+  "actual_reviewed_files": {
+    "01-four-tile-metric.png": "edd97e7c8df064b7d541cefae5c5c722b3fad1572caad71d55680ba1be86d46f",
+    "02-optical-mineral-sphere.png": "e0c5245f3f0adba3f09f6b6708f9f79dab58025776b7800cb16683a37b92d090",
+    "03-bounded-face-neutral.png": "9b66096d3362241c6afc60b35d792050177128464cea61dab76132bf56984aa6",
+    "04-close-source-minerals.png": "b1c830a218179405b7ec07bbeabc792a08ce6c9bda1dde3902ee7c3bc0b412a8",
+    "05-close-constant-roughness.png": "5ed292ba732814be1f3bc7cbe66903dbbcd3d4463e486f4243eaf0bbd3606f18",
+    "06-close-normal-disabled.png": "fc31017b060c4eb698717f524b66d4062c30d9ef16d5b16a306073e746fbe593",
+    "07-gray-actual-grains-left.png": "81ff15e19fa85df8b0fa1c9ea3b516cf2b18938eda41926d14d95f5bff264746",
+    "08-gray-flat-left.png": "484d7df22976d4c548d16a545e77021c6cbb79ebfebbe23dbd28e7e3313d8ed0",
+    "09-gray-actual-grains-right.png": "4d856260f86656d49b9ced3085c1a9e0638c78d065ca278a2f1a82b9b028ac78",
+    "10-gray-flat-right.png": "6d7631d41936b48966c72f5b29d840428c122efe688c850100a477e35a0fc429"
+  },
+  "independent_native_and_boundary": {
+    "AO": {
+      "exact_rgba_sha256": "3d1a1c131b0a815243802b9ec8a4d6806f839d23b2d7070d50399d2297028d63",
+      "mips": 11,
+      "quant_wrap_vs_interior": {
+        "0": {
+          "wrap_mean_abs_codes": 21.9365234375,
+          "middle_random_cut_mean_abs_codes": 35.74658203125,
+          "interior_p01_med_p99": [
+            19.389443359375,
+            20.95556640625,
+            22.581259765625
+          ],
+          "wrap_percentile_rank": 91.15779189057157
+        },
+        "1": {
+          "wrap_mean_abs_codes": 20.37646484375,
+          "middle_random_cut_mean_abs_codes": 35.9599609375,
+          "interior_p01_med_p99": [
+            19.302421875,
+            20.95654296875,
+            22.6559765625
+          ],
+          "wrap_percentile_rank": 20.957498778700536
+        }
+      }
+    },
+    "BaseColor": {
+      "exact_rgba_sha256": "2c2b5c9f9f77a7dfba78558679b9125fcbf6bf6fc24597d3329a604da681bce4",
+      "mips": 11,
+      "quant_wrap_vs_interior": {
+        "0": {
+          "wrap_mean_abs_codes": 11.034016609191895,
+          "middle_random_cut_mean_abs_codes": 31.63655662536621,
+          "interior_p01_med_p99": [
+            8.229518547058106,
+            9.699055671691895,
+            11.342727546691894
+          ],
+          "wrap_percentile_rank": 96.77576941866145
+        },
+        "1": {
+          "wrap_mean_abs_codes": 9.330403327941895,
+          "middle_random_cut_mean_abs_codes": 30.61800193786621,
+          "interior_p01_med_p99": [
+            8.23524742126465,
+            9.71044921875,
+            11.27566717147827
+          ],
+          "wrap_percentile_rank": 27.94333170493405
+        }
+      }
+    },
+    "NormalGL": {
+      "exact_rgba_sha256": "10041e3df25349eb799b7529e4ea6ce519c15a8dbec3123806ed7502e8eb9bd7",
+      "mips": 11,
+      "quant_wrap_vs_interior": {
+        "0": {
+          "wrap_mean_abs_codes": 25.94270896911621,
+          "middle_random_cut_mean_abs_codes": 46.53173828125,
+          "interior_p01_med_p99": [
+            24.60244140625,
+            25.91780662536621,
+            27.247913360595703
+          ],
+          "wrap_percentile_rank": 51.88080117244749
+        },
+        "1": {
+          "wrap_mean_abs_codes": 25.50716209411621,
+          "middle_random_cut_mean_abs_codes": 47.09391403198242,
+          "interior_p01_med_p99": [
+            24.599193344116213,
+            25.9326171875,
+            27.249732780456544
+          ],
+          "wrap_percentile_rank": 23.15583781143136
+        }
+      }
+    },
+    "Roughness": {
+      "exact_rgba_sha256": "a902544c1b79f13bd97e7e786a7a073e7f140b7d2f1c55be0b7181eb8ef27781",
+      "mips": 11,
+      "quant_wrap_vs_interior": {
+        "0": {
+          "wrap_mean_abs_codes": 7.40673828125,
+          "middle_random_cut_mean_abs_codes": 21.2744140625,
+          "interior_p01_med_p99": [
+            5.626689453125,
+            6.62890625,
+            7.728583984375
+          ],
+          "wrap_percentile_rank": 95.16365412799217
+        },
+        "1": {
+          "wrap_mean_abs_codes": 6.02197265625,
+          "middle_random_cut_mean_abs_codes": 21.32568359375,
+          "interior_p01_med_p99": [
+            5.626298828125,
+            6.62890625,
+            7.753056640624999
+          ],
+          "wrap_percentile_rank": 9.08646800195408
+        }
+      }
+    }
+  },
+  "independent_matched_image_controls_central_roi": {
+    "4/5": {
+      "different_pixels_q50_q95_q99_luma": [
+        1.9278106689453125,
+        12.425201416015625,
+        23.99999237060547
+      ],
+      "self_and_control_std": [
+        32.037986755371094,
+        32.379981994628906
+      ]
+    },
+    "4/6": {
+      "different_pixels_q50_q95_q99_luma": [
+        13.284797668457031,
+        69.0,
+        80.00000762939453
+      ],
+      "self_and_control_std": [
+        32.037986755371094,
+        17.59064292907715
+      ]
+    },
+    "7/8": {
+      "different_pixels_q50_q95_q99_luma": [
+        41.00001525878906,
+        127.0,
+        140.99998474121094
+      ],
+      "self_and_control_std": [
+        62.38852310180664,
+        9.527965545654297
+      ]
+    },
+    "9/10": {
+      "different_pixels_q50_q95_q99_luma": [
+        89.0,
+        126.0,
+        136.99998474121094
+      ],
+      "self_and_control_std": [
+        56.63234329223633,
+        9.733793258666992
+      ]
+    }
+  }
+}

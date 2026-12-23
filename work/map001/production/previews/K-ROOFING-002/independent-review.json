@@ -1,0 +1,22 @@
+{
+  "asset_id": "K-ROOFING-002",
+  "utc": "2026-12-23T21:35:07.719228+00:00",
+  "reviewer": "01 (architecture), independent of producer 03",
+  "disposition": "PASS_SCOPED_MATERIAL_ONLY",
+  "score_by_axis": {
+    "geometry_silhouette": 19,
+    "materials": 23,
+    "construction_realism": 17,
+    "art_direction": 14,
+    "technical": 18
+  },
+  "score": 91,
+  "critical_failures_within_scope": [],
+  "acceptance_scope": "Reusable decorative optical finish for a bounded flat mineral-granule cap sheet at native 0.256m repeat. No approval for broad uniform roofs, upscaled surfaces, close physically displaced runtime assets, actual roof installation or whole architecture. Physical coupon is separately corroborated diagnostic; stock native material intentionally does not displace.",
+  "visual_evidence": "Independently viewed ten actual Cycles plates, including a full-size 04 macro. Physical grain shapes cast distinct shadows as light changes in 07/09; corresponding 08/10 controls are flat. Individual faceted crushed grains with darker interstitial binder are readable in 04; 06 loses the relief despite the same source-owned pigment cells. Sphere and 2x2 specimen have consistent rough grain scale and no strong center seam. 05 constant rough differs subtly, appropriate to high roughness. 04 at 31mm height appears soft and resembles a loose aggregate sample in isolation; 03/01 broad views lack distinctive roof context. Do not use as showcase whole roof or as proof of a roof construction asset.",
+  "independent_evidence": "Checked original finite-event authorship and height source hashes, all 10 image hashes, editable source and producer native receipt. Fresh separate Godot4.8 native run extracted the entire level-0 RGBA of each loaded material role; four exact 2048\u00b2 RGBA SHA matches to the PNGs and all 11 mips each. Source wrap edge gradient is ordinary (both axes inside empirical p01\u201399 for every role), independently rejecting a strong technical wrap cut. Independent render crop q95 differences 12.43 (rough),69 (normal-off),127/126 (opposed true gray vs flat). These are evidence, not standalone art scores. No software or target GPU/actual game render, installation, real measurement, physically displaced shipped mesh, performance, or main merge asserted.",
+  "measurement_path": "map001/agent01/receiving-low-storage/roof002/measurement.json",
+  "measurement_sha256": "c3b99a99cc1aedb43c72b2677deb1b81f8b305ce974e278f5fd162c3211c096d",
+  "preview_under_review": "map001/agent03/K-ROOFING-002/previews/04-close-source-minerals.png",
+  "next_visual_gate": "Test on an actual mapped cap-sheet strip at player distance against the roof silhouette once an appropriate assembly and normal repository graphics path are available. Do not enlarge source motif."
+}
