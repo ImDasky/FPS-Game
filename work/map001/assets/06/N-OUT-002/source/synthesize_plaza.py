@@ -1,0 +1,19 @@
+"""Original fictional quiet diffuse sheltered plaza ambience. No recording/identifiable people or actual locations."""
+from pathlib import Path
+import numpy as np,hashlib,json,wave
+from matplotlib import pyplot as plt
+p=Path(__file__).resolve().parents[1];sr=48000;dur=36;n=sr*dur;t=np.arange(n)/sr;f=np.fft.rfftfreq(n,1/sr);rng=np.random.default_rng(842719)
+def band(lo,hi,slope):
+ w=(1-np.exp(-(f/lo)**4))*np.exp(-(f/hi)**3)*(np.maximum(f,1)/lo)**slope;z=(rng.normal(size=len(f))+1j*rng.normal(size=len(f)))*w;z[0]=0;z[-1]=0;x=np.fft.irfft(z,n);return x/np.sqrt(np.mean(x*x))
+a=2*np.pi*t/dur;low=band(90,300,-.45);court=band(190,900,-.4);air=band(650,2400,-.65);sideL=band(230,1800,-.35);sideR=band(230,1800,-.35);base=.21*low+.49*court*(1+.055*np.sin(a+.7))+.23*air*(1+.10*np.sin(2*a-.8));left=base+.31*sideL*(1+.09*np.sin(a-1.2));right=base+.31*sideR*(1+.09*np.sin(a+1.3))
+for c,w,g,pan in [(9,3.5,.08,-.12),(25,4.3,.10,.15)]:
+ d=(t-c+dur/2)%dur-dur/2;swell=g*np.exp(-.5*(d/w)**2)*band(350,1650,-.35);left+=swell*(1-pan);right+=swell*(1+pan)
+y=np.column_stack([left,right]);rms=lambda x:np.sqrt(np.mean(x*x));db=lambda x:20*np.log10(max(x,1e-12));y*=10**(-30/20)/rms(y);q=np.rint(y*32767).astype('<i2');out=p/'production/audio/SFX_URB_ShelteredPlaza_002.wav'
+with wave.open(str(out),'wb') as w:w.setnchannels(2);w.setsampwidth(2);w.setframerate(sr);w.writeframes(q.tobytes())
+with wave.open(str(out),'rb') as w:assert w.getnframes()==n and w.getframerate()==sr and w.getnchannels()==2;y=np.frombuffer(w.readframes(n),'<i2').astype(float).reshape((-1,2))/32768.
+pwr=np.sum(abs(np.fft.rfft(y,axis=0))**2,axis=1);pwr/=pwr.sum();win=[rms(y[i:i+sr]) for i in range(0,n,sr)];bad=y.copy();bad[n//2:n//2+960]=0;mono=y.mean(axis=1)
+res={'source':'original deterministic circular synthesized fictional sheltered city plaza ambience, seed842719 independently drawn stereo fields; no samples/location','duration_s':dur,'rate':sr,'bits':16,'channels':2,'frames':n,'loop_end_exclusive':n,'sha256':hashlib.sha256(out.read_bytes()).hexdigest(),'pcm_sha256':hashlib.sha256(q.tobytes()).hexdigest(),'rms_dbfs':db(rms(y)),'peak_dbfs':db(np.max(abs(y))),'clip_count':int(np.sum(np.abs(q.astype('i4'))>=32767)),'below80_pct':100*float(pwr[f<80].sum()),'150_800_pct':100*float(pwr[(f>=150)&(f<800)].sum()),'above1500_pct':100*float(pwr[f>1500].sum()),'median_Hz':float(f[np.searchsorted(np.cumsum(pwr),.5)]),'stereo_correlation':float(np.corrcoef(y.T)[0,1]),'mono_fold_loss_db':db(rms(mono)/rms(y)),'1s_dynamic_db':db(np.percentile(win,90)/np.percentile(win,10)),'seam_LSB':(abs(y[0]-y[-1])*32768).tolist(),'adjacent_p99_LSB':(np.percentile(abs(np.diff(y,axis=0)),99,axis=0)*32768).tolist(),'real_20ms_RMS':[rms(x) for x in y[n//2:n//2+960].T],'wrong_gap_RMS':rms(bad[n//2:n//2+960]),'wrong_duplicated_mono_correlation':float(np.corrcoef(y[:,0],y[:,0])[0,1]),'wrong_inverted_mono_fold_RMS':rms((y[:,0]-y[:,0])*.5)}
+print(json.dumps(res),flush=True)
+assert -31<res['rms_dbfs']<-29 and res['peak_dbfs']<=-12 and res['clip_count']==0 and 340<res['median_Hz']<500 and res['below80_pct']<3 and res['150_800_pct']>=65 and 1<res['above1500_pct']<9 and .65<res['stereo_correlation']<.82 and res['mono_fold_loss_db']>-.9 and .35<res['1s_dynamic_db']<1.8 and np.all(np.array(res['seam_LSB'])<=np.array(res['adjacent_p99_LSB'])) and min(res['real_20ms_RMS'])>.001 and res['wrong_gap_RMS']==0 and res['wrong_duplicated_mono_correlation']>.99 and res['wrong_inverted_mono_fold_RMS']==0
+(p/'evidence/audio-samples.json').write_text(json.dumps(res,indent=2))
+plt.style.use('dark_background');fig,ax=plt.subplots(2,1,figsize=(10,5),dpi=120);ax[0].plot(t[::100],y[::100],lw=.35);ax[0].set(title='Actual 36s independent stereo plaza ambience');ax[1].plot(np.arange(-960,960)/sr*1000,np.r_[y[-960:],y[:960]],lw=.7);ax[1].axvline(0,ls=':');ax[1].set(title='Decoded stereo loop boundary');fig.tight_layout();fig.savefig(p/'evidence/waveform.png')
