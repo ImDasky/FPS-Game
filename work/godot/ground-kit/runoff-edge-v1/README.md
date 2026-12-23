@@ -1,0 +1,7 @@
+# G96 Ground — Formed Drain Steps Runoff Edge
+
+Optional review-only asset, no installation. Authored editable metre source plus one-mesh dry PBR transfer, no linked imagery, collision or nav nodes. Authorized package filename **Drain-Steps-Formed-Runoff-Edge-v1.zip**, 3,332,150 bytes, SHA-256 6c05c6093fb00e0e631fa7206df5b733aecd456a779dc9926a7207253b0617c6. Editable source SHA-256 9a288b3df01712864f678bcc0b7acc4fe8c38b351460be24bf7b31e39e654002; standalone GLB SHA-256 548faa561faf00e6e897db6b5b5e69facf6ecaa54d2e7019c0dfa5d667acb16a. No Library identity/file art in this text card.
+
+This is a separate formed runoff repair, not the G87 grit. The one stock fit meets the walk/top, backing, original open gutter and soil limits documented in PLACEMENT.md and manifest.json. Matte nonmetal palette referenced artistically to the existing cast concrete—not photogrammetry or flood flow. Real geometry includes a 9.1 mm cutback of the lower joint-end lip. All unchanged stock artifacts and source parent identities are pinned. Actual native Blender posed imagery is in the authorized ZIP, not rendered Godot or final-game proof.
+
+Review gates: grounded eye, unchanged baseline and shallow silhouette, neutral clay against deliberately flat reject on both sides, reverse-key physical shading with exact screen shape, and clean Godot 4.8 indexed readback/zero physics/nav. Standalone Blender reopen confirms independent metre master. See named JSON proofs. Single validated side fit, no universal claim.

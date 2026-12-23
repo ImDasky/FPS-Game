@@ -1,0 +1,170 @@
+{
+  "asset_sha256": "b3d0a22a66ccbd4f78925282e5e779e3fab471a4001134db4d3c115af244d39f",
+  "checks": {
+    "actual_FitA_opt_in_scene_APTS_placement_matches_exact_source_refs": true,
+    "actual_local_wrapper_reads_exact_and_has_no_collision_nav": true,
+    "approved_samples_in_package": true,
+    "planted_physics_flagged_with_unchanged_mesh": true,
+    "scale_failure_detected_with_unchanged_triangle_count": true
+  },
+  "import_mode": "No geometry compression, no generated proxy/shadow meshes or simplification; zero collision/nav nodes.",
+  "native_arms": {
+    "fit_A": {
+      "materials": [
+        {
+          "material": "Grit / Talus shale face",
+          "max_centroid_error_mm": 1.160011176444638e-05,
+          "max_vertex_error_mm": 1.160011176444638e-05,
+          "triangles": 1237,
+          "unique_corresponding_triangles": 1237
+        },
+        {
+          "material": "Grit / Chipped mineral face",
+          "max_centroid_error_mm": 1.160011176444638e-05,
+          "max_vertex_error_mm": 1.160011176444638e-05,
+          "triangles": 273,
+          "unique_corresponding_triangles": 273
+        },
+        {
+          "material": "Grit / Humic mineral bedding",
+          "max_centroid_error_mm": 1.160011176444638e-05,
+          "max_vertex_error_mm": 1.160011176444638e-05,
+          "triangles": 200,
+          "unique_corresponding_triangles": 200
+        }
+      ],
+      "max_xyz_m": [
+        3.2070674896240234,
+        -0.06528273224830627,
+        9.906342506408691
+      ],
+      "min_xyz_m": [
+        3.0656449794769287,
+        -0.126082643866539,
+        9.12597942352295
+      ],
+      "native_meshes": 1,
+      "native_triangle_count": 1710,
+      "physics_navigation_nodes": []
+    },
+    "local": {
+      "materials": [
+        {
+          "material": "Grit / Talus shale face",
+          "max_centroid_error_mm": 0.0,
+          "max_vertex_error_mm": 0.0,
+          "triangles": 1237,
+          "unique_corresponding_triangles": 1237
+        },
+        {
+          "material": "Grit / Chipped mineral face",
+          "max_centroid_error_mm": 0.0,
+          "max_vertex_error_mm": 0.0,
+          "triangles": 273,
+          "unique_corresponding_triangles": 273
+        },
+        {
+          "material": "Grit / Humic mineral bedding",
+          "max_centroid_error_mm": 0.0,
+          "max_vertex_error_mm": 0.0,
+          "triangles": 200,
+          "unique_corresponding_triangles": 200
+        }
+      ],
+      "max_xyz_m": [
+        0.14306749403476715,
+        0.019073396921157837,
+        0.38634249567985535
+      ],
+      "min_xyz_m": [
+        0.001644979463890195,
+        -0.04172651469707489,
+        -0.39402058720588684
+      ],
+      "native_meshes": 1,
+      "native_triangle_count": 1710,
+      "physics_navigation_nodes": []
+    },
+    "planted": {
+      "materials": [
+        {
+          "material": "Grit / Talus shale face",
+          "max_centroid_error_mm": 0.0,
+          "max_vertex_error_mm": 0.0,
+          "triangles": 1237,
+          "unique_corresponding_triangles": 1237
+        },
+        {
+          "material": "Grit / Chipped mineral face",
+          "max_centroid_error_mm": 0.0,
+          "max_vertex_error_mm": 0.0,
+          "triangles": 273,
+          "unique_corresponding_triangles": 273
+        },
+        {
+          "material": "Grit / Humic mineral bedding",
+          "max_centroid_error_mm": 0.0,
+          "max_vertex_error_mm": 0.0,
+          "triangles": 200,
+          "unique_corresponding_triangles": 200
+        }
+      ],
+      "max_xyz_m": [
+        0.14306749403476715,
+        0.019073396921157837,
+        0.38634249567985535
+      ],
+      "min_xyz_m": [
+        0.001644979463890195,
+        -0.04172651469707489,
+        -0.39402058720588684
+      ],
+      "native_meshes": 1,
+      "native_triangle_count": 1710,
+      "physics_navigation_nodes": [
+        "StaticBody3D",
+        "CollisionShape3D"
+      ]
+    },
+    "scale_10": {
+      "materials": [
+        {
+          "material": "Grit / Talus shale face",
+          "max_centroid_error_mm": 3670.2209193420667,
+          "max_vertex_error_mm": 3673.3203947438737,
+          "triangles": 1237,
+          "unique_corresponding_triangles": 47
+        },
+        {
+          "material": "Grit / Chipped mineral face",
+          "max_centroid_error_mm": 3486.921328917824,
+          "max_vertex_error_mm": 3531.5014304889514,
+          "triangles": 273,
+          "unique_corresponding_triangles": 8
+        },
+        {
+          "material": "Grit / Humic mineral bedding",
+          "max_centroid_error_mm": 3635.0125861817787,
+          "max_vertex_error_mm": 3664.563171706175,
+          "triangles": 200,
+          "unique_corresponding_triangles": 9
+        }
+      ],
+      "max_xyz_m": [
+        1.4306749105453491,
+        0.19073396921157837,
+        3.8634250164031982
+      ],
+      "min_xyz_m": [
+        0.01644979417324066,
+        -0.4172651469707489,
+        -3.9402058124542236
+      ],
+      "native_meshes": 1,
+      "native_triangle_count": 1710,
+      "physics_navigation_nodes": []
+    }
+  },
+  "passed": true,
+  "scope": "Fresh native Godot 4.8 import and actual resource/transform readback. No rendered Godot, live terrain replacement, physics/gameplay runtime acceptance, or GPU proof."
+}

@@ -1,0 +1,596 @@
+{
+  "asset_id": "relay-g96-formed-drain-step-runoff-edge-v1",
+  "host_preserved": {
+    "05 / Drain steps": {
+      "materials": [
+        "Forge / Cast aggregate"
+      ],
+      "modifiers": [
+        "BEVEL"
+      ],
+      "object_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "polys": 216,
+      "positions_and_topology_sha256": "d65e9ec0f690b4a4d1aeefd096d684c3b1ece96351c74be747bdcbd683f3d1e3",
+      "vertices": 288
+    },
+    "05 / Fell": {
+      "materials": [
+        "Forge / 05 Earth"
+      ],
+      "modifiers": [],
+      "object_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "polys": 253310,
+      "positions_and_topology_sha256": "b349439d5497d2c3f0b6af61cfac24ccdab95f20db87bd57198a6314b2d1413c",
+      "vertices": 127368
+    },
+    "rut \u2022 study": {
+      "materials": [
+        "rut / surface"
+      ],
+      "modifiers": [],
+      "object_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.800000011920929
+        ],
+        [
+          0.0,
+          -4.371138828673793e-08,
+          1.0,
+          -1.649999976158142
+        ],
+        [
+          0.0,
+          -1.0,
+          -4.371138828673793e-08,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "polys": 1080000,
+      "positions_and_topology_sha256": "04ef8ff1d6b39697900d6befb05f95c197b569222971efc509ab1220afa914f6",
+      "vertices": 1082101
+    }
+  },
+  "keepout_distance_from_existing_joint_mm": 32.00000000001069,
+  "local_axes": "X outboard, Y along the step away from the joint, Z up. Godot [X,Z,-Y], height in metres only.",
+  "local_bounds_m": [
+    [
+      -0.0057,
+      -0.2789999999999999,
+      -0.0482
+    ],
+    [
+      0.0233,
+      0.2789999999999999,
+      0.0017000000000000001
+    ]
+  ],
+  "local_mesh_sha256": "548faa561faf00e6e897db6b5b5e69facf6ecaa54d2e7019c0dfa5d667acb16a",
+  "materials": [
+    {
+      "base_color_linear": [
+        0.2669999897480011,
+        0.24799999594688416,
+        0.20499999821186066,
+        1.0
+      ],
+      "dry_dielectric": true,
+      "name": "Runoff / formed exposed paste",
+      "roughness": 0.7599999904632568
+    },
+    {
+      "base_color_linear": [
+        0.2549999952316284,
+        0.23899999260902405,
+        0.1979999989271164,
+        1.0
+      ],
+      "dry_dielectric": true,
+      "name": "Runoff / rough scoured face",
+      "roughness": 0.8399999737739563
+    },
+    {
+      "base_color_linear": [
+        0.23199999332427979,
+        0.21299999952316284,
+        0.1770000010728836,
+        1.0
+      ],
+      "dry_dielectric": true,
+      "name": "Runoff / shaded formed arris",
+      "roughness": 0.7900000214576721
+    }
+  ],
+  "maximum_vent_width_beyond_vertical_host_mm": 23.3,
+  "mesh_closed_manifold": true,
+  "mesh_volume_cm3": 584.5552098121686,
+  "minimum_below_stock_walk_top_mm": 19.30005960464478,
+  "minimum_inset_behind_stock_vertical_face_mm": 5.700000000000038,
+  "minimum_soil_clearance_low_visible_lip_mm": 5.970788060806975,
+  "negative_stage": "same-pigment 0.67mm flattened receiver-side outline, not a ship asset",
+  "optional_asset_sha256": "548faa561faf00e6e897db6b5b5e69facf6ecaa54d2e7019c0dfa5d667acb16a",
+  "original_source_sha256": "4744651b2e198ac81400397f34c4008f8a046754f32261aa839246c7261f805e",
+  "positive_stage": "physical fit one precise vertical cheek only",
+  "profile_sha256": "68a7bfa006dd480e96d09217eaffa5a60f20e6b402401151e1463e0b6ddd18e6",
+  "rock_only_no_navigation_collision": true,
+  "standalone_master_sha256": "9a288b3df01712864f678bcc0b7acc4fe8c38b351460be24bf7b31e39e654002",
+  "stock_demonstration_A": {
+    "godot_origin_m": [
+      2.8590002059936523,
+      -0.03146937704086304,
+      7.245
+    ],
+    "godot_rotation_rows": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "stock_survey_sha256": "f64fbae5b50a07fd19ec772bb25cd266e3f26191c8606aa5d8e5a8203558b348",
+  "test_dimensions": {
+    "actual_artifact_lip_length_mm": 557.9999999999998,
+    "actual_erosion_X_cut_mm": 9.059976637138265,
+    "clay_section": [
+      {
+        "offset_from_south_mm": 0,
+        "receiver_evaluated_polygon_index": 86,
+        "stock_wall_face_x_m": 2.8590002059936523,
+        "walkable_plane_z_m": -0.010469317436218262,
+        "world_y_m": -7.524,
+        "x_z_orthographic_section_mm": [
+          [
+            -5.7,
+            -2.7
+          ],
+          [
+            -1.0,
+            -0.7
+          ],
+          [
+            3.528,
+            0.30000000000000004
+          ],
+          [
+            7.742000000000001,
+            -3.2
+          ],
+          [
+            10.485999999999999,
+            -8.499999999999998
+          ],
+          [
+            11.417,
+            -15.2
+          ],
+          [
+            10.975999999999999,
+            -23.0
+          ],
+          [
+            8.770999999999999,
+            -31.0
+          ],
+          [
+            5.684,
+            -40.4
+          ],
+          [
+            1.911,
+            -47.5
+          ],
+          [
+            -5.7,
+            -48.2
+          ]
+        ]
+      },
+      {
+        "offset_from_south_mm": 52.0,
+        "receiver_evaluated_polygon_index": 86,
+        "stock_wall_face_x_m": 2.8590002059936523,
+        "walkable_plane_z_m": -0.010469317436218262,
+        "world_y_m": -7.472,
+        "x_z_orthographic_section_mm": [
+          [
+            -5.7,
+            -2.5695340501792114
+          ],
+          [
+            -1.0,
+            -0.5695340501792114
+          ],
+          [
+            7.2,
+            0.4304659498207885
+          ],
+          [
+            15.62710330577163,
+            -3.0695340501792114
+          ],
+          [
+            19.843929751944664,
+            -8.369534050179212
+          ],
+          [
+            19.726801652613673,
+            -15.069534050179213
+          ],
+          [
+            16.63677685905431,
+            -24.910675579264144
+          ],
+          [
+            12.655466941739423,
+            -29.848963285636746
+          ],
+          [
+            8.776020660936613,
+            -40.26953405017921
+          ],
+          [
+            3.2660454544959743,
+            -47.36953405017921
+          ],
+          [
+            -5.7,
+            -48.069534050179215
+          ]
+        ]
+      },
+      {
+        "offset_from_south_mm": 70.0,
+        "receiver_evaluated_polygon_index": 86,
+        "stock_wall_face_x_m": 2.8590002059936523,
+        "walkable_plane_z_m": -0.010469257831573486,
+        "world_y_m": -7.454,
+        "x_z_orthographic_section_mm": [
+          [
+            -5.7,
+            -2.5243727598566306
+          ],
+          [
+            -1.0,
+            -0.5243727598566307
+          ],
+          [
+            7.2,
+            0.4756272401433693
+          ],
+          [
+            15.528200700885854,
+            -3.0243727598566306
+          ],
+          [
+            18.95380630797267,
+            -8.324372759856631
+          ],
+          [
+            17.682814484974276,
+            -15.024372759856632
+          ],
+          [
+            13.340023362861736,
+            -26.033114485509767
+          ],
+          [
+            9.655421260204179,
+            -29.220001897030063
+          ],
+          [
+            7.160611447802249,
+            -40.22437275985663
+          ],
+          [
+            2.9034025699147907,
+            -47.32437275985663
+          ],
+          [
+            -5.7,
+            -48.02437275985663
+          ]
+        ]
+      },
+      {
+        "offset_from_south_mm": 91.0,
+        "receiver_evaluated_polygon_index": 86,
+        "stock_wall_face_x_m": 2.8590002059936523,
+        "walkable_plane_z_m": -0.010469317436218262,
+        "world_y_m": -7.433,
+        "x_z_orthographic_section_mm": [
+          [
+            -5.7,
+            -2.4716845878136198
+          ],
+          [
+            -1.0,
+            -0.47168458781362005
+          ],
+          [
+            7.2,
+            0.52831541218638
+          ],
+          [
+            15.707630040324636,
+            -2.97168458781362
+          ],
+          [
+            20.568670362921715,
+            -8.27168458781362
+          ],
+          [
+            21.39102083337579,
+            -14.971684587813622
+          ],
+          [
+            19.3210013441545,
+            -23.86216327842557
+          ],
+          [
+            15.098111223180597,
+            -30.226445242507648
+          ],
+          [
+            10.091290658635707,
+            -40.171684587813616
+          ],
+          [
+            3.5613101478569953,
+            -47.27168458781362
+          ],
+          [
+            -5.7,
+            -47.97168458781362
+          ]
+        ]
+      },
+      {
+        "offset_from_south_mm": 139.0,
+        "receiver_evaluated_polygon_index": 86,
+        "stock_wall_face_x_m": 2.8590002059936523,
+        "walkable_plane_z_m": -0.010469317436218262,
+        "world_y_m": -7.385,
+        "x_z_orthographic_section_mm": [
+          [
+            -5.7,
+            -2.3512544802867383
+          ],
+          [
+            -1.0,
+            -0.3512544802867382
+          ],
+          [
+            7.2,
+            0.6487455197132619
+          ],
+          [
+            15.799984321279368,
+            -2.8512544802867383
+          ],
+          [
+            21.399858891514295,
+            -8.151254480286738
+          ],
+          [
+            23.2996759731069,
+            -14.85125448028674
+          ],
+          [
+            22.399477375978872,
+            -22.651439576294223
+          ],
+          [
+            17.89952441214077,
+            -30.651161932282996
+          ],
+          [
+            11.599743914229647,
+            -40.05125448028674
+          ],
+          [
+            3.8999425113576756,
+            -47.15125448028674
+          ],
+          [
+            -5.7,
+            -47.851254480286734
+          ]
+        ]
+      },
+      {
+        "offset_from_south_mm": 395.0,
+        "receiver_evaluated_polygon_index": 86,
+        "stock_wall_face_x_m": 2.8590002059936523,
+        "walkable_plane_z_m": -0.010469377040863037,
+        "world_y_m": -7.129,
+        "x_z_orthographic_section_mm": [
+          [
+            -5.7,
+            -1.7089605734767022
+          ],
+          [
+            -1.0,
+            0.2910394265232979
+          ],
+          [
+            7.2,
+            1.2910394265232978
+          ],
+          [
+            15.8,
+            -2.208960573476702
+          ],
+          [
+            21.4,
+            -7.508960573476702
+          ],
+          [
+            23.3,
+            -14.208960573476704
+          ],
+          [
+            22.4,
+            -22.008960573476703
+          ],
+          [
+            17.9,
+            -30.008960573476703
+          ],
+          [
+            11.6,
+            -39.408960573476705
+          ],
+          [
+            3.9,
+            -46.508960573476706
+          ],
+          [
+            -5.7,
+            -47.2089605734767
+          ]
+        ]
+      },
+      {
+        "offset_from_south_mm": 557.9999999999998,
+        "receiver_evaluated_polygon_index": 86,
+        "stock_wall_face_x_m": 2.8590002059936523,
+        "walkable_plane_z_m": -0.010469317436218262,
+        "world_y_m": -6.966,
+        "x_z_orthographic_section_mm": [
+          [
+            -5.7,
+            -1.3
+          ],
+          [
+            -1.0,
+            0.7
+          ],
+          [
+            3.528,
+            1.7000000000000002
+          ],
+          [
+            7.742000000000001,
+            -1.8
+          ],
+          [
+            10.485999999999999,
+            -7.1
+          ],
+          [
+            11.417,
+            -13.8
+          ],
+          [
+            10.975999999999999,
+            -21.6
+          ],
+          [
+            8.770999999999999,
+            -29.6
+          ],
+          [
+            5.684,
+            -39.0
+          ],
+          [
+            1.911,
+            -46.1
+          ],
+          [
+            -5.7,
+            -46.800000000000004
+          ]
+        ]
+      }
+    ],
+    "original_stock_walking_plane_z_m": -0.010469377040863037,
+    "wear": {
+      "actual_runoff_joint_y_m": -7.556000000000011,
+      "structure": "formed downstand repair, double bevel/water-break, softer lower arris at the joint-fed runoff end",
+      "wear_basin_center_from_south_end_m": 0.067,
+      "wear_basin_max_x_cut_m": 0.0096
+    }
+  },
+  "triangles": 480,
+  "vertices": 242,
+  "world_anchor_blender_XYZ_m": [
+    2.8590002059936523,
+    -7.245,
+    -0.03146937704086304
+  ],
+  "world_anchor_godot_XZY_m": [
+    2.8590002059936523,
+    -0.03146937704086304,
+    7.245
+  ]
+}

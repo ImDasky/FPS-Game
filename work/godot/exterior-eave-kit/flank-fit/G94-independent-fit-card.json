@@ -1,0 +1,95 @@
+{
+  "task": "G94",
+  "subject": "G79 exact rear eave reusable kit on Relay 05 Bunker slab east flank",
+  "verdict": "NO FIT at measured east flank with stock envelope and solid posts retained",
+  "status_of_g79": "Verified shaped rear seat remains the one tested valid location",
+  "archive_sha256": "b62dfdfdd3885d26ea93608983ac9053c0336e333c2308b037b53b5bf6339ef0",
+  "stock_blender_sha256": "4744651b2e198ac81400397f34c4008f8a046754f32261aa839246c7261f805e",
+  "unmodified_godot_scene_sha256": "5502dda0d7aec2dce03c1f241e2eb14e678e2e865987b5c6b0a37b3d203e2e27",
+  "geometry_first_sha256": "c59d89728295904b47602cedf6bc90cd811b70c36199c0d8d756d1198cc6b313",
+  "native_proof_sha256": "02db3755e3e68b1c71b993a6496ea5dae7398a5b460daabc64be028c3432f5ad",
+  "native_blender": "4.3.2 / Cycles CPU / 2 threads / 576 x 360 / 12 spp",
+  "rigid_pose": {
+    "local_pivot_to_world_m": [
+      6.032500267028809,
+      6.8,
+      3.370500087738037
+    ],
+    "yaw_z_degrees": -90,
+    "scale_xyz": [
+      1,
+      1,
+      1
+    ]
+  },
+  "outer_joint": {
+    "fascia_X_m": 6.032500267028809,
+    "soffit_Z_m": 3.370500087738037,
+    "true_bearings": [
+      10,
+      10
+    ],
+    "largest_abs_gap_mm_fp": 0.00012223608791828156,
+    "positive_area_inside_slab_triangles": 0,
+    "rejected_outward_silhouette_growth_mm": 24.999741464853287
+  },
+  "inner_alternatives": {
+    "hidden_trim_is_behind_outer_roof_by_mm": 211.99989318847656,
+    "stock_post_free_max_m": 1.436000108718872,
+    "minimum_continuous_flange_m": 1.992,
+    "stock_Y_interval_m": [
+      1.15,
+      8.75
+    ],
+    "post_free_intervals_Y_m": [
+      [
+        1.15,
+        1.7080000638961792
+      ],
+      [
+        2.252000093460083,
+        3.688000202178955
+      ],
+      [
+        4.232000350952148,
+        5.668000221252441
+      ],
+      [
+        6.212000370025635,
+        7.648000240325928
+      ],
+      [
+        8.192000389099121,
+        8.75
+      ]
+    ]
+  },
+  "clay_comparison": {
+    "actual_png": {
+      "flank-stock-clay.png": {
+        "sha256": "244b8827461165c72371cf159edf0d5c6229320ed9118319061c68b3f942237e",
+        "image_wh": [
+          576,
+          360
+        ]
+      },
+      "flank-rejected-outboard-clay.png": {
+        "sha256": "1aafc9c83e32a3dc5e816ef84f3f50e43bd3a48bf3a4c3aedc61af83a473c690",
+        "image_wh": [
+          576,
+          360
+        ]
+      }
+    },
+    "new_fixed_eye_above_existing_terrain_m": 1.5499999523162842,
+    "changed_pixels_nonzero_rgb8": 37046,
+    "changed_pixels_gt_8_rgb8": 11742,
+    "pixel_counts_are_not_a_fit_or_art_acceptance_decision": true
+  },
+  "non_claims": [
+    "not an installed flank asset",
+    "not full-map compatibility",
+    "no texture or finish change",
+    "no Godot pixels, collision or game change"
+  ]
+}

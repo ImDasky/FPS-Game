@@ -1,0 +1,2648 @@
+{
+  "scope": "Blender native offline rear industrial cabinet test; not Godot, navigation or shipping validation.",
+  "source_sha256": "4744651b2e198ac81400397f34c4008f8a046754f32261aa839246c7261f805e",
+  "source_revision": "be942a2dde57232413cd92770fc3d3f1032d11c0",
+  "source_scene_name": "Relay \u2022 Contact",
+  "original_identity": "center CTRL 05, existing Signal Room rear row, y=8680 mm",
+  "retained_stock_records": {
+    "visible_mesh_placements": 4036,
+    "placement_topology_sha256": "c5c24ea043ac7ec55a7975ecf6fe747aa9abdee6b9660afe7ad9ef19ef2913da",
+    "unchanged_signal_room_object_records": 38,
+    "signal_room_identity_sha256": "b0fa123bb9d725a4309d8acdd7eea6d851496481053279052559c4d8d7f8d6c4"
+  },
+  "altered_source_components": [
+    {
+      "object": "05 / Signal room.014",
+      "bounds_mm": [
+        [
+          -565,
+          8271,
+          0
+        ],
+        [
+          565,
+          9089,
+          2260
+        ]
+      ],
+      "removed_exact_shape_vertices": 8,
+      "removed_exact_shape_faces": 6,
+      "protected_remainder_face_sha256": "d5fb2ce45ccd1a4682a3874458fbf9d3f5723fc6a3b4eeb1aa25ab058f46a4cf",
+      "protected_remainder_faces": 24,
+      "material": "Forge / Blackened steel"
+    },
+    {
+      "object": "05 / Signal room.015",
+      "bounds_mm": [
+        [
+          -521.5,
+          8242.5,
+          45
+        ],
+        [
+          521.5,
+          8283.5,
+          2215
+        ]
+      ],
+      "removed_exact_shape_vertices": 8,
+      "removed_exact_shape_faces": 6,
+      "protected_remainder_face_sha256": "12699441dcb92cea0880321bad3336625f83934ecb56fe92528ef422a89f77f1",
+      "protected_remainder_faces": 24,
+      "material": "Forge / Graphite"
+    }
+  ],
+  "parts": {
+    "G78 / Pressed instrument skin, 2 mm and hems": {
+      "role": "pressed sheet, nested inward returns",
+      "vertices": 160,
+      "faces": 142,
+      "used_stock_finish": "Forge / Graphite",
+      "bevel_radius_mm": 0,
+      "bounds_mm": [
+        [
+          -521.5,
+          8242.5,
+          135.5
+        ],
+        [
+          521.5,
+          8267,
+          2215.0
+        ]
+      ]
+    },
+    "G78 / Rear sheet 1.5 mm": {
+      "role": "formed metal",
+      "vertices": 8,
+      "faces": 6,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0.35,
+      "bounds_mm": [
+        [
+          -563,
+          9087.5,
+          135
+        ],
+        [
+          563,
+          9089,
+          2246
+        ]
+      ]
+    },
+    "G78 / Roof cap 1.5 mm": {
+      "role": "formed metal",
+      "vertices": 8,
+      "faces": 6,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0.28,
+      "bounds_mm": [
+        [
+          -565,
+          8271,
+          2258.5
+        ],
+        [
+          565,
+          9089,
+          2260
+        ]
+      ]
+    },
+    "G78 / Roof cap return -1": {
+      "role": "formed metal",
+      "vertices": 8,
+      "faces": 6,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0.3,
+      "bounds_mm": [
+        [
+          -565,
+          8278,
+          2243.5
+        ],
+        [
+          -563.5,
+          9082,
+          2258.5
+        ]
+      ]
+    },
+    "G78 / Roof cap return 1": {
+      "role": "formed metal",
+      "vertices": 8,
+      "faces": 6,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0.3,
+      "bounds_mm": [
+        [
+          563.5,
+          8278,
+          2243.5
+        ],
+        [
+          565,
+          9082,
+          2258.5
+        ]
+      ]
+    },
+    "G78 / Front cap return": {
+      "role": "formed metal",
+      "vertices": 8,
+      "faces": 6,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0.35,
+      "bounds_mm": [
+        [
+          -560,
+          8271,
+          2243.5
+        ],
+        [
+          560,
+          8272.5,
+          2258.5
+        ]
+      ]
+    },
+    "G78 / Rear cap return": {
+      "role": "formed metal",
+      "vertices": 8,
+      "faces": 6,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0.35,
+      "bounds_mm": [
+        [
+          -560,
+          9087.5,
+          2243.5
+        ],
+        [
+          560,
+          9089,
+          2258.5
+        ]
+      ]
+    },
+    "G78 / Side cassette -1, 1.5 mm two brake turns": {
+      "role": "folded sheet",
+      "vertices": 24,
+      "faces": 14,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0.3,
+      "bounds_mm": [
+        [
+          -565,
+          8278,
+          141
+        ],
+        [
+          -542,
+          9082,
+          2238
+        ]
+      ]
+    },
+    "G78 / Front main frame upright -1": {
+      "role": "folded sheet",
+      "vertices": 12,
+      "faces": 8,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0.25,
+      "bounds_mm": [
+        [
+          -552,
+          8263,
+          135
+        ],
+        [
+          -511,
+          8311,
+          2246
+        ]
+      ]
+    },
+    "G78 / Door seal -1": {
+      "role": "compressed hidden rubber",
+      "vertices": 8,
+      "faces": 6,
+      "used_stock_finish": "Forge / Rubber",
+      "bevel_radius_mm": 0.45,
+      "bounds_mm": [
+        [
+          -521.5,
+          8264.8,
+          155
+        ],
+        [
+          -518.5,
+          8268,
+          2195
+        ]
+      ]
+    },
+    "G78 / Jamb washer -1/205": {
+      "role": "seated hardware",
+      "vertices": 96,
+      "faces": 96,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0,
+      "bounds_mm": [
+        [
+          -548.2,
+          8260.5,
+          197.8
+        ],
+        [
+          -533.8,
+          8263.0,
+          212.2
+        ]
+      ]
+    },
+    "G78 / Recessed jamb fixing -1/205": {
+      "role": "seated hardware",
+      "vertices": 12,
+      "faces": 8,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.45,
+      "bounds_mm": [
+        [
+          -545.1569,
+          8255,
+          200.2
+        ],
+        [
+          -536.8431,
+          8260.8,
+          209.8
+        ]
+      ]
+    },
+    "G78 / Jamb washer -1/825": {
+      "role": "seated hardware",
+      "vertices": 96,
+      "faces": 96,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0,
+      "bounds_mm": [
+        [
+          -548.2,
+          8260.5,
+          817.8
+        ],
+        [
+          -533.8,
+          8263.0,
+          832.2
+        ]
+      ]
+    },
+    "G78 / Recessed jamb fixing -1/825": {
+      "role": "seated hardware",
+      "vertices": 12,
+      "faces": 8,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.45,
+      "bounds_mm": [
+        [
+          -545.1569,
+          8255,
+          820.2
+        ],
+        [
+          -536.8431,
+          8260.8,
+          829.8
+        ]
+      ]
+    },
+    "G78 / Jamb washer -1/1515": {
+      "role": "seated hardware",
+      "vertices": 96,
+      "faces": 96,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0,
+      "bounds_mm": [
+        [
+          -548.2,
+          8260.5,
+          1507.8
+        ],
+        [
+          -533.8,
+          8263.0,
+          1522.2
+        ]
+      ]
+    },
+    "G78 / Recessed jamb fixing -1/1515": {
+      "role": "seated hardware",
+      "vertices": 12,
+      "faces": 8,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.45,
+      "bounds_mm": [
+        [
+          -545.1569,
+          8255,
+          1510.2
+        ],
+        [
+          -536.8431,
+          8260.8,
+          1519.8
+        ]
+      ]
+    },
+    "G78 / Jamb washer -1/2135": {
+      "role": "seated hardware",
+      "vertices": 96,
+      "faces": 96,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0,
+      "bounds_mm": [
+        [
+          -548.2,
+          8260.5,
+          2127.8
+        ],
+        [
+          -533.8,
+          8263.0,
+          2142.2
+        ]
+      ]
+    },
+    "G78 / Recessed jamb fixing -1/2135": {
+      "role": "seated hardware",
+      "vertices": 12,
+      "faces": 8,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.45,
+      "bounds_mm": [
+        [
+          -545.1569,
+          8255,
+          2130.2
+        ],
+        [
+          -536.8431,
+          8260.8,
+          2139.8
+        ]
+      ]
+    },
+    "G78 / Side cassette 1, 1.5 mm two brake turns": {
+      "role": "folded sheet",
+      "vertices": 24,
+      "faces": 14,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0.3,
+      "bounds_mm": [
+        [
+          542,
+          8278,
+          141
+        ],
+        [
+          565,
+          9082,
+          2238
+        ]
+      ]
+    },
+    "G78 / Front main frame upright 1": {
+      "role": "folded sheet",
+      "vertices": 12,
+      "faces": 8,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0.25,
+      "bounds_mm": [
+        [
+          511,
+          8263,
+          135
+        ],
+        [
+          552,
+          8311,
+          2246
+        ]
+      ]
+    },
+    "G78 / Door seal 1": {
+      "role": "compressed hidden rubber",
+      "vertices": 8,
+      "faces": 6,
+      "used_stock_finish": "Forge / Rubber",
+      "bevel_radius_mm": 0.45,
+      "bounds_mm": [
+        [
+          518.5,
+          8264.8,
+          155
+        ],
+        [
+          521.5,
+          8268,
+          2195
+        ]
+      ]
+    },
+    "G78 / Jamb washer 1/205": {
+      "role": "seated hardware",
+      "vertices": 96,
+      "faces": 96,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0,
+      "bounds_mm": [
+        [
+          533.8,
+          8260.5,
+          197.8
+        ],
+        [
+          548.2,
+          8263.0,
+          212.2
+        ]
+      ]
+    },
+    "G78 / Recessed jamb fixing 1/205": {
+      "role": "seated hardware",
+      "vertices": 12,
+      "faces": 8,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.45,
+      "bounds_mm": [
+        [
+          536.8431,
+          8255,
+          200.2
+        ],
+        [
+          545.1569,
+          8260.8,
+          209.8
+        ]
+      ]
+    },
+    "G78 / Jamb washer 1/825": {
+      "role": "seated hardware",
+      "vertices": 96,
+      "faces": 96,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0,
+      "bounds_mm": [
+        [
+          533.8,
+          8260.5,
+          817.8
+        ],
+        [
+          548.2,
+          8263.0,
+          832.2
+        ]
+      ]
+    },
+    "G78 / Recessed jamb fixing 1/825": {
+      "role": "seated hardware",
+      "vertices": 12,
+      "faces": 8,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.45,
+      "bounds_mm": [
+        [
+          536.8431,
+          8255,
+          820.2
+        ],
+        [
+          545.1569,
+          8260.8,
+          829.8
+        ]
+      ]
+    },
+    "G78 / Jamb washer 1/1515": {
+      "role": "seated hardware",
+      "vertices": 96,
+      "faces": 96,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0,
+      "bounds_mm": [
+        [
+          533.8,
+          8260.5,
+          1507.8
+        ],
+        [
+          548.2,
+          8263.0,
+          1522.2
+        ]
+      ]
+    },
+    "G78 / Recessed jamb fixing 1/1515": {
+      "role": "seated hardware",
+      "vertices": 12,
+      "faces": 8,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.45,
+      "bounds_mm": [
+        [
+          536.8431,
+          8255,
+          1510.2
+        ],
+        [
+          545.1569,
+          8260.8,
+          1519.8
+        ]
+      ]
+    },
+    "G78 / Jamb washer 1/2135": {
+      "role": "seated hardware",
+      "vertices": 96,
+      "faces": 96,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0,
+      "bounds_mm": [
+        [
+          533.8,
+          8260.5,
+          2127.8
+        ],
+        [
+          548.2,
+          8263.0,
+          2142.2
+        ]
+      ]
+    },
+    "G78 / Recessed jamb fixing 1/2135": {
+      "role": "seated hardware",
+      "vertices": 12,
+      "faces": 8,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.45,
+      "bounds_mm": [
+        [
+          536.8431,
+          8255,
+          2130.2
+        ],
+        [
+          545.1569,
+          8260.8,
+          2139.8
+        ]
+      ]
+    },
+    "G78 / Structural front lower crossrail": {
+      "role": "formed metal",
+      "vertices": 8,
+      "faces": 6,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 1,
+      "bounds_mm": [
+        [
+          -555,
+          8273,
+          106
+        ],
+        [
+          555,
+          8321,
+          141
+        ]
+      ]
+    },
+    "G78 / Structural rear lower crossrail": {
+      "role": "formed metal",
+      "vertices": 8,
+      "faces": 6,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 1,
+      "bounds_mm": [
+        [
+          -555,
+          9030,
+          106
+        ],
+        [
+          555,
+          9086,
+          141
+        ]
+      ]
+    },
+    "G78 / Structural side lower crossrail -1": {
+      "role": "formed metal",
+      "vertices": 8,
+      "faces": 6,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 1,
+      "bounds_mm": [
+        [
+          -555,
+          8300,
+          106
+        ],
+        [
+          -534,
+          9052,
+          142
+        ]
+      ]
+    },
+    "G78 / Structural side lower crossrail 1": {
+      "role": "formed metal",
+      "vertices": 8,
+      "faces": 6,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 1,
+      "bounds_mm": [
+        [
+          534,
+          8300,
+          106
+        ],
+        [
+          555,
+          9052,
+          142
+        ]
+      ]
+    },
+    "G78 / Recessed front kick plate with inward returns": {
+      "role": "folded sheet",
+      "vertices": 16,
+      "faces": 10,
+      "used_stock_finish": "Forge / Graphite",
+      "bevel_radius_mm": 0.45,
+      "bounds_mm": [
+        [
+          -407,
+          8301,
+          34
+        ],
+        [
+          407,
+          8319.5,
+          102
+        ]
+      ]
+    },
+    "G78 / front cover screw -364/49": {
+      "role": "seated hardware",
+      "vertices": 24,
+      "faces": 14,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.4,
+      "bounds_mm": [
+        [
+          -368.2,
+          8298.2,
+          44.8
+        ],
+        [
+          -359.8,
+          8301.4,
+          53.2
+        ]
+      ]
+    },
+    "G78 / front cover screw -364/90": {
+      "role": "seated hardware",
+      "vertices": 24,
+      "faces": 14,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.4,
+      "bounds_mm": [
+        [
+          -368.2,
+          8298.2,
+          85.8
+        ],
+        [
+          -359.8,
+          8301.4,
+          94.2
+        ]
+      ]
+    },
+    "G78 / front cover screw 364/49": {
+      "role": "seated hardware",
+      "vertices": 24,
+      "faces": 14,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.4,
+      "bounds_mm": [
+        [
+          359.8,
+          8298.2,
+          44.8
+        ],
+        [
+          368.2,
+          8301.4,
+          53.2
+        ]
+      ]
+    },
+    "G78 / front cover screw 364/90": {
+      "role": "seated hardware",
+      "vertices": 24,
+      "faces": 14,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.4,
+      "bounds_mm": [
+        [
+          359.8,
+          8298.2,
+          85.8
+        ],
+        [
+          368.2,
+          8301.4,
+          94.2
+        ]
+      ]
+    },
+    "G78 / Recessed rear kick plate with inward returns": {
+      "role": "folded sheet",
+      "vertices": 16,
+      "faces": 10,
+      "used_stock_finish": "Forge / Graphite",
+      "bevel_radius_mm": 0.45,
+      "bounds_mm": [
+        [
+          -407,
+          9061,
+          34
+        ],
+        [
+          407,
+          9079.5,
+          102
+        ]
+      ]
+    },
+    "G78 / rear cover screw -364/49": {
+      "role": "seated hardware",
+      "vertices": 24,
+      "faces": 14,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.4,
+      "bounds_mm": [
+        [
+          -368.2,
+          9058.2,
+          44.8
+        ],
+        [
+          -359.8,
+          9061.4,
+          53.2
+        ]
+      ]
+    },
+    "G78 / rear cover screw -364/90": {
+      "role": "seated hardware",
+      "vertices": 24,
+      "faces": 14,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.4,
+      "bounds_mm": [
+        [
+          -368.2,
+          9058.2,
+          85.8
+        ],
+        [
+          -359.8,
+          9061.4,
+          94.2
+        ]
+      ]
+    },
+    "G78 / rear cover screw 364/49": {
+      "role": "seated hardware",
+      "vertices": 24,
+      "faces": 14,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.4,
+      "bounds_mm": [
+        [
+          359.8,
+          9058.2,
+          44.8
+        ],
+        [
+          368.2,
+          9061.4,
+          53.2
+        ]
+      ]
+    },
+    "G78 / rear cover screw 364/90": {
+      "role": "seated hardware",
+      "vertices": 24,
+      "faces": 14,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.4,
+      "bounds_mm": [
+        [
+          359.8,
+          9058.2,
+          85.8
+        ],
+        [
+          368.2,
+          9061.4,
+          94.2
+        ]
+      ]
+    },
+    "G78 / Bearing shoe plate -1/-1": {
+      "role": "6 mm floor-bearing plate",
+      "vertices": 8,
+      "faces": 6,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 1.35,
+      "bounds_mm": [
+        [
+          -550,
+          8287,
+          0.0
+        ],
+        [
+          -418,
+          8383,
+          6.0
+        ]
+      ]
+    },
+    "G78 / Plinth corner folded column -1/-1": {
+      "role": "2.5 mm formed plinth corner",
+      "vertices": 16,
+      "faces": 10,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0.45,
+      "bounds_mm": [
+        [
+          -536,
+          8301,
+          6.0
+        ],
+        [
+          -437,
+          8371,
+          106
+        ]
+      ]
+    },
+    "G78 / Pressed bearing gusset -1/-1": {
+      "role": "2.5 mm shear web into foot",
+      "vertices": 10,
+      "faces": 7,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.35,
+      "bounds_mm": [
+        [
+          -504.5,
+          8312,
+          6.0
+        ],
+        [
+          -502,
+          8366,
+          103
+        ]
+      ]
+    },
+    "G78 / Top cleat meets frame -1/-1": {
+      "role": "seat against 106 mm frame",
+      "vertices": 8,
+      "faces": 6,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0.55,
+      "bounds_mm": [
+        [
+          -534,
+          8300,
+          103
+        ],
+        [
+          -417,
+          8371,
+          108
+        ]
+      ]
+    },
+    "G78 / Anchor washer -1/-1/-1": {
+      "role": "seated hardware",
+      "vertices": 80,
+      "faces": 80,
+      "used_stock_finish": "Forge / Pickled zinc",
+      "bevel_radius_mm": 0,
+      "bounds_mm": [
+        [
+          -524.5,
+          8287.5,
+          6.0
+        ],
+        [
+          -505.5,
+          8306.5,
+          8.0
+        ]
+      ]
+    },
+    "G78 / Anchor bolt head -1/-1/-1": {
+      "role": "seated hardware",
+      "vertices": 12,
+      "faces": 8,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.65,
+      "bounds_mm": [
+        [
+          -521.0622,
+          8290.0,
+          7.9
+        ],
+        [
+          -508.9378,
+          8304.0,
+          13.2
+        ]
+      ]
+    },
+    "G78 / Anchor washer -1/-1/1": {
+      "role": "seated hardware",
+      "vertices": 80,
+      "faces": 80,
+      "used_stock_finish": "Forge / Pickled zinc",
+      "bevel_radius_mm": 0,
+      "bounds_mm": [
+        [
+          -462.5,
+          8287.5,
+          6.0
+        ],
+        [
+          -443.5,
+          8306.5,
+          8.0
+        ]
+      ]
+    },
+    "G78 / Anchor bolt head -1/-1/1": {
+      "role": "seated hardware",
+      "vertices": 12,
+      "faces": 8,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.65,
+      "bounds_mm": [
+        [
+          -459.0622,
+          8290.0,
+          7.9
+        ],
+        [
+          -446.9378,
+          8304.0,
+          13.2
+        ]
+      ]
+    },
+    "G78 / Bearing shoe plate -1/1": {
+      "role": "6 mm floor-bearing plate",
+      "vertices": 8,
+      "faces": 6,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 1.35,
+      "bounds_mm": [
+        [
+          -550,
+          8977,
+          0.0
+        ],
+        [
+          -418,
+          9073,
+          6.0
+        ]
+      ]
+    },
+    "G78 / Plinth corner folded column -1/1": {
+      "role": "2.5 mm formed plinth corner",
+      "vertices": 16,
+      "faces": 10,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0.45,
+      "bounds_mm": [
+        [
+          -536,
+          8989,
+          6.0
+        ],
+        [
+          -437,
+          9059,
+          106
+        ]
+      ]
+    },
+    "G78 / Pressed bearing gusset -1/1": {
+      "role": "2.5 mm shear web into foot",
+      "vertices": 10,
+      "faces": 7,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.35,
+      "bounds_mm": [
+        [
+          -504.5,
+          8994,
+          6.0
+        ],
+        [
+          -502,
+          9048,
+          103
+        ]
+      ]
+    },
+    "G78 / Top cleat meets frame -1/1": {
+      "role": "seat against 106 mm frame",
+      "vertices": 8,
+      "faces": 6,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0.55,
+      "bounds_mm": [
+        [
+          -534,
+          8990,
+          103
+        ],
+        [
+          -417,
+          9061,
+          108
+        ]
+      ]
+    },
+    "G78 / Anchor washer -1/1/-1": {
+      "role": "seated hardware",
+      "vertices": 80,
+      "faces": 80,
+      "used_stock_finish": "Forge / Pickled zinc",
+      "bevel_radius_mm": 0,
+      "bounds_mm": [
+        [
+          -524.5,
+          8977.5,
+          6.0
+        ],
+        [
+          -505.5,
+          8996.5,
+          8.0
+        ]
+      ]
+    },
+    "G78 / Anchor bolt head -1/1/-1": {
+      "role": "seated hardware",
+      "vertices": 12,
+      "faces": 8,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.65,
+      "bounds_mm": [
+        [
+          -521.0622,
+          8980.0,
+          7.9
+        ],
+        [
+          -508.9378,
+          8994.0,
+          13.2
+        ]
+      ]
+    },
+    "G78 / Anchor washer -1/1/1": {
+      "role": "seated hardware",
+      "vertices": 80,
+      "faces": 80,
+      "used_stock_finish": "Forge / Pickled zinc",
+      "bevel_radius_mm": 0,
+      "bounds_mm": [
+        [
+          -462.5,
+          8977.5,
+          6.0
+        ],
+        [
+          -443.5,
+          8996.5,
+          8.0
+        ]
+      ]
+    },
+    "G78 / Anchor bolt head -1/1/1": {
+      "role": "seated hardware",
+      "vertices": 12,
+      "faces": 8,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.65,
+      "bounds_mm": [
+        [
+          -459.0622,
+          8980.0,
+          7.9
+        ],
+        [
+          -446.9378,
+          8994.0,
+          13.2
+        ]
+      ]
+    },
+    "G78 / Bearing shoe plate 1/-1": {
+      "role": "6 mm floor-bearing plate",
+      "vertices": 8,
+      "faces": 6,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 1.35,
+      "bounds_mm": [
+        [
+          418,
+          8287,
+          -0.0
+        ],
+        [
+          550,
+          8383,
+          6.0
+        ]
+      ]
+    },
+    "G78 / Plinth corner folded column 1/-1": {
+      "role": "2.5 mm formed plinth corner",
+      "vertices": 16,
+      "faces": 10,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0.45,
+      "bounds_mm": [
+        [
+          437,
+          8301,
+          6.0
+        ],
+        [
+          536,
+          8371,
+          106
+        ]
+      ]
+    },
+    "G78 / Pressed bearing gusset 1/-1": {
+      "role": "2.5 mm shear web into foot",
+      "vertices": 10,
+      "faces": 7,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.35,
+      "bounds_mm": [
+        [
+          502,
+          8312,
+          6.0
+        ],
+        [
+          504.5,
+          8366,
+          103
+        ]
+      ]
+    },
+    "G78 / Top cleat meets frame 1/-1": {
+      "role": "seat against 106 mm frame",
+      "vertices": 8,
+      "faces": 6,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0.55,
+      "bounds_mm": [
+        [
+          434,
+          8300,
+          103
+        ],
+        [
+          551,
+          8371,
+          108
+        ]
+      ]
+    },
+    "G78 / Anchor washer 1/-1/-1": {
+      "role": "seated hardware",
+      "vertices": 80,
+      "faces": 80,
+      "used_stock_finish": "Forge / Pickled zinc",
+      "bevel_radius_mm": 0,
+      "bounds_mm": [
+        [
+          443.5,
+          8287.5,
+          6.0
+        ],
+        [
+          462.5,
+          8306.5,
+          8.0
+        ]
+      ]
+    },
+    "G78 / Anchor bolt head 1/-1/-1": {
+      "role": "seated hardware",
+      "vertices": 12,
+      "faces": 8,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.65,
+      "bounds_mm": [
+        [
+          446.9378,
+          8290.0,
+          7.9
+        ],
+        [
+          459.0622,
+          8304.0,
+          13.2
+        ]
+      ]
+    },
+    "G78 / Anchor washer 1/-1/1": {
+      "role": "seated hardware",
+      "vertices": 80,
+      "faces": 80,
+      "used_stock_finish": "Forge / Pickled zinc",
+      "bevel_radius_mm": 0,
+      "bounds_mm": [
+        [
+          505.5,
+          8287.5,
+          6.0
+        ],
+        [
+          524.5,
+          8306.5,
+          8.0
+        ]
+      ]
+    },
+    "G78 / Anchor bolt head 1/-1/1": {
+      "role": "seated hardware",
+      "vertices": 12,
+      "faces": 8,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.65,
+      "bounds_mm": [
+        [
+          508.9378,
+          8290.0,
+          7.9
+        ],
+        [
+          521.0622,
+          8304.0,
+          13.2
+        ]
+      ]
+    },
+    "G78 / Bearing shoe plate 1/1": {
+      "role": "6 mm floor-bearing plate",
+      "vertices": 8,
+      "faces": 6,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 1.35,
+      "bounds_mm": [
+        [
+          418,
+          8977,
+          0.0
+        ],
+        [
+          550,
+          9073,
+          6.0
+        ]
+      ]
+    },
+    "G78 / Plinth corner folded column 1/1": {
+      "role": "2.5 mm formed plinth corner",
+      "vertices": 16,
+      "faces": 10,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0.45,
+      "bounds_mm": [
+        [
+          437,
+          8989,
+          6.0
+        ],
+        [
+          536,
+          9059,
+          106
+        ]
+      ]
+    },
+    "G78 / Pressed bearing gusset 1/1": {
+      "role": "2.5 mm shear web into foot",
+      "vertices": 10,
+      "faces": 7,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.35,
+      "bounds_mm": [
+        [
+          502,
+          8994,
+          6.0
+        ],
+        [
+          504.5,
+          9048,
+          103
+        ]
+      ]
+    },
+    "G78 / Top cleat meets frame 1/1": {
+      "role": "seat against 106 mm frame",
+      "vertices": 8,
+      "faces": 6,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0.55,
+      "bounds_mm": [
+        [
+          434,
+          8990,
+          103
+        ],
+        [
+          551,
+          9061,
+          108
+        ]
+      ]
+    },
+    "G78 / Anchor washer 1/1/-1": {
+      "role": "seated hardware",
+      "vertices": 80,
+      "faces": 80,
+      "used_stock_finish": "Forge / Pickled zinc",
+      "bevel_radius_mm": 0,
+      "bounds_mm": [
+        [
+          443.5,
+          8977.5,
+          6.0
+        ],
+        [
+          462.5,
+          8996.5,
+          8.0
+        ]
+      ]
+    },
+    "G78 / Anchor bolt head 1/1/-1": {
+      "role": "seated hardware",
+      "vertices": 12,
+      "faces": 8,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.65,
+      "bounds_mm": [
+        [
+          446.9378,
+          8980.0,
+          7.9
+        ],
+        [
+          459.0622,
+          8994.0,
+          13.2
+        ]
+      ]
+    },
+    "G78 / Anchor washer 1/1/1": {
+      "role": "seated hardware",
+      "vertices": 80,
+      "faces": 80,
+      "used_stock_finish": "Forge / Pickled zinc",
+      "bevel_radius_mm": 0,
+      "bounds_mm": [
+        [
+          505.5,
+          8977.5,
+          6.0
+        ],
+        [
+          524.5,
+          8996.5,
+          8.0
+        ]
+      ]
+    },
+    "G78 / Anchor bolt head 1/1/1": {
+      "role": "seated hardware",
+      "vertices": 12,
+      "faces": 8,
+      "used_stock_finish": "Forge / Aged zinc",
+      "bevel_radius_mm": 0.65,
+      "bounds_mm": [
+        [
+          508.9378,
+          8980.0,
+          7.9
+        ],
+        [
+          521.0622,
+          8994.0,
+          13.2
+        ]
+      ]
+    },
+    "G78 / Meter seating ring -234": {
+      "role": "bridges stock meter housing rear to real steel skin",
+      "vertices": 256,
+      "faces": 256,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0,
+      "bounds_mm": [
+        [
+          -399.0,
+          8233,
+          1646.0
+        ],
+        [
+          -69.0,
+          8244.5,
+          1976.0
+        ]
+      ]
+    },
+    "G78 / Meter seating ring 234": {
+      "role": "bridges stock meter housing rear to real steel skin",
+      "vertices": 256,
+      "faces": 256,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0,
+      "bounds_mm": [
+        [
+          69.0,
+          8233,
+          1646.0
+        ],
+        [
+          399.0,
+          8244.5,
+          1976.0
+        ]
+      ]
+    },
+    "G78 / Vent mounting stand-off -356/303": {
+      "role": "retained grille supported at four tabs",
+      "vertices": 8,
+      "faces": 6,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0.65,
+      "bounds_mm": [
+        [
+          -369,
+          8235,
+          289
+        ],
+        [
+          -343,
+          8244.65,
+          317
+        ]
+      ]
+    },
+    "G78 / Vent mounting stand-off -356/676": {
+      "role": "retained grille supported at four tabs",
+      "vertices": 8,
+      "faces": 6,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0.65,
+      "bounds_mm": [
+        [
+          -369,
+          8235,
+          662
+        ],
+        [
+          -343,
+          8244.65,
+          690
+        ]
+      ]
+    },
+    "G78 / Vent mounting stand-off 356/303": {
+      "role": "retained grille supported at four tabs",
+      "vertices": 8,
+      "faces": 6,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0.65,
+      "bounds_mm": [
+        [
+          343,
+          8235,
+          289
+        ],
+        [
+          369,
+          8244.65,
+          317
+        ]
+      ]
+    },
+    "G78 / Vent mounting stand-off 356/676": {
+      "role": "retained grille supported at four tabs",
+      "vertices": 8,
+      "faces": 6,
+      "used_stock_finish": "Forge / Blackened steel",
+      "bevel_radius_mm": 0.65,
+      "bounds_mm": [
+        [
+          343,
+          8235,
+          662
+        ],
+        [
+          369,
+          8244.65,
+          690
+        ]
+      ]
+    }
+  },
+  "part_count": 81,
+  "evaluated_triangles": 13924,
+  "floor_samples": {
+    "-1/-1": {
+      "z_mm": 0.0,
+      "samples": [
+        {
+          "point_mm": [
+            -484.0,
+            8335.0,
+            0.0
+          ],
+          "face": 160,
+          "source_object": "05 / Signal room",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "point_mm": [
+            -425.0,
+            8376.9999,
+            0.0
+          ],
+          "face": 160,
+          "source_object": "05 / Signal room",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "point_mm": [
+            -425.0,
+            8293.0002,
+            0.0
+          ],
+          "face": 160,
+          "source_object": "05 / Signal room",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "point_mm": [
+            -543.0,
+            8376.9999,
+            0.0
+          ],
+          "face": 160,
+          "source_object": "05 / Signal room",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "point_mm": [
+            -543.0,
+            8293.0002,
+            -0.0
+          ],
+          "face": 160,
+          "source_object": "05 / Signal room",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    "-1/1": {
+      "z_mm": 0.0,
+      "samples": [
+        {
+          "point_mm": [
+            -484.0,
+            9024.9996,
+            0.0
+          ],
+          "face": 166,
+          "source_object": "05 / Signal room",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "point_mm": [
+            -425.0,
+            9067.0004,
+            -0.0
+          ],
+          "face": 166,
+          "source_object": "05 / Signal room",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "point_mm": [
+            -425.0,
+            8982.9998,
+            0.0
+          ],
+          "face": 166,
+          "source_object": "05 / Signal room",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "point_mm": [
+            -543.0,
+            9067.0004,
+            -0.0
+          ],
+          "face": 166,
+          "source_object": "05 / Signal room",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "point_mm": [
+            -543.0,
+            8982.9998,
+            0.0
+          ],
+          "face": 166,
+          "source_object": "05 / Signal room",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    "1/-1": {
+      "z_mm": -0.0,
+      "samples": [
+        {
+          "point_mm": [
+            484.0,
+            8335.0,
+            0.0
+          ],
+          "face": 202,
+          "source_object": "05 / Signal room",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "point_mm": [
+            543.0,
+            8376.9999,
+            -0.0
+          ],
+          "face": 202,
+          "source_object": "05 / Signal room",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "point_mm": [
+            543.0,
+            8293.0002,
+            -0.0
+          ],
+          "face": 202,
+          "source_object": "05 / Signal room",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "point_mm": [
+            425.0,
+            8376.9999,
+            0.0
+          ],
+          "face": 202,
+          "source_object": "05 / Signal room",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "point_mm": [
+            425.0,
+            8293.0002,
+            0.0
+          ],
+          "face": 202,
+          "source_object": "05 / Signal room",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    "1/1": {
+      "z_mm": 0.0,
+      "samples": [
+        {
+          "point_mm": [
+            484.0,
+            9024.9996,
+            0.0
+          ],
+          "face": 208,
+          "source_object": "05 / Signal room",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "point_mm": [
+            543.0,
+            9067.0004,
+            0.0
+          ],
+          "face": 208,
+          "source_object": "05 / Signal room",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "point_mm": [
+            543.0,
+            8982.9998,
+            0.0
+          ],
+          "face": 208,
+          "source_object": "05 / Signal room",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "point_mm": [
+            425.0,
+            9067.0004,
+            0.0
+          ],
+          "face": 208,
+          "source_object": "05 / Signal room",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "point_mm": [
+            425.0,
+            8982.9998,
+            0.0
+          ],
+          "face": 208,
+          "source_object": "05 / Signal room",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    }
+  },
+  "proof": {
+    "stock": {
+      "low-contact": {
+        "near_plinth": {
+          "target_m": [
+            0.484,
+            8.298,
+            0.064
+          ],
+          "pixel_from_registered_target": [
+            313.27,
+            228.11
+          ],
+          "first_object": "05 / Signal room.015",
+          "first_hit_mm": [
+            497.3694,
+            8242.5003,
+            84.8406
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "distance_m": 1.021091
+        },
+        "mounted_steel": {
+          "target_m": [
+            0.535,
+            8.268,
+            0.73
+          ],
+          "pixel_from_registered_target": [
+            345.55,
+            -133.39
+          ],
+          "first_object": "05 / Signal room.014",
+          "first_hit_mm": [
+            534.4142,
+            8271.0009,
+            730.9242
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "distance_m": 1.022879
+        },
+        "front_skin": {
+          "target_m": [
+            0.462,
+            8.2425,
+            1.09
+          ],
+          "pixel_from_registered_target": [
+            303.06,
+            -393.94
+          ],
+          "first_object": "05 / Signal room.015",
+          "first_hit_mm": [
+            462.0,
+            8242.5003,
+            1089.9999
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "distance_m": 1.168838
+        },
+        "grille": {
+          "target_m": [
+            0,
+            8.115,
+            0.465
+          ],
+          "pixel_from_registered_target": [
+            40.76,
+            28.59
+          ],
+          "first_object": "05 / Signal room.022",
+          "first_hit_mm": [
+            6.0459,
+            8108.2592,
+            464.7488
+          ],
+          "normal": [
+            0.0,
+            -0.92393523,
+            0.38254899
+          ],
+          "distance_m": 1.072704
+        },
+        "retained_meter": {
+          "target_m": [
+            0.234,
+            8.143,
+            1.822
+          ],
+          "pixel_from_registered_target": [
+            99.49,
+            -1184.28
+          ],
+          "first_object": "05 / Signal room.016",
+          "first_hit_mm": [
+            225.7978,
+            8157.0005,
+            1845.3126
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "distance_m": 1.718316
+        },
+        "near_bearing_edge": {
+          "target_m": [
+            0.484,
+            8.287,
+            0.003
+          ],
+          "pixel_from_registered_target": [
+            311.45,
+            257.39
+          ],
+          "first_object": "05 / Signal room.014",
+          "first_hit_mm": [
+            487.1653,
+            8274.0059,
+            8.7455
+          ],
+          "normal": [
+            0.0,
+            -0.92387772,
+            -0.38268787
+          ],
+          "distance_m": 1.079883
+        },
+        "floor_below_shoe": {
+          "target_m": [
+            0.484,
+            8.29,
+            0.0
+          ],
+          "pixel_from_registered_target": [
+            311.78,
+            258.18
+          ],
+          "first_object": "05 / Signal room.014",
+          "first_hit_mm": [
+            487.6814,
+            8274.8413,
+            6.7286
+          ],
+          "normal": [
+            0.0,
+            -0.92387772,
+            -0.38268787
+          ],
+          "distance_m": 1.081314
+        },
+        "negative_gap_height": {
+          "target_m": [
+            0.484,
+            8.295,
+            0.02
+          ],
+          "pixel_from_registered_target": [
+            312.53,
+            248.39
+          ],
+          "first_object": "05 / Signal room.014",
+          "first_hit_mm": [
+            489.7988,
+            8271.0009,
+            30.1113
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "distance_m": 1.068352
+        }
+      }
+    },
+    "built": {
+      "low-contact": {
+        "near_plinth": {
+          "target_m": [
+            0.484,
+            8.298,
+            0.064
+          ],
+          "pixel_from_registered_target": [
+            313.27,
+            228.11
+          ],
+          "first_object": "G78 / Plinth corner folded column 1/-1",
+          "first_hit_mm": [
+            467.0174,
+            8368.4998,
+            37.5271
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "distance_m": 1.159061
+        },
+        "mounted_steel": {
+          "target_m": [
+            0.535,
+            8.268,
+            0.73
+          ],
+          "pixel_from_registered_target": [
+            345.55,
+            -133.39
+          ],
+          "first_object": "G78 / Front main frame upright 1",
+          "first_hit_mm": [
+            535.9761,
+            8262.9995,
+            728.4603
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "distance_m": 1.014363
+        },
+        "front_skin": {
+          "target_m": [
+            0.462,
+            8.2425,
+            1.09
+          ],
+          "pixel_from_registered_target": [
+            303.06,
+            -393.94
+          ],
+          "first_object": "G78 / Pressed instrument skin, 2 mm and hems",
+          "first_hit_mm": [
+            462.0,
+            8242.5003,
+            1090.0
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "distance_m": 1.168838
+        },
+        "grille": {
+          "target_m": [
+            0,
+            8.115,
+            0.465
+          ],
+          "pixel_from_registered_target": [
+            40.76,
+            28.59
+          ],
+          "first_object": "05 / Signal room.022",
+          "first_hit_mm": [
+            6.0459,
+            8108.2592,
+            464.7488
+          ],
+          "normal": [
+            0.0,
+            -0.92393523,
+            0.38254899
+          ],
+          "distance_m": 1.072704
+        },
+        "retained_meter": {
+          "target_m": [
+            0.234,
+            8.143,
+            1.822
+          ],
+          "pixel_from_registered_target": [
+            99.49,
+            -1184.28
+          ],
+          "first_object": "05 / Signal room.016",
+          "first_hit_mm": [
+            225.7978,
+            8157.0005,
+            1845.3126
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "distance_m": 1.718316
+        },
+        "near_bearing_edge": {
+          "target_m": [
+            0.484,
+            8.287,
+            0.003
+          ],
+          "pixel_from_registered_target": [
+            311.45,
+            257.39
+          ],
+          "first_object": "G78 / Bearing shoe plate 1/-1",
+          "first_hit_mm": [
+            484.0,
+            8286.9997,
+            3.0001
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "distance_m": 1.094439
+        },
+        "floor_below_shoe": {
+          "target_m": [
+            0.484,
+            8.29,
+            0.0
+          ],
+          "pixel_from_registered_target": [
+            311.78,
+            258.18
+          ],
+          "first_object": "G78 / Bearing shoe plate 1/-1",
+          "first_hit_mm": [
+            484.7264,
+            8287.0092,
+            1.3276
+          ],
+          "normal": [
+            0.0,
+            -0.92342657,
+            -0.38377529
+          ],
+          "distance_m": 1.094951
+        },
+        "negative_gap_height": {
+          "target_m": [
+            0.484,
+            8.295,
+            0.02
+          ],
+          "pixel_from_registered_target": [
+            312.53,
+            248.39
+          ],
+          "first_object": "G78 / Bearing shoe plate 1/-1",
+          "first_hit_mm": [
+            475.9711,
+            8328.229,
+            6.0
+          ],
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "distance_m": 1.131972
+        }
+      },
+      "physical_bearing_gaps_mm": {
+        "-1/-1": 0.0,
+        "-1/1": 0.0,
+        "1/-1": 0.0,
+        "1/1": 0.0
+      }
+    },
+    "floating": {
+      "low-contact": {
+        "near_plinth": {
+          "target_m": [
+            0.484,
+            8.298,
+            0.064
+          ],
+          "pixel_from_registered_target": [
+            313.27,
+            228.11
+          ],
+          "first_object": "G78 / Bearing shoe plate 1/-1",
+          "first_hit_mm": [
+            467.3208,
+            8367.24,
+            38.0
+          ],
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "distance_m": 1.157682
+        },
+        "mounted_steel": {
+          "target_m": [
+            0.535,
+            8.268,
+            0.73
+          ],
+          "pixel_from_registered_target": [
+            345.55,
+            -133.39
+          ],
+          "first_object": "G78 / Front main frame upright 1",
+          "first_hit_mm": [
+            535.9761,
+            8262.9995,
+            728.4603
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "distance_m": 1.014363
+        },
+        "front_skin": {
+          "target_m": [
+            0.462,
+            8.2425,
+            1.09
+          ],
+          "pixel_from_registered_target": [
+            303.06,
+            -393.94
+          ],
+          "first_object": "G78 / Pressed instrument skin, 2 mm and hems",
+          "first_hit_mm": [
+            462.0,
+            8242.5003,
+            1090.0
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "distance_m": 1.168838
+        },
+        "grille": {
+          "target_m": [
+            0,
+            8.115,
+            0.465
+          ],
+          "pixel_from_registered_target": [
+            40.76,
+            28.59
+          ],
+          "first_object": "05 / Signal room.022",
+          "first_hit_mm": [
+            6.0459,
+            8108.2592,
+            464.7488
+          ],
+          "normal": [
+            0.0,
+            -0.92393523,
+            0.38254899
+          ],
+          "distance_m": 1.072704
+        },
+        "retained_meter": {
+          "target_m": [
+            0.234,
+            8.143,
+            1.822
+          ],
+          "pixel_from_registered_target": [
+            99.49,
+            -1184.28
+          ],
+          "first_object": "05 / Signal room.016",
+          "first_hit_mm": [
+            225.7978,
+            8157.0005,
+            1845.3126
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "distance_m": 1.718316
+        },
+        "near_bearing_edge": {
+          "target_m": [
+            0.484,
+            8.287,
+            0.003
+          ],
+          "pixel_from_registered_target": [
+            311.45,
+            257.39
+          ],
+          "first_object": "05 / Signal room",
+          "first_hit_mm": [
+            482.3472,
+            8293.7841,
+            -0.0001
+          ],
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "distance_m": 1.102039
+        },
+        "floor_below_shoe": {
+          "target_m": [
+            0.484,
+            8.29,
+            0.0
+          ],
+          "pixel_from_registered_target": [
+            311.78,
+            258.18
+          ],
+          "first_object": "05 / Signal room",
+          "first_hit_mm": [
+            484.0,
+            8290.0,
+            0.0
+          ],
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "distance_m": 1.098303
+        },
+        "negative_gap_height": {
+          "target_m": [
+            0.484,
+            8.295,
+            0.02
+          ],
+          "pixel_from_registered_target": [
+            312.53,
+            248.39
+          ],
+          "first_object": "05 / Signal room",
+          "first_hit_mm": [
+            472.5301,
+            8342.4702,
+            -0.0001
+          ],
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "distance_m": 1.147804
+        }
+      },
+      "physical_bearing_gaps_mm": {
+        "-1/-1": 32.0,
+        "-1/1": 32.0,
+        "1/-1": 32.0,
+        "1/1": 32.0
+      }
+    }
+  },
+  "light_display_wall_state": {
+    "world_display": [
+      "High signal",
+      "AgX",
+      "AgX - Medium High Contrast",
+      -0.3799999952316284,
+      1.0
+    ],
+    "lights": [
+      [
+        "Bounce",
+        [
+          0.0,
+          -7.15000057,
+          5.9000001
+        ],
+        [
+          0.97957307,
+          -0.0,
+          0.0
+        ],
+        "AREA",
+        815.0,
+        [
+          0.68900001,
+          0.81900001,
+          1.0
+        ],
+        null,
+        9.0,
+        "DISK"
+      ],
+      [
+        "Door spill",
+        [
+          1.25,
+          -1.48099995,
+          2.1789999
+        ],
+        [
+          1.06460679,
+          2e-08,
+          -3.0577879
+        ],
+        "AREA",
+        160.0,
+        [
+          1.0,
+          0.86000001,
+          0.68000001
+        ],
+        null,
+        3.0999999046325684,
+        "DISK"
+      ],
+      [
+        "Sun",
+        [
+          6.89000034,
+          -4.71000004,
+          3.19000006
+        ],
+        [
+          1.2057128,
+          7e-08,
+          0.9711625
+        ],
+        "SUN",
+        4.099999904632568,
+        [
+          1.0,
+          0.611,
+          0.32800001
+        ],
+        0.08399999886751175,
+        null,
+        null
+      ],
+      [
+        "Work light",
+        [
+          2.09050012,
+          2.47500014,
+          2.88100004
+        ],
+        [
+          1.12183535,
+          -6e-08,
+          0.62936556
+        ],
+        "AREA",
+        195.0,
+        [
+          0.56400001,
+          0.77399999,
+          1.0
+        ],
+        null,
+        2.509999990463257,
+        "DISK"
+      ],
+      [
+        "Work light.001",
+        [
+          -2.09050012,
+          7.32600021,
+          2.88100004
+        ],
+        [
+          1.03462756,
+          -7e-08,
+          -2.32905483
+        ],
+        "AREA",
+        195.0,
+        [
+          0.56400001,
+          0.77399999,
+          1.0
+        ],
+        null,
+        2.509999990463257,
+        "DISK"
+      ]
+    ]
+  },
+  "source_map_unchanged": true,
+  "runtime_files_touched": false,
+  "asset_library_sha256": "16400926a5485d0f57990e319672146e6ee12b54bd4d27a655a687dc437de171",
+  "asset_library_bytes": 135477,
+  "camera": {
+    "low-contact": {
+      "eye_m": [
+        0.722,
+        7.30999994,
+        0.435
+      ],
+      "rotation_rad": [
+        1.33607256,
+        1e-08,
+        0.32114553
+      ],
+      "lens_mm": 34.0
+    }
+  },
+  "renders": {
+    "low-contact-stock-clay.png": {
+      "sha256": "fb5a092ac9f48f889f03faf1bd072351422c48130a2d55d79b32a194f4c6e5f6",
+      "seconds": 41.26
+    },
+    "low-contact-built-clay.png": {
+      "sha256": "13ee7a2f595747f20c587a036deddf7e9e8ce6e973d8ea961bb136ccb247e2de",
+      "seconds": 33.682
+    },
+    "low-contact-floating-clay.png": {
+      "sha256": "cf3a499e7e94748a97e378b121e15df814602e4acefb507630250b923829aeaf",
+      "seconds": 36.312
+    }
+  },
+  "settings": {
+    "resolution": [
+      544,
+      336
+    ],
+    "samples": 36,
+    "threads": 2,
+    "film": "unchanged stock AgX",
+    "clay": "diffuse material override, no textures or normal maps"
+  },
+  "stock_scene_restored_in_process": true
+}

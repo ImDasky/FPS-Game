@@ -1,0 +1,213 @@
+{
+  "task": "G95",
+  "native_engine": "4.8.stable.official.6b1d9928d",
+  "exact_G63_context_manifest_sha256": "b65b2abf17d4e6cbc3056a312c79f9c9517b99328db8860f5448b4e0e9ef2459",
+  "actual_controller_prefab_and_client_input_sha256": {
+    "player/relay_player.gd": "1e9cf7240105b5e26e66c9f25085c4ce7c3d62346eeb66f25f28e2be5f035f7a",
+    "player/relay_player.tscn": "6692fda46f00568f8713e1bd462920eadb1478a6a3f5be14ee8d08fcf0d875e6",
+    "interactive/relay_local_view.gd": "acaa0474c574a16a84e6281d0ed7c40b3ef3fb1287e484f40cfabd7d1ff8dfe8"
+  },
+  "ledger_sha256": "24021458144ff07423349c6819b4d225f333b6fd9478c5d146b898a163bea1ba",
+  "synthetic_fixture_sha256": {
+    "project.godot": "b23637874bb60568cf1dd5a70bd1306fe8f440575c37125d6ae3765838607b69",
+    "four_owned.tscn": "25de8c6133eab111238b7b9539a383d2374581bcd99a047866dbbc82ed8f2b70",
+    "four_owned.gd": "d9578e3ee8b4eea6480d12eacf5188c1ec60531c24e9bbb3a4120b6d4c2d2b36"
+  },
+  "detached_G92_evidence_sha256": "ca8214c1d4767778db7eba38fe3cd6139a7815c0db6ba078bf16b36fb0b2b44c",
+  "native_roles": {
+    "authority": {
+      "pid": 5,
+      "udp": [
+        [
+          "127.0.0.1",
+          49611
+        ]
+      ]
+    },
+    "client-a": {
+      "pid": 11,
+      "udp": [
+        [
+          "127.0.0.1",
+          35512
+        ]
+      ]
+    },
+    "client-b": {
+      "pid": 17,
+      "udp": [
+        [
+          "127.0.0.1",
+          52678
+        ]
+      ]
+    },
+    "client-c": {
+      "pid": 23,
+      "udp": [
+        [
+          "127.0.0.1",
+          57349
+        ]
+      ]
+    },
+    "client-d": {
+      "pid": 29,
+      "udp": [
+        [
+          "127.0.0.1",
+          36583
+        ]
+      ]
+    }
+  },
+  "native_exit_codes": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "resource_envelope": {
+    "waves": 1,
+    "max_concurrent_roles": 5,
+    "max_sampled_summed_RSS_MiB": 424.23,
+    "minimum_reported_available_memory_MiB": 7740,
+    "hard_wall_limit_seconds": 31,
+    "actual_wall_seconds": 5.3409
+  },
+  "native_result": {
+    "checked_active_2_plus_2_roster": {
+      "limit": 4,
+      "revision": 4,
+      "seats": [
+        {
+          "peer_id": 119506078,
+          "team": 2
+        },
+        {
+          "peer_id": 807433471,
+          "team": 2
+        },
+        {
+          "peer_id": 1204598347,
+          "team": 1
+        },
+        {
+          "peer_id": 2138619779,
+          "team": 1
+        }
+      ],
+      "size": 4,
+      "teams": [
+        2,
+        2
+      ]
+    },
+    "exact_native_body_count": 4,
+    "ordered_individual_owned_legs": [
+      {
+        "peer": 119506078,
+        "team": 2,
+        "native_actor_object_id": 30719084036,
+        "move_minus_z_m": 0.9178,
+        "first_and_last_native_frame": [
+          1,
+          10
+        ],
+        "all_four_agreed_frames": 10,
+        "other_three_moved": false,
+        "grounded_exclusively_in_own_body": true
+      },
+      {
+        "peer": 807433471,
+        "team": 2,
+        "native_actor_object_id": 30802970121,
+        "move_minus_z_m": 1.0511,
+        "first_and_last_native_frame": [
+          10,
+          20
+        ],
+        "all_four_agreed_frames": 11,
+        "other_three_moved": false,
+        "grounded_exclusively_in_own_body": true
+      },
+      {
+        "peer": 1204598347,
+        "team": 1,
+        "native_actor_object_id": 30886856206,
+        "move_minus_z_m": 0.8511,
+        "first_and_last_native_frame": [
+          20,
+          28
+        ],
+        "all_four_agreed_frames": 9,
+        "other_three_moved": false,
+        "grounded_exclusively_in_own_body": true
+      },
+      {
+        "peer": 2138619779,
+        "team": 1,
+        "native_actor_object_id": 30970742291,
+        "move_minus_z_m": 1.1178,
+        "first_and_last_native_frame": [
+          28,
+          38
+        ],
+        "all_four_agreed_frames": 11,
+        "other_three_moved": false,
+        "grounded_exclusively_in_own_body": true
+      }
+    ],
+    "four_real_peers_and_native_poses_agreed": true,
+    "actual_old_native_body_handles_gone": true,
+    "all_remaining_client_replica_rosters_pruned": true,
+    "host_zero_actors_and_empty_roster": true,
+    "lobby_revisions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "offline_planted_cross_owner_movement_rejected": "outside owner body moved or grounding/body count changed"
+  },
+  "movement_frame_windows": [
+    {
+      "owner": 119506078,
+      "before_frame": 1,
+      "after_frame": 10
+    },
+    {
+      "owner": 807433471,
+      "before_frame": 10,
+      "after_frame": 20
+    },
+    {
+      "owner": 1204598347,
+      "before_frame": 20,
+      "after_frame": 28
+    },
+    {
+      "owner": 2138619779,
+      "before_frame": 28,
+      "after_frame": 38
+    }
+  ],
+  "clean_retirement_order": [
+    "client-d",
+    "client-b",
+    "client-c",
+    "client-a"
+  ],
+  "limits": [
+    "Detached real four-client Godot localhost body ownership only, not a production four-player or 20-player match.",
+    "Synthetic plain-floor spawns, no real map/navigation/score/combat/public connection or renderer.",
+    "Readout proves ordinary motion control owner mapping and pickup of native poses; no security or extrapolated resource assurances."
+  ],
+  "native_raw_sha256": "24f72a996135a266e070a6552773df28a6cfa9281c6a8d6f36d934f2f60b79fa",
+  "runner_sha256": "a1b665bab38b35b14a94c980ac23460b50017f98b72a3507d3310895d761e275"
+}

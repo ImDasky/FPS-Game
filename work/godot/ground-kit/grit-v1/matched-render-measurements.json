@@ -1,0 +1,75 @@
+{
+  "A_eye": {
+    "common_mesh_screen_support_pixels": 0,
+    "first_id_pixels": 938,
+    "frac_abs_gt3": 0.6900940785832872,
+    "iou": 0.0,
+    "p95_abs_delta_luma_code": 21.996,
+    "pixel_region": 1807,
+    "second_id_pixels": 0
+  },
+  "A_gray_vs_flat": {
+    "common_mesh_screen_support_pixels": 779,
+    "first_id_pixels": 1572,
+    "frac_abs_gt3": 0.7196531791907514,
+    "iou": 0.4874843554443054,
+    "p95_abs_delta_luma_code": 26.567779999999974,
+    "pixel_region": 2422,
+    "second_id_pixels": 805
+  },
+  "A_key_reversed": {
+    "common_mesh_screen_support_pixels": 1572,
+    "first_id_pixels": 1572,
+    "frac_abs_gt3": 0.5514644351464435,
+    "iou": 1.0,
+    "p95_abs_delta_luma_code": 72.12821999999997,
+    "pixel_region": 2390,
+    "second_id_pixels": 1572
+  },
+  "B_checks": {
+    "both_stock_views_clear_counts": {
+      "eye": 36,
+      "graze": 34
+    },
+    "bounded_fixture": true,
+    "eye_original_vs_held": {
+      "common_mesh_screen_support_pixels": 0,
+      "first_id_pixels": 1199,
+      "frac_abs_gt3": 0.7754038561750912,
+      "iou": 0.0,
+      "p95_abs_delta_luma_code": 21.7834,
+      "pixel_region": 1919,
+      "second_id_pixels": 0
+    },
+    "grazing_clay_original_vs_held": {
+      "common_mesh_screen_support_pixels": 0,
+      "first_id_pixels": 4606,
+      "frac_abs_gt3": 0.7951473136915078,
+      "iou": 0.0,
+      "p95_abs_delta_luma_code": 35.7914,
+      "pixel_region": 5770,
+      "second_id_pixels": 0
+    },
+    "reported_hold_reason": "A rigid body cannot follow this different support; several grain bases float or disappear into stock.",
+    "rigid_contact_section_limits_mm": [
+      -16.480990329556246,
+      -15.35709775966024,
+      -1.0879304897538702,
+      5.428708878922545,
+      10.473980477494496
+    ]
+  },
+  "B_intention": "HOLD; not in the engine package",
+  "capture_manifest_sha256": "bd2cc3820ebe52f8cfcc056aebbd739b5fba615ba27e0ba92768e4b349f34e7c",
+  "fit_receipt_sha256": "d31116011f52627fd7a3da8ef845bda3570fb675b6ab95d246fbff47478b67c2",
+  "only_certified_fit": "original Relay fit A",
+  "retained_eye_footprint_iou": 1.0,
+  "review_gates": {
+    "A_eye_geometry_visible": true,
+    "A_pure_gray_clay_vs_flat_negative": true,
+    "A_reverse_light_moves_shadows_with_same_shape": true,
+    "A_same_world_footprint_vs_G77": true,
+    "B_not_certified_and_actual_hold_pair_recorded": true
+  },
+  "scope": "Actual Blender native eye and clay A/flat and reverse-key form checks. B imagery is diagnostic only; signed original source clearance decides fit."
+}
