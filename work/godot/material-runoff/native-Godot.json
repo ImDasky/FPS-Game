@@ -1,0 +1,309 @@
+{
+  "compiled_fixture_shader_policy": "albedo sRGB semantic; linear green roughness; tangent normal kept from stock; Godot shader sampling and tone mapping not measured.",
+  "input_sha256": {
+    "candidate": "39c8d1fcf75f32eb0e30fdf68ed93219c150eac554de68ab9e14384ca1a61177",
+    "stock": "62a209344756bc718aa031651e555553c255c849584a8e13efb310b78e9e3651",
+    "wrong_roughness": "347d4571073e741b2bfe8fa0cec6a56fd6895f286c9c9ec17de59281ee182f6d"
+  },
+  "native": {
+    "arms": {
+      "candidate": {
+        "arrays_sha256": "2efdfe28277907fa2b90e3e11220bd6d7a4e82ba6b25b6f2cd17c082c243340b",
+        "bound_mesh_node_name": "CastPanelVisualG26",
+        "distinct_texture_resources": 3,
+        "finite_surface_basis": true,
+        "handedness_counts": {
+          "negative": 0,
+          "positive": 156
+        },
+        "native_vs_pinned_recipe_maps": {
+          "albedo": {
+            "max_8bit_code_error": 0,
+            "mismatched_texels": 0,
+            "native_canonical_8bit_RGBA_sha256": "a8134950476982696ee628a4fbc7c95707bee66e915dcff97e37585a93fde565"
+          },
+          "normal": {
+            "max_8bit_code_error": 0,
+            "mismatched_texels": 0,
+            "native_canonical_8bit_RGBA_sha256": "d71604c4d13daaf468d26f8850bd1afc83445621a46eeb971d89fd8453235a37"
+          },
+          "roughness": {
+            "max_8bit_code_error": 0,
+            "mismatched_texels": 0,
+            "native_canonical_8bit_RGBA_sha256": "e4705f394dfdbaf59046bc001159a27e7e84aa08edd4e0bd8e8ad2849c3c3056"
+          }
+        },
+        "normals": 156,
+        "slot_images": {
+          "albedo": {
+            "compressed_image": false,
+            "image_present": true,
+            "mipmap_count_excluding_base": 0,
+            "native_format": 4,
+            "native_image_data_bytes": 12582912,
+            "native_resource_name": "basecolor",
+            "pixels": [
+              2048,
+              2048
+            ],
+            "present": true,
+            "texture_class": "ImageTexture"
+          },
+          "normal": {
+            "compressed_image": false,
+            "image_present": true,
+            "mipmap_count_excluding_base": 0,
+            "native_format": 4,
+            "native_image_data_bytes": 12582912,
+            "native_resource_name": "normal",
+            "pixels": [
+              2048,
+              2048
+            ],
+            "present": true,
+            "texture_class": "ImageTexture"
+          },
+          "roughness": {
+            "compressed_image": false,
+            "image_present": true,
+            "mipmap_count_excluding_base": 0,
+            "native_format": 4,
+            "native_image_data_bytes": 12582912,
+            "native_resource_name": "roughness",
+            "pixels": [
+              2048,
+              2048
+            ],
+            "present": true,
+            "texture_class": "ImageTexture"
+          }
+        },
+        "surface_attached_material": "Relay05_Stock_Cast_ProceduralBake",
+        "tangent_scalars": 624,
+        "tangent_w_is_unit_signed": true,
+        "triangle_count": 108,
+        "uv0_pairs": 156,
+        "vertices": 156,
+        "wiring": {
+          "base_color_multiplier": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "metallic_factor": 0.0,
+          "normal_enabled": true,
+          "normal_scale": 1.0,
+          "roughness_channel_enum": 1,
+          "roughness_channel_is_green": true,
+          "roughness_factor": 1.0,
+          "texture_filter_enum": 3,
+          "texture_repeat": false,
+          "unlit": false
+        }
+      },
+      "stock": {
+        "arrays_sha256": "2efdfe28277907fa2b90e3e11220bd6d7a4e82ba6b25b6f2cd17c082c243340b",
+        "bound_mesh_node_name": "CastPanelVisualG26",
+        "distinct_texture_resources": 3,
+        "finite_surface_basis": true,
+        "handedness_counts": {
+          "negative": 0,
+          "positive": 156
+        },
+        "native_vs_pinned_recipe_maps": {
+          "albedo": {
+            "max_8bit_code_error": 0,
+            "mismatched_texels": 0,
+            "native_canonical_8bit_RGBA_sha256": "4295a64696ca2af167d42834dfdb35046f55d97f2cae193bd5a06b7fd16ebc34"
+          },
+          "normal": {
+            "max_8bit_code_error": 0,
+            "mismatched_texels": 0,
+            "native_canonical_8bit_RGBA_sha256": "d71604c4d13daaf468d26f8850bd1afc83445621a46eeb971d89fd8453235a37"
+          },
+          "roughness": {
+            "max_8bit_code_error": 0,
+            "mismatched_texels": 0,
+            "native_canonical_8bit_RGBA_sha256": "778909fd90d3daa48ae4f3f2fc2e3f533f84b653c2f06edc0943cff61e0081d3"
+          }
+        },
+        "normals": 156,
+        "slot_images": {
+          "albedo": {
+            "compressed_image": false,
+            "image_present": true,
+            "mipmap_count_excluding_base": 0,
+            "native_format": 4,
+            "native_image_data_bytes": 12582912,
+            "native_resource_name": "basecolor",
+            "pixels": [
+              2048,
+              2048
+            ],
+            "present": true,
+            "texture_class": "ImageTexture"
+          },
+          "normal": {
+            "compressed_image": false,
+            "image_present": true,
+            "mipmap_count_excluding_base": 0,
+            "native_format": 4,
+            "native_image_data_bytes": 12582912,
+            "native_resource_name": "normal",
+            "pixels": [
+              2048,
+              2048
+            ],
+            "present": true,
+            "texture_class": "ImageTexture"
+          },
+          "roughness": {
+            "compressed_image": false,
+            "image_present": true,
+            "mipmap_count_excluding_base": 0,
+            "native_format": 4,
+            "native_image_data_bytes": 12582912,
+            "native_resource_name": "roughness",
+            "pixels": [
+              2048,
+              2048
+            ],
+            "present": true,
+            "texture_class": "ImageTexture"
+          }
+        },
+        "surface_attached_material": "Relay05_Stock_Cast_ProceduralBake",
+        "tangent_scalars": 624,
+        "tangent_w_is_unit_signed": true,
+        "triangle_count": 108,
+        "uv0_pairs": 156,
+        "vertices": 156,
+        "wiring": {
+          "base_color_multiplier": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "metallic_factor": 0.0,
+          "normal_enabled": true,
+          "normal_scale": 1.0,
+          "roughness_channel_enum": 1,
+          "roughness_channel_is_green": true,
+          "roughness_factor": 1.0,
+          "texture_filter_enum": 3,
+          "texture_repeat": false,
+          "unlit": false
+        }
+      },
+      "wrong_roughness": {
+        "arrays_sha256": "2efdfe28277907fa2b90e3e11220bd6d7a4e82ba6b25b6f2cd17c082c243340b",
+        "bound_mesh_node_name": "CastPanelVisualG26",
+        "distinct_texture_resources": 2,
+        "finite_surface_basis": true,
+        "handedness_counts": {
+          "negative": 0,
+          "positive": 156
+        },
+        "native_vs_pinned_recipe_maps": {
+          "albedo": {
+            "max_8bit_code_error": 0,
+            "mismatched_texels": 0,
+            "native_canonical_8bit_RGBA_sha256": "a8134950476982696ee628a4fbc7c95707bee66e915dcff97e37585a93fde565"
+          },
+          "normal": {
+            "max_8bit_code_error": 0,
+            "mismatched_texels": 0,
+            "native_canonical_8bit_RGBA_sha256": "d71604c4d13daaf468d26f8850bd1afc83445621a46eeb971d89fd8453235a37"
+          },
+          "roughness": {
+            "max_8bit_code_error": 171,
+            "mismatched_texels": 2320533,
+            "native_canonical_8bit_RGBA_sha256": "a8134950476982696ee628a4fbc7c95707bee66e915dcff97e37585a93fde565"
+          }
+        },
+        "normals": 156,
+        "slot_images": {
+          "albedo": {
+            "compressed_image": false,
+            "image_present": true,
+            "mipmap_count_excluding_base": 0,
+            "native_format": 4,
+            "native_image_data_bytes": 12582912,
+            "native_resource_name": "basecolor",
+            "pixels": [
+              2048,
+              2048
+            ],
+            "present": true,
+            "texture_class": "ImageTexture"
+          },
+          "normal": {
+            "compressed_image": false,
+            "image_present": true,
+            "mipmap_count_excluding_base": 0,
+            "native_format": 4,
+            "native_image_data_bytes": 12582912,
+            "native_resource_name": "normal",
+            "pixels": [
+              2048,
+              2048
+            ],
+            "present": true,
+            "texture_class": "ImageTexture"
+          },
+          "roughness": {
+            "compressed_image": false,
+            "image_present": true,
+            "mipmap_count_excluding_base": 0,
+            "native_format": 4,
+            "native_image_data_bytes": 12582912,
+            "native_resource_name": "basecolor",
+            "pixels": [
+              2048,
+              2048
+            ],
+            "present": true,
+            "texture_class": "ImageTexture"
+          }
+        },
+        "surface_attached_material": "Relay05_Stock_Cast_ProceduralBake",
+        "tangent_scalars": 624,
+        "tangent_w_is_unit_signed": true,
+        "triangle_count": 108,
+        "uv0_pairs": 156,
+        "vertices": 156,
+        "wiring": {
+          "base_color_multiplier": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "metallic_factor": 0.0,
+          "normal_enabled": true,
+          "normal_scale": 1.0,
+          "roughness_channel_enum": 1,
+          "roughness_channel_is_green": true,
+          "roughness_factor": 1.0,
+          "texture_filter_enum": 3,
+          "texture_repeat": false,
+          "unlit": false
+        }
+      }
+    },
+    "commit": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+    "engine": "4.8-stable (official)",
+    "failed_readbacks": []
+  },
+  "passed": true,
+  "positive_negative_checks": {
+    "candidate_all_slots_and_linear_green_roughness_exact": true,
+    "native_geometry_uv_tangent_byte_digest_exact": true,
+    "native_normal_resource_bytes_match_stock": true,
+    "stock_exact": true,
+    "wrong_roughness_alone_is_rejected": true
+  },
+  "scope": "Native headless texture and indexed mesh readback. Not physical material calibration, shader response, normal look, rendered Godot frames, VRAM or adoption."
+}

@@ -323,7 +323,9 @@ def verification(procs,logs,tmp):
             hold_key(idx[two],"A",False)
             await_data(lambda r:stopped(r,two,2),"right seated owner reached walkable center stripe")
         hold_key(idx[initiator],"W",True,save_old=True)
-        await_data(lambda r:last_body(r,initiator,round_id)["feet"][2]<-2.78,f"round {round_id} owner walked into EndCenter",14)
+        # Brake on the near edge; 6-tick pose reads, command delivery and
+        # stock braking can otherwise carry a real body past the far edge.
+        await_data(lambda r:last_body(r,initiator,round_id)["feet"][2]<-2.57,f"round {round_id} owner walked into EndCenter",14)
         hold_key(idx[initiator],"W",False)
         await_data(lambda r:all(any(m["data"]["session_phase"]=="ended" and m["data"]["winner"]==3-round_id
                    for m in rows_for(x,"objective",round_id)) for x in r),

@@ -22,6 +22,7 @@ var _role := ""
 var _game_port := 0
 var _local_port := 0
 var _connected := false
+var _had_lobby_seat := false
 var _declared_round := 0
 var _round_id := 0
 var _next_round_at := 0
@@ -80,11 +81,16 @@ func _ready() -> void:
 	if err!=OK:_fail("ENet could not bind");return
 	multiplayer.multiplayer_peer=_enet
 	_link=_mount(Link,"RelaySessionLink")
+	if _link.configure_compatibility($RelaySlice.scene_file_path)!=OK:
+		_fail("cannot resolve this Relay compatibility map");return
 	_motion=_mount(Motion,"RelayMotion")
 	_wire=_mount(GoalWire,"RelayObjectiveWire")
 	_link.state_observed.connect(_on_session_frame)
 	_link.round_opened.connect(_round_opened)
 	_link.ready_received.connect(_ready_from_peer)
+	_link.compatibility_decided.connect(_compatibility_decided)
+	_link.compatibility_received.connect(_compatibility_received)
+	_link.compatibility_visible.connect(_compatibility_visible)
 	_motion.poses_observed.connect(_on_positions)
 	_motion.intent_observed.connect(_on_ingress)
 	_motion.reset_applied.connect(_reset_applied)
@@ -96,12 +102,16 @@ func _ready() -> void:
 	)
 	_wire.state_observed.connect(_on_objective)
 	multiplayer.peer_disconnected.connect(_peer_left)
-	multiplayer.peer_connected.connect(_peer_joined)
 	multiplayer.connected_to_server.connect(_connected_to_authority)
 	multiplayer.connection_failed.connect(func():_fail("could not connect to localhost authority"))
 	multiplayer.server_disconnected.connect(func():
+		_connected=false
 		_clear_replicas()
-		_set_hud("The local authority closed.")
+		var decision:Dictionary=_link.local_compatibility()
+		if not decision.is_empty() and not decision.compatible:
+			_log("compatibility_closed",{"reason":decision.reason,"actor_count":_replicas.size()})
+		else:
+			_set_hud("The local authority closed.")
 		_log("authority_disconnected",{})
 	)
 	if _role=="authority":
@@ -109,7 +119,7 @@ func _ready() -> void:
 		if not _prepare_round(1):return
 	_log("bound",{"host":LOOPBACK,"port":_game_port if _role=="authority" else _local_port,"main":scene_file_path,
 		"configured_main":ProjectSettings.get_setting("application/run/main_scene"),"engine":Engine.get_version_info()["string"]})
-	if _role=="authority":_log("ready",{"id":1,"map":$RelaySlice.scene_file_path,"objective":_xyz(_goal.global_position)})
+	if _role=="authority":_log("ready",{"id":1,"map":$RelaySlice.scene_file_path,"build":_link.local_profile().build,"objective":_xyz(_goal.global_position)})
 	else:_set_hud("Relay · connecting to local authority…")
 
 
@@ -144,9 +154,20 @@ func _prepare_round(round_id:int) -> bool:
 		_fail("round does not have an available two-seat generation");return false
 	return true
 
-func _peer_joined(id:int) -> void:
-	if _role=="authority" and (_round_id==1 or _restart_ids.has(id)):
+func _compatibility_decided(id:int,build:String,map_path:String,decision:Dictionary) -> void:
+	_log("compatibility_decided",{"id":id,"build":build,"map":map_path,"decision":decision,
+		"lobby":_lobby.snapshot(),"actor_count":_bodies.size()})
+
+func _compatibility_received(id:int,decision:Dictionary) -> void:
+	_log("compatibility_receipt",{"id":id,"decision":decision,"lobby":_lobby.snapshot(),"actor_count":_bodies.size()})
+	if decision.compatible and (_round_id==1 or _restart_ids.has(id)):
 		_link.invite_connected_peer(id)
+
+func _compatibility_visible(decision:Dictionary) -> void:
+	if _role!="client":return
+	_log("compatibility_visible",{"id":multiplayer.get_unique_id(),"decision":decision})
+	if not decision.compatible:
+		_set_hud(decision.message+"\nClose this window to leave.")
 
 func _round_opened(round_id:int) -> void:
 	if round_id!=_round_id+1:return
@@ -171,6 +192,7 @@ func _ready_from_peer(peer_id:int, round_id:int) -> void:
 		if not decision.accepted:
 			_log("lobby_refused",{"id":peer_id,"reason":decision.reason})
 			return
+		_had_lobby_seat=true
 		_log("lobby_admitted",{"id":peer_id,"team":decision.team,"ledger":_lobby.snapshot()})
 	_round_readies.append(peer_id)
 	var roster:Dictionary=_lobby.snapshot()
@@ -277,8 +299,10 @@ func _reset_fault(reason:String) -> void:
 
 func _connected_to_authority() -> void:
 	_connected=true
-	_log("connected",{"id":multiplayer.get_unique_id()})
-	_set_hud("Relay · waiting for the second local player…")
+	var profile:Dictionary=_link.local_profile()
+	_log("connected",{"id":multiplayer.get_unique_id(),"build":profile.build,"map":profile.map})
+	_set_hud("Relay · checking build and map…")
+	if _link.check_local_compatibility()!=OK:_fail("could not check local build and map")
 
 func _accept_authority_actor(peer_id:int,team:int,slot:int,actor:CharacterBody3D) -> void:
 	if _bodies.has(peer_id):
@@ -456,9 +480,10 @@ func _process(_delta:float) -> void:
 				_prepare_round(_round_id+1)
 		return
 	if _role!="client":return
-	if _connected and _round_id>_declared_round and (_test_ready_flag.is_empty() or FileAccess.file_exists(_test_ready_flag)):
+	if _connected and _link.local_compatible() and _round_id>_declared_round and (_test_ready_flag.is_empty() or FileAccess.file_exists(_test_ready_flag)):
 		_declared_round=_round_id
 		if _link.signal_client_ready()!=OK:_fail("client ready failed")
+		else:_log("client_ready_sent",{"id":multiplayer.get_unique_id()})
 	if is_instance_valid(_view) and _motion.has_local_input_epoch() and _goal_frame.get("winner",0)==0:
 		var want:Vector2=_view.desired_axes()
 		if not want.is_equal_approx(_last_axes):
@@ -488,8 +513,10 @@ func _physics_process(delta:float) -> void:
 func _peer_left(id:int) -> void:
 	if _role!="authority":return
 	_log("peer_left",{"id":id})
+	var retired:Dictionary=_link.retire_peer(id)
 	var cancelled_intermission:=_next_round_at>0 and _phase=="ENDED" and _round_id<ROUNDS and _restart_ids.has(id)
-	_next_round_at=0 # A missing participant cancels the pending second round.
+	if _restart_ids.has(id):
+		_next_round_at=0 # Only a missing participant cancels a pending second round.
 	_round_readies.erase(id)
 	var left:bool=_lobby.leave(id)
 	if left:
@@ -506,8 +533,11 @@ func _peer_left(id:int) -> void:
 			if peer_id!=id and remaining.has(peer_id):
 				_receive_intermission_cancelled.rpc_id(peer_id,_round_id)
 				_log("intermission_cancelled",{"ended_round_id":_round_id,"departed_id":id,"surviving_id":peer_id})
-	# The scoped link ends an active window on departure. No replacement policy.
-	if multiplayer.get_peers().is_empty():
+	_log("compatibility_left",{"id":id,"decision":retired,"had_seat":left,
+		"lobby":_lobby.snapshot(),"actor_count":_bodies.size()})
+	# An initial mismatch must not shut down an otherwise empty local listener.
+	# After actual admission, the existing no-replacement shutdown remains.
+	if _had_lobby_seat and multiplayer.get_peers().is_empty():
 		_log("exit",{"code":0,"reason":"all private peers left"})
 		get_tree().quit()
 

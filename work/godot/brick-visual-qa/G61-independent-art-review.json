@@ -1,0 +1,384 @@
+{
+  "task": "G61",
+  "result": "reference positive reproduced; flattened texture false positive rejected; stock target panel face planar except designed edge bevel; entire scene not accepted",
+  "upstream_commit": "be942a2dde57232413cd92770fc3d3f1032d11c0",
+  "source_files_git_pins": {
+    "brick/skin.py": "78d3832e4e75bc157ebf7329cbbe25b6f83a209f",
+    "brick/preset.json": "f2f76482ad7248067a822254429965f35385b340",
+    "brick/diagnose.py": "a44aee9ef11d76351d907178cc4fe005387a5adb",
+    "tools/example/recipe.json": "b5e857ade813f97fee7e898e74e3b245fd6d95d3",
+    "examples/archive-model.json": "f88a8063819aec9d92c7c75e0d636d6e687113bd",
+    "examples/brick-diagnostics.json": "cc47499831e8bd9452656d4e177229675c8225ab",
+    "examples/result.json": "601df4e45827e98176e79816f034961fa387cc37",
+    "brick/mesh.py": "f2d86a59a324086adbe6a9ccf859678b66ab8b91",
+    "brick/views.py": "935862c6b2b622401cb20d3b34f210e37634f900",
+    "tools/example/geometry.json": "8bd24cfd53c2f8f0b4ec68a44925884fbf165d39",
+    "primitives/make.py": "4a00cee049252e1d8bdba7a5eecfbe0bc76d2625",
+    "primitives/recipe.json": "1c1066ef75161b83c6b6eaff57c8ec154947925c"
+  },
+  "archive_provenance": [
+    {
+      "source_path": "Range/plates/05-Detail-final.png",
+      "git_blob": "327f608ae5a948c7e85eba757f3cad7a012a3eb7",
+      "file_sha256": "0882a1ca61f36a024fe2761ef9879e4585bf30cc0a0687f6605e39e37d6a30e2",
+      "size_px": [
+        800,
+        500
+      ],
+      "camera": "05 Detail",
+      "samples": "8"
+    },
+    {
+      "source_path": "Range/contact/plates/relay-Entry.png",
+      "git_blob": "6985671a9edaff0dbaec1c40ffed6abbe14eaf5f",
+      "file_sha256": "da82c588311612c48079860da3311512c93f24e1f202286d22338c6f5caa8a06",
+      "size_px": [
+        1024,
+        640
+      ],
+      "camera": "Entry",
+      "samples": "10"
+    },
+    {
+      "source_path": "DOT-FPS-Production-v7/examples/relief-main.png",
+      "git_blob": "ccba9c620ccd42c21fea75f3c6edf2db5c549f85",
+      "file_sha256": "9abdba5a68b0925c6c3080f94b6b8eccba263fd2c28f447436bccd2ed9b9abca",
+      "size_px": [
+        1440,
+        900
+      ],
+      "camera": "A  \u00e2\u0080\u00a2  Brickwork",
+      "samples": "48"
+    },
+    {
+      "source_path": "DOT-FPS-Production-v7/examples/relief-clay.png",
+      "git_blob": "7e5da683e932d218e185f34b2df9cd1d69c79e16",
+      "file_sha256": "ee1c46cf0e57d84541e2864cb311291ff3e50cca369470c21f9e53fab76a2780",
+      "size_px": [
+        1440,
+        900
+      ],
+      "camera": "A  \u00e2\u0080\u00a2  Brickwork",
+      "samples": "48"
+    },
+    {
+      "source_path": "DOT-FPS-Production-v7/examples/relief-clay-right.png",
+      "git_blob": "a7790b92523b28e7cf1cc98b6d18e7d05e68742b",
+      "file_sha256": "89bfdd52496486d12683af3de8d5d2cd50ba4ed7f90ade529f8a9b8ccdf873a6",
+      "size_px": [
+        1440,
+        900
+      ],
+      "camera": "A  \u00e2\u0080\u00a2  Brickwork",
+      "samples": "48"
+    },
+    {
+      "source_path": "DOT-FPS-Production-v7/examples/relief-clay-raking.png",
+      "git_blob": "b07d9ad7236655d7cd9f67024b30c72385d74059",
+      "file_sha256": "1aa469a1bb35f0001c94a61f37d261f1293e6c6c3f1960d252d7e8f38812cc3f",
+      "size_px": [
+        1440,
+        900
+      ],
+      "camera": "D  \u00e2\u0080\u00a2  Relief review",
+      "samples": "48"
+    }
+  ],
+  "additional_connector_archived_images": [
+    {
+      "path": "DOT-FPS-Production-v7/examples/relief-grazing.png",
+      "git_blob": "701627a0b6de9382cbf927d1a42df180845fc04f",
+      "bytes": 2634755,
+      "png_dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "path": "DOT-FPS-Production-v7/examples/old-clay.png",
+      "git_blob": "5e9d58230c5b4e693a8b44d2af96220dfc986480",
+      "bytes": 1526270,
+      "png_dimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "path": "Range/contact/plates/reject-flat-clay.png",
+      "git_blob": "db5b01344448755b6baa14498da9556ddec7bb43",
+      "bytes": 461801,
+      "png_dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "path": "Range/contact/plates/reject-flat.png",
+      "git_blob": "93a910ddd7ab139a08fa61d5ef6dc391fac33d51",
+      "bytes": 1179377,
+      "png_dimensions": [
+        960,
+        600
+      ]
+    },
+    {
+      "path": "Range/contact/plates/cast-clay.png",
+      "git_blob": "730f9efc4c891476e3ed611d5a7e5f2948ecc4f8",
+      "bytes": 867965,
+      "png_dimensions": [
+        960,
+        600
+      ]
+    }
+  ],
+  "master": {
+    "actual_mesh_sha256": "57aa1310464ba9128ae66b1f878ca31a86ce2ff4846aa23ff7b46573548a0b9a",
+    "bytes": 4328412,
+    "vertices": 1082101,
+    "quads": 1080000,
+    "authored_grid_mm": 1,
+    "fired_brick_faces": 58,
+    "retained_chips": 12,
+    "pinned_chip": {
+      "cell": "r015c004",
+      "flip": true,
+      "pinned": true,
+      "size": 0.977,
+      "x": 1020.0,
+      "z": 1595
+    },
+    "height_5_to_95_mm": 9.3868567943573,
+    "maximum_extent_mm": 24.49397850036621,
+    "median_inside_individual_brick_plane_removed_5_to_95_mm": 2.3865,
+    "exact_archive_model_and_geometry_reports": true,
+    "archive_left_quasi_beam_occlusion_pct": 14.489,
+    "archive_right_quasi_beam_occlusion_pct": 14.517,
+    "archive_left_right_geometry_shadow_xor_pct": 7.573,
+    "archive_image_central_60pct_key_reversal_pct_plus_6_codes": 26.398962620027433,
+    "archive_image_central_60pct_key_reversal_pct_minus_6_codes": 26.105324074074076
+  },
+  "native_matched_frames": {
+    "all_geometry_behind_the_finish": {
+      "real-material.png": {
+        "luma_p05_p50_p95_codes": [
+          76.93796741597633,
+          120.28244941110762,
+          155.5074560926574
+        ],
+        "luma_p05_to_p95_codes": 78.56948867668108,
+        "file_sha256": "4a8fe15ba507dd8a30b82772439bea20ca828f44c968417e35000feddeeb9f2a",
+        "bytes": 528579,
+        "native_png_px": [
+          640,
+          400
+        ]
+      },
+      "real-clay.png": {
+        "luma_p05_p50_p95_codes": [
+          109.73263157622843,
+          166.82837680388045,
+          177.19580346145042
+        ],
+        "luma_p05_to_p95_codes": 67.463171885222,
+        "file_sha256": "93c8efdde7c4aab9b0041231d08c81d3f7d1acf1a06b30fc03c7e5ce9a4ee042",
+        "bytes": 426643,
+        "native_png_px": [
+          640,
+          400
+        ]
+      },
+      "flat-material.png": {
+        "luma_p05_p50_p95_codes": [
+          85.24337830431156,
+          128.11176476761003,
+          160.10209376266195
+        ],
+        "luma_p05_to_p95_codes": 74.85871545835039,
+        "file_sha256": "575f0ef0a2b63dc9df243d3c849b3f2e4889c9c6d405668813154bac6975e4e4",
+        "bytes": 486456,
+        "native_png_px": [
+          640,
+          400
+        ]
+      },
+      "flat-clay.png": {
+        "luma_p05_p50_p95_codes": [
+          167.06976127187323,
+          167.4959839377147,
+          167.9707464937521
+        ],
+        "luma_p05_to_p95_codes": 0.9009852218788694,
+        "file_sha256": "89408091149c45f9548e59f7b7aa903382661781eb4075ad892a47613ad43c78",
+        "bytes": 264699,
+        "native_png_px": [
+          640,
+          400
+        ]
+      }
+    },
+    "unchanged_rig_topology_uv": {
+      "vertices": 1082101,
+      "faces": 1080000,
+      "xz_geometry_sha256": "419bfc164d021587b436247d01d9f5763105723fab33e32c8b4114a335f865ae",
+      "winding_sha256": "c68c4a3cc396f2918149c948171e1e146ff9a82f062d4289e04d26d96f9579ff",
+      "uv_sha256": "43b09d9a81796af4823606deea81888f7f9b44a9db4625e4939d4c602e4456f1",
+      "source_images": [
+        "fired-clay.png",
+        "roughness.png",
+        "micro.png"
+      ],
+      "camera": "A  \u2022  Brickwork",
+      "camera_m": [
+        1.312999963760376,
+        -1.2200000286102295,
+        1.7760000228881836
+      ],
+      "camera_rotation": [
+        1.4362300634384155,
+        -2.373223573215455e-08,
+        0.35264846682548523
+      ],
+      "camera_lens_mm": 61.0,
+      "key_rotation": [
+        0.9382178783416748,
+        8.378469829040114e-08,
+        -1.1433321237564087
+      ],
+      "key_energy": 7.25,
+      "key_angle_rad": 0.13962633907794952,
+      "renderer": "CYCLES",
+      "samples": 16,
+      "seed": 44,
+      "denoise": false,
+      "resolution": [
+        640,
+        400
+      ],
+      "look": "AgX - Medium High Contrast",
+      "exposure": 0.0
+    },
+    "clay_real_p05_to_p95_codes": 67.463171885222,
+    "clay_flat_p05_to_p95_codes": 0.9009852218788694,
+    "flattened_but_textured_p05_to_p95_codes": 74.85871545835039,
+    "observed_gates": [
+      "real master geometry and native clay both pass",
+      "both fully flat native clay and falsely labeled flat beauty fail",
+      "copying a real mesh alongside a visually flat clay image does not pass"
+    ]
+  },
+  "stock_target": {
+    "source_blend_sha256": "4744651b2e198ac81400397f34c4008f8a046754f32261aa839246c7261f805e",
+    "name": "05 / Tie-hole concrete.001",
+    "bounds_m": [
+      [
+        1.4230000972747803,
+        -0.11150000244379044,
+        0.8885000348091125
+      ],
+      [
+        2.7370002269744873,
+        0.019500000402331352,
+        1.7665001153945923
+      ]
+    ],
+    "batch_evaluated_vertices": 728,
+    "batch_evaluated_faces": 702,
+    "connected_panel_vertices": 56,
+    "connected_panel_faces": 54,
+    "material_names": [
+      "Forge / Cast aggregate"
+    ],
+    "interior_held_20mm_off_factory_edges": {
+      "window_m": [
+        [
+          1.443,
+          0.9085
+        ],
+        [
+          2.717,
+          1.7465
+        ]
+      ],
+      "stride_samples": [
+        69,
+        55
+      ],
+      "hits": 3795,
+      "depth_inward_mm": {
+        "minimum": -9.894371030827465e-06,
+        "p05": -9.894371030827465e-06,
+        "median": 5.006790163020192e-06,
+        "p95": 5.006790163020192e-06,
+        "maximum": 1.9907951356867848e-05
+      },
+      "depth_spread_p05_to_p95_mm": 1.4901161193847656e-05,
+      "rays_with_more_than_point2_mm_recession": 0,
+      "rays_with_face_normal_dot_above_point9999": 3795
+    },
+    "right_arris_including_original_bevel": {
+      "window_m": [
+        [
+          2.7,
+          1.1135
+        ],
+        [
+          2.7369,
+          1.241
+        ]
+      ],
+      "stride_samples": [
+        75,
+        256
+      ],
+      "hits": 19200,
+      "depth_inward_mm": {
+        "minimum": -9.894371030827465e-06,
+        "p05": -9.894371030827465e-06,
+        "median": 5.006790163020192e-06,
+        "p95": 1.4100273847579974,
+        "maximum": 4.75833320617676
+      },
+      "depth_spread_p05_to_p95_mm": 1.4100372791290283,
+      "rays_with_more_than_point2_mm_recession": 2304,
+      "rays_with_face_normal_dot_above_point9999": 16640
+    },
+    "units": "A ray starts outside and reports the first actual polygon intersection of the named panel alone, independent of material.",
+    "limits": "Source-regenerated receiver, not canonical LFS .blend; stock panel alone, not the entire scene, anchored target or installed Godot palette."
+  },
+  "existing_registered_player_eye": {
+    "cam_and_lights_locked": true,
+    "camera_pos_m": [
+      3.20000005,
+      -1.29999995,
+      1.54999995
+    ],
+    "resolution_px": [
+      960,
+      600
+    ],
+    "stock_sha256": "f8532ba3e17cfb26db2457536cdd78eeac6e3a0a4c2c34384294035bface1ece",
+    "held_r2_sha256": "e3e3a0d07677a96b8cb0d70a467e6474e36ee78b87077d67d92e40ff31fc31f4",
+    "target_crop_ltrb": [
+      458,
+      248,
+      495,
+      348
+    ],
+    "pixels_gt12_rgb_target_crop": [
+      611,
+      3700
+    ],
+    "pixels_gt12_rgb_whole_frame": [
+      740,
+      576000
+    ],
+    "scope": "Previously recorded one hardware-side chip. Near-match panel width, look and lighting overall are not upgraded."
+  },
+  "artifact_guardrails": [
+    "The benchmark is original procedural v7 brick. It is not photogrammetry or a general material specification; cast concrete need not have brick amplitude.",
+    "Neutral clay left/right and raking show light origin shifts around rims and recession persists. Material grazing also shows depth, but the deepest margins show slightly stretched/faceted synthetic grain.",
+    "No material-only colour/normal contrast passes without actual measured world relief and matching textureless appearance.",
+    "Stock full context has genuine bevels, housing and assembly seams. This particular source-regenerated panel is planar inside its border; a close scrape beside the unit is not substitute for a place-wide finish.",
+    "The v7 high-density face is single-sided, not a finished game mesh, renderer/Godot proof, full geometry material, hardware/perf result, or AAA comparison."
+  ]
+}
