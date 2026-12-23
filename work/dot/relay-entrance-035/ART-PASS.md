@@ -23,3 +23,10 @@ Read the repo [instructions](../../../AGENTS.md), [manufacturing flow](../../../
 6. **Acceptance and ownership:** Dot integrates only verified narrow outputs. Hold defects, unknown rights, visual loss, missing target display and formal gates visibly. Do not spawn a whole asset family off one study, change gameplay, claim AAA parity or touch main.
 
 All four art jobs have the same receiving target but independently runnable stock inputs and non-overlapping outputs. Use bounded renders (about two CPU threads each), original/raw captures and small high-value regions. Dot handles combination and independent review. The next 45-minute status reports the exact current work for all four art lanes and both gameplay lanes.
+
+## First art evidence before promoting anything
+
+- G49 intentionally held all-1K: concrete lost visibly readable fine grain at the same close/grazing Blender views despite a 72.8% asset size reduction. Keep rejection and original.
+- G55 optional mixed resolution retains original 2K base color and normal, 1K roughness only, same indexed geometry/collision in native Godot: 622,260 bytes saved (~5.94%), matched offline Blender error under one code for common samples. This makes it a candidate, not the default or an in-game rendering/VRAM pass.
+- G48 G14 stock transfer contains exactly 52 meshes/39,172 triangles. A generated-shadow-mesh flag cut native resource file size about 32.5% but has no shadow-image or target-hardware proof; hold. G54 confirmed the G26 three GDScript/Image resource bindings with swapped and missing negative fixtures. No need to mislabel native query data as visually approved.
+- Current active art work: **G59** actual window lower reveal/sill depth; **G62** one causal concrete runoff/roughness candidate; **G60** same-stock assembly/lighting; **G61** independent brick/flat relief check. Two game lanes now run G63 (compatibility admission candidate) and G64 (replicated absence/return fixture). No other workers are doing gameplay.

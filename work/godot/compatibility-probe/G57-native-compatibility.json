@@ -1,0 +1,817 @@
+{
+  "task": "G57",
+  "engine": "4.8.stable.official.6b1d9928d",
+  "g44_donor_manifest": "4901f8f5c66e9c969b442ec3aea746e37d8a96c77caaced5ca68c8c16ab859d0",
+  "pinned_readonly_source_assets": {
+    "scenes/relay_slice.tscn": "5502dda0d7aec2dce03c1f241e2eb14e678e2e865987b5c6b0a37b3d203e2e27",
+    "player/relay_player.tscn": "6692fda46f00568f8713e1bd462920eadb1478a6a3f5be14ee8d08fcf0d875e6",
+    "player/relay_player.gd": "1e9cf7240105b5e26e66c9f25085c4ce7c3d62346eeb66f25f28e2be5f035f7a",
+    "authority_prep/relay_session.gd": "3bbbcd00f66f44aa7f553827d40760d3d883a6d80a53caaca8a6f0f7f5b9fb65",
+    "lobby/admission_ledger.gd": "24021458144ff07423349c6819b4d225f333b6fd9478c5d146b898a163bea1ba"
+  },
+  "detached_project_sources": {
+    "compat_probe.gd": "b37f859eaa7613f8802cc7d7f142cd40824aed61ebfc9b9c7c6356b92bbb39a1",
+    "project.godot": "38d8cd2570ba2d0c22547676196d1c41819f3cf417d4ad26d2ec1617c1d13489",
+    "compat_probe.tscn": "f5e06aa6849f720ea89c5d3f71b4348a8ace67210902820eac074c6e2afc43bc",
+    "compatibility_profile.gd": "0c0852ac29ae595cdd0c83b2c1218957502002fed3be7adb5b07ef3d40390ac3",
+    "lobby/admission_ledger.gd": "24021458144ff07423349c6819b4d225f333b6fd9478c5d146b898a163bea1ba",
+    "authority_prep/relay_session.gd": "3bbbcd00f66f44aa7f553827d40760d3d883a6d80a53caaca8a6f0f7f5b9fb65",
+    "player/relay_player.gd": "1e9cf7240105b5e26e66c9f25085c4ce7c3d62346eeb66f25f28e2be5f035f7a",
+    "player/relay_player.tscn": "6692fda46f00568f8713e1bd462920eadb1478a6a3f5be14ee8d08fcf0d875e6",
+    "scenes/relay_slice.tscn": "5502dda0d7aec2dce03c1f241e2eb14e678e2e865987b5c6b0a37b3d203e2e27"
+  },
+  "findings": {
+    "actual_denied_reasons": [
+      "build_mismatch",
+      "map_mismatch"
+    ],
+    "live_compatible_native_peers": [
+      453097811,
+      1120474800
+    ],
+    "active_mirrored_roster": {
+      "limit": 2,
+      "revision": 2,
+      "seats": [
+        {
+          "peer_id": 453097811,
+          "team": 2
+        },
+        {
+          "peer_id": 1120474800,
+          "team": 1
+        }
+      ],
+      "size": 2,
+      "teams": [
+        1,
+        1
+      ]
+    },
+    "first_ready_no_body": true,
+    "no_seat_before_compatibility_and_ordinary_ready": true,
+    "no_mismatched_peer_lobby_or_body": true
+  },
+  "actual_processes": [
+    {
+      "process_index": 0,
+      "pid": 6,
+      "role": "authority",
+      "peer_id": 1,
+      "variant": "supported",
+      "udp_bind": [
+        [
+          "127.0.0.1",
+          56404
+        ]
+      ]
+    },
+    {
+      "process_index": 1,
+      "pid": 12,
+      "role": "client",
+      "peer_id": 34711332,
+      "variant": "stale-build",
+      "udp_bind": [
+        [
+          "127.0.0.1",
+          58914
+        ]
+      ]
+    },
+    {
+      "process_index": 2,
+      "pid": 18,
+      "role": "client",
+      "peer_id": 1168793409,
+      "variant": "wrong-map",
+      "udp_bind": [
+        [
+          "127.0.0.1",
+          56310
+        ]
+      ]
+    },
+    {
+      "process_index": 3,
+      "pid": 24,
+      "role": "client",
+      "peer_id": 1120474800,
+      "variant": "supported",
+      "udp_bind": [
+        [
+          "127.0.0.1",
+          37593
+        ]
+      ]
+    },
+    {
+      "process_index": 4,
+      "pid": 30,
+      "role": "client",
+      "peer_id": 453097811,
+      "variant": "supported",
+      "udp_bind": [
+        [
+          "127.0.0.1",
+          42798
+        ]
+      ]
+    }
+  ],
+  "exit_codes": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "memory_bound_mib": 640,
+  "peak_summed_engine_rss_mib": 256.2,
+  "peak_concurrent": 3,
+  "offline_planted_roster_corruption_rejected": true,
+  "native": {
+    "0": [
+      {
+        "address": "127.0.0.1",
+        "engine": "4.8-stable (official)",
+        "event": "bound",
+        "port": 56404,
+        "role": "authority",
+        "scene": "res://compat_probe.tscn",
+        "t": 304
+      },
+      {
+        "actual_fixture_scene": "res://scenes/relay_slice.tscn",
+        "event": "ready",
+        "expected_build": "relay-fixture-v1",
+        "expected_map": "relay-fixture-map-a",
+        "id": 1,
+        "role": "authority",
+        "t": 304
+      },
+      {
+        "actors": 0,
+        "event": "profile_decision",
+        "id": 34711332,
+        "lobby_count": 0,
+        "offered_build": "relay-fixture-v0",
+        "offered_map": "relay-fixture-map-a",
+        "result": {
+          "compatible": false,
+          "message": "Build mismatch. Use the Relay v1 test build.",
+          "reason": "build_mismatch"
+        },
+        "role": "authority",
+        "t": 827
+      },
+      {
+        "compatible": false,
+        "event": "profile_ack",
+        "id": 34711332,
+        "reason": "build_mismatch",
+        "role": "authority",
+        "t": 908
+      },
+      {
+        "actors": 0,
+        "event": "left",
+        "had_seat": false,
+        "id": 34711332,
+        "role": "authority",
+        "roster": {
+          "limit": 2,
+          "revision": 0,
+          "seats": [],
+          "size": 0,
+          "teams": [
+            0,
+            0
+          ]
+        },
+        "supplied_profile": true,
+        "t": 988
+      },
+      {
+        "actors": 0,
+        "event": "profile_decision",
+        "id": 1168793409,
+        "lobby_count": 0,
+        "offered_build": "relay-fixture-v1",
+        "offered_map": "relay-fixture-map-b",
+        "result": {
+          "compatible": false,
+          "message": "Map mismatch. Use Relay test map A.",
+          "reason": "map_mismatch"
+        },
+        "role": "authority",
+        "t": 1711
+      },
+      {
+        "compatible": false,
+        "event": "profile_ack",
+        "id": 1168793409,
+        "reason": "map_mismatch",
+        "role": "authority",
+        "t": 1886
+      },
+      {
+        "actors": 0,
+        "event": "left",
+        "had_seat": false,
+        "id": 1168793409,
+        "role": "authority",
+        "roster": {
+          "limit": 2,
+          "revision": 0,
+          "seats": [],
+          "size": 0,
+          "teams": [
+            0,
+            0
+          ]
+        },
+        "supplied_profile": true,
+        "t": 1949
+      },
+      {
+        "actors": 0,
+        "event": "profile_decision",
+        "id": 1120474800,
+        "lobby_count": 0,
+        "offered_build": "relay-fixture-v1",
+        "offered_map": "relay-fixture-map-a",
+        "result": {
+          "compatible": true,
+          "message": "Build and map match. Ready is available.",
+          "reason": "compatible"
+        },
+        "role": "authority",
+        "t": 3188
+      },
+      {
+        "compatible": true,
+        "event": "profile_ack",
+        "id": 1120474800,
+        "reason": "compatible",
+        "role": "authority",
+        "t": 3229
+      },
+      {
+        "actors": 0,
+        "event": "profile_decision",
+        "id": 453097811,
+        "lobby_count": 0,
+        "offered_build": "relay-fixture-v1",
+        "offered_map": "relay-fixture-map-a",
+        "result": {
+          "compatible": true,
+          "message": "Build and map match. Ready is available.",
+          "reason": "compatible"
+        },
+        "role": "authority",
+        "t": 4268
+      },
+      {
+        "compatible": true,
+        "event": "profile_ack",
+        "id": 453097811,
+        "reason": "compatible",
+        "role": "authority",
+        "t": 4313
+      },
+      {
+        "actors_before": 0,
+        "event": "ordinary_ready_admitted",
+        "id": 1120474800,
+        "role": "authority",
+        "roster": {
+          "limit": 2,
+          "revision": 1,
+          "seats": [
+            {
+              "peer_id": 1120474800,
+              "team": 1
+            }
+          ],
+          "size": 1,
+          "teams": [
+            1,
+            0
+          ]
+        },
+        "t": 4389
+      },
+      {
+        "active_ids": [],
+        "actors": 0,
+        "event": "round",
+        "phase": "WAITING",
+        "role": "authority",
+        "roster": {
+          "limit": 2,
+          "revision": 1,
+          "seats": [
+            {
+              "peer_id": 1120474800,
+              "team": 1
+            }
+          ],
+          "size": 1,
+          "teams": [
+            1,
+            0
+          ]
+        },
+        "t": 4390
+      },
+      {
+        "actors_before": 0,
+        "event": "ordinary_ready_admitted",
+        "id": 453097811,
+        "role": "authority",
+        "roster": {
+          "limit": 2,
+          "revision": 2,
+          "seats": [
+            {
+              "peer_id": 453097811,
+              "team": 2
+            },
+            {
+              "peer_id": 1120474800,
+              "team": 1
+            }
+          ],
+          "size": 2,
+          "teams": [
+            1,
+            1
+          ]
+        },
+        "t": 4470
+      },
+      {
+        "event": "spawn",
+        "feet": [
+          -0.600000023841858,
+          0.0,
+          9.0
+        ],
+        "id": 453097811,
+        "role": "authority",
+        "slot": 0,
+        "t": 4470,
+        "type": "CharacterBody3D"
+      },
+      {
+        "event": "spawn",
+        "feet": [
+          0.600000023841858,
+          0.0,
+          9.0
+        ],
+        "id": 1120474800,
+        "role": "authority",
+        "slot": 1,
+        "t": 4470,
+        "type": "CharacterBody3D"
+      },
+      {
+        "active_ids": [
+          453097811,
+          1120474800
+        ],
+        "actors": 2,
+        "event": "round",
+        "phase": "ACTIVE",
+        "role": "authority",
+        "roster": {
+          "limit": 2,
+          "revision": 2,
+          "seats": [
+            {
+              "peer_id": 453097811,
+              "team": 2
+            },
+            {
+              "peer_id": 1120474800,
+              "team": 1
+            }
+          ],
+          "size": 2,
+          "teams": [
+            1,
+            1
+          ]
+        },
+        "t": 4470
+      },
+      {
+        "event": "removed",
+        "id": 453097811,
+        "role": "authority",
+        "t": 4549
+      },
+      {
+        "event": "removed",
+        "id": 1120474800,
+        "role": "authority",
+        "t": 4549
+      },
+      {
+        "actors": 0,
+        "event": "left",
+        "had_seat": true,
+        "id": 453097811,
+        "role": "authority",
+        "roster": {
+          "limit": 2,
+          "revision": 3,
+          "seats": [
+            {
+              "peer_id": 1120474800,
+              "team": 1
+            }
+          ],
+          "size": 1,
+          "teams": [
+            1,
+            0
+          ]
+        },
+        "supplied_profile": true,
+        "t": 4549
+      },
+      {
+        "active_ids": [],
+        "actors": 0,
+        "event": "round",
+        "phase": "ENDED",
+        "role": "authority",
+        "roster": {
+          "limit": 2,
+          "revision": 3,
+          "seats": [
+            {
+              "peer_id": 1120474800,
+              "team": 1
+            }
+          ],
+          "size": 1,
+          "teams": [
+            1,
+            0
+          ]
+        },
+        "t": 4549
+      },
+      {
+        "actors": 0,
+        "event": "left",
+        "had_seat": true,
+        "id": 1120474800,
+        "role": "authority",
+        "roster": {
+          "limit": 2,
+          "revision": 4,
+          "seats": [],
+          "size": 0,
+          "teams": [
+            0,
+            0
+          ]
+        },
+        "supplied_profile": true,
+        "t": 4787
+      },
+      {
+        "active_ids": [],
+        "actors": 0,
+        "event": "round",
+        "phase": "ENDED",
+        "role": "authority",
+        "roster": {
+          "limit": 2,
+          "revision": 4,
+          "seats": [],
+          "size": 0,
+          "teams": [
+            0,
+            0
+          ]
+        },
+        "t": 4787
+      },
+      {
+        "code": 0,
+        "event": "exit",
+        "reason": "empty compatibility, lobby and actor state",
+        "role": "authority",
+        "t": 4947
+      }
+    ],
+    "1": [
+      {
+        "address": "127.0.0.1",
+        "engine": "4.8-stable (official)",
+        "event": "bound",
+        "port": 58914,
+        "role": "client",
+        "scene": "res://compat_probe.tscn",
+        "t": 354
+      },
+      {
+        "event": "connected",
+        "id": 34711332,
+        "role": "client",
+        "t": 357,
+        "variant": "stale-build"
+      },
+      {
+        "build": "relay-fixture-v0",
+        "event": "profile_sent",
+        "id": 34711332,
+        "map": "relay-fixture-map-a",
+        "role": "client",
+        "t": 397
+      },
+      {
+        "event": "profile_seen",
+        "id": 34711332,
+        "result": {
+          "compatible": false,
+          "message": "Build mismatch. Use the Relay v1 test build.",
+          "reason": "build_mismatch"
+        },
+        "role": "client",
+        "t": 518,
+        "variant": "stale-build"
+      },
+      {
+        "code": 0,
+        "event": "exit",
+        "reason": "ordinary local client departure",
+        "role": "client",
+        "t": 597
+      }
+    ],
+    "2": [
+      {
+        "address": "127.0.0.1",
+        "engine": "4.8-stable (official)",
+        "event": "bound",
+        "port": 56310,
+        "role": "client",
+        "scene": "res://compat_probe.tscn",
+        "t": 380
+      },
+      {
+        "event": "connected",
+        "id": 1168793409,
+        "role": "client",
+        "t": 427,
+        "variant": "wrong-map"
+      },
+      {
+        "build": "relay-fixture-v1",
+        "event": "profile_sent",
+        "id": 1168793409,
+        "map": "relay-fixture-map-b",
+        "role": "client",
+        "t": 466
+      },
+      {
+        "event": "profile_seen",
+        "id": 1168793409,
+        "result": {
+          "compatible": false,
+          "message": "Map mismatch. Use Relay test map A.",
+          "reason": "map_mismatch"
+        },
+        "role": "client",
+        "t": 602,
+        "variant": "wrong-map"
+      },
+      {
+        "code": 0,
+        "event": "exit",
+        "reason": "ordinary local client departure",
+        "role": "client",
+        "t": 728
+      }
+    ],
+    "3": [
+      {
+        "address": "127.0.0.1",
+        "engine": "4.8-stable (official)",
+        "event": "bound",
+        "port": 37593,
+        "role": "client",
+        "scene": "res://compat_probe.tscn",
+        "t": 725
+      },
+      {
+        "event": "connected",
+        "id": 1120474800,
+        "role": "client",
+        "t": 782,
+        "variant": "supported"
+      },
+      {
+        "build": "relay-fixture-v1",
+        "event": "profile_sent",
+        "id": 1120474800,
+        "map": "relay-fixture-map-a",
+        "role": "client",
+        "t": 819
+      },
+      {
+        "event": "profile_seen",
+        "id": 1120474800,
+        "result": {
+          "compatible": true,
+          "message": "Build and map match. Ready is available.",
+          "reason": "compatible"
+        },
+        "role": "client",
+        "t": 893,
+        "variant": "supported"
+      },
+      {
+        "event": "ready_sent",
+        "id": 1120474800,
+        "role": "client",
+        "t": 2053
+      },
+      {
+        "active_ids": [],
+        "actors": 0,
+        "event": "round",
+        "phase": "WAITING",
+        "role": "client",
+        "roster": {
+          "limit": 2,
+          "revision": 1,
+          "seats": [
+            {
+              "peer_id": 1120474800,
+              "team": 1
+            }
+          ],
+          "size": 1,
+          "teams": [
+            1,
+            0
+          ]
+        },
+        "t": 2100
+      },
+      {
+        "active_ids": [
+          453097811,
+          1120474800
+        ],
+        "actors": 2,
+        "event": "round",
+        "phase": "ACTIVE",
+        "role": "client",
+        "roster": {
+          "limit": 2,
+          "revision": 2,
+          "seats": [
+            {
+              "peer_id": 453097811,
+              "team": 2
+            },
+            {
+              "peer_id": 1120474800,
+              "team": 1
+            }
+          ],
+          "size": 2,
+          "teams": [
+            1,
+            1
+          ]
+        },
+        "t": 2197
+      },
+      {
+        "active_ids": [],
+        "actors": 0,
+        "event": "round",
+        "phase": "ENDED",
+        "role": "client",
+        "roster": {
+          "limit": 2,
+          "revision": 3,
+          "seats": [
+            {
+              "peer_id": 1120474800,
+              "team": 1
+            }
+          ],
+          "size": 1,
+          "teams": [
+            1,
+            0
+          ]
+        },
+        "t": 2252
+      },
+      {
+        "code": 0,
+        "event": "exit",
+        "reason": "ordinary local client departure",
+        "role": "client",
+        "t": 2452
+      }
+    ],
+    "4": [
+      {
+        "address": "127.0.0.1",
+        "engine": "4.8-stable (official)",
+        "event": "bound",
+        "port": 42798,
+        "role": "client",
+        "scene": "res://compat_probe.tscn",
+        "t": 843
+      },
+      {
+        "event": "connected",
+        "id": 453097811,
+        "role": "client",
+        "t": 888,
+        "variant": "supported"
+      },
+      {
+        "build": "relay-fixture-v1",
+        "event": "profile_sent",
+        "id": 453097811,
+        "map": "relay-fixture-map-a",
+        "role": "client",
+        "t": 927
+      },
+      {
+        "event": "profile_seen",
+        "id": 453097811,
+        "result": {
+          "compatible": true,
+          "message": "Build and map match. Ready is available.",
+          "reason": "compatible"
+        },
+        "role": "client",
+        "t": 1007,
+        "variant": "supported"
+      },
+      {
+        "event": "ready_sent",
+        "id": 453097811,
+        "role": "client",
+        "t": 1131
+      },
+      {
+        "active_ids": [
+          453097811,
+          1120474800
+        ],
+        "actors": 2,
+        "event": "round",
+        "phase": "ACTIVE",
+        "role": "client",
+        "roster": {
+          "limit": 2,
+          "revision": 2,
+          "seats": [
+            {
+              "peer_id": 453097811,
+              "team": 2
+            },
+            {
+              "peer_id": 1120474800,
+              "team": 1
+            }
+          ],
+          "size": 2,
+          "teams": [
+            1,
+            1
+          ]
+        },
+        "t": 1176
+      },
+      {
+        "code": 0,
+        "event": "exit",
+        "reason": "ordinary local client departure",
+        "role": "client",
+        "t": 1247
+      }
+    ]
+  },
+  "limits": [
+    "Synthetic compatibility only, not account authentication, production versioning, malicious traffic testing or security.",
+    "Detached Godot source fixture and unchanged G44 donor/Release. No formal planner acceptance, match, networking beyond localhost or package."
+  ]
+}
