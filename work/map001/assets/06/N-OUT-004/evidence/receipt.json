@@ -1,0 +1,88 @@
+{
+  "asset_id": "N-OUT-004",
+  "engine": "Godot 4.8.stable.official.6b1d9928d",
+  "source_gate": "actual producer raw PCM reconstruction and fine-patter event/independent stereo controls PASS; independent reviewer pending",
+  "native_exit": 0,
+  "pins": {
+    "source/synthesize_light_patter.py": "db138b9d34c6c7a109161577359a700ae334c5d8532fb6a1ede275c1a9199f7c",
+    "production/project.godot": "2fc56c82f84a48e2d42536e959083445f5e1ca28ffda37bc5574421c8c1c9141",
+    "production/LightPatterBed.tscn": "b18d40cb2424bc407edcf44bd8d4934b16b9c2f4547a27e1c0b7f6717e87a9f6",
+    "production/verify_audio.gd": "235859d59c5599918366497c0991307fc9bbcd757cc80e74efdfbfe78a666ffd",
+    "production/audio/SFX_URB_DistantLightPatter_004.wav": "1856b5381449d47021ce8c1f1663c43cf28e35802c4c774a96cb37ce4ba47adf",
+    "production/audio/SFX_URB_DistantLightPatter_004.wav.import": "5db75e0ff7c2c5ca26eb7b08c9ad6f11559bc33a6003db3d1f919023e1af986a",
+    "evidence/audio-samples.json": "1e2f4639799f2f48149f504b592e3e0053ce9176117eb3dd63b1bff2ec0766b0",
+    "evidence/raw-reconstruction.json": "971d1f7e4125fdb5a97b249b88efbffba3a9ed877de1191ccb69541025c8b323",
+    "evidence/grain-regions.json": "1da53ee289ece7bbe3b8ed8eb92424b3c693714754a84544229b80f5b84aad07",
+    "evidence/waveform.png": "7ad0650f8e39cd5056271aee9aaab35662ab809a45b1abd533d966da261d56ab",
+    "evidence/native-import-final.log": "93579379f9d1b29e7647576c87eb8dce0de77c6c19f7ade0301f66867fd3a314",
+    "evidence/native.log": "54349c8dcbcb62526be47a03a40225058be81f61ed91db4629000407e22476d8",
+    "README.md": "2cc2e91328f2b4e992910b0531ea3e512221fece6cb63fa4ae10e2dac8127c28"
+  },
+  "native_cache_sha256": "0333293037374f490c413c71ccadab723450ac2e04be12e40c2924dc27ae89da",
+  "native_cache_size": 6528419,
+  "native_cache_pcm_offset": 347,
+  "native": {
+    "actual_gain_ratios": [
+      0.251794047539868,
+      0.251227868432339
+    ],
+    "actual_wrap": [
+      33.96533203125,
+      0.0506666675209999
+    ],
+    "attenuated_at_minus15db": {
+      "cross": 0.73436883112288,
+      "difference_rms": 0.0034095903125516,
+      "drops": 0,
+      "frames": 40960,
+      "peak": 0.024551946669817,
+      "rms_l": 0.00463179218075688,
+      "rms_r": 0.00472115108220003
+    },
+    "captured_frames": 1736704,
+    "failures": [],
+    "initial": {
+      "cross": 0.0,
+      "difference_rms": 0.0,
+      "drops": 0,
+      "frames": 12288,
+      "peak": 0.0,
+      "rms_l": 0.0,
+      "rms_r": 0.0
+    },
+    "native_format": 1,
+    "native_pcm_bytes": 6528000,
+    "pass": true,
+    "pcm_sha256": "5a2bdc7dcb29c5f7e4b871aef0384d679ab77f92f6c911c14d5b97d013bfcced",
+    "peak": 0.127947464585304,
+    "positive_at_minus3db": {
+      "cross": 0.73530314514882,
+      "difference_rms": 0.013533754783333,
+      "drops": 0,
+      "frames": 45056,
+      "peak": 0.0977430641651154,
+      "rms_l": 0.018395161545761,
+      "rms_r": 0.0187923064095556
+    },
+    "scope": "actual detached Godot Dummy local nonpositional stereo and volume attenuation; no device, actual rain/game placement or physical weather model",
+    "stopped": {
+      "cross": 0.0,
+      "difference_rms": 0.0,
+      "drops": 0,
+      "frames": 24576,
+      "peak": 0.0,
+      "rms_l": 0.0,
+      "rms_r": 0.0
+    },
+    "wrong_muted": {
+      "cross": 0.734368830962363,
+      "difference_rms": 1.91735336301265e-06,
+      "drops": 0,
+      "frames": 40960,
+      "peak": 1.38065724968328e-05,
+      "rms_l": 2.60464791938014e-06,
+      "rms_r": 2.65489811700473e-06
+    }
+  },
+  "scope": "detached original local reusable nonpositional stereo fine-patter audio and measured local volume attenuation; no distance claim, device audition, real rain/weather model, actual map/game placement or AAA claim; no remote write"
+}
