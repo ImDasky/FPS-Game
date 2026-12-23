@@ -174,3 +174,18 @@ All six independent lanes are parked at measured gates; do not wake back up just
 - **Player:** G156 verified the exact same-frame close failure in the old source and its absence under the candidate guard. G158 separately verified one scored opt-in window round and the ordinary live survivor/newcomer sequence. [Unapplied review patches](../../godot/relay-gameplay-review/README.md) pin the candidate/source. No release and no default changes.
 
 A separate source-only desktop handoff has exact verified stock (19 files) and optional window (28 files), checksum `2c87c010131eda151ef415ba351fb953b7f279e8374d8909cf83dee3c433b90d`. This branch stores evidence and unapplied patches, not binaries/assets from that private package. The 20-minute worker dispatch check pauses on these real blockers; separate status cadence remains. Next work is matched player-eye Godot captures on a graphics-capable desktop, then a real blinded F01 review before any adoption or expansion. Main remains closed to writes.
+
+## Live dispatch · 2026-12-23 03:29 UTC · Ben resumed all six
+
+The desktop and formal human review are gated, not the entire project. Keep handing off independent ready work as it finishes. Keep the quiet coordinator separate from user status; do not stop it for an individual temporary block.
+
+| Lane | New independent scope (no shared write or runtime install) | Pass/hold decision |
+|---|---|---|
+| Windows/doors | G159, clean high-sample matched Blender evidence for the service portal head. | Pinned same first-person camera, geometry, lighting, material; compare stock/formed without treating denoise as detail or the result as Godot. |
+| Ground | G160, separate original reusable precast trench grate with visible ribs and true bearing/voids. | Referenced metric footprint and named standalone demonstration host; seated/wrong, matched clay/graze/finish and clean native import. Not a workaround to install held Fell geometry. |
+| Interior props | G161, original industrial task light with physical diffuser/housing and fitted mount. | Standing-room visibility, measured/authored scale and honest source, stock/fitted/wrong and true depth. Readable finish in Blender and clean standalone Godot import. |
+| Exterior architecture | G162, original exterior corner expansion-joint assembly on its own pinned demonstration host. | Actual supported depth, distinct macro from eye height, preserved material intent and credible mounting; no roof or plinth workaround. |
+| Server/delivery | G163, platform-neutral source-stage validation and plan helper for exact published review stages. | Safe argv/local loopback, exact source/editor checks, known Linux output, precise Windows limit. No launch, release, network exposure, binary or installer. |
+| Player systems | G164, optional local look sensitivity on pinned controller. | Verify neutral default, bounded values/fallback and independent native view/input; no network, controls default or rules edits. |
+
+These are six distinct tasks. Dot reassigns upon completion; waits at actual blockers only. Previously held receivers and the desktop visual/human gate are unchanged. Review branch and isolated scratch only; no main or default promotion.
