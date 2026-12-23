@@ -1,0 +1,37 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="1"]
+
+[sub_resource type="PlaneMesh" id="Tile"]
+material = ExtResource("1")
+size = Vector2(1.4, 1.4)
+
+[sub_resource type="Environment" id="Neutral"]
+background_mode = 1
+background_color = Color(0.18, 0.18, 0.18, 1)
+ambient_light_source = 3
+ambient_light_color = Color(1, 1, 1, 1)
+ambient_light_energy = 0.35
+
+[node name="MaterialFixture" type="Node3D"]
+
+[node name="Environment" type="WorldEnvironment" parent="."]
+environment = SubResource("Neutral")
+
+[node name="TileA_14dm" type="MeshInstance3D" parent="."]
+position = Vector3(0.7, 0.7, 0)
+rotation = Vector3(1.5707963, 0, 0)
+mesh = SubResource("Tile")
+
+[node name="TileB_14dm" type="MeshInstance3D" parent="."]
+position = Vector3(2.1, 0.7, 0)
+rotation = Vector3(1.5707963, 0, 0)
+mesh = SubResource("Tile")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+position = Vector3(2, 1.55, 4.25)
+current = true
+
+[node name="NeutralKey" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.45, -0.3, 0)
+shadow_enabled = true

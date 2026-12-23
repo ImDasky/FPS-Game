@@ -3,7 +3,7 @@ import bpy,math,json,numpy as np
 from mathutils import Vector
 root=Path(__file__).resolve().parents[1]; out=root/'native-preview';out.mkdir(exist_ok=True)
 bpy.ops.wm.read_factory_settings(use_empty=True);sc=bpy.context.scene
-sc.render.engine='CYCLES';sc.cycles.device='CPU';sc.cycles.samples=128;sc.cycles.use_denoising=True;sc.cycles.use_adaptive_sampling=True;sc.cycles.adaptive_threshold=.015;sc.cycles.max_bounces=3;sc.cycles.seed=17
+sc.render.engine='CYCLES';sc.cycles.device='CPU';sc.cycles.samples=192;sc.cycles.use_denoising=False;sc.cycles.use_adaptive_sampling=True;sc.cycles.adaptive_threshold=.01;sc.cycles.max_bounces=3;sc.cycles.seed=17
 sc.render.threads_mode='FIXED';sc.render.threads=2;sc.render.resolution_x=1056;sc.render.resolution_y=792;sc.render.resolution_percentage=100
 sc.render.image_settings.file_format='PNG';sc.render.image_settings.color_mode='RGB';sc.render.image_settings.color_depth='8';sc.view_settings.view_transform='AgX';sc.view_settings.exposure=-.35
 world=bpy.data.worlds.new('Controlled studio');world.use_nodes=True;sc.world=world;world.node_tree.nodes['Background'].inputs['Color'].default_value=(.18,.18,.18,1)
@@ -54,4 +54,4 @@ shot('07-coupon-flat-clay',(.49,-.34,.78),(.7,0,.7),65,[flat],(.02,-.07,.75),29,
 for ob in tiles:ob.hide_render=False
 for ob in [sphere,coupon,flat]:ob.hide_render=True
 bpy.ops.file.pack_all();bpy.ops.wm.save_as_mainfile(filepath=str(root/'source'/'K-CONCRETE-001-Cast-Editable.blend'))
-(root/'evidence/blender-proof.json').write_text(json.dumps({'renderer':'Cycles CPU 128 spp adaptive with native denoise','tile_m':1.4,'tiles':4,'coupon_m':.4,'pitch_mm':400/(s-1),'vertices':len(coupon.data.vertices),'authored_height_mm':[-8*(float(h.max())-.5),-8*(float(h.min())-.5)],'vendor_physical_height_calibration':False,'rendered_godot':False,'images':sorted(p.name for p in out.glob('*.png'))},indent=2))
+(root/'evidence/blender-proof.json').write_text(json.dumps({'renderer':'Cycles CPU 192 spp adaptive raw; installed build has no OIDN','tile_m':1.4,'tiles':4,'coupon_m':.4,'pitch_mm':400/(s-1),'vertices':len(coupon.data.vertices),'authored_height_mm':[-8*(float(h.max())-.5),-8*(float(h.min())-.5)],'vendor_physical_height_calibration':False,'rendered_godot':False,'images':sorted(p.name for p in out.glob('*.png'))},indent=2))
