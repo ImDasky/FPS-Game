@@ -1,0 +1,92 @@
+{
+  "asset_id": "N-DOOR_INTERACTION-002",
+  "engine": "Godot 4.8.stable.official.6b1d9928d",
+  "source_gate": "actual producer raw PCM reconstruction and finite continuous-event/accent controls PASS; independent reviewer pending",
+  "native_exit": 0,
+  "pins": {
+    "source/synthesize_sliding_cue.py": "ce89fdfbc592e0fa82a177a0f5c3d0cf63bc3b84b847c4630f152e18bd52f1c2",
+    "production/project.godot": "9ef49495fe2cb8a4e848dcc2c69f42371e9369961771647bf7db8c2c7c483188",
+    "production/AudioSlideCue.tscn": "9ae27b7bcdec317833f31d0f73ed533c260ee6ea83a4b83af00b8ab9eefa240b",
+    "production/SlideCueFixture.tscn": "caa2d74cb0a483d8a47ff12fea77af375508f307bd9548f8c0d74d00d703764b",
+    "production/verify_oneshot.gd": "99ec6ab2cd65c282ea9dfcef394d79b14a320ddf806154ef85b65c556e32505e",
+    "production/audio/SFX_URB_HollowSlideCue_002.wav": "5ac782a2ae84e106e8913be4451b55ed67de3609b4082139db42d28fb11c0cc7",
+    "production/audio/SFX_URB_HollowSlideCue_002.wav.import": "5a56f5391de369193f2389103c511cb98e9e336815073952ea5c1cbc4e0d2773",
+    "evidence/audio-samples.json": "97eccd2a6a75fda82d0063318f2e65efeaffcfddc7db175b1d69538258be7bbd",
+    "evidence/raw-reconstruction.json": "8d75acf478747e0e266a6db3740f63efaf7452eba243f8168592bdd1a025393f",
+    "evidence/waveform.png": "0bb7f10cb6a2a7c913e0d2469a7a7a166f9a0d323f557baafdae36de3d4cbea2",
+    "evidence/native-import-final.log": "aaac2dfec9ea38b7532de5a644c9349319b2791f3d1d2db954266080c2ec9f31",
+    "evidence/native.log": "98a3e0dbd6fc89971786c79442018f5adcac2f480c2650176ab1dd3809cda38b",
+    "README.md": "fdd3099d80b09f85a73dea66282f67dad784347154e43e1a792115eae652b22f"
+  },
+  "native_cache_sha256": "ae9a6beacf28bedd916e56f095c2b793871ad649dd9d69b5c38115d9cbc1a850",
+  "native_cache_size": 182783,
+  "native_cache_pcm_offset": 347,
+  "native": {
+    "actual_finish": [
+      {
+        "ms": 6005,
+        "playing": false
+      }
+    ],
+    "actual_frames": 94208,
+    "actual_peak": 0.0549893751740456,
+    "actual_playback_max": 1.87999999523163,
+    "after_finish": {
+      "drops": 0,
+      "frames": 49152,
+      "peak": 0.0,
+      "rms": 0.0
+    },
+    "distance_capture": [
+      {
+        "drops": 0,
+        "frames": 16384,
+        "peak": 0.0323715321719646,
+        "rms": 0.00649071696226379
+      },
+      {
+        "drops": 0,
+        "frames": 12288,
+        "peak": 0.00743661168962717,
+        "rms": 0.00127190405912609
+      },
+      {
+        "drops": 0,
+        "frames": 16384,
+        "peak": 0.0,
+        "rms": 0.0
+      }
+    ],
+    "failures": [],
+    "native_loop": 0,
+    "native_pcm_bytes": 182400,
+    "pass": true,
+    "pcm_sha256": "334b3645ebb085d3e66eae436fc0f1aed60aa794a7009bd13b0c54519a9b1971",
+    "scope": "detached native Godot Dummy digital nonloop one-shot; no device/game/physical door operation or model",
+    "stopped": {
+      "drops": 0,
+      "frames": 20480,
+      "peak": 0.0,
+      "rms": 0.0
+    },
+    "wrong_distance": [
+      {
+        "drops": 0,
+        "frames": 12288,
+        "peak": 0.058620385825634,
+        "rms": 0.00998424342935076
+      },
+      {
+        "drops": 0,
+        "frames": 12288,
+        "peak": 0.058620385825634,
+        "rms": 0.00998424342935076
+      }
+    ],
+    "wrong_loop_wrap": [
+      1.87999999523163,
+      0.0653333365917206
+    ]
+  },
+  "scope": "detached original local reusable nonloop one-shot digital audio candidate; no device audition, physical mechanism/operation, actual game placement or AAA claim; no remote write"
+}
