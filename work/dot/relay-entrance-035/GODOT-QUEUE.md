@@ -259,3 +259,15 @@ Next: close native asset and source readiness, keep desktop visual/human gate ex
 - **Player G234:** host-only grounded presentation-state proof; G232 held feet-only animation inference (checkpoint moved a remote body 12.52 m without walking). G225 local FOV and G231 static team-band legend remain detached, actual readability/human graphics open.
 
 New coherent source-only stock 23/optional 32 pair checksum `08df2702e8fb68dbc10b20a8fc7c58a925f04c2f053a9ae8e1be71d947307f2b`: freshly extracted exact sources and both launch plans independently verified. See [unapplied review patch](../../godot/relay-gameplay-review/README.md). Neither this nor any asset kit is a release. Main is unchanged.
+
+## Live dispatch · 2026-12-23 14:45 UTC · preview limit recovery
+
+All six interrupted shortly after the prior status due to a platform preview limit; no overnight work or status deliveries were verified. Limit reset and six saved tasks resumed using the normal environment workflow. Scope differs per worker: read-only ones must not write or circumvent it.
+
+- Windows G230: 14 existing corrected Blender frames/hash verified, seven matched comparisons and static far phase test pass. Native import/ZIP remain pending on writable scope. Read-only acceptance check G247.
+- Ground G238: existing 13 views and cold native geometry/PBR pass; forward depth 115/170 failed fixed gate, explicit HOLD, no package. Read-only next-family reference G246.
+- Interior G242 overhead duct and architecture G241 divider: verify existing preserved source/checks before any missing work. G241 resumed on its explicitly scoped normal permissions.
+- Server G243: existing two source drafts inspected read-only; missing four-seat real score receipts remain an explicit hold, not fabricated. G245 reviews exact future dependency as read-only while native execution is gated.
+- Player G244: current camera-clearance native evidence not yet saved; resume only missing work on explicit allowed permissions.
+
+The restart status was delivered once; no old screenshots or new overnight claim. Keep two-seat default and exact main unchanged.
