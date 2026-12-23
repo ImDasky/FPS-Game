@@ -1,0 +1,7 @@
+# N-METAL_IMPACT-003: loose sheet flutter
+
+An original decorative environmental sound for Urban Conflict 001: the middle register lands once, a thin uneven buzz slows down above it, then a much smaller contact resolves it. Intended for a loose panel or sign heard at short distance. Not another sustained ring (001) or muffled single tap (002). All layers are authored mathematically for this project; no recordings or third-party sound assets.
+
+**Source and usage**: run source/synthesize_plate_flutter.py with numpy, scipy and matplotlib. This writes the original mono 48 kHz PCM16 one-shot and waveform. Keep the WAV at its referenced path and instance AudioPlateFlutter.tscn. Local event owner calls play(). Inverse-distance (1 m reference), -6 dB, 8 m cutoff, no autoplay/loop, one native voice. Fixture is optional for integration, but useful to replay the checks. Mix/send/routing for a playable level are separate.
+
+Import with the supplied uncompressed no-loop WAV settings. From production run godot --headless --audio-driver Dummy --script verify_oneshot.gd after import. The fixture compares exact decoded PCM, five matched frame-count distance captures including a deliberately unattenuated pair, a natural one-shot, an intentionally looping clone and cleanup. The wrong static spectral control has exactly the same source and the same final touch: it only removes the shifting pattern of high-frequency pulses. Measurements are internal digital checks, not an actual audible-device evaluation or proof of integration in the map.
