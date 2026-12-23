@@ -122,3 +122,16 @@ G46 verified the exact G44 Linux export. Normal release started the default map 
 | Player systems | **G112**, owner HUD label bounds, focus and camera at three viewport sizes; normal vs long status. | G110 proved owner-only health/status, adversarial controls for old state, and reset across two local headless rounds. Both candidates are detached and default-off; no rendered HUD or gameplay release. |
 
 Work is isolated on pinned stock or source, with Dot as integrator/reviewer. No binary files, player routes, default game scenes, planner acceptance records, or main changes in this dispatch record. Next shared gate stays a graphical Godot review of one opt-in playable Relay slice with original route and collision preserved; settle receiver gaps before claiming any art is installed.
+
+## Live dispatch · 2026-12-23 01:42 UTC
+
+| Lane | Latest scoped assignment | Verified progress or hold |
+|---|---|---|
+| Windows/doors | **G122**, left exterior upper zinc window flashing, `05 / Tie-hole concrete.006` / `Facade_009`. | Through-depth occupancy preflight clear. **G114 held**: the inset exposes a hidden underside of the adjacent stock cast panel only 11 mm behind. Restore stock, keep G100 standalone. |
+| Ground | **G120**, scout a genuinely different original stone/soil ground transition beyond the Drain Steps footprints. | **G115** reusable three-stone course and fitted bed passed standing eye, clay, grazing and native import with unchanged tread. Broad shoulder failed stock exposure; **G107** reverse contrast held at 13.95% vs 15%, no release. |
+| Interior props | **G121**, bearing bonnet for the original east Signal Room utility handwheel; retain wheel, riser, controls and route. | **G109** standalone monitor shroud passed eye and reverse clay plus six native vent checks and four exact feet. Original waveform and workstation unchanged, finish baked. |
+| Exterior architecture | **G125**, separate existing west cast foundation plinth, original rear plate and all roof parts excluded. | **G113** West Rear Wall Lap standalone (1,124 visual tris, zero physics/nav), actual seated rails cleared paired clay/finish and wrong-fit check. Source-only until reviewed. |
+| Server | **G123**, compare real fresh local peer before initial Ready vs after a scored owner departs on G68 and diagnostic sibling. | **G116** current package enforces 2, detached four clients on the real Relay map proved ownership, movement and fresh rejoin only. **G118** starts held: all 48 initial opposed sight rays open; both approaches still share one portal. Don't promote a 2v2 mode or offsets. |
+| Player systems | **G124**, probe focus/input recovery in existing G63, only fix proved stale-motion issue. | **G117/G119** detached action prompts and width-only wrapping passed two actual local rounds at three native logical viewports, including genuine stale result and camera/focus guard. Baseline has no separate timer or health widget; none added. |
+
+Next shared gate stays a graphical Godot review of the existing opt-in slice, with shared collision/route invariants and unchanged default. G111: source cabinet has no receiving bay in the current map; rear eave stock visual host exists as a continuous, uncut mesh that cannot take the kit as an overlay. No art installation, 2v2 release, formal v7 approvals, or main changes.
