@@ -1,0 +1,7 @@
+# N-GLASS_BREAK-003: settling glass cascade
+
+Original deterministic synthesis by the Map 001 audio team for this project. Seven separately edited tiny dry contacts crowd together as they settle. The first has a little gritty slide. Unlike the two soft overlapping tones of 002, each of these has a crisp, independent onset and the intervening time contracts. Designed as the quiet secondary scatter after an off-screen event; not the main pane impact. No sampled recording or third-party sample library.
+
+**Delivery:** 0.845 s, 48 kHz, mono signed 16-bit WAV. Non-looping, no trim/normalization/compression, 2.5 ms authored lead. To use, keep the WAV at its scene's referenced path, instance AudioSettlingGlass.tscn and call play() from the local audio event owner. It is off until triggered; 1 m unit, 8 m range, −6 dB, 1 voice. Individual reflection sends, room acoustics and mixing belong to the receiving game scene. The source, fixture and waveform are not substitutes for the WAV.
+
+Reproduction: python3 source/synthesize_settling_glass.py (numpy, matplotlib); import in Godot 4.8 with the supplied import settings. For a standalone check from production, run godot --headless --audio-driver Dummy --script verify_oneshot.gd after import. The harness compares digital bus offsets at three distances, a disabled attenuation control, natural completion, an intentionally looping stream and post-stop silence. This is not a device audition, human approval, game placement or a model of real material behavior. Producer checks do not replace independent review.

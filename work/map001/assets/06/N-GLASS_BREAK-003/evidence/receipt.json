@@ -1,0 +1,107 @@
+{
+  "asset_id": "N-GLASS_BREAK-003",
+  "scope": "original standalone Godot audio library candidate; native 3D sound/mix only, no device audition, actual map placement, human approval or target hardware profiling",
+  "producer_native_exit": 0,
+  "engine": "4.8.stable.official.6b1d9928d",
+  "source_and_evidence_sha256": {
+    "README.md": "b22fee2fcc4c5a56c36669fa06a4380733ec3c898bf678791c736cb355ad6eb5",
+    "evidence/R1-held.json": "fa6c8c725da0d4df3688a16f73711df046cac95da0baba411f3ea68a2ffee13e",
+    "evidence/audio-samples.json": "4063faf6d4df09068bbbb7ac234fff04d3554374c95926d5e8d212e3ec34c353",
+    "evidence/native-R1-held.log": "6c041240dbfa63d5ed5d04b260e657e69d5cc201bf2b839a048bc9116a0d43c1",
+    "evidence/native-import-final.log": "f6a58a37464bb77571b66a528ae2ef89731b84977706c61f24ebabc44d9554ef",
+    "evidence/native-import-initial.log": "f6a58a37464bb77571b66a528ae2ef89731b84977706c61f24ebabc44d9554ef",
+    "evidence/native.log": "00759248f34d02fae62825622e6e423c6f2e17a9835278d4803b4a58aaeb310b",
+    "evidence/raw-reconstruction.json": "778d29956d06d1705737c4589d184c08b983fca28db1f6645fa7f6a1da250c3e",
+    "evidence/synthesis.log": "a5321f86d0c9f5a6352db88dcff2d898429a5523fb58877fff2a750a50092338",
+    "evidence/waveform.png": "572235231b84d0f710e7113a853884be8ada2032ae4b17621a1c613e140564b1",
+    "production/AudioSettlingGlass.tscn": "d5d9c3130e7749ed0c924f9e336d68480fcd53d30a183557b4e8db63001dc91d",
+    "production/SettlingGlassFixture.tscn": "e5d3457eda836e540ee9c2daf27065440f6f3dbf42742b2b08ce6b02158d7737",
+    "production/audio/SFX_URB_SettlingGlass_003.wav": "5424804b3272056c8c01a7262126f202525e13698a7a43e0673857e305dde7fd",
+    "production/audio/SFX_URB_SettlingGlass_003.wav.import": "65a12d5eac5f51d577d27a7633f01af81fc0e56f01e0a4e50479b30a909d0809",
+    "production/project.godot": "1e3804f6deba39c6c0948916496e848425c41facf038861cbd3c9ebfd6815b23",
+    "production/verify_oneshot.gd": "cbc627288195032b463e6fb2cd0c8619d22767cb4a37880f0c3320f7028dfaef",
+    "production/verify_oneshot.gd.uid": "470e02bd72a079cc6c5d46e2dfa86ddfa55847e76f92e15e2a591f515b05b83a",
+    "source/synthesize_settling_glass.py": "592402d1d007730d6bfcf8213290f0c1ff3f098fa124b55b7a270349479599a7",
+    "source/verify_delivery.py": "15d3048d1028088dc189e115082c1cec927322e17488ebdf6ef330f7457c2b1b"
+  },
+  "actual_native_cache": {
+    "sha256": "d7a5c8862f1417e908efaff76acea8580cebecf43391b693ab2c1f91d7b0ab38",
+    "bytes": 81503,
+    "exact_pcm_offset": 347,
+    "pcm_bytes": 81120
+  },
+  "actual_native_observation": {
+    "actual_finish": [
+      {
+        "ms": 8395,
+        "playing": false
+      }
+    ],
+    "actual_frames": 40960,
+    "actual_peak": 0.0907988101243973,
+    "actual_playback_max": 0.770666658878326,
+    "after_finish": {
+      "drops": 0,
+      "frames": 49152,
+      "peak": 0.0,
+      "rms": 0.0
+    },
+    "distance_capture": [
+      {
+        "drops": 0,
+        "frames": 45056,
+        "peak": 0.0907988101243973,
+        "rms": 0.00715776535182494
+      },
+      {
+        "drops": 0,
+        "frames": 45056,
+        "peak": 0.0055234907194972,
+        "rms": 0.000428984893299118
+      },
+      {
+        "drops": 0,
+        "frames": 45056,
+        "peak": 0.0,
+        "rms": 0.0
+      }
+    ],
+    "failures": [],
+    "initial": {
+      "drops": 0,
+      "frames": 16384,
+      "peak": 0.0,
+      "rms": 0.0
+    },
+    "native_loop": 0,
+    "native_pcm_bytes": 81120,
+    "pass": true,
+    "pcm_sha256": "1d8773a432838a87a36eddb2f66da88dbb061ff64dc2c9f20a50563f56e3ae1a",
+    "scope": "detached native Godot Dummy digital nonloop one-shot; no device audition, actual game placement or captured event",
+    "stopped": {
+      "drops": 0,
+      "frames": 20480,
+      "peak": 0.0,
+      "rms": 0.0
+    },
+    "wrong_distance": [
+      {
+        "drops": 0,
+        "frames": 40960,
+        "peak": 0.120302863419056,
+        "rms": 0.00938615200078164
+      },
+      {
+        "drops": 0,
+        "frames": 45056,
+        "peak": 0.120302863419056,
+        "rms": 0.00894934478971796
+      }
+    ],
+    "wrong_loop_wrap": [
+      0.778999984264374,
+      0.0193333327770233
+    ]
+  },
+  "measurement_scope": "ordered near/mid/far; uncalibrated discrete mixer capture lengths. Exact source PCM vs native yes; independent and perceptual review separate."
+}
