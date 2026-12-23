@@ -1,0 +1,91 @@
+{
+  "asset_id": "N-OUT-006",
+  "scope": "original standalone library candidate; native Godot Dummy digital stereo/nonpositional gain/forward loop only; device, real weather/location/equipment model, gameplay/map and independent approval unverified",
+  "producer_native_exit": 0,
+  "engine": "4.8.stable.official.6b1d9928d",
+  "source_and_evidence_sha256": {
+    "README.md": "cfc40826365aa43a02f08996c42889a32c2a1ba2f9cf3dfd093cf966a46d995e",
+    "source/synthesize_service_court.py": "bb30a08f9cda9cda9bd8d491199cd955c9505be4ba01aaa469f8e5a021f184f0",
+    "production/project.godot": "1b5f9777ca8a90860fc5c90609ad12c858d20f946fe9b81870981b2351fe2484",
+    "production/PavedServiceCourtBed.tscn": "563bcc1e73bfaa078cd1573e3b7d2e569866de7c7866a9df5a9b4936a1647f3e",
+    "production/verify_audio.gd": "1c1df1f176ab17a7be27999198b3dae1b81d6bff4e9f2feeaefddd87ac06f0d7",
+    "production/audio/SFX_URB_PavedServiceCourt_006.wav": "a285426224191768bdfd28d10981458d76d84a11982d3fc5d3ee7190e2498b88",
+    "production/audio/SFX_URB_PavedServiceCourt_006.wav.import": "e1e57724765e42cea4817aabd31e7f9d31b818b19a6226674649d1c4d96a7307",
+    "evidence/audio-samples.json": "10fcd27200a4459d60ca61b8d79c652b39cc769ba3d1106d6ec29c2b792cd3bc",
+    "evidence/raw-reconstruction.json": "9ccd79919992aa5248aafccdffe51ce025c7e7ba47143f65e45ec255015a73e8",
+    "evidence/waveform.png": "668275f1bcb967581578827edd20363e9cef31b37dc5921e8168b8b081406972",
+    "evidence/native-import-initial.log": "e49f933d24410ac5cc5ae35c2e558683eb7c31a8a00632585aecb4a4ae156b72",
+    "evidence/native-import-final.log": "e49f933d24410ac5cc5ae35c2e558683eb7c31a8a00632585aecb4a4ae156b72",
+    "evidence/native.log": "b5e675e08f24a21c7e88a628f770fd8b3e1f660b578cbe654a6f748d61e4174c",
+    "evidence/synthesis.log": "3b56a42124213df7b12bd37e8a27ea1b669e356cca8288913f3c9a7b05bb3f80"
+  },
+  "actual_native_cache": {
+    "sha256": "dc679c9a323e4ab403a39e4b21c96bd71233f2ce05a3c6acd45db7f585581ae1",
+    "bytes": 6528419,
+    "exact_pcm_offset": 347,
+    "pcm_bytes": 6528000
+  },
+  "actual_native_observation": {
+    "actual_gain_ratios": [
+      0.251188648431301,
+      0.251188648253322
+    ],
+    "actual_wrap": [
+      33.96533203125,
+      0.0506666675209999
+    ],
+    "attenuated_at_minus15db": {
+      "cross": 0.911287854427033,
+      "difference_rms": 0.00206270026271873,
+      "drops": 0,
+      "frames": 40960,
+      "peak": 0.0191574636846781,
+      "rms_l": 0.00489673361078255,
+      "rms_r": 0.00489725437510354
+    },
+    "captured_frames": 1716224,
+    "failures": [],
+    "initial": {
+      "cross": 0.0,
+      "difference_rms": 0.0,
+      "drops": 0,
+      "frames": 12288,
+      "peak": 0.0,
+      "rms_l": 0.0,
+      "rms_r": 0.0
+    },
+    "native_format": 1,
+    "native_pcm_bytes": 6528000,
+    "pass": true,
+    "pcm_sha256": "61e64d9934587ebb387a72a245b06210f13cfd2b5fc4c1f236265e32a2980915",
+    "peak": 0.0849742367863655,
+    "positive_at_minus3db": {
+      "cross": 0.911287854421795,
+      "difference_rms": 0.00821175748344254,
+      "drops": 0,
+      "frames": 40960,
+      "peak": 0.07626723498106,
+      "rms_l": 0.0194942472176317,
+      "rms_r": 0.0194963204315057
+    },
+    "scope": "actual detached Godot Dummy local nonpositional stereo and volume attenuation; no device, actual service court/game placement or physical weather/device model",
+    "stopped": {
+      "cross": 0.0,
+      "difference_rms": 0.0,
+      "drops": 0,
+      "frames": 20480,
+      "peak": 0.0,
+      "rms_l": 0.0,
+      "rms_r": 0.0
+    },
+    "wrong_muted": {
+      "cross": 0.910321029644611,
+      "difference_rms": 1.16514732252112e-06,
+      "drops": 0,
+      "frames": 45056,
+      "peak": 1.0773032954603e-05,
+      "rms_l": 2.75240919174512e-06,
+      "rms_r": 2.74995858537347e-06
+    }
+  }
+}
