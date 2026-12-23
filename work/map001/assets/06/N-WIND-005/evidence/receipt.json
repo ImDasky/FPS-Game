@@ -1,0 +1,95 @@
+{
+  "asset_id": "N-WIND-005",
+  "scope": "original standalone library candidate; native Godot Dummy digital local 3D rolloff/forward loop only; device, actual passage/airflow/weather or equipment model, gameplay/map and independent approval unverified",
+  "producer_native_exit": 0,
+  "engine": "4.8.stable.official.6b1d9928d",
+  "source_and_evidence_sha256": {
+    "README.md": "c754ee16978691969d3be772e6f10c2f2a36cdfcd5dc0dfcf1905555c15225e9",
+    "source/synthesize_passage_air.py": "d5b763fc21baf0ebfaf3b9b70f202859172259944f48f0a1e19a3ebbdcb2e32c",
+    "production/project.godot": "c00039567aa86834ef81ed49bf1cdac88a7b84071785d27b4d2898970592ea89",
+    "production/AudioPassageAir.tscn": "ddeea0092a19dfefb445d769bf9acd7ac141f9e702d807527d56fe67b241be0d",
+    "production/PassageAirFixture.tscn": "2c185f2bca492573faed8cb0f57586ec102a8c9052faf6efda13ec18fc24fa08",
+    "production/verify_audio.gd": "83dd56bc32149e0be6078b11f5658382531719f70df1193e1cbefa94002dbd34",
+    "production/audio/SFX_URB_PassageAir_005.wav": "bb62e0d2550ccbccb4ddb185fb2540dd7c54db417192e48733f7f26cf6d76d48",
+    "production/audio/SFX_URB_PassageAir_005.wav.import": "be7d157e3fe6bd63e2badf033e4656132424145092b7ffbbe98debb3f90a8745",
+    "evidence/audio-samples.json": "ca23afb9c369c5fab9cfb48565a73c0df25d2b73aee8e9fc6e96acb7e42b5e98",
+    "evidence/raw-reconstruction.json": "8532745a7d9cfa7705aff12ca4b69698d20c4fc550e4a07c1ed3fcfab4b6e6e8",
+    "evidence/waveform.png": "f120c2f645413417b464aa78a8cd96a92b66ad77a6bcd8c3e3ad4d1cbe1eb939",
+    "evidence/native-import-initial.log": "2499d429239c47cac3c6e41ae339e31740884feb792c2b0be18aaf86292000c0",
+    "evidence/native-import-final.log": "2499d429239c47cac3c6e41ae339e31740884feb792c2b0be18aaf86292000c0",
+    "evidence/native.log": "1f64574f68be02788664eba0a20051b7409a51b5f7f491d7df7c57b1b4c3a0ea",
+    "evidence/synthesis.log": "a35b07b1b6ba89166e66d2bdeadc99872d5cc956f278b3423deb259b9c7e445f"
+  },
+  "actual_native_cache": {
+    "sha256": "13ef37597d3b891ee831416a3bb72b25d51a9ea30556624de0d19de905125e24",
+    "bytes": 2496407,
+    "exact_pcm_offset": 347,
+    "pcm_bytes": 2496000
+  },
+  "actual_native_observation": {
+    "actual_wrap": [
+      25.9440002441406,
+      0.0293333325535059
+    ],
+    "captured_frames": 1351680,
+    "distance_capture": [
+      {
+        "discarded": 0,
+        "frames": 16384,
+        "peak": 0.0268165972083807,
+        "rms": 0.006101748905476
+      },
+      {
+        "discarded": 0,
+        "frames": 16384,
+        "peak": 0.00532121257856488,
+        "rms": 0.0012227870787836
+      },
+      {
+        "discarded": 0,
+        "frames": 16384,
+        "peak": 0.00053452345309779,
+        "rms": 0.000122677865088016
+      },
+      {
+        "discarded": 0,
+        "frames": 20480,
+        "peak": 0.0,
+        "rms": 0.0
+      }
+    ],
+    "failures": [],
+    "initial": {
+      "discarded": 0,
+      "frames": 12288,
+      "peak": 0.0,
+      "rms": 0.0
+    },
+    "native_format": 1,
+    "native_pcm_bytes": 2496000,
+    "pass": true,
+    "pcm_sha256": "d431e596af46ce0dd3e1c1acfe460cfec48fcdfcaede546cf04993b0631d76de",
+    "peak": 0.0352053120732307,
+    "scope": "actual detached Godot Dummy local digital audio; no device/game/physical passage/weather or equipment model",
+    "stopped": {
+      "discarded": 0,
+      "frames": 24576,
+      "peak": 0.0,
+      "rms": 0.0
+    },
+    "wrong_disabled": [
+      {
+        "discarded": 0,
+        "frames": 16384,
+        "peak": 0.0308003071695566,
+        "rms": 0.00701693642988648
+      },
+      {
+        "discarded": 0,
+        "frames": 16384,
+        "peak": 0.0308003071695566,
+        "rms": 0.00701693642988648
+      }
+    ]
+  }
+}

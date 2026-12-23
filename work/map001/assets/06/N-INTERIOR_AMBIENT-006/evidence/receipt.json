@@ -1,0 +1,92 @@
+{
+  "asset_id": "N-INTERIOR_AMBIENT-006",
+  "scope": "original standalone library candidate; native Godot Dummy stereo/nonpositional gain/forward loop only; device, real people/device/room acoustics, gameplay/map and independent approval unverified",
+  "producer_native_exit": 0,
+  "engine": "4.8.stable.official.6b1d9928d",
+  "source_and_evidence_sha256": {
+    "README.md": "9a96852a665210fdabd5f29ded3121bd4bfa98e95d474c3d71f9ee3b3e71c9bf",
+    "source/synthesize_small_office.py": "f1d858f801fe81ac8b2f2a5eafa44a98da0dbb7754c285ce206e4d35e1d03a16",
+    "production/project.godot": "6d84682052a6a726bca08bb46ef75e049787df7b1274a8048289764b8bc25691",
+    "production/SmallOfficeBed.tscn": "78b040f35c8b785da97e1c09d0a1a9f0e8ce5a0db660b289d5f444f205410829",
+    "production/verify_audio.gd": "1d0876e6c57bbed46a1eea91eccde6c34ee4875514bc9529e96d3511be6935aa",
+    "production/audio/SFX_URB_SmallOfficeBed_006.wav": "3799d41eea00af45baf379cb239cbed8c37d3d7b8859ca4a53e3a9f17149262e",
+    "production/audio/SFX_URB_SmallOfficeBed_006.wav.import": "b75a57bf16679c31e2bd6e67240c9b6f8c3220b2753e8f7ec3e4efe3bdc71f52",
+    "evidence/audio-samples.json": "ce652ad1aba931f45e253575e6f2a6ebb66e257e58e869131f32d32cb7f5e92f",
+    "evidence/raw-reconstruction.json": "7bdd5894778b7edd7126b7ba23ed174f2f7f4e6c12a404e760ca7570a89e9251",
+    "evidence/waveform.png": "9ec8b08512a7951c1b5f4c200a185c2c2a183dfc7b3fbcfd1f6e10dc3c010a70",
+    "evidence/native-import-initial.log": "6dc8cd34686bf29890fe4215fb9fbf7931504c3232b615730316b763dacc4d4d",
+    "evidence/native-import-final.log": "6dc8cd34686bf29890fe4215fb9fbf7931504c3232b615730316b763dacc4d4d",
+    "evidence/native.log": "57a1b3c7a64b9a66914cea0d755f877562975df98451e1ffcdb1d2855c2dbfdf",
+    "evidence/synthesis.log": "aac029b8d67ca96b798bd9d26808600f777997767723103bf49c1b76c0f881e9"
+  },
+  "actual_native_cache": {
+    "sha256": "32074f2016ef0d4c802c4947f184cfc28698969f0ae5dc0d2617f583d08b8888",
+    "bytes": 6144419,
+    "exact_pcm_offset": 347,
+    "pcm_bytes": 6144000
+  },
+  "actual_native_observation": {
+    "actual_gain_ratios": [
+      0.252919071379003,
+      0.251795260998203
+    ],
+    "actual_wrap": [
+      31.9173336029053,
+      0.00266666663810611
+    ],
+    "attenuated_at_minus15db": {
+      "cross": 0.870094700531376,
+      "difference_rms": 0.00183707238699561,
+      "drops": 0,
+      "frames": 40960,
+      "peak": 0.0130574675276875,
+      "rms_l": 0.00359108273770081,
+      "rms_r": 0.00361648933810224
+    },
+    "captured_frames": 1671168,
+    "failures": [],
+    "initial": {
+      "cross": 0.0,
+      "difference_rms": 0.0,
+      "drops": 0,
+      "frames": 12288,
+      "peak": 0.0,
+      "rms_l": 0.0,
+      "rms_r": 0.0
+    },
+    "native_format": 1,
+    "native_pcm_bytes": 6144000,
+    "pass": true,
+    "pcm_sha256": "11af38f5d22b289dd563c59e0383ba2dcf7de8afd84afdbb4622360a01615396",
+    "peak": 0.0688565671443939,
+    "positive_at_minus3db": {
+      "cross": 0.869326967387835,
+      "difference_rms": 0.00730229943457402,
+      "drops": 0,
+      "frames": 45056,
+      "peak": 0.0540784448385239,
+      "rms_l": 0.0141985446891015,
+      "rms_r": 0.0143628173293065
+    },
+    "scope": "actual detached Godot Dummy local nonpositional stereo and volume attenuation; no device, actual office/game placement or physical room/device model",
+    "stopped": {
+      "cross": 0.0,
+      "difference_rms": 0.0,
+      "drops": 0,
+      "frames": 24576,
+      "peak": 0.0,
+      "rms_l": 0.0,
+      "rms_r": 0.0
+    },
+    "wrong_muted": {
+      "cross": 0.869326967349587,
+      "difference_rms": 1.03147714043843e-06,
+      "drops": 0,
+      "frames": 45056,
+      "peak": 7.6387823355617e-06,
+      "rms_l": 2.00559760670244e-06,
+      "rms_r": 2.02880173298505e-06
+    }
+  },
+  "measurement_scope": "native gain arms differ in frames (45056 vs 40960), observed ratios approximately -12 dB, not sample-aligned calibration"
+}
