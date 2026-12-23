@@ -1,0 +1,90 @@
+[gd_scene load_steps=12 format=3]
+
+[ext_resource type="PackedScene" path="res://art/epwall_intact.glb" id="1_intact"]
+[ext_resource type="PackedScene" path="res://art/epwall_damaged.glb" id="2_damaged"]
+[ext_resource type="PackedScene" path="res://art/epwall_destroyed.glb" id="3_destroyed"]
+[ext_resource type="Script" path="res://scripts/wall.gd" id="4_wall"]
+
+[sub_resource type="BoxShape3D" id="Box_full"]
+size = Vector3(2, 2, 0.25)
+
+[sub_resource type="BoxShape3D" id="Box_damage_base"]
+size = Vector3(2, 0.766, 0.216)
+
+[sub_resource type="BoxShape3D" id="Box_damage_side"]
+size = Vector3(1.11, 1.224, 0.216)
+
+[sub_resource type="BoxShape3D" id="Box_damage_shelf"]
+size = Vector3(0.28, 0.335, 0.216)
+
+[sub_resource type="BoxShape3D" id="Box_remnant_base"]
+size = Vector3(1.996, 0.220, 0.216)
+
+[sub_resource type="BoxShape3D" id="Box_remnant_shoulder"]
+size = Vector3(0.66, 0.17, 0.216)
+
+[sub_resource type="BoxShape3D" id="Box_remnant_stub"]
+size = Vector3(0.26, 0.257, 0.216)
+
+[node name="E-PWALL-001" type="Node3D"]
+script = ExtResource("4_wall")
+metadata/module_size_m = Vector3(2,2,0.25)
+metadata/pivot_contract = "Exterior lower-left datum; +X spans, +Y up; wall occupies negative Z."
+
+[node name="Visuals" type="Node3D" parent="."]
+
+[node name="Intact" parent="Visuals" instance=ExtResource("1_intact")]
+
+[node name="Damaged" parent="Visuals" instance=ExtResource("2_damaged")]
+visible = false
+
+[node name="Destroyed" parent="Visuals" instance=ExtResource("3_destroyed")]
+visible = false
+
+[node name="IntactEnvelope" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Full" type="CollisionShape3D" parent="IntactEnvelope"]
+position = Vector3(1, 1, -0.125)
+shape = SubResource("Box_full")
+
+[node name="DamagedEnvelope" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Base" type="CollisionShape3D" parent="DamagedEnvelope"]
+position = Vector3(1, 0.383, -0.125)
+shape = SubResource("Box_damage_base")
+disabled = true
+
+[node name="Left" type="CollisionShape3D" parent="DamagedEnvelope"]
+position = Vector3(0.555, 1.378, -0.125)
+shape = SubResource("Box_damage_side")
+disabled = true
+
+[node name="Shoulder" type="CollisionShape3D" parent="DamagedEnvelope"]
+position = Vector3(1.25, 0.9335, -0.125)
+shape = SubResource("Box_damage_shelf")
+disabled = true
+
+[node name="DestroyedEnvelope" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Base" type="CollisionShape3D" parent="DestroyedEnvelope"]
+position = Vector3(1, 0.11, -0.125)
+shape = SubResource("Box_remnant_base")
+disabled = true
+
+[node name="Shoulder" type="CollisionShape3D" parent="DestroyedEnvelope"]
+position = Vector3(0.33, 0.305, -0.125)
+shape = SubResource("Box_remnant_shoulder")
+disabled = true
+
+[node name="Stub" type="CollisionShape3D" parent="DestroyedEnvelope"]
+position = Vector3(0.13, 0.5185, -0.125)
+shape = SubResource("Box_remnant_stub")
+disabled = true
+
+[node name="InertPreviewFragments" type="Node3D" parent="."]

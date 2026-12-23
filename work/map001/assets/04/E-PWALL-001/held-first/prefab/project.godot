@@ -1,0 +1,20 @@
+; E-PWALL-001 private visual-art proof only. No game, combat or networking.
+config_version=5
+
+[application]
+config/name="E-PWALL-001 Art Fixture"
+run/main_scene="res://review.tscn"
+config/features=PackedStringArray("4.8", "GL Compatibility")
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=900
+
+[layer_names]
+3d_physics/layer_1="Wall visual-envelope probes"
+3d_physics/layer_5="Private display fragments"
+3d_physics/layer_6="Private display tray"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

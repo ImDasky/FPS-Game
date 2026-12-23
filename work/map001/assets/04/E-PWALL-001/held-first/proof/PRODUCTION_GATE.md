@@ -1,0 +1,6 @@
+# Remaining production gate
+- Candidate source/native art fixture and separate visuals are not a feature approval. Do not mirror superseded plates, raw engine logs, or any cache directories into the repo.
+- A game-owned reset must establish a tested response for occupied space; the current private art toggle does not observe this. A production applied event must not be announced until its deferred collider state is committed; the fixture signal is a visual/accessory notification only.
+- Native 45 checks cover art import, authored snap extent, mesh visibility tiers, abstract controls, two-sided shape probes and isolated tray cleanup. They say nothing about real player movement/reset/graphics reception or stock production movement. No gameplay, network or live integration exists here.
+- 190k triangles near for a single one-bay wall is a hero-cost concern even with the approximately 49k reduced level. Establish contextual screen-space handoff and per-shot memory/draw limits before placing it widely. Dedicated LOD proof does not measure runtime thresholds, popping tolerance or target GPU performance.
+- Rubric acceptance stays independent. Do not substitute dramatic quality adjectives or the technical binary pass for a human visual/full scene gate. No photographic or commercial asset provenance is claimed beyond original in-house composition as demonstrated.

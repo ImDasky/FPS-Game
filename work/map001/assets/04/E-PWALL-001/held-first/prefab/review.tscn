@@ -1,0 +1,72 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="PackedScene" path="res://epwall.tscn" id="1_wall"]
+[ext_resource type="Script" path="res://scripts/review.gd" id="2_review"]
+
+[sub_resource type="Environment" id="Env"]
+background_mode = 1
+background_color = Color(0.175, 0.203, 0.232, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.77, 0.84, 0.92, 1)
+ambient_light_energy = 0.31
+
+[sub_resource type="StandardMaterial3D" id="Material_tray"]
+albedo_color = Color(0.26,0.24,0.211,1)
+roughness = 0.87
+
+[sub_resource type="PlaneMesh" id="Mesh_tray"]
+material = SubResource("Material_tray")
+size = Vector2(30,30)
+
+[sub_resource type="BoxShape3D" id="Shape_inert_tray"]
+size = Vector3(18,0.36,18)
+
+[sub_resource type="StyleBoxFlat" id="Style_label"]
+bg_color = Color(0.03,0.041,0.054,0.87)
+content_margin_left = 16
+content_margin_right = 16
+content_margin_top = 10
+content_margin_bottom = 10
+
+[node name="E-PWALL-001-Detached-Review" type="Node3D"]
+script = ExtResource("2_review")
+
+[node name="E-PWALL-001" parent="." instance=ExtResource("1_wall")]
+
+[node name="ReviewCamera" type="Camera3D" parent="."]
+position = Vector3(3.58,1.55,4.59)
+current = true
+fov = 27
+near = 0.04
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Env")
+
+[node name="GrazingKey" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.29,0.86,-0.25)
+light_color = Color(1.,0.93,0.82,1)
+light_energy = 1.7
+shadow_enabled = true
+
+[node name="TemporaryDisplayTray" type="StaticBody3D" parent="."]
+position = Vector3(0,-0.18,0)
+collision_layer = 32
+collision_mask = 16
+
+[node name="TrayShape" type="CollisionShape3D" parent="TemporaryDisplayTray"]
+shape = SubResource("Shape_inert_tray")
+
+[node name="TrayMesh" type="MeshInstance3D" parent="."]
+position = Vector3(0,-0.001,0)
+mesh = SubResource("Mesh_tray")
+
+[node name="ReviewControls" type="CanvasLayer" parent="."]
+
+[node name="Hint" type="Label" parent="ReviewControls"]
+offset_left = 18
+offset_top = 18
+offset_right = 310
+offset_bottom = 52
+theme_override_colors/font_color = Color(0.87,0.89,0.92,1)
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("Style_label")

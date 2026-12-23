@@ -1,0 +1,212 @@
+{
+  "schema": "E-PWALL-001-technical-review/1",
+  "pass": true,
+  "files_changed": "private scratch only",
+  "checks": {
+    "source_stock_kept_byte_exact_outside_local_cut": {
+      "passed": true,
+      "detail": {
+        "shared_untouched_damage_solids": 201,
+        "all_exact_full_base_solids": 95
+      }
+    },
+    "source_remnant_base_retained": {
+      "passed": true,
+      "detail": {
+        "exact_full_remnant_base_solids": 28
+      }
+    },
+    "matched_wrong_control_same_stock_clip_mask": {
+      "passed": true,
+      "detail": {
+        "matched_damaged_brick_ids": 209
+      }
+    },
+    "closed_generated_cells_intact": {
+      "passed": true,
+      "detail": {
+        "closed_bricks": 247,
+        "closed_mortar_beds": 26
+      }
+    },
+    "closed_generated_cells_damaged": {
+      "passed": true,
+      "detail": {
+        "closed_bricks": 209,
+        "closed_mortar_beds": 26
+      }
+    },
+    "closed_generated_cells_destroyed": {
+      "passed": true,
+      "detail": {
+        "closed_bricks": 52,
+        "closed_mortar_beds": 11
+      }
+    },
+    "no_folded_clipped_boundary_ring_along_end_axis": {
+      "passed": true,
+      "detail": {
+        "Damaged": 0.8707,
+        "Destroyed": 1.6017,
+        "Wrong_FlatCut": 1.0106,
+        "Damaged_LOD1": 1.5933,
+        "Destroyed_LOD1": 3.1038
+      }
+    },
+    "nonplanar_interior_true_vs_flat_wrong_control": {
+      "passed": true,
+      "detail": {
+        "damaged": {
+          "cut_cells": 7,
+          "span_min_mm": 40.455,
+          "span_median_mm": 47.424,
+          "span_max_mm": 63.904
+        },
+        "flat_control": {
+          "cut_cells": 7,
+          "span_min_mm": 0.0,
+          "span_median_mm": 0.0,
+          "span_max_mm": 0.0
+        },
+        "remnant": {
+          "cut_cells": 8,
+          "span_min_mm": 49.793,
+          "span_median_mm": 55.161,
+          "span_max_mm": 63.58
+        }
+      }
+    },
+    "flat_control_excluded_from_native_project": {
+      "passed": true,
+      "detail": null
+    },
+    "GLB_self_contained_intact": {
+      "passed": true,
+      "detail": {
+        "sha256": "81ac829d4acde89473de520ee55eedc75848c4e30955954eb1adc87f63df3dc8",
+        "bytes": 16490320,
+        "images": 9,
+        "meshes": 54,
+        "materials": [
+          "Clay_Red",
+          "Clay_Umber",
+          "Clay_Scorch",
+          "Clay_Buff",
+          "Recessed_Mortar"
+        ]
+      }
+    },
+    "GLB_self_contained_damaged": {
+      "passed": true,
+      "detail": {
+        "sha256": "d904c942ec46763a07d3451670fb3db9285e63e5d34280ebd8c4df4cee30e0af",
+        "bytes": 19620228,
+        "images": 12,
+        "meshes": 54,
+        "materials": [
+          "Clay_Red",
+          "Clay_Umber",
+          "Clay_Scorch",
+          "Clay_Buff",
+          "Exposed_Fired_Clay",
+          "Recessed_Mortar"
+        ]
+      }
+    },
+    "GLB_self_contained_destroyed": {
+      "passed": true,
+      "detail": {
+        "sha256": "60c4de8d190a69f1c51a13982afd5727dce087b1a69292bd270f69024c2dea86",
+        "bytes": 15441428,
+        "images": 12,
+        "meshes": 24,
+        "materials": [
+          "Clay_Red",
+          "Clay_Umber",
+          "Clay_Scorch",
+          "Clay_Buff",
+          "Exposed_Fired_Clay",
+          "Recessed_Mortar"
+        ]
+      }
+    },
+    "GLB_self_contained_fragments": {
+      "passed": true,
+      "detail": {
+        "sha256": "fbc961d27f092ab7658cdba9bd57df7e7ca39560dcb2c18414152b186e1e5f30",
+        "bytes": 9207880,
+        "images": 8,
+        "meshes": 4,
+        "materials": [
+          "Clay_Red",
+          "Exposed_Fired_Clay",
+          "Clay_Umber",
+          "Clay_Buff"
+        ]
+      }
+    },
+    "readback_exact_saved_cut_volumes": {
+      "passed": true,
+      "detail": {
+        "saved_source_sha256": "ae31529aca0d07966c1c143cb16e4ccfc1915ab42f6bfc0bf77d6f2a52359f21",
+        "receipt_sha256": "b2a2c816b02e2249e9d352f28eaa284f85eb8939ef9471f2566d07a561ddb295",
+        "checked_cells": 37
+      }
+    },
+    "native_engine_proof": {
+      "passed": true,
+      "detail": {
+        "engine": "4.8-stable (official)",
+        "checks": 45,
+        "sha256": "596ee39eacffc0e00113d1b470488c3415fa53bb59394766a7db4804109a2ba0"
+      }
+    },
+    "all_present_real_renders_match_current_source_and_bytes": {
+      "passed": true,
+      "detail": {
+        "last_mode": "full",
+        "recorded_plates": [
+          "04_cut_clay",
+          "05_wrong_flat_cut_clay",
+          "02_damaged_standing",
+          "01_intact_standing",
+          "03_damaged_reverse",
+          "06_destroyed_standing",
+          "07_cut_material"
+        ]
+      }
+    },
+    "exact_camera_and_gray_override_for_fracture_wrong_pair": {
+      "passed": true,
+      "detail": {
+        "cut_region": {
+          "mean_rgb_delta": 0.03126,
+          "share_above_4pct_rgb_delta": 0.215352,
+          "pixels": 238986
+        },
+        "opposite_stock_control_region": {
+          "mean_rgb_delta": 0.000427,
+          "share_above_4pct_rgb_delta": 0.000266,
+          "pixels": 207009
+        },
+        "samples_cap_per_plate": 64,
+        "comparison": "pixel change is diagnostic only, not a rubric score"
+      }
+    },
+    "all_required_high_sample_plates": {
+      "passed": true,
+      "detail": {
+        "present": [
+          "01_intact_standing",
+          "02_damaged_standing",
+          "03_damaged_reverse",
+          "04_cut_clay",
+          "05_wrong_flat_cut_clay",
+          "06_destroyed_standing",
+          "07_cut_material"
+        ],
+        "remaining": []
+      }
+    }
+  }
+}
