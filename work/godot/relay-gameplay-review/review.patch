@@ -1,0 +1,135 @@
+--- a/game/authority_prep/relay_round_link.gd
++++ b/game/authority_prep/relay_round_link.gd
+@@ -11,6 +11,8 @@
+ 
+ const SERVER_ID := 1
+ const PHASES := ["WAITING","ACTIVE","ENDED"]
++const JOIN_TERMINAL_CLOSED := "terminal_match_closed"
++const JOIN_TERMINAL_MESSAGE := "This Relay match has ended. Close this window and start a new local match."
+ 
+ var _round_id := 0
+ var _phase := "ENDED"
+@@ -19,6 +21,7 @@
+ var _local_decision: Dictionary = {}
+ var _decisions: Dictionary = {}
+ var _receipts: Dictionary = {}
++var _terminal_join_closed := false
+ 
+ 
+ func configure_compatibility(map_path: String) -> Error:
+@@ -54,6 +57,15 @@
+ 	return {"reason":decision.get("reason","unchecked"),"received":received,"remaining":_decisions.size()}
+ 
+ 
++# Once the scheduled rematch is cancelled, this particular host cannot
++# admit a replacement. Preserve version/map compatibility as a separate fact.
++func close_terminal_join() -> Error:
++	if not _owns() or _phase != "ENDED" or _round_id < 1:
++		return ERR_UNAVAILABLE
++	_terminal_join_closed = true
++	return OK
++
++
+ func _connected() -> bool:
+ 	return multiplayer.multiplayer_peer != null and multiplayer.multiplayer_peer.get_connection_status() == MultiplayerPeer.CONNECTION_CONNECTED
+ 
+@@ -63,7 +75,7 @@
+ 
+ 
+ func _admissible(peer_id: int) -> bool:
+-	return _receipts.has(peer_id) and _decisions.has(peer_id) and _decisions[peer_id].compatible and multiplayer.get_peers().has(peer_id)
++	return _receipts.has(peer_id) and _decisions.has(peer_id) and _decisions[peer_id].compatible and _decisions[peer_id].get("join_status", "") != JOIN_TERMINAL_CLOSED and multiplayer.get_peers().has(peer_id)
+ 
+ 
+ @rpc("any_peer", "call_remote", "reliable")
+@@ -74,6 +86,9 @@
+ 	if sender <= SERVER_ID or not multiplayer.get_peers().has(sender) or _decisions.has(sender):
+ 		return
+ 	var decision := Profile.inspect(build, map_path, _map_path)
++	if decision.compatible and _terminal_join_closed:
++		decision["join_status"] = JOIN_TERMINAL_CLOSED
++		decision["join_message"] = JOIN_TERMINAL_MESSAGE
+ 	_decisions[sender] = decision
+ 	compatibility_decided.emit(sender, build, map_path, decision.duplicate(true))
+ 	_receive_profile.rpc_id(sender, decision)
+--- a/game/receiving/relay_game.gd
++++ b/game/receiving/relay_game.gd
+@@ -168,6 +168,8 @@
+ 	_log("compatibility_visible",{"id":multiplayer.get_unique_id(),"decision":decision})
+ 	if not decision.compatible:
+ 		_set_hud(decision.message+"\nClose this window to leave.")
++	elif decision.get("join_status", "") == Link.JOIN_TERMINAL_CLOSED:
++		_set_hud(Link.JOIN_TERMINAL_MESSAGE)
+ 
+ func _round_opened(round_id:int) -> void:
+ 	if round_id!=_round_id+1:return
+@@ -438,13 +440,15 @@
+ 		return
+ 	var label:=_score_line(frame)
+ 	if frame.objective_phase=="neutral":
+-		_set_hud(label+"\nReach the marked zone beyond the doors.\nClick to look · WASD to move · Esc releases mouse")
++		_set_hud(label+"\nUse the center doorway beyond the low screen.\nStay inside the four floor marks to capture Relay.\nClick to look · WASD to move · Esc releases mouse")
+ 	elif frame.objective_phase=="holding":
+-		_set_hud(label+"\nTeam %d is holding the zone."%frame.holding_team)
++		var guidance:="Capturing Relay. Stay in the zone." if frame.holding_team==_cached_team else "The other team is capturing Relay. Enter the zone to contest."
++		_set_hud(label+"\n"+guidance)
+ 	elif frame.objective_phase=="contested":
+ 		_set_hud(label+"\nObjective contested.")
+ 	else:
+-		_set_hud(label+"\nTeam %d captured Relay."%frame.winner)
++		var outcome:="Your team captured Relay." if frame.winner==_cached_team else "The other team captured Relay."
++		_set_hud(label+"\n"+outcome+" Waiting for the round reset.")
+ 
+ func _score_line(frame:Dictionary) -> String:
+ 	return "Round %d  |  Team %d  |  Score %d : %d"%[int(frame.round_id),_cached_team,frame.score_team1,frame.score_team2]
+@@ -528,6 +532,8 @@
+ 		elif _phase=="WAITING":
+ 			_publish_session()
+ 	if cancelled_intermission:
++		if _link.close_terminal_join()!=OK:
++			_fail("cannot publish the cancelled match availability");return
+ 		var remaining:=multiplayer.get_peers()
+ 		for peer_id in _restart_ids:
+ 			if peer_id!=id and remaining.has(peer_id):
+@@ -549,7 +555,21 @@
+ 	_hud.add_theme_constant_override("shadow_offset_x",1)
+ 	_hud.add_theme_constant_override("shadow_offset_y",2)
+ 	_hud.add_theme_font_size_override("font_size",22)
++	_hud.autowrap_mode=TextServer.AUTOWRAP_WORD_SMART
+ 	layer.add_child(_hud)
++	get_viewport().size_changed.connect(_fit_objective_status_bounds)
++	_hud.minimum_size_changed.connect(_fit_objective_status_bounds)
++	_fit_objective_status_bounds()
++
++## Only the existing objective status Label is present in this receiver.
++## Keep its original inset and derive height from the wrapped native text.
++func _fit_objective_status_bounds() -> void:
++	var width:=maxf(1.0,get_viewport().get_visible_rect().size.x-2.0*_hud.position.x)
++	if not is_equal_approx(_hud.size.x,width):
++		_hud.size.x=width
++	var height:=_hud.get_combined_minimum_size().y
++	if not is_equal_approx(_hud.size.y,height):
++		_hud.size.y=height
+ 
+ func _make_goal_indicator() -> void:
+ 	var mat:=StandardMaterial3D.new();mat.shading_mode=BaseMaterial3D.SHADING_MODE_UNSHADED
+--- a/launcher/source_manifest.json
++++ b/launcher/source_manifest.json
+@@ -26,7 +26,7 @@
+       "source": "godot-boot/g63/game/receiving/relay_game.gd",
+       "path": "receiving/relay_game.gd",
+       "owner": "G63 compatibility before Ready",
+-      "sha256": "6fa1c98a23b639460acf4d5d5309e62cc6e88e8e6620480b8537849de35667d7"
++      "sha256": "a3305b713d6ab5f3e331e740fc5b6201f4fa87babb09cef84ddd6b51d9f0dc6d"
+     },
+     {
+       "source": "godot-boot/g29/game/scenes/relay_slice.tscn",
+@@ -98,7 +98,7 @@
+       "path": "authority_prep/relay_round_link.gd",
+       "owner": "G63 compatibility before Ready",
+       "source": "godot-boot/g63/game/authority_prep/relay_round_link.gd",
+-      "sha256": "c1c8d76dff0419da1ad126f302bd677284ebee14af2983d47b632b08093ceb09"
++      "sha256": "db525fb0eb9931c2d89732832724651613cbdedcd7df43107ba3e6c0fbe6627b"
+     },
+     {
+       "path": "authority/relay_round_objective_wire.gd",

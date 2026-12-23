@@ -135,3 +135,16 @@ Work is isolated on pinned stock or source, with Dot as integrator/reviewer. No 
 | Player systems | **G124**, probe focus/input recovery in existing G63, only fix proved stale-motion issue. | **G117/G119** detached action prompts and width-only wrapping passed two actual local rounds at three native logical viewports, including genuine stale result and camera/focus guard. Baseline has no separate timer or health widget; none added. |
 
 Next shared gate stays a graphical Godot review of the existing opt-in slice, with shared collision/route invariants and unchanged default. G111: source cabinet has no receiving bay in the current map; rear eave stock visual host exists as a continuous, uncut mesh that cannot take the kit as an overlay. No art installation, 2v2 release, formal v7 approvals, or main changes.
+
+## Live dispatch · 2026-12-23 02:22 UTC
+
+| Lane | Scope and next check | Completed or held |
+|---|---|---|
+| Windows/doors | **G142**: check separability of the left window hood, from exact G122 and stock G14, no swap. | G136 proved an exact reversible opt-in swap of the **different** steel portal head, preserving 51 siblings and native cast results. G130 no side door, so stop inventing door variants. |
+| Ground | **G139**: prove whether stock Fell/Drain Steps support exists in the playable receiver for G115, no force-fit. | The G120 slate socket and G129 packed terminus passed single-host editable and native tests. Initial G139 check places the recorded west fit beyond the graybox floor. |
+| Interior props | **G133**: existing analog panel meter and seated rim/flange, original scale/needle retained; matched finish and clean import pending. | The G121 bearing bonnet proved real depth in clay but remains held under dark stock lighting. Its corrected source archive opens natively without importing its editable master accidentally. |
+| Exterior architecture | **G137**: exact reversible G113 west wall face transfer prep, original backing kept, not combined with other stock replacements. | G125 west concrete plinth standalone passed after removing the striping caught by raked clay; 1,910 visual tris, zero physics/navigation. |
+| Server | **G141**: reproduce explicit local opt-in launch for a later graphical review, no graphics claim. | G135 headless stock and single-window opt-in on exact G126 both completed two rounds, identical collision/markers and scores; separate canceled round produced correct closed-match notice. The older G104 gate still refuses this newer source. |
+| Player | **G140**: short F01 human observation delta, checked against exact standalone G134. | G134/G138 passed native two-round prompts and closure plus 1280×720 and 1920×1080 live-resize checks; Dot replayed the 960×540 and terminal sections. [Review patch](../../godot/relay-gameplay-review/README.md) has source plus manifest, available off the default. |
+
+Next: confirm actual visual receiver gaps, review one opt-in Godot slice on a suitable desktop, and record F01 human observation separately. No default art adoption, release change, main write, or planner approval.
