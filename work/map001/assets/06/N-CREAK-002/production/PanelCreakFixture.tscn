@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="PackedScene" path="res://AudioPanelCreak.tscn" id="1"]
+[node name="PanelCreakFixture" type="Node3D"]
+[node name="Listener" type="AudioListener3D" parent="."]
+position = Vector3(1,1.55,0)
+[node name="Camera3D" type="Camera3D" parent="Listener"]
+current = true
+[node name="PanelCreak" parent="." instance=ExtResource("1")]
+position = Vector3(0,1.55,0)

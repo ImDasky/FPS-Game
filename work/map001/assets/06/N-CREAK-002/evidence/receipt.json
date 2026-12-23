@@ -1,0 +1,92 @@
+{
+  "asset_id": "N-CREAK-002",
+  "engine": "Godot 4.8.stable.official.6b1d9928d",
+  "source_gate": "actual producer raw PCM reconstruction and erased finite-event controls PASS; independent reviewer pending",
+  "native_exit": 0,
+  "pins": {
+    "source/synthesize_panel_settling.py": "b1c05df40f9e77709eec69031669fe0bc04581a3f50b23dcb7bf44604e8594c2",
+    "production/project.godot": "c65c7e4dd2d0bea4957bc63bbb5708600232fa7a4a6f3981786f71304074e8f4",
+    "production/AudioPanelCreak.tscn": "17a3a252661ac831a11a89b54e8c98590c64f68a9c6d932ab4432df22809e406",
+    "production/PanelCreakFixture.tscn": "3c0d71e5ae8898a86c8947200acd3a4a53b590fe08ef968fdaee22386b2d5341",
+    "production/verify_oneshot.gd": "d4fec8e00742aa7ba18d0b791d9b836f1736c7df42a46b10d8c26a130130fcf5",
+    "production/audio/SFX_URB_ThinPanelSettling_002.wav": "cba7243f20285ddd0a49918e4f7bed13cb7be782a4bd658e544454fb9a34fe90",
+    "production/audio/SFX_URB_ThinPanelSettling_002.wav.import": "36422895869e6b96ddaac55924598d1cdc330f4fafb9eedda3408572610657a5",
+    "evidence/audio-samples.json": "9e20821dae698efec3c9baecdfad868aed6a96d877bb0eb91c0a7c178e3a0f69",
+    "evidence/raw-reconstruction.json": "e7e3d64ab5581e0436fdd997e78f2dbee6fa51d76551c8cd560e0d3b7b69d4d7",
+    "evidence/waveform.png": "ef065e5b5e2346d96cda063d8b3dec90aec751c6841b0c64f05bca550dd36865",
+    "evidence/native-import-final.log": "df14a5ab13de83111da34b6948ed5a9e8e8699005d76577a8c66b658dac68169",
+    "evidence/native.log": "9a9865ff4e0f844987c87d9f8861895358355017733e86a4f392725a736f0c36",
+    "README.md": "d8c153c9623c8c47fd9cbc69f22ca360dcc1d43c0c9b26eb133614dfd09261cf"
+  },
+  "native_cache_sha256": "9422ab2da9398804892c9886a44b1d615346e09918b703d8f169e8df25688bd7",
+  "native_cache_size": 201983,
+  "native_cache_pcm_offset": 347,
+  "native": {
+    "actual_finish": [
+      {
+        "ms": 6617,
+        "playing": false
+      }
+    ],
+    "actual_frames": 102400,
+    "actual_peak": 0.0649312809109688,
+    "actual_playback_max": 2.05066657066345,
+    "after_finish": {
+      "drops": 0,
+      "frames": 49152,
+      "peak": 0.0,
+      "rms": 0.0
+    },
+    "distance_capture": [
+      {
+        "drops": 0,
+        "frames": 12288,
+        "peak": 0.0361255072057247,
+        "rms": 0.00630609780003171
+      },
+      {
+        "drops": 0,
+        "frames": 16384,
+        "peak": 0.00502056209370494,
+        "rms": 0.000814912816727748
+      },
+      {
+        "drops": 0,
+        "frames": 16384,
+        "peak": 0.0,
+        "rms": 0.0
+      }
+    ],
+    "failures": [],
+    "native_loop": 0,
+    "native_pcm_bytes": 201600,
+    "pass": true,
+    "pcm_sha256": "dc7236356193f1a78a07962830645d802e9f6ffa7772797dc047aa13df3da42b",
+    "scope": "detached native Godot Dummy digital nonloop one-shot; no device/game/physical panel or equipment operation/model",
+    "stopped": {
+      "drops": 0,
+      "frames": 20480,
+      "peak": 0.0,
+      "rms": 0.0
+    },
+    "wrong_distance": [
+      {
+        "drops": 0,
+        "frames": 16384,
+        "peak": 0.049987331032753,
+        "rms": 0.00846660527343016
+      },
+      {
+        "drops": 0,
+        "frames": 12288,
+        "peak": 0.0411741472780704,
+        "rms": 0.00716689465992593
+      }
+    ],
+    "wrong_loop_wrap": [
+      2.05066657066345,
+      0.0359999984502792
+    ]
+  },
+  "scope": "detached original local reusable nonloop one-shot digital audio candidate; no device audition, equipment, structural model, operation, game placement or AAA claim; no remote write"
+}
