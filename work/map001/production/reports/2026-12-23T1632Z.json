@@ -1,0 +1,196 @@
+{
+  "scheduled_utc": "2026-12-23T16:32:00Z",
+  "phase": "Wave 1 foundation and initial core assets",
+  "baseline": 1067,
+  "baseline_3d": 655,
+  "completed_review_candidates": 3,
+  "approved": 0,
+  "integrated": 0,
+  "completion_percent_approved": 0,
+  "remaining_to_approval": 1067,
+  "registry_counts": {
+    "REVISION_REQUIRED": 3,
+    "READY": 30,
+    "BACKLOG": 1026,
+    "VALIDATING": 4,
+    "REVIEW_PENDING": 3,
+    "BLOCKED": 1
+  },
+  "additional_assemblies": {
+    "target": 87,
+    "approved": 0
+  },
+  "additional_demo": {
+    "target": 7,
+    "approved": 0
+  },
+  "new_review_submissions": [
+    "N-OUT-001 original 32s stereo city bed: actual loop/clean exit and WAV sent 16:13, GitHub e826bf8db4ade421b1561c223a740159d21cf541.",
+    "K-CONCRETE-001 Concrete040 replacement: scoped independent 91/100; 9 actual Blender images, native 1.4m exact headless texture reads, user saw sphere and real gray relief vs flat, GitHub 0453fab0cc41287476cdf2e14c75355668112ace. Large binary source archived privately, no Git LFS integration.",
+    "E-PWALL-001 first-pass held, actual damaged beauty sent and source checkpoint committed 4563ee45919f1569c7eb4397158d2eafea833e01; not a completed review candidate for approval; Agent04 began rubble immediately."
+  ],
+  "agents": [
+    {
+      "id": "01",
+      "role": "architecture",
+      "model": "Astra 6.2 Max previously confirmed/requested; no exact live model telemetry",
+      "execution": "ACTUALLY_WORKING",
+      "asset": "A-WALL-001",
+      "start_utc": "15:31:20Z",
+      "last_activity_utc": "16:28:50Z",
+      "task": "Real mortar and face geometry full-field revision",
+      "progress": "Whole-field 575 faces/571 physical head joints/40 courses. Exact mixed LOD seam 0mm across 3000 independent profiles, two cold receipts both order rays and grounded seam. 134824 near/14028 far over budget; full render still uniformly rounded, raised tips/tangent defect targeted. Held, not accepted.",
+      "completed_since_previous": [],
+      "next_three": [
+        "A-WALL-002",
+        "A-INT-001",
+        "A-CORNER-001"
+      ],
+      "blockers": [
+        "Visual art quality, budget and new UV/tangent correction; actual Godot graphics unavailable"
+      ],
+      "recent_commit": "d6d5ad7f61a473ba78f0846d96caa659eb53d4b4",
+      "preview": "Initial held screenshot shown, new whole-field benchmark not approval-ready."
+    },
+    {
+      "id": "02",
+      "role": "interior/exterior props",
+      "model": "Astra 6.2 Max previously confirmed/requested; live model unobserved",
+      "execution": "COMPLETED",
+      "asset": "C-CHAIR-001",
+      "start_utc": null,
+      "last_activity_utc": "16:30:30Z",
+      "task": "Independent original root chair actual fit, optimized hero, low and rear close review",
+      "progress": "Near 8372→3396 (59.4%); far 2284→1344 (41.2%), 94 over provisional far cap. 99.37% matched silhouette proxy; physical join overlap and exact cold native foot/lift/seat/back proof. Local center splat through rail by 2.8mm and wrap grain at lip; targeted correction pending. Actual rendered 12m comparison pending.",
+      "completed_since_previous": [
+        "Chair independent metric/art reviews (root actual geometry, not approved)"
+      ],
+      "next_three": [
+        "B-BENCH-001",
+        "B-BOLLARD-001",
+        "C-TABLE-001"
+      ],
+      "blockers": [
+        "Worker authoring read-only; root builds. Local polish and visual LOD/perf gate."
+      ],
+      "preview": "Actual optimized hero attached in report (not finished)."
+    },
+    {
+      "id": "03",
+      "role": "materials/textures/decals",
+      "model": "Astra 6.2 Max previously confirmed/requested; live model unobserved",
+      "execution": "COMPLETED",
+      "asset": "K-BRICK-001",
+      "start_utc": "16:24Z (root production)",
+      "last_activity_utc": "16:24:29Z",
+      "task": "Independent concrete review completed, actual Bricks085 source preflight",
+      "progress": "Concrete040 scoped 91 submitted. New rectangular 2048×1024/2.4×1.2m brick native texture and scale/aspect controls passed, full 2×2 preview and registered physical mortar sample rendering. Genuine ~84mm course pitch, broad mortar, no cloned wear.",
+      "completed_since_previous": [
+        "K-CONCRETE-001 root actual material review submission"
+      ],
+      "next_three": [
+        "K-PLASTER-001",
+        "K-ASPHALT-001",
+        "K-METAL-001"
+      ],
+      "blockers": [
+        "Read-only authoring worker, root writes and renders; lack native graphical proof and large-file auth."
+      ],
+      "recent_commit": "0453fab0cc41287476cdf2e14c75355668112ace",
+      "preview": "work/map001/production/previews/K-CONCRETE-001"
+    },
+    {
+      "id": "04",
+      "role": "destruction and technical art",
+      "model": "Astra 6.2 Max previously confirmed/requested; live model unobserved",
+      "execution": "VALIDATING",
+      "asset": "F-CONCRETE-001",
+      "start_utc": "16:19:13Z",
+      "last_activity_utc": "16:29:21Z",
+      "task": "Actual independent broken concrete game-art chunk, embedded aggregate",
+      "progress": "E held exact 105MB archive native 45/45 and 18 cross; immediate next F, corrected radial tooling artifact, 232 near/35 far embedded clasts, 9036/1504 triangles, actual native 16/16 clean, final six plates rendering.",
+      "completed_since_previous": [
+        "E-PWALL-001 held first-pass archive and next dispatched (not approved)"
+      ],
+      "next_three": [
+        "F-BRICK-001",
+        "F-WOOD-001",
+        "F-TILE-001"
+      ],
+      "blockers": [
+        "E art revision queued; F final actual art review, no game/MP destruction"
+      ],
+      "recent_commit": "4563ee45919f1569c7eb4397158d2eafea833e01",
+      "preview": "E damaged beauty and earlier actual clay pair delivered"
+    },
+    {
+      "id": "05",
+      "role": "terrain/infrastructure/world",
+      "model": "Astra 6.2 Max previously confirmed/requested; live model unobserved",
+      "execution": "COMPLETED",
+      "asset": "D-ROAD-001",
+      "start_utc": "16:14Z (root production)",
+      "last_activity_utc": "16:29:31Z",
+      "task": "Independent source/profile/cold native/actual ten render review of root road",
+      "progress": "Actual 6400/1600 triangles, 2.53mm geometry, 30 seam hits and five negative gap rays, 4×65 grounded ticks over 2 joins both directions. 88/100 art hold due detached roadway reading floating sheet; next real curb/shoulder receiving, no fake grade or native graphics claim.",
+      "completed_since_previous": [
+        "D-ROAD-001 first pass fully rendered, technical PASS art HOLD; archive created, save in progress"
+      ],
+      "next_three": [
+        "D-CURB-001",
+        "D-SIDEWALK-001",
+        "D-GRATE-001"
+      ],
+      "blockers": [
+        "Read-only worker; root authoring; no curb actual receiving or native graphics"
+      ],
+      "preview": "Actual D road rendered overview and locked seam/coupon gear, first pass held."
+    },
+    {
+      "id": "06",
+      "role": "VFX/light/audio/integration",
+      "model": "Astra 6.2 Max previously confirmed/requested; live model unobserved",
+      "execution": "COMPLETED",
+      "asset": "N-INTERIOR_AMBIENT-001",
+      "start_utc": "16:28Z (root production)",
+      "last_activity_utc": "16:30:11Z",
+      "task": "Independent exact root city and lobby audio and chair cold receiver QA",
+      "progress": "N-OUT submitted user. Lobby original 24s stereo, digital signal distinctly higher-mid and only 4.76% <80Hz vs outdoors 62.94%; initial wrap cleanup hold, root latest measured .837→23.965→.243 and no warning/cleanup lines in same verbose log, not yet saved/committed/review submitted. C-chair cold exact ground 4 IDs, lifted controls and lower back, no cleanup errors.",
+      "completed_since_previous": [
+        "N-OUT-001 root submitted, independent PCM/technical review",
+        "Chair optimized native cold review"
+      ],
+      "next_three": [
+        "O-ELIGHT-001",
+        "R-LIGHT-001",
+        "N-WIND-001"
+      ],
+      "blockers": [
+        "Read-only worker scope, real audio device, native Godot GPU and production map host unavailable"
+      ],
+      "recent_commit": "e826bf8db4ade421b1561c223a740159d21cf541",
+      "preview": "work/map001/production/previews/N-OUT-001/waveform.png"
+    }
+  ],
+  "technical": {
+    "counts": "Audited 1,067 unique; prior manifest gate matched; registry matches new states totals. Main still be942a2dde57232413cd92770fc3d3f1032d11c0",
+    "engine": "Godot 4.8 actual headless isolated native fixtures, Blender actual CPU raw renders. No graphics or target GPU performance",
+    "measured": "D road 30/30 seam rays, 5/5 gap controls, 260/260 grounded diagnostic ticks. Chair exact cold 3396/1344, four sole and +27mm hits, both back/seat. K concrete four 2K channel spot reads, K brick four 2048x1024 and aspect negatives. F 16/16. N-OUT measured observed wrap clean. N-lobby new clean actual loop, archive/commit pending.",
+    "storage": "Actual archives private: 128,147,823 B A held, 105,465,323 E held, 186,011,739 K concrete revised, 149,319,678 held old concrete, 54,290,940 original chair WIP, 54,072,881 optimized WIP local, 229,173,521 road local pending upload; small WAV binaries actually Git committed; LFS auth/quota unverified",
+    "performance": "Chair near triangles −59.4%, far −41.2%; native scene files −49.54% but texture bytes unchanged, no hardware frame/timing. A full-field over budget, F high near triangle budget needs review. No scene-scale GPU/MP validation."
+  },
+  "risks": [
+    "Only two writable specialist agents actively running; four completed independent read-only reviews, cannot falsely claim six continuous writable lanes. Dot separately producing actual material, prop, road and audio in own permitted scope.",
+    "Art acceptance and target engine graphics are different; Ben is reviewer, no approval inferred.",
+    "No usable LFS auth/quota, large binary source/recovery private. Main unchanged and no forced merge.",
+    "Road art hold, chair close polish and far budget, whole brick morphology and budget, E destruction art hold; live multiplayer destruction and audio-device gates open."
+  ],
+  "next_30m": [
+    "01 improve asymmetric coherent full-field clay and UV/tangent exact proof; preserve earlier benchmark; budget targeted reduction.",
+    "02 actual root chair localized center splat rear correction and restrained lip art, compare close and 12m LOD; Agent02 independent.",
+    "03 finish Bricks085 actual close/coupon and seam native proof; next material when reviewed.",
+    "04 finish rubble actual plates and submit, immediately assign F-BRICK; E revision remains queued.",
+    "05 actual root curb asset/receiving seat and road revision; independent native and visual join review.",
+    "06 root save clean lobby WAV/review and next ready audio/light after, agent06 actual receipt QA, no pause for human."
+  ]
+}
