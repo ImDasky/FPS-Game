@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="PackedScene" path="res://visual/relay_nested_window.glb" id="1_overlay"]
+
+[node name="GraphiteWindowJamb" type="Node3D"]
+metadata/kit_basis = "Godot metres; +Y up; +Z exterior; +X toward the protected bolt land"
+metadata/kit_fit = "Relay 05 exact single-frame fit; visual only; no collision or mounting certification"
+metadata/relay_anchor = Vector3(4.281, 1.38, 0.257)
+
+[node name="VisibleParts" parent="." instance=ExtResource("1_overlay")]
+position = Vector3(-4.281, -1.38, -0.257)

@@ -1,0 +1,101 @@
+{
+  "asset_bytes": 14276,
+  "asset_sha256": "67c9c978348c0bb7046523b04b01c65708d61bf8e30963e7df9502da0a4c5b27",
+  "blender": "4.3.2",
+  "coordinate_map": "Blender (x,y,z) -> Godot (x,z,-y) metres",
+  "g14_original_batch": {
+    "bbox_godot_m": [
+      [
+        -4.42650032043457,
+        1.380000114440918,
+        -0.13750000298023224
+      ],
+      [
+        4.42650032043457,
+        2.4160001277923584,
+        0.25699999928474426
+      ]
+    ],
+    "blender_node": "05 / Tie-hole concrete.004",
+    "blender_type": "MESH",
+    "group": "Facade",
+    "nodepath": "StockArchitecture/StockFacade/Facade_007",
+    "source_sign": null,
+    "triangle_count": 864
+  },
+  "g14_source_glb_sha256": "c91b60c2e775d579a2224999d27a8c4a62cbb762193506c098d7b36e3f4df571",
+  "g75_exact_stock_rebuilt_relay_sha256": "4744651b2e198ac81400397f34c4008f8a046754f32261aa839246c7261f805e",
+  "g75_part_sha256": "d6d48f27af319685f7947803fbf906d1f85ff23c95b2bb570a4bfcc5aaad7e05",
+  "mesh_count": 3,
+  "mode": "G75 three detached subparts only; no Blender procedural graph or Godot render",
+  "parts": {
+    "G84Carrier": {
+      "evaluated_faces": 60,
+      "g75_source_object": "G75 Game-only existing carrier section replacement",
+      "triangles": 132,
+      "world_m_bounds_godot": [
+        [
+          4.281000137329102,
+          1.380000114440918,
+          -0.11900000274181366
+        ],
+        [
+          4.379000186920166,
+          2.4160001277923584,
+          0.25699999928474426
+        ]
+      ]
+    },
+    "G84Casing": {
+      "evaluated_faces": 22,
+      "g75_source_object": "G75 Game-only folded graphite casing",
+      "triangles": 76,
+      "world_m_bounds_godot": [
+        [
+          4.2881999015808105,
+          1.499500036239624,
+          0.19699999690055847
+        ],
+        [
+          4.310999870300293,
+          2.2964999675750732,
+          0.25099998712539673
+        ]
+      ]
+    },
+    "G84Liner": {
+      "evaluated_faces": 17,
+      "g75_source_object": "G75 Game-only nested aperture liner",
+      "triangles": 56,
+      "world_m_bounds_godot": [
+        [
+          4.281000137329102,
+          1.499500036239624,
+          0.19300000369548798
+        ],
+        [
+          4.294000148773193,
+          2.2964999675750732,
+          0.23100000619888306
+        ]
+      ]
+    }
+  },
+  "portable_graphite": {
+    "alpha": 1.0,
+    "base_basis": "source material viewport RGB (procedural albedo not ported)",
+    "base_linear_rgb": [
+      0.024000000208616257,
+      0.03400000184774399,
+      0.035999998450279236
+    ],
+    "emissive_strength": 0.0,
+    "metallic": 0.46000000834465027,
+    "name": "Forge_Graphite",
+    "roughness": 0.4699999988079071,
+    "roughness_basis": "midpoint of source roughness range"
+  },
+  "range_site_id": "05 High signal / RELAY 05",
+  "replacement_triangles": 264,
+  "repository_pin": "be942a2dde57232413cd92770fc3d3f1032d11c0"
+}
