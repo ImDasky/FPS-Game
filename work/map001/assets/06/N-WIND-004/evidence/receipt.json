@@ -1,0 +1,92 @@
+{
+  "asset_id": "N-WIND-004",
+  "scope": "original standalone library candidate; native Godot Dummy digital stereo/nonpositional gain/forward loop only; device, real weather/species/foliage model, gameplay/map and independent approval unverified",
+  "producer_native_exit": 0,
+  "engine": "4.8.stable.official.6b1d9928d",
+  "source_and_evidence_sha256": {
+    "README.md": "e57233aa70b33393f55a018a52e9c82dc9a5da27cfe173fdf3513945ef52bb81",
+    "source/synthesize_canopy_air.py": "2bd4da077fb321cdf4acef6976ac7e53fdda218332971718526b03ea0c77f486",
+    "production/project.godot": "3e7f6f6a95a04c4626788b4c4d3276063daa46f13fea5e6a1d59692716156dd1",
+    "production/CanopyAirBed.tscn": "8061956ec2b05844adef483c1d0231480dcddbfc7bee4ce2ebbb2e01cd4f9201",
+    "production/verify_audio.gd": "938bc017f2ea5a989e12725fa4ea90e6e39185d7e36e456a0c05706589b973cd",
+    "production/audio/SFX_URB_CanopyAir_004.wav": "d7b4fa99084fef5117c3ea654fd267c9f1d0232d68892a592fff6e12bbf5bf84",
+    "production/audio/SFX_URB_CanopyAir_004.wav.import": "42e770419780979f3083e615fb633d03f40ba3128ab1a9bb0376e76606951375",
+    "evidence/audio-samples.json": "a0f0ba145b401b86901a64644f4a7ff0448ed972228278dc8af403f2d4027b93",
+    "evidence/raw-reconstruction.json": "6e42eb8ad2f988647b0b433afe108b815f2d9823d2ad306c0750fcf8a2db6af4",
+    "evidence/waveform.png": "6f5cef9a9f399ff3212d8c7f16dca4935065aa061fa1bb3943f63c3059500d58",
+    "evidence/native-import-initial.log": "48e7893c822f6fa1855d59caf51dd38d4381528004d2cf204e2d79d261abd453",
+    "evidence/native-import-final.log": "48e7893c822f6fa1855d59caf51dd38d4381528004d2cf204e2d79d261abd453",
+    "evidence/native.log": "24b5af4ceaa227db3abd962f2cc781ef184bdd278e2ba24580143009089a5327",
+    "evidence/synthesis.log": "8beaa2d5dcb315d0e1059cc7ca72ceaaa70cddef5b7b5975d172759d6eb33829"
+  },
+  "actual_native_cache": {
+    "sha256": "4d2d6b1a1e45404c2f377c78b1e7e506c0d39a7f61f4627e254e7c0cf4ad5f50",
+    "bytes": 5376419,
+    "exact_pcm_offset": 347,
+    "pcm_bytes": 5376000
+  },
+  "actual_native_observation": {
+    "actual_gain_ratios": [
+      0.248874362362078,
+      0.250413810953932
+    ],
+    "actual_wrap": [
+      27.992000579834,
+      0.0773333311080933
+    ],
+    "attenuated_at_minus15db": {
+      "cross": 0.901081247234784,
+      "difference_rms": 0.00176861770821956,
+      "drops": 0,
+      "frames": 40960,
+      "peak": 0.018169742077589,
+      "rms_l": 0.00401798841988266,
+      "rms_r": 0.0039239219236647
+    },
+    "captured_frames": 1449984,
+    "failures": [],
+    "initial": {
+      "cross": 0.0,
+      "difference_rms": 0.0,
+      "drops": 0,
+      "frames": 12288,
+      "peak": 0.0,
+      "rms_l": 0.0,
+      "rms_r": 0.0
+    },
+    "native_format": 1,
+    "native_pcm_bytes": 5376000,
+    "pass": true,
+    "pcm_sha256": "637e9650df3564a4fc73747cce2f7d9a315bb7f925a55ec0735b93b56b36164d",
+    "peak": 0.123021431267262,
+    "positive_at_minus3db": {
+      "cross": 0.902048551742896,
+      "difference_rms": 0.00705588717330898,
+      "drops": 0,
+      "frames": 36864,
+      "peak": 0.0723350495100021,
+      "rms_l": 0.0161446457632187,
+      "rms_r": 0.0156697504371537
+    },
+    "scope": "actual detached Godot Dummy local nonpositional stereo and volume attenuation; no device, actual canopy/game placement or physical weather/foliage model",
+    "stopped": {
+      "cross": 0.0,
+      "difference_rms": 0.0,
+      "drops": 0,
+      "frames": 24576,
+      "peak": 0.0,
+      "rms_l": 0.0,
+      "rms_r": 0.0
+    },
+    "wrong_muted": {
+      "cross": 0.901720320709828,
+      "difference_rms": 9.88791278635418e-07,
+      "drops": 0,
+      "frames": 45056,
+      "peak": 1.02175963547779e-05,
+      "rms_l": 2.25064823889881e-06,
+      "rms_r": 2.20546467325026e-06
+    }
+  },
+  "gain_measurement_scope": "positive and attenuated captured windows differ in frames (36864 vs 40960); reported gain ratios are approximate estimates, not a sample-identical comparison"
+}
