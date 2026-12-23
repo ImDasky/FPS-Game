@@ -189,3 +189,16 @@ The desktop and formal human review are gated, not the entire project. Keep hand
 | Player systems | G164, optional local look sensitivity on pinned controller. | Verify neutral default, bounded values/fallback and independent native view/input; no network, controls default or rules edits. |
 
 These are six distinct tasks. Dot reassigns upon completion; waits at actual blockers only. Previously held receivers and the desktop visual/human gate are unchanged. Review branch and isolated scratch only; no main or default promotion.
+
+## Live dispatch · 2026-12-23 03:42 UTC
+
+| Lane | Current independent task | Last verified result |
+|---|---|---|
+| Windows/doors | G159, full matched high-sample G100 comparison. | Exact 14-sample baseline reproduced pixel-for-pixel, 96-sample matched pair pending. No relight or in-game claim. |
+| Ground | G167, separate reference-scaled inspection cover and bearing ring, no in-map placement. | G160 original 38-slot trench grate standalone passed 190 native openings, 52 cover-seat and 20 ring-seat checks. Editable support, no collision/navigation, authentic matched Blender aperture/physical depth. |
+| Interior props | G161, industrial task-light mount, enclosure and guard on independent construction bay. | Pinned original front-east fixture and 1.314 m hanger spacing. Existing Relay room render was too dark to grade mount, so use explicitly detached identical lighting for true/wrong members. |
+| Exterior architecture | G162, original precast outside corner expansion joint, portable tangent-exact derivative. | Native matched 900×620 Blender renders show formed cast shoulders and recessed seal at standing height; initial too-uniform version and tangent-warning GLB retained as rejected controls. No live mount. |
+| Server/delivery | G168, distinct existing screened four-spawn regions beyond failed near-start trial, source-only review without raising cap or modifying routes. | G163 exact plan-only stock/window verification now models Windows official binary identity (runtime not tested). G165 reader proves same logged eye/seat in past runs; actual screenshot moment and viewport still require manual matching. |
+| Player | G169, compose finished detached G164/G166 on exact G153 if no conflicts. | G164 per-client optional sensitivity and G166 physical arrow equivalence independently verified on local native clients; neither is released. Defaults/rules unchanged. |
+
+Six roles active, no shared writes or default art/code promotion. Graphical and human review stays a separate held gate, not a reason to pause the team.
