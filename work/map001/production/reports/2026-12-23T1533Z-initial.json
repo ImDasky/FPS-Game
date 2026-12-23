@@ -1,0 +1,194 @@
+{
+  "at_utc": "2026-12-23T15:33:30Z",
+  "phase": "Wave 0 initialized, Wave 1 first assignments",
+  "baseline": 1067,
+  "completed": 0,
+  "integrated": 0,
+  "review_pending": 0,
+  "revision_required": 0,
+  "blocked": 1,
+  "remaining": 1067,
+  "percent_approved_or_integrated": 0,
+  "completed_last_30_min": [],
+  "status_counts": {
+    "BACKLOG": 1037,
+    "READY": 24,
+    "ASSIGNED": 3,
+    "IN_PROGRESS": 2,
+    "VALIDATING": 0,
+    "REVIEW_PENDING": 0,
+    "REVISION_REQUIRED": 0,
+    "APPROVED": 0,
+    "INTEGRATED": 0,
+    "BLOCKED": 1
+  },
+  "assembly_separate": 87,
+  "demo_separate": 7,
+  "agents": [
+    {
+      "agent_id": "01",
+      "worker": "godot_qa",
+      "role": "Architecture",
+      "model": "gpt-6.2-astra (max), prior verified worker; current exact per-turn model not independently exposed",
+      "state": "ACTUALLY_WORKING",
+      "asset_id": "A-WALL-001",
+      "task": "4m residential brick exterior solid bay, UV trim and physical mortar",
+      "assigned_at_utc": "2026-12-23T15:31:20Z",
+      "task_start_utc": "2026-12-23T15:31:20Z",
+      "last_observed_utc": "2026-12-23T15:33:30Z",
+      "last_observation": "Read exact source and verified local Blender/Godot and brick reference; isolated write scope check underway.",
+      "measured_completion": null,
+      "next_three": [
+        "A-WALL-002",
+        "A-INT-001",
+        "A-CORNER-001"
+      ],
+      "completed_since_previous": [],
+      "recent_commit_refs": [],
+      "preview_links": [],
+      "blockers": []
+    },
+    {
+      "agent_id": "02",
+      "worker": "godot_plan",
+      "role": "Props and storytelling",
+      "model": "gpt-6.2-astra (max), prior verified worker; current exact per-turn model not independently exposed",
+      "state": "BLOCKED",
+      "asset_id": "C-CHAIR-001",
+      "task": "residential dining chair with fitted joints and grounded feet",
+      "assigned_at_utc": "2026-12-23T15:31:24Z",
+      "task_start_utc": null,
+      "last_observed_utc": "2026-12-23T15:33:30Z",
+      "last_observation": "Read-only scope confirmed; read-only preparation only, no created chair.",
+      "measured_completion": null,
+      "next_three": [
+        "B-BENCH-001",
+        "B-BOLLARD-001",
+        "C-TABLE-001"
+      ],
+      "completed_since_previous": [],
+      "recent_commit_refs": [],
+      "preview_links": [],
+      "blockers": [
+        "Read-only scope confirmed; read-only preparation only, no created chair."
+      ]
+    },
+    {
+      "agent_id": "03",
+      "worker": "godot_scene",
+      "role": "Materials and decals",
+      "model": "gpt-6.2-astra (max), prior verified worker; current exact per-turn model not independently exposed",
+      "state": "WAITING_ON_DEPENDENCY",
+      "asset_id": "K-CONCRETE-001",
+      "task": "exposed cast concrete full PBR, real pores and measured material scale",
+      "assigned_at_utc": "2026-12-23T15:31:25Z",
+      "task_start_utc": null,
+      "last_observed_utc": "2026-12-23T15:33:30Z",
+      "last_observation": "Assignment delivered; explicit current write permission and material-source capability not yet confirmed.",
+      "measured_completion": null,
+      "next_three": [
+        "K-BRICK-001",
+        "K-PLASTER-001",
+        "K-ASPHALT-001"
+      ],
+      "completed_since_previous": [],
+      "recent_commit_refs": [],
+      "preview_links": [],
+      "blockers": [
+        "Assignment delivered; explicit current write permission and material-source capability not yet confirmed."
+      ]
+    },
+    {
+      "agent_id": "04",
+      "worker": "godot_player",
+      "role": "Destruction and technical art",
+      "model": "gpt-6.2-astra (max), prior verified worker; current exact per-turn model not independently exposed",
+      "state": "ACTUALLY_WORKING",
+      "asset_id": "E-PWALL-001",
+      "task": "detached game-art brick wall intact and fractured visual states, collision/physics control fixture",
+      "assigned_at_utc": "2026-12-23T15:31:27Z",
+      "task_start_utc": "2026-12-23T15:31:27Z",
+      "last_observed_utc": "2026-12-23T15:33:30Z",
+      "last_observation": "Agent acknowledged and is checking exact repository, prior brick references and authoring/render tools; no asset yet.",
+      "measured_completion": null,
+      "next_three": [
+        "F-CONCRETE-001",
+        "F-BRICK-001",
+        "F-WOOD-001"
+      ],
+      "completed_since_previous": [],
+      "recent_commit_refs": [],
+      "preview_links": [],
+      "blockers": []
+    },
+    {
+      "agent_id": "05",
+      "worker": "godot_import",
+      "role": "World infrastructure vegetation",
+      "model": "gpt-6.2-astra (max), prior verified worker; current exact per-turn model not independently exposed",
+      "state": "WAITING_ON_DEPENDENCY",
+      "asset_id": "D-ROAD-001",
+      "task": "4m longitudinal 8m carriageway straight modular segment, flush end seams",
+      "assigned_at_utc": "2026-12-23T15:31:29Z",
+      "task_start_utc": null,
+      "last_observed_utc": "2026-12-23T15:33:30Z",
+      "last_observation": "Assignment delivered; current capability and native physical road tests unconfirmed.",
+      "measured_completion": null,
+      "next_three": [
+        "D-SIDEWALK-001",
+        "D-CURB-001",
+        "D-GRATE-001"
+      ],
+      "completed_since_previous": [],
+      "recent_commit_refs": [],
+      "preview_links": [],
+      "blockers": [
+        "Assignment delivered; current capability and native physical road tests unconfirmed."
+      ]
+    },
+    {
+      "agent_id": "06",
+      "worker": "godot_boot",
+      "role": "VFX lighting audio integration",
+      "model": "gpt-6.2-astra (max), prior verified worker; current exact per-turn model not independently exposed",
+      "state": "WAITING_ON_DEPENDENCY",
+      "asset_id": "O-ILIGHT-001",
+      "task": "warm-neutral interior light prefab with existing task-light physical art as reference, native Godot light node",
+      "assigned_at_utc": "2026-12-23T15:31:32Z",
+      "task_start_utc": null,
+      "last_observed_utc": "2026-12-23T15:33:30Z",
+      "last_observation": "Assignment delivered; native light test/current write scope unconfirmed.",
+      "measured_completion": null,
+      "next_three": [
+        "N-OUT-001",
+        "N-HUM-001",
+        "O-ELIGHT-001"
+      ],
+      "completed_since_previous": [],
+      "recent_commit_refs": [],
+      "preview_links": [],
+      "blockers": [
+        "Assignment delivered; native light test/current write scope unconfirmed."
+      ]
+    }
+  ],
+  "technical": {
+    "repository": "private FPS-Game; original Relay checkpoint held",
+    "engine": "Godot 4.8.stable.official.6b1d9928d, GL Compatibility",
+    "blender": "4.3.2",
+    "python": "3.12.16",
+    "git_lfs": "3.6.1 installed; authenticated LFS remote/quota not verified",
+    "storage": "cloud filesystem 63G total/50G free at check; not Git LFS usage",
+    "current_game": "actual local 2 seat, objective/proxy/physics only; graphical, running destruction+audio/VFX, larger modes, performance and target hardware not verified",
+    "import_success_rate": null,
+    "validation_pass_rate": null,
+    "perf": null
+  },
+  "risks": [
+    "Four prior workers were read-only; one current lane confirmed, others checking. Do not circumvent.",
+    "Renderer graphical review and human competitive testing unavailable in current workspace; native data and Blender renders are not gameplay pixels.",
+    "Existing pilot 2 local seats; no production 6v6/8v8/12v12/16v16 or functional destruction claim.",
+    "No authenticated Git LFS upload/quota check available yet; private verified source storage is fallback, not integration."
+  ],
+  "next_30": "Finish first actual asset prototypes where write capability permits; freeze tested modules/material inputs, exact preview and native validation receipts. Asynchronously review passed candidates, reassign next ready tasks. No main merges."
+}
