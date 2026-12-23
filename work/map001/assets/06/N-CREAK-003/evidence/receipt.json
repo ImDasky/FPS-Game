@@ -1,0 +1,97 @@
+{
+  "asset_id": "N-CREAK-003",
+  "scope": "original standalone library candidate; native Godot Dummy one-shot and local 3D distance only; device, real structure/operation, gameplay/map and independent approval unverified",
+  "producer_native_exit": 0,
+  "engine": "4.8.stable.official.6b1d9928d",
+  "source_and_evidence_sha256": {
+    "README.md": "3cc63dc2c54d4cab3b38146eabfa69f23ca0c8b5ad67580948c4bec34b8f0c47",
+    "source/synthesize_floorlike_creak.py": "0f7790f1198865e7dac579d053f83b7f7256c7a2adada383ba4f166ea285a0a7",
+    "production/project.godot": "a8f19be5c3af1e733bfac36aafcd9004329de3a6aefa97c5acef88194bd578a6",
+    "production/AudioFloorlikeCreak.tscn": "5df7cf70388653aa86388f848e93d52cec4c7219b6bf11c2a1e876974431f86a",
+    "production/FloorlikeCreakFixture.tscn": "b0f5f07a525f719e609b1951d753482ea17eef180f0286c58f1e84a23752625f",
+    "production/verify_oneshot.gd": "e2a8095e58e1a14976955acf701887c591216e9bde3c2480d70faab7faf3b43c",
+    "production/audio/SFX_URB_FloorlikeCreak_003.wav": "48f141fe1657952f5bbbb0740f228dd383e80cdfcccddde645b3934c3c554f13",
+    "production/audio/SFX_URB_FloorlikeCreak_003.wav.import": "7ffa63a6195c11f4688e3a9f9c345fd946557e04b767652223ff7e8c48c12699",
+    "evidence/audio-samples.json": "b2819471e32a1e1434574d4c4ae3821974103aa449a509c7c42a546bf73f8e9f",
+    "evidence/raw-reconstruction.json": "6716ebe239418f0f46445bfeea76607c3e05ebcec24a05612946cb6fd308c4b4",
+    "evidence/waveform.png": "51205b30913e75e6e8996a929cef07c58f005595bda32dbaf74e89d5b9be0f89",
+    "evidence/native-import-initial.log": "9d7a88950d9f19efdd531d1f50c4045faf91be77f6e0b384b49d5e2dbd5a5dea",
+    "evidence/native-import-final.log": "9d7a88950d9f19efdd531d1f50c4045faf91be77f6e0b384b49d5e2dbd5a5dea",
+    "evidence/native.log": "943feeb157b3634165a792939e7ccfa8b20fb326a22b7db2b93c110e3fb99828",
+    "evidence/synthesis.log": "3b2559210600b673ef83c5fab93b11d681693a16eb7c96a4268146b10aa00057"
+  },
+  "actual_native_cache": {
+    "sha256": "78117c7db4011c3db11679394ab7784d6fcc59124f0bd0af28967ac626d6bdbf",
+    "bytes": 177983,
+    "exact_pcm_offset": 347,
+    "pcm_bytes": 177600
+  },
+  "actual_native_observation": {
+    "actual_finish": [
+      {
+        "ms": 5519,
+        "playing": false
+      }
+    ],
+    "actual_frames": 90112,
+    "actual_peak": 0.0728322416543961,
+    "actual_playback_max": 1.78400003910065,
+    "after_finish": {
+      "drops": 0,
+      "frames": 49152,
+      "peak": 0.0,
+      "rms": 0.0
+    },
+    "distance_capture": [
+      {
+        "drops": 0,
+        "frames": 8192,
+        "peak": 0.0728322416543961,
+        "rms": 0.0148159408631619
+      },
+      {
+        "drops": 0,
+        "frames": 12288,
+        "peak": 0.0105934543535113,
+        "rms": 0.00199111830951514
+      },
+      {
+        "drops": 0,
+        "frames": 12288,
+        "peak": 0.0,
+        "rms": 0.0
+      }
+    ],
+    "failures": [],
+    "native_loop": 0,
+    "native_pcm_bytes": 177600,
+    "pass": true,
+    "pcm_sha256": "7318c14e113a5e7e1f26bd411f253ed5700557114e2e56db1fe188ce919f3ab6",
+    "scope": "detached native Godot Dummy digital nonloop one-shot; no device/game/actual floor/structure or equipment operation/model",
+    "stopped": {
+      "drops": 0,
+      "frames": 20480,
+      "peak": 0.0,
+      "rms": 0.0
+    },
+    "wrong_distance": [
+      {
+        "drops": 0,
+        "frames": 12288,
+        "peak": 0.0829863771796227,
+        "rms": 0.0156813258356041
+      },
+      {
+        "drops": 0,
+        "frames": 12288,
+        "peak": 0.0829863771796227,
+        "rms": 0.0156813258356041
+      }
+    ],
+    "wrong_loop_wrap": [
+      1.79466664791107,
+      0.0299999993294477
+    ]
+  },
+  "measurement_scope": "actual distance windows differ in frame counts (near 8192, 4m/10m 12288), proves ordering/zero and wrong failure, not an exact calibrated falloff coefficient; finish ms is absolute process clock"
+}
