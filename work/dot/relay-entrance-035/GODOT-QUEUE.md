@@ -282,3 +282,16 @@ The restart status was delivered once; no old screenshots or new overnight claim
 - **Player:** G244 and G249 native camera scope complete; G251 provisional collider path knee clearance passed at measured eyes. G252 disposable versioned presentation-state fixture active, no production wire.
 
 Current effective scopes: exterior/player active native work; four lanes prepared read-only and held until normal workspace permission allows writes. No duplicate runs or alternate paths. Quiet work check stays enabled under Ben's instruction. See [current reusable-asset catalog](REUSABLE-ASSET-CATALOG.md). Main remains unchanged.
+
+## PAUSED · 2026-12-23 15:21 UTC
+
+Ben explicitly asked to **save everything and pause for now**. Stop the work coordinator and 45-minute reports; no new tasks, tests, renders, installs, capacity changes, or main writes until Ben explicitly resumes.
+
+- Windows G230: all 14 corrected native Blender frames/gates verified (G247 checklist), Godot import and ZIP incomplete; worker write scope held.
+- Ground G238: effective forward depth 115/170 held. Preserve exact source and 13 native frames; G246 later independent original outcrop design ready but unbuilt.
+- Interior G242: editable duct + six verified frames + 5,424-triangle GLB saved; authored metallic gate failed 28 vs >32. G248 read-only diagnosis, one scoped material change proposed, not implemented.
+- Architecture G241/G250/G253: exact completed standalone kits and matched previews privately retained. G257 unfinished authored guardrail script + map textures only; no Blender scene, GLB, render or native test. Pause before any further fabrication.
+- Server G243 draft/receipt migration held; G245 explains exact frozen-owner acknowledgement dependency. No extra owner or map capacity changes.
+- Player G255 exact 23/32-file detached stock/window stage and one ordinary scored round; G256 source-only plan-only launch matrix verified; G258 pose stream interpolation HOLD (missing authoritative time/epoch/reset on accepted feed). Preserve all test-only presentation prototypes separately, never merge production automatically.
+
+Current official Relay default remains two local clients, no AAA or graphics/human signoff, and A2 layout/real visual receiving changes not approved. Main pinned `be942a2dde57232413cd92770fc3d3f1032d11c0`; review branch only. See [resume checkpoint](PAUSED-CHECKPOINT.md) and [asset catalog](REUSABLE-ASSET-CATALOG.md).
