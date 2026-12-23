@@ -271,3 +271,14 @@ All six interrupted shortly after the prior status due to a platform preview lim
 - Player G244: current camera-clearance native evidence not yet saved; resume only missing work on explicit allowed permissions.
 
 The restart status was delivered once; no old screenshots or new overnight claim. Keep two-seat default and exact main unchanged.
+
+## Live dispatch · 2026-12-23 15:02 UTC
+
+- **Windows:** G230 Blender phase/physical review complete (14 frozen views), G247 import checklist prepared; native export/ZIP blocked in worker read-only scope.
+- **Ground:** G238 depth visibility HOLD (115/170); G246 selected an original clinker outcrop with larger authored silhouette for the next writable task. No new build.
+- **Interior:** G242 existing duct geometry and six renders recovered, metallic gate 28 vs >32; G248 matched source palette and atlas exactly, one proposed authored material correction staged in prose only. Read-only.
+- **Exterior:** G241 detached screen completed with exact cold import after fixing false-hole overlapping faces. G250 distinct median end active in its normal explicitly approved isolated scope. No live A2 placement.
+- **Server:** G243 drafts only (no native replay, current read-only scope); G245 names real frozen-owner score ACK requirement. No four-seat game promotion.
+- **Player:** G244 and G249 native camera scope complete; G251 provisional collider path knee clearance passed at measured eyes. G252 disposable versioned presentation-state fixture active, no production wire.
+
+Current effective scopes: exterior/player active native work; four lanes prepared read-only and held until normal workspace permission allows writes. No duplicate runs or alternate paths. Quiet work check stays enabled under Ben's instruction. See [current reusable-asset catalog](REUSABLE-ASSET-CATALOG.md). Main remains unchanged.
