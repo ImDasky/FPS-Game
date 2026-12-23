@@ -1,0 +1,52 @@
+{
+  "source": "Poly Haven Corrugated Iron CC0 photo-based exact nominal1.1200000047m square, actual original 16bit maps retained; not flat zinc/real product spec",
+  "source_crop_px": [
+    460,
+    950,
+    1146,
+    1550
+  ],
+  "metric_pitch_mm": 0.546875,
+  "five_rib_patch_actual_source_span_m": [
+    0.37515625,
+    0.32812500000000006
+  ],
+  "source_crest_pitch_mm": 74.922,
+  "reference_depth_mm": 18,
+  "reference_source": "https://magon.es/en/products/mg-18-76/ (visual proportion, not measured original or manufacturer copy)",
+  "authored_height_mm_per_normalized_unit": 23.579,
+  "thin_sheet_visual_thickness_mm": 0.6,
+  "residual_normal": "use high-byte original runtime normal slope Nx/Nz and Ny/Nz column medians subtract; renormalize. Source full normal intact for flat control. Not full 16bit residual claim.",
+  "roles": [
+    {
+      "role": "BaseColor",
+      "source_sha256": "6e09eff32e75852f93787933d477544a4406e972da05693a5c8a2831bd131b88",
+      "runtime_sha256": "af97248f17cb5fdf80951b7bf89aa05cd50ef38f888e2cad735d46cf965cd67d",
+      "conversion": "source16 preserved, runtime decoded 8bit high byte/gray equal channel"
+    },
+    {
+      "role": "NormalGL",
+      "source_sha256": "d9f1caa646736112ae7815e4b7fbb9252e0737922663b552bc7d069d5cafcd9c",
+      "runtime_sha256": "d12d88fb125d1ac0162491827ec200b3fa81f51dfbe925e4a36b41f82fe1bffc",
+      "conversion": "source16 preserved, runtime decoded 8bit high byte/gray equal channel"
+    },
+    {
+      "role": "Roughness",
+      "source_sha256": "e1a6463a0af285615f15b67a2985c45df08de26913f50a909395f639b0209b14",
+      "runtime_sha256": "5ee967e6e91fb6da960f93953077f0de03b166cde2053a7fc2b5f9255b00258f",
+      "conversion": "source16 preserved, runtime decoded 8bit high byte/gray equal channel"
+    },
+    {
+      "role": "AO",
+      "source_sha256": "328d7be31133c64935677f57a462be7222b0b9497b91949a537d3021227dcea3",
+      "runtime_sha256": "27eedfc107da5ed8f9e1b772d231d49b711f1c961127b816f34086072f9f1f6c",
+      "conversion": "source16 preserved, runtime decoded 8bit high byte/gray equal channel"
+    },
+    {
+      "role": "Metallic",
+      "source_sha256": "661c6447e53007c15d3bddf39d581d2db1c6960a95c962813df61854a5eeffb2",
+      "runtime_sha256": "01fe2dc3648383ecca89f3899709dd8b25c5eca4c8efbb826bd882c8cd8fa001",
+      "conversion": "source16 preserved, runtime decoded 8bit high byte/gray equal channel"
+    }
+  ]
+}
