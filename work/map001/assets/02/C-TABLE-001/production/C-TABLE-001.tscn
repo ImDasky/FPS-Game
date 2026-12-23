@@ -1,0 +1,56 @@
+[gd_scene load_steps=13 format=3]
+[ext_resource type="PackedScene" path="res://C-TABLE-001-Near.glb" id="n"]
+[ext_resource type="PackedScene" path="res://C-TABLE-001-Far.glb" id="f"]
+[ext_resource type="Script" path="res://table_lod.gd" id="s"]
+[sub_resource type="BoxShape3D" id="box_0"]
+size = Vector3(1.08, 0.026, 0.72)
+[sub_resource type="BoxShape3D" id="box_1"]
+size = Vector3(0.042, 0.722, 0.04)
+[sub_resource type="BoxShape3D" id="box_2"]
+size = Vector3(0.042, 0.722, 0.04)
+[sub_resource type="BoxShape3D" id="box_3"]
+size = Vector3(0.042, 0.722, 0.04)
+[sub_resource type="BoxShape3D" id="box_4"]
+size = Vector3(0.042, 0.722, 0.04)
+[sub_resource type="BoxShape3D" id="box_5"]
+size = Vector3(0.914, 0.087, 0.034)
+[sub_resource type="BoxShape3D" id="box_6"]
+size = Vector3(0.914, 0.087, 0.034)
+[sub_resource type="BoxShape3D" id="box_7"]
+size = Vector3(0.034, 0.087, 0.558)
+[sub_resource type="BoxShape3D" id="box_8"]
+size = Vector3(0.034, 0.087, 0.558)
+[node name="CTable001" type="Node3D"]
+script = ExtResource("s")
+[node name="Near" parent="." instance=ExtResource("n")]
+[node name="Far" parent="." instance=ExtResource("f")]
+[node name="TableProxy" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="TopApproximation" type="CollisionShape3D" parent="TableProxy"]
+position = Vector3(0, 0.732, 0)
+shape = SubResource("box_0")
+[node name="Leg00" type="CollisionShape3D" parent="TableProxy"]
+position = Vector3(-0.48, 0.361, -0.3)
+shape = SubResource("box_1")
+[node name="Leg01" type="CollisionShape3D" parent="TableProxy"]
+position = Vector3(-0.48, 0.361, 0.3)
+shape = SubResource("box_2")
+[node name="Leg10" type="CollisionShape3D" parent="TableProxy"]
+position = Vector3(0.48, 0.361, -0.3)
+shape = SubResource("box_3")
+[node name="Leg11" type="CollisionShape3D" parent="TableProxy"]
+position = Vector3(0.48, 0.361, 0.3)
+shape = SubResource("box_4")
+[node name="LongApron0" type="CollisionShape3D" parent="TableProxy"]
+position = Vector3(0, 0.6785, -0.3)
+shape = SubResource("box_5")
+[node name="LongApron1" type="CollisionShape3D" parent="TableProxy"]
+position = Vector3(0, 0.6785, 0.3)
+shape = SubResource("box_6")
+[node name="EndApron0" type="CollisionShape3D" parent="TableProxy"]
+position = Vector3(-0.48, 0.6785, 0)
+shape = SubResource("box_7")
+[node name="EndApron1" type="CollisionShape3D" parent="TableProxy"]
+position = Vector3(0.48, 0.6785, 0)
+shape = SubResource("box_8")
