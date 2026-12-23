@@ -1,0 +1,74 @@
+{
+  "asset_id": "N-WIND-003",
+  "engine": "Godot 4.8.stable.official.6b1d9928d",
+  "source_gate": "actual producer raw PCM reconstruction and stereo/source controls PASS; independent reviewer pending",
+  "native_exit": 0,
+  "pins": {
+    "source/synthesize_exposed_air.py": "df887867a81629daa75c262abf9ea0a31a71f5d8db5162852f9f57f249ee32a3",
+    "production/project.godot": "d7bea68b5858d19962dbc80b4a29f5639edb55d0fa9449d4a0e351eb9ca5e582",
+    "production/RoofAirBed.tscn": "fece8b710905d63a2d63c2cce79816f2eef9b55772cf79571030f1815ad08ed1",
+    "production/verify_audio.gd": "1bb5de9f59ae41c51b4c31d96574c38581ed38ab402863e9324d191d57889ea9",
+    "production/audio/SFX_URB_ExposedRoofAir_003.wav": "21cc599f13ea778c0b68b6107528d19fd0f38a9971fd8cd68b12ab095b155ccc",
+    "production/audio/SFX_URB_ExposedRoofAir_003.wav.import": "119885e949da2b2e567d86fb6a207c4e7d5b3a584392ac0d5a4cec2069181eeb",
+    "evidence/audio-samples.json": "e044a8b11995cf29e6a7a4f2137f4ae4201e5a090538a7cd974b7edbd180a599",
+    "evidence/raw-reconstruction.json": "3393432ff865522efc596b0157747a21077e303c920c2c2f4ee4133e1e3337df",
+    "evidence/waveform.png": "405c9924e87a6aff518d315778e638743afc92ccabd881cdc06c4a6696389254",
+    "evidence/native-import-final.log": "798c988de959e37b6db55d9bd3f1dab1fad602850303c3dac7f5f3d4627fc8f4",
+    "evidence/native.log": "e87dc747415d5a441a1f1d3813f2d508fb2dc6e8fc4821c17585ec077171bb0a",
+    "README.md": "129acf7a8c84ff7ea43ad6ee9a2182c69d3d46bac9e21e18d2994a781c72a489"
+  },
+  "native_cache_sha256": "967b1d9b8dfbacd0c2342e69e61976bdd521fdd41b0d91fe58a1e380f71185d2",
+  "native_cache_size": 6144419,
+  "native_cache_pcm_offset": 347,
+  "native": {
+    "actual_wrap": [
+      31.9173336029053,
+      0.00266666663810611
+    ],
+    "captured_frames": 1638400,
+    "failures": [],
+    "initial": {
+      "cross": 0.0,
+      "difference_rms": 0.0,
+      "drops": 0,
+      "frames": 12288,
+      "peak": 0.0,
+      "rms_l": 0.0,
+      "rms_r": 0.0
+    },
+    "native_format": 1,
+    "native_pcm_bytes": 6144000,
+    "pass": true,
+    "pcm_sha256": "c59d45af780dbb75d23dd5eca615def79f80e5efe4939587c11ebf843d254fa2",
+    "peak": 0.124901100993156,
+    "positive": {
+      "cross": 0.913086305890038,
+      "difference_rms": 0.0100630896141038,
+      "drops": 0,
+      "frames": 36864,
+      "peak": 0.098175160586834,
+      "rms_l": 0.0243951156766567,
+      "rms_r": 0.0237956584944747
+    },
+    "scope": "actual detached Godot Dummy local nonpositional stereo audio; no device/game/physical weather model",
+    "stopped": {
+      "cross": 0.0,
+      "difference_rms": 0.0,
+      "drops": 0,
+      "frames": 20480,
+      "peak": 0.0,
+      "rms_l": 0.0,
+      "rms_r": 0.0
+    },
+    "wrong_muted": {
+      "cross": 0.896575562758422,
+      "difference_rms": 1.53956854162622e-06,
+      "drops": 0,
+      "frames": 28672,
+      "peak": 1.29154323076364e-05,
+      "rms_l": 3.43322335157331e-06,
+      "rms_r": 3.3194327267456e-06
+    }
+  },
+  "scope": "detached original local reusable nonpositional stereo digital audio candidate; no device audition, weather model, actual rooftop/game placement, or AAA claim; no remote write"
+}

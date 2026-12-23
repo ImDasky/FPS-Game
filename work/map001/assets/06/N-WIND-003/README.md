@@ -1,0 +1,5 @@
+# N-WIND-003 — diffuse exposed-air stereo ambience
+
+An original synthetic 32-second stereo 48 kHz PCM16 environmental bed, deterministic seed 920147. A diffuse, higher-midrange exposed-air atmosphere and independent stereo channels distinguish it from the sheltered corner and alley local gusts and the sheltered city plaza bed. No recordings, weather simulation, device-audition or actual placement claim. Default playback is disabled and nonpositional; the owning local review scene can explicitly play it.
+
+Review in a scratch Godot 4.8 project using `production/` (preserve the audio path and explicit PCM `.wav.import` descriptor), separate local XDG data/config/cache paths, `godot --headless --editor --path production --quit`, then `godot --headless --path production --script res://verify_audio.gd`. Original source, actual waveform, source controls and exact PCM evidence are under `source/` and `evidence/`; do not include generated `.godot` or XDG caches in the asset. Separate real-device listening and actual host/map integration from the local native Dummy audio capture. Independent acceptance is separate.
