@@ -47,3 +47,11 @@ Stages: editable Blender and headless Godot checks for standalone assets; no pro
 - G136 steel head and G84 graphite jamb are independent opt-in comparisons, not an installed bundle. Keep separate exact fit stages and use two matched player-height captures. G142 found a separable left zinc hood, but leaves visual judgment and ~0.381 mm extension into measured empty space unresolved; not adopted.
 - G137 rear wall rollback restored all 52 stock mesh identities and the original collision checks; the original backing remained the only backing. G145 blocked the plinth integration despite standalone asset validity: nine top-relief rays would expose a protected upright.
 - G139/G143/G147/G154 preserve the ground hold: original socket fits, missing playable ground host, and a portable bump-normal discrepancy beyond the fixed 4° gate. A passed color/roughness bake or correct tangent axes do not release it.
+
+## 04:02 UTC · distinct standalone construction families
+
+- G160 drainage grate assembled over a measured authored precast support: separate bearing ring, 38 literal slots, and level-zero channel fidelity checked in Godot. Package pin `5c38b6cda9dd064c2ebcac1fe17a0805a0c11623f1b38ddc303882ae7316f648`.
+- G167 inspection cover—not another grate—tests separate taper/seat, blind recesses and physically cast traction. Package pin `5f4f4ceae1cf8971f05557487b5f02340c35a1e7b2a65a560d67e8cd6c759e33`.
+- G161 task pendant uses a real seated authored mount/diffuser and Relay source lamp as control in a detached bay. Higher sampled matched Blender and clean Godot preview verify standalone. Pin `272726545c386ae5366447cac16ffebdffc75db74cbb853576ba175cd77d501d`.
+- G162 expansion corner is a six-part outside wall assembly on a new stated authored test host, not the earlier blocked Relay plinth/roof or a scanned material claim. Pin `a810b5ff11a73efc5a1595527eb5b364a7b92ce81eb431e868be623ece33142d`.
+- G159 cleaner service-head comparison is a native 704×448, 96-sample Blender re-render of unchanged stock/formed materials, geometry and camera. It isn't a different asset, edited image, or a Godot frame.

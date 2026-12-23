@@ -202,3 +202,16 @@ These are six distinct tasks. Dot reassigns upon completion; waits at actual blo
 | Player | G169, compose finished detached G164/G166 on exact G153 if no conflicts. | G164 per-client optional sensitivity and G166 physical arrow equivalence independently verified on local native clients; neither is released. Defaults/rules unchanged. |
 
 Six roles active, no shared writes or default art/code promotion. Graphical and human review stays a separate held gate, not a reason to pause the team.
+
+## Live dispatch · 2026-12-23 04:02 UTC
+
+| Lane | Current independent work | Last proved, not a release |
+|---|---|---|
+| Windows/doors | **G170:** front-left fixed pane `Facade_012` original versus portability controls. | G159 matched same 1.55 m/34 mm lighting, geometry and camera at 96 raw vs prior 14 samples. Visible grain reduces without denoising. Native headless confirms unchanged glass aperture; G170 material take remains held while testing opposite finish controls. |
+| Ground | **G178:** original precast tactile inset in an authored independent support. | G167 round cap has 30 real lugs and two 17.4 mm blind pockets, 192 native taper/144 collar contacts, wrong lift rejected. G160 38-slot grate standalone also verified. No existing map or compliance claim. |
+| Interior industrial props | **G175:** original industrial maintenance trolley with real fork/wheel contacts, independent floor demo. | G161 task pendant kit: 55 part editable source, mounted clips/thick opal, 24 mm false separation, and fresh Godot PBR/emission preview. No Relay light/install. |
+| Exterior architecture | **G172:** exterior boxed service louver, matched void and false-rear-plate visual gate underway. | G162 six-part concrete corner and recessed seal passed player-height/clay, genuine seats/raw Godot geometry and separated wrong mount. Standalone. |
+| Server / multiplayer | **G180:** try an ordinary walked contest and award on the exact detached dual-entry test cell. | G168 true Relay has two screened strips but only one throat; do not increase cap. G171 synthetic dual-entry fixes that layout condition, G174 gets four independent native local owners, G177 issues one identical award to all four after authority-only placed occupancy plus idle/contested controls. No walked four-player round or real-map support yet. |
+| Player systems | **G179:** bounded optional standard gamepad path on exact stock, no device claim. | G169 arrow/WASD and local sensitivity work together; G173 optional Esc-release inline adjustment passes native focus, and G176 explicit isolated test profile restores a setting after restart without peer preference writes. No default/package promotion. |
+
+Next: finish standalone asset receipts and the walked synthetic objective; preserve 2-seat default, desktop/human graphics gate, and exact unapproved planner branch. Do not claim local prototype 2v2 is the shipped map or a four-human match.
