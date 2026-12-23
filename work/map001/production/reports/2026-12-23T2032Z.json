@@ -1,0 +1,202 @@
+{
+  "map": "Urban Conflict 001",
+  "scheduled_for": "2026-12-23T20:32:00Z",
+  "snapshot_at": "2026-12-23T20:32:29Z",
+  "phase": "Waves 1–3 foundational manufacture, bounded corrections, original environmental audio; no assembled playable map",
+  "branch": "production/map001/integration",
+  "head_before_report": "581e29e9c36adffcf3964a50f499d5b0fbd81deb",
+  "main_verified_unchanged": "be942a2dde57232413cd92770fc3d3f1032d11c0",
+  "baseline": 1067,
+  "counts": {
+    "REVISION_REQUIRED": 29,
+    "VALIDATING": 14,
+    "BACKLOG": 952,
+    "READY": 30,
+    "IN_PROGRESS": 3,
+    "REVIEW_PENDING": 18,
+    "INTEGRATED": 20,
+    "BLOCKED": 1
+  },
+  "completed_integrated": 20,
+  "completion_percent": 1.874414245548266,
+  "approved_not_integrated": 0,
+  "remaining": 1047,
+  "additional": {
+    "assemblies": {
+      "validating": 1,
+      "backlog": 86
+    },
+    "demonstrations": {
+      "backlog": 7
+    }
+  },
+  "since_previous": {
+    "new_accepted_native_audio": [
+      "N-WIND-003",
+      "N-INTERIOR_AMBIENT-002",
+      "N-CREAK-002",
+      "N-OUT-003",
+      "N-OUT-004",
+      "N-INTERIOR_AMBIENT-003",
+      "N-DOOR_INTERACTION-002",
+      "N-WATER-002"
+    ],
+    "new_visual_review": [
+      "K-FABRIC-001"
+    ],
+    "previous_integrated": 12,
+    "previous_visual_review": 17
+  },
+  "model_note": "Six agents actual live state queried; collaborative list does not expose current per-agent model now, previously verified Astra 6.2 Max, no assertion of new assignment.",
+  "workers": [
+    {
+      "agent": "01",
+      "role": "Architecture",
+      "state": "ACTUALLY_WORKING",
+      "current_asset_ids": [
+        "A-ROOF-001",
+        "A-CEILING-001"
+      ],
+      "current": "Roof V3 exact underlap inset: corrected true contact, ≥0.998mm positive clearance, four non-tab components and images byte-identical. V2 builtin ray skipped four thin ends; scalar-axis actual imported triangle recheck passed 48 unchanged tolerance and original failed result retained. Fresh V3 native and draft; ceiling 9/12 high plates, native A=B 27304/5416. FND final independent87 held, A-WALL003 V3 held.",
+      "task_start": "roof source observed ~20:16Z, precise production start unavailable",
+      "last_activity": "20:32:29Z latest worker receipt",
+      "progress": "ceiling 9/12 high plates; V3 native and matched close pending",
+      "next": [
+        "A-INT-002",
+        "A-DOOR_FRAME-001",
+        "A-ROOF-002"
+      ],
+      "blocker": "Roof art and native recheck, ceiling broad planar art; no target GPU/receiver game. No broad cosmetic loops.",
+      "recent_commit": "581e29e9c36adffcf3964a50f499d5b0fbd81deb",
+      "preview": "reports/2026-12-23T2032Z-visual-progress.jpg"
+    },
+    {
+      "agent": "02",
+      "role": "Props/interior",
+      "state": "ACTUALLY_WORKING",
+      "current_asset_ids": [
+        "B-PLANTER-001",
+        "B-TRASH_CAN_DUMPSTER-001",
+        "C-SOFA-001"
+      ],
+      "current": "Planter R3 UV-only anisotropy 18.36→2.08, strip visually gone in exact matched close; first native47 but import fallback warning, exact texture extraction and clean retry underway. Can original 18 closed parts with actual aperture; source paint clone held, authored replacement and LOD optimization next. Root sofa R3 genuine 7mm base seat, clean25 native, source 3792/1872, visible seam correction; remaining high views.",
+      "task_start": "can observed 20:22Z, planter R3 20:24Z; exact start unavailable",
+      "last_activity": "20:32:29Z actual native retry",
+      "progress": "Planter measured >3 anisotropic tris 494→0; sofa actual five images and native25",
+      "next": [
+        "B-BENCH-002",
+        "C-CHAIR-002",
+        "C-CABINET_WARDROBE-001"
+      ],
+      "blocker": "Real remaining material/close/LOD gates, no GPU/game",
+      "recent_commit": "581e29e9c36adffcf3964a50f499d5b0fbd81deb",
+      "preview": "reports/2026-12-23T2032Z-visual-progress.jpg"
+    },
+    {
+      "agent": "03",
+      "role": "Materials",
+      "state": "ACTUALLY_WORKING",
+      "current_asset_ids": [
+        "K-WOOD-002",
+        "K-METAL-003",
+        "K-DIRT_MUD-001"
+      ],
+      "current": "Wool/linen K-FABRIC001 scoped90 actual review sent; lacquer K-WOOD002 lower-exposure actual+median definitive (0 clipped pixels, p95 delta16.650), lower no-normal in flight. Original K-METAL003 R2 six 2K native/physical coupon pass; visual pending. Asphalt04 exact micro clones >.99995 on separate wear maps, held no runtime manufacture. New Ground109 acquisition/preflight.",
+      "task_start": "wood active 20:09Z, tread source from 20:15Z, dirt source selected 20:31Z",
+      "last_activity": "20:32:05Z exact lower controls message",
+      "progress": "wood 9/10 actual controls, tread native six roles",
+      "next": [
+        "K-PLASTIC-001",
+        "K-FABRIC-002",
+        "K-STONE-002"
+      ],
+      "blocker": "Cloned donors held; render slots and lack target graphics/LFS",
+      "recent_commit": "9234e72da162473dce0f1116a659ac2176689236",
+      "preview": "previews/K-FABRIC-001/12-lower-close-actual.png"
+    },
+    {
+      "agent": "04",
+      "role": "Destruction/technical art",
+      "state": "ACTUALLY_WORKING",
+      "current_asset_ids": [
+        "F-TRASH_BAG-002",
+        "F-FABRIC_SCRAP-001"
+      ],
+      "current": "Bag2 exact inner-only repair after first BVH176/73 contacts; final zero, ≥100µm measured gap, outer geometry/texture exact, native15. Actual quick open/flattened bag, 8 high plates queued. New physically folded torn linen scrap source. Distinct card/tile/wood archives sealed, art held (tile75).",
+      "task_start": "bag observed20:19Z, scrap assigned20:31Z",
+      "last_activity": "20:32:00Z scrap source receipt",
+      "progress": "bag native15 and quick actual; first of eight high plates",
+      "next": [
+        "F-WOOD-003",
+        "F-FABRIC_SCRAP-002",
+        "F-WOOD-004"
+      ],
+      "blocker": "Real cloth/litter art and contact proof; no functional destruction receiver",
+      "recent_commit": "581e29e9c36adffcf3964a50f499d5b0fbd81deb",
+      "preview": "reports/2026-12-23T2032Z-visual-progress.jpg"
+    },
+    {
+      "agent": "05",
+      "role": "World/infrastructure",
+      "state": "ACTUALLY_WORKING",
+      "current_asset_ids": [
+        "D-SIDEWALK-002"
+      ],
+      "current": "Actual 373 closed fired-clay pavers, native receiving fixture 80 grade rays,260 grounded ticks, wrong shifted/gap reject. First real eye pillow shading held; measured near >5° normals 29.90%→.371% exact position/UV/material correction. Matched eye/clay re-render. Rail R2 held83, actual gray byte-identical; no third loop.",
+      "task_start": "source observed20:21Z",
+      "last_activity": "20:32:15Z measured R2 message",
+      "progress": "native fixture and source proof completed; actual matching acceptance pending",
+      "next": [
+        "D-GATE-001",
+        "D-GRATE-002",
+        "D-PIPE_CONDUIT-001"
+      ],
+      "blocker": "Artistically inflated paver face, needs actual new visual result; no real host",
+      "recent_commit": "581e29e9c36adffcf3964a50f499d5b0fbd81deb",
+      "preview": "reports/2026-12-23T2032Z-visual-progress.jpg"
+    },
+    {
+      "agent": "06",
+      "role": "Audio/VFX/integration",
+      "state": "VALIDATING",
+      "current_asset_ids": [
+        "N-HUM-004"
+      ],
+      "current": "Actual original 22s distributed-carrier hum exact producer1,056,000 PCM, six modest distinct frequencies vs single-dominant/broadband negative, actual native loop and distance underway. Eight independently reviewed native audio assets integrated since prior.",
+      "task_start": "N-HUM004 observed20:30Z",
+      "last_activity": "20:31:45Z exact raw receipt",
+      "progress": "8 accepted, new source exact+native playback pending",
+      "next": [
+        "N-OUT-005",
+        "N-INTERIOR_AMBIENT-004",
+        "N-WIND-004"
+      ],
+      "blocker": "No actual device or game host; no target GPU/VFX receiver",
+      "recent_commit": "581e29e9c36adffcf3964a50f499d5b0fbd81deb",
+      "preview": "library/accepted-native-audio.json"
+    }
+  ],
+  "technical": {
+    "accepted_new_audio_native_pass": "8/8 scoped exact PCM and detached digital playback, independent root exact review; not a global import rate",
+    "new_specific_checks": "C-SOFA R3 25/25 clean; planter R3 47/47 body but fallback warning requires retry; bag2 15/15; sidewalk2 80 grade rays,260 ticks; roof V2 built-in 4 misses retained, explicit actual triangle test 48 pass; art gate held, ceiling twins exact. No global denominator or performance/GPU measurements.",
+    "storage": "15.06 GiB free after authorized 2.128 GiB cache-only cleanup of 40 specific reproducible dirs, recovery ledger 39336d08…; no user/source/artifact files removed. Library quota prevents new large payloads; Git LFS CLI unauthenticated; ordinary Git WAV/JPEG allowed.",
+    "performance": "No measurable live-map performance, native GPU rendering or multiplayer validation. Only local receiver configured.",
+    "main": "unchanged, no push/merge."
+  },
+  "risks": [
+    "Persistent large-file transport quota/CLI auth blocks actual visual source integration. Ben has not yet authorized device auth; prior request still pending, not repeated.",
+    "Visual gates remain strict; nonphysical seams and material clone holds remain explicit.",
+    "Six live workers observed at 20:29; state based on actual reported execution, no guaranteed nonstop platform.",
+    "No gameplay map, target GPU, real device or independent AAA certification."
+  ],
+  "next_30_min": [
+    "A01 fresh roof correction and ceiling high, alternative architecture",
+    "A02 exact planter native/re-render and can original material; sofa evidence",
+    "A03 finish lacquer lower and tread high, dirt source",
+    "A04 bag high and textile scrap original source",
+    "A05 corrected paver matched real difference and fresh native",
+    "A06 native N-HUM004 and independent review; next distinct manifest audio"
+  ],
+  "visual": "reports/2026-12-23T2032Z-visual-progress.jpg: actual matched candidate screenshots from Blender, including explicit held roof defect; not in-game. Actual render only.",
+  "actual_audio_links": "library/accepted-native-audio.json canonical registry"
+}
