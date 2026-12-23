@@ -90,3 +90,18 @@ Ordered next work: (1) native G40 released-seat and replacement proof → indepe
 G40/G42 independently exercised ordinary live release and a new accepted peer in the vacated side; no timeout or same-account rejoin claim. G41/G43 independently replayed the detached spawn handoff (33 checks, two planted detector controls). Sorted numeric peer slots cannot be used as team: seat Team 1 gets the existing right marker, Team 2 gets the existing left marker. G44 is assigned to the Player lane: wire the same ledger and seat mapping through actual loopback readiness, authoritative actors, score and both HUDs in the existing two-player Relay receiver. Hold current default/package until native regressions and independent review are ready. No handoff replaces the later requirement for approved spawn options above two. At each 45-minute update show exactly what all six are currently doing, why a waiting lane is blocked, and the ordered next GitHub milestone.
 
 G44/G45 now verified on the same live two-client default Godot receiver. Both normal Ready arrival orders produced the correct accepted team, authored spawn, presentation and score on both clients; independent departure and blocked-route controls passed. Root reproduced the clean 18-file pin. Shared source is promoted; exact Linux G46 packaging/replay is pending. Prior bytes remain recoverable at f26b6b9; no compatibility claim between different pins or formal gates. QA completed G45; Player completed G44; Server/Build are packaging current source; environment and hands-on route review remain held.
+
+## Independent six-lane development pass
+
+Dot assigned all six agents disjoint work from pinned inputs already available. Each can complete and test without waiting for another's current output; integration, formal evidence acceptance, rendered hands-on review and scaling are separate. These are current jobs, not six claims of production readiness.
+
+| Lane / job | Exact work and expected result | Pinned basis / exclusive write scope |
+|---|---|---|
+| Server · G46 | Export and boot the exact current Linux receiver; run both native ordinary Ready orders in a separate scripted build. | G44/G45 manifest 4901f8f5…, verified G32 templates; isolated export folder, no production driver. |
+| Plan · G47 | Executable checklist for the actual two-round vertical slice; reject a fake completion from stale or missing evidence. | Committed source/control receipts at d5328dd; `godot-plan/g47`. |
+| Import · G48 | Native stock asset budget and planted transfer guard; isolate one measurable optimization without modifying any asset. | Stock G14/G17 overlay, checked Godot 4.8; `godot-import/g48`. |
+| Art · G49 | 1K vs 2K matched bake/render budget for one exact panel, with native import and collision unchanged. | G26 chosen stock sample and same camera/lighting; `godot-scene-budget`. |
+| Player · G50 | Detached native in-round respawn lifecycle using an abstract test-only unavailable event; retain team and all other player state. | Existing G44/G24 players, exactly two authored markers; `godot-player/g50`. |
+| QA · G51 | Repeatability and logical physics-tick timing on at most two sequential real source test arms; independent planted receipt control. | Current d5328dd source; `godot-qa/g51`; not a hardware/network performance claim. |
+
+Dot reviews one coherent branch; never substitute unrelated busywork. One lane can finish its task even if another finds a defect. No push or merge to main without Ben verifying and approving the revision.
