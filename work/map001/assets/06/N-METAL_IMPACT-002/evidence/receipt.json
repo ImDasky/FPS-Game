@@ -1,0 +1,103 @@
+{
+  "asset_id": "N-METAL_IMPACT-002",
+  "scope": "original standalone library candidate; native Godot Dummy finite one-shot/local 3D only; device, actual equipment/material/weapon/operation, gameplay/map and independent approval unverified",
+  "producer_native_exit": 0,
+  "engine": "4.8.stable.official.6b1d9928d",
+  "source_and_evidence_sha256": {
+    "README.md": "55c2dc32c3cf918ef8401d73bf03407cc0975e4c932092b490b5a270607b75eb",
+    "source/synthesize_muted_tap.py": "18c8842815e2fa74d98839a61c484ecef5f4aef6874273b159bc775f5ce8cdee",
+    "production/project.godot": "68315aa843610954fa04bfe4b6b25e826a637cb998d5d12ef21c8820a349d49f",
+    "production/AudioMutedTap.tscn": "81c329cdf75535be9f576f7124e0ee2d2c17c9564b5e9dd1902ad01c616a32f6",
+    "production/MutedTapFixture.tscn": "919b681da9801341a7d2c74b19a8ce453160fece1c08dd418f9752265d47655a",
+    "production/verify_oneshot.gd": "20ad54dbe8950e52e85847260a1536dc82562570b1fae9b5ffdba8a4dbba5f7a",
+    "production/audio/SFX_URB_MutedTap_002.wav": "8a8e324d2608ceb941548f34640a6acdf7959140c0c60c357db849171bc937ef",
+    "production/audio/SFX_URB_MutedTap_002.wav.import": "5afab15e4495741920b30d9eab32d808da11f8c6ce879b38b93a63a634778f43",
+    "evidence/audio-samples.json": "7e1db77179c938b4b30d29ac7bb45b11a6fe280d00086168995cbb6e1d34e3f9",
+    "evidence/raw-reconstruction.json": "4c37ccc26acea6244974dfeae3a84a36dd18f9d8c590c1ec1d086af932b1d466",
+    "evidence/waveform.png": "ca0d31f517f1473c068219cc7d9b6c74c88abc0f1a00e17b79323796dea2f6e4",
+    "evidence/native-import-initial.log": "7909a1f184103ef033506c85d5e34b4dd169254cec2a258a55b055a34e48d1c9",
+    "evidence/native-import-final.log": "7909a1f184103ef033506c85d5e34b4dd169254cec2a258a55b055a34e48d1c9",
+    "evidence/native.log": "7ecba3771bec5eb1f2d3e098e16fbbf655b2f71bb458f6bee9226aab355bcba1",
+    "evidence/synthesis.log": "75f5fa919c1002ea52e34f4f581f11343ce1b55b54366d3eb460f39a131400d3"
+  },
+  "actual_native_cache": {
+    "sha256": "e05bcab524cc7978bd5a0278b17900f086097009dbd2dfb82913c0500670c442",
+    "bytes": 63743,
+    "exact_pcm_offset": 347,
+    "pcm_bytes": 63360
+  },
+  "actual_native_observation": {
+    "actual_finish": [
+      {
+        "ms": 4647,
+        "playing": false
+      }
+    ],
+    "actual_frames": 33280,
+    "actual_peak": 0.0661657378077507,
+    "actual_playback_max": 0.600000023841858,
+    "after_finish": {
+      "drops": 0,
+      "frames": 53248,
+      "peak": 0.0,
+      "rms": 0.0
+    },
+    "distance_capture": [
+      {
+        "drops": 0,
+        "frames": 16384,
+        "peak": 0.0661657378077507,
+        "rms": 0.00786316401831107
+      },
+      {
+        "drops": 0,
+        "frames": 16384,
+        "peak": 0.00972074270248413,
+        "rms": 0.0011082934454532
+      },
+      {
+        "drops": 0,
+        "frames": 16384,
+        "peak": 0.0,
+        "rms": 0.0
+      }
+    ],
+    "failures": [],
+    "initial": {
+      "drops": 0,
+      "frames": 19968,
+      "peak": 0.0,
+      "rms": 0.0
+    },
+    "native_loop": 0,
+    "native_pcm_bytes": 63360,
+    "pass": true,
+    "pcm_sha256": "451546b5312548d2812c587d2126b893aac55965ec9954d3193137b0a6e8d9d9",
+    "scope": "detached native Godot Dummy digital nonloop one-shot; no device/game/actual equipment/operation or material model",
+    "stopped": {
+      "drops": 0,
+      "frames": 20480,
+      "peak": 0.0,
+      "rms": 0.0
+    },
+    "wrong_distance": [
+      {
+        "drops": 0,
+        "frames": 16384,
+        "peak": 0.0756997689604759,
+        "rms": 0.00898069313417598
+      },
+      {
+        "drops": 0,
+        "frames": 16384,
+        "peak": 0.0756997689604759,
+        "rms": 0.00898069313417598
+      }
+    ],
+    "wrong_loop_wrap": [
+      0.622666656970978,
+      0.0480000004172325
+    ]
+  },
+  "measurement_scope": "equal-length distance windows verify native ordering/far silence and wrong-disabled; finish ms absolute process clock"
+}

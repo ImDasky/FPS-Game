@@ -1,0 +1,103 @@
+{
+  "asset_id": "N-GLASS_BREAK-002",
+  "scope": "original standalone library candidate; native Godot Dummy finite one-shot/local 3D only; device, actual fracture/break method/material, gameplay/map and independent approval unverified",
+  "producer_native_exit": 0,
+  "engine": "4.8.stable.official.6b1d9928d",
+  "source_and_evidence_sha256": {
+    "README.md": "54c7009682cc9254d5b38f651462224de1c6bebc34bac932b69808b02e8b6f2a",
+    "source/synthesize_soft_glass_tinkle.py": "e39c45e54562f8b3e029f810116720446c01560c331f1848f52c8596bf4cd120",
+    "production/project.godot": "d676e2047b5ff52c44ffc82e1355ab5942112e157d9b5d22c6fce9284f474274",
+    "production/AudioSoftGlassTinkle.tscn": "aaf874200213fadf0330e58fe95883264f85b6c2b674c97d263af3c3c03ef8a5",
+    "production/SoftGlassTinkleFixture.tscn": "11ad7d637a5a53182b3843814a4505dab99ba60aef2ea9ec669a975e241e0ff8",
+    "production/verify_oneshot.gd": "4f03585a9dc2a9ff904179420eee0795f19cdf6bfe95c42b3dbc663a9f0fc56d",
+    "production/audio/SFX_URB_SoftGlassTinkle_002.wav": "5735540db8ebcd661f184917627034011b6d1f0aa470df376b9c35d22a5fc7ef",
+    "production/audio/SFX_URB_SoftGlassTinkle_002.wav.import": "5a3077945a0262fa0674647e55307588cc249d85ce7796a6aa8eb51e9be7071f",
+    "evidence/audio-samples.json": "331c879e1b9909d0dadeb371b36a24f7da83a10e6855577f9a9b2289573f08eb",
+    "evidence/raw-reconstruction.json": "61a2e96d80548e6164fe59e81c8e3e692ea083293e86e8e7980a62a9d79b8c6d",
+    "evidence/waveform.png": "b486d2e7db9c5e0f1b5c82661ed271f775a9f208e05127aa89af17ee5fffa9c8",
+    "evidence/native-import-initial.log": "5bdfa5642901fc6882c2ae6115e45c2fa6b0cf936d896b2b40bc5f878641ca4d",
+    "evidence/native-import-final.log": "5bdfa5642901fc6882c2ae6115e45c2fa6b0cf936d896b2b40bc5f878641ca4d",
+    "evidence/native.log": "2fad948702b1de7d77f5c19191827a90e3a1d6fda2694b1128e52ac328d70215",
+    "evidence/synthesis.log": "7fde6c1631e47fae0db627d8a94071c14e562608ccd3986c178fecee966ac30a"
+  },
+  "actual_native_cache": {
+    "sha256": "fd2e4fcf2275809d12289305e42f602621bc4388697faefd871f517e8c0a3f44",
+    "bytes": 75263,
+    "exact_pcm_offset": 347,
+    "pcm_bytes": 74880
+  },
+  "actual_native_observation": {
+    "actual_finish": [
+      {
+        "ms": 6205,
+        "playing": false
+      }
+    ],
+    "actual_frames": 40960,
+    "actual_peak": 0.0352978333830833,
+    "actual_playback_max": 0.770666658878326,
+    "after_finish": {
+      "drops": 0,
+      "frames": 49152,
+      "peak": 0.0,
+      "rms": 0.0
+    },
+    "distance_capture": [
+      {
+        "drops": 0,
+        "frames": 24576,
+        "peak": 0.0352978333830833,
+        "rms": 0.00526098666532339
+      },
+      {
+        "drops": 0,
+        "frames": 24576,
+        "peak": 0.00264798128046095,
+        "rms": 0.000394211604649331
+      },
+      {
+        "drops": 0,
+        "frames": 20480,
+        "peak": 0.0,
+        "rms": 0.0
+      }
+    ],
+    "failures": [],
+    "initial": {
+      "drops": 0,
+      "frames": 16384,
+      "peak": 0.0,
+      "rms": 0.0
+    },
+    "native_loop": 0,
+    "native_pcm_bytes": 74880,
+    "pass": true,
+    "pcm_sha256": "9c6da9e1e53c0a83a4024e559b71c5389bdc1a90fb63b4d749533fb4ce095262",
+    "scope": "detached native Godot Dummy digital nonloop one-shot; no device/game/actual fracture/break method or material model",
+    "stopped": {
+      "drops": 0,
+      "frames": 20480,
+      "peak": 0.0,
+      "rms": 0.0
+    },
+    "wrong_distance": [
+      {
+        "drops": 0,
+        "frames": 24576,
+        "peak": 0.0422856956720352,
+        "rms": 0.00625759810475461
+      },
+      {
+        "drops": 0,
+        "frames": 24576,
+        "peak": 0.0422856956720352,
+        "rms": 0.00625759810475461
+      }
+    ],
+    "wrong_loop_wrap": [
+      0.758666694164276,
+      0.0426666662096977
+    ]
+  },
+  "measurement_scope": "near/mid arms same frame count, far differs; confirms ordering/far silence and disabled-distance wrong, not exact calibrated coefficient; finish ms absolute process clock"
+}
