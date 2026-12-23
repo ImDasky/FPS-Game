@@ -1,0 +1,136 @@
+{
+  "audited_loopback_only": true,
+  "exit_codes": [
+    0,
+    0,
+    0
+  ],
+  "fixture_sha256": {
+    "g64_live_availability.gd": "ebae8a8c995c18ccf781a3ca5c60c9d83a5556e2d5066339ee2d6f31f9f37aaa",
+    "g64_live_availability.tscn": "c24a96e064ef8376fdb67ac5024f05f51c04fa992480bd04ec792e040edf4cbe",
+    "g65_virtual_tag.gd": "f32fd90bebeecffc4d4d0882ba12bbb40afb5f9c748bb565209ce010246e09cf",
+    "g65_virtual_tag.tscn": "f7ebfe9203987e5a406e8ff95e658424438fd6ef9e2bf451ef94ac14416dd1d6",
+    "support_g64.py": "9dc3fdc357576736cee4dbe6e10996bd70f3d4bb33fcc8c854d430f748cd1346"
+  },
+  "g44_manifest_sha256": "4901f8f5c66e9c969b442ec3aea746e37d8a96c77caaced5ca68c8c16ab859d0",
+  "g50_g58_inputs": {
+    "g50_eligibility_projection.gd": "b40f7cd8718999b936c389e9599344e68de4050ced9fb92687088f59ee689d18",
+    "g58_availability_view.gd": "a2df52c54edf05832850065e342470d84a1e3d8d6166837829960abe323c6493"
+  },
+  "native_trace_sha256": "a902ef0c05a645651ae3d07a946d68de234e20f4212cec5fea70f737dc7494da",
+  "scope": "symbolic game-only virtual-tag credit driving G64 fixture state with two actual loopback Godot clients; no weapon, aiming, damage, human play, default or package change",
+  "summary": {
+    "active_roster_revision": 2,
+    "actual_old_sample_ignored": true,
+    "authority_ticks": 116,
+    "clients": [
+      {
+        "own_visible_during_pause": true,
+        "peer_id": 1227112180,
+        "receipt_ticks": [
+          1,
+          29,
+          30,
+          100,
+          101,
+          105,
+          116
+        ],
+        "return_pose": [
+          0.600000023841858,
+          0.0,
+          9.0
+        ],
+        "team": 2
+      },
+      {
+        "own_visible_during_pause": false,
+        "peer_id": 1217658372,
+        "receipt_ticks": [
+          1,
+          29,
+          30,
+          100,
+          101,
+          105,
+          116
+        ],
+        "return_pose": [
+          0.600000023841858,
+          0.0,
+          9.0
+        ],
+        "team": 1
+      }
+    ],
+    "configured_default_unchanged": "res://receiving/relay_game.tscn",
+    "final_native_pose": {
+      "event": "last_native_poses",
+      "other": [
+        -0.600000023841858,
+        0.0,
+        6.34664154052734
+      ],
+      "role": "authority",
+      "target": [
+        0.600000023841858,
+        0.0,
+        8.77333068847656
+      ],
+      "tick": 116
+    },
+    "matched_echoes": 14,
+    "no_pose_ticks": 71,
+    "other_epoch": 2,
+    "real_pretick_hold": 12,
+    "return_position": [
+      0.600000023841858,
+      0.0,
+      9.0
+    ],
+    "round_id": 1,
+    "same_accepted_teams": true,
+    "scene": "res://tests/g65_virtual_tag.tscn",
+    "score_awards": 0,
+    "target_epoch": [
+      1,
+      3
+    ],
+    "virtual_tag": {
+      "authority_tag_commits": 1,
+      "both_visible_client_tag_labels": true,
+      "final_teams_tag_count": [
+        0,
+        1
+      ],
+      "intact_objective_score": [
+        0,
+        0
+      ],
+      "nonduplicate_old_life_event_discarded": true,
+      "old_round_discarded": true,
+      "only_event": {
+        "round_id": 1,
+        "serial": 1,
+        "source_epoch": 2,
+        "source_peer": 1227112180,
+        "source_team": 2,
+        "target_epoch": 1,
+        "target_peer": 1217658372,
+        "target_team": 1,
+        "tick": 30
+      },
+      "ordinary_duplicate_discarded": true,
+      "score_echoes": 12,
+      "score_receipt_ticks": [
+        1,
+        29,
+        30,
+        100,
+        101,
+        116
+      ]
+    }
+  },
+  "task": "G65"
+}

@@ -1,0 +1,1193 @@
+{
+  "scope": "actual Blender CPU Cycles relighting, not Godot or gameplay; no saved .blend edits",
+  "source_sha256": "4744651b2e198ac81400397f34c4008f8a046754f32261aa839246c7261f805e",
+  "source_revision": "be942a2dde57232413cd92770fc3d3f1032d11c0",
+  "blender": "4.3.2",
+  "visible_assembly": "LIFT/STOP control rear mounting flange and received side immediately below sill",
+  "world": "High signal",
+  "exposure": -0.3799999952316284,
+  "look": "AgX - Medium High Contrast",
+  "view_transform": "AgX",
+  "resolution": [
+    544,
+    340
+  ],
+  "samples": 32,
+  "threads": 2,
+  "preserved_light_data_except_sun_azimuth": {
+    "Bounce": {
+      "type": "AREA",
+      "energy": 815.0,
+      "color": [
+        0.68900001,
+        0.81900001,
+        1.0
+      ],
+      "position": [
+        0.0,
+        -7.15000057,
+        5.9000001
+      ],
+      "rotation_x_y": [
+        0.97957307,
+        -0.0
+      ],
+      "rotation_z": 0.0
+    },
+    "Door spill": {
+      "type": "AREA",
+      "energy": 160.0,
+      "color": [
+        1.0,
+        0.86000001,
+        0.68000001
+      ],
+      "position": [
+        1.25,
+        -1.48099995,
+        2.1789999
+      ],
+      "rotation_x_y": [
+        1.06460679,
+        2e-08
+      ],
+      "rotation_z": -3.0577879
+    },
+    "Sun": {
+      "type": "SUN",
+      "energy": 4.099999904632568,
+      "color": [
+        1.0,
+        0.611,
+        0.32800001
+      ],
+      "position": [
+        6.89000034,
+        -4.71000004,
+        3.19000006
+      ],
+      "rotation_x_y": [
+        1.2057128,
+        7e-08
+      ],
+      "rotation_z": null
+    },
+    "Work light": {
+      "type": "AREA",
+      "energy": 195.0,
+      "color": [
+        0.56400001,
+        0.77399999,
+        1.0
+      ],
+      "position": [
+        2.09050012,
+        2.47500014,
+        2.88100004
+      ],
+      "rotation_x_y": [
+        1.12183535,
+        -6e-08
+      ],
+      "rotation_z": 0.62936556
+    },
+    "Work light.001": {
+      "type": "AREA",
+      "energy": 195.0,
+      "color": [
+        0.56400001,
+        0.77399999,
+        1.0
+      ],
+      "position": [
+        -2.09050012,
+        7.32600021,
+        2.88100004
+      ],
+      "rotation_x_y": [
+        1.03462756,
+        -7e-08
+      ],
+      "rotation_z": -2.32905483
+    }
+  },
+  "key_azimuth_degrees": {
+    "stock": 55.64351235662663,
+    "adjusted": 32.0,
+    "wrong_front": 0.0,
+    "reverse": -32.0
+  },
+  "camera_records": {
+    "reach": {
+      "position": [
+        3.20000005,
+        -1.29999995,
+        1.54999995
+      ],
+      "rotation": [
+        1.28928983,
+        -1e-08,
+        0.37615228
+      ],
+      "lens": 28.0,
+      "sensor_width": 36.0
+    },
+    "grazing": {
+      "position": [
+        3.75999999,
+        -0.79000002,
+        1.47000003
+      ],
+      "rotation": [
+        1.51158893,
+        6e-08,
+        1.06405783
+      ],
+      "lens": 28.0,
+      "sensor_width": 36.0
+    }
+  },
+  "geometry": {
+    "mesh_instances": 4038,
+    "placement_topology_sha256": "12386ac301e0e0627abf9eea93b543e4536747a2fda6831969a331e9d4c88c9f",
+    "authored_junction_mesh_slot_sha256": {
+      "05 / Tie-hole concrete.001": "a6987cb9c860b4cd112c5168281224eb5073791700217522599b863e77504c98",
+      "05 / Tie-hole concrete.004": "4474ead4f8276d136666cb205352764be607be721a93b3e47ef594eaecd711f0",
+      "05 / Tie-hole concrete.006": "3f50f2fec15bf6729790acf6e556caeae4b6435eaa39eae6ce28c44ee52da407",
+      "05 / Tie-hole concrete.022": "42e50c7ddb05a14159480bb2750a5e2e3e9f870f7e4f1af40c3731c4a6f3de73",
+      "05 / Tie-hole concrete.023": "56c411b99d867c68365ba9f715fe4bd1a1d583b478a238f7d4da92abb98bcdf9",
+      "05 / Tie-hole concrete.024": "4898c35a1a38cf91844a9bd83112ea55074b473505831c0623c4411ae0118e2f"
+    }
+  },
+  "sun_center_ray_probes": {
+    "reach": {
+      "stock": {
+        "enclosure_side": {
+          "first_hit_object": "05 / Tie-hole concrete.023",
+          "first_face_id": 1,
+          "point_m": [
+            2.55200005,
+            -0.20500004,
+            1.26999998
+          ],
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "projected_pixel": [
+            205.987,
+            143.629
+          ],
+          "cosine_to_direct_key": 0.771134,
+          "sun_center_ray_occluder": "05 / Mountain fir.003",
+          "sun_center_ray_distance_m": 9.04357
+        },
+        "rear_mounting_flange": {
+          "first_hit_object": "05 / Tie-hole concrete.022",
+          "first_face_id": 1,
+          "point_m": [
+            2.5630002,
+            -0.12000048,
+            1.31000006
+          ],
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "projected_pixel": [
+            222.011,
+            126.191
+          ],
+          "cosine_to_direct_key": 0.771134,
+          "sun_center_ray_occluder": "05 / Tie-hole concrete.004",
+          "sun_center_ray_distance_m": 0.19618
+        },
+        "receiving_wall": {
+          "first_hit_object": "05 / Tie-hole concrete.001",
+          "first_face_id": 36,
+          "point_m": [
+            2.68000007,
+            -0.11150014,
+            1.29999995
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "projected_pixel": [
+            256.858,
+            131.387
+          ],
+          "cosine_to_direct_key": 0.5271468,
+          "sun_center_ray_occluder": "05 / Mountain fir.001",
+          "sun_center_ray_distance_m": 7.73707
+        },
+        "zinc_face_bottom": {
+          "first_hit_object": "05 / Tie-hole concrete.024",
+          "first_face_id": 36,
+          "point_m": [
+            2.48964882,
+            -0.29000068,
+            1.13479471
+          ],
+          "normal": [
+            0.0,
+            -0.92386532,
+            -0.38271776
+          ],
+          "projected_pixel": [
+            175.374,
+            191.818
+          ],
+          "cosine_to_direct_key": 0.3503719,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        },
+        "edge_of_main_box": {
+          "first_hit_object": "05 / Tie-hole concrete.023",
+          "first_face_id": 47,
+          "point_m": [
+            2.5496161,
+            -0.25525618,
+            1.43127906
+          ],
+          "normal": [
+            0.92389262,
+            -0.38265198,
+            0.0
+          ],
+          "projected_pixel": [
+            193.766,
+            91.365
+          ],
+          "cosine_to_direct_key": 0.9141588,
+          "sun_center_ray_occluder": "05 / Mountain fir.004",
+          "sun_center_ray_distance_m": 8.41164
+        },
+        "under_window_return": {
+          "first_hit_object": "05 / Tie-hole concrete.004",
+          "first_face_id": 342,
+          "point_m": [
+            2.70798445,
+            -0.25578463,
+            1.38306618
+          ],
+          "normal": [
+            0.0,
+            -0.92388058,
+            -0.38268101
+          ],
+          "projected_pixel": [
+            244.833,
+            111.412
+          ],
+          "cosine_to_direct_key": 0.3503931,
+          "sun_center_ray_occluder": "05 / Mountain fir.001",
+          "sun_center_ray_distance_m": 10.54297
+        }
+      },
+      "adjusted": {
+        "enclosure_side": {
+          "first_hit_object": "05 / Tie-hole concrete.023",
+          "first_face_id": 1,
+          "point_m": [
+            2.55200005,
+            -0.20500004,
+            1.26999998
+          ],
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "projected_pixel": [
+            205.987,
+            143.629
+          ],
+          "cosine_to_direct_key": 0.4949943,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        },
+        "rear_mounting_flange": {
+          "first_hit_object": "05 / Tie-hole concrete.022",
+          "first_face_id": 1,
+          "point_m": [
+            2.5630002,
+            -0.12000048,
+            1.31000006
+          ],
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "projected_pixel": [
+            222.011,
+            126.191
+          ],
+          "cosine_to_direct_key": 0.4949943,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        },
+        "receiving_wall": {
+          "first_hit_object": "05 / Tie-hole concrete.001",
+          "first_face_id": 36,
+          "point_m": [
+            2.68000007,
+            -0.11150014,
+            1.29999995
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "projected_pixel": [
+            256.858,
+            131.387
+          ],
+          "cosine_to_direct_key": 0.7921566,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        },
+        "zinc_face_bottom": {
+          "first_hit_object": "05 / Tie-hole concrete.024",
+          "first_face_id": 36,
+          "point_m": [
+            2.48964882,
+            -0.29000068,
+            1.13479471
+          ],
+          "normal": [
+            0.0,
+            -0.92386532,
+            -0.38271776
+          ],
+          "projected_pixel": [
+            175.374,
+            191.818
+          ],
+          "cosine_to_direct_key": 0.5952053,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        },
+        "edge_of_main_box": {
+          "first_hit_object": "05 / Tie-hole concrete.023",
+          "first_face_id": 47,
+          "point_m": [
+            2.5496161,
+            -0.25525618,
+            1.43127906
+          ],
+          "normal": [
+            0.92389262,
+            -0.38265198,
+            0.0
+          ],
+          "projected_pixel": [
+            193.766,
+            91.365
+          ],
+          "cosine_to_direct_key": 0.7604419,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        },
+        "under_window_return": {
+          "first_hit_object": "05 / Tie-hole concrete.004",
+          "first_face_id": 342,
+          "point_m": [
+            2.70798445,
+            -0.25578463,
+            1.38306618
+          ],
+          "normal": [
+            0.0,
+            -0.92388058,
+            -0.38268101
+          ],
+          "projected_pixel": [
+            244.833,
+            111.412
+          ],
+          "cosine_to_direct_key": 0.5952305,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        }
+      },
+      "wrong_front": {
+        "enclosure_side": {
+          "first_hit_object": "05 / Tie-hole concrete.023",
+          "first_face_id": 1,
+          "point_m": [
+            2.55200005,
+            -0.20500004,
+            1.26999998
+          ],
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "projected_pixel": [
+            205.987,
+            143.629
+          ],
+          "cosine_to_direct_key": 0.0,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        },
+        "rear_mounting_flange": {
+          "first_hit_object": "05 / Tie-hole concrete.022",
+          "first_face_id": 1,
+          "point_m": [
+            2.5630002,
+            -0.12000048,
+            1.31000006
+          ],
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "projected_pixel": [
+            222.011,
+            126.191
+          ],
+          "cosine_to_direct_key": 0.0,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        },
+        "receiving_wall": {
+          "first_hit_object": "05 / Tie-hole concrete.001",
+          "first_face_id": 36,
+          "point_m": [
+            2.68000007,
+            -0.11150014,
+            1.29999995
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "projected_pixel": [
+            256.858,
+            131.387
+          ],
+          "cosine_to_direct_key": 0.934094,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        },
+        "zinc_face_bottom": {
+          "first_hit_object": "05 / Tie-hole concrete.024",
+          "first_face_id": 36,
+          "point_m": [
+            2.48964882,
+            -0.29000068,
+            1.13479471
+          ],
+          "normal": [
+            0.0,
+            -0.92386532,
+            -0.38271776
+          ],
+          "projected_pixel": [
+            175.374,
+            191.818
+          ],
+          "cosine_to_direct_key": 0.7263364,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        },
+        "edge_of_main_box": {
+          "first_hit_object": "05 / Tie-hole concrete.023",
+          "first_face_id": 47,
+          "point_m": [
+            2.5496161,
+            -0.25525618,
+            1.43127906
+          ],
+          "normal": [
+            0.92389262,
+            -0.38265198,
+            0.0
+          ],
+          "projected_pixel": [
+            193.766,
+            91.365
+          ],
+          "cosine_to_direct_key": 0.357433,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        },
+        "under_window_return": {
+          "first_hit_object": "05 / Tie-hole concrete.004",
+          "first_face_id": 342,
+          "point_m": [
+            2.70798445,
+            -0.25578463,
+            1.38306618
+          ],
+          "normal": [
+            0.0,
+            -0.92388058,
+            -0.38268101
+          ],
+          "projected_pixel": [
+            244.833,
+            111.412
+          ],
+          "cosine_to_direct_key": 0.7263638,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        }
+      },
+      "reverse": {
+        "enclosure_side": {
+          "first_hit_object": "05 / Tie-hole concrete.023",
+          "first_face_id": 1,
+          "point_m": [
+            2.55200005,
+            -0.20500004,
+            1.26999998
+          ],
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "projected_pixel": [
+            205.987,
+            143.629
+          ],
+          "cosine_to_direct_key": -0.4949943,
+          "sun_center_ray_occluder": "05 / Tie-hole concrete.023",
+          "sun_center_ray_distance_m": 0.00026
+        },
+        "rear_mounting_flange": {
+          "first_hit_object": "05 / Tie-hole concrete.022",
+          "first_face_id": 1,
+          "point_m": [
+            2.5630002,
+            -0.12000048,
+            1.31000006
+          ],
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "projected_pixel": [
+            222.011,
+            126.191
+          ],
+          "cosine_to_direct_key": -0.4949943,
+          "sun_center_ray_occluder": "05 / Tie-hole concrete.022",
+          "sun_center_ray_distance_m": 0.00026
+        },
+        "receiving_wall": {
+          "first_hit_object": "05 / Tie-hole concrete.001",
+          "first_face_id": 36,
+          "point_m": [
+            2.68000007,
+            -0.11150014,
+            1.29999995
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "projected_pixel": [
+            256.858,
+            131.387
+          ],
+          "cosine_to_direct_key": 0.7921566,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        },
+        "zinc_face_bottom": {
+          "first_hit_object": "05 / Tie-hole concrete.024",
+          "first_face_id": 36,
+          "point_m": [
+            2.48964882,
+            -0.29000068,
+            1.13479471
+          ],
+          "normal": [
+            0.0,
+            -0.92386532,
+            -0.38271776
+          ],
+          "projected_pixel": [
+            175.374,
+            191.818
+          ],
+          "cosine_to_direct_key": 0.5952053,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        },
+        "edge_of_main_box": {
+          "first_hit_object": "05 / Tie-hole concrete.023",
+          "first_face_id": 47,
+          "point_m": [
+            2.5496161,
+            -0.25525618,
+            1.43127906
+          ],
+          "normal": [
+            0.92389262,
+            -0.38265198,
+            0.0
+          ],
+          "projected_pixel": [
+            193.766,
+            91.365
+          ],
+          "cosine_to_direct_key": -0.1542013,
+          "sun_center_ray_occluder": "05 / Tie-hole concrete.023",
+          "sun_center_ray_distance_m": 0.00096
+        },
+        "under_window_return": {
+          "first_hit_object": "05 / Tie-hole concrete.004",
+          "first_face_id": 342,
+          "point_m": [
+            2.70798445,
+            -0.25578463,
+            1.38306618
+          ],
+          "normal": [
+            0.0,
+            -0.92388058,
+            -0.38268101
+          ],
+          "projected_pixel": [
+            244.833,
+            111.412
+          ],
+          "cosine_to_direct_key": 0.5952305,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        }
+      }
+    },
+    "grazing": {
+      "stock": {
+        "enclosure_side": {
+          "first_hit_object": "05 / Tie-hole concrete.023",
+          "first_face_id": 1,
+          "point_m": [
+            2.55200005,
+            -0.20499998,
+            1.26999998
+          ],
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "projected_pixel": [
+            248.552,
+            207.731
+          ],
+          "cosine_to_direct_key": 0.771134,
+          "sun_center_ray_occluder": "05 / Mountain fir.003",
+          "sun_center_ray_distance_m": 9.04357
+        },
+        "rear_mounting_flange": {
+          "first_hit_object": "05 / Tie-hole concrete.022",
+          "first_face_id": 1,
+          "point_m": [
+            2.5630002,
+            -0.12000006,
+            1.30999994
+          ],
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "projected_pixel": [
+            273.493,
+            194.104
+          ],
+          "cosine_to_direct_key": 0.771134,
+          "sun_center_ray_occluder": "05 / Tie-hole concrete.004",
+          "sun_center_ray_distance_m": 0.19618
+        },
+        "receiving_wall": {
+          "first_hit_object": "05 / Tie-hole concrete.001",
+          "first_face_id": 36,
+          "point_m": [
+            2.68000031,
+            -0.11150008,
+            1.29999995
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "projected_pixel": [
+            294.81,
+            201.151
+          ],
+          "cosine_to_direct_key": 0.5271468,
+          "sun_center_ray_occluder": "05 / Mountain fir.001",
+          "sun_center_ray_distance_m": 7.73707
+        },
+        "zinc_face_bottom": {
+          "first_hit_object": "05 / Tie-hole concrete.024",
+          "first_face_id": 36,
+          "point_m": [
+            2.4885416,
+            -0.28992635,
+            1.1346153
+          ],
+          "normal": [
+            0.0,
+            -0.92386532,
+            -0.38271776
+          ],
+          "projected_pixel": [
+            216.532,
+            248.542
+          ],
+          "cosine_to_direct_key": 0.3503719,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        },
+        "edge_of_main_box": {
+          "first_hit_object": "05 / Tie-hole concrete.024",
+          "first_face_id": 1,
+          "point_m": [
+            2.51800013,
+            -0.26606387,
+            1.43347049
+          ],
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "projected_pixel": [
+            226.316,
+            156.474
+          ],
+          "cosine_to_direct_key": 0.771134,
+          "sun_center_ray_occluder": "05 / Mountain fir.002",
+          "sun_center_ray_distance_m": 9.66329
+        },
+        "under_window_return": {
+          "first_hit_object": "05 / Tie-hole concrete.001",
+          "first_face_id": 36,
+          "point_m": [
+            2.6400001,
+            -0.11150002,
+            1.36000001
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "projected_pixel": [
+            288.008,
+            180.435
+          ],
+          "cosine_to_direct_key": 0.5271468,
+          "sun_center_ray_occluder": "05 / Tie-hole concrete.004",
+          "sun_center_ray_distance_m": 0.06729
+        }
+      },
+      "adjusted": {
+        "enclosure_side": {
+          "first_hit_object": "05 / Tie-hole concrete.023",
+          "first_face_id": 1,
+          "point_m": [
+            2.55200005,
+            -0.20499998,
+            1.26999998
+          ],
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "projected_pixel": [
+            248.552,
+            207.731
+          ],
+          "cosine_to_direct_key": 0.4949943,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        },
+        "rear_mounting_flange": {
+          "first_hit_object": "05 / Tie-hole concrete.022",
+          "first_face_id": 1,
+          "point_m": [
+            2.5630002,
+            -0.12000006,
+            1.30999994
+          ],
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "projected_pixel": [
+            273.493,
+            194.104
+          ],
+          "cosine_to_direct_key": 0.4949943,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        },
+        "receiving_wall": {
+          "first_hit_object": "05 / Tie-hole concrete.001",
+          "first_face_id": 36,
+          "point_m": [
+            2.68000031,
+            -0.11150008,
+            1.29999995
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "projected_pixel": [
+            294.81,
+            201.151
+          ],
+          "cosine_to_direct_key": 0.7921566,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        },
+        "zinc_face_bottom": {
+          "first_hit_object": "05 / Tie-hole concrete.024",
+          "first_face_id": 36,
+          "point_m": [
+            2.4885416,
+            -0.28992635,
+            1.1346153
+          ],
+          "normal": [
+            0.0,
+            -0.92386532,
+            -0.38271776
+          ],
+          "projected_pixel": [
+            216.532,
+            248.542
+          ],
+          "cosine_to_direct_key": 0.5952053,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        },
+        "edge_of_main_box": {
+          "first_hit_object": "05 / Tie-hole concrete.024",
+          "first_face_id": 1,
+          "point_m": [
+            2.51800013,
+            -0.26606387,
+            1.43347049
+          ],
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "projected_pixel": [
+            226.316,
+            156.474
+          ],
+          "cosine_to_direct_key": 0.4949943,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        },
+        "under_window_return": {
+          "first_hit_object": "05 / Tie-hole concrete.001",
+          "first_face_id": 36,
+          "point_m": [
+            2.6400001,
+            -0.11150002,
+            1.36000001
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "projected_pixel": [
+            288.008,
+            180.435
+          ],
+          "cosine_to_direct_key": 0.7921566,
+          "sun_center_ray_occluder": "05 / Tie-hole concrete.004",
+          "sun_center_ray_distance_m": 0.09955
+        }
+      },
+      "wrong_front": {
+        "enclosure_side": {
+          "first_hit_object": "05 / Tie-hole concrete.023",
+          "first_face_id": 1,
+          "point_m": [
+            2.55200005,
+            -0.20499998,
+            1.26999998
+          ],
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "projected_pixel": [
+            248.552,
+            207.731
+          ],
+          "cosine_to_direct_key": 0.0,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        },
+        "rear_mounting_flange": {
+          "first_hit_object": "05 / Tie-hole concrete.022",
+          "first_face_id": 1,
+          "point_m": [
+            2.5630002,
+            -0.12000006,
+            1.30999994
+          ],
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "projected_pixel": [
+            273.493,
+            194.104
+          ],
+          "cosine_to_direct_key": 0.0,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        },
+        "receiving_wall": {
+          "first_hit_object": "05 / Tie-hole concrete.001",
+          "first_face_id": 36,
+          "point_m": [
+            2.68000031,
+            -0.11150008,
+            1.29999995
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "projected_pixel": [
+            294.81,
+            201.151
+          ],
+          "cosine_to_direct_key": 0.934094,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        },
+        "zinc_face_bottom": {
+          "first_hit_object": "05 / Tie-hole concrete.024",
+          "first_face_id": 36,
+          "point_m": [
+            2.4885416,
+            -0.28992635,
+            1.1346153
+          ],
+          "normal": [
+            0.0,
+            -0.92386532,
+            -0.38271776
+          ],
+          "projected_pixel": [
+            216.532,
+            248.542
+          ],
+          "cosine_to_direct_key": 0.7263364,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        },
+        "edge_of_main_box": {
+          "first_hit_object": "05 / Tie-hole concrete.024",
+          "first_face_id": 1,
+          "point_m": [
+            2.51800013,
+            -0.26606387,
+            1.43347049
+          ],
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "projected_pixel": [
+            226.316,
+            156.474
+          ],
+          "cosine_to_direct_key": 0.0,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        },
+        "under_window_return": {
+          "first_hit_object": "05 / Tie-hole concrete.001",
+          "first_face_id": 36,
+          "point_m": [
+            2.6400001,
+            -0.11150002,
+            1.36000001
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "projected_pixel": [
+            288.008,
+            180.435
+          ],
+          "cosine_to_direct_key": 0.934094,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        }
+      },
+      "reverse": {
+        "enclosure_side": {
+          "first_hit_object": "05 / Tie-hole concrete.023",
+          "first_face_id": 1,
+          "point_m": [
+            2.55200005,
+            -0.20499998,
+            1.26999998
+          ],
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "projected_pixel": [
+            248.552,
+            207.731
+          ],
+          "cosine_to_direct_key": -0.4949943,
+          "sun_center_ray_occluder": "05 / Tie-hole concrete.023",
+          "sun_center_ray_distance_m": 0.00026
+        },
+        "rear_mounting_flange": {
+          "first_hit_object": "05 / Tie-hole concrete.022",
+          "first_face_id": 1,
+          "point_m": [
+            2.5630002,
+            -0.12000006,
+            1.30999994
+          ],
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "projected_pixel": [
+            273.493,
+            194.104
+          ],
+          "cosine_to_direct_key": -0.4949943,
+          "sun_center_ray_occluder": "05 / Tie-hole concrete.022",
+          "sun_center_ray_distance_m": 0.00026
+        },
+        "receiving_wall": {
+          "first_hit_object": "05 / Tie-hole concrete.001",
+          "first_face_id": 36,
+          "point_m": [
+            2.68000031,
+            -0.11150008,
+            1.29999995
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "projected_pixel": [
+            294.81,
+            201.151
+          ],
+          "cosine_to_direct_key": 0.7921566,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        },
+        "zinc_face_bottom": {
+          "first_hit_object": "05 / Tie-hole concrete.024",
+          "first_face_id": 36,
+          "point_m": [
+            2.4885416,
+            -0.28992635,
+            1.1346153
+          ],
+          "normal": [
+            0.0,
+            -0.92386532,
+            -0.38271776
+          ],
+          "projected_pixel": [
+            216.532,
+            248.542
+          ],
+          "cosine_to_direct_key": 0.5952053,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        },
+        "edge_of_main_box": {
+          "first_hit_object": "05 / Tie-hole concrete.024",
+          "first_face_id": 1,
+          "point_m": [
+            2.51800013,
+            -0.26606387,
+            1.43347049
+          ],
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "projected_pixel": [
+            226.316,
+            156.474
+          ],
+          "cosine_to_direct_key": -0.4949943,
+          "sun_center_ray_occluder": "05 / Tie-hole concrete.024",
+          "sun_center_ray_distance_m": 0.00026
+        },
+        "under_window_return": {
+          "first_hit_object": "05 / Tie-hole concrete.001",
+          "first_face_id": 36,
+          "point_m": [
+            2.6400001,
+            -0.11150002,
+            1.36000001
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "projected_pixel": [
+            288.008,
+            180.435
+          ],
+          "cosine_to_direct_key": 0.7921566,
+          "sun_center_ray_occluder": null,
+          "sun_center_ray_distance_m": null
+        }
+      }
+    }
+  },
+  "images": {}
+}

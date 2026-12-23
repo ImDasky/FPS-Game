@@ -1,0 +1,135 @@
+{
+  "task": "G68",
+  "state": "SOURCE PREFLIGHT ONLY; runtime export and game launch not attempted",
+  "base_source_manifest_sha256": "4901f8f5c66e9c969b442ec3aea746e37d8a96c77caaced5ca68c8c16ab859d0",
+  "exact_source_manifest_sha256": "b65b2abf17d4e6cbc3056a312c79f9c9517b99328db8860f5448b4e0e9ef2459",
+  "producer_source_proof_sha256": "0f05a1c8ae4496241df0349c62c9fd5499e5319750a1182461bae4b8726db745",
+  "added_runtime": {
+    "authority_prep/relay_compatibility.gd": "71135b872d5a45194cbf822050731ca92b3198c6d724fc1a521913c17f5eaf9d"
+  },
+  "modified_runtime": {
+    "authority_prep/relay_round_link.gd": "c1c8d76dff0419da1ad126f302bd677284ebee14af2983d47b632b08093ceb09",
+    "receiving/relay_game.gd": "6fa1c98a23b639460acf4d5d5309e62cc6e88e8e6620480b8537849de35667d7"
+  },
+  "identical_runtime_file_count": 16,
+  "default_scene": "res://receiving/relay_game.tscn",
+  "default_map_scene": "res://scenes/relay_slice.tscn",
+  "stages": {
+    "production": {
+      "input_files_sorted": [
+        "authority/relay_objective_authority.gd",
+        "authority/relay_objective_wire.gd",
+        "authority/relay_round_objective_wire.gd",
+        "authority_prep/relay_compatibility.gd",
+        "authority_prep/relay_round_link.gd",
+        "authority_prep/relay_seat_handoff.gd",
+        "authority_prep/relay_session.gd",
+        "export_presets.cfg",
+        "interactive/relay_local_view.gd",
+        "interactive/relay_remote_avatar.gd",
+        "lobby/admission_ledger.gd",
+        "movement_probe/relay_epoch_motion_link.gd",
+        "objective/relay_objective.gd",
+        "player/relay_checkpoint.gd",
+        "player/relay_player.gd",
+        "player/relay_player.tscn",
+        "project.godot",
+        "receiving/relay_game.gd",
+        "receiving/relay_game.tscn",
+        "scenes/relay_slice.tscn"
+      ],
+      "file_count_including_preset": 20,
+      "runtime_file_count_before_stage": 19,
+      "relative_to_pinned_receiver": {
+        "added": {},
+        "modified": {},
+        "removed": []
+      },
+      "preset": "Relay Linux x86_64",
+      "autoload": null,
+      "not_run_or_exported": true
+    },
+    "diagnostic": {
+      "input_files_sorted": [
+        "authority/relay_objective_authority.gd",
+        "authority/relay_objective_wire.gd",
+        "authority/relay_round_objective_wire.gd",
+        "authority_prep/relay_compatibility.gd",
+        "authority_prep/relay_round_link.gd",
+        "authority_prep/relay_seat_handoff.gd",
+        "authority_prep/relay_session.gd",
+        "export_presets.cfg",
+        "interactive/relay_local_view.gd",
+        "interactive/relay_remote_avatar.gd",
+        "lobby/admission_ledger.gd",
+        "movement_probe/relay_epoch_motion_link.gd",
+        "objective/relay_objective.gd",
+        "player/relay_checkpoint.gd",
+        "player/relay_player.gd",
+        "player/relay_player.tscn",
+        "project.godot",
+        "receiving/relay_game.gd",
+        "receiving/relay_game.tscn",
+        "scenes/relay_slice.tscn",
+        "verify/relay_native_driver.gd"
+      ],
+      "file_count_including_preset": 21,
+      "runtime_file_count_before_stage": 19,
+      "relative_to_pinned_receiver": {
+        "added": {
+          "verify/relay_native_driver.gd": "2d79ec3e5ad979369e8aae81c28906534c38ae822cab22cd5d1d2c6b285dd391"
+        },
+        "modified": {
+          "project.godot": "95f08e95b3a966e4a88b8ceac225bf09e29dbc8dbbb331ff377bc61d4e771355"
+        },
+        "removed": []
+      },
+      "preset": "Relay Linux x86_64 DIAGNOSTIC ONLY",
+      "autoload": "RelayNativeDriver",
+      "not_run_or_exported": true
+    }
+  },
+  "inputs": {
+    "engine_editor_sha256": "282e94c68452b889e85f8ce42bc08ddc3bab8fce0633c567ddd4856c02e1942a",
+    "templates": {
+      "debug": {
+        "name": "linux_debug.x86_64",
+        "bytes": 76843784,
+        "sha256": "468475c29585905444a5d2e3bd46eddce28e047f0f1609f2f05a873d8e29616a",
+        "ELF_linux_x86_64": true,
+        "not_executed_in_preflight": true
+      },
+      "release": {
+        "name": "linux_release.x86_64",
+        "bytes": 75827976,
+        "sha256": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
+        "ELF_linux_x86_64": true,
+        "not_executed_in_preflight": true
+      }
+    },
+    "prior_G11_minimal_verified_report": "762ca0608404178835b9fd5710f9d4b0094435fef1918db5998564954d0ba819",
+    "unchanged_prior_G46_PCK_inventory": {
+      "production/relay-linux.pck": {
+        "sha256": "71332b70f8e0dc61b129c0b95b240c30a1bd4a5d0d0a9f599465619a5d50e54f",
+        "bytes": 96660
+      },
+      "diagnostic-test-only/relay-diagnostic-linux.pck": {
+        "sha256": "c508d30d17453f9a02edb0cdc8b4b4ccf14e46ababe20cc9436c5be61c23867f",
+        "bytes": 100760
+      }
+    },
+    "unchanged_prior_G46_ELF_inventory": {
+      "production/relay-linux": {
+        "sha256": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
+        "bytes": 75827976
+      },
+      "diagnostic-test-only/relay-diagnostic-linux": {
+        "sha256": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
+        "bytes": 75827976
+      }
+    },
+    "all_inventory_static": true
+  },
+  "additional_pack_audit_source_sha256": "343f8bd2e7ef3e2a50b53c5e686de886b1ac68dbe3f3f8a7447c7d246211527a",
+  "pending": "Dot exact independent-source-review and G68 authorization; no build path in this preflight tool."
+}

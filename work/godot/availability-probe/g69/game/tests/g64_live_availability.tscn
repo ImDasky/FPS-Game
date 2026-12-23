@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://tests/g64_live_availability.gd" id="1_fixture"]
+[ext_resource type="PackedScene" path="res://scenes/relay_slice.tscn" id="2_relay"]
+
+[node name="G64LiveAvailability" type="Node3D"]
+script = ExtResource("1_fixture")
+
+[node name="RelaySlice" parent="." instance=ExtResource("2_relay")]

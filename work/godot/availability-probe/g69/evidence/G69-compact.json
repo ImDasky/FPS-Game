@@ -1,0 +1,178 @@
+{
+  "exit_codes": [
+    0,
+    0,
+    0
+  ],
+  "fixture_sha256": {
+    "g64_live_availability.gd": "ebae8a8c995c18ccf781a3ca5c60c9d83a5556e2d5066339ee2d6f31f9f37aaa",
+    "g64_live_availability.tscn": "c24a96e064ef8376fdb67ac5024f05f51c04fa992480bd04ec792e040edf4cbe",
+    "g65_virtual_tag.gd": "f32fd90bebeecffc4d4d0882ba12bbb40afb5f9c748bb565209ce010246e09cf",
+    "g65_virtual_tag.tscn": "f7ebfe9203987e5a406e8ff95e658424438fd6ef9e2bf451ef94ac14416dd1d6",
+    "g69_availability_hud.gd": "3ef7a3e196a195a6c412547e2ae954d8d4312bef6e7624ffb21810808654e9cf",
+    "g69_availability_hud.tscn": "27790443da513333e55aab9bf8a74033e32064f231251b8c54caa5992ba6ba3e",
+    "g69_respawn_hud.gd": "5ac6af394859e32356e747c9476d2ed5b39782d062e54f103a7aa4576d6d5fdd",
+    "support_g64.py": "9dc3fdc357576736cee4dbe6e10996bd70f3d4bb33fcc8c854d430f748cd1346",
+    "support_g65.py": "5574486a810ca9f736c74236df1a4194e332f6cd9a82f9b777e83b38d0215afd"
+  },
+  "g44_manifest_sha256": "4901f8f5c66e9c969b442ec3aea746e37d8a96c77caaced5ca68c8c16ab859d0",
+  "hud": {
+    "atomic_stale_controls": 5,
+    "authority_tick_hz": 60,
+    "hud_echoes": 18,
+    "measured_ticks_each": 116,
+    "original_objective_and_tag_labels_retained": true,
+    "real_client_native_label_readbacks": {
+      "1": {
+        "native_samples": [
+          {
+            "camera_current": true,
+            "seconds": 0,
+            "tick": 1,
+            "timer": "",
+            "timer_visible": false
+          },
+          {
+            "camera_current": true,
+            "seconds": 0,
+            "tick": 29,
+            "timer": "",
+            "timer_visible": false
+          },
+          {
+            "camera_current": false,
+            "seconds": 2,
+            "tick": 30,
+            "timer": "Team 1 \u00b7 Respawn in 2s",
+            "timer_visible": true
+          },
+          {
+            "camera_current": false,
+            "seconds": 2,
+            "tick": 40,
+            "timer": "Team 1 \u00b7 Respawn in 2s",
+            "timer_visible": true
+          },
+          {
+            "camera_current": false,
+            "seconds": 1,
+            "tick": 41,
+            "timer": "Team 1 \u00b7 Respawn in 1s",
+            "timer_visible": true
+          },
+          {
+            "camera_current": false,
+            "seconds": 1,
+            "tick": 100,
+            "timer": "Team 1 \u00b7 Respawn in 1s",
+            "timer_visible": true
+          },
+          {
+            "camera_current": true,
+            "seconds": 0,
+            "tick": 101,
+            "timer": "",
+            "timer_visible": false
+          },
+          {
+            "camera_current": true,
+            "seconds": 0,
+            "tick": 102,
+            "timer": "",
+            "timer_visible": false
+          },
+          {
+            "camera_current": true,
+            "seconds": 0,
+            "tick": 116,
+            "timer": "",
+            "timer_visible": false
+          }
+        ],
+        "peer_id": 523756767,
+        "same_normal_hud_object": true,
+        "same_owned_camera_object_when_active": true,
+        "team": 1,
+        "visible_timer_ticks": 71
+      },
+      "2": {
+        "native_samples": [
+          {
+            "camera_current": true,
+            "seconds": 0,
+            "tick": 1,
+            "timer": "",
+            "timer_visible": false
+          },
+          {
+            "camera_current": true,
+            "seconds": 0,
+            "tick": 29,
+            "timer": "",
+            "timer_visible": false
+          },
+          {
+            "camera_current": true,
+            "seconds": 0,
+            "tick": 30,
+            "timer": "",
+            "timer_visible": false
+          },
+          {
+            "camera_current": true,
+            "seconds": 0,
+            "tick": 40,
+            "timer": "",
+            "timer_visible": false
+          },
+          {
+            "camera_current": true,
+            "seconds": 0,
+            "tick": 41,
+            "timer": "",
+            "timer_visible": false
+          },
+          {
+            "camera_current": true,
+            "seconds": 0,
+            "tick": 100,
+            "timer": "",
+            "timer_visible": false
+          },
+          {
+            "camera_current": true,
+            "seconds": 0,
+            "tick": 101,
+            "timer": "",
+            "timer_visible": false
+          },
+          {
+            "camera_current": true,
+            "seconds": 0,
+            "tick": 102,
+            "timer": "",
+            "timer_visible": false
+          },
+          {
+            "camera_current": true,
+            "seconds": 0,
+            "tick": 116,
+            "timer": "",
+            "timer_visible": false
+          }
+        ],
+        "peer_id": 976605798,
+        "same_normal_hud_object": true,
+        "same_owned_camera_object_when_active": true,
+        "team": 2,
+        "visible_timer_ticks": 0
+      }
+    }
+  },
+  "inherited_availability_echoes": 14,
+  "inherited_tag_score_echoes": 12,
+  "native_trace_sha256": "7fd929cca37a9543f22c84d13d9082596825f4d359b6f8619b9c6479f9e39444",
+  "private_loopback_only": true,
+  "scope": "detached native HUD Label readback on two real loopback Godot clients with one abstract tag; no render, default, package, human, public or weapon behavior",
+  "task": "G69"
+}
