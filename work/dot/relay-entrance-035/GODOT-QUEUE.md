@@ -148,3 +148,16 @@ Next shared gate stays a graphical Godot review of the existing opt-in slice, wi
 | Player | **G140**: short F01 human observation delta, checked against exact standalone G134. | G134/G138 passed native two-round prompts and closure plus 1280×720 and 1920×1080 live-resize checks; Dot replayed the 960×540 and terminal sections. [Review patch](../../godot/relay-gameplay-review/README.md) has source plus manifest, available off the default. |
 
 Next: confirm actual visual receiver gaps, review one opt-in Godot slice on a suitable desktop, and record F01 human observation separately. No default art adoption, release change, main write, or planner approval.
+
+## Live dispatch · 2026-12-23 02:42 UTC
+
+| Lane | Work state | Next qualified gate |
+|---|---|---|
+| Windows/doors | **Complete, waiting on graphical review.** G149 confirms G84 jamb and G136 steel head are separate exact slots; guard rays never cross. | Two dedicated standings views. One shared view is not sharp enough for both, and each existing fitter assumes untouched stock, so no combined install. |
+| Ground | **Held.** G139 original bearing course begins 3.058 m beyond the playable floor. G143's local proof has unsupported cheek beyond its cut terrain; G147 bake passes color/roughness but misses the normal gate. G154 ruled out ordinary tangent-axis mistakes. | Do not repeat bakes or force a fit. Need a supported original ground receiver and a faithful finish. |
+| Interior props | **G148 active**, existing east workbench rail with four measured post mounts. | G133 panel meter passes source and standalone Godot. G148 has matched standing-light form and real 11.26 mm recess; fresh transfer and a visible wrong-fit control pending. |
+| Exterior architecture | **G155 active**, joint exact-split study on one stock roof, no new styling. | G137 one-face wall fit reversible. G125 plinth blocked by concealed protected upright; separate G151 roof footprints are 2.23 m apart but share seven source triangle indices, so no stacking whole-host kits or independent masks. |
+| Server | **Complete, waiting on graphical review.** G152 verified documented source-only local launch and exact stages. | Use a permitted graphics-capable desktop. Existing helper is Linux x86-64, not a Windows validation. G146 startup receipts and ~1.54 MB added staged footprint are headless sampling, not performance/GPU proof. |
+| Player | **G156 active**, bounded ordinary simultaneous-quit replay on exact base and narrow G153 candidate. | G150 optional window on G134 passed ordered local round; stock G134 without art reproduced the closing-channel warning. G153 keeps true survivor/terminal behavior but ordinary retries did not hit the exact original timing. G144 matched guided/concealed F01 fixture staged; human field stays blank. |
+
+The actual graphical and human gate is not satisfied by a native headless test. Both seats remain local, and neither this evidence nor the previous four-client diagnostic authorizes expanded capacity. Default source, release, and main stay unchanged.

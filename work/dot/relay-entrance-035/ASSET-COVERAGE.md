@@ -41,3 +41,9 @@ G75 windows local Blender pass; G84 mapping is exact shared G14 node `StockArchi
 - **G113 West Rear Wall Lap:** original west rear `.004` Graphite shell against intact `.007` backing, two real seats and folded steps, tested against flat and lifted controls. Portable native mesh with no collision/navigation, one proven named source fit. Separate from the G79/G103 roof host. SHA-256 `8c3aed292e9e6b3f546235487de6dffcf25789ca8cff5afe03e20511ff42917f`.
 
 Stages: editable Blender and headless Godot checks for standalone assets; no production install, no graphical game pixels and no generalized kit coverage or AAA signoff.
+
+## 02:42 UTC · readiness and holds
+- G133 analogue panel meter is a reusable source-only kit: original scale, marks and needle remain; a 10.27 mm modeled recess and four measured bearing points survive a fresh standalone Godot 4.8 import. Kit SHA-256 `e0a0a815a4167dd91540ed94406a300e5bf13c38ba3cf489cb93386ac164a628`. The interior still lacks a playable receiver mapping.
+- G136 steel head and G84 graphite jamb are independent opt-in comparisons, not an installed bundle. Keep separate exact fit stages and use two matched player-height captures. G142 found a separable left zinc hood, but leaves visual judgment and ~0.381 mm extension into measured empty space unresolved; not adopted.
+- G137 rear wall rollback restored all 52 stock mesh identities and the original collision checks; the original backing remained the only backing. G145 blocked the plinth integration despite standalone asset validity: nine top-relief rays would expose a protected upright.
+- G139/G143/G147/G154 preserve the ground hold: original socket fits, missing playable ground host, and a portable bump-normal discrepancy beyond the fixed 4° gate. A passed color/roughness bake or correct tangent axes do not release it.
