@@ -1,0 +1,87 @@
+{
+  "asset_id": "N-OUT-003",
+  "engine": "Godot 4.8.stable.official.6b1d9928d",
+  "source_gate": "actual producer raw PCM reconstruction and sparse event/independent stereo controls PASS; independent reviewer pending",
+  "native_exit": 0,
+  "pins": {
+    "source/synthesize_covered_alley.py": "05774f9dc97074c57fb340bb6b45f53e9520fa1bd4bf31f42f96680b9d5fd8f1",
+    "production/project.godot": "a9d44b6ef7a63fb1a81c8471667ec4db098e0ed358d36abbf81ddcabca058338",
+    "production/CoveredAlleyBed.tscn": "d9f32b21839e0d2d32e017960cc77bd5f47a516b684c5e94f103398d35b3b82a",
+    "production/verify_audio.gd": "6c46ea42e748945fcacbc6a41f24f1bfbf5d53016e41e2b70c808e83ba04ffe2",
+    "production/audio/SFX_URB_CoveredAlleyAfterRain_003.wav": "1bf0d1bcab784405eed4cbd370795592097b3b119fe61b30a1a17ec35120f2bb",
+    "production/audio/SFX_URB_CoveredAlleyAfterRain_003.wav.import": "286735704ea92130b000760e760a639c37454f84a491157739441c76c1ef95da",
+    "evidence/audio-samples.json": "6e6c50651b6bcfe66e71025c511e9ecf352c85b8185061a9dad8ee0569582625",
+    "evidence/raw-reconstruction.json": "ac552d6a1479a0e1db0406142d10b63e0061c30aaf61ed71785044f5f3449343",
+    "evidence/waveform.png": "aad112cc738e10bb15ee44d6e15d69ae2558a6e5feec01169aa5fe18059e9b5f",
+    "evidence/native-import-final.log": "55824bc6d5157c565ef36c334c30eaf245544f28fda35ade7beb32848a01a6bb",
+    "evidence/native.log": "4f3dca07bcc7711db07a661a36e587fa6c06c8deacb0fe6af13b3a8db2427cd1",
+    "README.md": "830d6584e7c7d2175fddfc76404a435d66ac4ac79e4effd961d327cba73f7223"
+  },
+  "native_cache_sha256": "5b01cf7ea238ec05f1d276823ee3cfa16301d2de6765bdf71a9292140de17e45",
+  "native_cache_size": 5760419,
+  "native_cache_pcm_offset": 347,
+  "native": {
+    "actual_gain_ratios": [
+      0.251188648455663,
+      0.251188648367223
+    ],
+    "actual_wrap": [
+      29.9546661376953,
+      0.0399999991059303
+    ],
+    "attenuated_at_minus15db": {
+      "cross": 0.924152446051972,
+      "difference_rms": 0.00225651163573233,
+      "drops": 0,
+      "frames": 40960,
+      "peak": 0.0283834394067526,
+      "rms_l": 0.00587436964142903,
+      "rms_r": 0.00566468901755084
+    },
+    "captured_frames": 1503232,
+    "failures": [],
+    "initial": {
+      "cross": 0.0,
+      "difference_rms": 0.0,
+      "drops": 0,
+      "frames": 8192,
+      "peak": 0.0,
+      "rms_l": 0.0,
+      "rms_r": 0.0
+    },
+    "native_format": 1,
+    "native_pcm_bytes": 5760000,
+    "pass": true,
+    "pcm_sha256": "411892e8e43ca8aaeb8ff224f8f5d831d2d4c911cb5b737d4f1c335d85c0cd2f",
+    "peak": 0.151907920837402,
+    "positive_at_minus3db": {
+      "cross": 0.924152446097006,
+      "difference_rms": 0.00898333443469634,
+      "drops": 0,
+      "frames": 40960,
+      "peak": 0.112996503710747,
+      "rms_l": 0.0233862862734655,
+      "rms_r": 0.0225515327001139
+    },
+    "scope": "actual detached Godot Dummy local nonpositional stereo and volume attenuation; no device, actual alley/game placement or physical weather model",
+    "stopped": {
+      "cross": 0.0,
+      "difference_rms": 0.0,
+      "drops": 0,
+      "frames": 24576,
+      "peak": 0.0,
+      "rms_l": 0.0,
+      "rms_r": 0.0
+    },
+    "wrong_muted": {
+      "cross": 0.921397358187686,
+      "difference_rms": 1.28078188169901e-06,
+      "drops": 0,
+      "frames": 45056,
+      "peak": 1.59611790877534e-05,
+      "rms_l": 3.27701564274134e-06,
+      "rms_r": 3.1556308561713e-06
+    }
+  },
+  "scope": "detached original local reusable nonpositional stereo alley-like air/drip ambience and measured local volume attenuation; no distance attenuation claim, device audition, actual alley, weather model, game placement or AAA claim; no remote write"
+}
