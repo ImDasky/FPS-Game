@@ -1,6 +1,6 @@
 # Godot pilot queue
 
-**Current allocation: four art specialists, two game specialists.** See [the active brick-standard art pass](ART-PASS.md) for exact jobs, handoff and evidence. Earlier six-lane job tables below are historical snapshots, not active assignments.
+**Current allocation: four art specialists, two game specialists.** See [current per-family map asset coverage](ASSET-COVERAGE.md) for jobs and ownership and [brick workflow](ART-PASS.md) for quality gates. Earlier six-lane job tables below are historical snapshots, not active assignments.
 
 Godot 4 is the engine for private ImDasky/FPS-Game. The source of truth is this repository and its v7 plan; this is an execution overlay, not acceptance of any upstream gate. 4.8.stable.official.6b1d9928d is verified available in the current runner; exports and target hardware are unverified. Unreal artifacts are retained as historical evidence only.
 

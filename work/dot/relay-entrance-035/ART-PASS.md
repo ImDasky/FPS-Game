@@ -1,5 +1,7 @@
 # Relay art pass · four exclusive art lanes
 
+**Current directive supersedes the entrance-only setup below:** work across different existing Relay 05 asset families and different regions. See [the per-family asset coverage queue](ASSET-COVERAGE.md). The earlier front-entrance studies remain historical QA evidence, not active shared assignments.
+
 Ben directed that four of the six agents work exclusively on original high-quality environment assets using this project's own brick flow. Direct that effort at one coherent player-eye area of Relay 05 (control-box panel, existing barred window return, and their visible junction), not four competing new levels. The known concrete chip R1/R2 HOLD, 1K all-channel material HOLD and prior stock remain intact. The current playable Godot receiver is a separate two-player source/package proof; work only on this review branch.
 
 Read the repo [instructions](../../../AGENTS.md), [manufacturing flow](../../../docs/manufacture.md), [brick control](../../../DOT-FPS-Production-v7/brick/README.md), [physical form](../../../DOT-FPS-Production-v7/Physical-Surfaces-031.md), [material response](../../../DOT-FPS-Production-v7/Material-Response-032.md), [physical assembly](../../../DOT-FPS-Production-v7/Physical-Assembly-034.md) and [Relay receiving contract](../../../Range/README.md). Use the live Godot planner; no art or human gates have been granted.

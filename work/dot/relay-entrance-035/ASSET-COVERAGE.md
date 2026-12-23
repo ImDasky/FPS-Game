@@ -1,0 +1,20 @@
+# Relay 05 — map asset coverage
+
+Ben's current direction: four artists, four independent existing-map asset families, not four edits to the same entrance. The two game agents stay on playable Godot code. This queue covers the original Relay map and grows by inventory, not by duplicating places or building arbitrary variations. No family or asset is called AAA on the basis of a screenshot; preserve original stock, collision and layout.
+
+| Family | Exclusive owner / zone | Current physical candidate | Coverage after a verified first asset |
+|---|---|---|---|
+| Doors and windows | godot_scene · front openings only | **G75:** one old barred-window inboard jamb, using real behavior of a separate folded stop and deeper frame support. Actual stock sections, reject machined slot, preserve aperture/bolts/routes. | Review other window frames, sill/head, door jamb/leaves and sympathetic trim without touching shell assets. |
+| Ground surfaces | godot_import · exterior drain steps/apron edge, away from façade | **G77:** one grounded rut/drain/apron traffic transition from the original High Signal Approach, with actual seated detail and roughness/erosion, no walkable surface or collider changes. | Check original apron/drain, compressed ruts and terrain seams; include stone/soil and plant contact evidence before larger runs. |
+| Interior industrial props | godot_plan · Signal Room rear | **G78:** one existing rear counter/enclosure with real bearing/returns and built fasteners, grounded scale and existing footprint. | Audit existing interior benches, cabinets, mounting crates and rear controls as a related family, not new prop scatter. |
+| Exterior architecture | godot_qa · rear/flank non-traversable envelope | **G79:** one Bunker slab rear roofline/eave, or existing rear parapet, with an actual seated cap/drip return. Preserve global silhouette limits, editable bounds and collision. | Rear/flank wall returns, roof caps, seams and weather transitions; keep outside ground, interior and windows scope. |
+
+The source [draft stock register](../../../Range/Modules.csv) lists Relay 05 (High signal) with 31 façade objects, 21 shell objects, 40 interior objects, four approach objects, original terrain, planting, rock and annex families. Those counts are source inventory, not shipped assets, unique meshes approved, or promised allocation. After the above families, audit remaining Annex, exterior props/signage, vegetation/clustering and distant terrain as named additional work. Exclude duplicated and off-camera parts rather than counting them as new. Keep a per-part disposition: retained with evidence, reviewed improved, held, or references missing.
+
+## Family handoff and brick quality
+
+Follow [the actual repo workflow](ART-PASS.md): locate known authored asset and useful standing-view camera; document reference rights/scale (or unknown) and one physical failure; preserve IDs and constraints; build a tiny dimensioned stock/candidate/wrong set; show textureless clay, reversed and grazing light before materials; compare actual player-eye crop and the same geometry at gameplay distance; only then apply honest weathering and prove texture, relief, scale and collision ownership on Godot transfer. No scene-wide polish, recasting the same front panel in four lanes, arbitrary realism claims, or borrowed game assets. Each worker owns original non-overlapping source/output files and has already-available independent inputs. Dot reviews convergence, integrates only supported candidates on the review branch, and leaves main untouched.
+
+## Scope continuity
+
+Earlier front concrete, sill/slot/lighting and visual QA trials are retained as methods/negative controls only. G71 proved a narrower direct sun angle could not meet both flange and surrounding-wall targets; do not keep cycling that sun. Parked G73's manufactured aggregate candidate without promoting a partially viewed result. Keep current Godot two-player packaged receiver and independent game work separate. Graphical native human play and comprehensive asset approval remain unverified.
