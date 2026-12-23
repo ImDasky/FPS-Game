@@ -1,0 +1,71 @@
+{
+  "scope": "Specialist read-only author/reuse briefs and root dependency-ready refinements; no completed assets; source/rights mandatory before creating.",
+  "briefs": {
+    "C-TABLE-001": "1.080×.720×.745 m apartment dining table; 26 mm solid top, four tapered legs and shouldered aprons. Wrong lift top +18 mm. Original ash/end grain, one 1K atlas, underside void; static proxy, ≤4000/1300 tris at 8m trial.",
+    "C-SOFA-001": "1.62×.84×.81 m two-seat loveseat, .447 m seat, 18mm cushion seam, real piping/raised feet. Wrong body +22mm off four feet. Woven fabric/wood, separate static proxy preserves toe; ≤9000/2800, 2K, 9m trial.",
+    "B-BENCH-001": "1.76×.61×.835 m plaza bench, .452m seat, real 7mm slat gaps and two folded yokes. Wrong +16mm slat; weathered wood/coated steel, static seat/back/legs preserve void; ≤5500/1750, 14m, 2K.",
+    "B-BOLLARD-001": "Inert round .178m body, .91m tall, .208m shoe with actual seat; +17mm wrong lift. Original coated finish and real chips; static proxy no wider than shoe, no safety rating. ≤2000/600, 18m, 1K.",
+    "C-SHELVING-001": "Conditional exact A10/G218 original rack, separate authored room/receiving fixture. Need actual static rack/aisle clear and blocked controls, measured LOD/budget, topology/scale and fitted 1.55m preview. Prior 9600 tris and 72 slots source-only, no new asset count until full gates.",
+    "D-SIDEWALK-001": "2×4 m municipal concrete, +100mm provisional grade, .2m curb pocket, two physically seated slab panels 6–8mm actual joint; longitudinal ends exact. Wrong +20mm slab and painted flat joint. Separate level approved fixture collider, 2K PBR, boundary-locked far mesh.",
+    "D-CURB-001": ".2×4m four dressed limestone blocks, mate road 0 and sidewalk +100mm provisional; exact ends and footing. Wrong +12mm block lift / planar reject. Authored stone/bed shared 1K atlas, visual-only unless separately verified support.",
+    "I-ROCK-001": "Original folded clinker shelf from named Ash court reference, nominal 1.2×1.1m coupon, ~.397m exposed above grade, three buried seats. +.480m rigid lift failure. Locked forward/oblique 1.55m eye at 4m, original 2K and near/far preserve crest; no route auto-collision.",
+    "D-GRATE-001": "Conditional exact G160 508×137mm 38-slot visual grate, detached .300×4m edge coupon station 2.0m. Repeat 52/20 contacts and direct void rays; wrong +26mm lift and flat filled, original shallow hold retained. No art collider; separate approved level support fixture only.",
+    "D-MANHOLE_COVER-001": "Conditional original G167 cap/ring, detached 1.5×4m host station2m below grade. Repeat 192+144 seats, +28mm lift and no-pockets negative, native near/far and repeat join. Visual-only plus approved closed support fixture; no live road or operation.",
+    "K-BRICK-001": "ambientCG Bricks085 CC0 Surface Photogrammetry vendor ~2.4×1.2m. Count actual courses/joints, rectangular 2K long-edge UV; separate clay-only height 4–8mm authored specimen, full normal flat. Verify bond tile phases and flat reject/native roles.",
+    "K-PLASTER-001": "Poly Haven Painted Plaster Wall by Amal Kumar, public CC0 photo-based 2m. Local authored 3–6mm real plaster lip over backing, matte, no paint thickness overstatement; same-light seated/graze/flat. True 2K role/seam check.",
+    "K-ASPHALT-001": "ambientCG Asphalt033 CC0 photo-height ~2.5m dry charcoal. Measure actual small clasts, 1–3mm authored physical coupon only; .5m wrong repeat and false wet response. Native 2K role/tile.",
+    "K-METAL-001": "Original 1m authored weathered galvanized sheet, real exposed metal mask and opaque matte deposits, no giant random zinc grain or vendor imagery; moving/reversed light and all-metal foil reject. Separate original 2K roles, native region proof.",
+    "K-WOOD-001": "ambientCG Planks021 CC0 Surface Photogrammetry ~1.4m utility plank, dry rough-sawn distinct from doors/trim. Measured board widths and face/end cuts, four-board tile, wrong grain direction and varnish; actual 2K role and native fit.",
+    "O-ELIGHT-001": "Original detached native downward SpotLight3D, 5m mount, provisional 45°/10–12m, fixed GL ambient/exposure, on/off/aimed-away and near/far blocker. Real desktop pixels required, no GI or production claim.",
+    "N-OUT-001": "Original 32s stereo/48k PCM16 diffuse urban bed, deterministic source without voices/recordings. Native local nonpositional WAV loop, 20ms silence wrong, waveform and observed audible wraps. Dummy only data if no hardware.",
+    "N-HUM-001": "Original 12s mono/48k PCM16 generic fictional electrical-like local ambience, one AudioStreamPlayer3D, exact loop and near/far settings, wrong 2D bypass. Actual hardware audition held until device; no operational recording.",
+    "N-WIND-001": "Original 24s mono/48k PCM16 sheltered corner gust, periodic filtered noise and smooth gust envelope distinct from diffuse OUT/HUM, one local spatial test; 2/6/12m and cutoff, wrong steady bed/hard gap. Audible wraps and native waveform, no wind physics.",
+    "R-LIGHT-001": "Concept-only controlled actual Blender study of exact G161 A07 original pendant: same material/pivot/camera/lighting except neutral vs low key/fill; flat/underexposed reject. Distinct study, no O prefab credit.",
+    "A-CEILING-001": "4×4m modular service ceiling, physically formed slab underside and closed perimeter return. Identity corner pivot/grid mates, matched clay/finish/topology and wrong gap, appropriate isolated LOD/import.",
+    "F-TWISTED_METAL-001": "Original inert fictional bent-sheet debris art, real thickness and rolled/torn edge, plausible exposed metal and matte coating. Wrong flat texture control, isolated bounded proxy only and actual near/far native evidence."
+  },
+  "queues": {
+    "01": [
+      "A-WALL-002",
+      "A-INT-001",
+      "A-CORNER-001",
+      "A-FND-001",
+      "A-CEILING-001"
+    ],
+    "02": [
+      "B-BENCH-001",
+      "B-BOLLARD-001",
+      "C-TABLE-001",
+      "C-SOFA-001",
+      "C-SHELVING-001"
+    ],
+    "03": [
+      "K-BRICK-001",
+      "K-PLASTER-001",
+      "K-ASPHALT-001",
+      "K-METAL-001",
+      "K-WOOD-001"
+    ],
+    "04": [
+      "F-CONCRETE-001",
+      "F-BRICK-001",
+      "F-WOOD-001",
+      "F-TILE-001",
+      "F-TWISTED_METAL-001"
+    ],
+    "05": [
+      "D-SIDEWALK-001",
+      "D-CURB-001",
+      "D-GRATE-001",
+      "I-ROCK-001",
+      "D-MANHOLE_COVER-001"
+    ],
+    "06": [
+      "N-OUT-001",
+      "N-HUM-001",
+      "O-ELIGHT-001",
+      "R-LIGHT-001",
+      "N-WIND-001"
+    ]
+  }
+}
