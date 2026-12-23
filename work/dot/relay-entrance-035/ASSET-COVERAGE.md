@@ -61,3 +61,9 @@ Stages: editable Blender and headless Godot checks for standalone assets; no pro
 - G172 exterior service vent kit verifies true sleeve depth and 60 open angled paths through baffles in native Godot. It is standalone; all plausible existing stock openings surveyed by G182 lacked the required clear seat/cavity. Kit `4c163e582f5a2b69402d7d708ecc1e980adcfe7cb4ff6c941410adbbd9263078`.
 - G175 maintenance trolley is a separate interior prop with 130 editable parts, physical metal trays and four seated wheels, compared against the deliberately floated cart. Exact source kit `d5d164541a1807013362ab44e062e371866cc102238c036b0955716fe6bfab52`; use near source unchanged while G186 tests an 8 m LOD, not platform performance.
 - G178 precast tactile inset models 80 continuous cast domes and a fitted mortar bed. Authored metric demo and no certification or scene claim. Cold native 400 dome and 198 seating checks. Exact kit `b92838849d29e8040de9cf63ff6ae04edbca788add1a6d3f24ee75019b2e11d2`.
+
+## 04:42 UTC · finish and reuse scope
+
+- G184 original steel personnel door: 45 mm leaf, physical recessed panel and backing; editable 17-mesh master, fresh Godot 1,916 triangle/PBR readback. Authored standard demo only, not a side door claim for original Relay. Kit `c4ca209bd6630c74f366c60f69a19df85b3362c4bcf637b95689585ee8afab77`.
+- G187 original clipped herringbone repair: 31 modeled units, 21 fitted cuts and three full-unit mesh prototypes shared among 10 placements. Cold Godot verifies dual contacts, actual recessed joints and instancing. Kit `a9f29a4eb104cf1dfb98456b2ff4f1026d0ef70a3fc05776056b79128c579ca8`.
+- G186 separate 8 m middle-distance trolley: 20,656→9,752 native triangles with matched standing silhouette and same seat bounds. Close wrong-use control fails. Do not replace near LOD0 or infer general GPU savings. Candidate kit `5f95b67ca53c98d90de345928b42c5b8d5a06c9ea0eb8509dcac8ce659d0b905`.
