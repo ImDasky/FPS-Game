@@ -1,0 +1,3 @@
+# Map 001: Urban Conflict 001
+
+[Foundation](FOUNDATION.md) · [Manifest audit](manifest/index.json). Baseline 1,067 unique reserved deliverables; 87 extra prefab assemblies and 7 demonstration scenes; none counted approved or integrated yet. Actual results update a registry entry only on evidence. Preserve prior Relay work. Six independent Wave 0/1 owner lanes. Every work item must be safe, original fictional game-only work.
