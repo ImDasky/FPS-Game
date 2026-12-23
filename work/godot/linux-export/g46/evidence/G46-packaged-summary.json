@@ -1,0 +1,140 @@
+{
+  "task": "G46",
+  "receiver": "4901f8f5c66e9c969b442ec3aea746e37d8a96c77caaced5ca68c8c16ab859d0",
+  "normal": {
+    "native_two_clients_joined_default": true,
+    "teams_to_actual_authored_side": true,
+    "cameras_owned": true,
+    "admitted_native_teams": {
+      "417903388": 1,
+      "449116334": 2
+    },
+    "no_test_autoload": true,
+    "shutdown": "controlled stop of idle bootstrap, not gameplay completion"
+  },
+  "normal_audit": {
+    "admission_ledger_present": true,
+    "authority_motion_present": true,
+    "autoload_keys": [],
+    "code": 0,
+    "config_keys": 8,
+    "default_main_setting_present": true,
+    "driver_present": false,
+    "expected": "production",
+    "main_scene_present": true,
+    "override_present": false,
+    "slot_handoff_present": true,
+    "world_scene_present": true
+  },
+  "diagnostic_arms": [
+    {
+      "main": "res://receiving/relay_game.tscn",
+      "observed_ids": [
+        1582072508,
+        1903376088
+      ],
+      "rounds": [
+        {
+          "round_id": 1,
+          "winning_team": 2,
+          "scoring_peer": 1903376088,
+          "capture_tick": 280,
+          "reset_id": 1,
+          "pose_frame": 94,
+          "score_receipts": 2,
+          "reset_receipts": 2
+        },
+        {
+          "round_id": 2,
+          "winning_team": 1,
+          "scoring_peer": 1582072508,
+          "capture_tick": 569,
+          "reset_id": 2,
+          "pose_frame": 190,
+          "score_receipts": 2,
+          "reset_receipts": 2
+        }
+      ],
+      "old_round_intents_discarded": 1,
+      "old_round_results_ignored": 1,
+      "within_round_old_intents_discarded": 2,
+      "same_enet_session": true,
+      "third_round_started": false,
+      "accepted_teams": {
+        "1582072508": 1,
+        "1903376088": 2
+      },
+      "teams_by_sorted_slot": [
+        1,
+        2
+      ],
+      "accepted_ready_order": [
+        1582072508,
+        1903376088
+      ],
+      "same_client_rosters_and_team_hud": true,
+      "lobby_revisions": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "final_lobby_empty": true
+    },
+    {
+      "main": "res://receiving/relay_game.tscn",
+      "observed_ids": [
+        681955860,
+        1144077073
+      ],
+      "rounds": [
+        {
+          "round_id": 1,
+          "winning_team": 2,
+          "scoring_peer": 681955860,
+          "capture_tick": 280,
+          "reset_id": 1,
+          "pose_frame": 94,
+          "score_receipts": 2,
+          "reset_receipts": 2
+        },
+        {
+          "round_id": 2,
+          "winning_team": 1,
+          "scoring_peer": 1144077073,
+          "capture_tick": 569,
+          "reset_id": 2,
+          "pose_frame": 190,
+          "score_receipts": 2,
+          "reset_receipts": 2
+        }
+      ],
+      "old_round_intents_discarded": 1,
+      "old_round_results_ignored": 1,
+      "within_round_old_intents_discarded": 2,
+      "same_enet_session": true,
+      "third_round_started": false,
+      "accepted_teams": {
+        "1144077073": 1,
+        "681955860": 2
+      },
+      "teams_by_sorted_slot": [
+        2,
+        1
+      ],
+      "accepted_ready_order": [
+        1144077073,
+        681955860
+      ],
+      "same_client_rosters_and_team_hud": true,
+      "lobby_revisions": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "final_lobby_empty": true
+    }
+  ],
+  "evidence_sha256": "326f403b9e84112271fa3a2e21d6ab84149f0e5a0868095423f9154e7740e4c1"
+}

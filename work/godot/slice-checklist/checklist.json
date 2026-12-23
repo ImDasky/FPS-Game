@@ -1,0 +1,139 @@
+{
+  "schema": "g47.vertical-slice-checklist.v1",
+  "review_revision": "d5328dd44891cd542bb5f4b8fc8dabb9635ff074",
+  "candidate_count": 1,
+  "candidate": {
+    "map": "Relay",
+    "map_count": 1,
+    "manifest_sha256": "4901f8f5c66e9c969b442ec3aea746e37d8a96c77caaced5ca68c8c16ab859d0",
+    "default_scene": "res://receiving/relay_game.tscn",
+    "candidate_scope": "Godot source, scripted native input, private IPv4 loopback, two clients"
+  },
+  "scope_verified": true,
+  "full_vertical_slice_complete": false,
+  "formal_approvals_created": false,
+  "v7_gates_accepted_by_this_validator": [],
+  "checks": [
+    {
+      "id": "default_map_and_source_identity",
+      "status": "verified_support",
+      "v7": [
+        "F02",
+        "N01",
+        "M02"
+      ],
+      "observed": "One immutable G44 manifest and one authored Relay receiver; host starts configured default."
+    },
+    {
+      "id": "two_clients_and_team_lobby",
+      "status": "verified_support",
+      "v7": [
+        "N02",
+        "N05",
+        "M12"
+      ],
+      "observed": "Three actual loopback processes; both Ready orders agreed on accepted team, authored side and HUD owner."
+    },
+    {
+      "id": "two_scored_rounds_and_checkpoint",
+      "status": "verified_support",
+      "v7": [
+        "M04",
+        "M06",
+        "M07",
+        "M12"
+      ],
+      "observed": "Team 2 then Team 1, two peer score/reset receipts each, fresh round IDs and stale inputs/results ignored."
+    },
+    {
+      "id": "blocked_route_and_ordinary_leave",
+      "status": "verified_support",
+      "v7": [
+        "M03",
+        "M04",
+        "M06",
+        "N04"
+      ],
+      "observed": "Physical obstruction produced zero score and zero reset, normal terminal. Intermission departure preserved 0:1 and canceled round two."
+    },
+    {
+      "id": "human_review",
+      "status": "not_verified",
+      "v7": [
+        "F01",
+        "M01",
+        "M09",
+        "M10",
+        "S03"
+      ],
+      "missing": "Human unaided route/cue and gameplay decisions; automated source evidence is not a signed receipt."
+    },
+    {
+      "id": "graphical_review",
+      "status": "not_verified",
+      "v7": [
+        "F06",
+        "F08",
+        "S01",
+        "S03"
+      ],
+      "missing": "Reviewed native graphical player-eye source for this pin; headless node/HUD observations are not pixels."
+    },
+    {
+      "id": "shipping_match_win_rules",
+      "status": "not_verified",
+      "v7": [
+        "F01",
+        "M04",
+        "M06",
+        "M12"
+      ],
+      "missing": "Per-round capture is proven; complete match result policy (timer, multi-round win/tie/end rules) not proven."
+    },
+    {
+      "id": "capacity_and_performance",
+      "status": "not_verified",
+      "v7": [
+        "F04",
+        "N03",
+        "N06",
+        "N07",
+        "M08",
+        "M10",
+        "S02"
+      ],
+      "missing": "No 20-player Relay run or approved hardware/network/tick budgets; detached 20-seat lobby does not count."
+    },
+    {
+      "id": "combat_and_respawn",
+      "status": "not_verified",
+      "v7": [
+        "C01",
+        "C06",
+        "C10",
+        "M05",
+        "M06"
+      ],
+      "missing": "No verified weapon, damage/death or safe respawn. Post-capture checkpoint is not a death respawn."
+    },
+    {
+      "id": "exact_candidate_package",
+      "status": "not_verified_by_these_receipts",
+      "v7": [
+        "F03",
+        "S04"
+      ],
+      "missing": "G44/G45 receipts are source only; older package or any future G46 release requires separate exact-pin evidence."
+    }
+  ],
+  "input_sha256": {
+    "evidence/root-g44-receiver.json": "4e7a1b9460926f97f293b6eb7b05fbc354dcff11bd3ba0091177c9db50dacdb7",
+    "evidence/G44-compact.json": "f236413ad017cb671ddaa82b890b4e35d5b3fccc1149b27f15c302cfcba9a5bf",
+    "evidence/g45-live-orders-audit.json": "1f5ade01b2ca5dbffd2a14fc5f721ec661cd02739c209f67801e6073da10c8ab",
+    "evidence/g45-controls-audit.json": "60243242b691282f22e995b2c8c4aca8c70371127558b097f7958d095802b4ab",
+    "launcher/source_manifest.json": "4901f8f5c66e9c969b442ec3aea746e37d8a96c77caaced5ca68c8c16ab859d0",
+    "game/project.godot": "8069e6938be52056f49cccf5b2231a54a6840b8a76a169bb62da166dfd219a91",
+    "game/receiving/relay_game.tscn": "371c50665be1a3fde47e7e18c5b9f1b6a355c9271192780eaf06135771bc084f",
+    "game/scenes/relay_slice.tscn": "5502dda0d7aec2dce03c1f241e2eb14e678e2e865987b5c6b0a37b3d203e2e27"
+  }
+}

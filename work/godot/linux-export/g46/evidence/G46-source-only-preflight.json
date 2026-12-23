@@ -1,0 +1,82 @@
+{
+  "task": "G46",
+  "state": "clean source-only preflight; no executable launched or package built",
+  "scope": {
+    "baseline_hash": "4b52935481f0c4940003588152e1b01cc5c7faeb3d2a5d8c25d70fff48814b73",
+    "candidate_hash": "4901f8f5c66e9c969b442ec3aea746e37d8a96c77caaced5ca68c8c16ab859d0",
+    "baseline_count": 16,
+    "candidate_count": 18,
+    "added": {
+      "lobby/admission_ledger.gd": "24021458144ff07423349c6819b4d225f333b6fd9478c5d146b898a163bea1ba",
+      "authority_prep/relay_seat_handoff.gd": "fcc98a24a3a0d9d6465d067f6e8f36cf6d4531cf5cb67384eecda04116718397"
+    },
+    "modified": {
+      "authority_prep/relay_round_link.gd": "b60275140f6eed56eb46c861fd08ac5e16b958eb097ad7d4adf00113594aca36",
+      "receiving/relay_game.gd": "d53fd14a95040a3d3acb4db13911506b6170e7063e9a6ec2999bc08afdf1e830"
+    },
+    "removed": [],
+    "byte_identical_runtime_files": [
+      "authority/relay_objective_authority.gd",
+      "authority/relay_objective_wire.gd",
+      "authority/relay_round_objective_wire.gd",
+      "authority_prep/relay_session.gd",
+      "interactive/relay_local_view.gd",
+      "interactive/relay_remote_avatar.gd",
+      "movement_probe/relay_epoch_motion_link.gd",
+      "objective/relay_objective.gd",
+      "player/relay_checkpoint.gd",
+      "player/relay_player.gd",
+      "player/relay_player.tscn",
+      "project.godot",
+      "receiving/relay_game.tscn",
+      "scenes/relay_slice.tscn"
+    ],
+    "native_input_driver_unchanged": "2d79ec3e5ad979369e8aae81c28906534c38ae822cab22cd5d1d2c6b285dd391",
+    "source_runner": "04ca01096707c922920fd248aff9d6e3446fce2bf3fb3d62b684727a33f382f4"
+  },
+  "production_files": [
+    "authority/relay_objective_authority.gd",
+    "authority/relay_objective_wire.gd",
+    "authority/relay_round_objective_wire.gd",
+    "authority_prep/relay_round_link.gd",
+    "authority_prep/relay_seat_handoff.gd",
+    "authority_prep/relay_session.gd",
+    "export_presets.cfg",
+    "interactive/relay_local_view.gd",
+    "interactive/relay_remote_avatar.gd",
+    "lobby/admission_ledger.gd",
+    "movement_probe/relay_epoch_motion_link.gd",
+    "objective/relay_objective.gd",
+    "player/relay_checkpoint.gd",
+    "player/relay_player.gd",
+    "player/relay_player.tscn",
+    "project.godot",
+    "receiving/relay_game.gd",
+    "receiving/relay_game.tscn",
+    "scenes/relay_slice.tscn"
+  ],
+  "test_only_files": [
+    "authority/relay_objective_authority.gd",
+    "authority/relay_objective_wire.gd",
+    "authority/relay_round_objective_wire.gd",
+    "authority_prep/relay_round_link.gd",
+    "authority_prep/relay_seat_handoff.gd",
+    "authority_prep/relay_session.gd",
+    "export_presets.cfg",
+    "interactive/relay_local_view.gd",
+    "interactive/relay_remote_avatar.gd",
+    "lobby/admission_ledger.gd",
+    "movement_probe/relay_epoch_motion_link.gd",
+    "objective/relay_objective.gd",
+    "player/relay_checkpoint.gd",
+    "player/relay_player.gd",
+    "player/relay_player.tscn",
+    "project.godot",
+    "receiving/relay_game.gd",
+    "receiving/relay_game.tscn",
+    "scenes/relay_slice.tscn",
+    "verify/relay_native_driver.gd"
+  ],
+  "runtime_export_attempted": false,
+  "same_pinned_game_except_diagnostic_autoload": true
+}
