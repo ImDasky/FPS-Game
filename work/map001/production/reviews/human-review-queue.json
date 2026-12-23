@@ -1,0 +1,27 @@
+{
+  "effective_utc": "2026-12-23T15:58:12Z",
+  "visual_reviewer": "Ben",
+  "definition": "Submit actual screenshot for each distinct completed candidate; audio uses genuine waveform/playable audio. Technical gates and rubric remain independent. Record feedback against exact revision; no human approval inferred. Production must not pause for asynchronous review. User-visible per-asset submissions are separate from recurring 30-minute production reports. No merge to main without Ben's explicit approval of exact revision.",
+  "queue": [
+    {
+      "asset_id": "A-WALL-001",
+      "stage": "HELD_PREVIEW_SHARED",
+      "reviewer": "Ben",
+      "human_decision": null,
+      "preview": "A-WALL-001-Held-Standing-Formed.png",
+      "sha256": "86cfee428d4b4a924249e2cc4bc3b4bbfeb5f43a36c29e714d9f4bc0b773550b",
+      "sent_utc": "2026-12-23T15:58:20Z",
+      "note": "Internally held; not an approval request."
+    },
+    {
+      "asset_id": "N-HUM-001",
+      "stage": "REVIEW_SUBMITTED",
+      "reviewer": "Ben",
+      "human_decision": null,
+      "preview": "previews/N-HUM-001/waveform.png",
+      "asset_commit": "49d15a9e70902145f55ab92ae7275d6bba030482",
+      "sent_utc": "2026-12-23T15:59:03Z",
+      "technical_gate": "native exact PCM, loop data and Dummy pass, actual audio-device/host hold"
+    }
+  ]
+}
