@@ -1,5 +1,7 @@
 # Relay 05 — map asset coverage
 
+**Deliverable per family: a reusable map kit asset, not an isolated still.** Follow [the editable-master and Godot handoff standard](ASSET-HANDOFF.md). Relay is the stock fit and scale test. The packaged playable graybox has not adopted these candidates.
+
 Ben's current direction: four artists, four independent existing-map asset families, not four edits to the same entrance. The two game agents stay on playable Godot code. This queue covers the original Relay map and grows by inventory, not by duplicating places or building arbitrary variations. No family or asset is called AAA on the basis of a screenshot; preserve original stock, collision and layout.
 
 | Family | Exclusive owner / zone | Current physical candidate | Coverage after a verified first asset |
@@ -18,3 +20,5 @@ Follow [the actual repo workflow](ART-PASS.md): locate known authored asset and 
 ## Scope continuity
 
 Earlier front concrete, sill/slot/lighting and visual QA trials are retained as methods/negative controls only. G71 proved a narrower direct sun angle could not meet both flange and surrounding-wall targets; do not keep cycling that sun. Parked G73's manufactured aggregate candidate without promoting a partially viewed result. Keep current Godot two-player packaged receiver and independent game work separate. Graphical native human play and comprehensive asset approval remain unverified.
+
+G75 windows local Blender pass; G84 mapping is exact shared G14 node `StockArchitecture/StockFacade/Facade_007`, replacing only the 108-triangle original +X jamb component, not the rest of the 864-triangle batch. Ground G77 visible Drain Steps host passed native headless import, parked obscured rut; G87 turns the passing ground sample into an editable local-origin edge kit plus second existing-fit check. G78 cabinet and G79 rear eave continue independently. No default art adoption or binary publication.
