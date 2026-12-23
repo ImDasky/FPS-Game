@@ -5,13 +5,14 @@
   "queue": [
     {
       "asset_id": "A-WALL-001",
-      "stage": "HELD_PREVIEW_SHARED",
+      "stage": "REVISION_REQUIRED",
       "reviewer": "Ben",
-      "human_decision": null,
+      "human_decision": "REJECTED_FIRST_PASS",
       "preview": "A-WALL-001-Held-Standing-Formed.png",
       "sha256": "86cfee428d4b4a924249e2cc4bc3b4bbfeb5f43a36c29e714d9f4bc0b773550b",
       "sent_utc": "2026-12-23T15:58:20Z",
-      "note": "Internally held; not an approval request."
+      "note": "Ben agrees that the first pass is not finished. The visual/geometry repair is in progress, no approval. Exact first-pass recovery package saved.",
+      "decision_utc": "2026-12-23T16:01:19Z"
     },
     {
       "asset_id": "N-HUM-001",
@@ -23,5 +24,6 @@
       "sent_utc": "2026-12-23T15:59:03Z",
       "technical_gate": "native exact PCM, loop data and Dummy pass, actual audio-device/host hold"
     }
-  ]
+  ],
+  "nonvisual": "Send actual playable WAV for audio; keep waveform and other validation evidence in registry."
 }
