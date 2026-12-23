@@ -1,0 +1,84 @@
+{
+  "as_of": "2026-12-23T15:43:00Z",
+  "scope": "Review-only candidates, no counts or new asset",
+  "agent02": {
+    "conditional": [
+      [
+        "C-LAMP_FIXTURE-001",
+        "G161 A07 task pendant",
+        "Needs Map001 host/headroom/LOD/no-collision disposition and actual matched preview"
+      ],
+      [
+        "C-SHELVING-001",
+        "G218 A10 rack",
+        "Needs static rack/aisle collision and LOD/Map001 preview"
+      ],
+      [
+        "C-COMPUTER_ELECTRONICS-001",
+        "G109 A03 console",
+        "Needs clean standalone launch/evidence, host and collider, LOD"
+      ]
+    ],
+    "excluded": [
+      "G133 A05 not clock",
+      "G175 A08 not retail cart/bike",
+      "G229 A11 not hydrant"
+    ],
+    "verified": "60 actual original Blender and 16 packaged PNGs matched historical evidence; no new native tests."
+  },
+  "agent05": {
+    "conditional": [
+      [
+        "D-GRATE-001",
+        "G160",
+        "New 4m-grid host/repeat, clear collision/LOD, full-player distance preview"
+      ],
+      [
+        "D-MANHOLE_COVER-001",
+        "G167",
+        "Ground socket grade, collision/Lod native and contextual preview"
+      ],
+      [
+        "D-SIDEWALK-001",
+        "G187",
+        "Method only, full 4×2 compatible bay, LOD and collision"
+      ],
+      [
+        "D-ROAD-001",
+        "G196",
+        "Method only, no full 8×4 repeat platform or native seam"
+      ],
+      [
+        "I-TERRAIN_TRANSITION-001",
+        "G233",
+        "Method only; source grade and host joins unverified"
+      ]
+    ],
+    "excluded": [
+      "G238 original depth gate HOLD"
+    ],
+    "verified": "Existing native and one original Blender witness per prior candidate; no new production."
+  },
+  "agent06": {
+    "available": [
+      "Godot 4.8 GL Compatibility",
+      "native WorldEnvironment/DirectionalLight3D",
+      "G161 detached task-pendant art",
+      "G216 2-seat local objective loop",
+      "G211 optional non-spatial confirmation cue Dummy audio"
+    ],
+    "not_verified": [
+      "native Map001 spatial ambient audio",
+      "functional destruction and network replication",
+      "rendered GL pixel/visibility",
+      "larger modes",
+      "target GPU performance"
+    ],
+    "minimum_fixture": "O-ILIGHT exact pendant host with one new shadowed downward SpotLight; same camera on/off/reversed controlled scene; actual graphical acceptance remains separate."
+  },
+  "agent03": {
+    "source": "ambientCG Concrete045 CC0 ~2×2m Surface Photogrammetry",
+    "normal_precision": "Original NormalGL is RGB16; runtime derivative RGB8 quantization median .18 deg, p95 .276; original raw preserved.",
+    "visual_dependency": "Board-formed wall concrete, not plain/paving; same tile/lighting actual visual continuity review pending. Root runs within separate authorized scope; Agent03 read-only."
+  }
+}

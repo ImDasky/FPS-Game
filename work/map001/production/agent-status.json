@@ -4,13 +4,13 @@
     "worker": "godot_qa",
     "role": "Architecture",
     "model": "gpt-6.2-astra (max), prior verified worker; current exact per-turn model not independently exposed",
-    "state": "ACTUALLY_WORKING",
+    "state": "VALIDATING",
     "asset_id": "A-WALL-001",
     "task": "4m residential brick exterior solid bay, UV trim and physical mortar",
     "assigned_at_utc": "2026-12-23T15:31:20Z",
     "task_start_utc": "2026-12-23T15:31:20Z",
-    "last_observed_utc": "2026-12-23T15:33:30Z",
-    "last_observation": "Read exact source and verified local Blender/Godot and brick reference; isolated write scope check underway.",
+    "last_observed_utc": "2026-12-23T15:43:00Z",
+    "last_observation": "Actual original near/far GLB and editable source produced; native two-bay gates first passed, UV seam negative found and targeted correction underway.",
     "measured_completion": null,
     "next_three": [
       "A-WALL-002",
@@ -32,8 +32,8 @@
     "task": "residential dining chair with fitted joints and grounded feet",
     "assigned_at_utc": "2026-12-23T15:31:24Z",
     "task_start_utc": null,
-    "last_observed_utc": "2026-12-23T15:33:30Z",
-    "last_observation": "Read-only scope confirmed; read-only preparation only, no created chair.",
+    "last_observed_utc": "2026-12-23T15:43:00Z",
+    "last_observation": "Read-only scope; dimensioned original chair brief + six existing prop reuse audit, no constructed asset.",
     "measured_completion": null,
     "next_three": [
       "B-BENCH-001",
@@ -44,7 +44,7 @@
     "recent_commit_refs": [],
     "preview_links": [],
     "blockers": [
-      "Read-only scope confirmed; read-only preparation only, no created chair."
+      "Read-only scope; dimensioned original chair brief + six existing prop reuse audit, no constructed asset."
     ]
   },
   {
@@ -57,8 +57,8 @@
     "task": "exposed cast concrete full PBR, real pores and measured material scale",
     "assigned_at_utc": "2026-12-23T15:31:25Z",
     "task_start_utc": null,
-    "last_observed_utc": "2026-12-23T15:33:30Z",
-    "last_observation": "Assignment delivered; explicit current write permission and material-source capability not yet confirmed.",
+    "last_observed_utc": "2026-12-23T15:43:00Z",
+    "last_observation": "Agent scope read-only; Dot independently acquired official CC0 source and authored actual seam derivative/native material in root-owned intake. Four 2K native map readbacks matched; actual clean visual proof remains in progress. Agent03 independent read-only reviewer.",
     "measured_completion": null,
     "next_three": [
       "K-BRICK-001",
@@ -69,7 +69,7 @@
     "recent_commit_refs": [],
     "preview_links": [],
     "blockers": [
-      "Assignment delivered; explicit current write permission and material-source capability not yet confirmed."
+      "Agent scope read-only; root-owned candidate separately active"
     ]
   },
   {
@@ -82,8 +82,8 @@
     "task": "detached game-art brick wall intact and fractured visual states, collision/physics control fixture",
     "assigned_at_utc": "2026-12-23T15:31:27Z",
     "task_start_utc": "2026-12-23T15:31:27Z",
-    "last_observed_utc": "2026-12-23T15:33:30Z",
-    "last_observation": "Agent acknowledged and is checking exact repository, prior brick references and authoring/render tools; no asset yet.",
+    "last_observed_utc": "2026-12-23T15:43:00Z",
+    "last_observation": "Actual editable Blender and four visual GLBs exist, closed bricks/damaged faces; fixture syntax/tooling correction and visual/native validation underway.",
     "measured_completion": null,
     "next_three": [
       "F-CONCRETE-001",
@@ -100,13 +100,13 @@
     "worker": "godot_import",
     "role": "World infrastructure vegetation",
     "model": "gpt-6.2-astra (max), prior verified worker; current exact per-turn model not independently exposed",
-    "state": "WAITING_ON_DEPENDENCY",
+    "state": "BLOCKED",
     "asset_id": "D-ROAD-001",
     "task": "4m longitudinal 8m carriageway straight modular segment, flush end seams",
     "assigned_at_utc": "2026-12-23T15:31:29Z",
     "task_start_utc": null,
-    "last_observed_utc": "2026-12-23T15:33:30Z",
-    "last_observation": "Assignment delivered; current capability and native physical road tests unconfirmed.",
+    "last_observed_utc": "2026-12-23T15:43:00Z",
+    "last_observation": "Read-only; exact road/joins/reference spec and five previous asset reuse audits, none Map001 accepted.",
     "measured_completion": null,
     "next_three": [
       "D-SIDEWALK-001",
@@ -117,7 +117,7 @@
     "recent_commit_refs": [],
     "preview_links": [],
     "blockers": [
-      "Assignment delivered; current capability and native physical road tests unconfirmed."
+      "Read-only; exact road/joins/reference spec and five previous asset reuse audits, none Map001 accepted."
     ]
   },
   {
@@ -125,13 +125,13 @@
     "worker": "godot_boot",
     "role": "VFX lighting audio integration",
     "model": "gpt-6.2-astra (max), prior verified worker; current exact per-turn model not independently exposed",
-    "state": "WAITING_ON_DEPENDENCY",
+    "state": "BLOCKED",
     "asset_id": "O-ILIGHT-001",
     "task": "warm-neutral interior light prefab with existing task-light physical art as reference, native Godot light node",
     "assigned_at_utc": "2026-12-23T15:31:32Z",
     "task_start_utc": null,
-    "last_observed_utc": "2026-12-23T15:33:30Z",
-    "last_observation": "Assignment delivered; native light test/current write scope unconfirmed.",
+    "last_observed_utc": "2026-12-23T15:43:00Z",
+    "last_observation": "Read-only; existing task-pendant art pinned, new light configuration not made; precise O/P/M/N/Q capability audit complete.",
     "measured_completion": null,
     "next_three": [
       "N-OUT-001",
@@ -142,7 +142,7 @@
     "recent_commit_refs": [],
     "preview_links": [],
     "blockers": [
-      "Assignment delivered; native light test/current write scope unconfirmed."
+      "Read-only; existing task-pendant art pinned, new light configuration not made; precise O/P/M/N/Q capability audit complete."
     ]
   }
 ]
