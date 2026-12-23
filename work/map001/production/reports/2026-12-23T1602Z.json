@@ -1,0 +1,190 @@
+{
+  "scheduled_utc": "2026-12-23T16:02:00Z",
+  "phase": "Wave 1 foundational actual production",
+  "baseline": 1067,
+  "baseline_3d": 655,
+  "completed_candidates": 1,
+  "approved": 0,
+  "integrated": 0,
+  "review_pending": 1,
+  "revision_required": 2,
+  "blocked": 3,
+  "validating": 1,
+  "ready": 29,
+  "backlog": 1031,
+  "remaining_to_approved": 1067,
+  "completion_pct_approved": 0,
+  "completion_pct_integrated": 0,
+  "assemblies_additional": {
+    "baseline": 87,
+    "approved": 0
+  },
+  "demonstrations": {
+    "baseline": 7,
+    "approved": 0
+  },
+  "new_candidate_since_previous": [
+    "N-HUM-001 native source PCM prefab and actual waveform, committed 49d15a9e70902145f55ab92ae7275d6bba030482; submitted to Ben, no approval yet"
+  ],
+  "human_review": {
+    "visual_reviewer": "Ben",
+    "nonvisual_review": "playable WAV for audio, retain waveform in evidence",
+    "A_WALL_001": "Ben explicitly confirms first-pass not finished; REVISION_REQUIRED; screenshot delivered, not approved",
+    "N_HUM_001": "actual WAV and waveform delivered; no decision yet",
+    "policy": "per-candidate review submission immediately, next task continues without waiting; 30m reports separate; never merge main without approval"
+  },
+  "agents": [
+    {
+      "id": "01",
+      "role": "Architecture",
+      "model": "Astra 6.2 Max requested/previously verified; exact current per-turn deployment not exposed",
+      "state": "ACTUALLY_WORKING",
+      "asset_id": "A-WALL-001",
+      "task_start_utc": "2026-12-23T15:31:20Z",
+      "last_activity_utc": "2026-12-23T16:01:25Z",
+      "observation": "Initial checkpoint 128147823 bytes, closed near/far meshes 61,168/8,292 tris and 2 cold native tests; held actual geometry too smooth, vertical mortar slits, mixed LOD mismatch max16.777mm. Agent repairing canonical narrow bands and local geometry. Ben confirms rejection.",
+      "progress": null,
+      "completed": [],
+      "next": [
+        "A-WALL-002",
+        "A-INT-001",
+        "A-CORNER-001"
+      ],
+      "blockers": [
+        "First-pass native/art hold; binary Git LFS not verified; native graphical render not available"
+      ],
+      "recent_commit": "651f9299c75ac66bcec2acde55ad0a4c7fe2bd28",
+      "preview": "Actual held standing and clay pair saved privately; first standing sent to Ben; source checkpoint SHA3b4f5510b3409c4bcb5867319c1dbfaec36e456058c8b5b3f0f67b56c223384f"
+    },
+    {
+      "id": "02",
+      "role": "Props/interiors/storytelling",
+      "model": "Astra 6.2 Max previously verified; current exact per-turn not exposed",
+      "state": "BLOCKED",
+      "asset_id": "C-CHAIR-001",
+      "task_start_utc": null,
+      "last_activity_utc": "2026-12-23T15:53:44Z",
+      "observation": "Completed independent actual A-WALL-001 review (real geometry confirmed; visible quality hold). Six reuse audits and five ready briefs. No prop output; worker read-only.",
+      "completed": [
+        "A-WALL-001 independent actual visual review (not new asset)"
+      ],
+      "next": [
+        "B-BENCH-001",
+        "B-BOLLARD-001",
+        "C-TABLE-001"
+      ],
+      "blockers": [
+        "Read-only worker scope"
+      ]
+    },
+    {
+      "id": "03",
+      "role": "Materials/decals",
+      "model": "Astra 6.2 Max previously verified; current exact per-turn not exposed",
+      "state": "COMPLETED",
+      "asset_id": "K-CONCRETE-001",
+      "task_start_utc": "review start 15:51; asset built by Dot root",
+      "last_activity_utc": "2026-12-23T15:59:30Z",
+      "observation": "Independent review proved held Concrete045 repeats internal ~0.667m motif. Concrete040 source peak height repeat x/y .023/.024 vs .992/.998 held. Root actual alternate 4 native channel readbacks at 1.4m pass, new 1.333mm pitch coupon render rerun raw; no OIDN build support. Worker cannot author in read-only scope.",
+      "completed": [
+        "official scan repeat audit, two real downloaded alternatives screened (not new approved asset)"
+      ],
+      "next": [
+        "K-BRICK-001",
+        "K-PLASTER-001",
+        "K-ASPHALT-001"
+      ],
+      "blockers": [
+        "read-only agent; root owns source. No final corrected visual or native graphics."
+      ],
+      "recent_commit": "9adb68b612ea7f908624fec132fb478580cfe94e"
+    },
+    {
+      "id": "04",
+      "role": "Destruction/physics/technical art",
+      "model": "Astra 6.2 Max previously verified; current exact per-turn not exposed",
+      "state": "VALIDATING",
+      "asset_id": "E-PWALL-001",
+      "task_start_utc": "2026-12-23T15:31:27Z",
+      "last_activity_utc": "2026-12-23T16:01:00Z",
+      "observation": "Reopened 37 clipped cells ordered vertices, positive volumes, zero degenerate facets after defect fix. 45/45 detached Godot checks. Real 64-spp 1152x864 clay pair proves 40.455–63.904mm modeled art cut vs flat negative. Beauty/alternate rendering. Game authority and safe reset/LOD budgets held.",
+      "completed": [],
+      "next": [
+        "F-CONCRETE-001",
+        "F-BRICK-001",
+        "F-WOOD-001"
+      ],
+      "blockers": [
+        "No production destruction system or multiplayer receiving test; binary LFS not verified"
+      ],
+      "preview": "Actual physical and flat textureless pair attached to scheduled status; not in-game"
+    },
+    {
+      "id": "05",
+      "role": "World/terrain/infrastructure",
+      "model": "Astra 6.2 Max previously verified; current exact per-turn not exposed",
+      "state": "BLOCKED",
+      "asset_id": "D-ROAD-001",
+      "task_start_utc": null,
+      "last_activity_utc": "2026-12-23T15:56:04Z",
+      "observation": "Independent A-WALL snap and mixed LOD measured mismatch; native collision tests are horizontal into wall, no grounded sidewalk fit. Dimensioned road and reuse briefs; no new road built.",
+      "completed": [
+        "mixed LOD measurement and receiving constraints (not asset)"
+      ],
+      "next": [
+        "D-SIDEWALK-001",
+        "D-CURB-001",
+        "D-GRATE-001"
+      ],
+      "blockers": [
+        "Read-only worker scope"
+      ]
+    },
+    {
+      "id": "06",
+      "role": "VFX/lighting/audio/game integration",
+      "model": "Astra 6.2 Max previously verified; current exact per-turn not exposed",
+      "state": "BLOCKED",
+      "asset_id": "O-ILIGHT-001",
+      "task_start_utc": null,
+      "last_activity_utc": "2026-12-23T15:59:10Z",
+      "observation": "Independent N-HUM exact PCM/loop passes; actual audio device/small-speaker and falloff held. Independent E-PWALL 45 checks and actual clay review, no native graphics. Existing receiver optional client-local future attachment reviewed; no Map001 host installed. Worker read-only; Dot authored audio.",
+      "completed": [
+        "N-HUM-001 technical review (root production candidate)",
+        "E-PWALL-001 detached review"
+      ],
+      "next": [
+        "N-OUT-001",
+        "O-ELIGHT-001",
+        "R-LIGHT-001"
+      ],
+      "blockers": [
+        "Read-only worker scope, actual audio device and Map001 receiving unavailable"
+      ],
+      "recent_commit": "49d15a9e70902145f55ab92ae7275d6bba030482",
+      "preview": "previews/N-HUM-001/waveform.png; actual WAV in work/map001/assets/06/N-HUM-001/production/audio"
+    }
+  ],
+  "technical": {
+    "manifest_gate": "1067 unique IDs; registry matches all category states, pass",
+    "latest_detached_imports": "Architecture 2 cold imports, destruction corrected cold import, concrete 045 and 040 native readbacks, audio corrected native import; different test scopes, no full aggregate game import rate",
+    "real_tests": "E 45/45 detached; A 36 frontal rays/4 perpendicular capsule stops/5 intentional gap rays; K 040 four exact 2K channel spot readbacks; N 576000 frames exact and Dummy actual forward wrap; mixed-LOD art gate failed",
+    "integration": "Actual small WAV and text committed; held architecture and concrete large binary source files saved privately pending LFS access, not integrated; main unchanged",
+    "storage": "held Concrete045 archive 149319678 bytes saved; A-WALL initial 128147823 bytes sealed local; LFS auth/quota unverified; no target GPU frame time",
+    "performance": "A near/far 61168/8292; E intact near/far ~189.9k/48.6k (held), no representative assembled frame time"
+  },
+  "risks": [
+    "Four specialist authoring scopes read-only; real two writable workers plus root actual material/audio work; don't call all six active.",
+    "No Godot graphics/target GPU nor real audio driver; CPU Blender evidence only. Current Blender build lacks OIDN; actual raw rerender.",
+    "GitHub LFS auth/quota unverified, small WAV and text GitHub direct, held large binaries private recovery.",
+    "No approved or integrated candidate; human review does not pause work."
+  ],
+  "next_30m": [
+    "01 finish mortar face and mixed LOD revision, native grounded seam check.",
+    "02 independent review corrected A when available; otherwise prepared prop jobs remain blocked by mode.",
+    "03 independent review Concrete040 actual final, then first ready brick material when scope allows; root active rerender.",
+    "04 save actual final plates and source, submit candidate then F-CONCRETE-001.",
+    "05 independently verify corrected mixed LOD actual profile when available; road build remains blocked.",
+    "06 independent candidate technical integration and next audio/light support when actually actionable; WAV review sent."
+  ]
+}
