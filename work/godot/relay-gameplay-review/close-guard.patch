@@ -1,0 +1,24 @@
+--- a/game/receiving/relay_game.gd
++++ b/game/receiving/relay_game.gd
+@@ -537,6 +537,10 @@
+ 		var remaining:=multiplayer.get_peers()
+ 		for peer_id in _restart_ids:
+ 			if peer_id!=id and remaining.has(peer_id):
++				# Scene membership can outlive ENet readiness during a simultaneous close.
++				var survivor := _enet.get_peer(peer_id)
++				if survivor == null or survivor.get_state() != ENetPacketPeer.STATE_CONNECTED:
++					continue
+ 				_receive_intermission_cancelled.rpc_id(peer_id,_round_id)
+ 				_log("intermission_cancelled",{"ended_round_id":_round_id,"departed_id":id,"surviving_id":peer_id})
+ 	_log("compatibility_left",{"id":id,"decision":retired,"had_seat":left,
+--- a/launcher/source_manifest.json
++++ b/launcher/source_manifest.json
+@@ -26,7 +26,7 @@
+       "source": "godot-boot/g63/game/receiving/relay_game.gd",
+       "path": "receiving/relay_game.gd",
+       "owner": "G63 compatibility before Ready",
+-      "sha256": "a3305b713d6ab5f3e331e740fc5b6201f4fa87babb09cef84ddd6b51d9f0dc6d"
++      "sha256": "ce94f55667a93aa234476e75d20ab84d38cf9dd38345ef9cca9988ba3de64754"
+     },
+     {
+       "source": "godot-boot/g29/game/scenes/relay_slice.tscn",

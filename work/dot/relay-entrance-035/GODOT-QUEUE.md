@@ -161,3 +161,16 @@ Next: confirm actual visual receiver gaps, review one opt-in Godot slice on a su
 | Player | **G156 active**, bounded ordinary simultaneous-quit replay on exact base and narrow G153 candidate. | G150 optional window on G134 passed ordered local round; stock G134 without art reproduced the closing-channel warning. G153 keeps true survivor/terminal behavior but ordinary retries did not hit the exact original timing. G144 matched guided/concealed F01 fixture staged; human field stays blank. |
 
 The actual graphical and human gate is not satisfied by a native headless test. Both seats remain local, and neither this evidence nor the previous four-client diagnostic authorizes expanded capacity. Default source, release, and main stay unchanged.
+
+## Live dispatch · 2026-12-23 03:02 UTC
+
+All six independent lanes are parked at measured gates; do not wake back up just to make another pass on the same known blocker.
+
+- **Windows/doors:** G149 ready for two separate matched graphite jamb and steel head views in graphical Godot; no common close view and no combined fitter accepted.
+- **Ground:** G139/G143/G154 held. Original support begins beyond the playable floor, the extracted excerpt leaves unsupported ground, and the baked source bump remains outside tolerance. Preserve exact source.
+- **Interior props:** G148 workbench rail closes as standalone (matched standing finish and physical contact, native PBR no collision). G157 found no real panel/post hosts inside either playable receiver. A05 could seat on a second original stock cabinet, but direct overlay would duplicate 17 existing pieces. No fake mount.
+- **Exterior architecture:** G155 holds the combined roof stage. Though shape/area fit at both cutouts, native packed normals shifted remote stock bevels by 0.54° and 0.27° on separate cold checks. Preserve the original finish and two individual kits. G137 west-wall fit remains a separate detached proof.
+- **Server:** G152 launch notes ready. Actual match still two local clients; graphics requires an authorized suitable desktop. F01 and rendered quality remain unverified.
+- **Player:** G156 verified the exact same-frame close failure in the old source and its absence under the candidate guard. G158 separately verified one scored opt-in window round and the ordinary live survivor/newcomer sequence. [Unapplied review patches](../../godot/relay-gameplay-review/README.md) pin the candidate/source. No release and no default changes.
+
+A separate source-only desktop handoff has exact verified stock (19 files) and optional window (28 files), checksum `2c87c010131eda151ef415ba351fb953b7f279e8374d8909cf83dee3c433b90d`. This branch stores evidence and unapplied patches, not binaries/assets from that private package. The 20-minute worker dispatch check pauses on these real blockers; separate status cadence remains. Next work is matched player-eye Godot captures on a graphics-capable desktop, then a real blinded F01 review before any adoption or expansion. Main remains closed to writes.
