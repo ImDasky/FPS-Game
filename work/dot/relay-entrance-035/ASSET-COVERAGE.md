@@ -67,3 +67,11 @@ Stages: editable Blender and headless Godot checks for standalone assets; no pro
 - G184 original steel personnel door: 45 mm leaf, physical recessed panel and backing; editable 17-mesh master, fresh Godot 1,916 triangle/PBR readback. Authored standard demo only, not a side door claim for original Relay. Kit `c4ca209bd6630c74f366c60f69a19df85b3362c4bcf637b95689585ee8afab77`.
 - G187 original clipped herringbone repair: 31 modeled units, 21 fitted cuts and three full-unit mesh prototypes shared among 10 placements. Cold Godot verifies dual contacts, actual recessed joints and instancing. Kit `a9f29a4eb104cf1dfb98456b2ff4f1026d0ef70a3fc05776056b79128c579ca8`.
 - G186 separate 8 m middle-distance trolley: 20,656→9,752 native triangles with matched standing silhouette and same seat bounds. Close wrong-use control fails. Do not replace near LOD0 or infer general GPU savings. Candidate kit `5f95b67ca53c98d90de345928b42c5b8d5a06c9ea0eb8509dcac8ce659d0b905`.
+
+## 05:02 UTC · standalone candidates and visual holds
+
+- G209 authored sectional loading bay, six formed panels with verified structural seats and 1,428 native opaque triangles. Exact kit `fcdc95efd0dd8b773032a1b9476d3654bcc72577b96ebdf9657d04076846ca68`.
+- G195 observation-window kit contains full editable pane construction, but portable proof only opaque frame; glass importer lost optical properties. Exact kit `0e06a1fdc143eb0a9d30e947330901560bc48cfff5ae0b25fc5a78a9cba18867`.
+- G190 folded rail shoe fits one exact existing armored-wing pose; three material maps and 21 contact samples, 6 mm negative fails. Exact standalone kit `d0fa499f1c19111f0f33608b5cc490003958c7871330fc453fa2639061e28e55`.
+- G194 washdown reel original detached assembly has two genuine winding layers and proved native bracket, hose and support. Exact kit `95a25f4759b232d329c78fab579147e678e2c1e2f6ab7f89ba15406c54df070f`.
+- G196 flush keyed asphalt source-only kit retained original wider low-angle failure and passed closer opposite clay and native resource/contact checks. Exact kit `1fdf686b3abab8c0dca28d1766f9ad416f38a568552dbf6f11ca446df183f534`. G207 boardwalk remains visually held.
