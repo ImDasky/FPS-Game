@@ -1,0 +1,152 @@
+{
+  "pass": true,
+  "source_r2_registration_sha256": "c8e7f39785d3041da330b80e0511c0be597424be9cb7aa8fc2fbfee7a541a6cf",
+  "source_published_coverage_m": [
+    2.4,
+    1.2
+  ],
+  "source_pixels_per_m": [
+    1706.6666666666667,
+    1706.6666666666667
+  ],
+  "packed_atlas_px": [
+    512,
+    384
+  ],
+  "single_full_height_warm_clay_max_fraction": 0.8899020522388059,
+  "existing_front_median_rgb": [
+    134.0,
+    89.0,
+    74.0
+  ],
+  "front_actual_nominal_region": [
+    0.178125,
+    0.069140625
+  ],
+  "regions": {
+    "front": {
+      "official_4K_clay_only_rectangles": [
+        [
+          1924,
+          1312,
+          2228,
+          1408
+        ],
+        [
+          424,
+          748,
+          728,
+          824
+        ]
+      ],
+      "atlas_px": [
+        12,
+        12,
+        316,
+        130
+      ],
+      "source_guard_warm_fraction": [
+        0.9889787946428571,
+        0.9953804347826087
+      ],
+      "source_median_rgb": [
+        [
+          134.0,
+          90.0,
+          74.0
+        ],
+        [
+          134.0,
+          91.0,
+          75.0
+        ]
+      ],
+      "unresampled_feather_overlap_px": 54,
+      "nominal_source_patch_m": [
+        0.178125,
+        0.069140625
+      ],
+      "guard_px": 8,
+      "channel_pixel_sha256": {
+        "color": "d30b66c0c71f44ab2f32f781f9f6ad14cff5afa4c8dc366a388836abdfaff7cb",
+        "normal": "b6ad7f746b030353039b3f98b1d154111d74c286b47c6246bbb8623e1fb7ac68",
+        "rough": "03ac1cf94e070fe94798474235b23b4b4b86add4b84452e57d1a6c2b71d1b9f5"
+      }
+    },
+    "back": {
+      "official_4K_px": [
+        2808,
+        1336,
+        3072,
+        1404
+      ],
+      "atlas_px": [
+        12,
+        165,
+        276,
+        233
+      ],
+      "guard_px": 8,
+      "nominal_source_patch_m": [
+        0.1546875,
+        0.03984375
+      ],
+      "channel_pixel_sha256": {
+        "color": "564048981889dcbd07e0987b4d634d60e985b2f389229463a8a4232658a48988",
+        "normal": "319c34b21a114f615feea7a4995bdda443656c568e9a1b2ce3c5f8260bc6292c",
+        "rough": "dc18ed9ade1e7f97f90bc8e44c5346060ed1618061c342557150152e27124447"
+      }
+    },
+    "heel": {
+      "official_4K_px": [
+        308,
+        1180,
+        466,
+        1248
+      ],
+      "atlas_px": [
+        301,
+        165,
+        459,
+        233
+      ],
+      "guard_px": 8,
+      "nominal_source_patch_m": [
+        0.092578125,
+        0.03984375
+      ],
+      "channel_pixel_sha256": {
+        "color": "a56f75bc5cf56c70a193e50e9b6cbfaa8efb0e03026f333450844f8848c87977",
+        "normal": "38119f180caf146e8a5d1d642248b01425aabe78c39c20079da1e677b643c63e",
+        "rough": "16c6db353066daeb13696c49085242012f675e88634bfb6223a57f301754d276"
+      }
+    },
+    "bottom": {
+      "official_4K_px": [
+        1580,
+        1036,
+        1788,
+        1100
+      ],
+      "atlas_px": [
+        12,
+        284,
+        220,
+        348
+      ],
+      "guard_px": 8,
+      "nominal_source_patch_m": [
+        0.121875,
+        0.0375
+      ],
+      "channel_pixel_sha256": {
+        "color": "b4960c59d0ef157b6fd087e570065815a569e585a9a89d950ba36e4097bc5366",
+        "normal": "5d14356850550dfc545f758eead3ac73cf00d2010f8a63de9d8f1b889571f95b",
+        "rough": "1347f1c90dca5266285bbd8038b378d2533a35a0b0fc831bed70de23dec55fa8"
+      }
+    }
+  },
+  "method": "Standard backside/heel/bottom are exact guarded vendor pixels. Metric front uses two distinct guarded clay-only photographic strips at native pixel spacing with only small local compositing and unit normal normalization in their overlap. No resampling, stretching, painted joints, or fake upscale.",
+  "license_url": "https://docs.ambientcg.com/license/",
+  "official_source_url": "https://ambientcg.com/view?id=Bricks085"
+}

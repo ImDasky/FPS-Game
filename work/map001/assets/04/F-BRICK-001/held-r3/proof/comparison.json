@@ -1,0 +1,58 @@
+{
+  "pass": true,
+  "pairs": {
+    "01_material": {
+      "same_camera_and_sampling": true,
+      "old_sha256": "fad7be55356c8c0b82c360c71d07e49f2d1a68b45a3c599e853bb4f1e89e6d6e",
+      "new_sha256": "be33f9fa9315fe122ad9d99b4d2a4d04fa1a4dd84b26b2951bb54d7d81c9318b",
+      "new_only_path_metadata_removed": true
+    },
+    "02_reverse": {
+      "same_camera_and_sampling": true,
+      "old_sha256": "2f8fab0d34020228d39987569cefad7f4e23812131cb658e84047bbc611ebb6a",
+      "new_sha256": "3f9a7e53133cd94ba3b82f374d1dc31b1b0d4c272d1a391d77ec74728822cdcc",
+      "new_only_path_metadata_removed": true
+    }
+  },
+  "luma_diagnostic": {
+    "R2": {
+      "front": {
+        "full_neutral_mean_luma": 0.47154,
+        "base_color_mean_luma": 0.401429
+      },
+      "crown": {
+        "full_neutral_mean_luma": 0.784391,
+        "base_color_mean_luma": 0.434513
+      },
+      "unchanged_broken_ceramic": {
+        "full_neutral_mean_luma": 0.474649,
+        "base_color_mean_luma": 0.474524
+      }
+    },
+    "R3": {
+      "front": {
+        "full_neutral_mean_luma": 0.463258,
+        "base_color_mean_luma": 0.391245
+      },
+      "crown": {
+        "full_neutral_mean_luma": 0.648222,
+        "base_color_mean_luma": 0.397662
+      },
+      "unchanged_broken_ceramic": {
+        "full_neutral_mean_luma": 0.474648,
+        "base_color_mean_luma": 0.474522
+      }
+    }
+  },
+  "mean_rgb_roi_change": {
+    "front": 0.039997,
+    "crown": 0.135341,
+    "unchanged_broken_ceramic": 6e-06
+  },
+  "native_checks": 16,
+  "glb_before_after_bytes": [
+    68351336,
+    3388940
+  ],
+  "scope": "Same Blender images and simple sRGB luma diagnostics, not calibrated photometry, visual approval or game screenshot."
+}
