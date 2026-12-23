@@ -1,0 +1,55 @@
+{
+  "pass": true,
+  "source_sha256": "ff027f129de9fa6a10ae48b65677e1dbb4cdbe5d0abd7563f7fe230bc727b671",
+  "engine": "4.3.2",
+  "geometry_levels": {
+    "detail": {
+      "native_mesh_count": 2,
+      "clasts_crossing_actual_saved_binder": 232,
+      "min_exposed_mm": 0.0299,
+      "median_exposed_mm": 0.3905,
+      "max_exposed_mm": 1.9735,
+      "worst_inside_binder_mm": -1.8767,
+      "proxy_inner_top_clearance_checks_m": [
+        0.086839,
+        0.08417,
+        0.084129,
+        0.068594,
+        0.09146,
+        0.097398,
+        0.060575,
+        0.064861,
+        0.074216
+      ],
+      "closed_binder_edge_incidents": 2,
+      "binder_triangles": 4396
+    },
+    "reduced": {
+      "native_mesh_count": 2,
+      "clasts_crossing_actual_saved_binder": 35,
+      "min_exposed_mm": 0.0859,
+      "median_exposed_mm": 0.812,
+      "max_exposed_mm": 1.7762,
+      "worst_inside_binder_mm": -5.5804,
+      "proxy_inner_top_clearance_checks_m": [
+        0.085784,
+        0.084024,
+        0.083149,
+        0.073984,
+        0.088573,
+        0.102001,
+        0.061083,
+        0.063248,
+        0.068374
+      ],
+      "closed_binder_edge_incidents": 2,
+      "binder_triangles": 804
+    }
+  },
+  "wrong_control": {
+    "matches_binder_section_count": true,
+    "max_actual_skin_vertex_delta_mm": 12.6169,
+    "description": "smooth-shell deliberate control removes local stagger and live aggregate geometry, not the broad original silhouette"
+  },
+  "scope": "saved editable art mesh readback only, not a real fracture event, forces, occupation or performance"
+}

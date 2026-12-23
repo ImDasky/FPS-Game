@@ -1,0 +1,158 @@
+{
+  "checks": {
+    "actual_dielectric_pbr_texture_roles_for_all_families": {
+      "detail": [
+        [
+          "Cast_Cement",
+          "Fractured_Binder",
+          "Quartz_Inclusion",
+          "Basalt_Inclusion",
+          "Ochre_Inclusion"
+        ],
+        [
+          "Cast_Cement",
+          "Fractured_Binder",
+          "Quartz_Inclusion",
+          "Basalt_Inclusion",
+          "Ochre_Inclusion"
+        ]
+      ],
+      "pass": true
+    },
+    "actual_local_LOD_switch_does_not_move_proxy": {
+      "detail": null,
+      "pass": true
+    },
+    "alternate_review_camera_changes_side": {
+      "detail": null,
+      "pass": true
+    },
+    "base_center_pivot_identity": {
+      "detail": null,
+      "pass": true
+    },
+    "default_is_decorative_no_proxy": {
+      "detail": null,
+      "pass": true
+    },
+    "detached_inset_proxy_switch_only_on_reserved_layer": {
+      "detail": null,
+      "pass": true
+    },
+    "echo_cannot_change_probe_state": {
+      "detail": null,
+      "pass": true
+    },
+    "editable_full_and_reduced_geometry_import": {
+      "detail": [
+        2,
+        2
+      ],
+      "pass": true
+    },
+    "native_detail_default": {
+      "detail": null,
+      "pass": true
+    },
+    "native_inset_positive_top_matches_safe_volume": {
+      "detail": "(-0.022, 0.067, 0.01)",
+      "pass": true
+    },
+    "one_small_authored_chunk": {
+      "detail": [
+        0.408007442951202,
+        0.194600388407707,
+        0.256659954786301
+      ],
+      "pass": true
+    },
+    "outside_private_volume_stays_clear": {
+      "detail": null,
+      "pass": true
+    },
+    "placed_at_seated_first_datum": {
+      "detail": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    "proxy_can_be_removed_no_orphan_contact": {
+      "detail": null,
+      "pass": true
+    },
+    "retains_shape_at_lower_budget": {
+      "detail": [
+        9036,
+        1504,
+        0.00181749812327325,
+        0.008407779969275
+      ],
+      "pass": true
+    },
+    "wrong_LOD_ignored": {
+      "detail": null,
+      "pass": true
+    }
+  },
+  "metrics": {
+    "detail": {
+      "high": [
+        0.199163168668747,
+        0.194600388407707,
+        0.126585274934769
+      ],
+      "low": [
+        -0.208844274282455,
+        0.0,
+        -0.130074679851532
+      ],
+      "material_names": [
+        "Cast_Cement",
+        "Fractured_Binder",
+        "Quartz_Inclusion",
+        "Basalt_Inclusion",
+        "Ochre_Inclusion"
+      ],
+      "parts": 2,
+      "registered_pbr": true,
+      "size": [
+        0.408007442951202,
+        0.194600388407707,
+        0.256659954786301
+      ],
+      "triangles": 9036
+    },
+    "engine": "4.8-stable (official)",
+    "original_glb_sha256": "11b18c8e64061579f97789f2ed49176562e885d0b62e8be894a060da6b935095",
+    "reduced": {
+      "high": [
+        0.193253368139267,
+        0.188946604728699,
+        0.124635979533195
+      ],
+      "low": [
+        -0.20706495642662,
+        0.0,
+        -0.129704102873802
+      ],
+      "material_names": [
+        "Cast_Cement",
+        "Fractured_Binder",
+        "Quartz_Inclusion",
+        "Basalt_Inclusion",
+        "Ochre_Inclusion"
+      ],
+      "parts": 2,
+      "registered_pbr": true,
+      "size": [
+        0.400318324565887,
+        0.188946604728699,
+        0.254340082406998
+      ],
+      "triangles": 1504
+    }
+  },
+  "pass": true,
+  "scope": "Clean native detached art only; no production placement, graphics, multiplayer, performance or dynamic damage simulation."
+}
