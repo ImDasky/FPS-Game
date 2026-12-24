@@ -1,0 +1,105 @@
+{
+  "asset": "K-PLASTIC-003",
+  "status": "scoped independent material finish pass, not gameplay or target hardware acceptance",
+  "observer": "Agent01 architecture; not author",
+  "source": {
+    "MAT_URB_MouldLayIvory_003.tres": "0a235290da0d3a50755b0a63f034386bd8cee74ff9d04da7f87120feccc6b95f",
+    "MouldLayFinish.gd": "dd098e9479b8955e9412ac347791984c528da268092b1f8b1732e04ef6bbc581",
+    "TEX_URB_MouldLay_003_BaseColor.png": "058bd1ea0f95feeaaf1b6dfcf90b171df9bec6a669a9b482750d842b6e41f2f9",
+    "TEX_URB_MouldLay_003_BaseColor.png.import": "d85eb5b1b780f3025a9f92ccacbc94d7650bf93fd30ca832738ffd07ea751f20",
+    "TEX_URB_MouldLay_003_NormalGL.png": "9b3b937782bab0d93e07e883037ad2d0978ceb5990ce4e4d93f7b4b2cdba7b68",
+    "TEX_URB_MouldLay_003_NormalGL.png.import": "80b510d306058b6cca718bdaeb2f75cf0ba3ae382a076de7f92db601a267e220",
+    "TEX_URB_MouldLay_003_Roughness.png": "41b3dfe1ae190ee909604b1695cc84bd20c636a11c8811e13573a4ac4866b522",
+    "TEX_URB_MouldLay_003_Roughness.png.import": "7a6f92ea0de4aeaa37aa5c77a21e08a8bbe2ebb638888c74a1bc2a14ba947da1"
+  },
+  "cold_separate_mount": {
+    "scope": "fresh import under a separate project root and arbitrary dependency path; source-exact base-mip readback for all three optical fields; producer canonical hash checked. Direct-file warnings only in diagnostic source comparison, not in shipped .tres/preset scripts.",
+    "sha256": "4b6676b6832ba193e65f2278d62dad9c1e2b907262f6936395febaad87be0bd9",
+    "source_fields": [
+      {
+        "dimensions": [
+          128,
+          96
+        ],
+        "mips_after_base": 7,
+        "native_base_mip_byte_equal": true,
+        "native_rgba_sha256": "5d9594018eb824291283af4cac7730106c620f9994ec1f0973540ff1ad50c52c",
+        "role": "albedo_texture",
+        "source": "res://test-library/surface/ivory-medium/TEX_URB_MouldLay_003_BaseColor.png",
+        "source_sha256": "058bd1ea0f95feeaaf1b6dfcf90b171df9bec6a669a9b482750d842b6e41f2f9"
+      },
+      {
+        "dimensions": [
+          1024,
+          768
+        ],
+        "mips_after_base": 10,
+        "native_base_mip_byte_equal": true,
+        "native_rgba_sha256": "eb973b94207ea434675a7d9f21794e883f46c077e21c4ef6be8b2c7d6c8f7ecb",
+        "role": "normal_texture",
+        "source": "res://test-library/surface/ivory-medium/TEX_URB_MouldLay_003_NormalGL.png",
+        "source_sha256": "9b3b937782bab0d93e07e883037ad2d0978ceb5990ce4e4d93f7b4b2cdba7b68"
+      },
+      {
+        "dimensions": [
+          1024,
+          768
+        ],
+        "mips_after_base": 10,
+        "native_base_mip_byte_equal": true,
+        "native_rgba_sha256": "8f82cc1d91ffa7d96a4850035eeb2f53f92bfd74f6ec8cda392db08c54483471",
+        "role": "roughness_texture",
+        "source": "res://test-library/surface/ivory-medium/TEX_URB_MouldLay_003_Roughness.png",
+        "source_sha256": "41b3dfe1ae190ee909604b1695cc84bd20c636a11c8811e13573a4ac4866b522"
+      }
+    ],
+    "errors": [],
+    "texture_handles_shared": true
+  },
+  "renderer": "Actual native material coupon and actual field images evaluated in Blender Cycles CPU. Source-derived, not a Godot framebuffer or base-game performance test.",
+  "inspected_images": {
+    "01-actual-case-and-material-sphere.png": "d61f825f869a0703220649a001539e01dc6edbe75af9a75f789bf3969b692f3d",
+    "02-grazing-original.png": "98622a2977e319b41e2aa61f816b719f9728e0f16152b85c6720fdf936d09bab",
+    "03-identical-smooth-wrong.png": "9c70527e2e817cdcda950f7219e5835b6386bfbfd5189a4387ca21751434dd04",
+    "04-identical-cross-axis.png": "d10f67653bd6c63f2db2c05e30c0dc7a534f8fa378c6da56b949435683c4c187",
+    "05-return-and-recess.png": "41276acc18f807fa1f0de590f40228b480b19729639d7f651655ac314c6dfb9f",
+    "06-two-tile-sheet.png": "8f03ffe7f10c1b26de87bc0ed05ea38d9a85ff945f6990bbf926cba2e5469608",
+    "07-low-light-sphere.png": "58fb8fb55318848556f5537a4ba87f5ac161bd88bc9c58559f3b3f5b25d5e7e8"
+  },
+  "crop_measurement": {
+    "bounds_fraction_yx": [
+      0.68,
+      0.9,
+      0.27,
+      0.82
+    ],
+    "authored_vs_matched_flat_mean_abs_luma_code": 0.6732054635280442,
+    "cross_vs_matched_flat_mean_abs_luma_code": 0.8775743485420904,
+    "authored": {
+      "dominant_image_difference_axis_deg_mod180": 122.47383267198144,
+      "anisotropy": 3.971223717296345
+    },
+    "cross": {
+      "dominant_image_difference_axis_deg_mod180": 78.43514933948049,
+      "anisotropy": 7.725277309068503
+    },
+    "dominant_difference_direction_separation_deg": 44.03868333250095
+  },
+  "scores": {
+    "geometry_and_silhouette_material_scope": 18,
+    "materials_and_textures": 23,
+    "realism_and_construction_detail": 18,
+    "art_direction_consistency": 14,
+    "technical_readiness": 18
+  },
+  "total": 91,
+  "threshold": 90,
+  "critical_failure": false,
+  "reasons": [
+    "Scope of geometry axis is physical surface relief and transfer over a real compound-radius molded witness; no separate prop credit. Submicron RMS source and correct normals, not a claim that macroscopic displacement exists.",
+    "The hand-sized protected ivory surround looks like intact opaque hard satin plastic at normal inspection. The broad reflected light turns through the rim; in the 26mm grazing shot, R2 keeps weak coherent draw direction and the R1 chalked/combed brush pattern is gone. Smooth wrong material loses those passes and the native cross-axis control visibly changes their direction. No baked shadow or distress is standing in for relief.",
+    "Two-repeat sheet has no visible hard join at this viewing distance and low-light remains readable. It is not a universal look for a room-sized wall or proof of target-device minification. Small differences are intentionally subtle; below that scale other housing construction must sell the object.",
+    "Original sources and reproducible metric UV rules, correct per-field mip levels, bounded nonmetal settings and actual relocated native load are solid. Intended projected scale and artist-authored optical parameters are not certified measurements from a manufactured resin, and a native target framebuffer and GPU frame-time remain unmeasured."
+  ],
+  "scope": "Reusable original molded hard plastic finish only, properly scaled metric UVs with valid tangents, small intact architectural cover/device housings. No clearance for game rendering, specific real polymer, unrelated props, no frame-time statement or authorization for main."
+}

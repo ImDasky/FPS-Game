@@ -1,0 +1,237 @@
+{
+  "01-actual-case-and-material-sphere": {
+    "sha256": "d61f825f869a0703220649a001539e01dc6edbe75af9a75f789bf3969b692f3d",
+    "meaning": "Actual completely backed non-functional moulded test fascia, original quiet ivory draw-grain and native 26mm sphere.",
+    "graphical_source": "Blender CPU Cycles of actual Godot-returned meshes and original imported maps. Not a Godot device frame.",
+    "render_samples_max": 144,
+    "seed": 63477,
+    "actual_ortho_width_m": 0.1420000046491623,
+    "camera_world": [
+      0.09099999815225601,
+      -0.13199999928474426,
+      0.11699999868869781
+    ],
+    "camera_quaternion": [
+      0.8498889207839966,
+      0.43177545070648193,
+      0.13682806491851807,
+      0.26932668685913086
+    ],
+    "world_strength": 0.33000001311302185,
+    "lights": [
+      "soft broad key",
+      "cool long edge",
+      "warm rear field"
+    ],
+    "native_meshes_visible": {
+      "coupon": "2f65cd82577fdd7a7621ae636c249f62cd357f19581575e0e13115371514b055",
+      "sphere": "3b5cebcfa9c786016a3a70028645d653797f603d919a709ad3cdafd83c4b3a62"
+    },
+    "pbr_sha256": {
+      "albedo_texture": "058bd1ea0f95feeaaf1b6dfcf90b171df9bec6a669a9b482750d842b6e41f2f9",
+      "normal_texture": "9b3b937782bab0d93e07e883037ad2d0978ceb5990ce4e4d93f7b4b2cdba7b68",
+      "roughness_texture": "41b3dfe1ae190ee909604b1695cc84bd20c636a11c8811e13573a4ac4866b522"
+    },
+    "engine_data_sha256": "06003412b24545ae320aaa0375b2a5190e5c964ca6cccf1109d3ca48f817b137"
+  },
+  "02-grazing-original": {
+    "sha256": "98622a2977e319b41e2aa61f816b719f9728e0f16152b85c6720fdf936d09bab",
+    "meaning": "Same 26mm field from a low viewing angle at real width and restrained satin response.",
+    "graphical_source": "Blender CPU Cycles of actual Godot-returned meshes and original imported maps. Not a Godot device frame.",
+    "render_samples_max": 216,
+    "seed": 63477,
+    "actual_ortho_width_m": 0.026000000536441803,
+    "camera_world": [
+      0.08699999749660492,
+      -0.0430000014603138,
+      0.032999999821186066
+    ],
+    "camera_quaternion": [
+      0.6923291683197021,
+      0.49639609456062317,
+      0.30516254901885986,
+      0.42561379075050354
+    ],
+    "world_strength": 0.14000000059604645,
+    "lights": [
+      "narrow grazing line",
+      "soft fill"
+    ],
+    "native_meshes_visible": {
+      "coupon": "2f65cd82577fdd7a7621ae636c249f62cd357f19581575e0e13115371514b055"
+    },
+    "pbr_sha256": {
+      "albedo_texture": "058bd1ea0f95feeaaf1b6dfcf90b171df9bec6a669a9b482750d842b6e41f2f9",
+      "normal_texture": "9b3b937782bab0d93e07e883037ad2d0978ceb5990ce4e4d93f7b4b2cdba7b68",
+      "roughness_texture": "41b3dfe1ae190ee909604b1695cc84bd20c636a11c8811e13573a4ac4866b522"
+    },
+    "engine_data_sha256": "06003412b24545ae320aaa0375b2a5190e5c964ca6cccf1109d3ca48f817b137"
+  },
+  "03-identical-smooth-wrong": {
+    "sha256": "9c70527e2e817cdcda950f7219e5835b6386bfbfd5189a4387ca21751434dd04",
+    "meaning": "Exact same geometry, original pigment, camera/lighting; local normal removed and roughness replaced by median. No plastic vs metal deception.",
+    "graphical_source": "Blender CPU Cycles of actual Godot-returned meshes and original imported maps. Not a Godot device frame.",
+    "render_samples_max": 216,
+    "seed": 63477,
+    "actual_ortho_width_m": 0.026000000536441803,
+    "camera_world": [
+      0.08699999749660492,
+      -0.0430000014603138,
+      0.032999999821186066
+    ],
+    "camera_quaternion": [
+      0.6923291683197021,
+      0.49639609456062317,
+      0.30516254901885986,
+      0.42561379075050354
+    ],
+    "world_strength": 0.14000000059604645,
+    "lights": [
+      "narrow grazing line",
+      "soft fill"
+    ],
+    "native_meshes_visible": {
+      "coupon": "2f65cd82577fdd7a7621ae636c249f62cd357f19581575e0e13115371514b055"
+    },
+    "pbr_sha256": {
+      "albedo_texture": "058bd1ea0f95feeaaf1b6dfcf90b171df9bec6a669a9b482750d842b6e41f2f9",
+      "normal_texture": "9b3b937782bab0d93e07e883037ad2d0978ceb5990ce4e4d93f7b4b2cdba7b68",
+      "roughness_texture": "41b3dfe1ae190ee909604b1695cc84bd20c636a11c8811e13573a4ac4866b522"
+    },
+    "engine_data_sha256": "06003412b24545ae320aaa0375b2a5190e5c964ca6cccf1109d3ca48f817b137"
+  },
+  "04-identical-cross-axis": {
+    "sha256": "d10f67653bd6c63f2db2c05e30c0dc7a534f8fa378c6da56b949435683c4c187",
+    "meaning": "Direction-only companion: real cross-axis native UV on exactly identical original native position, index and normal streams; same camera, pigment and lighting. Raw engine reimport packed normals separately differ by only the measured tolerance.",
+    "graphical_source": "Blender CPU Cycles of actual Godot-returned meshes and original imported maps. Not a Godot device frame.",
+    "render_samples_max": 216,
+    "seed": 63477,
+    "actual_ortho_width_m": 0.026000000536441803,
+    "camera_world": [
+      0.08699999749660492,
+      -0.0430000014603138,
+      0.032999999821186066
+    ],
+    "camera_quaternion": [
+      0.6923291683197021,
+      0.49639609456062317,
+      0.30516254901885986,
+      0.42561379075050354
+    ],
+    "world_strength": 0.14000000059604645,
+    "lights": [
+      "narrow grazing line",
+      "soft fill"
+    ],
+    "native_meshes_visible": {
+      "cross-axis": "3078b4fbe3e955a1dee1115f65d663970c80af348419d1c7eec5072e75f3815a"
+    },
+    "pbr_sha256": {
+      "albedo_texture": "058bd1ea0f95feeaaf1b6dfcf90b171df9bec6a669a9b482750d842b6e41f2f9",
+      "normal_texture": "9b3b937782bab0d93e07e883037ad2d0978ceb5990ce4e4d93f7b4b2cdba7b68",
+      "roughness_texture": "41b3dfe1ae190ee909604b1695cc84bd20c636a11c8811e13573a4ac4866b522"
+    },
+    "engine_data_sha256": "06003412b24545ae320aaa0375b2a5190e5c964ca6cccf1109d3ca48f817b137"
+  },
+  "05-return-and-recess": {
+    "sha256": "41276acc18f807fa1f0de590f40228b480b19729639d7f651655ac314c6dfb9f",
+    "meaning": "Actual rounded return, under-edge junction and shaped near-top; same quiet intact material.",
+    "graphical_source": "Blender CPU Cycles of actual Godot-returned meshes and original imported maps. Not a Godot device frame.",
+    "render_samples_max": 216,
+    "seed": 63477,
+    "actual_ortho_width_m": 0.03700000047683716,
+    "camera_world": [
+      -0.03999999910593033,
+      -0.07999999821186066,
+      0.028999999165534973
+    ],
+    "camera_quaternion": [
+      0.7939540147781372,
+      0.5994465947151184,
+      -0.061155423521995544,
+      -0.08099903166294098
+    ],
+    "world_strength": 0.14000000059604645,
+    "lights": [
+      "narrow grazing line",
+      "soft fill"
+    ],
+    "native_meshes_visible": {
+      "coupon": "2f65cd82577fdd7a7621ae636c249f62cd357f19581575e0e13115371514b055"
+    },
+    "pbr_sha256": {
+      "albedo_texture": "058bd1ea0f95feeaaf1b6dfcf90b171df9bec6a669a9b482750d842b6e41f2f9",
+      "normal_texture": "9b3b937782bab0d93e07e883037ad2d0978ceb5990ce4e4d93f7b4b2cdba7b68",
+      "roughness_texture": "41b3dfe1ae190ee909604b1695cc84bd20c636a11c8811e13573a4ac4866b522"
+    },
+    "engine_data_sha256": "06003412b24545ae320aaa0375b2a5190e5c964ca6cccf1109d3ca48f817b137"
+  },
+  "06-two-tile-sheet": {
+    "sha256": "8f03ffe7f10c1b26de87bc0ed05ea38d9a85ff945f6990bbf926cba2e5469608",
+    "meaning": "Real 128mm x 96mm passive native flat, material repeats twice along each edge without invented scuffs.",
+    "graphical_source": "Blender CPU Cycles of actual Godot-returned meshes and original imported maps. Not a Godot device frame.",
+    "render_samples_max": 144,
+    "seed": 63477,
+    "actual_ortho_width_m": 0.14900000393390656,
+    "camera_world": [
+      0.02500000037252903,
+      -0.04100000113248825,
+      0.2329999953508377
+    ],
+    "camera_quaternion": [
+      0.9577881097793579,
+      0.09767273813486099,
+      0.027429768815636635,
+      0.26897871494293213
+    ],
+    "world_strength": 0.33000001311302185,
+    "lights": [
+      "soft broad key",
+      "cool long edge",
+      "warm rear field"
+    ],
+    "native_meshes_visible": {
+      "flat": "a1274f28a458097923498e6d6b9980b8c7d78b15f7e8e34080296b84550e8b0c"
+    },
+    "pbr_sha256": {
+      "albedo_texture": "058bd1ea0f95feeaaf1b6dfcf90b171df9bec6a669a9b482750d842b6e41f2f9",
+      "normal_texture": "9b3b937782bab0d93e07e883037ad2d0978ceb5990ce4e4d93f7b4b2cdba7b68",
+      "roughness_texture": "41b3dfe1ae190ee909604b1695cc84bd20c636a11c8811e13573a4ac4866b522"
+    },
+    "engine_data_sha256": "06003412b24545ae320aaa0375b2a5190e5c964ca6cccf1109d3ca48f817b137"
+  },
+  "07-low-light-sphere": {
+    "sha256": "58fb8fb55318848556f5537a4ba87f5ac161bd88bc9c58559f3b3f5b25d5e7e8",
+    "meaning": "Exact native calibrated 26mm sphere under lower light and original intact pigment.",
+    "graphical_source": "Blender CPU Cycles of actual Godot-returned meshes and original imported maps. Not a Godot device frame.",
+    "render_samples_max": 144,
+    "seed": 63477,
+    "actual_ortho_width_m": 0.035999998450279236,
+    "camera_world": [
+      0.06400000303983688,
+      -0.09700000286102295,
+      0.08699999749660492
+    ],
+    "camera_quaternion": [
+      0.8564784526824951,
+      0.42870616912841797,
+      0.12868563830852509,
+      0.2570909261703491
+    ],
+    "world_strength": 0.09000000357627869,
+    "lights": [
+      "soft broad key",
+      "cool long edge",
+      "warm rear field"
+    ],
+    "native_meshes_visible": {
+      "sphere": "3b5cebcfa9c786016a3a70028645d653797f603d919a709ad3cdafd83c4b3a62"
+    },
+    "pbr_sha256": {
+      "albedo_texture": "058bd1ea0f95feeaaf1b6dfcf90b171df9bec6a669a9b482750d842b6e41f2f9",
+      "normal_texture": "9b3b937782bab0d93e07e883037ad2d0978ceb5990ce4e4d93f7b4b2cdba7b68",
+      "roughness_texture": "41b3dfe1ae190ee909604b1695cc84bd20c636a11c8811e13573a4ac4866b522"
+    },
+    "engine_data_sha256": "06003412b24545ae320aaa0375b2a5190e5c964ca6cccf1109d3ca48f817b137"
+  }
+}

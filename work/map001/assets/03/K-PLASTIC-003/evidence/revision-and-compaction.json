@@ -1,0 +1,66 @@
+{
+  "id": "K-PLASTIC-003",
+  "stage_order": "R1 overstrong directional-roughness transfer \u2192 R2 roughness-only \u2192 final R2 optimized quiet pigment. Original height/normal full size unchanged throughout.",
+  "R1_to_R2_isolated_changed_fields": [
+    "TEX_URB_MouldLay_003_Roughness.png"
+  ],
+  "R2_to_final_only_changed_fields": [
+    "TEX_URB_MouldLay_003_BaseColor.png"
+  ],
+  "original_height_and_normal_sha256": {
+    "TEX_URB_MouldLay_003_NormalGL.png": "9b3b937782bab0d93e07e883037ad2d0978ceb5990ce4e4d93f7b4b2cdba7b68",
+    "TEX_URB_MouldLay_003_Height16.png": "a654d2c146f6a312f73f2a10ac7b18773cb5477b28e6e88d6c7d3ab754527630"
+  },
+  "nonphysical_storage_reduction": {
+    "full_pigment_dimensions": [
+      1024,
+      768
+    ],
+    "actual_runtime_pigment_dimensions": [
+      128,
+      96
+    ],
+    "max_reconstructed_rgb8_error": 1,
+    "mean_rgb8_error": 0.006583319769965278,
+    "pixel_all_rgb_exact_fraction": 0.9802500406901041,
+    "three_native_images_R1_bytes_with_mips": 7340025,
+    "three_native_images_final_bytes_with_mips": 4243449,
+    "bytes_saved": 3096576,
+    "pct_saved": 42.18754023317359,
+    "target_vram_claim": false
+  },
+  "matched_real_optics": {
+    "R1_vs_same_pigment_smooth": {
+      "mean_rgb8_per_channel": 1.691032454648526,
+      "p99_rgb8": 6.0,
+      "max_rgb8": 10.0,
+      "shares_above_2": 0.25987221277399847
+    },
+    "R2_rough_response_vs_original_same_pigment_smooth": {
+      "mean_rgb8_per_channel": 0.7606363378684807,
+      "p99_rgb8": 3.0,
+      "max_rgb8": 188.0,
+      "shares_above_2": 0.010089521919879062
+    },
+    "final_vs_R2_full_size_pigment_same_roughness": {
+      "mean_rgb8_per_channel": 0.0006424792139077853,
+      "p99_rgb8": 0.0,
+      "max_rgb8": 1.0,
+      "shares_above_2": 0.0
+    },
+    "final_vs_final_same_pigment_smooth": {
+      "mean_rgb8_per_channel": 0.7605359504913076,
+      "p99_rgb8": 3.0,
+      "max_rgb8": 188.0,
+      "shares_above_2": 0.010095427059712773
+    }
+  },
+  "real_source_frames": {
+    "R1-held-grazing.png@comparisons": "42df21c7cbe2d0f8e6b497e2d5542fb6a854c9c10aa9c6a7524bff46e58e79da",
+    "R2-isolated-roughness.png@comparisons": "f34ba0e006bab7361e1f47ff3bcda6cc29aa79243286443a4fd804e703b0c45a",
+    "02-grazing-original.png@final": "98622a2977e319b41e2aa61f816b719f9728e0f16152b85c6720fdf936d09bab",
+    "R1-identical-smooth-control.png@comparisons": "c34d5cd0d9b61fc356fc0b8186493d11421da014506be1b4dc08dc77a030b09d",
+    "03-identical-smooth-wrong.png@final": "9c70527e2e817cdcda950f7219e5835b6386bfbfd5189a4387ca21751434dd04"
+  },
+  "no_photogrammetry_no_in_game_pixels": true
+}

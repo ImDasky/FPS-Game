@@ -1,0 +1,46 @@
+{
+  "id": "K-PLASTIC-003",
+  "stage": "Original adopted matte-satin mould transfer, optimized pigment, final cold native mesh/material-derived actual Cycles CPU frames",
+  "frame_pins": {
+    "01-actual-case-and-material-sphere": "d61f825f869a0703220649a001539e01dc6edbe75af9a75f789bf3969b692f3d",
+    "02-grazing-original": "98622a2977e319b41e2aa61f816b719f9728e0f16152b85c6720fdf936d09bab",
+    "03-identical-smooth-wrong": "9c70527e2e817cdcda950f7219e5835b6386bfbfd5189a4387ca21751434dd04",
+    "04-identical-cross-axis": "d10f67653bd6c63f2db2c05e30c0dc7a534f8fa378c6da56b949435683c4c187",
+    "05-return-and-recess": "41276acc18f807fa1f0de590f40228b480b19729639d7f651655ac314c6dfb9f",
+    "06-two-tile-sheet": "8f03ffe7f10c1b26de87bc0ed05ea38d9a85ff945f6990bbf926cba2e5469608",
+    "07-low-light-sphere": "58fb8fb55318848556f5537a4ba87f5ac161bd88bc9c58559f3b3f5b25d5e7e8"
+  },
+  "sameness": "02/03/04 same orthographic 26mm view, cameras, lights, source pigment, pixel dimensions and render sampling; 03 removes documented microscopic roughness and normal fields; 04 consumes orthogonal original-native UV chart with original native positions AND normals frozen.",
+  "ROI_directionality": "Physical tangent axes are perpendicular IN SURFACE SPACE, not necessarily perpendicular in a grazing projection. Measured structure-tensor orientation on same image region of optical residual vs flat control; never assume image carries a perfect 90-degree angle.",
+  "predicted_chart_axis_bearings_on_horizontal_surface_deg": {
+    "u_world_right": 32.38760864692401,
+    "v_world_back": 170.7769881729972
+  },
+  "original_active_minus_smooth": {
+    "roi_xyxy": [
+      85,
+      280,
+      582,
+      395
+    ],
+    "mean_abs_rgb8_luminance": 0.7320444405563817,
+    "streak_bearing_screen_deg_mod180": 31.488998675946448,
+    "gradient_eigen_ratio": 31.917373741073558
+  },
+  "cross_axis_minus_smooth": {
+    "roi_xyxy": [
+      85,
+      280,
+      582,
+      395
+    ],
+    "mean_abs_rgb8_luminance": 0.890589916309451,
+    "streak_bearing_screen_deg_mod180": 170.51615254600537,
+    "gradient_eigen_ratio": 69.11006595705238
+  },
+  "absolute_axis_bearing_error": {
+    "original": 0.8986099709775601,
+    "cross": 0.2608356269918204
+  },
+  "scope_limit": "Metric technical and optical evidence is not a blind aesthetic rubric, native framebuffer, VRAM or game target performance."
+}
