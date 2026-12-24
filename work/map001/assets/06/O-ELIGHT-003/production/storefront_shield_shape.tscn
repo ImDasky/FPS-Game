@@ -1,0 +1,77 @@
+[gd_scene load_steps=14 format=3]
+
+[ext_resource type="ArrayMesh" path="meshes/01_wall_seat_seal.obj" id="Mesh_0"]
+[ext_resource type="ArrayMesh" path="meshes/02_profiled_cast_rosette.obj" id="Mesh_1"]
+[ext_resource type="ArrayMesh" path="meshes/03_smooth_decorative_arm.obj" id="Mesh_2"]
+[ext_resource type="ArrayMesh" path="meshes/04_seated_top_collar.obj" id="Mesh_3"]
+[ext_resource type="ArrayMesh" path="meshes/05_spun_rolled_rim_outer_hood.obj" id="Mesh_4"]
+[ext_resource type="ArrayMesh" path="meshes/06_cream_recessed_reflector.obj" id="Mesh_5"]
+[ext_resource type="ArrayMesh" path="meshes/07_recessed_frosted_optic.obj" id="Mesh_6"]
+[ext_resource type="ArrayMesh" path="meshes/08_seat_cap_heads.obj" id="Mesh_7"]
+
+[sub_resource type="StandardMaterial3D" id="PBR_0"]
+resource_name = "Dark grey-green exterior enamel"
+albedo_color = Color(0.303532051, 0.352539021, 0.335388834, 1)
+metallic = 0.12
+roughness = 0.49
+
+[sub_resource type="StandardMaterial3D" id="PBR_1"]
+resource_name = "Charcoal rear seal"
+albedo_color = Color(0.218020996, 0.226582935, 0.21508199, 1)
+metallic = 0
+roughness = 0.8
+
+[sub_resource type="StandardMaterial3D" id="PBR_2"]
+resource_name = "Cream underside enamel"
+albedo_color = Color(0.748379082, 0.739948711, 0.687935861, 1)
+metallic = 0.02
+roughness = 0.4
+
+[sub_resource type="StandardMaterial3D" id="PBR_3"]
+resource_name = "Frosted soft neutral optic"
+albedo_color = Color(0.832283556, 0.819266605, 0.76612831, 1)
+metallic = 0
+roughness = 0.39
+emission_enabled = true
+emission = Color(0.665185085, 0.626209681, 0.556393327, 1)
+emission_energy_multiplier = 1.0
+
+[sub_resource type="StandardMaterial3D" id="PBR_4"]
+resource_name = "Satin nickel cap fastener"
+albedo_color = Color(0.516881075, 0.527112793, 0.506386429, 1)
+metallic = 0.69
+roughness = 0.42
+
+[node name="OriginalStorefrontShieldGeometry" type="Node3D"]
+
+[node name="Part_01_Wall_Seat_Seal" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_0")
+material_override = SubResource("PBR_1")
+
+[node name="Part_02_Profiled_Cast_Rosette" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_1")
+material_override = SubResource("PBR_0")
+
+[node name="Part_03_Smooth_Decorative_Arm" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_2")
+material_override = SubResource("PBR_0")
+
+[node name="Part_04_Seated_Top_Collar" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_3")
+material_override = SubResource("PBR_0")
+
+[node name="Part_05_Spun_Rolled_Rim_Outer_Hood" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_4")
+material_override = SubResource("PBR_0")
+
+[node name="Part_06_Cream_Recessed_Reflector" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_5")
+material_override = SubResource("PBR_2")
+
+[node name="Part_07_Recessed_Frosted_Optic" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_6")
+material_override = SubResource("PBR_3")
+
+[node name="Part_08_Seat_Cap_Heads" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_7")
+material_override = SubResource("PBR_4")

@@ -1,0 +1,28 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="storefront_shield_shape.tscn" id="1_geometry"]
+
+[node name="O_ELIGHT_003_StorefrontOverhang" type="Node3D"]
+metadata/asset_id = "O-ELIGHT-003"
+metadata/pivot = "centred rear facade seat plane local Z=0; positive Z towards pavement"
+metadata/output_scope = "static shielded exterior wall practical; local source only; no weather, global or gameplay settings"
+
+[node name="MoldedBodyAndOptic" parent="." instance=ExtResource("1_geometry")]
+
+[node name="SidewalkWash" type="SpotLight3D" parent="."]
+position = Vector3(0, -0.115, 0.421)
+rotation = Vector3(-1.75929189, 0, 0)
+light_color = Color(1.0, 0.939, 0.824, 1)
+light_energy = 1.85
+light_specular = 0.38
+shadow_enabled = true
+shadow_bias = 0.036
+shadow_normal_bias = 0.46
+spot_range = 5.2
+spot_attenuation = 1.78
+spot_angle = 42.0
+spot_angle_attenuation = 1.02
+distance_fade_enabled = true
+distance_fade_begin = 18.0
+distance_fade_shadow = 14.0
+distance_fade_length = 6.0

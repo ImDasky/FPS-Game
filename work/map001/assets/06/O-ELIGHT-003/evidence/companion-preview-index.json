@@ -1,0 +1,46 @@
+{
+  "asset_id": "O-ELIGHT-003",
+  "revision": "R1",
+  "outcome": "ACTUAL_SOURCE_MESH_RENDERED_IN_BLENDER; GODOT_PIXELS_HELD",
+  "renderer": "Blender Cycles CPU max 112 samples/pixel with adaptive sampling; no denoiser in this build",
+  "images": [
+    {
+      "path": "previews/01-beauty-Blender.png",
+      "pixels": [
+        820,
+        570
+      ],
+      "sha256": "013df8ab552acd697534d03de9ef4de39870a70b731ec82c825307c852c5385b",
+      "bytes": 466109
+    },
+    {
+      "path": "previews/02-underside-Blender.png",
+      "pixels": [
+        760,
+        500
+      ],
+      "sha256": "b6adab6b82f0ebf92b55dc3fa3c3a8e898b5efdce14efde81a004fb6ae7696db",
+      "bytes": 383131
+    },
+    {
+      "path": "previews/03-receiver-on-Blender.png",
+      "pixels": [
+        672,
+        480
+      ],
+      "sha256": "b0ec8c22edf7db3371aca7127ee04c0a708d1827e4510bd76a75ec6764b4eae0",
+      "bytes": 313190
+    },
+    {
+      "path": "previews/04-receiver-off-Blender.png",
+      "pixels": [
+        672,
+        480
+      ],
+      "sha256": "bdd3133df3e075569fdfc4a0055154b5dda117c3479d7ca0c8eeae5a2cdd7097",
+      "bytes": 316266
+    }
+  ],
+  "compiled_card": "previews/R1-review-sheet.jpg",
+  "comparison_scope": "Matched first-person eye height 1.55m, same scene geometry and Blender exposure, switch only local spot proxy. Diffuser remains emissive by design. No target GPU, native radiometry or game map validated."
+}

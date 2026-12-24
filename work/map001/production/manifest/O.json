@@ -197,7 +197,7 @@
     ],
     "technical_specifications": "Godot native light, controlled exposure and contrast; renderer-specific capability; in-engine visual review required.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "IN_PROGRESS",
     "expected_deliverables": [
       "editable source and engine-compatible output where applicable",
       "real preview evidence",
@@ -213,7 +213,13 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
+    "review_history": [
+      {
+        "at": "2026-12-24T15:26Z",
+        "event": "IN_PROGRESS",
+        "note": "Agent06 current original square 0.6m surface-mounted ceiling tile/louver practical, distinct from pendant and wall fixture. Native actual proof underway."
+      }
+    ],
     "source_paths": [],
     "production_paths": [],
     "texture_dependencies": [],
@@ -525,7 +531,7 @@
     "subcategory": "exterior-light",
     "map": "Map_001",
     "baseline": true,
-    "description": "Reserve a distinct exterior light configuration with a different physical function, construction or setting. Specify the exact non-duplicate design and reference before assignment.",
+    "description": "Original contemporary wall mounted decorative storefront practical with spun shade, curved arm and local sidewalk wash.",
     "assigned_agent": "06",
     "priority": 2,
     "dependencies": [
@@ -534,7 +540,7 @@
     ],
     "technical_specifications": "Godot native light, controlled exposure and contrast; renderer-specific capability; in-engine visual review required.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source and engine-compatible output where applicable",
       "real preview evidence",
@@ -550,11 +556,36 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-24T15:26Z",
+        "event": "VALIDATING",
+        "note": "Original storefront shield/curved decorative arm, 5012 triangles, true wall contact12389mm², ±5mm wrong controls, local source/receiver aim and clearance, native relocation, actual Blender same-camera light on/off. No native pixels/full independent90."
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/06/O-ELIGHT-003/source/build_storefront_shield.py",
+      "work/map001/assets/06/O-ELIGHT-003/source/inspect_in_blender.py",
+      "work/map001/assets/06/O-ELIGHT-003/source/verify_pack.py",
+      "work/map001/assets/06/O-ELIGHT-003/source/verify_relocation.py",
+      "work/map001/assets/06/O-ELIGHT-003/source/verify_topology.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/06/O-ELIGHT-003/production/O-ELIGHT-003.tscn",
+      "work/map001/assets/06/O-ELIGHT-003/production/storefront_shield_shape.tscn",
+      "work/map001/assets/06/O-ELIGHT-003/production/meshes/01_wall_seat_seal.obj",
+      "work/map001/assets/06/O-ELIGHT-003/production/meshes/02_profiled_cast_rosette.obj",
+      "work/map001/assets/06/O-ELIGHT-003/production/meshes/03_smooth_decorative_arm.obj",
+      "work/map001/assets/06/O-ELIGHT-003/production/meshes/04_seated_top_collar.obj",
+      "work/map001/assets/06/O-ELIGHT-003/production/meshes/05_spun_rolled_rim_outer_hood.obj",
+      "work/map001/assets/06/O-ELIGHT-003/production/meshes/06_cream_recessed_reflector.obj",
+      "work/map001/assets/06/O-ELIGHT-003/production/meshes/07_recessed_frosted_optic.obj",
+      "work/map001/assets/06/O-ELIGHT-003/production/meshes/08_seat_cap_heads.obj"
+    ],
     "texture_dependencies": [],
-    "prefab_references": [],
+    "prefab_references": [
+      "work/map001/assets/06/O-ELIGHT-003/production/O-ELIGHT-003.tscn"
+    ],
     "dimensions": null,
     "triangle_count": null,
     "texture_resolution": null,
@@ -563,11 +594,13 @@
     "destruction_compatibility": null,
     "producing_agent": "06",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "NATIVE_DETACHED_SOURCE_PASS_DURABLE_FULL_ART_GPU_OPEN",
     "visual_quality_score": null,
-    "preview_paths": [],
+    "preview_paths": [
+      "work/map001/assets/06/O-ELIGHT-003/previews/R1-review-sheet.jpg"
+    ],
     "git_commit": null,
-    "licensing_provenance": null,
+    "licensing_provenance": "Original parametric native geometry and materials.",
     "usage_instructions": null,
     "revision_history": []
   },

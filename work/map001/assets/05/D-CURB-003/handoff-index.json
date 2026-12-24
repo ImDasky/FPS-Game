@@ -1,0 +1,280 @@
+{
+  "asset": "D-CURB-003 R3",
+  "base": ".",
+  "state": "REVIEW_PENDING on intact decorative limestone scope only; no numeric approval/GPU/real project integration",
+  "integrated_delta": 0,
+  "native": [
+    {
+      "path": "source/D-CURB-003.tscn",
+      "destination": "work/map001/assets/05/D-CURB-003/source/D-CURB-003.tscn",
+      "bytes": 379,
+      "sha256": "e4d66971ffe4fc6062c368f2d2291ccf4e8e3c1e646a561c182113c8afef31d6",
+      "role": "native product source"
+    },
+    {
+      "path": "source/curb_low.gd",
+      "destination": "work/map001/assets/05/D-CURB-003/source/curb_low.gd",
+      "bytes": 7489,
+      "sha256": "c834de9c7b6d56473b7033e550162116ed5095fcfd6063f18c75d9850a9fc1db",
+      "role": "native product source"
+    },
+    {
+      "path": "source/curb_low.gd.uid",
+      "destination": "work/map001/assets/05/D-CURB-003/source/curb_low.gd.uid",
+      "bytes": 19,
+      "sha256": "beb0bfcd2a3e1aeaec446e4c1f639020ea907bcc78c62e085ce978bf4bf31dd8",
+      "role": "native product source"
+    }
+  ],
+  "native_bytes": 7887,
+  "tests": [
+    {
+      "path": "tests/validate.gd",
+      "destination": "work/map001/assets/05/D-CURB-003/tests/validate.gd",
+      "bytes": 7774,
+      "sha256": "0d3c1f921e2bb72bf40e1c88fceff69b22460d0e67d17d1725bbdc8c153768ea",
+      "role": "test or proof generator"
+    },
+    {
+      "path": "tests/asset_only.gd",
+      "destination": "work/map001/assets/05/D-CURB-003/tests/asset_only.gd",
+      "bytes": 2329,
+      "sha256": "9cfe47c3d3805fda8f2688b31d308586e192ccfc6716261e7cd9e7ccf9986be9",
+      "role": "test or proof generator"
+    },
+    {
+      "path": "tests/audit.py",
+      "destination": "work/map001/assets/05/D-CURB-003/tests/audit.py",
+      "bytes": 1696,
+      "sha256": "628c1cabdaba9978614dbc1d3de6877c8d4a40f30fcc93fef1706c15075e1302",
+      "role": "test or proof generator"
+    },
+    {
+      "path": "tests/texel_density.py",
+      "destination": "work/map001/assets/05/D-CURB-003/tests/texel_density.py",
+      "bytes": 1567,
+      "sha256": "40676989831c7a933611428db5b96b90b8c5014d255bed8753b54a52dd40aa56",
+      "role": "test or proof generator"
+    },
+    {
+      "path": "tests/render.py",
+      "destination": "work/map001/assets/05/D-CURB-003/tests/render.py",
+      "bytes": 8820,
+      "sha256": "ccf16bbf8987e462fa180d2f13ef2a1a97aa484f71a23189211e659c4efae162",
+      "role": "test or proof generator"
+    },
+    {
+      "path": "tests/stage_receiving.py",
+      "destination": "work/map001/assets/05/D-CURB-003/tests/stage_receiving.py",
+      "bytes": 1561,
+      "sha256": "a1d7320849d3105c751758a773bed0e4cd96eeffc5f1db53bdaff213d4e5eb5f",
+      "role": "test or proof generator"
+    }
+  ],
+  "native_and_visual_receipts": [
+    {
+      "path": "evidence/native-r3.json",
+      "destination": "work/map001/assets/05/D-CURB-003/evidence/native-r3.json",
+      "bytes": 3412,
+      "sha256": "04de51cadc8399381392409f24934ce8187ac08cccb27cd8d191b4dfb5a29a77",
+      "role": "scoped evidence; rejected case labeled"
+    },
+    {
+      "path": "evidence/asset-only-r3.json",
+      "destination": "work/map001/assets/05/D-CURB-003/evidence/asset-only-r3.json",
+      "bytes": 1150,
+      "sha256": "5edcd02fef94812b43d1b7b7fe94c7f1fc533e2ccc109af61cfa92e3293899f9",
+      "role": "scoped evidence; rejected case labeled"
+    },
+    {
+      "path": "evidence/topology.json",
+      "destination": "work/map001/assets/05/D-CURB-003/evidence/topology.json",
+      "bytes": 878,
+      "sha256": "315d6353aee3bde754f0f19cd977c200983f1bc358d464289da37a1103843efc",
+      "role": "scoped evidence; rejected case labeled"
+    },
+    {
+      "path": "evidence/r2-r3-isolation.json",
+      "destination": "work/map001/assets/05/D-CURB-003/evidence/r2-r3-isolation.json",
+      "bytes": 740,
+      "sha256": "aeebf56a2b3ea688d39d345107f595e157b9cbbe6becf004290658afd35d72b9",
+      "role": "scoped evidence; rejected case labeled"
+    },
+    {
+      "path": "evidence/texel-density-R2.json",
+      "destination": "work/map001/assets/05/D-CURB-003/evidence/texel-density-R2.json",
+      "bytes": 1191,
+      "sha256": "05d38b1921750c4ba00634370cb4b5cd5deab808e1aec4fb668049521fe7b229",
+      "role": "scoped evidence; rejected case labeled"
+    },
+    {
+      "path": "evidence/texel-density-R3.json",
+      "destination": "work/map001/assets/05/D-CURB-003/evidence/texel-density-R3.json",
+      "bytes": 1191,
+      "sha256": "a433f53868fea9ed21668cc066f9376d06d5e0e5d14ce74326805a34cfb2a1da",
+      "role": "scoped evidence; rejected case labeled"
+    },
+    {
+      "path": "evidence/matched-render-audit.json",
+      "destination": "work/map001/assets/05/D-CURB-003/evidence/matched-render-audit.json",
+      "bytes": 1651,
+      "sha256": "29c8c521f73f99d52329028da772c3c97337846c104d6f3c793eb221ab137ade",
+      "role": "scoped evidence; rejected case labeled"
+    },
+    {
+      "path": "evidence/independent-review.json",
+      "destination": "work/map001/assets/05/D-CURB-003/evidence/independent-review.json",
+      "bytes": 1258,
+      "sha256": "37b12733dc2cf061999b3f04bc9d64adfbb593d9fbd97ba29dfb7a777962ed15",
+      "role": "scoped evidence; rejected case labeled"
+    },
+    {
+      "path": "evidence/rejected-misplaced-host.json",
+      "destination": "work/map001/assets/05/D-CURB-003/evidence/rejected-misplaced-host.json",
+      "bytes": 3818,
+      "sha256": "dbc8f6a1ddb96645a0caee12d64acc87f8d23d06eae082839b6f5eaea69f87af",
+      "role": "scoped evidence; rejected case labeled"
+    },
+    {
+      "path": "evidence/R3/render.json",
+      "destination": "work/map001/assets/05/D-CURB-003/evidence/render-r3.json",
+      "bytes": 1073,
+      "sha256": "be050cebf39325ef7ecaf8a758a7ef69bfcde5c35f043e9730d81a918bf53b20",
+      "role": "actual readback render receipt"
+    }
+  ],
+  "original_actual_previews": [
+    {
+      "path": "evidence/R3/01-beauty.png",
+      "destination": "work/map001/production/previews/D-CURB-003/R3/01-beauty.png",
+      "bytes": 600645,
+      "sha256": "65acb2d9fb6fd49800bc9aab7725deb9dcf68060a89fae2ca72967ef4bec4934",
+      "role": "actual CPU readback; no content substitution"
+    },
+    {
+      "path": "evidence/R3/02-alternate.png",
+      "destination": "work/map001/production/previews/D-CURB-003/R3/02-alternate.png",
+      "bytes": 594453,
+      "sha256": "2bd534dc4c529d6b86ebc36edddfb4f0f5f4f869ed4a214470726b52122d1716",
+      "role": "actual CPU readback; no content substitution"
+    },
+    {
+      "path": "evidence/R3/03-neutral-low.png",
+      "destination": "work/map001/production/previews/D-CURB-003/R3/03-neutral-low.png",
+      "bytes": 352595,
+      "sha256": "26f81ab278b836e1fc321c7305d00beab93237f0405440f309ad0521e110b258",
+      "role": "actual CPU readback; no content substitution"
+    },
+    {
+      "path": "evidence/R3/04-identical-wrong-full.png",
+      "destination": "work/map001/production/previews/D-CURB-003/R3/04-identical-wrong-full.png",
+      "bytes": 360599,
+      "sha256": "bad2e721aae89b0fb9395eb32ad42836e34ec90594edf51e89d7b71c2d687b84",
+      "role": "actual CPU readback; no content substitution"
+    },
+    {
+      "path": "evidence/R3/05-first-person.png",
+      "destination": "work/map001/production/previews/D-CURB-003/R3/05-first-person.png",
+      "bytes": 664775,
+      "sha256": "bb0205796b95a080d5a9e020af0f145a96e7893cfddcd80248688a2de07a95fe",
+      "role": "actual CPU readback; no content substitution"
+    },
+    {
+      "path": "evidence/R3/06-assembly.png",
+      "destination": "work/map001/production/previews/D-CURB-003/R3/06-assembly.png",
+      "bytes": 582264,
+      "sha256": "bb7d5ed79b57321480159d274527174418ab69b5c8475648465d8fbc666535d7",
+      "role": "actual CPU readback; no content substitution"
+    },
+    {
+      "path": "evidence/R3/07-actual-topology.png",
+      "destination": "work/map001/production/previews/D-CURB-003/R3/07-actual-topology.png",
+      "bytes": 664778,
+      "sha256": "c89ec09899135d6fd8a30c4c3abf4aad1f25696f2e0599be61b9bb21d6ffcd25",
+      "role": "actual CPU readback; no content substitution"
+    },
+    {
+      "path": "evidence/R3/08-scale.png",
+      "destination": "work/map001/production/previews/D-CURB-003/R3/08-scale.png",
+      "bytes": 664881,
+      "sha256": "272d004fda6ab4ed2ed05df2a9ec56005b794bf4730cbe25d13b424d88355861",
+      "role": "actual CPU readback; no content substitution"
+    },
+    {
+      "path": "evidence/R3/09-low-grazing.png",
+      "destination": "work/map001/production/previews/D-CURB-003/R3/09-low-grazing.png",
+      "bytes": 502128,
+      "sha256": "35e2126fd78639105ad36bc83d4b531fced16ef1317f3bd3d2dc70e7cb55304a",
+      "role": "actual CPU readback; no content substitution"
+    },
+    {
+      "path": "evidence/R3/10-identical-lifted.png",
+      "destination": "work/map001/production/previews/D-CURB-003/R3/10-identical-lifted.png",
+      "bytes": 507610,
+      "sha256": "54227a28929660f92523be810687daeb187b681577af1f315c822fd790a49bef",
+      "role": "actual CPU readback; no content substitution"
+    }
+  ],
+  "compact_actual_previews": [
+    {
+      "path": "evidence/share/01-beauty.jpg",
+      "destination": "work/map001/production/previews/D-CURB-003/review/01-beauty.jpg",
+      "bytes": 96288,
+      "sha256": "12f73e47d4dfc1f7ccf748a2220813d1e15cb74f1fae192a9408e55ec4673605",
+      "role": "real capture at compact size"
+    },
+    {
+      "path": "evidence/share/05-first-person.jpg",
+      "destination": "work/map001/production/previews/D-CURB-003/review/05-first-person.jpg",
+      "bytes": 113921,
+      "sha256": "d67b530b308c65b65c7c1521ba0f03b524c299529bb15c07d30aeab0dee2d4e7",
+      "role": "real capture at compact size"
+    },
+    {
+      "path": "evidence/share/09-low-grazing.jpg",
+      "destination": "work/map001/production/previews/D-CURB-003/review/09-low-grazing.jpg",
+      "bytes": 77831,
+      "sha256": "87107ffe1346a5f1996fa319d3bd8e6e91ff756b9ae01dbedff9770aeb6a2e78",
+      "role": "real capture at compact size"
+    },
+    {
+      "path": "evidence/share/primary-actual-review.jpg",
+      "destination": "work/map001/production/previews/D-CURB-003/review/primary-actual-review.jpg",
+      "bytes": 97132,
+      "sha256": "8d6be6d298ba02fb675b81fc74d958e05cbda8123c6078f90d5e8d5cfd683529",
+      "role": "real capture at compact size"
+    },
+    {
+      "path": "evidence/share/ten-actual-views.jpg",
+      "destination": "work/map001/production/previews/D-CURB-003/review/ten-actual-views.jpg",
+      "bytes": 169908,
+      "sha256": "ecd7c4f7ff019c1ac39445a33c668d368728325c043ccfcee4bd9a48581cbfdd",
+      "role": "real capture at compact size"
+    }
+  ],
+  "documentation": [
+    {
+      "path": "README.md",
+      "destination": "work/map001/assets/05/D-CURB-003/README.md",
+      "bytes": 4791,
+      "sha256": "91b6bea3854a418abda468e08d61dd1f69e535e73e0e0524bb3d746b64868439",
+      "role": "usage, dependencies or registry"
+    },
+    {
+      "path": "shared-dependencies.json",
+      "destination": "work/map001/assets/05/D-CURB-003/shared-dependencies.json",
+      "bytes": 2994,
+      "sha256": "2b6c0699a00c49d00f9642fa9c8c92afd80567e39f2a048908cec087b2af7c18",
+      "role": "usage, dependencies or registry"
+    },
+    {
+      "path": "registry-candidate.json",
+      "destination": "work/map001/assets/05/D-CURB-003/registry-candidate.json",
+      "bytes": 4204,
+      "sha256": "346db06d88def78f7a6615a5e2d7eaabdc9043f89af09d0dc8f91ca1a56f9d0f",
+      "role": "usage, dependencies or registry"
+    }
+  ],
+  "sha_algorithm": "SHA-256, exact on-disk bytes",
+  "do_not_commit": "receiver/ or asset-only/ (private staging of original source/assets), runtime dump, caches, old diagnostic meshes, local application logs. No external PNGs or LFS-managed binary re-expression."
+}

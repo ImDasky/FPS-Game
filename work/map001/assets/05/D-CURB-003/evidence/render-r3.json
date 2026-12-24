@@ -1,0 +1,26 @@
+{
+  "asset": "D-CURB-003",
+  "mesh": "native Godot ordered array readback of actual candidate, original straight neighbour, original actual detached road and sidewalk; extra demonstration bays share those original meshes. No auxiliary material substitutions.",
+  "renderer": "Blender Cycles CPU physically-based readback, not captured from Godot",
+  "samples": 32,
+  "size": [
+    780,
+    480
+  ],
+  "shots": [
+    "01-beauty",
+    "02-alternate",
+    "03-neutral-low",
+    "04-identical-wrong-full",
+    "05-first-person",
+    "06-assembly",
+    "07-actual-topology",
+    "08-scale",
+    "09-low-grazing",
+    "10-identical-lifted"
+  ],
+  "neutral_control": "Actual native straight full-height D-CURB-001 moved to same slot, identical camera, lighting and grade",
+  "contact_control": "Rigid +12mm visual displacement of same candidate, no other scene changes",
+  "first_person_eye_m": 1.55,
+  "pbr_caveat": "Original recovered images and native stone atlas UVs; world triplanar host projected in Blender so no shader-pixel identity or target GPU performance implied."
+}

@@ -1,0 +1,71 @@
+{
+  "id": "D-CURB-003",
+  "asset_name": "Swept low crossing edge \u00b7 intact dressed limestone",
+  "category": "D",
+  "subcategory": "curb",
+  "map": "Map_001",
+  "source_state": "New project-authored native geometry, not recovered missing GLBs",
+  "reusability": "shared decorative 4m street subassembly",
+  "description": "Four shaped limestone courses and five recessed bed components in the existing canonical street envelope. Low central bowl / returned matching end heights. No real-world infrastructure operation.",
+  "source_paths": [
+    "work/map001/assets/05/D-CURB-003/source/curb_low.gd"
+  ],
+  "production_paths": [
+    "work/map001/assets/05/D-CURB-003/source/D-CURB-003.tscn"
+  ],
+  "shared_native_resources": [
+    "res://MAT_URB_Curb_Limestone.tres",
+    "res://MAT_URB_Curb_Joint.tres"
+  ],
+  "prefab_refs": [
+    "D-CURB-001",
+    "D-ROAD-001",
+    "D-SIDEWALK-001 only as tested neighbors, not runtime prerequisites"
+  ],
+  "required_source_images": "See shared-dependencies.json: eight unchanged PBR textures reached by reference, no production dupes.",
+  "dimensions_m": [
+    0.2,
+    0.25,
+    4.0
+  ],
+  "datum": "center-front low ~25 mm; rear remains 100 mm; both full-height ends and standard half-joint interface remain unchanged. X .0\u2013.2, Z 0 to -4.",
+  "feedback_history": [
+    "R1 six incorrect signed cap edge pairings; revised cap triangulation from actual deformed coordinates.",
+    "R2 had measurable cross-facing UV scaling variation and R3 corrected only upper across UV. Original textures and both ordered position hashes were unchanged.",
+    "Reviewer examined matched R3 three-quarter: redirected across-face mapping, soft joint breaks, and seated threshold are convincing at intended shown distance for an intact decorative limestone crowned-to-low module. Subtle correction, not a replacement finish. No further edit warranted specifically for this scope."
+  ],
+  "producing_agent": "05 world",
+  "reviewing_agent": "03 materials scoped visual pass",
+  "current_status": "REVIEW_PENDING",
+  "integrated": false,
+  "visual_quality_score": null,
+  "native_cost": {
+    "near_triangles": 3288,
+    "far_triangles": 936,
+    "materials_per_lod": 2,
+    "native_source_bytes": 7887,
+    "source_only_repacked_scene_bytes": 469,
+    "sibling_GLBS_required_by_default_prefab": false
+  },
+  "collision": "One continuous optional concave static game-only proxy; actual 13 grade stations and two 76/76 grounded routes in detached original street. No live map routing claim.",
+  "lod": "16m/80m near/far; meshes and shape shared between native instances. No actual target frame times.",
+  "destruction": "intact static curb, no destruction representation.",
+  "fixture_validation": "All mixed near/far exact 7-point joins, no degenerate UVs or triangles, 4+5 closed shells, negative translated gap and wrong original full-height object. Nested no-GLB project reopens native mesh without embedding cache.",
+  "provenance": "Original new procedural form, uses previously proven project material/texture dependencies; photograph-based limestone donor: Poly Haven Medieval Blocks 05 by Rob Tuytel, CC0.",
+  "preview_paths": [
+    "work/map001/production/previews/D-CURB-003/R3/01-beauty.png",
+    "work/map001/production/previews/D-CURB-003/R3/02-alternate.png",
+    "work/map001/production/previews/D-CURB-003/R3/03-neutral-low.png",
+    "work/map001/production/previews/D-CURB-003/R3/04-identical-wrong-full.png",
+    "work/map001/production/previews/D-CURB-003/R3/05-first-person.png",
+    "work/map001/production/previews/D-CURB-003/R3/06-assembly.png",
+    "work/map001/production/previews/D-CURB-003/R3/07-actual-topology.png",
+    "work/map001/production/previews/D-CURB-003/R3/08-scale.png",
+    "work/map001/production/previews/D-CURB-003/R3/09-low-grazing.png",
+    "work/map001/production/previews/D-CURB-003/R3/10-identical-lifted.png"
+  ],
+  "proof_context": "Blender Cycles actual native mesh readback, not Godot GPU. No target hardware performance or actual game integration demonstrated.",
+  "git_commit": null,
+  "approval": "Numerical scoring/main approval not inferred. No changes pushed by author.",
+  "utc": "2026-12-24T15:24:01.202180+00:00"
+}
