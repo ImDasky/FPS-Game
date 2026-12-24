@@ -1,0 +1,163 @@
+{
+  "id": "D-GRATE-002",
+  "asset_name": "Square swept-rib pavement inset \u00b7 authored original",
+  "category": "D",
+  "subcategory": "drainage-grate",
+  "map": "Map_001",
+  "reusability": "standalone shared modular cosmetic insert",
+  "description": "Small decorative double-frame game mesh with two swept rib banks, center spine and secondary lower ties. No real-world equipment function, no installation or drainage system.",
+  "source_paths": [
+    "work/map001/assets/05/D-GRATE-002/source/grate.gd",
+    "work/map001/assets/05/D-GRATE-002/tests/author_cast_skin.py",
+    "work/map001/assets/05/D-GRATE-002/source/cast_iron.gdshader",
+    "work/map001/assets/05/D-GRATE-002/tests/render_readback.py"
+  ],
+  "production_paths": [
+    "work/map001/assets/05/D-GRATE-002/source/SM_URB_SquareInsetGrate_002.tscn",
+    "work/map001/assets/05/D-GRATE-002/source/CastGrate.tres",
+    "work/map001/assets/05/D-GRATE-002/source/CastSkin_51mm.png"
+  ],
+  "dependencies": [
+    "one original 256x256 physically encoded non-color RGB skin; no external geometry or audio"
+  ],
+  "proof_fixture_only": "Original CC0 ambientCG Asphalt033 from already recovered K-ASPHALT-001; not required to ship or instantiate this asset.",
+  "dimensions_m": [
+    0.537999987602234,
+    0.0371353551745415,
+    0.537999987602234
+  ],
+  "transforms": "Y-up, centred at the rim at y=0",
+  "triangles": {
+    "near": 5306,
+    "far": 1488
+  },
+  "vertices": {
+    "near": 6185,
+    "far": 2273
+  },
+  "physical_shells": 23,
+  "material_count_per_lod": 1,
+  "texture_resolution": [
+    256,
+    256
+  ],
+  "mip_levels": 8,
+  "collision": "one removable continuous game foot-proxy, top at y=0; host-dependent; not intended to let tiny characters pass through visual mesh apertures",
+  "lod": "Near to 12m, Far 12\u201355m; both preserve 16 tested through-slots; meshes shared per running process",
+  "destruction_compatibility": "not a destructible asset; no destruction claimed",
+  "producing_agent": "05 world",
+  "reviewer": "03 material specialist (independent); Ben asynchronous",
+  "validation": "detached 4.8 import & prefab instantiated at both local and nested destination; data/geometry/mip/foot proxy checks passed. No Godot GPU render or target runtime performance.",
+  "visual_quality_score": null,
+  "current_status": "REVISION_REQUIRED",
+  "retry_count": 1,
+  "review_history": [
+    {
+      "revision": "R1",
+      "finding": "Independent reviewer: geometry legible, finish held; smooth even highlights read as plastic or coated sheet. Not released."
+    },
+    {
+      "revision": "R2",
+      "finding": "At 12.4 cm inspection, real shallow dimples catch light on sides and exposed edge polish differs from recesses. Material-only improvement locally validated. At midrange similar bevel stripes repeat on every rib; the few circular pores do not establish a continuous authentic cast-iron grain. Wider shot primarily reads darker."
+    }
+  ],
+  "evidence": [
+    "evidence/native-validation.json",
+    "evidence/relocation-native.json",
+    "evidence/mesh-topology.json",
+    "evidence/repack-validation.json",
+    "evidence/relocation-repack.json",
+    "evidence/geometry-isolation.json",
+    "evidence/independent-review.json",
+    "evidence/r2/render-readback.json",
+    "evidence/r2/macro-control.json",
+    "evidence/r2/01-beauty.png",
+    "evidence/r2/02-alternate.png",
+    "evidence/r2/03-neutral-clay.png",
+    "evidence/r2/04-identical-wrong-fill.png",
+    "evidence/r2/05-native-topology.png",
+    "evidence/r2/06-grazing-detail.png",
+    "evidence/r2/07-half-metre-scale.png",
+    "evidence/r2/08-cast-macro.png",
+    "evidence/r2/09-identical-macro-flat-skin.png",
+    "evidence/01-beauty.png",
+    "evidence/share/01-beauty.jpg",
+    "evidence/share/06-grazing-detail.jpg",
+    "evidence/share/08-cast-macro.jpg",
+    "evidence/share/09-identical-macro-flat-skin.jpg",
+    "evidence/share/R1-held.jpg",
+    "evidence/share/R2-under-review.jpg",
+    "evidence/share/all-nine-actual-views.jpg",
+    "evidence/share/primary-review.jpg"
+  ],
+  "github_destination": "work/map001/assets/05/D-GRATE-002/",
+  "screenshot_destination": "work/map001/production/previews/D-GRATE-002/",
+  "git_commit": null,
+  "files_on_working_branch_confirmed": false,
+  "licensing_provenance": "Original project-authored code, topology and parametric skin; derived only from this new asset. Recovered CC0 asphalt visible in proof only. No third-party extracted game assets.",
+  "last_observed_utc": "2026-12-24T15:12:53.964371+00:00",
+  "native_file_set": [
+    {
+      "path": "source/CastGrate.tres",
+      "destination": "work/map001/assets/05/D-GRATE-002/source/CastGrate.tres",
+      "bytes": 360,
+      "sha256": "aaf6208ce093ae422806f8356610ae985b0c733b48d42bd5e22522a3db0c28fc",
+      "role": "production native source"
+    },
+    {
+      "path": "source/CastSkin_51mm.png",
+      "destination": "work/map001/assets/05/D-GRATE-002/source/CastSkin_51mm.png",
+      "bytes": 50896,
+      "sha256": "a0d75fe4c7a6e6318c44ba2dcf0d3a5447e74936c64ff9d87c1c2ee41c373d6d",
+      "role": "production native source"
+    },
+    {
+      "path": "source/CastSkin_51mm.png.import",
+      "destination": "work/map001/assets/05/D-GRATE-002/source/CastSkin_51mm.png.import",
+      "bytes": 1054,
+      "sha256": "b514d2b07fe02721f5e668629cf7e9ad838eca0b5a3af53c73ea490102fe7c29",
+      "role": "production native source"
+    },
+    {
+      "path": "source/SM_URB_SquareInsetGrate_002.tscn",
+      "destination": "work/map001/assets/05/D-GRATE-002/source/SM_URB_SquareInsetGrate_002.tscn",
+      "bytes": 497,
+      "sha256": "78b6524c94f0d9cda85849d49018c20ec4e18cf5717c1c49e29d89041233548d",
+      "role": "production native source"
+    },
+    {
+      "path": "source/cast_iron.gdshader",
+      "destination": "work/map001/assets/05/D-GRATE-002/source/cast_iron.gdshader",
+      "bytes": 1274,
+      "sha256": "4217612a1a9412d65415b1a490ea74af60e384a42ebda4670ab8662f0da579ce",
+      "role": "production native source"
+    },
+    {
+      "path": "source/cast_iron.gdshader.uid",
+      "destination": "work/map001/assets/05/D-GRATE-002/source/cast_iron.gdshader.uid",
+      "bytes": 20,
+      "sha256": "87dc368ac98fe04d26473e11916587d2830f07fafe299c949a6ef37b861e19d1",
+      "role": "production native source"
+    },
+    {
+      "path": "source/grate.gd",
+      "destination": "work/map001/assets/05/D-GRATE-002/source/grate.gd",
+      "bytes": 10646,
+      "sha256": "882bcf40ccece84ba2455a18affd085d2554a6639ece972c946dafec67e879be",
+      "role": "production native source"
+    },
+    {
+      "path": "source/grate.gd.uid",
+      "destination": "work/map001/assets/05/D-GRATE-002/source/grate.gd.uid",
+      "bytes": 20,
+      "sha256": "544e9c405bde6a0acaae0cd81e08412e0eb5133b5f9abe5e2d673c70d2fe682d",
+      "role": "production native source"
+    }
+  ],
+  "native_deliverable_bytes": 64767,
+  "physical_mesh_identity_sha256": "e5bdb1197b363bb213fcf054571b6eee9825f0f4ff54a1fb8fa379c2defe93cb",
+  "source_branch_context": "production/map001/integration; no push by this worker.",
+  "state_basis": "Native technical candidate; no 90/100 score merited or claimed. Save as work in progress, do not count as approved or integrated. No actual target Godot GPU screenshot or performance test.",
+  "pending": "No actual Godot renderer/hardware perf or visual 90. No Git pushes by author.",
+  "editor_repack_bytes": 582
+}

@@ -1354,7 +1354,7 @@
     ],
     "technical_specifications": "Distinct original curved low curb transition compatible with standard metric pavement, exact taper and defined joins, actual visual and native detached grade/walk proof, no live-map claims.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "READY",
+    "current_status": "IN_PROGRESS",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -1378,6 +1378,11 @@
         "at": "2026-12-23T20:23Z",
         "event": "READY",
         "note": "Distinct original curved low curb transition compatible with standard metric pavement, exact taper and defined joins, actual visual and native detached grade/walk proof, no live-map claims."
+      },
+      {
+        "at": "2026-12-24T15:13Z",
+        "event": "IN_PROGRESS",
+        "note": "Agent05 actual new distinct curved low tapered transition using exact recovered D-CURB001 shared materials."
       }
     ],
     "source_paths": [],
@@ -2813,12 +2818,37 @@
         "at": "2026-12-24T15:12Z",
         "event": "REVISION_REQUIRED",
         "note": "R2 exact native geometry and packed map, actual cast microdetail improvement verified independently; broad finish still uniform, pores round; no ≥90 pass. Exact source save pending."
+      },
+      {
+        "at": "2026-12-24T15:13Z",
+        "event": "REVISION_REQUIRED",
+        "note": "Exact R2 source/receipts and all compact actual render views preserved; raw full PNGs remain local. Native true slots and cage, cast macro improved, broad repeated bevels/rather round pores remain below gate."
       }
     ],
-    "source_paths": [],
-    "production_paths": [],
+    "source_paths": [
+      "work/map001/assets/05/D-GRATE-002/source/CastGrate.tres",
+      "work/map001/assets/05/D-GRATE-002/source/CastSkin_51mm.png",
+      "work/map001/assets/05/D-GRATE-002/source/CastSkin_51mm.png.import",
+      "work/map001/assets/05/D-GRATE-002/source/SM_URB_SquareInsetGrate_002.tscn",
+      "work/map001/assets/05/D-GRATE-002/source/cast_iron.gdshader",
+      "work/map001/assets/05/D-GRATE-002/source/cast_iron.gdshader.uid",
+      "work/map001/assets/05/D-GRATE-002/source/grate.gd",
+      "work/map001/assets/05/D-GRATE-002/source/grate.gd.uid"
+    ],
+    "production_paths": [
+      "work/map001/assets/05/D-GRATE-002/source/CastGrate.tres",
+      "work/map001/assets/05/D-GRATE-002/source/CastSkin_51mm.png",
+      "work/map001/assets/05/D-GRATE-002/source/CastSkin_51mm.png.import",
+      "work/map001/assets/05/D-GRATE-002/source/SM_URB_SquareInsetGrate_002.tscn",
+      "work/map001/assets/05/D-GRATE-002/source/cast_iron.gdshader",
+      "work/map001/assets/05/D-GRATE-002/source/cast_iron.gdshader.uid",
+      "work/map001/assets/05/D-GRATE-002/source/grate.gd",
+      "work/map001/assets/05/D-GRATE-002/source/grate.gd.uid"
+    ],
     "texture_dependencies": [],
-    "prefab_references": [],
+    "prefab_references": [
+      "work/map001/assets/05/D-GRATE-002/source/SM_URB_SquareInsetGrate_002.tscn"
+    ],
     "dimensions": null,
     "triangle_count": null,
     "texture_resolution": null,
@@ -2826,12 +2856,21 @@
     "lod": null,
     "destruction_compatibility": null,
     "producing_agent": "05",
-    "reviewing_agent": null,
-    "validation_status": "REVISION_REQUIRED_NATIVE_SCOPED_ART_HOLD",
+    "reviewing_agent": "03",
+    "validation_status": "REVISION_REQUIRED_NATIVE_SOURCE_DURABLE_CAST_ART_HOLD",
     "visual_quality_score": null,
-    "preview_paths": [],
+    "preview_paths": [
+      "work/map001/production/previews/D-GRATE-002/review/01-beauty.jpg",
+      "work/map001/production/previews/D-GRATE-002/review/06-grazing-detail.jpg",
+      "work/map001/production/previews/D-GRATE-002/review/08-cast-macro.jpg",
+      "work/map001/production/previews/D-GRATE-002/review/09-identical-macro-flat-skin.jpg",
+      "work/map001/production/previews/D-GRATE-002/review/R1-held.jpg",
+      "work/map001/production/previews/D-GRATE-002/review/R2-under-review.jpg",
+      "work/map001/production/previews/D-GRATE-002/review/all-nine-actual-views.jpg",
+      "work/map001/production/previews/D-GRATE-002/review/primary-review.jpg"
+    ],
     "git_commit": null,
-    "licensing_provenance": null,
+    "licensing_provenance": "Original authored native mesh and packed decorative material.",
     "usage_instructions": null,
     "revision_history": []
   },
