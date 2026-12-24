@@ -188,7 +188,7 @@
     "subcategory": "interior-light",
     "map": "Map_001",
     "baseline": true,
-    "description": "Reserve a distinct interior light configuration with a different physical function, construction or setting. Specify the exact non-duplicate design and reference before assignment.",
+    "description": "Original surface-mounted square 600mm interior ceiling utility/louver practical, real recessed optic fields and static local fill.",
     "assigned_agent": "06",
     "priority": 2,
     "dependencies": [
@@ -197,7 +197,7 @@
     ],
     "technical_specifications": "Godot native light, controlled exposure and contrast; renderer-specific capability; in-engine visual review required.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "IN_PROGRESS",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source and engine-compatible output where applicable",
       "real preview evidence",
@@ -218,12 +218,38 @@
         "at": "2026-12-24T15:26Z",
         "event": "IN_PROGRESS",
         "note": "Agent06 current original square 0.6m surface-mounted ceiling tile/louver practical, distinct from pendant and wall fixture. Native actual proof underway."
+      },
+      {
+        "at": "2026-12-24T15:30Z",
+        "event": "VALIDATING",
+        "note": "Actual original four individually recessed optical fields, native 2668 triangles and ceiling seat322336mm², ±5mm wrong controls, exact four receiving points and relocation; independent source continuity and material read, CPU actual sheet not Godot."
       }
     ],
-    "source_paths": [],
-    "production_paths": [],
+    "source_paths": [
+      "work/map001/assets/06/O-ILIGHT-003/source/build_tile_louver.py",
+      "work/map001/assets/06/O-ILIGHT-003/source/inspect_in_blender.py",
+      "work/map001/assets/06/O-ILIGHT-003/source/verify_pack.py",
+      "work/map001/assets/06/O-ILIGHT-003/source/verify_relocation.py",
+      "work/map001/assets/06/O-ILIGHT-003/source/verify_topology.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/06/O-ILIGHT-003/production/O-ILIGHT-003.tscn",
+      "work/map001/assets/06/O-ILIGHT-003/production/tile_louver_shape.tscn",
+      "work/map001/assets/06/O-ILIGHT-003/production/meshes/01_flush_seat_seal.obj",
+      "work/map001/assets/06/O-ILIGHT-003/production/meshes/02_pressed_low_profile_body.obj",
+      "work/map001/assets/06/O-ILIGHT-003/production/meshes/03_outer_folded_return.obj",
+      "work/map001/assets/06/O-ILIGHT-003/production/meshes/04_recessed_optic_perimeter.obj",
+      "work/map001/assets/06/O-ILIGHT-003/production/meshes/05_central_divider_returns.obj",
+      "work/map001/assets/06/O-ILIGHT-003/production/meshes/06_optical_field.obj",
+      "work/map001/assets/06/O-ILIGHT-003/production/meshes/07_optical_field.obj",
+      "work/map001/assets/06/O-ILIGHT-003/production/meshes/08_optical_field.obj",
+      "work/map001/assets/06/O-ILIGHT-003/production/meshes/09_optical_field.obj",
+      "work/map001/assets/06/O-ILIGHT-003/production/meshes/10_recessed_retaining_caps.obj"
+    ],
     "texture_dependencies": [],
-    "prefab_references": [],
+    "prefab_references": [
+      "work/map001/assets/06/O-ILIGHT-003/production/O-ILIGHT-003.tscn"
+    ],
     "dimensions": null,
     "triangle_count": null,
     "texture_resolution": null,
@@ -232,11 +258,13 @@
     "destruction_compatibility": null,
     "producing_agent": "06",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "NATIVE_DURABLE_SOURCE_CANDIDATE_GRAPHICS_FULL_RUBRIC_OPEN",
     "visual_quality_score": null,
-    "preview_paths": [],
+    "preview_paths": [
+      "work/map001/assets/06/O-ILIGHT-003/previews/R1-review-sheet.jpg"
+    ],
     "git_commit": null,
-    "licensing_provenance": null,
+    "licensing_provenance": "Original parametric native fixture and materials.",
     "usage_instructions": null,
     "revision_history": []
   },

@@ -1,0 +1,87 @@
+[gd_scene load_steps=16 format=3]
+
+[ext_resource type="ArrayMesh" path="meshes/01_flush_seat_seal.obj" id="Mesh_0"]
+[ext_resource type="ArrayMesh" path="meshes/02_pressed_low_profile_body.obj" id="Mesh_1"]
+[ext_resource type="ArrayMesh" path="meshes/03_outer_folded_return.obj" id="Mesh_2"]
+[ext_resource type="ArrayMesh" path="meshes/04_recessed_optic_perimeter.obj" id="Mesh_3"]
+[ext_resource type="ArrayMesh" path="meshes/05_central_divider_returns.obj" id="Mesh_4"]
+[ext_resource type="ArrayMesh" path="meshes/06_optical_field.obj" id="Mesh_5"]
+[ext_resource type="ArrayMesh" path="meshes/07_optical_field.obj" id="Mesh_6"]
+[ext_resource type="ArrayMesh" path="meshes/08_optical_field.obj" id="Mesh_7"]
+[ext_resource type="ArrayMesh" path="meshes/09_optical_field.obj" id="Mesh_8"]
+[ext_resource type="ArrayMesh" path="meshes/10_recessed_retaining_caps.obj" id="Mesh_9"]
+
+[sub_resource type="StandardMaterial3D" id="PBR_0"]
+resource_name = "Warm grey baked powder-enamel steel"
+albedo_color = Color(0.679975728, 0.692227864, 0.674109851, 1)
+metallic = 0.12
+roughness = 0.49
+
+[sub_resource type="StandardMaterial3D" id="PBR_1"]
+resource_name = "Recessed dark polyurethane seal"
+albedo_color = Color(0.226582935, 0.240093675, 0.223769806, 1)
+metallic = 0
+roughness = 0.79
+
+[sub_resource type="StandardMaterial3D" id="PBR_2"]
+resource_name = "Warm neutral opal louver optic"
+albedo_color = Color(0.843389167, 0.83619257, 0.789990193, 1)
+metallic = 0
+roughness = 0.36
+emission_enabled = true
+emission = Color(0.626209681, 0.609711615, 0.556393327, 1)
+emission_energy_multiplier = 1.0
+
+[sub_resource type="StandardMaterial3D" id="PBR_3"]
+resource_name = "Soft anodised divider return"
+albedo_color = Color(0.53709873, 0.553553576, 0.545888688, 1)
+metallic = 0.48
+roughness = 0.46
+
+[sub_resource type="StandardMaterial3D" id="PBR_4"]
+resource_name = "Satin nickel retaining cap"
+albedo_color = Color(0.556393327, 0.565728433, 0.542004404, 1)
+metallic = 0.69
+roughness = 0.39
+
+[node name="OriginalTileLouverGeometry" type="Node3D"]
+
+[node name="Part_01_Flush_Seat_Seal" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_0")
+material_override = SubResource("PBR_1")
+
+[node name="Part_02_Pressed_Low_Profile_Body" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_1")
+material_override = SubResource("PBR_0")
+
+[node name="Part_03_Outer_Folded_Return" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_2")
+material_override = SubResource("PBR_0")
+
+[node name="Part_04_Recessed_Optic_Perimeter" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_3")
+material_override = SubResource("PBR_1")
+
+[node name="Part_05_Central_Divider_Returns" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_4")
+material_override = SubResource("PBR_3")
+
+[node name="Part_06_Optical_Field" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_5")
+material_override = SubResource("PBR_2")
+
+[node name="Part_07_Optical_Field" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_6")
+material_override = SubResource("PBR_2")
+
+[node name="Part_08_Optical_Field" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_7")
+material_override = SubResource("PBR_2")
+
+[node name="Part_09_Optical_Field" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_8")
+material_override = SubResource("PBR_2")
+
+[node name="Part_10_Recessed_Retaining_Caps" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_9")
+material_override = SubResource("PBR_4")

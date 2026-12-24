@@ -1,0 +1,46 @@
+{
+  "asset_id": "O-ILIGHT-003",
+  "revision": "R1",
+  "outcome": "ACTUAL_SOURCE_MESH_RENDERED_IN_BLENDER; GODOT_PIXELS_HELD",
+  "renderer": "Blender Cycles CPU max 112 samples/pixel with adaptive sampling; no denoiser in this build",
+  "images": [
+    {
+      "path": "previews/R1-01-beauty-Blender.png",
+      "pixels": [
+        850,
+        570
+      ],
+      "sha256": "a78065a5339356c73454faf35c1d22c29e3b4f6a94bc01db0ce2ef75b521951f",
+      "bytes": 600421
+    },
+    {
+      "path": "previews/R1-02-edge-Blender.png",
+      "pixels": [
+        780,
+        520
+      ],
+      "sha256": "9692d866e1ac320515d3eb1f9252613a81dbb7258607cece170fdafded40932f",
+      "bytes": 500868
+    },
+    {
+      "path": "previews/R1-03-receiver-on-Blender.png",
+      "pixels": [
+        672,
+        480
+      ],
+      "sha256": "9fda30600953d702bca2ce3836bb0d4d0f2e49f63d56e364f602c50c9e56c210",
+      "bytes": 351991
+    },
+    {
+      "path": "previews/R1-04-receiver-off-Blender.png",
+      "pixels": [
+        672,
+        480
+      ],
+      "sha256": "19360d2edcec45a73e7cec10d82c237ad43395eb40ec457f75307ab7bd5da0be",
+      "bytes": 356729
+    }
+  ],
+  "compiled_card": "previews/R1-review-sheet.jpg",
+  "comparison_scope": "Matched first-person eye height 1.55m, same scene geometry and Blender exposure, switch only local spot proxy. Diffuser remains emissive by design. No target GPU, native radiometry or game map validated."
+}
