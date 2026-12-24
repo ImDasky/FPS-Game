@@ -1950,7 +1950,7 @@
     ],
     "technical_specifications": "Real metric prop; stable source/pivot; physical support and believable construction.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "VALIDATING",
+    "current_status": "REVISION_REQUIRED",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -1984,6 +1984,11 @@
         "at": "2026-12-24T15:40Z",
         "event": "VALIDATING",
         "note": "R1 actual grazing light leak discovered; R2 only 4.1mm rear panel overlap, 22/23 components + 4 PBR maps bit-identical, R1 12 oblique misses, R2 62/62 plus actual Blender24/24 camera rays stop properly. R2 source preserved, no full art score yet."
+      },
+      {
+        "at": "2026-12-24T15:45Z",
+        "event": "REVISION_REQUIRED",
+        "note": "Formal R2 composite89/100 (19/18/22/14/16), exact native62 checks and all 12,582,912 imported texture RGB bytes; art below90, R1 leak fixed via actual source, safe freeze."
       }
     ],
     "source_paths": [
@@ -2024,10 +2029,16 @@
     "lod": null,
     "destruction_compatibility": null,
     "producing_agent": "02",
-    "reviewing_agent": null,
-    "validation_status": "NATIVE_R2_SOURCE_DURABLE_OBLIQUE_REPAIR_PASS_ART_REVIEW_OPEN",
-    "visual_quality_score": null,
-    "preview_paths": [],
+    "reviewing_agent": "04/03/06",
+    "validation_status": "NATIVE_R2_SOURCE_DURABLE_ART_HOLD89",
+    "visual_quality_score": 89,
+    "preview_paths": [
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/proof/camera-comparison/r1-mouth-repo.jpg",
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/proof/camera-comparison/r2-mouth-repo.jpg",
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/proof/plates/alternate-repo.jpg",
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/proof/plates/beauty-repo.jpg",
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/proof/plates/neutral-repo.jpg"
+    ],
     "git_commit": null,
     "licensing_provenance": "Original decorative geometry and authored native PBR, no commercial models.",
     "usage_instructions": "Detached wall-mounted inert decor, not functional locking device or actual map placement.",

@@ -1,0 +1,52 @@
+{
+  "asset_id": "B-MAILBOX-001",
+  "revision": "R2",
+  "aggregator": "Agent06 independent technical reviewer; aggregates separately attributed independent reviewer scores received; no fabricated common signature",
+  "source_manifest_sha256": "d499047a71a9ce2dda7dae4abf2ba7980b7363aba0248bef1f72ac86a85d3928",
+  "source_native_receipt_sha256": "5a7616918889bd27560f73098edef95f01a605500132cce9217f9fa38852d1f6",
+  "scores": [
+    {
+      "axis": "Geometry and silhouette",
+      "score": 19,
+      "max": 20,
+      "reviewer": "Agent04",
+      "exact_receipt_sha256": "48730abbb38271183cd374d7a48d9ddcbd509515763833c655453b44d5c197b4",
+      "reference": "work/recovery04/independent-mailbox-r2.json",
+      "scope": "Independent actual R2 both LODs, 54 seam window rays per tier, 36 previously empty R1 \u2192 0 R2, true geometry"
+    },
+    {
+      "axis": "Materials and textures",
+      "score": 22,
+      "max": 25,
+      "reviewer": "Agent03",
+      "scope": "Exact R2 specialist result relayed verbatim by Agent02, quoted here: Mailbox R2 independently: materials 22/25, art direction 14/15 (36/40) for a maintained small entrance prop. The actual contact close shows a controlled bright top return and much darker underside on the satin pull; the matched all-matte control washes out that distinction. The inset edge/quiet green field stay physically legible, and original civic number reads at installed scale. R1 eye-line gold leak is visibly absent in same-camera R2; that\u2019s real housing repair, not an albedo trick. Remaining minor limitation: under the wide soft source the front of the pull can still read like a bright label and the body is relatively even; neither calls for added rust/noise or fake wear. Scoped Cycles/native input, not hardware or full-game."
+    },
+    {
+      "axis": "Realism and construction",
+      "score": 18,
+      "max": 20,
+      "reviewer": "Agent04",
+      "exact_receipt_sha256": "48730abbb38271183cd374d7a48d9ddcbd509515763833c655453b44d5c197b4",
+      "scope": "Actual cabinet corrected only bad hidden cheek/back edge. Other 22 physical parts and legitimate front opening retained."
+    },
+    {
+      "axis": "Art direction",
+      "score": 14,
+      "max": 15,
+      "reviewer": "Agent03",
+      "scope": "Same exact R2 specialist feedback relayed verbatim; bounded maintained entrance prop."
+    },
+    {
+      "axis": "Technical readiness",
+      "score": 16,
+      "max": 20,
+      "reviewer": "Agent06",
+      "technical_receipt_sha256": "e19079b768a4daa034b0615734f2df293a1bcd13dd9ea7c864cf6225775020a7",
+      "scope": "Exact 37-file pin and fresh Godot 4.8, actual 62 native gate checks repeat exactly, four base texture full RGB decodes, Jolt contact, geometric/pose negatives. Withhold real deployment, map donor acceptance, moving LOD and GPU performance."
+    }
+  ],
+  "composite_score": 89,
+  "threshold": 90,
+  "result": "HOLD under required minimum; no rounding or integration claim. Native technical scope passed; source can remain versioned as candidate. Preserved previous seam correction and finished material with reviewer limits. Root can select next valid work without artificially manufacturing wear to attain numeric target.",
+  "remaining": "Real accepted map placement, native rendered visuals and timing, moving LOD acceptance, surface material refinements only if evidence supports. Parent requested freeze R2 as candidate; no new baseline credit."
+}

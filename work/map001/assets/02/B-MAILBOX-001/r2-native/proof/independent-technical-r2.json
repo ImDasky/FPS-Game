@@ -1,0 +1,394 @@
+{
+  "asset_id": "B-MAILBOX-001",
+  "revision": "R2",
+  "reviewer": "06 independent technical readiness review",
+  "scope": "Exact 37-member source/package and actual detached native prefab. Fresh independent Godot4.8 CPU readback, exact original 62 assertions and original R1 regression control review. Does not claim target GPU or actual accepted game-map installation.",
+  "input_pins": {
+    "asset_id": "B-MAILBOX-001",
+    "source_manifest_sha256": "d499047a71a9ce2dda7dae4abf2ba7980b7363aba0248bef1f72ac86a85d3928",
+    "source_native_receipt_sha256": "5a7616918889bd27560f73098edef95f01a605500132cce9217f9fa38852d1f6",
+    "source_files": 37,
+    "hashes": [
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/USAGE.md",
+        "sha256": "4eb216a63daa3b791e2873c3ca4a470ee9b302eba17209ecfb8207d756f19705"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/author/finish.py",
+        "sha256": "fa2be1ba84e8681c5c2058835b1910139932cd81a07f0245ffc9e49a4a0e2f66"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/author/mesh.py",
+        "sha256": "77b996f2c7261d9d07a6f4ec029a91ee03ec3c081d7d48934f14e561ef1b9f27"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/author/mount_receiver.gd",
+        "sha256": "31e6597b7291343a72aeca100821236e8fdf5c44cf028af882c4523f6066e580"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/author/render.py",
+        "sha256": "b8670c3219a948922e8cd6d10ff7f6345577c52321383199b13399815f083285"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/author/revision_scope.py",
+        "sha256": "6b1c67728937ba2dea60a81cd08c8ec34d797376ef622c75634682880e868ca8"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/author/validate_geometry.py",
+        "sha256": "a84264ba4ce44ac74752c2022a365279d5e044cc4205b76f3986adebded9da8b"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/project/Map001/Props/B-MAILBOX-001/B-MAILBOX-001.tscn",
+        "sha256": "09a56233285d290852142051f059635c9800e1fef821f389cfb201e503e0dd48"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/project/Map001/Props/B-MAILBOX-001/FensideEnamel.tres",
+        "sha256": "29455408bece7058911f304ab3765fb54af2b5cdc4285bd60e80b403bbc678ba"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/project/Map001/Props/B-MAILBOX-001/meshes/SM_Fenside_47_Far.obj",
+        "sha256": "743ee0d828ded6d9d8da96c52cc025c3060bd3ee0dae2d323204521cf3962016"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/project/Map001/Props/B-MAILBOX-001/meshes/SM_Fenside_47_Far.obj.import",
+        "sha256": "38f7e83e19c21353e8cb21c73e5f65c6caddcc1841c20915e4bfc5ccd913886b"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/project/Map001/Props/B-MAILBOX-001/meshes/SM_Fenside_47_Near.obj",
+        "sha256": "4f386644a6f6341451200964514fcd4a6c519899ecc7d30466df6f7e8dbdeac8"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/project/Map001/Props/B-MAILBOX-001/meshes/SM_Fenside_47_Near.obj.import",
+        "sha256": "2e4b0d8d5ccf91b5d378338ddf8e87d1991ad89ed1221ceb98796fa16a8c88c1"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/project/Map001/Props/B-MAILBOX-001/textures/Fenside47_BaseColor.png",
+        "sha256": "0f85716eda7c7a39687152eaf0c0d2b287d62e7538c99e4db3e93d9afd250327"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/project/Map001/Props/B-MAILBOX-001/textures/Fenside47_BaseColor.png.import",
+        "sha256": "bdcd7fac705b072728b3fc9803348f93d75abb76bfe3a41e96867f96826e18eb"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/project/Map001/Props/B-MAILBOX-001/textures/Fenside47_Metallic.png",
+        "sha256": "c623afcd1097a9c91b987337e4ba08ea91bc49686b72fc3c63aafd3052116906"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/project/Map001/Props/B-MAILBOX-001/textures/Fenside47_Metallic.png.import",
+        "sha256": "15254ef3ea2cf560c34697d69f5a92ceed85f490bb5cfc118c176d3e3250bdb8"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/project/Map001/Props/B-MAILBOX-001/textures/Fenside47_NormalGL.png",
+        "sha256": "6c83627e9339e33113e096ce86a5b0e0e9e3f5fe4e82d32aa2048605864ecf57"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/project/Map001/Props/B-MAILBOX-001/textures/Fenside47_NormalGL.png.import",
+        "sha256": "a7747d5ddcbf6d6ecbaf950513cc470961d71fd8b665d4fca5b51ceb372f1464"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/project/Map001/Props/B-MAILBOX-001/textures/Fenside47_Roughness.png",
+        "sha256": "60761349a48357af291e2a24bd3a7af256d087a90140265ae10a84f0dd90b54e"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/project/Map001/Props/B-MAILBOX-001/textures/Fenside47_Roughness.png.import",
+        "sha256": "d447c5847c14b4a40044e97fadad6a3994c264ada844fa99f96d85dd24b413d7"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/project/project.godot",
+        "sha256": "3bcd394eadba69b3d6248dde75a3490fda30a4ba897f37ca04d8c6296c78bff3"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/project/verify_mailbox.gd",
+        "sha256": "89d11801753015491b0eea2b312f008103622b12e43b0ba5df89ccd63f221d25"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/proof/geometry.json",
+        "sha256": "c778a483e3d7754e95870d532143491ec7ceb32d379ce28fadd3585c016148df"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/proof/reopened-geometry.json",
+        "sha256": "aecdd3b80264077ff89d62559a5b1eaec5bbdcd7e22cdba3f35671ec9d4e4771"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/proof/native.log",
+        "sha256": "5205a849d6432e0933555e32cd0599a28d6c0032bfa714f70313ab99db76a9be"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/proof/relocated-native.log",
+        "sha256": "5205a849d6432e0933555e32cd0599a28d6c0032bfa714f70313ab99db76a9be"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/proof/wall-fit.json",
+        "sha256": "6c579be142fe0e2eecc2ca51e5265b3d528ccaa2ffa4f3a7b8a523c9571aa84c"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/proof/control-r1-native.log",
+        "sha256": "dfe10b88f601e1d4b3299281298e13f806e29d6baf03560eb04cfdd17b913832"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/proof/revision-scope.json",
+        "sha256": "34c137ddd890e703de9e56f654ff42cf8c9ba31f5f0123ff1c7aacf39ab144e4"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/proof/grazing-revision.json",
+        "sha256": "4c31fbba2355941340daba004f958cc910db9a2f1fcf25ecafe0d57eb2163ece"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/proof/trace-mouth-camera.py",
+        "sha256": "80f6c70cb9f76d56462245a4c437217e3fa4de260e3804ec4b7f3838d0f8d8e1"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/proof/mouth-oblique-rays.json",
+        "sha256": "47ce8188ddd65179b7355d4b249842f50f5a4f72bc6172cd6671583465928e55"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/proof/compare_camera_crop.py",
+        "sha256": "82b64f76ee5bff579a2b9c2e50b42735ef8d6a0854bd39ed7ec9be789ff6ad49"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/proof/camera-comparison/r1-mouth.png",
+        "sha256": "3518f6c788be503438b0aea48e7ef23825bd888c99db0d61640c43177427cfc7"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/proof/camera-comparison/r2-mouth.png",
+        "sha256": "ca873fb6bb570039cb50cf106c312c7c63262a1ed030aa65585927a736689a3c"
+      },
+      {
+        "path": "map001/recovery/agent02/mailbox-r2/proof/source-native-r2.json",
+        "sha256": "5a7616918889bd27560f73098edef95f01a605500132cce9217f9fa38852d1f6"
+      }
+    ]
+  },
+  "all_62_native_assertions_repeat_exact_original": true,
+  "native_result": {
+    "asset": "B-MAILBOX-001",
+    "checks": 62,
+    "data": {
+      "Far": {
+        "backpad_z_mm": [
+          -9.5367431640625e-07,
+          9.5367431640625e-07,
+          -9.5367431640625e-07,
+          9.5367431640625e-07
+        ],
+        "blocked_control_z_mm": 125.0,
+        "door_front_rim_true_seam_z_mm": [
+          119.600006103516,
+          123.271423339844,
+          112.899993896484
+        ],
+        "flanking_plate_z_mm": [
+          123.599998474121,
+          123.600006103516
+        ],
+        "mouth_depth_hits_z_mm": [
+          56.395866394043,
+          56.395866394043,
+          56.3958435058594,
+          56.3958435058594,
+          56.3958435058594
+        ],
+        "native_vertices": 3142,
+        "rear_pan_seam_six_oblique_hits_z_mm": [
+          10.0999755859375,
+          10.1000366210938,
+          10.0999755859375,
+          10.0999145507812,
+          10.0999145507812,
+          10.0999755859375
+        ],
+        "recessed_backplane_z_mm": 4.79999923706055,
+        "triangles": 2324,
+        "wrong_seat_control_z_mm": 4.99999809265137
+      },
+      "Near": {
+        "backpad_z_mm": [
+          -9.5367431640625e-07,
+          9.5367431640625e-07,
+          -9.5367431640625e-07,
+          9.5367431640625e-07
+        ],
+        "blocked_control_z_mm": 125.0,
+        "door_front_rim_true_seam_z_mm": [
+          119.600006103516,
+          123.271423339844,
+          112.899993896484
+        ],
+        "flanking_plate_z_mm": [
+          123.599998474121,
+          123.600006103516
+        ],
+        "mouth_depth_hits_z_mm": [
+          56.395866394043,
+          56.395866394043,
+          56.3958435058594,
+          56.3958435058594,
+          56.3958435058594
+        ],
+        "native_vertices": 5770,
+        "rear_pan_seam_six_oblique_hits_z_mm": [
+          10.0999755859375,
+          10.10009765625,
+          10.0999755859375,
+          10.0999145507812,
+          10.0999145507812,
+          10.0999755859375
+        ],
+        "recessed_backplane_z_mm": 4.79999732971191,
+        "triangles": 5428,
+        "wrong_seat_control_z_mm": 5.0
+      },
+      "native_static_collider": {
+        "front_z_m": 0.122999995946884,
+        "overhang_clear": true
+      }
+    },
+    "errors": [],
+    "four_decoded_base_levels": {
+      "base": {
+        "equal": true,
+        "native_bytes": 3145728,
+        "source_bytes": 3145728
+      },
+      "metal": {
+        "equal": true,
+        "native_bytes": 3145728,
+        "source_bytes": 3145728
+      },
+      "normal": {
+        "equal": true,
+        "native_bytes": 3145728,
+        "source_bytes": 3145728
+      },
+      "roughness": {
+        "equal": true,
+        "native_bytes": 3145728,
+        "source_bytes": 3145728
+      }
+    },
+    "pass": true,
+    "scope": "Local native Godot headless mesh and compiled PBR; not target-GPU/AI/player interaction or native rendered pixel proof."
+  },
+  "native_predecessor_negative_report": {
+    "same_tests_passed": false,
+    "failures": [
+      "oblique cheek-back join closes at original body, not the backdrop Near",
+      "oblique cheek-back join closes at original body, not the backdrop Near",
+      "oblique cheek-back join closes at original body, not the backdrop Near",
+      "oblique cheek-back join closes at original body, not the backdrop Near",
+      "oblique cheek-back join closes at original body, not the backdrop Near",
+      "oblique cheek-back join closes at original body, not the backdrop Near",
+      "oblique cheek-back join closes at original body, not the backdrop Far",
+      "oblique cheek-back join closes at original body, not the backdrop Far",
+      "oblique cheek-back join closes at original body, not the backdrop Far",
+      "oblique cheek-back join closes at original body, not the backdrop Far",
+      "oblique cheek-back join closes at original body, not the backdrop Far",
+      "oblique cheek-back join closes at original body, not the backdrop Far"
+    ],
+    "sha256": "dfe10b88f601e1d4b3299281298e13f806e29d6baf03560eb04cfdd17b913832",
+    "note": "Prior-producer immutable R1 negative receipt read, not rerun here."
+  },
+  "supporting_wall_sample_fit": {
+    "sha256": "6c579be142fe0e2eecc2ca51e5265b3d528ccaa2ffa4f3a7b8a523c9571aa84c",
+    "evidence": {
+      "asset": "B-MAILBOX-001",
+      "locations": [
+        {
+          "low_to_high_seat_spread_mm": 0.965254381299019,
+          "minimum_native_triangle_crossings": 2,
+          "per_pad_frontmost_samples_mm": [
+            -16.5418609976768,
+            -16.4348836988211,
+            -16.6162792593241,
+            -16.5749993175268,
+            -16.5749993175268,
+            -16.4103452116251,
+            -16.4327584207058,
+            -16.3879320025444,
+            -16.4327584207058,
+            -16.4000000804663,
+            -17.3081383109093,
+            -17.3531863838434,
+            -17.1819962561131,
+            -17.3235572874546,
+            -17.2412563115358,
+            -16.7396552860737,
+            -16.7320556938648,
+            -16.7406760156155,
+            -16.702426597476,
+            -16.7110469192266
+          ],
+          "receiver_origin_xy_m": "(0.75, 1.22)",
+          "reference_seat_metres": -0.0163879320025444,
+          "scope_gate_spread_under_2mm": true
+        },
+        {
+          "low_to_high_seat_spread_mm": 52.3152351379395,
+          "minimum_native_triangle_crossings": 2,
+          "per_pad_frontmost_samples_mm": [
+            -74.4581818580627,
+            -74.2631778120995,
+            -74.5050385594368,
+            -74.3970274925232,
+            -74.6402218937874,
+            -48.8999970257282,
+            -48.8999970257282,
+            -48.8999970257282,
+            -48.8999970257282,
+            -48.8999970257282,
+            -29.3257646262646,
+            -42.4179658293724,
+            -42.1465560793877,
+            -23.6026011407375,
+            -23.3520213514566,
+            -28.4188333898783,
+            -41.7139232158661,
+            -41.7466834187508,
+            -22.3249867558479,
+            -22.3370548337698
+          ],
+          "receiver_origin_xy_m": "(2.25, 1.22)",
+          "reference_seat_metres": -0.0223249867558479,
+          "scope_gate_spread_under_2mm": false
+        }
+      ],
+      "note": "20 true wall projections per placement against the measured four pad montage; visual fit guide only. Do not place at nominal z=0 or treat this as live map/collision/approved wall.",
+      "receiver": "A-WALL-002 V7 held original wall actual near mesh"
+    },
+    "scope": "Producer measurements of actual held V7 wall source. Solid bay first site accepted at sampled contact; second deep service recess unsuitable. Held donor, not production map acceptance."
+  },
+  "technical_axes": {
+    "source_paths_provenance": {
+      "max": 4,
+      "score": 4,
+      "why": "37 exact file SHA pins; original editable geometry/textures, source and usage, distinct allowed runtime files, fresh native restage."
+    },
+    "native_validity_and_controls": {
+      "max": 4,
+      "score": 4,
+      "why": "Independent cold headless native 62/62 byte-identical data; near/far mouth, mirrored oblique closure, wrong-capped and wrong-seat negatives, actual Jolt bounded contact and trim-clear witness."
+    },
+    "UV_normal_texture_import_readiness": {
+      "max": 4,
+      "score": 4,
+      "why": "Native position/normal/tangent/UV and 4 true lossless GPU-input RGB base-level imports 12,582,912 bytes exact; mips/path/metallic role confirmed; no display claim."
+    },
+    "isolated_fit_and_LOD": {
+      "max": 4,
+      "score": 3,
+      "why": "Scene relocated and source LOD tiers/bounds; real local receiving condition and source <0.83mm sampling; withhold one for actual full installed map motion/LOD and final wall dependency constraints."
+    },
+    "target_deployment_render_performance": {
+      "max": 4,
+      "score": 1,
+      "why": "Native isolated assembly and actual collision proof. Withhold three for real Godot render/material/light, accepted actual district placement, target density/frame budgets."
+    }
+  },
+  "technical_score_20": 16,
+  "result": "PASS bounded technical native candidate, no critical observed gate failure. Final visual score/combined review and actual target render, accepted wall/map placement and performance remain explicit independent conditions. No integration assertion.",
+  "evidence_hashes": {
+    "input-pins.json": "a68ec1ca902c180bb9c36b335f328bcec39439d2056a2f395ace6000a7c6ebe0",
+    "import.log": "1812e4ab8cb43f91eda80218454c9f96d2ccd010b45a074b685853c30d72eae9",
+    "native.log": "5205a849d6432e0933555e32cd0599a28d6c0032bfa714f70313ab99db76a9be"
+  }
+}

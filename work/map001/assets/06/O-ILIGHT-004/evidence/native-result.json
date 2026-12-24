@@ -1,0 +1,73 @@
+{
+  "asset_id": "O-ILIGHT-004",
+  "display": "headless",
+  "engine": "4.8-stable (official)",
+  "failures": [],
+  "observations": {
+    "8_original_components_4_material_assignments": {
+      "materials": [
+        "Charcoal recess gasket",
+        "Slate grey spun enamel",
+        "Warm opal recessed optic",
+        "Satin trim screws"
+      ],
+      "mesh_parts": 8
+    },
+    "actual_camera_contains_source_and_landing_receiving_point": {
+      "spot": true,
+      "target": true
+    },
+    "actual_floor_receiving_point_contacts_mesh": {
+      "actual_mesh_top_m": 0.0
+    },
+    "actual_source_clears_front_visor_by_4mm": {
+      "clearance_mm": 4.00000065565109
+    },
+    "aimed_away_negative_and_restored": {
+      "restored_angle": 1.84321085767551,
+      "wrong_angle": 136.843208851421
+    },
+    "assembled_wall_seat_5mm_negatives_restore": {
+      "floated": {
+        "coplanar_contact_mm2": 0.0,
+        "rear_faces_area_mm2": 15460.2927214,
+        "wall_seat_gap_mm": 4.99999988824129
+      },
+      "penetrating": {
+        "coplanar_contact_mm2": 0.0,
+        "rear_faces_area_mm2": 15460.2927214,
+        "wall_seat_gap_mm": -4.99999988824129
+      },
+      "restored": {
+        "coplanar_contact_mm2": 15460.2927214,
+        "rear_faces_area_mm2": 15460.2927214,
+        "wall_seat_gap_mm": 0.000000111758706455856
+      },
+      "seated": {
+        "coplanar_contact_mm2": 15460.2927214,
+        "rear_faces_area_mm2": 15460.2927214,
+        "wall_seat_gap_mm": 0.0
+      }
+    },
+    "landing_axis_range": {
+      "angle_deg": 1.84321085767551,
+      "distance_m": 0.593569695949554
+    },
+    "landing_occluder_wrong_control": {
+      "hit_blocker": true,
+      "restored": true,
+      "unobstructed": true
+    },
+    "mount_bounds_mm": [
+      -79.9999982118607,
+      -59.9999986588955,
+      0.0,
+      159.999996423721,
+      119.999997317791,
+      63.000001013279
+    ],
+    "triangle_count": 700
+  },
+  "passed": true,
+  "scope": "Actual native scene/mesh, mounting-contact area, geometric emitter aim/ranges, occlusion-ray controls. Not native rendered irradiance, game-map installation or measured GPU performance."
+}

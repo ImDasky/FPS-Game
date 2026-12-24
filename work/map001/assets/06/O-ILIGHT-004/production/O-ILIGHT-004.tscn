@@ -1,0 +1,28 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="low_step_marker_shape.tscn" id="1_geometry"]
+
+[node name="O_ILIGHT_004_LowCourtesyMarker" type="Node3D"]
+metadata/asset_id = "O-ILIGHT-004"
+metadata/pivot = "centred back on vertical surface; local Z=0; +Z into corridor; nominal marker height .42m"
+metadata/output_scope = "static low courtesy pool under visual shield; no navigation, collision, signal, global light, or active function"
+
+[node name="MoldedBodyAndOptic" parent="." instance=ExtResource("1_geometry")]
+
+[node name="CourtesyPool" type="SpotLight3D" parent="."]
+position = Vector3(0, -0.014, 0.067)
+rotation = Vector3(-2.35619449, 0, 0)
+light_color = Color(1, 0.899, 0.762, 1)
+light_energy = 0.46
+light_specular = 0.23
+shadow_enabled = true
+shadow_bias = 0.022
+shadow_normal_bias = 0.36
+spot_range = 1.35
+spot_attenuation = 1.7
+spot_angle = 36.0
+spot_angle_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 5.0
+distance_fade_shadow = 4.0
+distance_fade_length = 2.0
