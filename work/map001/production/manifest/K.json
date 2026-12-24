@@ -3914,7 +3914,7 @@
     "subcategory": "painted-surface",
     "map": "Map_001",
     "baseline": true,
-    "description": "Distinct original or verified painted trim finish for architectural art, no prior cloned defect, actual source/role/metric/visual proof.",
+    "description": "Distinct restrained roller-applied architectural enamel, original native parametric PBR film with actual normal/roughness response; intact finish only.",
     "assigned_agent": "03",
     "priority": 2,
     "dependencies": [
@@ -3923,7 +3923,7 @@
     ],
     "technical_specifications": "Distinct original or verified painted trim finish for architectural art, no prior cloned defect, actual source/role/metric/visual proof.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "READY",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source and engine-compatible output where applicable",
       "real preview evidence",
@@ -3944,10 +3944,27 @@
         "at": "2026-12-23T21:16Z",
         "event": "READY",
         "note": "Distinct original or verified painted trim finish for architectural art, no prior cloned defect, actual source/role/metric/visual proof."
+      },
+      {
+        "at": "2026-12-24T15:11Z",
+        "event": "VALIDATING",
+        "note": "Exact 3-file native runtime4652 bytes, 1,048,576 offscreen profile samples, actual 10 rendered PNGs, independent bounded coating read; no 90+ rubric or graphically verified host."
       }
     ],
-    "source_paths": [],
-    "production_paths": [],
+    "source_paths": [
+      "work/map001/assets/03/K-PAINTED_SURFACE-003/production/MAT_URB_ServiceEnamel_Rolled_003.gdshader",
+      "work/map001/assets/03/K-PAINTED_SURFACE-003/production/MAT_URB_ServiceEnamel_Rolled_003.tres",
+      "work/map001/assets/03/K-PAINTED_SURFACE-003/production/profile.gdshaderinc",
+      "work/map001/assets/03/K-PAINTED_SURFACE-003/source/capture_profile.py",
+      "work/map001/assets/03/K-PAINTED_SURFACE-003/source/render_proof.py",
+      "work/map001/assets/03/K-PAINTED_SURFACE-003/source/validate.gd",
+      "work/map001/assets/03/K-PAINTED_SURFACE-003/source/make_review.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/03/K-PAINTED_SURFACE-003/production/MAT_URB_ServiceEnamel_Rolled_003.gdshader",
+      "work/map001/assets/03/K-PAINTED_SURFACE-003/production/MAT_URB_ServiceEnamel_Rolled_003.tres",
+      "work/map001/assets/03/K-PAINTED_SURFACE-003/production/profile.gdshaderinc"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -3958,12 +3975,24 @@
     "destruction_compatibility": null,
     "producing_agent": "03",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "NATIVE_SCOPED_MATERIAL_SOURCE_DURABLE_VISUAL_RUBRIC_OPEN",
     "visual_quality_score": null,
-    "preview_paths": [],
+    "preview_paths": [
+      "work/map001/assets/03/K-PAINTED_SURFACE-003/preview/01-beauty.png",
+      "work/map001/assets/03/K-PAINTED_SURFACE-003/preview/02-neutral.png",
+      "work/map001/assets/03/K-PAINTED_SURFACE-003/preview/03-close-film.png",
+      "work/map001/assets/03/K-PAINTED_SURFACE-003/preview/04-close-control.png",
+      "work/map001/assets/03/K-PAINTED_SURFACE-003/preview/05-close-reverse-key.png",
+      "work/map001/assets/03/K-PAINTED_SURFACE-003/preview/06-two-tile.png",
+      "work/map001/assets/03/K-PAINTED_SURFACE-003/preview/07-low-light.png",
+      "work/map001/assets/03/K-PAINTED_SURFACE-003/preview/08-formed-close.png",
+      "work/map001/assets/03/K-PAINTED_SURFACE-003/preview/09-formed-control.png",
+      "work/map001/assets/03/K-PAINTED_SURFACE-003/preview/10-formed-shifted-key.png",
+      "work/map001/assets/03/K-PAINTED_SURFACE-003/preview/actual-enamel-formed.webp"
+    ],
     "git_commit": null,
-    "licensing_provenance": null,
-    "usage_instructions": null,
+    "licensing_provenance": "Original authored shader/profile and actual CPU rendered proof; no extracted commercial assets.",
+    "usage_instructions": "Bounded intact coating; does not establish metal substrate, weathering or native graphics.",
     "revision_history": []
   },
   {
