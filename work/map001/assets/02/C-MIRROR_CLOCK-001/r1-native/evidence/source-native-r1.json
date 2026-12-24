@@ -1,0 +1,123 @@
+{
+  "QA_export_only_GLBSHA256": {
+    "clock-Far.glb": "e92144b158a69dba20921a3c8904a379b867d27cd45ccda1631c2c091c849f94",
+    "clock-Near.glb": "830d696699e6a2d6c94a852ec65a32b24b3a62114eb8e6bac316b08f570fabf0"
+  },
+  "asset_id": "C-MIRROR_CLOCK-001",
+  "candidate": "R1 native original service-corridor wall clock",
+  "cpu_render_source": "The printed decal is part of the real native asset, not composited onto an image. Blender Cycles 4.3.2 CPU inspection reopens those exact QA GLBs.",
+  "engine": "Godot 4.8.stable.official.6b1d9928d",
+  "exclusions": [
+    "No asserted AAA quality, no passed visual score or live gameplay/GPU performance",
+    "Standalone original static dressing, not a running clock or interactive gameplay",
+    "Source and native candidate are available before branch commit; count only under authorized integration and checks."
+  ],
+  "files": {
+    "C-MIRROR_CLOCK-001.tscn": [
+      756,
+      "1e66cda7c54e625c4d99b2bfe8d66ee89a1d8a812474bb483ebb4365ec79d82c"
+    ],
+    "USAGE.md": [
+      3513,
+      "deeb8d366c9b8f4b4a86e9605a8f58efe681340faa02dbeeeddb830aaab284aa"
+    ],
+    "clock_mesh.gd": [
+      10391,
+      "ffe363e7bb6c092ba8bc16402a0ae919a9a2746c122e5f0b8d6838b82b61e234"
+    ],
+    "clock_mesh.gd.uid": [
+      20,
+      "8a4461927aea408aa34a201cfb29c8ca9efdfbaee305c9f123b47262fedb6ad9"
+    ],
+    "dial_color.svg": [
+      11562,
+      "57287c2a0e2e0f0a65db272e91102822966f34b3e1377262c26a4840fca3db16"
+    ],
+    "dial_color.svg.import": [
+      1167,
+      "2aea2711eba33ad60e5bf48398790bed56c1b8f07bcc151cd552c3f63afbb279"
+    ],
+    "dial_ink_normal.png": [
+      33641,
+      "79b2824fca10cb4ef74359c2ecb58363492f34e3300fd2615164effb2ed4a1cf"
+    ],
+    "dial_ink_normal.png.import": [
+      1084,
+      "fab3df4e66a2af0a0b06662f1069c83887794e68c9174267952d07211083c256"
+    ],
+    "dial_roughness.svg": [
+      11562,
+      "68fa1bab7acbed95df8082862cbf9e702316ac21ab0921aa90a49e810275e5ee"
+    ],
+    "dial_roughness.svg.import": [
+      1179,
+      "5a67438a654e267702777b2f5cb4b07d745e9f70b283cf1325cf767721e1b636"
+    ],
+    "source/design_dial.py": [
+      3997,
+      "17ae34235c1d53156b5f244893b84cb253baa976d866c2c9d4e3fe8e3f120e7d"
+    ]
+  },
+  "independent_r1_native_result_sha256": "820a0a851c0c062b295b603427e8830e4f48ff1223f7eb80da0f2b4ed809edd8",
+  "installation": "res://Map001/Props/C-MIRROR_CLOCK-001/C-MIRROR_CLOCK-001.tscn",
+  "lod_switch_m": 7,
+  "material_surfaces": 4,
+  "mesh": "live generated ArrayMesh cached per LOD; actual immutable QA glTF round-trip for previews; no external mesh download",
+  "native_producer_contract": {
+    "checks": 48,
+    "degenerate_triangles": {
+      "Far": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "Near": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "failures": [],
+    "pass": true,
+    "scope": "detached native geometry, actual mesh array and static proxy only; not a functional timepiece, GPU performance, visual approval or live map placement",
+    "surface_winding_errors": {
+      "Far": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "Near": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "triangles": {
+      "Far": 1066,
+      "Near": 7318
+    }
+  },
+  "native_tests_sha256": "83e1d1fa063fd7494ed5cb2a6a5d849db478c3015d058b489758ddd3d3b15d49",
+  "ownership": "All authored original for Map 001; no non-project binary/third-party art dependencies.",
+  "registry_state": "VALIDATING; do not auto-integrate or count; visual/placement/performance gates pending",
+  "revision": "R0 independently found no support through the enclosed hand gap and an incorrect tangent sign. R1 adds the real 26.92\u201331.14mm spindle and generates fresh UV/normal Mikk tangents in Godot. Both targeted defects independently retested.",
+  "scale_m": [
+    0.32,
+    0.32,
+    0.044
+  ],
+  "textures": {
+    "color": "Original 1024 \u00d7 1024 original path-based SVG",
+    "import": "all three mipmapped; true normal import for ink",
+    "normal": "1024 \u00d7 1024 actual ink-edge micro-normal generated from 9\u00b5m height",
+    "roughness": "Original 1024 \u00d7 1024 original path-based SVG"
+  },
+  "triangles": {
+    "far": 1066,
+    "near": 7318
+  }
+}

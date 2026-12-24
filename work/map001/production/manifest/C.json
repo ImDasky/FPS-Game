@@ -5167,7 +5167,7 @@
     "subcategory": "mirror-clock",
     "map": "Map_001",
     "baseline": true,
-    "description": "Reserve a distinct mirror clock configuration with a different physical function, construction or setting. Specify the exact non-duplicate design and reference before assignment.",
+    "description": "Original contemporary analog service-corridor wall clock, native editable parametric mesh, physical stepped rim and recessed dial, separate supported hands.",
     "assigned_agent": "02",
     "priority": 3,
     "dependencies": [
@@ -5176,7 +5176,7 @@
     ],
     "technical_specifications": "Real metric furnishing; grounded feet/mating surfaces; tiled/atlas budget; room use.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -5195,11 +5195,38 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-24T15:09Z",
+        "event": "VALIDATING",
+        "note": "Independent native R1 corrected continuous hub stem and Godot-native tangents, 7318/1066 tris, 48 checks. Exact source candidate preserved. Final actual art review pending."
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/02/C-MIRROR_CLOCK-001/r1-native/Map001/Props/C-MIRROR_CLOCK-001/USAGE.md",
+      "work/map001/assets/02/C-MIRROR_CLOCK-001/r1-native/Map001/Props/C-MIRROR_CLOCK-001/clock_mesh.gd",
+      "work/map001/assets/02/C-MIRROR_CLOCK-001/r1-native/Map001/Props/C-MIRROR_CLOCK-001/dial_color.svg",
+      "work/map001/assets/02/C-MIRROR_CLOCK-001/r1-native/Map001/Props/C-MIRROR_CLOCK-001/dial_roughness.svg",
+      "work/map001/assets/02/C-MIRROR_CLOCK-001/r1-native/Map001/Props/C-MIRROR_CLOCK-001/source/design_dial.py",
+      "work/map001/assets/02/C-MIRROR_CLOCK-001/r1-native/verify_clock.gd"
+    ],
+    "production_paths": [
+      "work/map001/assets/02/C-MIRROR_CLOCK-001/r1-native/Map001/Props/C-MIRROR_CLOCK-001/C-MIRROR_CLOCK-001.tscn",
+      "work/map001/assets/02/C-MIRROR_CLOCK-001/r1-native/Map001/Props/C-MIRROR_CLOCK-001/USAGE.md",
+      "work/map001/assets/02/C-MIRROR_CLOCK-001/r1-native/Map001/Props/C-MIRROR_CLOCK-001/clock_mesh.gd",
+      "work/map001/assets/02/C-MIRROR_CLOCK-001/r1-native/Map001/Props/C-MIRROR_CLOCK-001/clock_mesh.gd.uid",
+      "work/map001/assets/02/C-MIRROR_CLOCK-001/r1-native/Map001/Props/C-MIRROR_CLOCK-001/dial_color.svg",
+      "work/map001/assets/02/C-MIRROR_CLOCK-001/r1-native/Map001/Props/C-MIRROR_CLOCK-001/dial_color.svg.import",
+      "work/map001/assets/02/C-MIRROR_CLOCK-001/r1-native/Map001/Props/C-MIRROR_CLOCK-001/dial_ink_normal.png",
+      "work/map001/assets/02/C-MIRROR_CLOCK-001/r1-native/Map001/Props/C-MIRROR_CLOCK-001/dial_ink_normal.png.import",
+      "work/map001/assets/02/C-MIRROR_CLOCK-001/r1-native/Map001/Props/C-MIRROR_CLOCK-001/dial_roughness.svg",
+      "work/map001/assets/02/C-MIRROR_CLOCK-001/r1-native/Map001/Props/C-MIRROR_CLOCK-001/dial_roughness.svg.import",
+      "work/map001/assets/02/C-MIRROR_CLOCK-001/r1-native/Map001/Props/C-MIRROR_CLOCK-001/source/design_dial.py"
+    ],
     "texture_dependencies": [],
-    "prefab_references": [],
+    "prefab_references": [
+      "work/map001/assets/02/C-MIRROR_CLOCK-001/r1-native/Map001/Props/C-MIRROR_CLOCK-001/C-MIRROR_CLOCK-001.tscn"
+    ],
     "dimensions": null,
     "triangle_count": null,
     "texture_resolution": null,
@@ -5208,12 +5235,12 @@
     "destruction_compatibility": null,
     "producing_agent": "02",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "NATIVE_48_PASS_SOURCE_DURABLE_ART_REVIEW_OPEN",
     "visual_quality_score": null,
     "preview_paths": [],
     "git_commit": null,
-    "licensing_provenance": null,
-    "usage_instructions": null,
+    "licensing_provenance": "Original generated geometry and dial art; no commercial game assets.",
+    "usage_instructions": "Detached prop; 1.63m receiver wall test at one known seated placement, other recess rejected; no generic or actual map placement.",
     "revision_history": []
   },
   {
