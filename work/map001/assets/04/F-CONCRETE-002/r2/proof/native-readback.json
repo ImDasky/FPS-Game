@@ -1,0 +1,225 @@
+{
+	"asset": "F-CONCRETE-002",
+	"checks": [
+		{
+			"check": "Portable full scene at actual relocated receiving path",
+			"pass": true,
+			"value": "res://original_kit/private_clutter"
+		},
+		{
+			"check": "No physics in inert default scene",
+			"pass": true,
+			"value": null
+		},
+		{
+			"check": "Optional separate closed convex support loads without modifying layers",
+			"pass": true,
+			"value": 14
+		},
+		{
+			"check": "No synthetic metallic or transparency; four native channels",
+			"pass": true,
+			"value": null
+		},
+		{
+			"check": "Manual nonoverlapping LOD switch and cull",
+			"pass": true,
+			"value": null
+		},
+		{
+			"check": "Relocated texture reference: BaseColor",
+			"pass": true,
+			"value": null
+		},
+		{
+			"check": "512 mipmapped native readback: BaseColor",
+			"pass": true,
+			"value": [
+				1048575,
+				4,
+				9
+			]
+		},
+		{
+			"check": "Relocated texture reference: Roughness",
+			"pass": true,
+			"value": null
+		},
+		{
+			"check": "512 mipmapped native readback: Roughness",
+			"pass": true,
+			"value": [
+				349525,
+				0,
+				9
+			]
+		},
+		{
+			"check": "Relocated texture reference: NormalGL",
+			"pass": true,
+			"value": null
+		},
+		{
+			"check": "512 mipmapped native readback: NormalGL",
+			"pass": true,
+			"value": [
+				1048575,
+				4,
+				9
+			]
+		},
+		{
+			"check": "Relocated texture reference: AO",
+			"pass": true,
+			"value": null
+		},
+		{
+			"check": "512 mipmapped native readback: AO",
+			"pass": true,
+			"value": [
+				349525,
+				0,
+				9
+			]
+		},
+		{
+			"check": "Near one native surface",
+			"pass": true,
+			"value": null
+		},
+		{
+			"check": "Near actual dispatched triangle/UV/normals/tangents/surface count",
+			"pass": true,
+			"value": [
+				9394,
+				5075,
+				0
+			]
+		},
+		{
+			"check": "Near real scale and grounded on actual vertices",
+			"pass": true,
+			"value": [
+				0.156311571598053,
+				0.0447350405156612,
+				0.0859975218772888,
+				121
+			]
+		},
+		{
+			"check": "Near no bad winding/UV fold",
+			"pass": true,
+			"value": [
+				0,
+				0
+			]
+		},
+		{
+			"check": "Near 4mm floating intentionally rejected",
+			"pass": true,
+			"value": null
+		},
+		{
+			"check": "Far one native surface",
+			"pass": true,
+			"value": null
+		},
+		{
+			"check": "Far actual dispatched triangle/UV/normals/tangents/surface count",
+			"pass": true,
+			"value": [
+				1750,
+				1037,
+				0
+			]
+		},
+		{
+			"check": "Far real scale and grounded on actual vertices",
+			"pass": true,
+			"value": [
+				0.155959188938141,
+				0.0447199307382107,
+				0.0864965096116066,
+				56
+			]
+		},
+		{
+			"check": "Far no bad winding/UV fold",
+			"pass": true,
+			"value": [
+				0,
+				0
+			]
+		},
+		{
+			"check": "Far 4mm floating intentionally rejected",
+			"pass": true,
+			"value": null
+		},
+		{
+			"check": "Actual native registered coarse/no-coarse control all position/UV receiver matches",
+			"pass": true,
+			"value": [
+				0,
+				0.0
+			]
+		},
+		{
+			"check": "back native fracture both protrudes and recesses vs identical no-mineral control",
+			"pass": true,
+			"value": [
+				-2.3092999458313,
+				1.97017931938171,
+				33,
+				4
+			]
+		},
+		{
+			"check": "left native fracture both protrudes and recesses vs identical no-mineral control",
+			"pass": true,
+			"value": [
+				-2.61490797996521,
+				1.6347393989563,
+				19,
+				2
+			]
+		},
+		{
+			"check": "right native fracture both protrudes and recesses vs identical no-mineral control",
+			"pass": true,
+			"value": [
+				-2.33336901664734,
+				1.68235599994659,
+				18,
+				7
+			]
+		},
+		{
+			"check": "Formed tread is not raised/lowered by fracture-material chart",
+			"pass": true,
+			"value": 0.0
+		},
+		{
+			"check": "Physical tread groove below two actual raised shoulders at -0.029",
+			"pass": true,
+			"value": 0.92551324017684
+		},
+		{
+			"check": "Physical tread groove below two actual raised shoulders at -0.023",
+			"pass": true,
+			"value": 0.818058145509136
+		},
+		{
+			"check": "Far cost reduced >=75% by actual triangles",
+			"pass": true,
+			"value": null
+		}
+	],
+	"decoded_atlas_mip_bytes": 2796200,
+	"engine": "4.8-stable (official)",
+	"errors": 0,
+	"host_mount": "res://original_kit/private_clutter",
+	"method": "Godot headless real clean import and native geometry, not rendered pixels/target performance",
+	"passed": 31,
+	"total": 31
+}

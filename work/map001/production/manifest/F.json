@@ -88,7 +88,7 @@
     ],
     "technical_specifications": "Original fractured precast stair-nose fragment, real aggregate relief and recognizable rounded stair nosing, detached inert dressing only. Distinct from generic concrete chunk. Actual original small native source and negative controls, no LFS bypass; grounded/metric, appropriate UV/material and actual render evidence; dependency checks before production.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "IN_PROGRESS",
+    "current_status": "REVISION_REQUIRED",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -117,12 +117,52 @@
         "at": "2026-12-24T15:34Z",
         "event": "IN_PROGRESS",
         "note": "Agent04 actual original distinct fractured precast stair-nose fragment source started."
+      },
+      {
+        "at": "2026-12-24T15:51Z",
+        "event": "REVISION_REQUIRED",
+        "note": "R2 held71; R3 independent80, 10,008/1,750 tris, real displaced fracture, closed source and zero intersections, 31/31 native and30/30 texel,8 exact rebuilds. Actual broken edge still repeated plates, lacks fresh fracture mineral reference. Freeze both exact source revisions, no random-grain iteration."
       }
     ],
-    "source_paths": [],
-    "production_paths": [],
+    "source_paths": [
+      "work/map001/assets/04/F-CONCRETE-002/r3/author/author_mesh.py",
+      "work/map001/assets/04/F-CONCRETE-002/r3/author/author_proxy.py",
+      "work/map001/assets/04/F-CONCRETE-002/r3/author/author_surface.py",
+      "work/map001/assets/04/F-CONCRETE-002/r3/author/channel_readback.gd",
+      "work/map001/assets/04/F-CONCRETE-002/r3/author/check_geometry.py",
+      "work/map001/assets/04/F-CONCRETE-002/r3/author/form.py",
+      "work/map001/assets/04/F-CONCRETE-002/r3/author/receipt.py",
+      "work/map001/assets/04/F-CONCRETE-002/r3/author/render_fragment.py",
+      "work/map001/assets/04/F-CONCRETE-002/r3/author/reproducible.py",
+      "work/map001/assets/04/F-CONCRETE-002/r3/author/test_channels.py",
+      "work/map001/assets/04/F-CONCRETE-002/r3/author/test_native.py",
+      "work/map001/assets/04/F-CONCRETE-002/r3/author/verify_fragment.gd",
+      "work/map001/assets/04/F-CONCRETE-002/r3/production/meshes/SM_URB_CivicPrecastNosing_002_Far.obj",
+      "work/map001/assets/04/F-CONCRETE-002/r3/production/meshes/SM_URB_CivicPrecastNosing_002_Near.obj",
+      "work/map001/assets/04/F-CONCRETE-002/r3/proof/NoCoarseRelief.obj"
+    ],
+    "production_paths": [
+      "work/map001/assets/04/F-CONCRETE-002/r3/production/F-CONCRETE-002.tscn",
+      "work/map001/assets/04/F-CONCRETE-002/r3/production/collision/COL_URB_CivicPrecastNosing_002.tres",
+      "work/map001/assets/04/F-CONCRETE-002/r3/production/materials/MAT_URB_CivicPrecastNosing_002.tres",
+      "work/map001/assets/04/F-CONCRETE-002/r3/production/meshes/SM_URB_CivicPrecastNosing_002_Far.obj",
+      "work/map001/assets/04/F-CONCRETE-002/r3/production/meshes/SM_URB_CivicPrecastNosing_002_Far.obj.import",
+      "work/map001/assets/04/F-CONCRETE-002/r3/production/meshes/SM_URB_CivicPrecastNosing_002_Near.obj",
+      "work/map001/assets/04/F-CONCRETE-002/r3/production/meshes/SM_URB_CivicPrecastNosing_002_Near.obj.import",
+      "work/map001/assets/04/F-CONCRETE-002/r3/production/project.godot",
+      "work/map001/assets/04/F-CONCRETE-002/r3/production/textures/TEX_URB_CivicPrecastNosing_002_AO.png",
+      "work/map001/assets/04/F-CONCRETE-002/r3/production/textures/TEX_URB_CivicPrecastNosing_002_AO.png.import",
+      "work/map001/assets/04/F-CONCRETE-002/r3/production/textures/TEX_URB_CivicPrecastNosing_002_BaseColor.png",
+      "work/map001/assets/04/F-CONCRETE-002/r3/production/textures/TEX_URB_CivicPrecastNosing_002_BaseColor.png.import",
+      "work/map001/assets/04/F-CONCRETE-002/r3/production/textures/TEX_URB_CivicPrecastNosing_002_NormalGL.png",
+      "work/map001/assets/04/F-CONCRETE-002/r3/production/textures/TEX_URB_CivicPrecastNosing_002_NormalGL.png.import",
+      "work/map001/assets/04/F-CONCRETE-002/r3/production/textures/TEX_URB_CivicPrecastNosing_002_Roughness.png",
+      "work/map001/assets/04/F-CONCRETE-002/r3/production/textures/TEX_URB_CivicPrecastNosing_002_Roughness.png.import"
+    ],
     "texture_dependencies": [],
-    "prefab_references": [],
+    "prefab_references": [
+      "work/map001/assets/04/F-CONCRETE-002/r3/production/F-CONCRETE-002.tscn"
+    ],
     "dimensions": null,
     "triangle_count": null,
     "texture_resolution": null,
@@ -130,9 +170,9 @@
     "lod": null,
     "destruction_compatibility": null,
     "producing_agent": "04",
-    "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
-    "visual_quality_score": null,
+    "reviewing_agent": "05",
+    "validation_status": "NATIVE_R3_SOURCE_DURABLE_ART_HOLD80",
+    "visual_quality_score": 80,
     "preview_paths": [],
     "git_commit": null,
     "licensing_provenance": null,
@@ -3914,7 +3954,7 @@
     ],
     "technical_specifications": "Distinct original flattened torn coarse fabric offcut from a different material/construction than prior rag and paper, physically detailed edge and ground contact, source/native and visual gate.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "READY",
+    "current_status": "IN_PROGRESS",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -3938,6 +3978,11 @@
         "at": "2026-12-23T20:32Z",
         "event": "READY",
         "note": "Distinct original flattened torn coarse fabric offcut from a different material/construction than prior rag and paper, physically detailed edge and ground contact, source/native and visual gate."
+      },
+      {
+        "at": "2026-12-24T15:51Z",
+        "event": "IN_PROGRESS",
+        "note": "Agent04 current original torn jute upholstery webbing offcut; genuine coarse open weave/cord ends geometry not stiff rag."
       }
     ],
     "source_paths": [],

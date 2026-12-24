@@ -2493,7 +2493,7 @@
     ],
     "technical_specifications": "Real metric furnishing; grounded feet/mating surfaces; tiled/atlas budget; room use.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "IN_PROGRESS",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -2512,7 +2512,13 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
+    "review_history": [
+      {
+        "at": "2026-12-24T15:51Z",
+        "event": "IN_PROGRESS",
+        "note": "Agent02 current original wall-hung decorative vitreous-china washbasin, physical hollow shell, drain aperture & wall contact; passive spout only."
+      }
+    ],
     "source_paths": [],
     "production_paths": [],
     "texture_dependencies": [],
@@ -4285,7 +4291,7 @@
     ],
     "technical_specifications": "Real metric furnishing; grounded feet/mating surfaces; tiled/atlas budget; room use.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "IN_PROGRESS",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -4309,10 +4315,37 @@
         "at": "2026-12-24T15:45Z",
         "event": "IN_PROGRESS",
         "note": "Agent02 distinct original casebound civic ledger 12 folded signatures, true hollow spine/pastedowns and curved woven marker; actual source native tests underway."
+      },
+      {
+        "at": "2026-12-24T15:51Z",
+        "event": "VALIDATING",
+        "note": "Original 22-solid casebound ledger, 12 folded real signatures/hollow spine/curved marker, 8680/3948, 47 native checks two cold hosts, actual table4 samples grounded at745mm and +4mm/outside negative. Source preserved; independent art pending."
       }
     ],
-    "source_paths": [],
-    "production_paths": [],
+    "source_paths": [
+      "work/map001/assets/02/C-BOOK_MAGAZINE-001/r1-native/USAGE.md",
+      "work/map001/assets/02/C-BOOK_MAGAZINE-001/r1-native/author/finish.py",
+      "work/map001/assets/02/C-BOOK_MAGAZINE-001/r1-native/author/mesh.py",
+      "work/map001/assets/02/C-BOOK_MAGAZINE-001/r1-native/author/render.py",
+      "work/map001/assets/02/C-BOOK_MAGAZINE-001/r1-native/author/table_fit.gd",
+      "work/map001/assets/02/C-BOOK_MAGAZINE-001/r1-native/author/validate_geometry.py",
+      "work/map001/assets/02/C-BOOK_MAGAZINE-001/r1-native/project/Map001/Props/C-BOOK_MAGAZINE-001/meshes/SM_Basin_Register_Far.obj",
+      "work/map001/assets/02/C-BOOK_MAGAZINE-001/r1-native/project/Map001/Props/C-BOOK_MAGAZINE-001/meshes/SM_Basin_Register_Near.obj"
+    ],
+    "production_paths": [
+      "work/map001/assets/02/C-BOOK_MAGAZINE-001/r1-native/project/Map001/Props/C-BOOK_MAGAZINE-001/BasinBookcloth.tres",
+      "work/map001/assets/02/C-BOOK_MAGAZINE-001/r1-native/project/Map001/Props/C-BOOK_MAGAZINE-001/C-BOOK_MAGAZINE-001.tscn",
+      "work/map001/assets/02/C-BOOK_MAGAZINE-001/r1-native/project/Map001/Props/C-BOOK_MAGAZINE-001/meshes/SM_Basin_Register_Far.obj",
+      "work/map001/assets/02/C-BOOK_MAGAZINE-001/r1-native/project/Map001/Props/C-BOOK_MAGAZINE-001/meshes/SM_Basin_Register_Far.obj.import",
+      "work/map001/assets/02/C-BOOK_MAGAZINE-001/r1-native/project/Map001/Props/C-BOOK_MAGAZINE-001/meshes/SM_Basin_Register_Near.obj",
+      "work/map001/assets/02/C-BOOK_MAGAZINE-001/r1-native/project/Map001/Props/C-BOOK_MAGAZINE-001/meshes/SM_Basin_Register_Near.obj.import",
+      "work/map001/assets/02/C-BOOK_MAGAZINE-001/r1-native/project/Map001/Props/C-BOOK_MAGAZINE-001/textures/BasinRegister_BaseColor.png",
+      "work/map001/assets/02/C-BOOK_MAGAZINE-001/r1-native/project/Map001/Props/C-BOOK_MAGAZINE-001/textures/BasinRegister_BaseColor.png.import",
+      "work/map001/assets/02/C-BOOK_MAGAZINE-001/r1-native/project/Map001/Props/C-BOOK_MAGAZINE-001/textures/BasinRegister_NormalGL.png",
+      "work/map001/assets/02/C-BOOK_MAGAZINE-001/r1-native/project/Map001/Props/C-BOOK_MAGAZINE-001/textures/BasinRegister_NormalGL.png.import",
+      "work/map001/assets/02/C-BOOK_MAGAZINE-001/r1-native/project/Map001/Props/C-BOOK_MAGAZINE-001/textures/BasinRegister_Roughness.png",
+      "work/map001/assets/02/C-BOOK_MAGAZINE-001/r1-native/project/Map001/Props/C-BOOK_MAGAZINE-001/textures/BasinRegister_Roughness.png.import"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -4323,9 +4356,11 @@
     "destruction_compatibility": null,
     "producing_agent": "02",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "NATIVE_SOURCE_DURABLE_ACTUAL_ART_REVIEW_OPEN",
     "visual_quality_score": null,
-    "preview_paths": [],
+    "preview_paths": [
+      "work/map001/assets/02/C-BOOK_MAGAZINE-001/r1-native/proof/plates/beauty-repo.jpg"
+    ],
     "git_commit": null,
     "licensing_provenance": null,
     "usage_instructions": null,

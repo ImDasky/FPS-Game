@@ -1,0 +1,207 @@
+{
+  "asset_id": "F-CONCRETE-002",
+  "revision": "R3 broken-plane/partly exposed mineral revision",
+  "canonical_repository_destination": "work/map001/assets/04/F-CONCRETE-002",
+  "authorized_branch": "production/map001/integration",
+  "status": "VALIDATING",
+  "actual_runtime_root": "production",
+  "exclude_from_actual_game": [
+    "production/project.godot",
+    "author",
+    "proof",
+    "previews"
+  ],
+  "engineering_note": "One native mesh surface per LOD; 31/31 clean relocated Godot ArrayMesh/shape checks, direct channel readback, separate actual render review. Not integrated; requires visual review and native graphical receiving proof.",
+  "files": [
+    {
+      "path": "BRIEF.md",
+      "bytes": 536,
+      "sha256": "cd04eb61815d61ea1b90b4fd4b38e5d657a2f3f6228a01f012d943b3309d8b83"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4197,
+      "sha256": "bb9e6e15bb01ee6aa98cc00aa1ad2a3f21de6805c137ccbdbb0cd5e2b9ac19e6"
+    },
+    {
+      "path": "author/author_mesh.py",
+      "bytes": 7630,
+      "sha256": "df9c4b2aa168e5b0276e4597b6789113f6da6e41385d24bb9a86e2c1d7520cdc"
+    },
+    {
+      "path": "author/author_proxy.py",
+      "bytes": 1209,
+      "sha256": "bf2c87269b809adcd704f3a743a618225d0c0a6cbe801e640c8facca6aaef231"
+    },
+    {
+      "path": "author/author_surface.py",
+      "bytes": 6201,
+      "sha256": "b02b4598176b47145e596305274fdf3005e9ea23edf9c9a076329aa26ca83559"
+    },
+    {
+      "path": "author/channel_readback.gd",
+      "bytes": 2985,
+      "sha256": "6f7068ca5aa671353fafe1c974dac4d910115d83072cffd628dbc38e212664ee"
+    },
+    {
+      "path": "author/check_geometry.py",
+      "bytes": 3961,
+      "sha256": "e0ffcd6b7218f519687e37e3cf07df2e7cc117d292accc1f482991e1db25f25d"
+    },
+    {
+      "path": "author/form.py",
+      "bytes": 7906,
+      "sha256": "dfc5a1845de4b64f4e0856b4b78c31ce256ffcac83c2cf4666fadc536875465c"
+    },
+    {
+      "path": "author/receipt.py",
+      "bytes": 1572,
+      "sha256": "147f5f3b9040b6673cee29eb6fb8a9ebb040766cf5b4e09197214f84578250a6"
+    },
+    {
+      "path": "author/render_fragment.py",
+      "bytes": 5480,
+      "sha256": "48e955d981619cd59927a082b6dbd5d53ca24919e4e0cef494715b574dd8a39c"
+    },
+    {
+      "path": "author/reproducible.py",
+      "bytes": 1376,
+      "sha256": "ae3e6861c3e17f68a0cb4da35454b7c26f6a5e44ea9abd63dc297f54783a2ded"
+    },
+    {
+      "path": "author/test_channels.py",
+      "bytes": 2523,
+      "sha256": "263945e9aac24f3d72c1dee4390232ef298e2de0dc7b6a548a2afba681340e13"
+    },
+    {
+      "path": "author/test_native.py",
+      "bytes": 1945,
+      "sha256": "480795d80f2a6c5d818001d3c1c4df59719ac95070561bb229cbc5f90b1087b1"
+    },
+    {
+      "path": "author/verify_fragment.gd",
+      "bytes": 6337,
+      "sha256": "9747bdcdaceae18d02e0e9d7d7947f041ee7a0002444c1a39882e81c4b2d9326"
+    },
+    {
+      "path": "production/F-CONCRETE-002.tscn",
+      "bytes": 820,
+      "sha256": "cbfa45143b543503d5dc77d7c7b59e06b2d404c696ed686a21d9a5267b301fc7"
+    },
+    {
+      "path": "production/collision/COL_URB_CivicPrecastNosing_002.tres",
+      "bytes": 661,
+      "sha256": "06705ee06b40c41ba8718498a2b2d1a5f0c02518b8cf4e4241143eecc47ea4cb"
+    },
+    {
+      "path": "production/materials/MAT_URB_CivicPrecastNosing_002.tres",
+      "bytes": 843,
+      "sha256": "70d6743e93e0d0bf8d2730861249ae37bfd8712f9c5f7a933d3e87fd95ffba4b"
+    },
+    {
+      "path": "production/meshes/SM_URB_CivicPrecastNosing_002_Far.obj",
+      "bytes": 166930,
+      "sha256": "05236c9e2efc031fe949bafad3a67d1e645914f0c2be32a2308d0bdbc9779104"
+    },
+    {
+      "path": "production/meshes/SM_URB_CivicPrecastNosing_002_Far.obj.import",
+      "bytes": 831,
+      "sha256": "9030d193665e7a3bf122fb9097f1dec59912208b4d14081531f30fad8150962e"
+    },
+    {
+      "path": "production/meshes/SM_URB_CivicPrecastNosing_002_Near.obj",
+      "bytes": 996748,
+      "sha256": "90ad2b6b8d5b241739fc8f2f5620fb715616d623e40d642b6370218e1ca104a6"
+    },
+    {
+      "path": "production/meshes/SM_URB_CivicPrecastNosing_002_Near.obj.import",
+      "bytes": 835,
+      "sha256": "1ff2a4a53886c381b50956b42c38679b40499380601d71c62d251b42885982d6"
+    },
+    {
+      "path": "production/project.godot",
+      "bytes": 251,
+      "sha256": "1b5c192e8deb3d271d44453e90847c206c2f77fe15bbf084b33bdabcf123c757"
+    },
+    {
+      "path": "production/textures/TEX_URB_CivicPrecastNosing_002_AO.png",
+      "bytes": 17000,
+      "sha256": "dc9813680375858b5608bf35049f937c17cc9e15b8bc032b4cbd6c28a0b3b2a3"
+    },
+    {
+      "path": "production/textures/TEX_URB_CivicPrecastNosing_002_AO.png.import",
+      "bytes": 1116,
+      "sha256": "f6eed6a78c99016ef33611000292d2f3b84fd545455d571acf42a9a2565cf2ac"
+    },
+    {
+      "path": "production/textures/TEX_URB_CivicPrecastNosing_002_BaseColor.png",
+      "bytes": 218621,
+      "sha256": "d4d6b06b1f81d2c3fc6c9e8ad564376e10dfd4b9e075ecc8e59b894953b37516"
+    },
+    {
+      "path": "production/textures/TEX_URB_CivicPrecastNosing_002_BaseColor.png.import",
+      "bytes": 1136,
+      "sha256": "411a46451ef0321dfd1dbd76d5b8350a3321d0aeb6c46c98a3a22d75c153be93"
+    },
+    {
+      "path": "production/textures/TEX_URB_CivicPrecastNosing_002_NormalGL.png",
+      "bytes": 242782,
+      "sha256": "515e0792ee7a5f1954d15738a147259900968960e376db2b6e9df8a38ca6269b"
+    },
+    {
+      "path": "production/textures/TEX_URB_CivicPrecastNosing_002_NormalGL.png.import",
+      "bytes": 1134,
+      "sha256": "4b3b68dcfd4ec964d6c0017dd2794b190c631a32d5a03d5203a28e6eb47b6c08"
+    },
+    {
+      "path": "production/textures/TEX_URB_CivicPrecastNosing_002_Roughness.png",
+      "bytes": 78007,
+      "sha256": "577f567a8c07055f3179f6de7f53b432005e54cb12319525ace1cafaa8420aac"
+    },
+    {
+      "path": "production/textures/TEX_URB_CivicPrecastNosing_002_Roughness.png.import",
+      "bytes": 1137,
+      "sha256": "5a2991ae4dc08ec4a05f7d3e4beecf751a016bae4824a939972f16ff61038ea1"
+    },
+    {
+      "path": "proof/NoCoarseRelief.obj",
+      "bytes": 973641,
+      "sha256": "15f6d7020da27b14bb4cef4b85105759cee007829c3e1a24c0ee81339515198d"
+    },
+    {
+      "path": "proof/independent-geometry.json",
+      "bytes": 4227,
+      "sha256": "2f51e49df488bce6ac9488e21b044a60445b0db2911b0644a8024e39bd042b7c"
+    },
+    {
+      "path": "proof/native-graphics-attempt.log",
+      "bytes": 1059,
+      "sha256": "33aa3f9fbebd692bd0005fafc9824322913e8ffa6e99c15607b31a5880ea4f6f"
+    },
+    {
+      "path": "proof/native-readback.json",
+      "bytes": 4279,
+      "sha256": "ae05c8d9aa1e43d4cd2099bd28662b32cab65cb05d2f9d4ca4ff2a4f08481408"
+    },
+    {
+      "path": "proof/native-run.json",
+      "bytes": 180,
+      "sha256": "4201849b0531989f8639d950370e1bce7b5430d5d34f6e0d36ae529443d23dc6"
+    },
+    {
+      "path": "proof/rebuild-parity.json",
+      "bytes": 1804,
+      "sha256": "d1b2f3939f038261d38df5f85a8624228b8f6226e496e356038c9e7dc76afd7d"
+    },
+    {
+      "path": "proof/registered-texels.json",
+      "bytes": 13255,
+      "sha256": "3520c47436d7b2962fa1c6da4fc5113f485cbb99cef9a924e50f058134cb53f7"
+    },
+    {
+      "path": "proof/source-meshes.json",
+      "bytes": 2497,
+      "sha256": "d29de573dcff1117bfde3f2c37868a697e8df464e5eb7da06d79988edc10c161"
+    }
+  ]
+}

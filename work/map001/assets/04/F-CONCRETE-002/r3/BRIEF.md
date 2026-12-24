@@ -1,0 +1,2 @@
+# F-CONCRETE-002 / Civic stair-nose fragment
+Distinct original piece of a once-formed precast terrazzo/concrete entrance step, not a general broken rock. Preserve the rounded outer bullnose and two short anti-slip grooves versus a recent coarse-aggregate break, at a scale credible next to a shoe. A few natural larger stones should stand proud or chip out of the face. The asset is inert urban ground dressing; it is not a real construction, material, demolition or load-bearing design. Exact working integration branch only; no main.
