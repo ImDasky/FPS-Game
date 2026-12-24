@@ -5022,7 +5022,7 @@
     "subcategory": "box-container",
     "map": "Map_001",
     "baseline": true,
-    "description": "Reserve a distinct box container configuration with a different physical function, construction or setting. Specify the exact non-duplicate design and reference before assignment.",
+    "description": "Original pressed/wire document in-tray with genuine open slots, raised supports, stacking locators, felt seat and header.",
     "assigned_agent": "02",
     "priority": 3,
     "dependencies": [
@@ -5031,7 +5031,7 @@
     ],
     "technical_specifications": "Real metric furnishing; grounded feet/mating surfaces; tiled/atlas budget; room use.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "IN_PROGRESS",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -5055,12 +5055,45 @@
         "at": "2026-12-24T16:04Z",
         "event": "IN_PROGRESS",
         "note": "Agent02 actual original folded sheet/wire document in-tray, stackable locators and ledger fit, nonfunctional decorative prop."
+      },
+      {
+        "at": "2026-12-24T16:18Z",
+        "event": "VALIDATING",
+        "note": "45 closed parts two tiers 13224/6414 tris, native60/60 fresh and relocated, 12,582,912 decoded RGB exact, 48 opposed seating contacts and +6mm negative, original ledger pair genuine native fit, no actual graphical/performance approval."
       }
     ],
-    "source_paths": [],
-    "production_paths": [],
+    "source_paths": [
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/USAGE.md",
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/author/finish.py",
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/author/ledger_mesh_fit.py",
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/author/mesh.py",
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/author/physical_fit.py",
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/author/render.py",
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/author/validate_geometry.py",
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/author/ledger_fit.gd",
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/project/Map001/Props/C-BOX_CONTAINER-001/meshes/SM_Registry_InTray_Far.obj",
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/project/Map001/Props/C-BOX_CONTAINER-001/meshes/SM_Registry_InTray_Near.obj"
+    ],
+    "production_paths": [
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/project/Map001/Props/C-BOX_CONTAINER-001/C-BOX_CONTAINER-001.tscn",
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/project/Map001/Props/C-BOX_CONTAINER-001/RegistryEnamel.tres",
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/project/Map001/Props/C-BOX_CONTAINER-001/meshes/SM_Registry_InTray_Far.obj",
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/project/Map001/Props/C-BOX_CONTAINER-001/meshes/SM_Registry_InTray_Far.obj.import",
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/project/Map001/Props/C-BOX_CONTAINER-001/meshes/SM_Registry_InTray_Near.obj",
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/project/Map001/Props/C-BOX_CONTAINER-001/meshes/SM_Registry_InTray_Near.obj.import",
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/project/Map001/Props/C-BOX_CONTAINER-001/textures/RegistryTray_BaseColor.png",
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/project/Map001/Props/C-BOX_CONTAINER-001/textures/RegistryTray_BaseColor.png.import",
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/project/Map001/Props/C-BOX_CONTAINER-001/textures/RegistryTray_Metallic.png",
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/project/Map001/Props/C-BOX_CONTAINER-001/textures/RegistryTray_Metallic.png.import",
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/project/Map001/Props/C-BOX_CONTAINER-001/textures/RegistryTray_NormalGL.png",
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/project/Map001/Props/C-BOX_CONTAINER-001/textures/RegistryTray_NormalGL.png.import",
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/project/Map001/Props/C-BOX_CONTAINER-001/textures/RegistryTray_Roughness.png",
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/project/Map001/Props/C-BOX_CONTAINER-001/textures/RegistryTray_Roughness.png.import"
+    ],
     "texture_dependencies": [],
-    "prefab_references": [],
+    "prefab_references": [
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/project/Map001/Props/C-BOX_CONTAINER-001/C-BOX_CONTAINER-001.tscn"
+    ],
     "dimensions": null,
     "triangle_count": null,
     "texture_resolution": null,
@@ -5069,11 +5102,14 @@
     "destruction_compatibility": null,
     "producing_agent": "02",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "NATIVE_SOURCE_DURABLE_ART_REVIEW_OPEN",
     "visual_quality_score": null,
-    "preview_paths": [],
+    "preview_paths": [
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/proof/plates/beauty-repo.jpg",
+      "work/map001/assets/02/C-BOX_CONTAINER-001/r1-native/proof/plates/with-ledger-repo.jpg"
+    ],
     "git_commit": null,
-    "licensing_provenance": null,
+    "licensing_provenance": "Original decorative tray/source/author textures, no functional real hardware or commercial extracted assets.",
     "usage_instructions": null,
     "revision_history": []
   },
