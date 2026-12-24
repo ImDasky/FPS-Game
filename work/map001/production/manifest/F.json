@@ -1994,7 +1994,7 @@
     "subcategory": "paper-litter",
     "map": "Map_001",
     "baseline": true,
-    "description": "Distinct original small rolled or gently folded paper wrapper litter piece, separate silhouette from crumpled flyer, licensed/original art and physical contacts, no placeholder.",
+    "description": "Original torn transit transfer litter, real punched silhouette and curled contact, actual original text OBJ mesh source and small PBR channels.",
     "assigned_agent": "04",
     "priority": 3,
     "dependencies": [
@@ -2003,7 +2003,7 @@
     ],
     "technical_specifications": "Distinct original small rolled or gently folded paper wrapper litter piece, separate silhouette from crumpled flyer, licensed/original art and physical contacts, no placeholder.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "READY",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -2027,12 +2027,44 @@
         "at": "2026-12-23T20:48Z",
         "event": "READY",
         "note": "Distinct original small rolled or gently folded paper wrapper litter piece, separate silhouette from crumpled flyer, licensed/original art and physical contacts, no placeholder."
+      },
+      {
+        "at": "2026-12-24T15:07Z",
+        "event": "VALIDATING",
+        "note": "R3 exact editable source and runtime OBJ, texture and native proofs persisted. True 2.595mm punch and 0 nonadjacent self intersections; clean 33/33 relocated native. Final actual visuals/independent art pending."
       }
     ],
-    "source_paths": [],
-    "production_paths": [],
+    "source_paths": [
+      "work/map001/assets/04/F-PAPER_LITTER-004/author/FONT-NOTICE.txt",
+      "work/map001/assets/04/F-PAPER_LITTER-004/author/author_ticket.py",
+      "work/map001/assets/04/F-PAPER_LITTER-004/author/check_geometry.py",
+      "work/map001/assets/04/F-PAPER_LITTER-004/author/measure_cut.py",
+      "work/map001/assets/04/F-PAPER_LITTER-004/author/package_receipt.py",
+      "work/map001/assets/04/F-PAPER_LITTER-004/author/render_ticket.py",
+      "work/map001/assets/04/F-PAPER_LITTER-004/author/test_rehomed.py",
+      "work/map001/assets/04/F-PAPER_LITTER-004/author/verify_transfer.gd",
+      "work/map001/assets/04/F-PAPER_LITTER-004/production/meshes/SM_URB_TransferStub_004_Far.obj",
+      "work/map001/assets/04/F-PAPER_LITTER-004/production/meshes/SM_URB_TransferStub_004_Near.obj"
+    ],
+    "production_paths": [
+      "work/map001/assets/04/F-PAPER_LITTER-004/production/F-PAPER_LITTER-004.tscn",
+      "work/map001/assets/04/F-PAPER_LITTER-004/production/materials/MAT_URB_TransferStub_004.tres",
+      "work/map001/assets/04/F-PAPER_LITTER-004/production/meshes/SM_URB_TransferStub_004_Far.obj",
+      "work/map001/assets/04/F-PAPER_LITTER-004/production/meshes/SM_URB_TransferStub_004_Far.obj.import",
+      "work/map001/assets/04/F-PAPER_LITTER-004/production/meshes/SM_URB_TransferStub_004_Near.obj",
+      "work/map001/assets/04/F-PAPER_LITTER-004/production/meshes/SM_URB_TransferStub_004_Near.obj.import",
+      "work/map001/assets/04/F-PAPER_LITTER-004/production/project.godot",
+      "work/map001/assets/04/F-PAPER_LITTER-004/production/textures/TEX_URB_TransferStub_004_BaseColor.png",
+      "work/map001/assets/04/F-PAPER_LITTER-004/production/textures/TEX_URB_TransferStub_004_BaseColor.png.import",
+      "work/map001/assets/04/F-PAPER_LITTER-004/production/textures/TEX_URB_TransferStub_004_NormalGL.png",
+      "work/map001/assets/04/F-PAPER_LITTER-004/production/textures/TEX_URB_TransferStub_004_NormalGL.png.import",
+      "work/map001/assets/04/F-PAPER_LITTER-004/production/textures/TEX_URB_TransferStub_004_Roughness.png",
+      "work/map001/assets/04/F-PAPER_LITTER-004/production/textures/TEX_URB_TransferStub_004_Roughness.png.import"
+    ],
     "texture_dependencies": [],
-    "prefab_references": [],
+    "prefab_references": [
+      "work/map001/assets/04/F-PAPER_LITTER-004/production/F-PAPER_LITTER-004.tscn"
+    ],
     "dimensions": null,
     "triangle_count": null,
     "texture_resolution": null,
@@ -2041,12 +2073,12 @@
     "destruction_compatibility": null,
     "producing_agent": "04",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "NATIVE_33_CLEAN_CANDIDATE_SOURCE_DURABLE_ART_REVIEW_OPEN",
     "visual_quality_score": null,
     "preview_paths": [],
     "git_commit": null,
-    "licensing_provenance": null,
-    "usage_instructions": null,
+    "licensing_provenance": "Original project art incl fiction-only print. Rasterized system DejaVu type; no font supplied. See author/FONT-NOTICE.txt.",
+    "usage_instructions": "Detached game environmental litter; no game placement or GPU claim.",
     "revision_history": []
   },
   {

@@ -1,0 +1,157 @@
+{
+  "asset_id": "F-PAPER_LITTER-004",
+  "name": "Mere District transfer",
+  "revision": "R3",
+  "category": "F – paper litter",
+  "producer": "04 destruction/clutter",
+  "status": "VALIDATING",
+  "note": "Technical gates only; native render, in-map placement and independent aesthetic quality are separate and unverified. Not integrated or approved.",
+  "original_sources": [
+    "author/author_ticket.py",
+    "production/meshes/SM_URB_TransferStub_004_Near.obj",
+    "production/meshes/SM_URB_TransferStub_004_Far.obj"
+  ],
+  "native_prefab": "production/F-PAPER_LITTER-004.tscn",
+  "source_aspect": "77 × 40 mm unbent; Godot +Y-up; nominal thickness .15–.168 mm",
+  "runtime_meshes": "2620 / 524 triangles; 1.8m switch, 14m cull; no collision for paper litter",
+  "licensing": "Original project art incl fiction-only print. Rasterized system DejaVu type; no font supplied. See author/FONT-NOTICE.txt.",
+  "native_test": "Godot 4.8 stable, 33/33 checks + clean relocated startup/import",
+  "preview_type": "Not in core archive; visual inspection pending",
+  "inventory": [
+    {
+      "path": "README.md",
+      "bytes": 4528,
+      "sha256": "ca119b559bf29f97b57d1aacf6db9da51bfce149ee41a7ca62970069e722c635"
+    },
+    {
+      "path": "author/FONT-NOTICE.txt",
+      "bytes": 2734,
+      "sha256": "e180b3d65bf650dffffd71dd21b6180767b469a18dd87e1d8552be69bb9ecdf0"
+    },
+    {
+      "path": "author/author_ticket.py",
+      "bytes": 13136,
+      "sha256": "b45a9a4a1ebc82425906ffcbe5a7c37c2a7eb42073346bdc89a7b24db66b6d97"
+    },
+    {
+      "path": "author/check_geometry.py",
+      "bytes": 3302,
+      "sha256": "4b16ade008a3ea42304198e939980209e21a60ad5eb685035851aa19198c9c48"
+    },
+    {
+      "path": "author/measure_cut.py",
+      "bytes": 1882,
+      "sha256": "5acd99414c6c46e2fcf0f9b83ec3ba49d3628c0cf32cccde632fd279b2ea381a"
+    },
+    {
+      "path": "author/package_receipt.py",
+      "bytes": 3421,
+      "sha256": "c8a1ccf7813b324369b8e5a3d180980a8f503b0d2b88ab01f6ef21159a8cd613"
+    },
+    {
+      "path": "author/render_ticket.py",
+      "bytes": 7980,
+      "sha256": "e20c71fe12ee2e169dab0309a48cfee8988067d73ca1b41fb15168e5ecf1b8e7"
+    },
+    {
+      "path": "author/test_rehomed.py",
+      "bytes": 1989,
+      "sha256": "5037c166767267c093b46cca99e583c0d1bc3ba580bf1f9997f72c5990a49088"
+    },
+    {
+      "path": "author/verify_transfer.gd",
+      "bytes": 7029,
+      "sha256": "f89a18035593740b9e20030001d644625090d964d06059227bd772fa2e2d3855"
+    },
+    {
+      "path": "production/F-PAPER_LITTER-004.tscn",
+      "bytes": 749,
+      "sha256": "ca65e39f4b5c1d2d053933402b0c72a73f57fdcb3d2074b261e409aae97cba0c"
+    },
+    {
+      "path": "production/materials/MAT_URB_TransferStub_004.tres",
+      "bytes": 672,
+      "sha256": "11f24d7c4f0317250ba675c71aa1e318b5173103f3003f83c18a209039dd7560"
+    },
+    {
+      "path": "production/meshes/SM_URB_TransferStub_004_Far.obj",
+      "bytes": 46709,
+      "sha256": "71c5ca7f80dc1620d383d1ad399b46cc9f068214466be82a36950658715aa5a9"
+    },
+    {
+      "path": "production/meshes/SM_URB_TransferStub_004_Far.obj.import",
+      "bytes": 799,
+      "sha256": "8bf35a16f02e7b6d1463c03d7f998eb72468d5dfd131d38381cb7cf0b6721437"
+    },
+    {
+      "path": "production/meshes/SM_URB_TransferStub_004_Near.obj",
+      "bytes": 235133,
+      "sha256": "02dcf0169ac70cbd5b4cdb34c93ec2084b085070863a2a4ec2ca902e911babeb"
+    },
+    {
+      "path": "production/meshes/SM_URB_TransferStub_004_Near.obj.import",
+      "bytes": 806,
+      "sha256": "915f50d1beef4ec14ce41df355e36f96821bff77dd112d57a5a07ca9bc9942ec"
+    },
+    {
+      "path": "production/project.godot",
+      "bytes": 329,
+      "sha256": "76bf1ed5ef756f96c7bad440a1f450dbd2eb72ffb7b828fd3ba992ca7b74cec6"
+    },
+    {
+      "path": "production/textures/TEX_URB_TransferStub_004_BaseColor.png",
+      "bytes": 350568,
+      "sha256": "7a387b1d633efd672f6668e37761cd756b0d09dfd198bb5cae5864a02ffcf72d"
+    },
+    {
+      "path": "production/textures/TEX_URB_TransferStub_004_BaseColor.png.import",
+      "bytes": 1118,
+      "sha256": "10a112c9a5cc66541437480ae3d4878a09e2ca193605dec477e61ee8c2eb78fd"
+    },
+    {
+      "path": "production/textures/TEX_URB_TransferStub_004_NormalGL.png",
+      "bytes": 642452,
+      "sha256": "dbe90c496c02519b26b4c10d8a668ba326a18e4a15b257418c631805c3ab3dd1"
+    },
+    {
+      "path": "production/textures/TEX_URB_TransferStub_004_NormalGL.png.import",
+      "bytes": 1115,
+      "sha256": "cfb518e79e43d4b0e15f850d30324bb17cee98895e35fa3c6ef19703d9eede7d"
+    },
+    {
+      "path": "production/textures/TEX_URB_TransferStub_004_Roughness.png",
+      "bytes": 240625,
+      "sha256": "7d71f50dca0425a9ee5e3350c078976a5e13574141f31a65cfda0d2245b4d826"
+    },
+    {
+      "path": "production/textures/TEX_URB_TransferStub_004_Roughness.png.import",
+      "bytes": 1118,
+      "sha256": "9ede71a87a013edcbd7d64f907d9c36b43c3fb64cfd738881c7d54c097b3d1ff"
+    },
+    {
+      "path": "proof/geometry-independent.json",
+      "bytes": 2759,
+      "sha256": "23ee2c9ace3925668c7cfce74309cf450b37c8963319acbe4c7195b9298858b4"
+    },
+    {
+      "path": "proof/native-cold-run.json",
+      "bytes": 283,
+      "sha256": "c28e2ba1521e09c114cdbda94514e8ada2329ed9262beca65dfe2f8628489f79"
+    },
+    {
+      "path": "proof/native-rehomed.json",
+      "bytes": 4991,
+      "sha256": "a653eac708921cf022ff70d68beb74db0cb89e1cb088e486c6862bab72fde68a"
+    },
+    {
+      "path": "proof/punch-measure.json",
+      "bytes": 1966,
+      "sha256": "8c8143ccdc32f182a919136ff3c2b510ab7605f42413cf1cde3862203bcf8f00"
+    },
+    {
+      "path": "proof/source-build.json",
+      "bytes": 1615,
+      "sha256": "c0389f277d61968eb28cc31186e7a1e686df00ddafcd9a2c6a200ac934f1d076"
+    }
+  ]
+}

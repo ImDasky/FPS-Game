@@ -1,0 +1,223 @@
+{
+	"asset": "F-PAPER_LITTER-004",
+	"checked": 33,
+	"checks": [
+		{
+			"check": "PackedScene import resolves at supplied mount",
+			"ok": true,
+			"value": "res://originalkit/litter/"
+		},
+		{
+			"check": "Near/Far meter thresholds meet at one breakpoint",
+			"ok": true,
+			"value": null
+		},
+		{
+			"check": "Nonblocking decorative asset",
+			"ok": true,
+			"value": null
+		},
+		{
+			"check": "Shared paper material condition",
+			"ok": true,
+			"value": null
+		},
+		{
+			"check": "Physical nonmetallic material; roughness + registered NormalGL bound",
+			"ok": true,
+			"value": null
+		},
+		{
+			"check": "Exact texture resolved _BaseColor.png",
+			"ok": true,
+			"value": "res://originalkit/litter/textures/TEX_URB_TransferStub_004_BaseColor.png"
+		},
+		{
+			"check": "Actual mipmapped 1024 atlas _BaseColor.png",
+			"ok": true,
+			"value": 10
+		},
+		{
+			"check": "Exact texture resolved _Roughness.png",
+			"ok": true,
+			"value": "res://originalkit/litter/textures/TEX_URB_TransferStub_004_Roughness.png"
+		},
+		{
+			"check": "Actual mipmapped 1024 atlas _Roughness.png",
+			"ok": true,
+			"value": 10
+		},
+		{
+			"check": "Exact texture resolved _NormalGL.png",
+			"ok": true,
+			"value": "res://originalkit/litter/textures/TEX_URB_TransferStub_004_NormalGL.png"
+		},
+		{
+			"check": "Actual mipmapped 1024 atlas _NormalGL.png",
+			"ok": true,
+			"value": 10
+		},
+		{
+			"check": "Near: native ArrayMesh with exactly one surface",
+			"ok": true,
+			"value": null
+		},
+		{
+			"check": "Near: exact base triangle count",
+			"ok": true,
+			"value": 2620
+		},
+		{
+			"check": "Near: all native triangle faces have geometric area",
+			"ok": true,
+			"value": {
+				"failed": 0,
+				"minimum_double_area_m2": 0.000000007654660905132
+			}
+		},
+		{
+			"check": "Near: all texture triangles have finite nonzero area",
+			"ok": true,
+			"value": 0
+		},
+		{
+			"check": "Near: CW + outward normals consistent on all faces",
+			"ok": true,
+			"value": 2620
+		},
+		{
+			"check": "Near: native UV, normal, tangent arrays and bounds",
+			"ok": true,
+			"value": {
+				"bad": 0,
+				"uploaded_split_vertices": 1962
+			}
+		},
+		{
+			"check": "Near: true 3D curl survives import; grounded patch + raised corner",
+			"ok": true,
+			"value": {
+				"above_2mm": 326,
+				"grounded_less_0.15mm": 356,
+				"height_mm": 16.0194803029299
+			}
+		},
+		{
+			"check": "Near: physical lateral extent in m",
+			"ok": true,
+			"value": [
+				0.0755196660757065,
+				0.0400504097342491
+			]
+		},
+		{
+			"check": "Near: authored OBJ import disables quantized vertex compression and auto-generated LODs",
+			"ok": true,
+			"value": null
+		},
+		{
+			"check": "Far: native ArrayMesh with exactly one surface",
+			"ok": true,
+			"value": null
+		},
+		{
+			"check": "Far: exact base triangle count",
+			"ok": true,
+			"value": 524
+		},
+		{
+			"check": "Far: all native triangle faces have geometric area",
+			"ok": true,
+			"value": {
+				"failed": 0,
+				"minimum_double_area_m2": 0.00000000755118279016642
+			}
+		},
+		{
+			"check": "Far: all texture triangles have finite nonzero area",
+			"ok": true,
+			"value": 0
+		},
+		{
+			"check": "Far: CW + outward normals consistent on all faces",
+			"ok": true,
+			"value": 524
+		},
+		{
+			"check": "Far: native UV, normal, tangent arrays and bounds",
+			"ok": true,
+			"value": {
+				"bad": 0,
+				"uploaded_split_vertices": 574
+			}
+		},
+		{
+			"check": "Far: true 3D curl survives import; grounded patch + raised corner",
+			"ok": true,
+			"value": {
+				"above_2mm": 112,
+				"grounded_less_0.15mm": 94,
+				"height_mm": 16.017809510231
+			}
+		},
+		{
+			"check": "Far: physical lateral extent in m",
+			"ok": true,
+			"value": [
+				0.0755173787474632,
+				0.0400465875864029
+			]
+		},
+		{
+			"check": "Far: authored OBJ import disables quantized vertex compression and auto-generated LODs",
+			"ok": true,
+			"value": null
+		},
+		{
+			"check": "World-space physical grounding and curl",
+			"ok": true,
+			"value": {
+				"above_2mm": 326,
+				"acceptable": true,
+				"contact_vertices": 356,
+				"height_mm": 16.0194803029299,
+				"max_y_mm": 16.0194803029299,
+				"min_y_mm": 0.0
+			}
+		},
+		{
+			"check": "Negative: identical mesh hovering 3mm is rejected",
+			"ok": true,
+			"value": {
+				"above_2mm": 1962,
+				"acceptable": false,
+				"contact_vertices": 0,
+				"height_mm": 16.0194807685912,
+				"max_y_mm": 19.0194807946682,
+				"min_y_mm": 3.00000002607703
+			}
+		},
+		{
+			"check": "Negative: same footprint with height collapsed is rejected",
+			"ok": true,
+			"value": {
+				"above_2mm": 0,
+				"acceptable": false,
+				"contact_vertices": 1954,
+				"height_mm": 0.149995135870995,
+				"max_y_mm": 0.159995135618374,
+				"min_y_mm": 0.00999999974737875
+			}
+		},
+		{
+			"check": "Distinct detail resources; far reduces triangles by 80%",
+			"ok": true,
+			"value": null
+		}
+	],
+	"engine": "4.8-stable (official)",
+	"failed": 0,
+	"kind": "real headless Godot resource/geometry readback, not rendered pixels",
+	"mount": "res://originalkit/litter/",
+	"passed": 33
+}
