@@ -1,0 +1,265 @@
+{
+  "asset_id": "A-INT-003",
+  "human_name": "Recessed service-room partition with cast logbook sill",
+  "map": "Map001 / Urban Conflict 001",
+  "category": "A interior wall module",
+  "assigned_agent": "01 architecture",
+  "phase": "VALIDATING; autonomous detached work; not accepted in a playable full game, not a second count for the optional assembly",
+  "repository_destination": "work/map001/assets/01/A-INT-003 on production/map001/integration only",
+  "capture_destination": "work/map001/production/previews/A-INT-003",
+  "countable_if_approved": 1,
+  "shared_sources": "Unmodified K-PLASTER-001 and K-CONCRETE-001 plus the optional, prior A-DOOR_FRAME-002 combine fixture. Exact SHA/authorized Library sources and remount paths are recorded in three source locks; the original large image/source packages not duplicated.",
+  "acceptance_limit": "Independent art rubric, actual large shared source availability at project mount, true Godot framebuffer, actual base-game placement and target performance are separate conditions. Original published 2K textures have zero imported mips in this host, not silently changed here.",
+  "files": {
+    "native_runtime": [
+      {
+        "path": "source/native/MAT_URB_Hidden_Primed_Channel_003.tres",
+        "bytes": 223,
+        "sha256": "4ef0b72d71dfc98769c8a96fe7e743285288b98398acd4544f42eb59bac4a9d1"
+      },
+      {
+        "path": "source/native/PF_URB_ServiceRoom_Logbook_Alcove_003.tscn",
+        "bytes": 4854,
+        "sha256": "f0d0a97931f3c450b215f0ba058dcc6ea7a11d7f66d06041d58461b86e011d48"
+      },
+      {
+        "path": "source/native/SM_URB_Utility_CastSill_003.tres",
+        "bytes": 237,
+        "sha256": "a144285f62b27abbe1fafae847134ce6a024f169e5b556a6e949936152b25153"
+      },
+      {
+        "path": "source/native/SM_URB_Utility_CastSill_LOD1_003.tres",
+        "bytes": 235,
+        "sha256": "5fe4873ada975404b87898a1df64bc8a82839b0b4214bcd9f9ab190321880c50"
+      },
+      {
+        "path": "source/native/SM_URB_Utility_ClosedBack_003.tres",
+        "bytes": 239,
+        "sha256": "e8caed6dc3255124f866d9f10ba84d39a938b0c369579aced04666bb3d93933d"
+      },
+      {
+        "path": "source/native/SM_URB_Utility_ClosedBack_LOD1_003.tres",
+        "bytes": 237,
+        "sha256": "f092c7aeb0a395d25fec059b90c0e3c6f2ba7667b1e84ebe1d10050cac83611f"
+      },
+      {
+        "path": "source/native/SM_URB_Utility_EndChannels_003.tres",
+        "bytes": 240,
+        "sha256": "a47469c8955a7f9a6c0ead81487274ef589b16bcc3ff445b9c31447e02610767"
+      },
+      {
+        "path": "source/native/SM_URB_Utility_FrontBoard_003.tres",
+        "bytes": 239,
+        "sha256": "d515653ab022a9de0ae401c7c0e5ce2786f63d1421c1450ff03dbac9a95144d3"
+      },
+      {
+        "path": "source/native/SM_URB_Utility_FrontBoard_LOD1_003.tres",
+        "bytes": 237,
+        "sha256": "e9701c863d89f29628b263db7ab6a4a9ff3202cac86ead0b340051b10294c99d"
+      },
+      {
+        "path": "source/native/SM_URB_Utility_NicheLiner_003.tres",
+        "bytes": 239,
+        "sha256": "8be0cf031440dd97aae32304d952e7bcbc00ce5bcd37abc8618e3dc17c0fe46b"
+      },
+      {
+        "path": "source/native/SM_URB_Utility_NicheLiner_LOD1_003.tres",
+        "bytes": 237,
+        "sha256": "4cf2602ab5430dda6248f78f94d8b84e26882e5331ad401cb5fd3b9c4af67bda"
+      },
+      {
+        "path": "source/native/SM_URB_Utility_RearBoard_003.tres",
+        "bytes": 238,
+        "sha256": "26fd45bfc2229527886b2a97f53785aa25d22a7950335aeb6918ab6e1ca3155c"
+      },
+      {
+        "path": "source/native/service_wall_parts.gd",
+        "bytes": 10760,
+        "sha256": "f95887364ada47569d731c6dd8f9f943ff22af52db717945e6a815e0febedb0c"
+      }
+    ],
+    "editable_source_and_docs": [
+      {
+        "path": "BRIEF.md",
+        "bytes": 912,
+        "sha256": "2a83e4e7c277528d13f06c0bde780148583153483f730056e2880bcd9879be80"
+      },
+      {
+        "path": "source/RECEIVING.md",
+        "bytes": 4393,
+        "sha256": "7cc508c264158a6f9965fcd6ae555be663579b8298820dd24e0e15678356b7c1"
+      },
+      {
+        "path": "source/concrete.lock.json",
+        "bytes": 1650,
+        "sha256": "3a0cdb139e8322a852f2d2748e979df2d42ffbfc032bfbaae673aa119f6de8c7"
+      },
+      {
+        "path": "source/door-runtime.lock.json",
+        "bytes": 2217,
+        "sha256": "31decd2c950d725f822cd089bd94382b449a37ebf710eb599a4e175a200a9507"
+      },
+      {
+        "path": "source/fixtures/PF_URB_Door_and_Service_Alcove_003.tscn",
+        "bytes": 1637,
+        "sha256": "e1d5ef40539f911f4f2a5cd3341d60b38693110f9923f1922fe515344d61f8f9"
+      },
+      {
+        "path": "source/layer_witness.py",
+        "bytes": 3644,
+        "sha256": "6cc8d988daf6f04bf713606ed3d3701af4f5fe68ab06e2624dd82bfaa1498bbe"
+      },
+      {
+        "path": "source/lod_probe.py",
+        "bytes": 1758,
+        "sha256": "12094db4063ae8b5f29e0b85c943365c3922fd5a67beb86164647687ffd76143"
+      },
+      {
+        "path": "source/manifest.py",
+        "bytes": 2679,
+        "sha256": "5b5e2913f7b1591c20e90f6527ff33b9ddcf99169304820fbe06b159d9a963fa"
+      },
+      {
+        "path": "source/plaster.lock.json",
+        "bytes": 2409,
+        "sha256": "ed8cd895261627e18dbcdd32b43424f72e2bae9d4038e6bb3fb6a6a4fd3284ca"
+      },
+      {
+        "path": "source/preview_sheet.py",
+        "bytes": 1650,
+        "sha256": "d706a5d19cc3f4d5a83d672435a038300a4a6e3ba54d02b0ec47d29a1d123a0a"
+      },
+      {
+        "path": "source/project.fixture",
+        "bytes": 139,
+        "sha256": "256cc8ad359db705691b92da12d03bdc4c1dd822aec066e13197c89be219f6b3"
+      },
+      {
+        "path": "source/qa.gd",
+        "bytes": 5949,
+        "sha256": "6406b8107c3fe225ccae4af18e4372446421854573ed9b97a34344434a678db5"
+      },
+      {
+        "path": "source/qa_assembly.gd",
+        "bytes": 2609,
+        "sha256": "d6d22614b1137e9e8776ba7d859d7b216c81247391fa791f3684f80741a55238"
+      },
+      {
+        "path": "source/qa_doorkit.gd",
+        "bytes": 4299,
+        "sha256": "619bd1a29cf436da23c8ec472554b1fe74cda5ff92011e18ffa0d1eb052eb008"
+      },
+      {
+        "path": "source/qa_resource_usage.gd",
+        "bytes": 3311,
+        "sha256": "ff47989f0e9a8b5adf65dbf47f7be5bffb652da2ffbdc3e24d5b0e519672eb3a"
+      },
+      {
+        "path": "source/qa_tangents.gd",
+        "bytes": 2086,
+        "sha256": "07e3a98dff5f725a2757f0aadbf538ee2c5792e14a1148a3faf4c75f6997cf77"
+      },
+      {
+        "path": "source/render.py",
+        "bytes": 9425,
+        "sha256": "67c75a26bc3cf72d7f2c799f425fa9a75854b37def558d1b5e024c0930b6ec93"
+      },
+      {
+        "path": "source/solid_components.py",
+        "bytes": 1653,
+        "sha256": "5c7118c44a9117c3dc46cf8052f55f1cf77fc6bd89e6b615002678669f47f1e1"
+      },
+      {
+        "path": "source/stage.py",
+        "bytes": 1585,
+        "sha256": "f3338cb64bc2d6dd7dbbf9d60a95839c5ece2204e9cf5da287aa406e89348b9b"
+      },
+      {
+        "path": "source/uv_geometry.py",
+        "bytes": 1620,
+        "sha256": "83b92fb47d85499115d14d52a007cb9bb92724acfd83ea6f643033174df62e8e"
+      },
+      {
+        "path": "source/write_native_scenes.py",
+        "bytes": 2896,
+        "sha256": "7a8e156ee0608ce0836d918620ad158730e156127a0620b7ef5fc96273d7996d"
+      }
+    ],
+    "technical_receipts": [
+      {
+        "path": "receipt/native-freeze.json",
+        "bytes": 3332,
+        "sha256": "6f597cf44dd00d1433d0452cab8d4e8a0f47527a28efb1b014c02b5211f24c4a"
+      },
+      {
+        "path": "verified/actual-door-receiving.json",
+        "bytes": 8727,
+        "sha256": "f9772b07db2952beb52a5a6665c130f42e2c6e5364e375762d463fd748a154c1"
+      },
+      {
+        "path": "verified/cold-original-source-replay.json",
+        "bytes": 3480,
+        "sha256": "488a2de386807c4999843de7fad5783963c53b38b7017e4436522d8a1f6ea951"
+      },
+      {
+        "path": "verified/lod-sampling.json",
+        "bytes": 2382,
+        "sha256": "08e88667817dbda9e051d70117a4395fb58342eeeb5ebb1682c2c76fc3289404"
+      },
+      {
+        "path": "verified/native-combined-assembly.json",
+        "bytes": 2002,
+        "sha256": "7fba68888c652798c1cd30514812e7a7201ded2ed838f806dea607b521f0adf5"
+      },
+      {
+        "path": "verified/native-service-wall.json",
+        "bytes": 9958,
+        "sha256": "2c4d696be787114f31aa82cf93ffddf06d9ae1ea2b6a980c236e2ecd577bf5da"
+      },
+      {
+        "path": "verified/native-tangents.json",
+        "bytes": 4141,
+        "sha256": "06a0766929369f7c13260a3b4ad83d33db325d591a830ec97d30506022a39c73"
+      },
+      {
+        "path": "verified/resource-usage.json",
+        "bytes": 2961,
+        "sha256": "dc8d6a6fecdbaa89174f437c45c696a83569fc8cd0aa6f35737300a495701eaf"
+      },
+      {
+        "path": "verified/scan-projection-before-and-after.json",
+        "bytes": 1661,
+        "sha256": "aceab67956b92423f25d96a886f6dbd5d05ee7bb7185111cb293f51a0219f98b"
+      },
+      {
+        "path": "verified/scan-wrap.json",
+        "bytes": 20242,
+        "sha256": "b49c1fe516d99b126c640e1226c51a587a2e493c5bf22cd36b602cbda8751019"
+      },
+      {
+        "path": "verified/signed-solids.json",
+        "bytes": 3485,
+        "sha256": "6ed409fa1b77ee063f9a218588bf1868b3910e0a97d3ace9b8c2b08118203047"
+      },
+      {
+        "path": "verified/true-layer-sections.json",
+        "bytes": 3748,
+        "sha256": "518ccb3ca789c85936ebc16603d60c439b6667b5cf086d6aeccdddc955276d5e"
+      }
+    ]
+  },
+  "counts": {
+    "native_runtime": {
+      "files": 13,
+      "bytes": 18215
+    },
+    "editable_source_and_docs": {
+      "files": 21,
+      "bytes": 58521
+    },
+    "technical_receipts": {
+      "files": 12,
+      "bytes": 66119
+    }
+  }
+}

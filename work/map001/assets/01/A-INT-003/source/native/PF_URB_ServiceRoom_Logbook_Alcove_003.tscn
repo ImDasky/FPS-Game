@@ -1,0 +1,98 @@
+[gd_scene load_steps=22 format=3]
+[ext_resource type="PrimitiveMesh" path="SM_URB_Utility_FrontBoard_003.tres" id="FrontBoard0"]
+[ext_resource type="PrimitiveMesh" path="SM_URB_Utility_FrontBoard_LOD1_003.tres" id="FrontBoard1"]
+[ext_resource type="PrimitiveMesh" path="SM_URB_Utility_RearBoard_003.tres" id="RearBoard0"]
+[ext_resource type="PrimitiveMesh" path="SM_URB_Utility_NicheLiner_003.tres" id="NicheLiner0"]
+[ext_resource type="PrimitiveMesh" path="SM_URB_Utility_NicheLiner_LOD1_003.tres" id="NicheLiner1"]
+[ext_resource type="PrimitiveMesh" path="SM_URB_Utility_ClosedBack_003.tres" id="ClosedBack0"]
+[ext_resource type="PrimitiveMesh" path="SM_URB_Utility_ClosedBack_LOD1_003.tres" id="ClosedBack1"]
+[ext_resource type="PrimitiveMesh" path="SM_URB_Utility_CastSill_003.tres" id="CastSill0"]
+[ext_resource type="PrimitiveMesh" path="SM_URB_Utility_CastSill_LOD1_003.tres" id="CastSill1"]
+[ext_resource type="PrimitiveMesh" path="SM_URB_Utility_EndChannels_003.tres" id="EndChannels0"]
+[ext_resource type="Material" path="res://MAT_URB_Plaster_Painted_001.tres" id="plaster"]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="cast"]
+[ext_resource type="Material" path="MAT_URB_Hidden_Primed_Channel_003.tres" id="studs"]
+[sub_resource type="BoxShape3D" id="West"]
+size = Vector3(0.41,3,0.15)
+[sub_resource type="BoxShape3D" id="East"]
+size = Vector3(0.33,3,0.15)
+[sub_resource type="BoxShape3D" id="Below"]
+size = Vector3(1.26,1.11,0.15)
+[sub_resource type="BoxShape3D" id="Above"]
+size = Vector3(1.26,1.17,0.15)
+[sub_resource type="BoxShape3D" id="RearInside"]
+size = Vector3(1.26,0.72,0.0423)
+[sub_resource type="BoxShape3D" id="SillSeat"]
+size = Vector3(1.26,0.025,0.13)
+[node name="ServiceRoomUtilityRecess003" type="Node3D"]
+metadata/asset_id = "A-INT-003"
+metadata/construction = "2×3×0.15 m; front socket +Z; rear z0; actual blind pocket not pass-through."
+[node name="Near" type="Node3D" parent="."]
+[node name="FrontBoard" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("FrontBoard0")
+material_override = ExtResource("plaster")
+visibility_range_end = 11.0
+[node name="RearBoard" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("RearBoard0")
+material_override = ExtResource("plaster")
+visibility_range_end = 11.0
+[node name="NicheLiner" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("NicheLiner0")
+material_override = ExtResource("plaster")
+visibility_range_end = 11.0
+[node name="ClosedBack" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("ClosedBack0")
+material_override = ExtResource("plaster")
+visibility_range_end = 11.0
+[node name="CastSill" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("CastSill0")
+material_override = ExtResource("cast")
+visibility_range_end = 11.0
+[node name="EndChannels" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("EndChannels0")
+material_override = ExtResource("studs")
+visibility_range_end = 11.0
+[node name="Far" type="Node3D" parent="."]
+[node name="FrontBoard" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("FrontBoard1")
+material_override = ExtResource("plaster")
+visibility_range_begin = 11.0
+[node name="RearBoard" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("RearBoard0")
+material_override = ExtResource("plaster")
+visibility_range_begin = 11.0
+[node name="NicheLiner" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("NicheLiner1")
+material_override = ExtResource("plaster")
+visibility_range_begin = 11.0
+[node name="ClosedBack" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("ClosedBack1")
+material_override = ExtResource("plaster")
+visibility_range_begin = 11.0
+[node name="CastSill" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("CastSill1")
+material_override = ExtResource("cast")
+visibility_range_begin = 11.0
+[node name="EndChannels" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("EndChannels0")
+material_override = ExtResource("studs")
+visibility_range_begin = 11.0
+[node name="StaticPartition" type="StaticBody3D" parent="."]
+[node name="West" type="CollisionShape3D" parent="StaticPartition"]
+position = Vector3(0.205,1.5,0.075)
+shape = SubResource("West")
+[node name="East" type="CollisionShape3D" parent="StaticPartition"]
+position = Vector3(1.835,1.5,0.075)
+shape = SubResource("East")
+[node name="Below" type="CollisionShape3D" parent="StaticPartition"]
+position = Vector3(1.04,0.555,0.075)
+shape = SubResource("Below")
+[node name="Above" type="CollisionShape3D" parent="StaticPartition"]
+position = Vector3(1.04,2.415,0.075)
+shape = SubResource("Above")
+[node name="RearInside" type="CollisionShape3D" parent="StaticPartition"]
+position = Vector3(1.04,1.47,0.02115)
+shape = SubResource("RearInside")
+[node name="SillSeat" type="CollisionShape3D" parent="StaticPartition"]
+position = Vector3(1.04,1.1225,0.106)
+shape = SubResource("SillSeat")

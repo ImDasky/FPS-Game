@@ -932,7 +932,7 @@
     ],
     "technical_specifications": "Distinct original service room interior wall module with believable clean dimensional surface, geometry and material-specific construction, exact native join/source and full visual controls.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "IN_PROGRESS",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -961,12 +961,70 @@
         "at": "2026-12-24T15:59Z",
         "event": "IN_PROGRESS",
         "note": "Agent01 new original 150mm interior wall utility alcove, true thick front/returns and closed back with existing kit receiving. Actual source underway."
+      },
+      {
+        "at": "2026-12-24T16:11Z",
+        "event": "VALIDATING",
+        "note": "Original service wall recessed alcove native source and prior door combined host; actual107.7mm recess and false plane, 44/44 joined board native seams, ±8mm negatives, original doorway25 clear, rear seal15; independently295/295 rear/front closed each tier and177 deliberate gaps, 30 true back rays. Correct UV, actual render proof pending. Source exact, large donor mount/GPU open."
       }
     ],
-    "source_paths": [],
-    "production_paths": [],
-    "texture_dependencies": [],
-    "prefab_references": [],
+    "source_paths": [
+      "work/map001/assets/01/A-INT-003/source/native/MAT_URB_Hidden_Primed_Channel_003.tres",
+      "work/map001/assets/01/A-INT-003/source/native/PF_URB_ServiceRoom_Logbook_Alcove_003.tscn",
+      "work/map001/assets/01/A-INT-003/source/native/SM_URB_Utility_CastSill_003.tres",
+      "work/map001/assets/01/A-INT-003/source/native/SM_URB_Utility_CastSill_LOD1_003.tres",
+      "work/map001/assets/01/A-INT-003/source/native/SM_URB_Utility_ClosedBack_003.tres",
+      "work/map001/assets/01/A-INT-003/source/native/SM_URB_Utility_ClosedBack_LOD1_003.tres",
+      "work/map001/assets/01/A-INT-003/source/native/SM_URB_Utility_EndChannels_003.tres",
+      "work/map001/assets/01/A-INT-003/source/native/SM_URB_Utility_FrontBoard_003.tres",
+      "work/map001/assets/01/A-INT-003/source/native/SM_URB_Utility_FrontBoard_LOD1_003.tres",
+      "work/map001/assets/01/A-INT-003/source/native/SM_URB_Utility_NicheLiner_003.tres",
+      "work/map001/assets/01/A-INT-003/source/native/SM_URB_Utility_NicheLiner_LOD1_003.tres",
+      "work/map001/assets/01/A-INT-003/source/native/SM_URB_Utility_RearBoard_003.tres",
+      "work/map001/assets/01/A-INT-003/source/native/service_wall_parts.gd",
+      "work/map001/assets/01/A-INT-003/BRIEF.md",
+      "work/map001/assets/01/A-INT-003/source/RECEIVING.md",
+      "work/map001/assets/01/A-INT-003/source/concrete.lock.json",
+      "work/map001/assets/01/A-INT-003/source/door-runtime.lock.json",
+      "work/map001/assets/01/A-INT-003/source/fixtures/PF_URB_Door_and_Service_Alcove_003.tscn",
+      "work/map001/assets/01/A-INT-003/source/layer_witness.py",
+      "work/map001/assets/01/A-INT-003/source/lod_probe.py",
+      "work/map001/assets/01/A-INT-003/source/manifest.py",
+      "work/map001/assets/01/A-INT-003/source/plaster.lock.json",
+      "work/map001/assets/01/A-INT-003/source/preview_sheet.py",
+      "work/map001/assets/01/A-INT-003/source/project.fixture",
+      "work/map001/assets/01/A-INT-003/source/qa.gd",
+      "work/map001/assets/01/A-INT-003/source/qa_assembly.gd",
+      "work/map001/assets/01/A-INT-003/source/qa_doorkit.gd",
+      "work/map001/assets/01/A-INT-003/source/qa_resource_usage.gd",
+      "work/map001/assets/01/A-INT-003/source/qa_tangents.gd",
+      "work/map001/assets/01/A-INT-003/source/render.py",
+      "work/map001/assets/01/A-INT-003/source/solid_components.py",
+      "work/map001/assets/01/A-INT-003/source/stage.py",
+      "work/map001/assets/01/A-INT-003/source/uv_geometry.py",
+      "work/map001/assets/01/A-INT-003/source/write_native_scenes.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-INT-003/source/native/MAT_URB_Hidden_Primed_Channel_003.tres",
+      "work/map001/assets/01/A-INT-003/source/native/PF_URB_ServiceRoom_Logbook_Alcove_003.tscn",
+      "work/map001/assets/01/A-INT-003/source/native/SM_URB_Utility_CastSill_003.tres",
+      "work/map001/assets/01/A-INT-003/source/native/SM_URB_Utility_CastSill_LOD1_003.tres",
+      "work/map001/assets/01/A-INT-003/source/native/SM_URB_Utility_ClosedBack_003.tres",
+      "work/map001/assets/01/A-INT-003/source/native/SM_URB_Utility_ClosedBack_LOD1_003.tres",
+      "work/map001/assets/01/A-INT-003/source/native/SM_URB_Utility_EndChannels_003.tres",
+      "work/map001/assets/01/A-INT-003/source/native/SM_URB_Utility_FrontBoard_003.tres",
+      "work/map001/assets/01/A-INT-003/source/native/SM_URB_Utility_FrontBoard_LOD1_003.tres",
+      "work/map001/assets/01/A-INT-003/source/native/SM_URB_Utility_NicheLiner_003.tres",
+      "work/map001/assets/01/A-INT-003/source/native/SM_URB_Utility_NicheLiner_LOD1_003.tres",
+      "work/map001/assets/01/A-INT-003/source/native/SM_URB_Utility_RearBoard_003.tres",
+      "work/map001/assets/01/A-INT-003/source/native/service_wall_parts.gd"
+    ],
+    "texture_dependencies": [
+      "Exact archive-backed K-PLASTER-001, K-CONCRETE-001, optional prior A-DOOR_FRAME002"
+    ],
+    "prefab_references": [
+      "work/map001/assets/01/A-INT-003/source/native/PF_URB_ServiceRoom_Logbook_Alcove_003.tscn"
+    ],
     "dimensions": null,
     "triangle_count": null,
     "texture_resolution": null,
@@ -975,7 +1033,7 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "NATIVE_SOURCE_DURABLE_RECESS_AND_SEAL_PASS_ART_GPU_OPEN",
     "visual_quality_score": null,
     "preview_paths": [],
     "git_commit": null,
@@ -1638,7 +1696,7 @@
     ],
     "technical_specifications": "Original interior/exterior narrow recessed window trim family, true stepped reveal and mitred corners, existing verified plaster dependency or native original finish. Actual original small native source and negative controls, no LFS bypass; grounded/metric, appropriate UV/material and actual render evidence; dependency checks before production.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "READY",
+    "current_status": "IN_PROGRESS",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -1662,6 +1720,11 @@
         "at": "2026-12-24T15:32Z",
         "event": "READY",
         "note": "Distinct independent brief queued; original small native authoring only, commit source promptly."
+      },
+      {
+        "at": "2026-12-24T16:11Z",
+        "event": "IN_PROGRESS",
+        "note": "Agent01 actual next original four-sided folded trim frame and glazing pocket, non-functional decorative gasket, distinct from door and niche."
       }
     ],
     "source_paths": [],
