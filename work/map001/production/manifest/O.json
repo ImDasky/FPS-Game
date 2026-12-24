@@ -631,30 +631,35 @@
         "at": "2026-12-24T15:57Z",
         "event": "VALIDATING",
         "note": "Independent strengthened audit detected negative signed volume -89.034cm3 on inner reflector ring despite local normal agreement. Agent06 R2 isolated winding/normal correction in progress, preserve R1. No approval."
+      },
+      {
+        "at": "2026-12-24T15:58Z",
+        "event": "VALIDATING",
+        "note": "R2 ONLY reflector ring winding and normals inverse, actual native old -89.034697→+89.034894cm³, other 9 runtime byte-identical, positions/UV/triangle incidence exact. Actual Blender same-camera virtually identical, no invented visual gain; native target optical pixels still held. R1 and historical gallery untouched."
       }
     ],
     "source_paths": [
-      "work/map001/assets/06/O-ELIGHT-003/source/build_storefront_shield.py",
-      "work/map001/assets/06/O-ELIGHT-003/source/inspect_in_blender.py",
-      "work/map001/assets/06/O-ELIGHT-003/source/verify_pack.py",
-      "work/map001/assets/06/O-ELIGHT-003/source/verify_relocation.py",
-      "work/map001/assets/06/O-ELIGHT-003/source/verify_topology.py"
+      "work/map001/assets/06/O-ELIGHT-003/r2/source/build_storefront_shield.py",
+      "work/map001/assets/06/O-ELIGHT-003/r2/source/inspect_in_blender.py",
+      "work/map001/assets/06/O-ELIGHT-003/r2/source/verify_pack.py",
+      "work/map001/assets/06/O-ELIGHT-003/r2/source/verify_relocation.py",
+      "work/map001/assets/06/O-ELIGHT-003/r2/source/verify_topology.py"
     ],
     "production_paths": [
-      "work/map001/assets/06/O-ELIGHT-003/production/O-ELIGHT-003.tscn",
-      "work/map001/assets/06/O-ELIGHT-003/production/storefront_shield_shape.tscn",
-      "work/map001/assets/06/O-ELIGHT-003/production/meshes/01_wall_seat_seal.obj",
-      "work/map001/assets/06/O-ELIGHT-003/production/meshes/02_profiled_cast_rosette.obj",
-      "work/map001/assets/06/O-ELIGHT-003/production/meshes/03_smooth_decorative_arm.obj",
-      "work/map001/assets/06/O-ELIGHT-003/production/meshes/04_seated_top_collar.obj",
-      "work/map001/assets/06/O-ELIGHT-003/production/meshes/05_spun_rolled_rim_outer_hood.obj",
-      "work/map001/assets/06/O-ELIGHT-003/production/meshes/06_cream_recessed_reflector.obj",
-      "work/map001/assets/06/O-ELIGHT-003/production/meshes/07_recessed_frosted_optic.obj",
-      "work/map001/assets/06/O-ELIGHT-003/production/meshes/08_seat_cap_heads.obj"
+      "work/map001/assets/06/O-ELIGHT-003/r2/production/O-ELIGHT-003.tscn",
+      "work/map001/assets/06/O-ELIGHT-003/r2/production/storefront_shield_shape.tscn",
+      "work/map001/assets/06/O-ELIGHT-003/r2/production/meshes/01_wall_seat_seal.obj",
+      "work/map001/assets/06/O-ELIGHT-003/r2/production/meshes/02_profiled_cast_rosette.obj",
+      "work/map001/assets/06/O-ELIGHT-003/r2/production/meshes/03_smooth_decorative_arm.obj",
+      "work/map001/assets/06/O-ELIGHT-003/r2/production/meshes/04_seated_top_collar.obj",
+      "work/map001/assets/06/O-ELIGHT-003/r2/production/meshes/05_spun_rolled_rim_outer_hood.obj",
+      "work/map001/assets/06/O-ELIGHT-003/r2/production/meshes/06_cream_recessed_reflector.obj",
+      "work/map001/assets/06/O-ELIGHT-003/r2/production/meshes/07_recessed_frosted_optic.obj",
+      "work/map001/assets/06/O-ELIGHT-003/r2/production/meshes/08_seat_cap_heads.obj"
     ],
     "texture_dependencies": [],
     "prefab_references": [
-      "work/map001/assets/06/O-ELIGHT-003/production/O-ELIGHT-003.tscn"
+      "work/map001/assets/06/O-ELIGHT-003/r2/production/O-ELIGHT-003.tscn"
     ],
     "dimensions": null,
     "triangle_count": null,
@@ -664,10 +669,11 @@
     "destruction_compatibility": null,
     "producing_agent": "06",
     "reviewing_agent": null,
-    "validation_status": "NATIVE_DETACHED_SOURCE_PASS_DURABLE_FULL_ART_GPU_OPEN",
+    "validation_status": "NATIVE_R2_POSITIVE_VOLUME_DURABLE_ART_GPU_OPEN",
     "visual_quality_score": null,
     "preview_paths": [
-      "work/map001/assets/06/O-ELIGHT-003/previews/R1-review-sheet.jpg"
+      "work/map001/assets/06/O-ELIGHT-003/r2/previews/R2-orientation-comparison.jpg",
+      "work/map001/assets/06/O-ELIGHT-003/r2/previews/R2-review-sheet.jpg"
     ],
     "git_commit": null,
     "licensing_provenance": "Original parametric native geometry and materials.",
@@ -1249,7 +1255,7 @@
     ],
     "technical_specifications": "Detached subtle grounded exterior atmospheric configuration, use verified engine compatibility; actual visual comparison required, no global game mutation. Actual original small native source and negative controls, no LFS bypass; grounded/metric, appropriate UV/material and actual render evidence; dependency checks before production.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "READY",
+    "current_status": "IN_PROGRESS",
     "expected_deliverables": [
       "editable source and engine-compatible output where applicable",
       "real preview evidence",
@@ -1270,6 +1276,11 @@
         "at": "2026-12-24T15:32Z",
         "event": "READY",
         "note": "Distinct independent brief queued; original small native authoring only, commit source promptly."
+      },
+      {
+        "at": "2026-12-24T15:58Z",
+        "event": "IN_PROGRESS",
+        "note": "Agent06 detached subtle exterior fog with GL compatibility native parameter support check, no global map change."
       }
     ],
     "source_paths": [],

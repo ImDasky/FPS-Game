@@ -1,0 +1,174 @@
+{
+  "asset_id": "O-ELIGHT-003",
+  "revision": "R2: exact one-piece inner reflector orientation correction; all other runtime geometry/light and seat verified",
+  "repository_policy_pin": "f6be5e1ba9b5a946ec475ac2424c33b4089506b5",
+  "status": "VALIDATING: native structural/placement and clean relocation PASS; native visual, target map, performance, and independent score HOLD",
+  "direct_source": "The OBJ topology was computed directly from original parametric profiles; no preexisting binary read, extracted or re-encoded. Deterministic byte regeneration PASS. Canonical outputs contain no binary or encoded buffer.",
+  "filter_result": "All listed files unspecified; .glb AND .bin negative controls return lfs. None ignored.",
+  "negative_controls": [
+    "work/map001/assets/06/O-ELIGHT-003/negative_control.glb: filter: lfs",
+    "work/map001/assets/06/O-ELIGHT-003/negative_control.bin: filter: lfs"
+  ],
+  "suggested_repo_directory": "work/map001/assets/06/O-ELIGHT-003/",
+  "runtime": [
+    {
+      "path": "production/O-ELIGHT-003.tscn",
+      "bytes": 996,
+      "sha256": "918461f57710c40be1b09ce649f0a0878fba2e953734106e15b8fd492b65b8ab"
+    },
+    {
+      "path": "production/storefront_shield_shape.tscn",
+      "bytes": 3027,
+      "sha256": "88fd0434dfdb74d248f6bbc598cf1c13f56273383887d55932f159e9bafdc3b4"
+    },
+    {
+      "path": "production/meshes/01_wall_seat_seal.obj",
+      "bytes": 45593,
+      "sha256": "9d0d95772e90cf3dadfdd4dd5e5dcb0cef028eaf65abe4cae46c979b44fb9d44"
+    },
+    {
+      "path": "production/meshes/02_profiled_cast_rosette.obj",
+      "bytes": 112491,
+      "sha256": "3fb77818db211adebf6946914da4ccbb183e84b82f042e3e35414b938f6c952e"
+    },
+    {
+      "path": "production/meshes/03_smooth_decorative_arm.obj",
+      "bytes": 181506,
+      "sha256": "a914c6ee09f5c388a977d132cb5be8d28842f6dbad372f3cf6400c8656c3e29b"
+    },
+    {
+      "path": "production/meshes/04_seated_top_collar.obj",
+      "bytes": 71483,
+      "sha256": "9fb8322cb5b1b48c923409d20441b684fb5e94962d2b6f7910647169996e2f33"
+    },
+    {
+      "path": "production/meshes/05_spun_rolled_rim_outer_hood.obj",
+      "bytes": 317500,
+      "sha256": "54b2f960a7ba411ede216ca1a59bc6552fcf365d8e0926d70d66fee25db5a13c"
+    },
+    {
+      "path": "production/meshes/06_cream_recessed_reflector.obj",
+      "bytes": 197106,
+      "sha256": "80b4f241a2625fd7c06b770fa36e6fd44539fd2e552e7c8478f2195a88b4e05c"
+    },
+    {
+      "path": "production/meshes/07_recessed_frosted_optic.obj",
+      "bytes": 105071,
+      "sha256": "ab6d25a9dee5a6c99caddc3fa141fec1c8930bf1b3794a24de161e8bf3dac017"
+    },
+    {
+      "path": "production/meshes/08_seat_cap_heads.obj",
+      "bytes": 44153,
+      "sha256": "b51d316d2e49f535a9166801518291972cf28a466e3c09e8d74ec19fbb2afcc7"
+    }
+  ],
+  "source": [
+    {
+      "path": "source/build_storefront_shield.py",
+      "bytes": 11555,
+      "sha256": "f0d98670670f171f40f657fb6724055abe9ccb30939bf8aad5b20c23205a844c"
+    },
+    {
+      "path": "source/inspect_in_blender.py",
+      "bytes": 4457,
+      "sha256": "4a7b3cc7d8096cd2343e8c91dc921bfb0c6262331c1a8c94cd36867ae6a298f5"
+    },
+    {
+      "path": "source/verify_pack.py",
+      "bytes": 4684,
+      "sha256": "a0e28dd7408987efa334f09fb13ede46c36d39198329a2eab707330b244db67a"
+    },
+    {
+      "path": "source/verify_relocation.py",
+      "bytes": 2996,
+      "sha256": "bba6415d18eeb49e3a4bdfab7030f4726c1f2e36b72a0bbad4d74bc73f48bba6"
+    },
+    {
+      "path": "source/verify_topology.py",
+      "bytes": 2788,
+      "sha256": "f3f993f5e92dcd9c706b5215cb4cc41faba1d2b4e5fad8ad006f5f7b86bb54b4"
+    }
+  ],
+  "native_qa_and_docs": [
+    {
+      "path": "production/project.godot",
+      "bytes": 468,
+      "sha256": "83971273445a25cd890189129a38141be3d27b5b666466a50082178ca8f65808"
+    },
+    {
+      "path": "production/inspection/receiver.tscn",
+      "bytes": 1885,
+      "sha256": "8e7c5060e2e179a291e5bfda5e3d01b25f42f65e1d176d3c4fa6556f067f5a7c"
+    },
+    {
+      "path": "production/inspection/verify.gd",
+      "bytes": 7467,
+      "sha256": "78fcb2cb8bf5d3ab89f42a448128e1583876b9427ebc3304bba0f6f29b568487"
+    },
+    {
+      "path": "source/verify_native_orientation.gd",
+      "bytes": 2110,
+      "sha256": "7a0960916a13e29fe7ff1b89467b7c9abb3788306e9fca45927692c88606d796"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8254,
+      "sha256": "b23134540ed48e3a975f467b2109a19aafc9eb965e8618680ebb0056cc693c8d"
+    }
+  ],
+  "technical_evidence": [
+    {
+      "path": "evidence/native-result.json",
+      "bytes": 1999,
+      "sha256": "f25c1668105e795843f9882fefb366ecf8edf38d12eabec85c32ea406b9de7b8"
+    },
+    {
+      "path": "evidence/relocation.json",
+      "bytes": 525,
+      "sha256": "b819519c0c0d573f8683d8afe071682d02ae47548dc4a63041636ec9de177d8e"
+    },
+    {
+      "path": "evidence/topology.json",
+      "bytes": 3251,
+      "sha256": "e2c7f819d1791b3bf83bbbb3a6aa9fbf174c3c30054cbde8001fedad0b3975eb"
+    },
+    {
+      "path": "evidence/reflector-orientation-R2.json",
+      "bytes": 791,
+      "sha256": "e60def22f78b7c6d8ba09ea999b45035bc32624a623d9717fe656dacc4a22683"
+    },
+    {
+      "path": "evidence/native-orientation-R2.json",
+      "bytes": 2795,
+      "sha256": "7c9c2b10d5abe75d1ce7a1497b2c37c8371b9944c60db3c71190c926a4de73bf"
+    },
+    {
+      "path": "evidence/native-orientation-R1-negative.json",
+      "bytes": 2837,
+      "sha256": "fc1270de52458614ce5e7d83ef56ee2745ae2c2d46f0b98baf0e26127146754a"
+    },
+    {
+      "path": "evidence/native-graphics-capabilities.json",
+      "bytes": 652,
+      "sha256": "ac5298f3c7abed20eee3c6f786dec1c93f54b22cf6c6840012af6a8b90e5af56"
+    },
+    {
+      "path": "evidence/attributes-policy-input.json",
+      "bytes": 2724,
+      "sha256": "fd06cb1ab285cf5a5a7b43737ee2ac7ac60d2d980d3e2fc4609691b20e7c8d56"
+    }
+  ],
+  "must_not_send": [
+    "fixture/**",
+    "xdg/**",
+    "production/.godot/**",
+    "production/**/*.import",
+    "production/**/*.uid",
+    "*.gltf",
+    "*.glb",
+    "*.bin",
+    "raw consoles/paths",
+    "unverified Godot visual or performance claim"
+  ],
+  "visual_hold": "Companion Blender 112-sample CPU actual-mesh stages only. No native rendered pixels. Subject to independent review."
+}
