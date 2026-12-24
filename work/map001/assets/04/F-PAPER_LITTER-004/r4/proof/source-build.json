@@ -1,0 +1,68 @@
+{
+  "asset": "F-PAPER_LITTER-004",
+  "revision": "R4",
+  "parent_core_commit": "bbb530aef9921cd6dc3169a37f64d7fe69c85759",
+  "parent_texture_hashes": {
+    "TEX_URB_TransferStub_004_Roughness.png": "7d71f50dca0425a9ee5e3350c078976a5e13574141f31a65cfda0d2245b4d826",
+    "TEX_URB_TransferStub_004_NormalGL.png": "dbe90c496c02519b26b4c10d8a668ba326a18e4a15b257418c631805c3ab3dd1",
+    "TEX_URB_TransferStub_004_BaseColor.png": "7a387b1d633efd672f6668e37761cd756b0d09dfd198bb5cae5864a02ffcf72d"
+  },
+  "tiers": [
+    {
+      "tier": "Near",
+      "obj": "SM_URB_TransferStub_004_Near.obj",
+      "sha256": "d93a0fd6c00e71674d544871b42739eef44d80f34290a79080c27f8914faf356",
+      "bytes": 279465,
+      "triangles": 2808,
+      "vertices": 1406,
+      "paired_skin_vertices": 682,
+      "unaltered_dry_field_stop_u": 0.965,
+      "tear_boundary_sites": 42,
+      "bevel_only_vertices": 42,
+      "closure_min_edge_incidence": 2,
+      "closure_max_edge_incidence": 2,
+      "bbox_mm": [
+        75.52277513919772,
+        16.051224959691464,
+        40.051668884884364
+      ],
+      "solid_volume_mm3": 457.85351438584206,
+      "shell_thickness_mm": [
+        0.15,
+        0.16798001774931545
+      ],
+      "lip_outset_range_mm": [
+        0.042,
+        0.147
+      ]
+    },
+    {
+      "tier": "Far",
+      "obj": "SM_URB_TransferStub_004_Far.obj",
+      "sha256": "4ebf7867d4cd37d0475e149f4cac5ab635a1c9e3bf14c9fb2eef4d32f0e8823a",
+      "bytes": 64288,
+      "triangles": 596,
+      "vertices": 300,
+      "paired_skin_vertices": 142,
+      "unaltered_dry_field_stop_u": 0.965,
+      "tear_boundary_sites": 16,
+      "bevel_only_vertices": 16,
+      "closure_min_edge_incidence": 2,
+      "closure_max_edge_incidence": 2,
+      "bbox_mm": [
+        75.52172513919773,
+        16.051224959691464,
+        40.051668884884364
+      ],
+      "solid_volume_mm3": 455.1700224048425,
+      "shell_thickness_mm": [
+        0.15,
+        0.16798001774931545
+      ],
+      "lip_outset_range_mm": [
+        0.042,
+        0.147
+      ]
+    }
+  ]
+}
