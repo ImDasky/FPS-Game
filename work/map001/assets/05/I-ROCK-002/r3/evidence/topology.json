@@ -1,0 +1,156 @@
+{
+  "asset": "I-ROCK-002 R3 narrow wedge candidate",
+  "exact_native_readback_sha256": "a776151ba997b32a404e9a2f00dc142325a80ef0fd1f350d702e94c0be3fe24c",
+  "scope": "Actual native visual closed vertex topology after 1um positional weld and conservative convex XY separation. Separation of projected convex hulls rules out interpenetrating different rock components; no real geology/structural simulation or detector of within-shell self intersections claimed.",
+  "lods": {
+    "far": {
+      "components": 3,
+      "edge_counts": {
+        "2": 2475
+      },
+      "opposing_pair_errors": 0,
+      "signed_outward_volumes": [
+        0.0038132169110659357,
+        0.000458547895090587,
+        0.0002174823730274955
+      ],
+      "bounds": [
+        [
+          [
+            -0.206617057323456,
+            -0.0149999996647239,
+            -0.133040726184845
+          ],
+          [
+            0.125229686498642,
+            0.0842144414782524,
+            0.0954645127058029
+          ]
+        ],
+        [
+          [
+            0.116243861615658,
+            -0.0149999996647239,
+            0.0254725478589535
+          ],
+          [
+            0.264780759811401,
+            0.035525806248188,
+            0.131328374147415
+          ]
+        ],
+        [
+          [
+            -0.178823292255402,
+            -0.0149999996647239,
+            0.106902077794075
+          ],
+          [
+            -0.077457383275032,
+            0.0268022995442152,
+            0.20820888876915
+          ]
+        ]
+      ],
+      "projected_nonoverlap": [
+        {
+          "shells": [
+            0,
+            1
+          ],
+          "convex_hull_projected_positive_separating_gap_m": 0.01408272792853596
+        },
+        {
+          "shells": [
+            0,
+            2
+          ],
+          "convex_hull_projected_positive_separating_gap_m": 0.049045426340844134
+        },
+        {
+          "shells": [
+            1,
+            2
+          ],
+          "convex_hull_projected_positive_separating_gap_m": 0.2094065477469323
+        }
+      ],
+      "pass": true
+    },
+    "near": {
+      "components": 3,
+      "edge_counts": {
+        "2": 13125
+      },
+      "opposing_pair_errors": 0,
+      "signed_outward_volumes": [
+        0.003834127907560256,
+        0.0004586392509218018,
+        0.000219194288779236
+      ],
+      "bounds": [
+        [
+          [
+            -0.207125842571259,
+            -0.0149999996647239,
+            -0.133462205529213
+          ],
+          [
+            0.126119822263718,
+            0.0842165499925613,
+            0.0951190292835236
+          ]
+        ],
+        [
+          [
+            0.116148494184017,
+            -0.0149999996647239,
+            0.0253587365150452
+          ],
+          [
+            0.265491902828217,
+            0.0364475101232529,
+            0.131989404559135
+          ]
+        ],
+        [
+          [
+            -0.178904250264168,
+            -0.0149999996647239,
+            0.106831319630146
+          ],
+          [
+            -0.0773556530475616,
+            0.0270212292671204,
+            0.20832234621048
+          ]
+        ]
+      ],
+      "projected_nonoverlap": [
+        {
+          "shells": [
+            0,
+            1
+          ],
+          "convex_hull_projected_positive_separating_gap_m": 0.01356969645485201
+        },
+        {
+          "shells": [
+            0,
+            2
+          ],
+          "convex_hull_projected_positive_separating_gap_m": 0.048251014448594365
+        },
+        {
+          "shells": [
+            1,
+            2
+          ],
+          "convex_hull_projected_positive_separating_gap_m": 0.2096986403600462
+        }
+      ],
+      "pass": true
+    }
+  },
+  "pass": true
+}

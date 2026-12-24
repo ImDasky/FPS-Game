@@ -1,0 +1,86 @@
+{
+  "reviewer": "Agent01 / architecture, independent of Agent03",
+  "scope": "Detached receiving test only; native tangent correctness, physical sheet geometry and actual CPU companion images, not in-game or target GPU.",
+  "observed": [
+    "At macro the woven screen sits behind rounded inner lip and witness cards are seen through openings, not a painted crosshatch. Wide is plausibly unresolved transmission.",
+    "Main face alone can suggest molded plastic. Rear 05 has genuine specular return missing in identical flat 06, while 3D native mid-depth slices prove a second metal skin and closing rear gap."
+  ],
+  "detected_and_fixed": "Initial receiver did not provide explicit UV-derived normals basis (source enamel shader requires NORMAL_MAP). MikkTSpace basis and relevant readback were added to the fixture only; frozen production materials and all three geometry/UV/normal OBJ exports remained byte-identical.",
+  "independent_mikk_test_original_sha256": "05869eeccdb97020fbaa148fb843046af2f6e99c288fdef22d3689d31e253640",
+  "before": [
+    {
+      "corner_indices": 16416,
+      "direction_less_than_0.965": 15708,
+      "label": "FoldedEnamelShell",
+      "meaning": "if tangents absent do not interpret zero wrong counters as match",
+      "minimum_dot": -1.0,
+      "native_tangents": 2884,
+      "reconstructed_mikk_corners": 16416,
+      "vertices": 2884,
+      "wrong_sign": 8208
+    },
+    {
+      "corner_indices": 3024,
+      "direction_less_than_0.965": 2952,
+      "label": "FourPaintedCapturedHeads",
+      "meaning": "if tangents absent do not interpret zero wrong counters as match",
+      "minimum_dot": -0.99976634979248,
+      "native_tangents": 564,
+      "reconstructed_mikk_corners": 3024,
+      "vertices": 564,
+      "wrong_sign": 3024
+    },
+    {
+      "corner_indices": 6,
+      "direction_less_than_0.965": 0,
+      "label": "InsetScreen",
+      "meaning": "if tangents absent do not interpret zero wrong counters as match",
+      "minimum_dot": 1.0,
+      "native_tangents": 4,
+      "reconstructed_mikk_corners": 6,
+      "vertices": 4,
+      "wrong_sign": 0
+    }
+  ],
+  "after": [
+    {
+      "corner_indices": 16416,
+      "direction_less_than_0.965": 0,
+      "label": "FoldedEnamelShell",
+      "meaning": "if tangents absent do not interpret zero wrong counters as match",
+      "minimum_dot": 0.999999761581421,
+      "native_tangents": 2884,
+      "reconstructed_mikk_corners": 16416,
+      "vertices": 2884,
+      "wrong_sign": 0
+    },
+    {
+      "corner_indices": 3024,
+      "direction_less_than_0.965": 0,
+      "label": "FourPaintedCapturedHeads",
+      "meaning": "if tangents absent do not interpret zero wrong counters as match",
+      "minimum_dot": 0.999999821186066,
+      "native_tangents": 564,
+      "reconstructed_mikk_corners": 3024,
+      "vertices": 564,
+      "wrong_sign": 0
+    },
+    {
+      "corner_indices": 6,
+      "direction_less_than_0.965": 0,
+      "label": "InsetScreen",
+      "meaning": "if tangents absent do not interpret zero wrong counters as match",
+      "minimum_dot": 1.0,
+      "native_tangents": 4,
+      "reconstructed_mikk_corners": 6,
+      "vertices": 4,
+      "wrong_sign": 0
+    }
+  ],
+  "independent_final_tangent_log_sha256": "7995ee19eb9c8772a09a35a779ed3f8c052de36d9d8e70c2130a6016c90164d3",
+  "independent_return_slice_receipt_sha256": "f3c6fdfbc16d2122fcef51731117b9ea746fb236cbcdc9ce9a597d18017aca1f",
+  "real_map_hardware_still_outstanding": true,
+  "baseline_credit": 0,
+  "final_section_review": "Agent01 compared actual 08-section with independent 17.3mm-offset native intersections. The 90\u00b0 front bend, inward 180\u00b0 turn, finite air channel and free cutoff are visible. No remaining hold on the bounded construction and native tangent audit; no hardware/AAA claim.",
+  "final_visual_sha256": "f41c4c8fe7652ef76f587d6edb58ed2a755100377e79eadbe06779a148fe2f21"
+}

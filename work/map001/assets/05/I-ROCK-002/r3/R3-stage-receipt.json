@@ -1,0 +1,52 @@
+{
+  "asset": "I-ROCK-002 R3 geometry-only wedge evaluation",
+  "state": "REVISION_REQUIRED until actual matched independent approval; not integrated; do not install in parallel with R2",
+  "base": ".",
+  "replacement_scope": "source/rock_fragments.gd only (native R2 material, packed texture, prefab and other source files have identical bytes), new R3 reports and actual preview slots separate. If later preserving as candidate, use normal scoped working branch workflow, not a duplicate prefab or reset of R2.",
+  "files": [
+    {
+      "path": "source/rock_fragments.gd",
+      "destination": "work/map001/assets/05/I-ROCK-002/source/rock_fragments.gd",
+      "bytes": 11878,
+      "sha256": "a1b4c47116b1fdc4dc9fff77e90976106015a623ab812d1ca1abfe6da8f287a5"
+    },
+    {
+      "path": "evidence/native.json",
+      "destination": "work/map001/assets/05/I-ROCK-002/evidence/native.json",
+      "bytes": 4078,
+      "sha256": "6a782fbf28789307366f88a94aa34b24cc6a1d966a85815ee32d5c72b3c51572"
+    },
+    {
+      "path": "evidence/topology.json",
+      "destination": "work/map001/assets/05/I-ROCK-002/evidence/topology.json",
+      "bytes": 3735,
+      "sha256": "cbef5ee77133a5cd0d2e7ed2149656495eb27c96bae337f2e532e7148de6cf6a"
+    },
+    {
+      "path": "evidence/isolation.json",
+      "destination": "work/map001/assets/05/I-ROCK-002/evidence/isolation.json",
+      "bytes": 2245,
+      "sha256": "cf9b62e1649bba5a226d74f36d49d2baeb162488a5fc06f8d26ccf007222d5c2"
+    },
+    {
+      "path": "tests/validate.gd",
+      "destination": "work/map001/assets/05/I-ROCK-002/tests/validate.gd",
+      "bytes": 5770,
+      "sha256": "3656bf43c0336c6a59f0961a2e90f85d266f5759c3d84da12804609b8a0dfcac"
+    },
+    {
+      "path": "tests/audit.py",
+      "destination": "work/map001/assets/05/I-ROCK-002/tests/audit.py",
+      "bytes": 3187,
+      "sha256": "cab0f3678edde9e6b2d0552c3ccdc52ca0c48fe7db9dee0c402d43a5b19ef08d"
+    },
+    {
+      "path": "tests/render_wedge_proof.py",
+      "destination": "work/map001/assets/05/I-ROCK-002/tests/render_wedge_proof.py",
+      "bytes": 9024,
+      "sha256": "f5a9577c4875915c8ef96376cd4df7c1cc41804b9efe4c8fc41d4bb4c8dedc15"
+    }
+  ],
+  "no_hidden_paths": true,
+  "native_gpu_render": false
+}

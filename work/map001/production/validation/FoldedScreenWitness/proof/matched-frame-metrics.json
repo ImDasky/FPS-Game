@@ -1,0 +1,54 @@
+{
+  "scope": "RGB absolute difference of actual final full render pairs; same lens, camera and lights within a pair. Closed physical shell tests are independent of these pixel measurements.",
+  "pairs": {
+    "wide": {
+      "ref": "01-assembled",
+      "control": "02-identical-no-mesh",
+      "input_sha256": [
+        "af995dff30f897f88b221a17cc1c72946675a3877b73bc9e422ac9f180d1c11b",
+        "b2d60146f366a23704b3d7686d2186bd17cfb4e399114cc3201719f05332330c"
+      ],
+      "mean_absolute_rgb_8bit": 4.648049831390381,
+      "pixels_mean_diff_at_least_3_of_255": 57721,
+      "pixels_total": 355200,
+      "projected_aperture_core": {
+        "pixels": 45923,
+        "mean_absolute_rgb8": 29.383018493652344
+      },
+      "well_outside_aperture": {
+        "pixels": 258051,
+        "mean_absolute_rgb8": 0.06770625710487366
+      }
+    },
+    "aperture": {
+      "ref": "03-aperture-macro",
+      "control": "04-aperture-negative",
+      "input_sha256": [
+        "1c3b06030cfa243fbef0a0464db089899ee87716641ad6661d5e9020ff308db5",
+        "9e00f3fd2ce3a617877e13be1d7ae2b92129e8a760592054d39ac66de425efd6"
+      ],
+      "mean_absolute_rgb_8bit": 17.217859268188477,
+      "pixels_mean_diff_at_least_3_of_255": 130416,
+      "pixels_total": 268800,
+      "projected_aperture_core": {
+        "pixels": 99828,
+        "mean_absolute_rgb8": 36.60588073730469
+      },
+      "well_outside_aperture": {
+        "pixels": 0,
+        "mean_absolute_rgb8": null
+      }
+    },
+    "back": {
+      "ref": "05-returned-hem",
+      "control": "06-identical-flat-shell",
+      "input_sha256": [
+        "f1f13b44993a2cc133a680dc7647bf683be5aa903111b78a9a7ba9552882ffe5",
+        "3cd5fd77c0e5a480b66d6091cf3f70cae317af826d417add62f496386878d4df"
+      ],
+      "mean_absolute_rgb_8bit": 6.034531116485596,
+      "pixels_mean_diff_at_least_3_of_255": 78048,
+      "pixels_total": 268800
+    }
+  }
+}

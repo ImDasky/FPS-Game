@@ -1,0 +1,50 @@
+{
+  "asset_id": "A-ARCHITECTURAL_TRIM-002",
+  "reviewer": "06 independent native integration technical reviewer",
+  "revision_scope": "Actual exact manifest/source and material dep copied from already verified cold-chart, independent fresh import cache and xdg",
+  "result": "PASS detached native integration for the exact cove and donor combination",
+  "source_and_material_input_pins": {
+    "asset_id": "A-ARCHITECTURAL_TRIM-002",
+    "source_manifest_sha256": "88f54f3721ac58fe07db56adbd46337212baee7cd111c7767c5ef1e1825a773e",
+    "donor_lock_sha256": "ed8cd895261627e18dbcdd32b43424f72e2bae9d4038e6bb3fb6a6a4fd3284ca",
+    "declared_source_and_evidence_files_verified": 46,
+    "exact_material_donor_members": 9,
+    "repository_gate_note": "Geometry depends on one exact locally installed res://MAT_URB_Plaster_Painted_001.tres and unchanged root textures. Do not call the trim independently self-contained or game-ready when exact donor material is unavailable. Native detached fixture scope."
+  },
+  "native_outputs_all_exact_original_byte_match": true,
+  "matched_7_outputs": {
+    "FinishedStopFar.readback.json": {
+      "sha256": "2769774e661672161210e092c81dc1e776caa6093dac4928105341792acec433",
+      "bytes": 49495
+    },
+    "Far.readback.json": {
+      "sha256": "8333b20938ec98aba11750377e18f47e9186acb2e030cbaec6f2675c0cfd4763",
+      "bytes": 21266
+    },
+    "FinishedStopNear.readback.json": {
+      "sha256": "c213714a4214c2123cedd1fd284c288db79016ca0c44e97c2699e1c7c467898f",
+      "bytes": 109080
+    },
+    "native-geometry-fit.json": {
+      "sha256": "8a408ea3d5f3b3c3e5ef70a774140c7e3e05fb139cfce1ee6e599d196aa8dcfe",
+      "bytes": 3087
+    },
+    "ReturnZ.readback.json": {
+      "sha256": "8f8038d0c69c811d89097c5641f9825dd956989ce220e70a2b94435e66f5e9c0",
+      "bytes": 22792
+    },
+    "Near.readback.json": {
+      "sha256": "185f29b414fd18d4abbc5b69c202b1072082242f3b0a26eee4fd3cfa605d4475",
+      "bytes": 26887
+    },
+    "ReceiveX.readback.json": {
+      "sha256": "bec68f5283b652943d5011eedee94cec31b984ca1a33bec2e21e39b79c95a7e1",
+      "bytes": 22393
+    }
+  },
+  "notes": [
+    "Both near and far straight, miter and formed-stop topology/native geometry/UV controls reproduce byte-for-byte. No critical failure in detached source. Native test reports no errors.",
+    "This does not prove installation with unknown root materials: actual authored prefab explicitly references res://MAT_URB_Plaster_Painted_001.tres and its texture dependencies. All 9 locked dependency files were present and hash-verified in temporary host, but their exact receiving-game paths/provenance still require coordinated real installation. Never silently substitute a proxy plaster.",
+    "Scope remains detached geometry, native data and fitting, not actual rendered map/GPU, whole-room light leaks, LOD motion, or performance. Independent visual review recorded separately by 03."
+  ]
+}
