@@ -1,0 +1,13 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="PrimitiveMesh" path="SM_URB_Coping_Joint_002.tres" id="near"]
+[ext_resource type="PrimitiveMesh" path="SM_URB_Coping_Joint_LOD1_002.tres" id="far"]
+[ext_resource type="Material" path="MAT_URB_Recessed_Movement_Joint_002.tres" id="finish"]
+[node name="Coping_Joint" type="Node3D"]
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("near")
+material_override = ExtResource("finish")
+visibility_range_end = 10.0
+[node name="Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("far")
+material_override = ExtResource("finish")
+visibility_range_begin = 10.0

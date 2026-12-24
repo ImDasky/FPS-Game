@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="PackedScene" path="PF_URB_Cast_Coping_Straight_002.tscn" id="Straight"]
+[ext_resource type="PackedScene" path="PF_URB_Cast_Coping_Corner_002.tscn" id="Corner"]
+[ext_resource type="PackedScene" path="PF_URB_Cast_Coping_Joint_002.tscn" id="Joint"]
+[node name="CastCoping2mCornerAssembly" type="Node3D"]
+[node name="WestRun" parent="." instance=ExtResource("Straight")]
+position = Vector3(0,0,0)
+[node name="JointA" parent="." instance=ExtResource("Joint")]
+position = Vector3(2,0,0)
+[node name="ReturnedCasting" parent="." instance=ExtResource("Corner")]
+position = Vector3(2,0,0)
+[node name="JointB" parent="." instance=ExtResource("Joint")]
+position = Vector3(3,0,-1)
+rotation = Vector3(0,1.5707963267948966,0)
+[node name="SouthRun" parent="." instance=ExtResource("Straight")]
+position = Vector3(3,0,-1)
+rotation = Vector3(0,1.5707963267948966,0)

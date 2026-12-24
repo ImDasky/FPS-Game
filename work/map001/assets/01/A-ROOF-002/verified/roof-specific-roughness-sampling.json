@@ -1,0 +1,137 @@
+{
+  "asset": "A-ROOF-002",
+  "algorithm": "Only actual native far positions/UVs; project at 1920w /90deg HFOV, visibility and perspective corrected barycentric derivatives. Compare original bilinear level-0 vs up to eight anisotropic taps with trilinear interpolation of the actual Godot-generated independent fixture\u2019s 12 native roughness levels. Reference is 32x32 bilinear level-0 footprint quadrature, with 16\u00d716 convergence test. Measurement in stored 0\u2013255 roughness codes, not shaded RGB. A subpixel image-plane sampling perturbation (not gameplay or real frame animation).",
+  "original_PNG_vs_native_level0_byte_identical": true,
+  "samples": [
+    {
+      "native_far_mesh": "WestRun",
+      "camera_world_m": [
+        1.46,
+        0.67,
+        10.4
+      ],
+      "distance_to_target_m": 10.42962588015505,
+      "visible_cast_pixel_centres": 2051,
+      "stable_interior_samples": 898,
+      "physical_u_v_sampled_source": true,
+      "at_offsets_px_0_then_0_25": [
+        {
+          "reference_16to32_mean_absolute_code": 0.06284432545359947,
+          "footprint_minor_major_texels_median": [
+            15.653554348577295,
+            15.680320216609827
+          ],
+          "isotropic_mip_level_of_anisotropic_taps_median": 3.9684183724157744,
+          "level0_RMSE_vs_32x32": 9.87494104546316,
+          "mip_chain_RMSE_vs_32x32": 2.079324829149598
+        },
+        {
+          "reference_16to32_mean_absolute_code": 0.06210088661528428,
+          "footprint_minor_major_texels_median": [
+            15.653334189428929,
+            15.67992562441
+          ],
+          "isotropic_mip_level_of_anisotropic_taps_median": 3.968398081514785,
+          "level0_RMSE_vs_32x32": 10.114734223399354,
+          "mip_chain_RMSE_vs_32x32": 2.1728404389435987
+        }
+      ],
+      "mean_abs_quarter_pixel_change": {
+        "base_only": 10.171069320120349,
+        "mip_anisotropic": 0.5065921599894102,
+        "reference_32x32": 1.2981963068695896
+      },
+      "quarter_pixel_change_RMSE_versus_32x32_reference": {
+        "base_only": 14.16582270119581,
+        "mip_anisotropic": 1.5211512259509112
+      }
+    },
+    {
+      "native_far_mesh": "ReturnedCasting",
+      "camera_world_m": [
+        2.5,
+        1.41,
+        10.8
+      ],
+      "distance_to_target_m": 11.165120509873596,
+      "visible_cast_pixel_centres": 1498,
+      "stable_interior_samples": 640,
+      "physical_u_v_sampled_source": true,
+      "at_offsets_px_0_then_0_25": [
+        {
+          "reference_16to32_mean_absolute_code": 0.2439214855570869,
+          "footprint_minor_major_texels_median": [
+            16.64078681041213,
+            17.14866147936811
+          ],
+          "isotropic_mip_level_of_anisotropic_taps_median": 4.056763380482396,
+          "level0_RMSE_vs_32x32": 9.402049890324038,
+          "mip_chain_RMSE_vs_32x32": 1.256521493306253
+        },
+        {
+          "reference_16to32_mean_absolute_code": 0.23593426632560668,
+          "footprint_minor_major_texels_median": [
+            16.641507927858076,
+            17.14719459296917
+          ],
+          "isotropic_mip_level_of_anisotropic_taps_median": 4.056714260404059,
+          "level0_RMSE_vs_32x32": 10.257313768123215,
+          "mip_chain_RMSE_vs_32x32": 1.331980554658407
+        }
+      ],
+      "mean_abs_quarter_pixel_change": {
+        "base_only": 9.293376461570748,
+        "mip_anisotropic": 0.38359766370371284,
+        "reference_32x32": 0.8773531786566217
+      },
+      "quarter_pixel_change_RMSE_versus_32x32_reference": {
+        "base_only": 13.099478442900566,
+        "mip_anisotropic": 1.0166028745810864
+      }
+    },
+    {
+      "native_far_mesh": "ReturnedCasting",
+      "camera_world_m": [
+        5.49,
+        1.23,
+        17.5
+      ],
+      "distance_to_target_m": 18.302753235510767,
+      "visible_cast_pixel_centres": 493,
+      "stable_interior_samples": 130,
+      "physical_u_v_sampled_source": true,
+      "at_offsets_px_0_then_0_25": [
+        {
+          "reference_16to32_mean_absolute_code": 0.1926309683281379,
+          "footprint_minor_major_texels_median": [
+            27.523011656971732,
+            28.711653777818007
+          ],
+          "isotropic_mip_level_of_anisotropic_taps_median": 4.782566434436209,
+          "level0_RMSE_vs_32x32": 9.48951794617661,
+          "mip_chain_RMSE_vs_32x32": 1.0565330081598783
+        },
+        {
+          "reference_16to32_mean_absolute_code": 0.17290210351094532,
+          "footprint_minor_major_texels_median": [
+            27.52876743194613,
+            28.70763707045881
+          ],
+          "isotropic_mip_level_of_anisotropic_taps_median": 4.782868107828034,
+          "level0_RMSE_vs_32x32": 12.373889841133433,
+          "mip_chain_RMSE_vs_32x32": 1.2101846080037824
+        }
+      ],
+      "mean_abs_quarter_pixel_change": {
+        "base_only": 11.221818493695187,
+        "mip_anisotropic": 0.2972786230189159,
+        "reference_32x32": 0.7719342619003948
+      },
+      "quarter_pixel_change_RMSE_versus_32x32_reference": {
+        "base_only": 15.586116783532276,
+        "mip_anisotropic": 0.812396039050743
+      }
+    }
+  ],
+  "gates": "Reduced source-channel undersampling only; shader, filtering hardware, TAA, actual motion, target GPU memory/frame time, full game and final visual quality are untested."
+}

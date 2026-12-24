@@ -1,0 +1,10 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="courtyard_border.gd" id="1"]
+[ext_resource type="Material" path="res://MAT_URB_Curb_Limestone.tres" id="2"]
+[ext_resource type="Material" path="res://MAT_URB_Curb_Joint.tres" id="3"]
+
+[node name="SM_URB_CourtyardOpenworkStoneBorder_002" type="Node3D"]
+script = ExtResource("1")
+limestone = ExtResource("2")
+bed = ExtResource("3")

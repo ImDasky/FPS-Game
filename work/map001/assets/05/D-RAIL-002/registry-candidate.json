@@ -1,0 +1,71 @@
+{
+  "id": "D-RAIL-002",
+  "asset_name": "Low ornamental limestone courtyard openwork border",
+  "map": "Map_001",
+  "category": "D",
+  "subcategory": "rail",
+  "source_paths": [
+    "work/map001/assets/05/D-RAIL-002/source/courtyard_border.gd"
+  ],
+  "production_paths": [
+    "work/map001/assets/05/D-RAIL-002/source/D-RAIL-002.tscn"
+  ],
+  "source_dependencies": "Exact original D-CURB001 R2 Limestone registered atlas (Poly Haven Medieval Blocks 05 CC0 Rob Tuytel) and original joint source. Source SHA/path in shared-dependencies.json. No duplicate shared textures or original meshes included.",
+  "dimensions_game_m": [
+    0.216,
+    0.45,
+    2.0
+  ],
+  "origin": "Y-up, center at x=0, visual ground y=0, z 0..-2. Modular repeat only; exposed end intentionally has recessed mate bed and requires a decorative terminal asset separately.",
+  "description": "New decorative scene format, four cut waisted chamfered stone ornaments, top cap and base, 8 limestone closed visual components and 6 intentional seated joint components. Not actual railing engineering or game collision.",
+  "triangle_counts": {
+    "near": 5392,
+    "far": 1416
+  },
+  "material_slots": 2,
+  "collision": "None; purely static decorative perimeter, do not use for game physical obstruction or safety.",
+  "lod": "Near\u219215m; Far\u219272m; original runtime native resources cached across instances. Cannot claim actual target performance.",
+  "destruction": "No destruction/physics function.",
+  "validation": "4 exact near/far 18-point connectors; 9 empty visual aperture and 12 positive ornament rays per LOD; actual filled mesh negative; 8 ground rays per LOD and +15mm raised +20mm seam negatives; source small repack and nested source-only clean receiver. 8+6 closed outward shells each; no degenerate UV or triangle; stone UV anisotropy p95 <1.6x, no area >2x. Native data/Blender preview only.",
+  "producer": "05-world",
+  "reviewer": "03 materials or identified independent reviewer",
+  "current_status": "REVISION_REQUIRED",
+  "visual_quality_score": 87,
+  "review": {
+    "asset": "D-RAIL-002 R2",
+    "scope": "Independent review of exact original hollow modular 2m decorative insert, intended paired and terminated separately, no gameplay collision.",
+    "score": 87,
+    "axes": [
+      18,
+      21,
+      17,
+      13,
+      18
+    ],
+    "recommended_registry_status": "REVISION_REQUIRED",
+    "producer_note": "Native/visual physical controls pass. Mottled shared stone coloration competes with real turned detail. No catastrophic UV chart problem (actual metric anisotropy receipt). No full-asset approval/GPU/performance.",
+    "independent_receipt_exact": {
+      "path": "independent-agent03-rail-r2.json",
+      "bytes": 3111,
+      "sha256": "6ae8b1f79915b139191a9c9be3423ec112350ee98d6dea82801a38478cb83a5a"
+    },
+    "next_decision": "Optional narrow quieter registered region UV-only correction on shafts, otherwise freeze; no material texture replacement."
+  },
+  "integrated": false,
+  "preview_paths": [
+    "work/map001/production/previews/D-RAIL-002/R2/01-beauty.png",
+    "work/map001/production/previews/D-RAIL-002/R2/02-alternate.png",
+    "work/map001/production/previews/D-RAIL-002/R2/03-clay-open.png",
+    "work/map001/production/previews/D-RAIL-002/R2/04-identical-fill.png",
+    "work/map001/production/previews/D-RAIL-002/R2/05-contact.png",
+    "work/map001/production/previews/D-RAIL-002/R2/06-identical-lift.png",
+    "work/map001/production/previews/D-RAIL-002/R2/07-actual-mated.png",
+    "work/map001/production/previews/D-RAIL-002/R2/08-native-topology.png",
+    "work/map001/production/previews/D-RAIL-002/R2/09-scale.png",
+    "work/map001/production/previews/D-RAIL-002/R2/10-near-end-cut-face.png",
+    "work/map001/production/previews/D-RAIL-002/R2/11-joint-grazing-clay.png",
+    "work/map001/production/previews/D-RAIL-002/R2/12-joint-grazing-PBR.png"
+  ],
+  "provenance": "Original authored scene native source; reused exact recovered shared PBR. No actual game map install, GPU pixel proof, target hardware perf, Ben main approval or full library release.",
+  "utc": "2026-12-24T15:56:02.876489+00:00"
+}
