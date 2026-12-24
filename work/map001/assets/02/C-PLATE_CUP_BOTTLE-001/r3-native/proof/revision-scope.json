@@ -1,0 +1,93 @@
+{
+  "R3_against_R2": true,
+  "asset": "C-PLATE_CUP_BOTTLE-001",
+  "conclusion": "All RGB/roughness/normal source texels outside only these two rectangles remained bit-identical. Every other actual deliverable runtime resource and both production geometries including UV/normals were unchanged.",
+  "coordinates": "Source pixel centres; footprint defined as atlas region u > 0.90 for the original planar raw-clay foot. Mark centred at original 75% arc and 39\u201352 mm height. Includes padding, not a count of visible fragments.",
+  "maps": {
+    "BaseColor": {
+      "maximum_absolute_difference_in_foot": 31,
+      "new": "27514a954295ad62ef9639e9aee19041cc50f1ee05d898c68ee7b4a49503a9f4",
+      "old": "c9a2655e32f3a3bde96ed80d83f24b4329c571c82f98b15833fd7551fce9ecaa",
+      "pixels_changed_in_foot_atlas": 8089,
+      "pixels_changed_mark": 338,
+      "pixels_changed_outside_both": 0,
+      "source_mark_red_or_data_levels_old_new": [
+        2,
+        102
+      ]
+    },
+    "NormalGL": {
+      "maximum_absolute_difference_in_foot": 18,
+      "new": "2acd30fd57cb7b9e8ab704aaf019b56dd71f470c44df8ed4a9790dd3c9d990ff",
+      "old": "1f6e664f91c1ff1b78921b2946a258fd955e23189482f06df8373ae176a5b7cd",
+      "pixels_changed_in_foot_atlas": 17854,
+      "pixels_changed_mark": 0,
+      "pixels_changed_outside_both": 0,
+      "source_mark_red_or_data_levels_old_new": [
+        1,
+        1
+      ]
+    },
+    "Roughness": {
+      "maximum_absolute_difference_in_foot": 10,
+      "new": "f8e52fcc1e86854b1d02b8224eb19cb227d39ef301666fe333f64bcfa3ad32a9",
+      "old": "b7d703d11b8c0647a07337ab01e606b869f90fde8431cebe63ffa902dd334a40",
+      "pixels_changed_in_foot_atlas": 7290,
+      "pixels_changed_mark": 195,
+      "pixels_changed_outside_both": 0,
+      "source_mark_red_or_data_levels_old_new": [
+        2,
+        5
+      ]
+    }
+  },
+  "pass": true,
+  "references": {
+    "R2_source_dispatch_sha256": "733612400f57fa176c28f26cff3d9e1a56f96d26bc8a571a620a9672f33945e6",
+    "R2_validating_commit": "fe99ffeae18820a11b23a43ff7d4f708c0fc42da"
+  },
+  "resolution": [
+    1024,
+    512
+  ],
+  "unchanged_meshes": {
+    "SM_RookMug_Far.obj": {
+      "byte_identical": true,
+      "sha256": "435b90c2c23a1d10e05a5a90659c5308c2f024a5fca09aa6f4b2bcbd0fb65459"
+    },
+    "SM_RookMug_Near.obj": {
+      "byte_identical": true,
+      "sha256": "56e03715012a2c8de24c3dfe9296a0bc71206a840711bb8db762015c1e1cb90c"
+    }
+  },
+  "unchanged_native_resources_and_import_configs": {
+    "C-PLATE_CUP_BOTTLE-001.tscn": {
+      "byte_identical": true,
+      "sha256": "b306a59c613167f79d24959c84382021b4ff46111172d99b80671e9b22d1d41d"
+    },
+    "RookStoneware.tres": {
+      "byte_identical": true,
+      "sha256": "cdf1c5d1b2c22b68b7fd956c188528bce404b2fe127626f26a0162f8e14062b2"
+    },
+    "meshes/SM_RookMug_Far.obj.import": {
+      "byte_identical": true,
+      "sha256": "c6a6e7a09d9e3d36c3e78a2636473da9b51359b999241f8ea133b1abac77a203"
+    },
+    "meshes/SM_RookMug_Near.obj.import": {
+      "byte_identical": true,
+      "sha256": "073b96dd8ab11c9f30eb0679df5316d70ac943dac29071afcb766cb95b780404"
+    },
+    "textures/RookMug_BaseColor.png.import": {
+      "byte_identical": true,
+      "sha256": "0317f66657bcd2425f10c45188176808bbc916415576c8ab45079ad81adf4d65"
+    },
+    "textures/RookMug_NormalGL.png.import": {
+      "byte_identical": true,
+      "sha256": "93a9bcb7765d7e2ca870092d0d31ac763b603e9de7f11959cacea117091d56f8"
+    },
+    "textures/RookMug_Roughness.png.import": {
+      "byte_identical": true,
+      "sha256": "30b3e64c7c04c8def49fd0ce2c0e074112cfa9624aae19ce67f6cbef7f789d21"
+    }
+  }
+}

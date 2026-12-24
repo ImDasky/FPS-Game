@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" load_steps=4 format=3]
+[ext_resource type="Texture2D" path="textures/RookMug_BaseColor.png" id="c"]
+[ext_resource type="Texture2D" path="textures/RookMug_Roughness.png" id="r"]
+[ext_resource type="Texture2D" path="textures/RookMug_NormalGL.png" id="n"]
+[resource]
+resource_name="Rook slip-glazed stoneware"
+albedo_texture = ExtResource("c")
+roughness = 1.0
+roughness_texture = ExtResource("r")
+roughness_texture_channel = 0
+metallic = 0
+normal_enabled = true
+normal_scale = 1.0
+normal_texture = ExtResource("n")
+texture_filter = 5

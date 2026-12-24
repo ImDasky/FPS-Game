@@ -1,0 +1,229 @@
+{
+  "asset": "C-PLATE_CUP_BOTTLE-001",
+  "cold_relocation": "R2-style second path res://DifferentRoom/Furnishings/CanteenMug; output from both native tests matches original host byte-for-byte.",
+  "geometry_tests": "Independent Blender reopened both OBJ files and found closed connected genus-1 solids, oriented, no nonadjacent triangle penetration; max sampled screen-independent LOD deviation 1.004mm.",
+  "material_decode": {
+    "errors": [],
+    "pass": true,
+    "rows": [
+      {
+        "bound_to_native_prefab": true,
+        "compiled_import_present": true,
+        "decoded_rgb_matches_source": true,
+        "headless_texture_get_image_rgb8": "(179, 188, 163)",
+        "pixel": "(473, 246)",
+        "role": "BaseColor",
+        "source_png_rgb8": "(179, 188, 163)"
+      },
+      {
+        "bound_to_native_prefab": true,
+        "compiled_import_present": true,
+        "decoded_rgb_matches_source": true,
+        "headless_texture_get_image_rgb8": "(141, 108, 81)",
+        "pixel": "(1002, 192)",
+        "role": "BaseColor",
+        "source_png_rgb8": "(141, 108, 81)"
+      },
+      {
+        "bound_to_native_prefab": true,
+        "compiled_import_present": true,
+        "decoded_rgb_matches_source": true,
+        "headless_texture_get_image_rgb8": "(126, 110, 254)",
+        "pixel": "(968, 160)",
+        "role": "NormalGL",
+        "source_png_rgb8": "(126, 110, 254)"
+      },
+      {
+        "bound_to_native_prefab": true,
+        "compiled_import_present": true,
+        "decoded_rgb_matches_source": true,
+        "headless_texture_get_image_rgb8": "(212, 212, 212)",
+        "pixel": "(948, 205)",
+        "role": "Roughness",
+        "source_png_rgb8": "(212, 212, 212)"
+      }
+    ],
+    "scope": "Native material slot bindings + compiled lossless Godot import decoded on CPU, held against exact source PNG channel values, not GPU pixels."
+  },
+  "native": {
+    "checks": 39,
+    "errors": [],
+    "intent": "Detached imported visual ArrayMesh measured with uniformly mm-normalized TriangleMesh surface witnesses, not live physics interaction. Shipped asset intentionally has no collision. Not a game/GPU/performance pass.",
+    "meshes": {
+      "Far": {
+        "cavity_floor_m": 0.00753887929022312,
+        "centre_underside_m": 0.00299999956041574,
+        "foot_base_y_m": 0.0,
+        "lifted_foot_m": 0.00399999925866723,
+        "native_triangle_count": 1952,
+        "native_verts": 1127,
+        "outer_loop_x_m": 0.0718347907066345,
+        "size_m": "(0.113672, 0.08615, 0.081792)",
+        "through_handle_rays": 4
+      },
+      "Near": {
+        "cavity_floor_m": 0.00753870373591781,
+        "centre_underside_m": 0.00299999956041574,
+        "foot_base_y_m": 0.0,
+        "lifted_foot_m": 0.00399999925866723,
+        "native_triangle_count": 7328,
+        "native_verts": 3958,
+        "outer_loop_x_m": 0.0719882324337959,
+        "size_m": "(0.113672, 0.08615, 0.081792)",
+        "through_handle_rays": 4
+      }
+    },
+    "pass": true
+  },
+  "provenance": "Completely original native mesh, clay/glaze artwork and small mark authored for Urban Conflict 001; no third-party files.",
+  "revision": "R3",
+  "scope": "Clean Godot 4.8 headless: fresh native imports, decoded PBR slot texel values, LOD/cavity/handle/sole checks; no target GPU, gameplay, placement, FPS or full visual approval. Both exact mesh asset bytes and all non-texture runtime files match already preserved R2.",
+  "source_and_test_members": [
+    {
+      "bytes": 5164,
+      "path": "USAGE.md",
+      "sha256": "c5e78588944b04a758ae6388d0d72947101b5f277cdf2fa2e6d5a07f6e2df750"
+    },
+    {
+      "bytes": 1393,
+      "path": "author/lod_fit.py",
+      "sha256": "5935039d49a780ffe39429047cb97b795a53ecb6c248116a97a61c317e089d30"
+    },
+    {
+      "bytes": 13714,
+      "path": "author/make.py",
+      "sha256": "19d0b4ddf54ba5383fe8960fed8e9b81f22af1597945f7347ed6c830f5c08a12"
+    },
+    {
+      "bytes": 7433,
+      "path": "author/render.py",
+      "sha256": "b3198e54be9f613910ce4d10adb4a8a7d6e565c8d0c828dae624eef19380f9de"
+    },
+    {
+      "bytes": 1928,
+      "path": "author/topology.py",
+      "sha256": "ff9a6443313d98b2a0d772084b4c0f03ce962491d4279dd7836d06d9c3c9d612"
+    },
+    {
+      "bytes": 2642,
+      "path": "author/verify_r3_scope.py",
+      "sha256": "c314edb7e30486a1e23096df88a8dc5ba356fe979d55f22f5e5be3eb9a9094aa"
+    },
+    {
+      "bytes": 753,
+      "path": "project/Map001/Props/C-PLATE_CUP_BOTTLE-001/C-PLATE_CUP_BOTTLE-001.tscn",
+      "sha256": "b306a59c613167f79d24959c84382021b4ff46111172d99b80671e9b22d1d41d"
+    },
+    {
+      "bytes": 570,
+      "path": "project/Map001/Props/C-PLATE_CUP_BOTTLE-001/RookStoneware.tres",
+      "sha256": "cdf1c5d1b2c22b68b7fd956c188528bce404b2fe127626f26a0162f8e14062b2"
+    },
+    {
+      "bytes": 167589,
+      "path": "project/Map001/Props/C-PLATE_CUP_BOTTLE-001/meshes/SM_RookMug_Far.obj",
+      "sha256": "435b90c2c23a1d10e05a5a90659c5308c2f024a5fca09aa6f4b2bcbd0fb65459"
+    },
+    {
+      "bytes": 772,
+      "path": "project/Map001/Props/C-PLATE_CUP_BOTTLE-001/meshes/SM_RookMug_Far.obj.import",
+      "sha256": "c6a6e7a09d9e3d36c3e78a2636473da9b51359b999241f8ea133b1abac77a203"
+    },
+    {
+      "bytes": 674113,
+      "path": "project/Map001/Props/C-PLATE_CUP_BOTTLE-001/meshes/SM_RookMug_Near.obj",
+      "sha256": "56e03715012a2c8de24c3dfe9296a0bc71206a840711bb8db762015c1e1cb90c"
+    },
+    {
+      "bytes": 777,
+      "path": "project/Map001/Props/C-PLATE_CUP_BOTTLE-001/meshes/SM_RookMug_Near.obj.import",
+      "sha256": "073b96dd8ab11c9f30eb0679df5316d70ac943dac29071afcb766cb95b780404"
+    },
+    {
+      "bytes": 23686,
+      "path": "project/Map001/Props/C-PLATE_CUP_BOTTLE-001/textures/RookMug_BaseColor.png",
+      "sha256": "27514a954295ad62ef9639e9aee19041cc50f1ee05d898c68ee7b4a49503a9f4"
+    },
+    {
+      "bytes": 1104,
+      "path": "project/Map001/Props/C-PLATE_CUP_BOTTLE-001/textures/RookMug_BaseColor.png.import",
+      "sha256": "0317f66657bcd2425f10c45188176808bbc916415576c8ab45079ad81adf4d65"
+    },
+    {
+      "bytes": 16607,
+      "path": "project/Map001/Props/C-PLATE_CUP_BOTTLE-001/textures/RookMug_NormalGL.png",
+      "sha256": "2acd30fd57cb7b9e8ab704aaf019b56dd71f470c44df8ed4a9790dd3c9d990ff"
+    },
+    {
+      "bytes": 1100,
+      "path": "project/Map001/Props/C-PLATE_CUP_BOTTLE-001/textures/RookMug_NormalGL.png.import",
+      "sha256": "93a9bcb7765d7e2ca870092d0d31ac763b603e9de7f11959cacea117091d56f8"
+    },
+    {
+      "bytes": 11437,
+      "path": "project/Map001/Props/C-PLATE_CUP_BOTTLE-001/textures/RookMug_Roughness.png",
+      "sha256": "f8e52fcc1e86854b1d02b8224eb19cb227d39ef301666fe333f64bcfa3ad32a9"
+    },
+    {
+      "bytes": 1103,
+      "path": "project/Map001/Props/C-PLATE_CUP_BOTTLE-001/textures/RookMug_Roughness.png.import",
+      "sha256": "30b3e64c7c04c8def49fd0ce2c0e074112cfa9624aae19ce67f6cbef7f789d21"
+    },
+    {
+      "bytes": 223,
+      "path": "project/project.godot",
+      "sha256": "cd699b65042be7a9828a47673daec78525ff9e942b10c8dc3ddde74fdd75dea5"
+    },
+    {
+      "bytes": 6164,
+      "path": "project/verify_mug.gd",
+      "sha256": "7869f6aa1b573105c3c2331bb4b1e8497fce77f50802ae80d616c177c0f22d61"
+    },
+    {
+      "bytes": 2330,
+      "path": "project/verify_mug_finish.gd",
+      "sha256": "5588b939037f6c4be35c2b69db327a2ff557b405fd18a9aa0e3cbf05c0c517da"
+    },
+    {
+      "bytes": 958,
+      "path": "proof/source-built.json",
+      "sha256": "6e8c5bb80ba6b80c5e106dfd4e3fe68467a5d95869a5804f3ca44a26e1e1bc51"
+    },
+    {
+      "bytes": 1011,
+      "path": "proof/topology-independent.json",
+      "sha256": "9bc13fd5e55326862c62a5396c8df1d45127463c014a68bcd700966f0abd820d"
+    },
+    {
+      "bytes": 790,
+      "path": "proof/lod-fit.json",
+      "sha256": "b8d3f7b4c4fad50aa231176277582ab785f2cf5eb7e429fb22dce7d3d8503b42"
+    },
+    {
+      "bytes": 3614,
+      "path": "proof/revision-scope.json",
+      "sha256": "ead4c4bf409a814777ada7e3dffa747cb86af728c4c03d9310021b79d85d1126"
+    },
+    {
+      "bytes": 930,
+      "path": "proof/verify-final.log",
+      "sha256": "34a79bf1acfebae4b259c8862541545b9a8a5824d7775cbd275576ce3033172e"
+    },
+    {
+      "bytes": 1155,
+      "path": "proof/verify-finish.log",
+      "sha256": "48262f78181e783281a9062d8ab51deecd0236f1c0a79ad60375fa74ae6f32a6"
+    },
+    {
+      "bytes": 930,
+      "path": "proof/relocated-verify.log",
+      "sha256": "34a79bf1acfebae4b259c8862541545b9a8a5824d7775cbd275576ce3033172e"
+    },
+    {
+      "bytes": 1155,
+      "path": "proof/relocated-finish.log",
+      "sha256": "48262f78181e783281a9062d8ab51deecd0236f1c0a79ad60375fa74ae6f32a6"
+    }
+  ],
+  "stage": "VALIDATING, not accepted or integrated"
+}
