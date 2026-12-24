@@ -3744,7 +3744,7 @@
     ],
     "technical_specifications": "Original off-white faintly directional molded hard polymer finish for civilian interior props, distinct from dark matte plastic and held reclaimed pigment domains, actual material response. Actual original small native source and negative controls, no LFS bypass; grounded/metric, appropriate UV/material and actual render evidence; dependency checks before production.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "READY",
+    "current_status": "IN_PROGRESS",
     "expected_deliverables": [
       "editable source and engine-compatible output where applicable",
       "real preview evidence",
@@ -3765,6 +3765,11 @@
         "at": "2026-12-24T15:32Z",
         "event": "READY",
         "note": "Distinct independent brief queued; original small native authoring only, commit source promptly."
+      },
+      {
+        "at": "2026-12-24T15:55Z",
+        "event": "IN_PROGRESS",
+        "note": "Agent03 next original off-white molded hard-polymer finish, distinct native calibrated surface."
       }
     ],
     "source_paths": [],
@@ -4083,7 +4088,7 @@
     "subcategory": "painted-surface",
     "map": "Map_001",
     "baseline": true,
-    "description": "Original satin powder-coated architectural trim finish, distinct from roller enamel and exposed wood chip, measured small native profile and visual controls.",
+    "description": "Original reusable architectural powder finish application, metric tri-projection for UV-free geometry + developed UV workflow using one existing original calibrated field, no duplicate texture/variant credit.",
     "assigned_agent": "03",
     "priority": 2,
     "dependencies": [
@@ -4092,7 +4097,7 @@
     ],
     "technical_specifications": "Original satin powder-coated architectural trim finish, distinct from roller enamel and exposed wood chip, measured small native profile and visual controls. Actual original small native source and negative controls, no LFS bypass; grounded/metric, appropriate UV/material and actual render evidence; dependency checks before production.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "IN_PROGRESS",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source and engine-compatible output where applicable",
       "real preview evidence",
@@ -4118,11 +4123,43 @@
         "at": "2026-12-24T15:38Z",
         "event": "IN_PROGRESS",
         "note": "Agent03 assigned original distinct architectural powder finish; current independent revisions also ongoing."
+      },
+      {
+        "at": "2026-12-24T15:55Z",
+        "event": "VALIDATING",
+        "note": "Cold canonical/relocated native, 3 exact source handles, 9 mips, real UV-less1544 tri folded receiver, six signed axes/rotation/scale controls. Actual 7 CPU source-render captures and independent bounded transfer review. Not extra credit for donor, no90 or target renderer."
       }
     ],
-    "source_paths": [],
-    "production_paths": [],
-    "texture_dependencies": [],
+    "source_paths": [
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/production/MAT_URB_ArchitecturalPowder_004.tres",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/production/MAT_URB_ArchitecturalPowder_UV0_004.tres",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/production/MAT_URB_Powder_MetricUV_004.gdshader",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/production/MAT_URB_Powder_Metric_004.gdshader",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/production/PowderFinish.gd",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/production/powder_profile.gdshaderinc",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/source/README.md",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/source/bake_receivers.py",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/source/beam.gd",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/source/egl_fields.py",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/source/qa_fields.py",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/source/render_powder.py",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/source/review_sheet.py",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/source/source_audit.py",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/source/stage.py",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/source/upstream-pins.json",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/source/verify.gd"
+    ],
+    "production_paths": [
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/production/MAT_URB_ArchitecturalPowder_004.tres",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/production/MAT_URB_ArchitecturalPowder_UV0_004.tres",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/production/MAT_URB_Powder_MetricUV_004.gdshader",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/production/MAT_URB_Powder_Metric_004.gdshader",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/production/PowderFinish.gd",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/production/powder_profile.gdshaderinc"
+    ],
+    "texture_dependencies": [
+      "work/map001/assets/01/A-DOOR_FRAME-002/source/native/material/MAT_Frame_Powder.tres"
+    ],
     "prefab_references": [],
     "dimensions": null,
     "triangle_count": null,
@@ -4132,11 +4169,20 @@
     "destruction_compatibility": null,
     "producing_agent": "03",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "SOURCE_DURABLE_CALIBRATED_SHARED_TRANSFER_PASS_ART_GPU_OPEN",
     "visual_quality_score": null,
-    "preview_paths": [],
+    "preview_paths": [
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/preview/final/01-formed-swatch-and-sphere.png",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/preview/final/02-actual-grazing-finish.png",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/preview/final/03-identical-smooth-control.png",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/preview/final/04-flat-direct-detail.png",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/preview/final/05-oblique-return.png",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/preview/final/06-sphere-low-light.png",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/preview/final/07-two-tile-flat.png",
+      "work/map001/assets/03/K-PAINTED_SURFACE-004/preview/K004-actual-review.webp"
+    ],
     "git_commit": null,
-    "licensing_provenance": null,
+    "licensing_provenance": "Original project material field reused as portable shared native workflow, no new scan or duplicated texture.",
     "usage_instructions": null,
     "revision_history": []
   },

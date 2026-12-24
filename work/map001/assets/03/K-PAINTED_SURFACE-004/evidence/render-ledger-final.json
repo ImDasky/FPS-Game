@@ -1,0 +1,156 @@
+{
+  "01-formed-swatch-and-sphere": {
+    "sha256": "c99ae51411c59491dc50e7322c0dbb5eb1eb66ecd979103c970b752abd0c7fbd",
+    "scope": "Actual native no-UV bend and native sphere under neutral studio light.",
+    "native_beam": "19b5a719098d9b6b786d9b07380850879def0edcd5491da5c2eb7ffeb96b9c98",
+    "native_sphere": "291346e9508c113c24deba2cc1302ff027ec2dcd3d0cf536376b0b98054b1f0e",
+    "production_include": "19a98e290007bae937b4487f663ee89e8557498d16fe6cfbdb53507cbb73f6b6",
+    "width_m": 0.1080000028014183,
+    "camera": [
+      0.07400000095367432,
+      -0.04399999976158142,
+      0.16500000655651093
+    ],
+    "rotation_quaternion": [
+      0.9716030359268188,
+      0.11064470559358597,
+      0.20781072974205017,
+      -0.023665176704525948
+    ],
+    "max_spp": 144,
+    "denoised": false,
+    "actual_Godot_pixels": false
+  },
+  "02-actual-grazing-finish": {
+    "sha256": "847dad0c63c026ef69de8f7e6432a26d8383b508842f94fda2ba9e4d8ce2df8c",
+    "scope": "One native unwrapped-free bend. Actual GLSL surface populated from original three fields, no substituted grain.",
+    "native_beam": "19b5a719098d9b6b786d9b07380850879def0edcd5491da5c2eb7ffeb96b9c98",
+    "native_sphere": "291346e9508c113c24deba2cc1302ff027ec2dcd3d0cf536376b0b98054b1f0e",
+    "production_include": "19a98e290007bae937b4487f663ee89e8557498d16fe6cfbdb53507cbb73f6b6",
+    "width_m": 0.029500000178813934,
+    "camera": [
+      0.06700000166893005,
+      -0.014999999664723873,
+      0.09399999678134918
+    ],
+    "rotation_quaternion": [
+      0.9539235830307007,
+      0.06109147146344185,
+      0.29316407442092896,
+      -0.018774906173348427
+    ],
+    "max_spp": 256,
+    "denoised": false,
+    "actual_Godot_pixels": false
+  },
+  "03-identical-smooth-control": {
+    "sha256": "0ec1ec4b3920873a488f0cdf559962bdd567ab8b0be2e160c3d043fd82dd6563",
+    "scope": "Same native geometry, camera, pigment, lights, seed. Deliberately remove actual surface perturbation and replace roughness by calibrated median .443.",
+    "native_beam": "19b5a719098d9b6b786d9b07380850879def0edcd5491da5c2eb7ffeb96b9c98",
+    "native_sphere": "291346e9508c113c24deba2cc1302ff027ec2dcd3d0cf536376b0b98054b1f0e",
+    "production_include": "19a98e290007bae937b4487f663ee89e8557498d16fe6cfbdb53507cbb73f6b6",
+    "width_m": 0.029500000178813934,
+    "camera": [
+      0.06700000166893005,
+      -0.014999999664723873,
+      0.09399999678134918
+    ],
+    "rotation_quaternion": [
+      0.9539235830307007,
+      0.06109147146344185,
+      0.29316407442092896,
+      -0.018774906173348427
+    ],
+    "max_spp": 256,
+    "denoised": false,
+    "actual_Godot_pixels": false
+  },
+  "04-flat-direct-detail": {
+    "sha256": "144409a6c8f880400a0b4c2096144119338ef8856938f7da9cfbc91a4423e2dc",
+    "scope": "Original actual 64mm field on real planar part of the same native no-UV strip; 23mm view, direct light.",
+    "native_beam": "19b5a719098d9b6b786d9b07380850879def0edcd5491da5c2eb7ffeb96b9c98",
+    "native_sphere": "291346e9508c113c24deba2cc1302ff027ec2dcd3d0cf536376b0b98054b1f0e",
+    "production_include": "19a98e290007bae937b4487f663ee89e8557498d16fe6cfbdb53507cbb73f6b6",
+    "width_m": 0.023000000044703484,
+    "camera": [
+      -0.013000000268220901,
+      0.008999999612569809,
+      0.10999999940395355
+    ],
+    "rotation_quaternion": [
+      0.9989922642707825,
+      -0.04099540412425995,
+      0.018257014453411102,
+      0.0007492087315768003
+    ],
+    "max_spp": 256,
+    "denoised": false,
+    "actual_Godot_pixels": false
+  },
+  "05-oblique-return": {
+    "sha256": "171980cda22967865f71feaddf95ec1a7af914744b207dbf5c68e10d9423fb00",
+    "scope": "Side/forward and curved compound direction. Same hue no introduced rust, chipped edge, wet layer or color noise.",
+    "native_beam": "19b5a719098d9b6b786d9b07380850879def0edcd5491da5c2eb7ffeb96b9c98",
+    "native_sphere": "291346e9508c113c24deba2cc1302ff027ec2dcd3d0cf536376b0b98054b1f0e",
+    "production_include": "19a98e290007bae937b4487f663ee89e8557498d16fe6cfbdb53507cbb73f6b6",
+    "width_m": 0.024000000208616257,
+    "camera": [
+      0.12800000607967377,
+      0.05000000074505806,
+      0.04100000113248825
+    ],
+    "rotation_quaternion": [
+      0.8110486268997192,
+      -0.15029817819595337,
+      0.5558770298957825,
+      0.10301145911216736
+    ],
+    "max_spp": 256,
+    "denoised": false,
+    "actual_Godot_pixels": false
+  },
+  "06-sphere-low-light": {
+    "sha256": "b26142cd4b0885adcee5022181ca2cb9d11ed27dad12843410e7693557b88769",
+    "scope": "Native 18mm-radius material sphere. Same physical PBR; lower light only.",
+    "native_beam": "19b5a719098d9b6b786d9b07380850879def0edcd5491da5c2eb7ffeb96b9c98",
+    "native_sphere": "291346e9508c113c24deba2cc1302ff027ec2dcd3d0cf536376b0b98054b1f0e",
+    "production_include": "19a98e290007bae937b4487f663ee89e8557498d16fe6cfbdb53507cbb73f6b6",
+    "width_m": 0.04399999976158142,
+    "camera": [
+      0.09000000357627869,
+      -0.03999999910593033,
+      0.12800000607967377
+    ],
+    "rotation_quaternion": [
+      0.9459673166275024,
+      0.11899741739034653,
+      0.29927927255630493,
+      -0.037647660821676254
+    ],
+    "max_spp": 144,
+    "denoised": false,
+    "actual_Godot_pixels": false
+  },
+  "07-two-tile-flat": {
+    "sha256": "f8382c49de4cd25bfd38387fe3136c26fef339c8634db4de7d776fd909b670d9",
+    "scope": "Actual 128 mm square native panel, genuine two 64mm repeats along each edge, original neutral projected field. No arbitrary dirt or secondary recolor.",
+    "native_beam": "19b5a719098d9b6b786d9b07380850879def0edcd5491da5c2eb7ffeb96b9c98",
+    "native_sphere": "291346e9508c113c24deba2cc1302ff027ec2dcd3d0cf536376b0b98054b1f0e",
+    "production_include": "19a98e290007bae937b4487f663ee89e8557498d16fe6cfbdb53507cbb73f6b6",
+    "width_m": 0.13899999856948853,
+    "camera": [
+      0.012000000104308128,
+      -0.01600000075995922,
+      0.23499999940395355
+    ],
+    "rotation_quaternion": [
+      0.9990987181663513,
+      0.03392844274640083,
+      0.025492295622825623,
+      -0.000865694135427475
+    ],
+    "max_spp": 256,
+    "denoised": false,
+    "actual_Godot_pixels": false
+  }
+}
