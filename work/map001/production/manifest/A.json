@@ -2494,7 +2494,7 @@
     ],
     "technical_specifications": "Distinct interior powder-coated decorative architectural door frame module fitting existing nominal grid, actual dimensional trim/recess and native connection proof; no real structural claims.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "READY",
+    "current_status": "IN_PROGRESS",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -2518,6 +2518,11 @@
         "at": "2026-12-23T20:39Z",
         "event": "READY",
         "note": "Distinct interior powder-coated decorative architectural door frame module fitting existing nominal grid, actual dimensional trim/recess and native connection proof; no real structural claims."
+      },
+      {
+        "at": "2026-12-24T15:24Z",
+        "event": "IN_PROGRESS",
+        "note": "Agent01 next dependency-ready distinct interior frame source assignment."
       }
     ],
     "source_paths": [],
@@ -6123,7 +6128,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "IN_PROGRESS",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -6147,12 +6152,52 @@
         "at": "2026-12-24T15:12Z",
         "event": "IN_PROGRESS",
         "note": "Agent01 actual original 2m interior plaster wall/ceiling cove, shadow rebate/concave sweep, exact recovered K-PLASTER001 source."
+      },
+      {
+        "at": "2026-12-24T15:24Z",
+        "event": "VALIDATING",
+        "note": "Exact source with actual 156/116 straight,764/284 true termination, UV p95 3.62→1.63 corrected source chart, actual cold receiving miter/straight joints, wrong12mm/texture phase rejected, independent returned silhouette/finish read. 15 actual source-render proof files; no overall90 or Godot graphics."
       }
     ],
-    "source_paths": [],
-    "production_paths": [],
-    "texture_dependencies": [],
-    "prefab_references": [],
+    "source_paths": [
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/README.md",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/build_preview.py",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/compare_receives.py",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/cook_stop_uv.py",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/dump_profile.gd",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/lod_probe.py",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/manifest.py",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/native/PF_URB_Ceiling_Cove_2m_002.tscn",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/native/PF_URB_Cove_Finished_Stop_002.tscn",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/native/PF_URB_Cove_InsideCorner_Test_002.tscn",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/native/SM_URB_Painted_Ceiling_Cove_2m_002.tres",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/native/SM_URB_Painted_Ceiling_Cove_2m_002_LOD1.tres",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/native/cove_mesh.gd",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/native/cove_return_uv.gd",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/plaster.lock.json",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/project.fixture",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/qa.gd",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/render.py",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/stage.py",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/uv_metric.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/native/PF_URB_Ceiling_Cove_2m_002.tscn",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/native/PF_URB_Cove_Finished_Stop_002.tscn",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/native/PF_URB_Cove_InsideCorner_Test_002.tscn",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/native/SM_URB_Painted_Ceiling_Cove_2m_002.tres",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/native/SM_URB_Painted_Ceiling_Cove_2m_002_LOD1.tres",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/native/cove_mesh.gd",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/native/cove_return_uv.gd"
+    ],
+    "texture_dependencies": [
+      "K-PLASTER-001 exact archived CC0 material locked; no new dependency substitution."
+    ],
+    "prefab_references": [
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/native/PF_URB_Ceiling_Cove_2m_002.tscn",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/native/PF_URB_Cove_Finished_Stop_002.tscn",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/source/native/PF_URB_Cove_InsideCorner_Test_002.tscn"
+    ],
     "dimensions": null,
     "triangle_count": null,
     "texture_resolution": null,
@@ -6161,12 +6206,28 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "NATIVE_SOURCE_DURABLE_TRUE_MITER_RETURN_ART_GRAPHICS_OPEN",
     "visual_quality_score": null,
-    "preview_paths": [],
+    "preview_paths": [
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/preview/01-standalone-cut-section.png",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/preview/02-same-camera-clay.png",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/preview/03-same-camera-flat-chamfer.png",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/preview/04-opposed-clay.png",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/preview/05-opposed-finish.png",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/preview/06-native-topology.png",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/preview/07-inside-corner-seated.png",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/preview/08-inside-corner-12mm-negative.png",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/preview/09-player-eye-1550mm.png",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/preview/10-matched-formed-stop.png",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/preview/11-matched-formed-stop-clay.png",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/preview/12-formed-stop-against-wall.png",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/preview/13-formed-stop-window-graze.png",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/preview/14-player-eye-1550mm-window-graze.png",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-002/preview/actual-cove-construction.webp"
+    ],
     "git_commit": null,
-    "licensing_provenance": null,
-    "usage_instructions": null,
+    "licensing_provenance": "Original trim geometry, chart, tests and receiving scenes. Material original K-PLASTER-001 source uses Amal Kumar / Poly Haven Painted Plaster Wall, CC0, see dependency lock.",
+    "usage_instructions": "Separate actual modular interior cove with finished stop and 90-degree interior miter. No game placement/performance.",
     "revision_history": []
   },
   {

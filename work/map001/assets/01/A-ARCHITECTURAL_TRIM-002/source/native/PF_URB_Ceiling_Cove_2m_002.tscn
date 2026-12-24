@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="PrimitiveMesh" path="SM_URB_Painted_Ceiling_Cove_2m_002.tres" id="near"]
+[ext_resource type="PrimitiveMesh" path="SM_URB_Painted_Ceiling_Cove_2m_002_LOD1.tres" id="far"]
+[ext_resource type="StandardMaterial3D" path="res://MAT_URB_Plaster_Painted_001.tres" id="mat"]
+[node name="InteriorPlasterCove2m" type="Node3D"]
+metadata/asset_id = "A-ARCHITECTURAL_TRIM-002"
+metadata/pivot = "lower-left rear, +Y up, +Z into room; install y=2.816m under a flat 3m ceiling"
+metadata/collision = "intentionally absent: overhead non-structural decorative trim"
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("near")
+material_override = ExtResource("mat")
+visibility_range_end = 10
+[node name="Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("far")
+material_override = ExtResource("mat")
+visibility_range_begin = 10
