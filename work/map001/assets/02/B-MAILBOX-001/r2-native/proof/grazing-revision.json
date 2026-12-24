@@ -1,0 +1,141 @@
+{
+  "actual_current_camera_on_background": 0,
+  "actual_face_native_z_mm_r2": [
+    10.0999755859375,
+    10.10009765625,
+    10.0999755859375,
+    10.0999145507812,
+    10.0999145507812,
+    10.0999755859375
+  ],
+  "actual_prior_camera_on_background": 3,
+  "asset": "B-MAILBOX-001",
+  "fixed_pin": "hidden back-pan widens by 4.1mm each way; no material or other geometry changes",
+  "hold_from": "R1 source 53c0f31c1178ef3ff20140d1c006b9d03d2eb382",
+  "matched_152spp_crop": {
+    "r1": {
+      "dimensions": [
+        110,
+        73
+      ],
+      "pixel_rgb": [
+        134,
+        125,
+        109
+      ],
+      "relative_camera_pixels": [
+        53,
+        31
+      ],
+      "sha256": "3518f6c788be503438b0aea48e7ef23825bd888c99db0d61640c43177427cfc7",
+      "size": 14522
+    },
+    "r2": {
+      "dimensions": [
+        110,
+        73
+      ],
+      "pixel_rgb": [
+        1,
+        1,
+        1
+      ],
+      "relative_camera_pixels": [
+        53,
+        31
+      ],
+      "sha256": "ca873fb6bb570039cb50cf106c312c7c63262a1ed030aa65585927a736689a3c",
+      "size": 14340
+    }
+  },
+  "native_r1_rejected_checks": [
+    "oblique cheek-back join closes at original body, not the backdrop Near",
+    "oblique cheek-back join closes at original body, not the backdrop Near",
+    "oblique cheek-back join closes at original body, not the backdrop Near",
+    "oblique cheek-back join closes at original body, not the backdrop Near",
+    "oblique cheek-back join closes at original body, not the backdrop Near",
+    "oblique cheek-back join closes at original body, not the backdrop Near",
+    "oblique cheek-back join closes at original body, not the backdrop Far",
+    "oblique cheek-back join closes at original body, not the backdrop Far",
+    "oblique cheek-back join closes at original body, not the backdrop Far",
+    "oblique cheek-back join closes at original body, not the backdrop Far",
+    "oblique cheek-back join closes at original body, not the backdrop Far",
+    "oblique cheek-back join closes at original body, not the backdrop Far"
+  ],
+  "native_r2_checks_passed": 62,
+  "r1_camera_failure_witness": [
+    {
+      "face_index": 0,
+      "hit": "Plane",
+      "native_camera_mm": [
+        350.0,
+        425.0,
+        870.0
+      ],
+      "native_direction": [
+        -0.5138608,
+        -0.136701,
+        -0.846912
+      ],
+      "native_mm": [
+        -177.875,
+        284.571,
+        -0.01
+      ],
+      "pixel": [
+        203,
+        204
+      ]
+    },
+    {
+      "face_index": 0,
+      "hit": "Plane",
+      "native_camera_mm": [
+        350.0,
+        425.0,
+        870.0
+      ],
+      "native_direction": [
+        -0.5137421,
+        -0.1395289,
+        -0.8465227
+      ],
+      "native_mm": [
+        -177.996,
+        281.6,
+        -0.01
+      ],
+      "pixel": [
+        203,
+        208
+      ]
+    },
+    {
+      "face_index": 0,
+      "hit": "Plane",
+      "native_camera_mm": [
+        350.0,
+        425.0,
+        870.0
+      ],
+      "native_direction": [
+        -0.5127816,
+        -0.1473237,
+        -0.8457843
+      ],
+      "native_mm": [
+        -177.469,
+        273.457,
+        -0.01
+      ],
+      "pixel": [
+        204,
+        219
+      ]
+    }
+  ],
+  "receiving_function_retained": "front five rays still reach correct baffle at 56.396mm, cap 125mm wrong; genuine mouth not plugged.",
+  "revision": "R2",
+  "sampled_camera_rays_per_revision": 24,
+  "scope_sha256": "34c137ddd890e703de9e56f654ff42cf8c9ba31f5f0123ff1c7aacf39ab144e4"
+}

@@ -1,0 +1,157 @@
+[gd_scene load_steps=15 format=3]
+
+[ext_resource type="PackedScene" path="library/O-ILIGHT-001/O-ILIGHT-001.tscn" id="P1"]
+[ext_resource type="PackedScene" path="library/O-ILIGHT-002/O-ILIGHT-002.tscn" id="P2"]
+[ext_resource type="PackedScene" path="library/O-ILIGHT-003/O-ILIGHT-003.tscn" id="P3"]
+[ext_resource type="PackedScene" path="library/O-ELIGHT-003/O-ELIGHT-003.tscn" id="P4"]
+[sub_resource type="Environment" id="env"]
+background_mode = 1
+background_color = Color(0.10,0.116,0.135,1)
+ambient_light_source = 2
+ambient_light_color = Color(0.76,0.80,0.86,1)
+ambient_light_energy = 0.26
+tonemap_mode = 2
+[sub_resource type="StandardMaterial3D" id="plane_mat"]
+albedo_color = Color(0.52, 0.51, 0.48, 1)
+roughness = 0.84
+[sub_resource type="StandardMaterial3D" id="marker_mat"]
+albedo_color = Color(0.28,0.33,0.34,1)
+roughness = 0.91
+[sub_resource type="BoxMesh" id="floor"]
+size = Vector3(4.8, 0.10, 4.8)
+material = SubResource("plane_mat")
+[sub_resource type="BoxMesh" id="ceiling"]
+size = Vector3(4.8, 0.10, 4.8)
+material = SubResource("plane_mat")
+[sub_resource type="BoxMesh" id="interior_wall"]
+size = Vector3(4.8, 2.70, 0.10)
+material = SubResource("plane_mat")
+[sub_resource type="BoxMesh" id="exterior_wall"]
+size = Vector3(4.8, 3.80, 0.10)
+material = SubResource("plane_mat")
+[sub_resource type="BoxMesh" id="worktop"]
+size=Vector3(1.85,0.065,0.92)
+material=SubResource("plane_mat")
+[sub_resource type="BoxMesh" id="marker"]
+size=Vector3(0.34,0.008,0.34)
+material=SubResource("marker_mat")
+[sub_resource type="BoxMesh" id="shield"]
+size=Vector3(1.0,0.06,0.9)
+material=SubResource("marker_mat")
+
+[node name="LightingGallery" type="Node3D"]
+[node name="FixedSharedAmbient" type="WorldEnvironment" parent="."]
+environment = SubResource("env")
+
+[node name="PendantCell" type="Node3D" parent="."]
+position = Vector3(0, 0, 0)
+metadata/asset_id = "O-ILIGHT-001"
+
+[node name="Floor" type="MeshInstance3D" parent="PendantCell"]
+position = Vector3(0, -0.05, 1.0)
+mesh = SubResource("floor")
+
+[node name="ReceivingWall" type="MeshInstance3D" parent="PendantCell"]
+position = Vector3(0, 1.35, -0.61)
+mesh = SubResource("interior_wall")
+
+[node name="CeilingSeat" type="MeshInstance3D" parent="PendantCell"]
+position = Vector3(0, 2.75, 0.8)
+mesh = SubResource("ceiling")
+
+[node name="Counter" type="MeshInstance3D" parent="PendantCell"]
+position = Vector3(0, 0.8275, 0.29)
+mesh = SubResource("worktop")
+
+[node name="Fixture" parent="PendantCell" instance=ExtResource("P1")]
+position = Vector3(0, 2.7, 0)
+
+[node name="ReceivingPoint" type="Marker3D" parent="PendantCell"]
+position = Vector3(0, 0.86, 0.39)
+
+[node name="Eye155" type="Camera3D" parent="PendantCell"]
+position = Vector3(1.46, 1.55, 2.8)
+rotation = Vector3(-0.015, 0.49, 0)
+fov = 60
+current = true
+
+[node name="StairCell" type="Node3D" parent="."]
+position = Vector3(12, 0, 0)
+metadata/asset_id = "O-ILIGHT-002"
+
+[node name="Floor" type="MeshInstance3D" parent="StairCell"]
+position = Vector3(0, 0.05, 1.0)
+mesh = SubResource("floor")
+
+[node name="ReceivingWall" type="MeshInstance3D" parent="StairCell"]
+position = Vector3(0, 1.35, -0.05)
+mesh = SubResource("interior_wall")
+
+[node name="Fixture" parent="StairCell" instance=ExtResource("P2")]
+position = Vector3(0, 2.25, 0)
+
+[node name="ReceivingPoint" type="Marker3D" parent="StairCell"]
+position = Vector3(0, 0.1, 1.7)
+
+[node name="Eye155" type="Camera3D" parent="StairCell"]
+position = Vector3(1.18, 1.55, 3.75)
+rotation = Vector3(-0.145, 0.355, 0)
+fov = 66
+current = false
+
+[node name="TileCell" type="Node3D" parent="."]
+position = Vector3(0, 0, 12)
+metadata/asset_id = "O-ILIGHT-003"
+
+[node name="Floor" type="MeshInstance3D" parent="TileCell"]
+position = Vector3(0, -0.05, 1.0)
+mesh = SubResource("floor")
+
+[node name="ReceivingWall" type="MeshInstance3D" parent="TileCell"]
+position = Vector3(0, 1.35, -1.45)
+mesh = SubResource("interior_wall")
+
+[node name="CeilingSeat" type="MeshInstance3D" parent="TileCell"]
+position = Vector3(0, 2.75, 0.8)
+mesh = SubResource("ceiling")
+
+[node name="Fixture" parent="TileCell" instance=ExtResource("P3")]
+position = Vector3(0, 2.7, 0)
+
+[node name="ReceivingPoint" type="Marker3D" parent="TileCell"]
+position = Vector3(0, 0.0, 0)
+
+[node name="Eye155" type="Camera3D" parent="TileCell"]
+position = Vector3(1.2, 1.55, 3.65)
+rotation = Vector3(-0.04, 0.36, 0)
+fov = 66
+current = false
+
+[node name="StorefrontCell" type="Node3D" parent="."]
+position = Vector3(12, 0, 12)
+metadata/asset_id = "O-ELIGHT-003"
+
+[node name="Floor" type="MeshInstance3D" parent="StorefrontCell"]
+position = Vector3(0, 0, 1.0)
+mesh = SubResource("floor")
+
+[node name="ReceivingWall" type="MeshInstance3D" parent="StorefrontCell"]
+position = Vector3(0, 1.9, -0.05)
+mesh = SubResource("exterior_wall")
+
+[node name="Fixture" parent="StorefrontCell" instance=ExtResource("P4")]
+position = Vector3(0, 3.0, 0)
+
+[node name="ReceivingPoint" type="Marker3D" parent="StorefrontCell"]
+position = Vector3(0, 0.05, 0.97)
+
+[node name="Eye155" type="Camera3D" parent="StorefrontCell"]
+position = Vector3(1.32, 1.55, 4.35)
+rotation = Vector3(-0.01, 0.32, 0)
+fov = 66
+current = false
+
+[node name="MapOverview" type="Camera3D" parent="."]
+position = Vector3(6, 20, 24)
+rotation = Vector3(-0.78, 0, 0)
+fov = 66.0

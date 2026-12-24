@@ -1979,37 +1979,43 @@
         "at": "2026-12-24T15:36Z",
         "event": "VALIDATING",
         "note": "23 formed pieces, actual editable two-tier native geometry, 5428/2324 triangles; 50/50 cold relocated native checks, 4 imported PBR roles, real recessed aperture and revealed door/hood, static collision and wrong fill; actual wall seat .965mm spread vs service recess52.315. Actual art matched render pending."
+      },
+      {
+        "at": "2026-12-24T15:40Z",
+        "event": "VALIDATING",
+        "note": "R1 actual grazing light leak discovered; R2 only 4.1mm rear panel overlap, 22/23 components + 4 PBR maps bit-identical, R1 12 oblique misses, R2 62/62 plus actual Blender24/24 camera rays stop properly. R2 source preserved, no full art score yet."
       }
     ],
     "source_paths": [
-      "work/map001/assets/02/B-MAILBOX-001/r1-native/USAGE.md",
-      "work/map001/assets/02/B-MAILBOX-001/r1-native/author/finish.py",
-      "work/map001/assets/02/B-MAILBOX-001/r1-native/author/mesh.py",
-      "work/map001/assets/02/B-MAILBOX-001/r1-native/author/mount_receiver.gd",
-      "work/map001/assets/02/B-MAILBOX-001/r1-native/author/render.py",
-      "work/map001/assets/02/B-MAILBOX-001/r1-native/author/validate_geometry.py",
-      "work/map001/assets/02/B-MAILBOX-001/r1-native/project/Map001/Props/B-MAILBOX-001/meshes/SM_Fenside_47_Far.obj",
-      "work/map001/assets/02/B-MAILBOX-001/r1-native/project/Map001/Props/B-MAILBOX-001/meshes/SM_Fenside_47_Near.obj"
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/USAGE.md",
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/author/finish.py",
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/author/mesh.py",
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/author/mount_receiver.gd",
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/author/render.py",
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/author/revision_scope.py",
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/author/validate_geometry.py",
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/project/Map001/Props/B-MAILBOX-001/meshes/SM_Fenside_47_Far.obj",
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/project/Map001/Props/B-MAILBOX-001/meshes/SM_Fenside_47_Near.obj"
     ],
     "production_paths": [
-      "work/map001/assets/02/B-MAILBOX-001/r1-native/project/Map001/Props/B-MAILBOX-001/B-MAILBOX-001.tscn",
-      "work/map001/assets/02/B-MAILBOX-001/r1-native/project/Map001/Props/B-MAILBOX-001/FensideEnamel.tres",
-      "work/map001/assets/02/B-MAILBOX-001/r1-native/project/Map001/Props/B-MAILBOX-001/meshes/SM_Fenside_47_Far.obj",
-      "work/map001/assets/02/B-MAILBOX-001/r1-native/project/Map001/Props/B-MAILBOX-001/meshes/SM_Fenside_47_Far.obj.import",
-      "work/map001/assets/02/B-MAILBOX-001/r1-native/project/Map001/Props/B-MAILBOX-001/meshes/SM_Fenside_47_Near.obj",
-      "work/map001/assets/02/B-MAILBOX-001/r1-native/project/Map001/Props/B-MAILBOX-001/meshes/SM_Fenside_47_Near.obj.import",
-      "work/map001/assets/02/B-MAILBOX-001/r1-native/project/Map001/Props/B-MAILBOX-001/textures/Fenside47_BaseColor.png",
-      "work/map001/assets/02/B-MAILBOX-001/r1-native/project/Map001/Props/B-MAILBOX-001/textures/Fenside47_BaseColor.png.import",
-      "work/map001/assets/02/B-MAILBOX-001/r1-native/project/Map001/Props/B-MAILBOX-001/textures/Fenside47_Metallic.png",
-      "work/map001/assets/02/B-MAILBOX-001/r1-native/project/Map001/Props/B-MAILBOX-001/textures/Fenside47_Metallic.png.import",
-      "work/map001/assets/02/B-MAILBOX-001/r1-native/project/Map001/Props/B-MAILBOX-001/textures/Fenside47_NormalGL.png",
-      "work/map001/assets/02/B-MAILBOX-001/r1-native/project/Map001/Props/B-MAILBOX-001/textures/Fenside47_NormalGL.png.import",
-      "work/map001/assets/02/B-MAILBOX-001/r1-native/project/Map001/Props/B-MAILBOX-001/textures/Fenside47_Roughness.png",
-      "work/map001/assets/02/B-MAILBOX-001/r1-native/project/Map001/Props/B-MAILBOX-001/textures/Fenside47_Roughness.png.import"
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/project/Map001/Props/B-MAILBOX-001/B-MAILBOX-001.tscn",
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/project/Map001/Props/B-MAILBOX-001/FensideEnamel.tres",
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/project/Map001/Props/B-MAILBOX-001/meshes/SM_Fenside_47_Far.obj",
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/project/Map001/Props/B-MAILBOX-001/meshes/SM_Fenside_47_Far.obj.import",
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/project/Map001/Props/B-MAILBOX-001/meshes/SM_Fenside_47_Near.obj",
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/project/Map001/Props/B-MAILBOX-001/meshes/SM_Fenside_47_Near.obj.import",
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/project/Map001/Props/B-MAILBOX-001/textures/Fenside47_BaseColor.png",
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/project/Map001/Props/B-MAILBOX-001/textures/Fenside47_BaseColor.png.import",
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/project/Map001/Props/B-MAILBOX-001/textures/Fenside47_Metallic.png",
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/project/Map001/Props/B-MAILBOX-001/textures/Fenside47_Metallic.png.import",
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/project/Map001/Props/B-MAILBOX-001/textures/Fenside47_NormalGL.png",
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/project/Map001/Props/B-MAILBOX-001/textures/Fenside47_NormalGL.png.import",
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/project/Map001/Props/B-MAILBOX-001/textures/Fenside47_Roughness.png",
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/project/Map001/Props/B-MAILBOX-001/textures/Fenside47_Roughness.png.import"
     ],
     "texture_dependencies": [],
     "prefab_references": [
-      "work/map001/assets/02/B-MAILBOX-001/r1-native/project/Map001/Props/B-MAILBOX-001/B-MAILBOX-001.tscn"
+      "work/map001/assets/02/B-MAILBOX-001/r2-native/project/Map001/Props/B-MAILBOX-001/B-MAILBOX-001.tscn"
     ],
     "dimensions": null,
     "triangle_count": null,
@@ -2019,7 +2025,7 @@
     "destruction_compatibility": null,
     "producing_agent": "02",
     "reviewing_agent": null,
-    "validation_status": "NATIVE_50_PASS_ORIGINAL_SOURCE_DURABLE_ART_REVIEW_OPEN",
+    "validation_status": "NATIVE_R2_SOURCE_DURABLE_OBLIQUE_REPAIR_PASS_ART_REVIEW_OPEN",
     "visual_quality_score": null,
     "preview_paths": [],
     "git_commit": null,
