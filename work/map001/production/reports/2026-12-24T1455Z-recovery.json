@@ -1,0 +1,77 @@
+{
+  "timestamp": "2026-12-24T14:55:00Z",
+  "phase": "Recovery and durable source reconciliation",
+  "previous_verified_report": "2026-12-23T21:32Z",
+  "last_prior_production_commit": "f6be5e1ba9b5a946ec475ac2424c33b4089506b5",
+  "main": "be942a2dde57232413cd92770fc3d3f1032d11c0",
+  "baseline": 1067,
+  "baseline_status": {
+    "REVISION_REQUIRED": 48,
+    "VALIDATING": 10,
+    "BACKLOG": 914,
+    "READY": 24,
+    "IN_PROGRESS": 3,
+    "REVIEW_PENDING": 25,
+    "INTEGRATED": 42,
+    "BLOCKED": 1
+  },
+  "integrated_pct": 3.936269915651359,
+  "recent_verified_assets_since_last_report": 4,
+  "observed_interruption": "All six previous workers ended with explicit preview limit Dec23 21:42 UTC; no production progress verified during ensuing missed reporting interval. On Dec24 14:53 UTC workspace attachment succeeded but scratch/shared empty of prior source; toolchain present. No attempt to evade preview quota. Restarted six workers and each inspected durable repo/catalog.",
+  "actual_new_agent_states": [
+    {
+      "id": 1,
+      "role": "architecture",
+      "model": "gpt-6.2-astra max",
+      "state": "ACTUALLY_WORKING",
+      "task": "Recover exact A-WALL-001/002 archived source; Git 30 architecture blobs contain recipes/receipts but no geometry."
+    },
+    {
+      "id": 2,
+      "role": "props",
+      "model": "gpt-6.2-astra max",
+      "state": "VALIDATING",
+      "task": "C-CHAIR-001 and C-TABLE-001 recovery; actual ZIP bytes SHA/CRC verified; compare table earlier checkpoint against final."
+    },
+    {
+      "id": 3,
+      "role": "materials",
+      "model": "gpt-6.2-astra max",
+      "state": "ACTUALLY_WORKING",
+      "task": "Find exact source archives Concrete040, Bricks085, Plaster001; Git recipes/receipts not PNG or Blender source. K-ROOFING-002 graphics receipt only."
+    },
+    {
+      "id": 4,
+      "role": "clutter",
+      "model": "gpt-6.2-astra max",
+      "state": "ACTUALLY_WORKING",
+      "task": "Verify exact E-PWALL/F-CONCRETE/F-BRICK/F-WOOD archived members and SHA."
+    },
+    {
+      "id": 5,
+      "role": "world",
+      "model": "gpt-6.2-astra max",
+      "state": "ACTUALLY_WORKING",
+      "task": "Verify exact Curb001, Sidewalk001, Grate001, Road001 recovery archive/delta bytes; Git six source folders contain no complete production meshes."
+    },
+    {
+      "id": 6,
+      "role": "integration",
+      "model": "gpt-6.2-astra max",
+      "state": "ACTUALLY_WORKING",
+      "task": "Audit 42 existing accepted WAV+prefab dependencies and shared Godot host. No new audio generation."
+    }
+  ],
+  "risk": [
+    "Prior scratch-only files not present in current cloud session; do not count as recoverable until exact durable file bytes located.",
+    "Git LFS auth remains blocking durable 3D publication; don't create source without durable save strategy.",
+    "Library full: full 92,919B K-ROOFING-002 preview rejected by quota. Actual compressed 6381B thumbnail delivered inline to Ben (message Sentinel_20f388fe0ab88191ab1d6efd74f0733b). No deletion without approval.",
+    "No game/target GPU/frame-rate proof."
+  ],
+  "user_update_receipts": [
+    "Sentinel_29c9a29586488191a8f8e99ed7580298",
+    "Sentinel_20f388fe0ab88191ab1d6efd74f0733b",
+    "Sentinel_e2b9374bbe0c81918f4e0047dce5afef"
+  ],
+  "next": "Reconcile exact archived sources from durable Library; preserve provenance and technical checks, audit missing source and resume only durable tasks. Do not touch main."
+}
