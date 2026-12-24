@@ -1,0 +1,64 @@
+{
+  "asset": "F-CAN_BOTTLE-002 R2",
+  "reviewer": "Agent03 materials, independent of Agent04",
+  "scope": "Detached Godot native readback receipts plus real Blender source/texture renders. Actual evidence reviewed, not hardware Godot pixels or map performance.",
+  "review_inputs": [
+    {
+      "relative_path": "previews/washhouse_beauty.png",
+      "sha256": "6db9deab795e97c7a95c4d58eaeef8d7614169d6b24299b78b45c07603829b2c"
+    },
+    {
+      "relative_path": "previews/washhouse_heel_and_label_close.png",
+      "sha256": "2d28b43191ba2ec3af7047da4ab51b2270b138d1cb2828fe942573ccf1dff9ac"
+    },
+    {
+      "relative_path": "previews/washhouse_neck_and_rim_close.png",
+      "sha256": "08d4a0392436b77bf993e77cdaf60fd334a3b477d0ec31612332ab2e5b8c3447"
+    },
+    {
+      "relative_path": "previews/washhouse_clay_heel.png",
+      "sha256": "bab1bfc9550c899f46d86e69eec2a4d34ce37edbbfc749688f832a625eaf3bf5"
+    },
+    {
+      "relative_path": "previews/washhouse_undented_control.png",
+      "sha256": "4af81e7b311ceef51ba2fbea9a838e11b4b235685f3eda2f84b436402189f86c"
+    },
+    {
+      "relative_path": "proof/native-readback.json",
+      "sha256": "2efd271fa6a81606f27d7b26beb0b77b29e53cd6c9c3c8793bfbb8dad13ae995"
+    },
+    {
+      "relative_path": "proof/source-meshes.json",
+      "sha256": "88d1751bd2cb0ac34ea41f3a3c23e67c3e3b4d649416182d5c4fc5f3edaacddf"
+    },
+    {
+      "relative_path": "proof/independent-geometry.json",
+      "sha256": "f0765096d6b55167cefb39af8af2f061a0c10d51820c49cb275124f244eac3b1"
+    },
+    {
+      "relative_path": "proof/registered-texels.json",
+      "sha256": "b738aefe99bcb50dcddfb712b634f4ee904afcf341e9697fb2f78dc9a4e935d3"
+    },
+    {
+      "relative_path": "proof/rebuild-parity.json",
+      "sha256": "7e8f816b4a31e2e828a0ff85d784777fc56b1b4fa8040f8c2abf7e502db9c166"
+    }
+  ],
+  "scores": {
+    "geometry_silhouette": 17,
+    "materials_textures": 21,
+    "realism_construction": 17,
+    "art_direction": 14,
+    "technical_readiness": 18
+  },
+  "total": 87,
+  "critical_failures": [],
+  "judgement": "REVISION_REQUIRED before full close-view / 90 cutoff; suitable silhouette for non-interactive small ground dressing but not evidence of hero parity.",
+  "observed": [
+    "The two same-camera mapless clay controls separate the real collapsed heel from its smooth negative; body, collar, cap ribs and an original legible paper graphic read independently.",
+    "The neck macro reveals distinctly straight runs in the lit shoulder contour and broad smooth/chalky HDPE shading. The ribbed cap is more legible than the body resin. The body should turn less polygonally against the sky; do not add global random grain.",
+    "The lifted paper edge has physical thickness but remains a comparatively regular sheet; original muted family label earns art credit, not substrate detail.",
+    "Source records near/far at 7096/2096 triangles, 19.455cm length; native records 34 checks, registered texels and independent adjacency/UV. No game-placement, true device overdraw or cold-build GPU capture."
+  ],
+  "next": "Localize one revision to the shoulder silhouette and use a single glancing strip across the real mold/body finish, matching prior camera. Retain the verified heel, label artwork and restrained palette."
+}
