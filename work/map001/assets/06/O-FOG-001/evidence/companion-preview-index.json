@@ -1,0 +1,188 @@
+{
+  "asset_id": "O-FOG-001",
+  "source_revision": "R1 final matched native fixture",
+  "renderer": "Blender 4.3 Cycles CPU; camera-ray-only simplified pow-clamped source depth blend; actual source fixture location/size and TRES settings. No Godot pixels, physical atmospheric simulation, map readability or exact native color/brightness equivalence.",
+  "raw_renders": [
+    {
+      "path": "previews/R1-01-depth-haze-off.png",
+      "sha256": "01f9bd9528bd0c87a10d2325f316b19335e1abd8912a53be60453a6b089de5ee",
+      "bytes": 489959
+    },
+    {
+      "path": "previews/R1-02-depth-haze-preset.png",
+      "sha256": "6d701da1b9aef8c3014b7bd7f9969abca51eba776c27a608282d8d11a4dedc21",
+      "bytes": 486119
+    },
+    {
+      "path": "previews/R1-03-exaggerated-depth-negative.png",
+      "sha256": "a086ef55fd979fb3a8957112622da29f512b9869652ba40bbd9304877da1521d",
+      "bytes": 482998
+    }
+  ],
+  "review_sheet": {
+    "path": "previews/R1-depth-proxy-review.jpg",
+    "sha256": "d9045a1fb66a42146137ae0ee53469d9e306206ca9731b7440c76b9b7a0d18d8",
+    "bytes": 150940
+  },
+  "native_inputs": [
+    {
+      "path": "production/ENV_URB_HazeExterior_001.tres",
+      "sha256": "2c131107fb1f3be4907cabd699360b1433dcebff081eaad6d8471959a8f671db",
+      "bytes": 431
+    },
+    {
+      "path": "evidence/fixture-poses.json",
+      "sha256": "4b04aa3c5921f692ba952a7fd22ab81b462fb8f8b2fa520033c998bd02578fe9",
+      "bytes": 693
+    },
+    {
+      "path": "evidence/native-result.json",
+      "sha256": "45c354c1a4cc85f6893d6c2ba7e604fde138c5210e5a9eb04ec5a41b510ad6f4",
+      "bytes": 1741
+    },
+    {
+      "path": "evidence/relocation.json",
+      "sha256": "078d2950bb80964c0ceaa78efa5eb1e81d48bd498b62c86a8819d23eabfbee37",
+      "bytes": 309
+    }
+  ],
+  "pixel_response": [
+    {
+      "nominal_native_plate_depth_m": 8,
+      "fixed_interior_patch_xyxy": [
+        [
+          247,
+          220,
+          279,
+          265
+        ],
+        [
+          288,
+          220,
+          319,
+          265
+        ]
+      ],
+      "off_preset_exaggerated": [
+        {
+          "dark_display_luma": 20.506420555555554,
+          "light_display_luma": 107.53464845878135,
+          "contrast_difference": 87.0282279032258
+        },
+        {
+          "dark_display_luma": 20.506420555555554,
+          "light_display_luma": 107.53464845878135,
+          "contrast_difference": 87.0282279032258
+        },
+        {
+          "dark_display_luma": 20.506420555555554,
+          "light_display_luma": 107.53464845878135,
+          "contrast_difference": 87.0282279032258
+        }
+      ]
+    },
+    {
+      "nominal_native_plate_depth_m": 28,
+      "fixed_interior_patch_xyxy": [
+        [
+          391,
+          217,
+          422,
+          258
+        ],
+        [
+          434,
+          217,
+          463,
+          258
+        ]
+      ],
+      "off_preset_exaggerated": [
+        {
+          "dark_display_luma": 19.85223603461841,
+          "light_display_luma": 107.05633372582002,
+          "contrast_difference": 87.20409769120161
+        },
+        {
+          "dark_display_luma": 25.1685384736428,
+          "light_display_luma": 108.24391589571067,
+          "contrast_difference": 83.07537742206787
+        },
+        {
+          "dark_display_luma": 36.72939527930763,
+          "light_display_luma": 111.17172346509672,
+          "contrast_difference": 74.44232818578908
+        }
+      ]
+    },
+    {
+      "nominal_native_plate_depth_m": 65,
+      "fixed_interior_patch_xyxy": [
+        [
+          536,
+          200,
+          566,
+          243
+        ],
+        [
+          578,
+          200,
+          607,
+          243
+        ]
+      ],
+      "off_preset_exaggerated": [
+        {
+          "dark_display_luma": 19.674291782945737,
+          "light_display_luma": 107.34282726543704,
+          "contrast_difference": 87.66853548249131
+        },
+        {
+          "dark_display_luma": 47.7058888372093,
+          "light_display_luma": 114.64955284683239,
+          "contrast_difference": 66.94366400962309
+        },
+        {
+          "dark_display_luma": 94.19633875968991,
+          "light_display_luma": 130.48389591018443,
+          "contrast_difference": 36.28755715049452
+        }
+      ]
+    },
+    {
+      "nominal_native_plate_depth_m": 110,
+      "fixed_interior_patch_xyxy": [
+        [
+          675,
+          191,
+          707,
+          235
+        ],
+        [
+          722,
+          191,
+          751,
+          235
+        ]
+      ],
+      "off_preset_exaggerated": [
+        {
+          "dark_display_luma": 19.93381732954545,
+          "light_display_luma": 108.47222194357366,
+          "contrast_difference": 88.53840461402821
+        },
+        {
+          "dark_display_luma": 76.63690980113637,
+          "light_display_luma": 124.88859420062695,
+          "contrast_difference": 48.251684399490586
+        },
+        {
+          "dark_display_luma": 146.74835582386365,
+          "light_display_luma": 152.5161380877743,
+          "contrast_difference": 5.767782263910647
+        }
+      ]
+    }
+  ],
+  "notes": "Display-coded Rec.709 weighted RGB is measured from fixed interior pixels, not linear radiometry. Diagnostic scale deliberately normalized to reveal depth response. Near and middle plates are not map assets."
+}

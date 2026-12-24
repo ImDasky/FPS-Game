@@ -1,0 +1,55 @@
+{
+  "asset_id": "O-FOG-001",
+  "display_driver": "headless",
+  "failures": [],
+  "native_engine": "4.8-stable (official)",
+  "observations": {
+    "all_distance_plate_actual_receiver_positions": [
+      {
+        "actual_native_depth_m": 8.0,
+        "all_actual_sample_bounds_visible": true,
+        "expected_camera_depth_m": 8.0,
+        "position_in_actual_frustum": true
+      },
+      {
+        "actual_native_depth_m": 28.0,
+        "all_actual_sample_bounds_visible": true,
+        "expected_camera_depth_m": 28.0,
+        "position_in_actual_frustum": true
+      },
+      {
+        "actual_native_depth_m": 65.0,
+        "all_actual_sample_bounds_visible": true,
+        "expected_camera_depth_m": 65.0,
+        "position_in_actual_frustum": true
+      },
+      {
+        "actual_native_depth_m": 110.0,
+        "all_actual_sample_bounds_visible": true,
+        "expected_camera_depth_m": 110.0,
+        "position_in_actual_frustum": true
+      }
+    ],
+    "all_native_stored_nonfog_properties_preserved": {
+      "changed_nonfog_properties": [],
+      "original_unchanged": true,
+      "tested_nonfog_properties": 85
+    },
+    "real_native_fog_profile": {
+      "begin": 14.0,
+      "curve": 1.39999997615814,
+      "density": 0.239999994635582,
+      "end": 110.0,
+      "light_color": [
+        0.579999983310699,
+        0.629999995231628,
+        0.670000016689301
+      ],
+      "mode": 1,
+      "sky_affect": 0.349999994039536
+    }
+  },
+  "pass": true,
+  "project_renderer": "gl_compatibility",
+  "scope": "Actual native Environment data, duplicate/whitelist/restoration and diagnostic distance plate positions only. No native rendered fog, brightness, visibility, GI, volumetric beams, actual map or target GPU claim."
+}
