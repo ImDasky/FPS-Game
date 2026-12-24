@@ -3954,7 +3954,7 @@
     ],
     "technical_specifications": "Distinct original flattened torn coarse fabric offcut from a different material/construction than prior rag and paper, physically detailed edge and ground contact, source/native and visual gate.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "IN_PROGRESS",
+    "current_status": "REVISION_REQUIRED",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -3983,10 +3983,44 @@
         "at": "2026-12-24T15:51Z",
         "event": "IN_PROGRESS",
         "note": "Agent04 current original torn jute upholstery webbing offcut; genuine coarse open weave/cord ends geometry not stiff rag."
+      },
+      {
+        "at": "2026-12-24T16:00Z",
+        "event": "REVISION_REQUIRED",
+        "note": "R1 independent78 (17/17/14/12/18), actual woven 31 closed yarns/curl/gaps, native85/85,31/31 texels+18 wrong and6 rebuild exact. Arts hold stiff cane/waxy ends; R2 real split twisted plies/tips under evaluation. R1 original source and actual four-view sheet preserved."
       }
     ],
-    "source_paths": [],
-    "production_paths": [],
+    "source_paths": [
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/author/author_mesh.py",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/author/author_surface.py",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/author/channel_readback.gd",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/author/rebuild.py",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/author/receipt.py",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/author/render_webbing.py",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/author/test_channels.py",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/author/test_native.py",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/author/verify_webbing.gd",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/author/verify_yarns.py",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/author/weave.py",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/meshes/SM_URB_WrenJuteWebbing_003_Far.obj",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/meshes/SM_URB_WrenJuteWebbing_003_Near.obj",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/proof/UnturnedWeaveControl.obj"
+    ],
+    "production_paths": [
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/F-FABRIC_SCRAP-003.tscn",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/materials/MAT_URB_WrenJuteWebbing_003.tres",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/meshes/SM_URB_WrenJuteWebbing_003_Far.obj",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/meshes/SM_URB_WrenJuteWebbing_003_Far.obj.import",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/meshes/SM_URB_WrenJuteWebbing_003_Near.obj",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/meshes/SM_URB_WrenJuteWebbing_003_Near.obj.import",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/project.godot",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/textures/TEX_URB_WrenJuteWebbing_003_BaseColor.png",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/textures/TEX_URB_WrenJuteWebbing_003_BaseColor.png.import",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/textures/TEX_URB_WrenJuteWebbing_003_NormalGL.png",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/textures/TEX_URB_WrenJuteWebbing_003_NormalGL.png.import",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/textures/TEX_URB_WrenJuteWebbing_003_Roughness.png",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/textures/TEX_URB_WrenJuteWebbing_003_Roughness.png.import"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -3997,9 +4031,11 @@
     "destruction_compatibility": null,
     "producing_agent": "04",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
-    "visual_quality_score": null,
-    "preview_paths": [],
+    "validation_status": "NATIVE_R1_SOURCE_DURABLE_ART_HOLD78",
+    "visual_quality_score": 78,
+    "preview_paths": [
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/previews/jute_R1_review.jpg"
+    ],
     "git_commit": null,
     "licensing_provenance": null,
     "usage_instructions": null,

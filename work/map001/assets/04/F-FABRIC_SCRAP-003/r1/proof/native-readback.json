@@ -1,0 +1,786 @@
+{
+	"actual_decoded_atlas_payload_with_mips_bytes": 2446675,
+	"asset": "F-FABRIC_SCRAP-003",
+	"checks": [
+		{
+			"check": "Portable prefab loads at the actual host mount",
+			"pass": true,
+			"value": "res://map/urban_kit/clutter"
+		},
+		{
+			"check": "Assigned nonoverlap LOD ranges",
+			"pass": true,
+			"value": null
+		},
+		{
+			"check": "Light litter excludes collision intentionally",
+			"pass": true,
+			"value": null
+		},
+		{
+			"check": "Both tiers share one actual opaque nonmetal material",
+			"pass": true,
+			"value": null
+		},
+		{
+			"check": "Resolved correct BaseColor source",
+			"pass": true,
+			"value": "res://map/urban_kit/clutter/textures/TEX_URB_WrenJuteWebbing_003_BaseColor.png"
+		},
+		{
+			"check": "Actual 512² mipmapped BaseColor",
+			"pass": true,
+			"value": [
+				512,
+				9,
+				1048575
+			]
+		},
+		{
+			"check": "Resolved correct Roughness source",
+			"pass": true,
+			"value": "res://map/urban_kit/clutter/textures/TEX_URB_WrenJuteWebbing_003_Roughness.png"
+		},
+		{
+			"check": "Actual 512² mipmapped Roughness",
+			"pass": true,
+			"value": [
+				512,
+				9,
+				349525
+			]
+		},
+		{
+			"check": "Resolved correct NormalGL source",
+			"pass": true,
+			"value": "res://map/urban_kit/clutter/textures/TEX_URB_WrenJuteWebbing_003_NormalGL.png"
+		},
+		{
+			"check": "Actual 512² mipmapped NormalGL",
+			"pass": true,
+			"value": [
+				512,
+				9,
+				1048575
+			]
+		},
+		{
+			"check": "near native ArrayMesh/single surface",
+			"pass": true,
+			"value": null
+		},
+		{
+			"check": "near exact base tris and valid uploaded arrays",
+			"pass": true,
+			"value": [
+				10700,
+				7102
+			]
+		},
+		{
+			"check": "near native SI scale and grounded origin",
+			"pass": true,
+			"value": [
+				0.0676353797316551,
+				0.0143481697887182,
+				0.0304012894630432,
+				1235
+			]
+		},
+		{
+			"check": "near all authored normals tangents and UV coordinates finite",
+			"pass": true,
+			"value": [
+				0,
+				0,
+				0
+			]
+		},
+		{
+			"check": "near exterior winding/normal agreement",
+			"pass": true,
+			"value": 0
+		},
+		{
+			"check": "near no collapsed triangles",
+			"pass": true,
+			"value": 0
+		},
+		{
+			"check": "near no zero-area UV triangles",
+			"pass": true,
+			"value": 0
+		},
+		{
+			"check": "near identical floated 4mm fails contact gate",
+			"pass": true,
+			"value": 0
+		},
+		{
+			"check": "far native ArrayMesh/single surface",
+			"pass": true,
+			"value": null
+		},
+		{
+			"check": "far exact base tris and valid uploaded arrays",
+			"pass": true,
+			"value": [
+				6624,
+				4698
+			]
+		},
+		{
+			"check": "far native SI scale and grounded origin",
+			"pass": true,
+			"value": [
+				0.0676235407590866,
+				0.0144147202372551,
+				0.0303819198161364,
+				692
+			]
+		},
+		{
+			"check": "far all authored normals tangents and UV coordinates finite",
+			"pass": true,
+			"value": [
+				0,
+				0,
+				0
+			]
+		},
+		{
+			"check": "far exterior winding/normal agreement",
+			"pass": true,
+			"value": 0
+		},
+		{
+			"check": "far no collapsed triangles",
+			"pass": true,
+			"value": 0
+		},
+		{
+			"check": "far no zero-area UV triangles",
+			"pass": true,
+			"value": 0
+		},
+		{
+			"check": "far identical floated 4mm fails contact gate",
+			"pass": true,
+			"value": 0
+		},
+		{
+			"check": "near actual topmost interleaved yarn row 1.0,1.0",
+			"pass": true,
+			"value": [
+				1,
+				1
+			]
+		},
+		{
+			"check": "near real geometric through-hole 1.0,1.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "near actual topmost interleaved yarn row 1.0,2.0",
+			"pass": true,
+			"value": [
+				12,
+				12
+			]
+		},
+		{
+			"check": "near real geometric through-hole 1.0,2.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "near actual topmost interleaved yarn row 3.0,6.0",
+			"pass": true,
+			"value": [
+				14,
+				14
+			]
+		},
+		{
+			"check": "near real geometric through-hole 3.0,6.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "near actual topmost interleaved yarn row 4.0,8.0",
+			"pass": true,
+			"value": [
+				8,
+				8
+			]
+		},
+		{
+			"check": "near real geometric through-hole 4.0,8.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "near actual topmost interleaved yarn row 4.0,7.0",
+			"pass": true,
+			"value": [
+				15,
+				15
+			]
+		},
+		{
+			"check": "near real geometric through-hole 4.0,7.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "near actual topmost interleaved yarn row 5.0,3.0",
+			"pass": true,
+			"value": [
+				3,
+				3
+			]
+		},
+		{
+			"check": "near real geometric through-hole 5.0,3.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "near actual topmost interleaved yarn row 7.0,5.0",
+			"pass": true,
+			"value": [
+				5,
+				5
+			]
+		},
+		{
+			"check": "near real geometric through-hole 7.0,5.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "near actual topmost interleaved yarn row 7.0,6.0",
+			"pass": true,
+			"value": [
+				18,
+				18
+			]
+		},
+		{
+			"check": "near real geometric through-hole 7.0,6.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "near actual topmost interleaved yarn row 8.0,2.0",
+			"pass": true,
+			"value": [
+				2,
+				2
+			]
+		},
+		{
+			"check": "near real geometric through-hole 8.0,2.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "near actual topmost interleaved yarn row 9.0,4.0",
+			"pass": true,
+			"value": [
+				20,
+				20
+			]
+		},
+		{
+			"check": "near real geometric through-hole 9.0,4.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "near actual topmost interleaved yarn row 10.0,7.0",
+			"pass": true,
+			"value": [
+				21,
+				21
+			]
+		},
+		{
+			"check": "near real geometric through-hole 10.0,7.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "near actual topmost interleaved yarn row 11.0,3.0",
+			"pass": true,
+			"value": [
+				3,
+				3
+			]
+		},
+		{
+			"check": "near real geometric through-hole 11.0,3.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "near actual topmost interleaved yarn row 11.0,6.0",
+			"pass": true,
+			"value": [
+				22,
+				22
+			]
+		},
+		{
+			"check": "near real geometric through-hole 11.0,6.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "near actual topmost interleaved yarn row 12.0,2.0",
+			"pass": true,
+			"value": [
+				2,
+				2
+			]
+		},
+		{
+			"check": "near real geometric through-hole 12.0,2.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "far actual topmost interleaved yarn row 1.0,1.0",
+			"pass": true,
+			"value": [
+				1,
+				1
+			]
+		},
+		{
+			"check": "far real geometric through-hole 1.0,1.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "far actual topmost interleaved yarn row 1.0,2.0",
+			"pass": true,
+			"value": [
+				12,
+				12
+			]
+		},
+		{
+			"check": "far real geometric through-hole 1.0,2.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "far actual topmost interleaved yarn row 3.0,6.0",
+			"pass": true,
+			"value": [
+				14,
+				14
+			]
+		},
+		{
+			"check": "far real geometric through-hole 3.0,6.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "far actual topmost interleaved yarn row 4.0,8.0",
+			"pass": true,
+			"value": [
+				8,
+				8
+			]
+		},
+		{
+			"check": "far real geometric through-hole 4.0,8.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "far actual topmost interleaved yarn row 4.0,7.0",
+			"pass": true,
+			"value": [
+				15,
+				15
+			]
+		},
+		{
+			"check": "far real geometric through-hole 4.0,7.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "far actual topmost interleaved yarn row 5.0,3.0",
+			"pass": true,
+			"value": [
+				3,
+				3
+			]
+		},
+		{
+			"check": "far real geometric through-hole 5.0,3.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "far actual topmost interleaved yarn row 7.0,5.0",
+			"pass": true,
+			"value": [
+				5,
+				5
+			]
+		},
+		{
+			"check": "far real geometric through-hole 7.0,5.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "far actual topmost interleaved yarn row 7.0,6.0",
+			"pass": true,
+			"value": [
+				18,
+				18
+			]
+		},
+		{
+			"check": "far real geometric through-hole 7.0,6.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "far actual topmost interleaved yarn row 8.0,2.0",
+			"pass": true,
+			"value": [
+				2,
+				2
+			]
+		},
+		{
+			"check": "far real geometric through-hole 8.0,2.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "far actual topmost interleaved yarn row 9.0,4.0",
+			"pass": true,
+			"value": [
+				20,
+				20
+			]
+		},
+		{
+			"check": "far real geometric through-hole 9.0,4.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "far actual topmost interleaved yarn row 10.0,7.0",
+			"pass": true,
+			"value": [
+				21,
+				21
+			]
+		},
+		{
+			"check": "far real geometric through-hole 10.0,7.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "far actual topmost interleaved yarn row 11.0,3.0",
+			"pass": true,
+			"value": [
+				3,
+				3
+			]
+		},
+		{
+			"check": "far real geometric through-hole 11.0,3.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "far actual topmost interleaved yarn row 11.0,6.0",
+			"pass": true,
+			"value": [
+				22,
+				22
+			]
+		},
+		{
+			"check": "far real geometric through-hole 11.0,6.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "far actual topmost interleaved yarn row 12.0,2.0",
+			"pass": true,
+			"value": [
+				2,
+				2
+			]
+		},
+		{
+			"check": "far real geometric through-hole 12.0,2.0",
+			"pass": true,
+			"value": -1
+		},
+		{
+			"check": "Matching negative curl is physically lost, not a map trick",
+			"pass": true,
+			"value": [
+				0.0143481697887182,
+				0.00137333001475781
+			]
+		},
+		{
+			"check": "Unturned control keeps genuine closed cord surface",
+			"pass": true,
+			"value": null
+		},
+		{
+			"check": "Lower tier reduces submitted faces without closing native openings",
+			"pass": true,
+			"value": null
+		}
+	],
+	"engine": "4.8-stable (official)",
+	"failed": 0,
+	"kind": "cold relocated Godot 4.8 headless imported real geometry, valid native material, tiers, openings, order and contact; not a graphical game screenshot",
+	"mount": "res://map/urban_kit/clutter",
+	"passed": 85,
+	"ray_probes": [
+		[
+			"near",
+			1.0,
+			1.0,
+			1,
+			1,
+			-1
+		],
+		[
+			"near",
+			1.0,
+			2.0,
+			12,
+			12,
+			-1
+		],
+		[
+			"near",
+			3.0,
+			6.0,
+			14,
+			14,
+			-1
+		],
+		[
+			"near",
+			4.0,
+			8.0,
+			8,
+			8,
+			-1
+		],
+		[
+			"near",
+			4.0,
+			7.0,
+			15,
+			15,
+			-1
+		],
+		[
+			"near",
+			5.0,
+			3.0,
+			3,
+			3,
+			-1
+		],
+		[
+			"near",
+			7.0,
+			5.0,
+			5,
+			5,
+			-1
+		],
+		[
+			"near",
+			7.0,
+			6.0,
+			18,
+			18,
+			-1
+		],
+		[
+			"near",
+			8.0,
+			2.0,
+			2,
+			2,
+			-1
+		],
+		[
+			"near",
+			9.0,
+			4.0,
+			20,
+			20,
+			-1
+		],
+		[
+			"near",
+			10.0,
+			7.0,
+			21,
+			21,
+			-1
+		],
+		[
+			"near",
+			11.0,
+			3.0,
+			3,
+			3,
+			-1
+		],
+		[
+			"near",
+			11.0,
+			6.0,
+			22,
+			22,
+			-1
+		],
+		[
+			"near",
+			12.0,
+			2.0,
+			2,
+			2,
+			-1
+		],
+		[
+			"far",
+			1.0,
+			1.0,
+			1,
+			1,
+			-1
+		],
+		[
+			"far",
+			1.0,
+			2.0,
+			12,
+			12,
+			-1
+		],
+		[
+			"far",
+			3.0,
+			6.0,
+			14,
+			14,
+			-1
+		],
+		[
+			"far",
+			4.0,
+			8.0,
+			8,
+			8,
+			-1
+		],
+		[
+			"far",
+			4.0,
+			7.0,
+			15,
+			15,
+			-1
+		],
+		[
+			"far",
+			5.0,
+			3.0,
+			3,
+			3,
+			-1
+		],
+		[
+			"far",
+			7.0,
+			5.0,
+			5,
+			5,
+			-1
+		],
+		[
+			"far",
+			7.0,
+			6.0,
+			18,
+			18,
+			-1
+		],
+		[
+			"far",
+			8.0,
+			2.0,
+			2,
+			2,
+			-1
+		],
+		[
+			"far",
+			9.0,
+			4.0,
+			20,
+			20,
+			-1
+		],
+		[
+			"far",
+			10.0,
+			7.0,
+			21,
+			21,
+			-1
+		],
+		[
+			"far",
+			11.0,
+			3.0,
+			3,
+			3,
+			-1
+		],
+		[
+			"far",
+			11.0,
+			6.0,
+			22,
+			22,
+			-1
+		],
+		[
+			"far",
+			12.0,
+			2.0,
+			2,
+			2,
+			-1
+		]
+	],
+	"total": 85
+}

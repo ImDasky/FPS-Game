@@ -2493,7 +2493,7 @@
     ],
     "technical_specifications": "Real metric furnishing; grounded feet/mating surfaces; tiled/atlas budget; room use.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "IN_PROGRESS",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -2517,12 +2517,44 @@
         "at": "2026-12-24T15:51Z",
         "event": "IN_PROGRESS",
         "note": "Agent02 current original wall-hung decorative vitreous-china washbasin, physical hollow shell, drain aperture & wall contact; passive spout only."
+      },
+      {
+        "at": "2026-12-24T16:00Z",
+        "event": "VALIDATING",
+        "note": "Original hollow ceramic wall-hung basin with real strainer sectors/overflow recess and passive decorative fitting, corrected deck seat; both native hosts62 exact checks,18,874,368 native color-role bytes, actual V7 back footprint .454mm spread, actual render pending. Inert game prop."
       }
     ],
-    "source_paths": [],
-    "production_paths": [],
+    "source_paths": [
+      "work/map001/assets/02/C-BATHROOM_FIXTURE-001/r1-native/USAGE.md",
+      "work/map001/assets/02/C-BATHROOM_FIXTURE-001/r1-native/author/finish.py",
+      "work/map001/assets/02/C-BATHROOM_FIXTURE-001/r1-native/author/joints.py",
+      "work/map001/assets/02/C-BATHROOM_FIXTURE-001/r1-native/author/mesh.py",
+      "work/map001/assets/02/C-BATHROOM_FIXTURE-001/r1-native/author/receiver.gd",
+      "work/map001/assets/02/C-BATHROOM_FIXTURE-001/r1-native/author/render.py",
+      "work/map001/assets/02/C-BATHROOM_FIXTURE-001/r1-native/author/validate_geometry.py",
+      "work/map001/assets/02/C-BATHROOM_FIXTURE-001/r1-native/project/Map001/Props/C-BATHROOM_FIXTURE-001/meshes/SM_Fen_Washbasin_Far.obj",
+      "work/map001/assets/02/C-BATHROOM_FIXTURE-001/r1-native/project/Map001/Props/C-BATHROOM_FIXTURE-001/meshes/SM_Fen_Washbasin_Near.obj"
+    ],
+    "production_paths": [
+      "work/map001/assets/02/C-BATHROOM_FIXTURE-001/r1-native/project/Map001/Props/C-BATHROOM_FIXTURE-001/C-BATHROOM_FIXTURE-001.tscn",
+      "work/map001/assets/02/C-BATHROOM_FIXTURE-001/r1-native/project/Map001/Props/C-BATHROOM_FIXTURE-001/FenCivicCeramic.tres",
+      "work/map001/assets/02/C-BATHROOM_FIXTURE-001/r1-native/project/Map001/Props/C-BATHROOM_FIXTURE-001/meshes/SM_Fen_Washbasin_Far.obj",
+      "work/map001/assets/02/C-BATHROOM_FIXTURE-001/r1-native/project/Map001/Props/C-BATHROOM_FIXTURE-001/meshes/SM_Fen_Washbasin_Far.obj.import",
+      "work/map001/assets/02/C-BATHROOM_FIXTURE-001/r1-native/project/Map001/Props/C-BATHROOM_FIXTURE-001/meshes/SM_Fen_Washbasin_Near.obj",
+      "work/map001/assets/02/C-BATHROOM_FIXTURE-001/r1-native/project/Map001/Props/C-BATHROOM_FIXTURE-001/meshes/SM_Fen_Washbasin_Near.obj.import",
+      "work/map001/assets/02/C-BATHROOM_FIXTURE-001/r1-native/project/Map001/Props/C-BATHROOM_FIXTURE-001/textures/FenBasin_BaseColor.png",
+      "work/map001/assets/02/C-BATHROOM_FIXTURE-001/r1-native/project/Map001/Props/C-BATHROOM_FIXTURE-001/textures/FenBasin_BaseColor.png.import",
+      "work/map001/assets/02/C-BATHROOM_FIXTURE-001/r1-native/project/Map001/Props/C-BATHROOM_FIXTURE-001/textures/FenBasin_Metallic.png",
+      "work/map001/assets/02/C-BATHROOM_FIXTURE-001/r1-native/project/Map001/Props/C-BATHROOM_FIXTURE-001/textures/FenBasin_Metallic.png.import",
+      "work/map001/assets/02/C-BATHROOM_FIXTURE-001/r1-native/project/Map001/Props/C-BATHROOM_FIXTURE-001/textures/FenBasin_NormalGL.png",
+      "work/map001/assets/02/C-BATHROOM_FIXTURE-001/r1-native/project/Map001/Props/C-BATHROOM_FIXTURE-001/textures/FenBasin_NormalGL.png.import",
+      "work/map001/assets/02/C-BATHROOM_FIXTURE-001/r1-native/project/Map001/Props/C-BATHROOM_FIXTURE-001/textures/FenBasin_Roughness.png",
+      "work/map001/assets/02/C-BATHROOM_FIXTURE-001/r1-native/project/Map001/Props/C-BATHROOM_FIXTURE-001/textures/FenBasin_Roughness.png.import"
+    ],
     "texture_dependencies": [],
-    "prefab_references": [],
+    "prefab_references": [
+      "work/map001/assets/02/C-BATHROOM_FIXTURE-001/r1-native/project/Map001/Props/C-BATHROOM_FIXTURE-001/C-BATHROOM_FIXTURE-001.tscn"
+    ],
     "dimensions": null,
     "triangle_count": null,
     "texture_resolution": null,
@@ -2531,7 +2563,7 @@
     "destruction_compatibility": null,
     "producing_agent": "02",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "NATIVE_SOURCE_DURABLE_ACTUAL_ART_REVIEW_OPEN",
     "visual_quality_score": null,
     "preview_paths": [],
     "git_commit": null,
