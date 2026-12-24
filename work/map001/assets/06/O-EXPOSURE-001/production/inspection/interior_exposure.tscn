@@ -1,0 +1,188 @@
+[gd_scene format=3]
+
+[sub_resource type="Environment" id="base"]
+background_mode = 1
+background_color = Color(0.49, 0.58, 0.62, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.735, 0.79, 0.85, 1)
+ambient_light_energy = 0.71
+tonemap_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="wall"]
+albedo_color = Color(0.39, 0.37, 0.34, 1)
+roughness = 0.86
+metallic = 0.0
+
+[sub_resource type="StandardMaterial3D" id="floor"]
+albedo_color = Color(0.27, 0.28, 0.28, 1)
+roughness = 0.82
+metallic = 0.0
+
+[sub_resource type="StandardMaterial3D" id="offwhite"]
+albedo_color = Color(0.78, 0.77, 0.73, 1)
+roughness = 0.83
+metallic = 0.0
+
+[sub_resource type="StandardMaterial3D" id="mid"]
+albedo_color = Color(0.4, 0.39, 0.37, 1)
+roughness = 0.78
+metallic = 0.0
+
+[sub_resource type="StandardMaterial3D" id="charcoal"]
+albedo_color = Color(0.15, 0.17, 0.17, 1)
+roughness = 0.82
+metallic = 0.0
+
+[sub_resource type="StandardMaterial3D" id="steel"]
+albedo_color = Color(0.39, 0.4, 0.41, 1)
+roughness = 0.31
+metallic = 0.66
+
+[sub_resource type="StandardMaterial3D" id="light_cream"]
+albedo_color = Color(0.91, 0.89, 0.83, 1)
+roughness = 0.69
+metallic = 0.0
+
+[sub_resource type="BoxMesh" id="mesh_Floor"]
+size = Vector3(6.4, 0.12, 7.3)
+material = SubResource("floor")
+
+[sub_resource type="BoxMesh" id="mesh_Back"]
+size = Vector3(6.4, 3, 0.15)
+material = SubResource("wall")
+
+[sub_resource type="BoxMesh" id="mesh_Left"]
+size = Vector3(0.12, 3, 5.85)
+material = SubResource("wall")
+
+[sub_resource type="BoxMesh" id="mesh_Right"]
+size = Vector3(0.12, 3, 5.85)
+material = SubResource("wall")
+
+[sub_resource type="BoxMesh" id="mesh_Ceiling"]
+size = Vector3(6.4, 0.12, 7.3)
+material = SubResource("offwhite")
+
+[sub_resource type="BoxMesh" id="mesh_NeutralReceiver"]
+size = Vector3(2.55, 1.2, 0.08)
+material = SubResource("mid")
+
+[sub_resource type="BoxMesh" id="mesh_DarkTile"]
+size = Vector3(0.5, 0.72, 0.1)
+material = SubResource("charcoal")
+
+[sub_resource type="BoxMesh" id="mesh_MidTile"]
+size = Vector3(0.5, 0.72, 0.1)
+material = SubResource("mid")
+
+[sub_resource type="BoxMesh" id="mesh_WhiteTile"]
+size = Vector3(0.5, 0.72, 0.1)
+material = SubResource("offwhite")
+
+[sub_resource type="BoxMesh" id="mesh_CreamTile"]
+size = Vector3(0.5, 0.72, 0.1)
+material = SubResource("light_cream")
+
+[sub_resource type="BoxMesh" id="mesh_SteelStrip"]
+size = Vector3(0.26, 0.72, 0.1)
+material = SubResource("steel")
+
+[sub_resource type="BoxMesh" id="mesh_LowShelf"]
+size = Vector3(2.68, 0.1, 0.55)
+material = SubResource("mid")
+
+[sub_resource type="BoxMesh" id="mesh_Baffle"]
+size = Vector3(0.3, 0.9, 0.18)
+material = SubResource("wall")
+
+[sub_resource type="BoxMesh" id="mesh_LeftLowBlock"]
+size = Vector3(0.58, 1.02, 0.8)
+material = SubResource("charcoal")
+
+[sub_resource type="BoxMesh" id="mesh_RightLitBlock"]
+size = Vector3(0.62, 1.1, 0.72)
+material = SubResource("light_cream")
+
+[node name="InteriorExposureFixture" type="Node3D"]
+metadata/scope = "Original diagnostic room only, not map asset"
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("base")
+[node name="Eye155" type="Camera3D" parent="."]
+position = Vector3(0,1.55,0)
+rotation = Vector3(-0.00545449,0,0)
+fov = 52.0
+current = true
+
+[node name="Floor" type="MeshInstance3D" parent="."]
+position = Vector3(0, -0.06, -3.65)
+mesh = SubResource("mesh_Floor")
+
+[node name="Back" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.5, -6.15)
+mesh = SubResource("mesh_Back")
+
+[node name="Left" type="MeshInstance3D" parent="."]
+position = Vector3(-3.14, 1.5, -3.25)
+mesh = SubResource("mesh_Left")
+
+[node name="Right" type="MeshInstance3D" parent="."]
+position = Vector3(3.14, 1.5, -3.25)
+mesh = SubResource("mesh_Right")
+
+[node name="Ceiling" type="MeshInstance3D" parent="."]
+position = Vector3(0, 3.06, -3.65)
+mesh = SubResource("mesh_Ceiling")
+
+[node name="NeutralReceiver" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.35, -5.91)
+mesh = SubResource("mesh_NeutralReceiver")
+
+[node name="DarkTile" type="MeshInstance3D" parent="."]
+position = Vector3(-0.96, 1.45, -5.8)
+mesh = SubResource("mesh_DarkTile")
+
+[node name="MidTile" type="MeshInstance3D" parent="."]
+position = Vector3(-0.33, 1.45, -5.8)
+mesh = SubResource("mesh_MidTile")
+
+[node name="WhiteTile" type="MeshInstance3D" parent="."]
+position = Vector3(0.3, 1.45, -5.8)
+mesh = SubResource("mesh_WhiteTile")
+
+[node name="CreamTile" type="MeshInstance3D" parent="."]
+position = Vector3(0.94, 1.45, -5.8)
+mesh = SubResource("mesh_CreamTile")
+
+[node name="SteelStrip" type="MeshInstance3D" parent="."]
+position = Vector3(1.62, 1.45, -5.8)
+mesh = SubResource("mesh_SteelStrip")
+
+[node name="LowShelf" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.69, -5.47)
+mesh = SubResource("mesh_LowShelf")
+
+[node name="Baffle" type="MeshInstance3D" parent="."]
+position = Vector3(-1.6, 2.24, -4.92)
+mesh = SubResource("mesh_Baffle")
+
+[node name="LeftLowBlock" type="MeshInstance3D" parent="."]
+position = Vector3(-1.95, 0.51, -4.75)
+mesh = SubResource("mesh_LeftLowBlock")
+
+[node name="RightLitBlock" type="MeshInstance3D" parent="."]
+position = Vector3(1.93, 0.55, -4.65)
+mesh = SubResource("mesh_RightLitBlock")
+
+[node name="BroadKey" type="OmniLight3D" parent="."]
+position = Vector3(1.9, 2.6, -3.8)
+light_color = Color(1, 0.94, 0.85, 1)
+light_energy = 1.15
+omni_range = 6.4
+shadow_enabled = true
+
+[node name="SoftFill" type="OmniLight3D" parent="."]
+position = Vector3(-2.1, 2, -3.6)
+light_color = Color(0.81, 0.9, 1, 1)
+light_energy = 0.26
+omni_range = 5.9
+shadow_enabled = true

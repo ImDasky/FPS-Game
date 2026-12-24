@@ -1178,7 +1178,7 @@
     ],
     "technical_specifications": "Distinct original compact broken lightweight wood scrap corner shape, not another plank, authentic unique grain/geometry source, no real mechanics, art review.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "READY",
+    "current_status": "IN_PROGRESS",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -1202,6 +1202,11 @@
         "at": "2026-12-23T21:13Z",
         "event": "READY",
         "note": "Distinct original compact broken lightweight wood scrap corner shape, not another plank, authentic unique grain/geometry source, no real mechanics, art review."
+      },
+      {
+        "at": "2026-12-24T16:13Z",
+        "event": "IN_PROGRESS",
+        "note": "Agent04 original snapped quartered small weathered wood corner; CC0 Weathered Planks official metric source localized registered crop only, original modeled fresh break not claimed scanned."
       }
     ],
     "source_paths": [],
@@ -4000,38 +4005,49 @@
         "at": "2026-12-24T16:00Z",
         "event": "REVISION_REQUIRED",
         "note": "R1 independent78 (17/17/14/12/18), actual woven 31 closed yarns/curl/gaps, native85/85,31/31 texels+18 wrong and6 rebuild exact. Arts hold stiff cane/waxy ends; R2 real split twisted plies/tips under evaluation. R1 original source and actual four-view sheet preserved."
+      },
+      {
+        "at": "2026-12-24T16:13Z",
+        "event": "REVISION_REQUIRED",
+        "note": "R2 actual62 closed twisted plies, lower31 yarns, native79/79,62/62 registered,36 wrong,8/8 rebuild, 20180/6624 tris. Independent86 up from78, still loose netting rather than load-bearing jute webbing. Exact source and genuine compact comparison frozen; no relabeling."
       }
     ],
     "source_paths": [
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/author/author_mesh.py",
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/author/author_surface.py",
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/author/channel_readback.gd",
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/author/rebuild.py",
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/author/receipt.py",
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/author/render_webbing.py",
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/author/test_channels.py",
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/author/test_native.py",
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/author/verify_webbing.gd",
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/author/verify_yarns.py",
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/author/weave.py",
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/meshes/SM_URB_WrenJuteWebbing_003_Far.obj",
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/meshes/SM_URB_WrenJuteWebbing_003_Near.obj",
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/proof/UnturnedWeaveControl.obj"
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/author/author_lod.py",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/author/author_plies.py",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/author/author_surface.py",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/author/channel_readback.gd",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/author/prepare_sidecars.py",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/author/rebuild.py",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/author/receipt.py",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/author/render_webbing.py",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/author/test_channels.py",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/author/test_native.py",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/author/verify_webbing.gd",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/author/verify_yarns.py",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/author/weave.py",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/production/meshes/SM_URB_WrenJuteWebbing_003_Far.obj",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/production/meshes/SM_URB_WrenJuteWebbing_003_Near_warp.obj",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/production/meshes/SM_URB_WrenJuteWebbing_003_Near_weft.obj",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/proof/Unturned_warp.obj",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/proof/Unturned_weft.obj"
     ],
     "production_paths": [
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/F-FABRIC_SCRAP-003.tscn",
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/materials/MAT_URB_WrenJuteWebbing_003.tres",
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/meshes/SM_URB_WrenJuteWebbing_003_Far.obj",
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/meshes/SM_URB_WrenJuteWebbing_003_Far.obj.import",
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/meshes/SM_URB_WrenJuteWebbing_003_Near.obj",
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/meshes/SM_URB_WrenJuteWebbing_003_Near.obj.import",
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/project.godot",
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/textures/TEX_URB_WrenJuteWebbing_003_BaseColor.png",
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/textures/TEX_URB_WrenJuteWebbing_003_BaseColor.png.import",
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/textures/TEX_URB_WrenJuteWebbing_003_NormalGL.png",
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/textures/TEX_URB_WrenJuteWebbing_003_NormalGL.png.import",
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/textures/TEX_URB_WrenJuteWebbing_003_Roughness.png",
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/production/textures/TEX_URB_WrenJuteWebbing_003_Roughness.png.import"
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/production/F-FABRIC_SCRAP-003.tscn",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/production/materials/MAT_URB_WrenJuteWebbing_003.tres",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/production/meshes/SM_URB_WrenJuteWebbing_003_Far.obj",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/production/meshes/SM_URB_WrenJuteWebbing_003_Far.obj.import",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/production/meshes/SM_URB_WrenJuteWebbing_003_Near_warp.obj",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/production/meshes/SM_URB_WrenJuteWebbing_003_Near_warp.obj.import",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/production/meshes/SM_URB_WrenJuteWebbing_003_Near_weft.obj",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/production/meshes/SM_URB_WrenJuteWebbing_003_Near_weft.obj.import",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/production/project.godot",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/production/textures/TEX_URB_WrenJuteWebbing_003_BaseColor.png",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/production/textures/TEX_URB_WrenJuteWebbing_003_BaseColor.png.import",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/production/textures/TEX_URB_WrenJuteWebbing_003_NormalGL.png",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/production/textures/TEX_URB_WrenJuteWebbing_003_NormalGL.png.import",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/production/textures/TEX_URB_WrenJuteWebbing_003_Roughness.png",
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/production/textures/TEX_URB_WrenJuteWebbing_003_Roughness.png.import"
     ],
     "texture_dependencies": [],
     "prefab_references": [],
@@ -4042,11 +4058,11 @@
     "lod": null,
     "destruction_compatibility": null,
     "producing_agent": "04",
-    "reviewing_agent": null,
-    "validation_status": "NATIVE_R1_SOURCE_DURABLE_ART_HOLD78",
-    "visual_quality_score": 78,
+    "reviewing_agent": "03",
+    "validation_status": "NATIVE_R2_SOURCE_DURABLE_ART_HOLD86",
+    "visual_quality_score": 86,
     "preview_paths": [
-      "work/map001/assets/04/F-FABRIC_SCRAP-003/r1/previews/jute_R1_review.jpg"
+      "work/map001/assets/04/F-FABRIC_SCRAP-003/r2/previews/jute_R2_hold.jpg"
     ],
     "git_commit": null,
     "licensing_provenance": null,

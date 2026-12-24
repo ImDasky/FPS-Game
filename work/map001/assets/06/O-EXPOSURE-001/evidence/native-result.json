@@ -1,0 +1,81 @@
+{
+  "asset_id": "O-EXPOSURE-001",
+  "checks": 17,
+  "display": "headless",
+  "failures": [],
+  "native_engine": "4.8-stable (official)",
+  "observations": {
+    "actual_locked_host": {
+      "actual_exact_changed_keys": [
+        "tonemap_exposure"
+      ],
+      "ambient": 0.709999978542328,
+      "candidate": 1.25,
+      "filmic_mode": 2,
+      "host_exposure": 1.0,
+      "native_unchanged_property_count": 97,
+      "wrong_candidate": 2.40000009536743
+    },
+    "diagnostic": {
+      "fill_energy": 0.259999990463257,
+      "fov": 52.0,
+      "key_energy": 1.14999997615814,
+      "near_eye_height": 1.54999995231628,
+      "plates": {
+        "CreamTile": {
+          "color": [
+            0.910000026226044,
+            0.889999985694885,
+            0.829999983310699
+          ],
+          "in_frustum": true,
+          "metallic": 0.0,
+          "roughness": 0.689999997615814
+        },
+        "DarkTile": {
+          "color": [
+            0.150000005960464,
+            0.170000001788139,
+            0.170000001788139
+          ],
+          "in_frustum": true,
+          "metallic": 0.0,
+          "roughness": 0.819999992847443
+        },
+        "MidTile": {
+          "color": [
+            0.400000005960464,
+            0.389999985694885,
+            0.370000004768372
+          ],
+          "in_frustum": true,
+          "metallic": 0.0,
+          "roughness": 0.779999971389771
+        },
+        "SteelStrip": {
+          "color": [
+            0.389999985694885,
+            0.400000005960464,
+            0.409999996423721
+          ],
+          "in_frustum": true,
+          "metallic": 0.660000026226044,
+          "roughness": 0.310000002384186
+        },
+        "WhiteTile": {
+          "color": [
+            0.779999971389771,
+            0.769999980926514,
+            0.730000019073486
+          ],
+          "in_frustum": true,
+          "metallic": 0.0,
+          "roughness": 0.829999983310699
+        }
+      }
+    }
+  },
+  "pass": true,
+  "renderer": "gl_compatibility",
+  "scope": "Native exact original detached host Environment + clone/restore/local camera property and original neutral fixture positions only. No actual Godot display pixels, eye adaptation, auto-exposure, photometry, map visuals or performance claim."
+}
