@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3]
+
+[ext_resource type="Shader" path="slate_fragment.gdshader" id="1"]
+[ext_resource type="Texture2D" path="SlateSkin_80mm.png" id="2"]
+
+[resource]
+resource_name = "Original mineral veined weather-split slate"
+shader = ExtResource("1")
+shader_parameter/slate_micro = ExtResource("2")
