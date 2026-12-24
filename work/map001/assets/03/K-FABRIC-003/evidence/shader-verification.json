@@ -1,0 +1,140 @@
+{
+  "scope": "real original screen GLSL include compiled and evaluated on GLES3 software renderer. Not Godot framebuffer, actual shadowing or target GPU/performance.",
+  "gl": "llvmpipe (LLVM 19.1.7, 256 bits)",
+  "gl_version": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+  "original_profile_sha256": "4591f8f29d4502523c37b1cc24deae9ee5de24e3b6af0282eb0ee3bd867befac",
+  "pixels_each": 262144,
+  "warp_pitch_m": 0.0014,
+  "weft_pitch_m": 0.0016,
+  "warp_diameter_m": 0.00026,
+  "weft_diameter_m": 0.00029,
+  "design_opaque_projected_area": 0.3333035714285715,
+  "design_open_fraction": 0.6666964285714285,
+  "near_observed_mean_coverage": 0.3333035409450531,
+  "near_fully_open_pixel_fraction": 0.66015625,
+  "near_fully_occluded_pixel_fraction": 0.2880859375,
+  "far_observed_mean_coverage": 0.3333035111427307,
+  "far_max_error_from_design": 0.0,
+  "far_max_change_after_sampling_phase_shift": 0.0,
+  "near_normals_max_error_from_unit_length": 1.1920928955078125e-07,
+  "upper_strand_alternation": [
+    {
+      "i": 0,
+      "j": 0,
+      "actual_warp_top_fraction": 1.0,
+      "expected": 1
+    },
+    {
+      "i": 0,
+      "j": 1,
+      "actual_warp_top_fraction": 0.0,
+      "expected": 0
+    },
+    {
+      "i": 1,
+      "j": 0,
+      "actual_warp_top_fraction": 0.0,
+      "expected": 0
+    },
+    {
+      "i": 1,
+      "j": 1,
+      "actual_warp_top_fraction": 1.0,
+      "expected": 1
+    }
+  ],
+  "two_pitches_repeat_max_error_all_channels": 1.52587890625e-05,
+  "planted_opaque_sheet_fails_transmission": true,
+  "planted_unfiltered_far_mean_change": 0.9999989867210388,
+  "diagnostic_preview_source": "true evaluated normals and alpha, flat background, documented companion lighting; not a Godot screenshot",
+  "phase_controls_from_resolved_to_nyquist": [
+    {
+      "pitches_per_pixel": 0.25,
+      "mean_coverage": 0.3333034813404083,
+      "max_change_after_phase_shift": 0.8425330519676208,
+      "rms_change_after_phase_shift": 0.4358975887298584
+    },
+    {
+      "pitches_per_pixel": 0.34375,
+      "mean_coverage": 0.33330368995666504,
+      "max_change_after_phase_shift": 0.49168604612350464,
+      "rms_change_after_phase_shift": 0.25244003534317017
+    },
+    {
+      "pitches_per_pixel": 0.4453125,
+      "mean_coverage": 0.3333035707473755,
+      "max_change_after_phase_shift": 0.03805258870124817,
+      "rms_change_after_phase_shift": 0.019134419038891792
+    },
+    {
+      "pitches_per_pixel": 0.5,
+      "mean_coverage": 0.3333035111427307,
+      "max_change_after_phase_shift": 0.0,
+      "rms_change_after_phase_shift": 0.0
+    },
+    {
+      "pitches_per_pixel": 0.62109375,
+      "mean_coverage": 0.3333035111427307,
+      "max_change_after_phase_shift": 2.9802322387695312e-08,
+      "rms_change_after_phase_shift": 2.9451006078318187e-09
+    },
+    {
+      "pitches_per_pixel": 1.0,
+      "mean_coverage": 0.3333035111427307,
+      "max_change_after_phase_shift": 0.0,
+      "rms_change_after_phase_shift": 0.0
+    },
+    {
+      "pitches_per_pixel": 6.0,
+      "mean_coverage": 0.3333035111427307,
+      "max_change_after_phase_shift": 0.0,
+      "rms_change_after_phase_shift": 0.0
+    }
+  ],
+  "oblique_vs_native_physical_coupon": [
+    {
+      "degrees": 0,
+      "direction": "across_warp",
+      "native_mesh_rays_open": 0.66015625,
+      "screen_shader_open": 0.6666964590549469,
+      "abs_difference": 0.006540209054946899
+    },
+    {
+      "degrees": 35,
+      "direction": "across_warp",
+      "native_mesh_rays_open": 0.6273871527777778,
+      "screen_shader_open": 0.6331268548965454,
+      "abs_difference": 0.00573970211876762
+    },
+    {
+      "degrees": 60,
+      "direction": "across_warp",
+      "native_mesh_rays_open": 0.505859375,
+      "screen_shader_open": 0.5146428346633911,
+      "abs_difference": 0.008783459663391113
+    },
+    {
+      "degrees": 35,
+      "direction": "across_weft",
+      "native_mesh_rays_open": 0.6319444444444444,
+      "screen_shader_open": 0.6341124773025513,
+      "abs_difference": 0.0021680328581068498
+    },
+    {
+      "degrees": 60,
+      "direction": "across_weft",
+      "native_mesh_rays_open": 0.51171875,
+      "screen_shader_open": 0.5191071629524231,
+      "abs_difference": 0.007388412952423096
+    },
+    {
+      "degrees": 55,
+      "direction": "diagonal",
+      "native_mesh_rays_open": 0.5377604166666667,
+      "screen_shader_open": 0.5468157529830933,
+      "abs_difference": 0.009055336316426521
+    }
+  ],
+  "largest_oblique_aperture_absolute_difference": 0.009055336316426521,
+  "pass": true
+}

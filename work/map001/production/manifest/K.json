@@ -3425,7 +3425,7 @@
     ],
     "technical_specifications": "Distinct original or licensed furniture canvas/twill finish for bounded textile faces, not same weave as linen or prior other fabric, actual source/native visual proof.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "IN_PROGRESS",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source and engine-compatible output where applicable",
       "real preview evidence",
@@ -3451,10 +3451,35 @@
         "at": "2026-12-24T15:12Z",
         "event": "IN_PROGRESS",
         "note": "Agent03 original open woven architectural insect screen material with actual over-under native coupon; 64 crossings and bounded diagnostic density only."
+      },
+      {
+        "at": "2026-12-24T15:20Z",
+        "event": "VALIDATING",
+        "note": "Actual geometry 64 alternating crossings, full native shader profile, 884736 rays vs coverage <=0.91pp across six angles; phase prefilter verified, actual foreground material read scoped. No full90 or map graphics."
       }
     ],
-    "source_paths": [],
-    "production_paths": [],
+    "source_paths": [
+      "work/map001/assets/03/K-FABRIC-003/production/MAT_URB_InsectScreen_PlainWeave_003.gdshader",
+      "work/map001/assets/03/K-FABRIC-003/production/MAT_URB_InsectScreen_PlainWeave_003.tres",
+      "work/map001/assets/03/K-FABRIC-003/production/PF_URB_WindowScreen_Insert.tscn",
+      "work/map001/assets/03/K-FABRIC-003/production/WindowScreenInsert.gd",
+      "work/map001/assets/03/K-FABRIC-003/production/screen_profile.gdshaderinc",
+      "work/map001/assets/03/K-FABRIC-003/source/ScreenCoupon.tscn",
+      "work/map001/assets/03/K-FABRIC-003/source/WovenScreenCoupon.gd",
+      "work/map001/assets/03/K-FABRIC-003/source/make_review.py",
+      "work/map001/assets/03/K-FABRIC-003/source/probe_and_preview.py",
+      "work/map001/assets/03/K-FABRIC-003/source/raycast_coupon.py",
+      "work/map001/assets/03/K-FABRIC-003/source/render_coupon.py",
+      "work/map001/assets/03/K-FABRIC-003/source/validate.gd",
+      "work/map001/assets/03/K-FABRIC-003/source/verify_export_coupon.gd"
+    ],
+    "production_paths": [
+      "work/map001/assets/03/K-FABRIC-003/production/MAT_URB_InsectScreen_PlainWeave_003.gdshader",
+      "work/map001/assets/03/K-FABRIC-003/production/MAT_URB_InsectScreen_PlainWeave_003.tres",
+      "work/map001/assets/03/K-FABRIC-003/production/PF_URB_WindowScreen_Insert.tscn",
+      "work/map001/assets/03/K-FABRIC-003/production/WindowScreenInsert.gd",
+      "work/map001/assets/03/K-FABRIC-003/production/screen_profile.gdshaderinc"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -3465,12 +3490,21 @@
     "destruction_compatibility": null,
     "producing_agent": "03",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "NATIVE_POROUS_MATERIAL_SCOPED_SOURCE_DURABLE_ART_AND_GPU_OPEN",
     "visual_quality_score": null,
-    "preview_paths": [],
+    "preview_paths": [
+      "work/map001/assets/03/K-FABRIC-003/preview/closed-ends/01-native-open-weave.png",
+      "work/map001/assets/03/K-FABRIC-003/preview/closed-ends/02-real-crossing-graze.png",
+      "work/map001/assets/03/K-FABRIC-003/preview/closed-ends/03-gray-physical-weave.png",
+      "work/map001/assets/03/K-FABRIC-003/preview/closed-ends/04-through-gaps-above.png",
+      "work/map001/assets/03/K-FABRIC-003/preview/closed-ends/05-shader-near.png",
+      "work/map001/assets/03/K-FABRIC-003/preview/closed-ends/06-shader-intermediate.png",
+      "work/map001/assets/03/K-FABRIC-003/preview/closed-ends/07-shader-unresolved.png",
+      "work/map001/assets/03/K-FABRIC-003/preview/closed-ends/08-shader-wrong-opaque.png"
+    ],
     "git_commit": null,
-    "licensing_provenance": null,
-    "usage_instructions": null,
+    "licensing_provenance": "Original authored open woven architectural screen, actual coupon geometry and native shader; no extracted assets.",
+    "usage_instructions": "Shared material/optional native insert; diagnostic dense coupon not runtime full-pane replacement; no target temporal GPU claim.",
     "revision_history": []
   },
   {

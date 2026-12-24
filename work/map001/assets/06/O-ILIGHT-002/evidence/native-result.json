@@ -1,0 +1,63 @@
+{
+  "asset_id": "O-ILIGHT-002",
+  "display": "headless",
+  "engine": "4.8-stable (official)",
+  "failures": [],
+  "observations": {
+    "7_original_components_4_material_assignments": {
+      "materials": [
+        "Charcoal perimeter gasket",
+        "Olive-grey cast enamel",
+        "Frosted optic",
+        "Satin nickel visible fasteners"
+      ],
+      "mesh_parts": 7
+    },
+    "actual_camera_contains_source_and_landing_receiving_point": {
+      "spot": true,
+      "target": true
+    },
+    "assembled_wall_seat_5mm_negatives_restore": {
+      "floated": {
+        "coplanar_contact_mm2": 0.0,
+        "rear_faces_area_mm2": 63407.2213488253,
+        "wall_seat_gap_mm": 4.99999988824129
+      },
+      "penetrating": {
+        "coplanar_contact_mm2": 0.0,
+        "rear_faces_area_mm2": 63407.2213488253,
+        "wall_seat_gap_mm": -4.99999988824129
+      },
+      "restored": {
+        "coplanar_contact_mm2": 63407.2213488253,
+        "rear_faces_area_mm2": 63407.2213488253,
+        "wall_seat_gap_mm": 0.000000111758706455856
+      },
+      "seated": {
+        "coplanar_contact_mm2": 63407.2213488253,
+        "rear_faces_area_mm2": 63407.2213488253,
+        "wall_seat_gap_mm": 0.0
+      }
+    },
+    "landing_axis_range": {
+      "angle_deg": 0.0825141346508555,
+      "distance_m": 2.63840293884277
+    },
+    "landing_occluder_wrong_control": {
+      "hit_blocker": true,
+      "restored": true,
+      "unobstructed": true
+    },
+    "mount_bounds_mm": [
+      -122.000001370907,
+      -178.000003099442,
+      0.0,
+      244.000002741814,
+      356.000006198883,
+      107.187502086163
+    ],
+    "triangle_count": 4494
+  },
+  "passed": true,
+  "scope": "Actual native scene/mesh, mounting-contact area, geometric emitter aim/ranges, occlusion-ray controls. Not native rendered irradiance, game-map installation or measured GPU performance."
+}

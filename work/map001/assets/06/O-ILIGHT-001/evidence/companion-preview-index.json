@@ -1,0 +1,91 @@
+{
+  "asset_id": "O-ILIGHT-001",
+  "revision": "R3",
+  "outcome": "SOURCE_MESH_VISUAL_EVIDENCE_ONLY; NATIVE_PIXELS_HELD",
+  "renderer": "Blender Cycles CPU, max 112 samples/pixel, 0.014 adaptive noise threshold, no denoiser",
+  "images": [
+    {
+      "path": "previews/R3-01-mesh-three-quarter.png",
+      "pixels": [
+        880,
+        495
+      ],
+      "sha256": "e451ddf727c52bb977807e992812aa5d7f8fed97a4236d81533e36f90ce2794e",
+      "bytes": 593382
+    },
+    {
+      "path": "previews/R3-02-receiver-on-Blender.png",
+      "pixels": [
+        672,
+        480
+      ],
+      "sha256": "5e2bf1817393a9b56c1dd960da7d07071eee2f0f1308d14453de4289452f4c32",
+      "bytes": 389161
+    },
+    {
+      "path": "previews/R3-03-receiver-off-Blender.png",
+      "pixels": [
+        672,
+        480
+      ],
+      "sha256": "b6d94586b9884d60e1b7fcdd46d3fe0d0af903718398f99abccef0cb4ed024c8",
+      "bytes": 379005
+    },
+    {
+      "path": "previews/R3-04-ceiling-seated.png",
+      "pixels": [
+        720,
+        420
+      ],
+      "sha256": "6b7a4a318cbb0d26b882364738451710398c1ea14739c673566ef17635fd753a",
+      "bytes": 411872
+    },
+    {
+      "path": "previews/R3-05-ceiling-float-negative.png",
+      "pixels": [
+        720,
+        420
+      ],
+      "sha256": "17d8886ebef3ba8bc53c14eb5670989537599b1d514433fbc59e166f6ecccc6f",
+      "bytes": 411027
+    }
+  ],
+  "comparison": "Same first-person camera height 1.55 m, all geometry/ambient/exposure held; only the two Blender-local spot proxies switch. Albedo, metal/roughness and geometry sourced from the delivered project; Blender exposure and photometry do not establish the Godot result.",
+  "camera_pixel_luma_0_255_Blenderrender_only": {
+    "counter": {
+      "crop_xyxy_src_672x480": [
+        280,
+        398,
+        350,
+        410
+      ],
+      "on": 91.93,
+      "off": 25.12,
+      "on_minus_off": 66.81
+    },
+    "upper_negative_background": {
+      "crop_xyxy_src_672x480": [
+        35,
+        28,
+        95,
+        69
+      ],
+      "on": 37.34,
+      "off": 33.58,
+      "on_minus_off": 3.76
+    },
+    "receiver_wall": {
+      "crop_xyxy_src_672x480": [
+        315,
+        228,
+        385,
+        262
+      ],
+      "on": 42.84,
+      "off": 38.18,
+      "on_minus_off": 4.66
+    }
+  },
+  "independent_visual_gate": "NO; not native game or GPU validation",
+  "compiled_card": "previews/R3-review-sheet.jpg"
+}

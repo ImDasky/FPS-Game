@@ -1,0 +1,26 @@
+{
+  "id": "K-FABRIC-003",
+  "status": "VALIDATING",
+  "score": null,
+  "producer": "03",
+  "independent_reviewer": "01 / architecture",
+  "actual_visuals_reviewed": [
+    "closed-ends/01-native-open-weave.png",
+    "closed-ends/02-real-crossing-graze.png",
+    "closed-ends/03-gray-physical-weave.png",
+    "05-shader-near vs planted closed-hole control"
+  ],
+  "verdict": "Scoped positive close-range read; no 90-point approval or baseline integration.",
+  "finding": "The over/under exchange and true apertures are apparent, not painted background. Matte graphite reads as coated screening; clay keeps the woven form and the cut ends read as solid stock. Seat the exposed ends in a boundary frame for use.",
+  "remaining": [
+    "Place native insert in an actual district window or vent, inspect rendered lighting and alpha over other transparent layers",
+    "Validate temporal motion, shadow modes, instructions/draw cost and GPU timing on target hardware",
+    "Independent rubric and Ben review remain separate"
+  ],
+  "technical_revision_history": [
+    "R1 had false phase differences in unused zero-alpha normals; fixed near-empty coverage and wrap.",
+    "Physical mesh ray probes exposed flat-screen oblique error. Added circumference projection/first-order interlace view shift; measured residual <=0.91 percentage point over six views.",
+    "First partially unresolved raster still visibly aliased. Smoother cutoff before 0.5 pitches/pixel measured against subpixel phase shifts; game-engine moving-camera proof still required.",
+    "Solid closed cut ends were added before generating final four native-mesh frames."
+  ]
+}
