@@ -1,0 +1,136 @@
+{
+  "engine": "Godot 4.8.stable.official.6b1d9928d",
+  "gaps": {
+    "B-BENCH-001": "Actual original and revised editable Python builders plus Godot scene/debug/receipts on branch. Revision R2 depends on shared K-WOOD-001 metric Wood Utility material (Poly Haven wooden_planks), not Wood092 chair maps. No verified full GLB/blend archive from exact Library title search.",
+    "B-BOLLARD-001": "Actual editable builder and source/native evidence on branch; expected shared Concrete040 donor may be recovered through K-CONCRETE-001 saved archive; final geometry itself not recovered; held status unchanged.",
+    "B-PLANTER-001": "R3 source archive not located. Two actual review PNGs and manifest exist on branch; images are not geometry.",
+    "B-TRASH_CAN_DUMPSTER-001": "R3 exact local archive receipt in manifest, not its bytes.",
+    "C-CABINET_WARDROBE-001": "R2 state/metrics persisted, not editable source or native runtime.",
+    "C-CHAIR-001": "Full final review archive exact SHA and all member checks pass. Standalone candidate, not assembled-game integration.",
+    "C-SOFA-001": "Earlier R2 geometry builder (wood/wool). R4 actual flattened preview images on branch; broad final R4 source archive not located; no same-revision runtime recovery.",
+    "C-TABLE-001": "Exact earlier source/native package, both production meshes. Full later 61,258,387-byte archive/ten review plates not recovered. No statement of identity to later unverified production binaries."
+  },
+  "preview_verification": {
+    "chair": {
+      "bytes": 980349,
+      "exact_archive_member": "previews/01-beauty-three-quarter.png",
+      "pixels": [
+        1056,
+        864
+      ],
+      "sha256": "504d389d030da274d4e15a3fd21b6624bbe33c4cfe03fb41526a6bff15460382",
+      "view": "final Blender beauty"
+    },
+    "table": {
+      "bytes": 755665,
+      "comparison_to_640px_git_jpeg": {
+        "RGB_MAE_0_to_255": 1.0322,
+        "binary_equal": false,
+        "blob": "3a3c21aff130df30748d9c75baa20a397e5c85c5",
+        "pixel_correlation": 0.9995911894
+      },
+      "pixels": [
+        960,
+        720
+      ],
+      "sha256": "27fc3a5f8e95b202090aa15ca8c13c1b45266b878b9fb9ab2471ae7cb53f0e4b",
+      "view": "original Blender beauty; same composition as committed lower-res JPEG"
+    }
+  },
+  "repository": "ImDasky/FPS-Game",
+  "scope": "recovery and detached receiving verification only; no direct game, GPU, or AAA acceptance",
+  "source_read_at_commit": "f6be5e1ba9b5a946ec475ac2424c33b4089506b5",
+  "verified_assets": {
+    "C-CHAIR-001": {
+      "all_compared_members_match_git": true,
+      "archive_entries": 48,
+      "bytes": 64085610,
+      "crc_all_ok": true,
+      "editable_blend": "source/C-CHAIR-001-Editable.blend",
+      "member_hashes_validated": 46,
+      "native_scene": "production/C-CHAIR-001.tscn",
+      "native_test": {
+        "back": "(0.0, 0.819, -0.238889)",
+        "fails": [],
+        "feet": [
+          "(-0.194, 0.0, 0.205)",
+          "(0.194, 0.0, 0.205)",
+          "(-0.184, 0.0, -0.218)",
+          "(0.184, -0.0, -0.218)"
+        ],
+        "foot_shapes": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "lifted_feet": [
+          "(1.806, 0.027, 0.205)",
+          "(2.194, 0.027, 0.205)",
+          "(1.816, 0.027, -0.218)",
+          "(2.184, 0.027, -0.218)"
+        ],
+        "lower_back": "(0.0, 0.615, -0.201598)",
+        "pass": true,
+        "scope": "detached native import/physics, no rendered pixels or actual playable integration; +27mm deliberate floor-negative",
+        "seat": "(0.0, 0.455306, 0.015)",
+        "tris": [
+          3396,
+          1244
+        ]
+      },
+      "receiving_log_exact_historical_git_blob": "9a351d5af64108d0bca5c2fb839f1144f0a2e8e5",
+      "receiving_log_sha256": "f02b5985444462b20bb1db3f0654e1aad373f0743007f088a3d4c02a6e25dc2e",
+      "runtime_meshes": {
+        "production/C-CHAIR-001-Far.glb": {
+          "sha256": "ff0d987465377c8770f82922785194080b3a33ac7724c110cc7663833f656fbd",
+          "triangles": 1244
+        },
+        "production/C-CHAIR-001-Near.glb": {
+          "sha256": "f21cdf87a864772eda9e5ddcc7ee5a47ecc6032bb60d92825de573d63a5331bc",
+          "triangles": 3396
+        }
+      },
+      "sha256": "7d527ecdac438ea53172a56d49ecb80eace365a83c0df9fd0655d96c169b20d8",
+      "source_archive": "C-CHAIR-001-Standalone-Review.zip",
+      "source_or_production_files_compared_to_git": 9,
+      "stored_archive_previews": 11
+    },
+    "C-TABLE-001": {
+      "all_compared_members_match_git": true,
+      "archive_entries": 36,
+      "bytes": 40789644,
+      "crc_all_ok": true,
+      "editable_blend": "source/C-TABLE-001-Editable.blend",
+      "member_hashes_validated": 34,
+      "native_scene": "production/C-TABLE-001.tscn",
+      "native_test": {
+        "fails": [],
+        "four_floor_hits": 4,
+        "pass": true,
+        "scope": "detached actual native mesh, LOD and 9 simple visual-game prop static proxies; no player integration or graphical performance",
+        "tabletop_proxy_hits": 5,
+        "triangles": [
+          2036,
+          788
+        ]
+      },
+      "receiving_log_exact_historical_git_blob": "43f651abe9c088cf0652249a5068b11156c1ef8a",
+      "receiving_log_sha256": "92fe7a274410e09e10bd4d8f0062a1dc27922a2ca265f618ee2ecc164d80e9fd",
+      "runtime_meshes": {
+        "production/C-TABLE-001-Far.glb": {
+          "sha256": "25263c39ee509d3d13c1778194635b389e42a82fe3cb1f451c728d3de1f12c74",
+          "triangles": 788
+        },
+        "production/C-TABLE-001-Near.glb": {
+          "sha256": "8ffb2e26ef3a5f1557e9f899d23f4760268fd8820a821dc2d89b0878178dac4c",
+          "triangles": 2036
+        }
+      },
+      "sha256": "156e917b4a7e872388df355bb8396d49bbb11e200b469819b9952db04ffebda4",
+      "source_archive": "C-TABLE-001-Source-Recovery.zip",
+      "source_or_production_files_compared_to_git": 9,
+      "stored_archive_previews": 0
+    }
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "cold_import": {
+    "cold_host": true,
+    "detected_import_warnings_or_errors": [],
+    "godot_version": "4.8.stable.official.6b1d9928d",
+    "omissions": [
+      "individual project.godot, fixture, scripts, expected.json, and caches",
+      "all unbound height sources (preserved in full archives)"
+    ],
+    "original_file_hashes_unchanged_after_cold_import": {
+      "bound_png": 16,
+      "native_materials": 4,
+      "png_import_sidecars": 16
+    },
+    "rewritten_sidecars": [],
+    "source_archive_members_crc_pass": 189,
+    "source_archives_crc_pass": 4,
+    "source_cache_used": false,
+    "staged_without_resource_path_collisions": 36
+  },
+  "distinct_loaded_textures": 16,
+  "distinct_simultaneously_loaded_materials": 4,
+  "engine": "4.8-stable (official)",
+  "errors": [],
+  "full_rgba8_base_mip_pixels_examined": 58720256,
+  "headless_display": "headless",
+  "inputs": [
+    {
+      "archive": "K-ASPHALT-001-Standalone-Review.zip",
+      "archive_sha256": "6d96cf8275b9229f42dd0a2d90f10c2b04c7b2240d34fc214d349156cab100d5",
+      "id": "K-ASPHALT-001",
+      "resource": "res://MAT_URB_Asphalt_Dry_001.tres",
+      "resource_sha256": "0a6976e59faa1b9f206ae83c29bda252d57d99f30d497a8f44a7a45d7a5f757b"
+    },
+    {
+      "archive": "Map001-K-BRICK-001-review.zip",
+      "archive_sha256": "ba616e5ebe1e37098c896b6cb6f83230e3acd1fe83e730a00549aa810827cd5b",
+      "id": "K-BRICK-001",
+      "resource": "res://MAT_URB_Brick_Aged_001.tres",
+      "resource_sha256": "3d7176e7ee8ad22ca4d5afa5a62e1c9ab8df0d82a1d5e2e23416f98ac7201f14"
+    },
+    {
+      "archive": "Map001-K-CONCRETE-001-Concrete040-review.zip",
+      "archive_sha256": "f2b45a5deab924c647a07a199b09a456a6a4eb2d6d81ad20313ed25dca941861",
+      "id": "K-CONCRETE-001",
+      "resource": "res://MAT_URB_Concrete_Cast_001.tres",
+      "resource_sha256": "159433deb628f69d17aed961e008c7e8cdbf0363b1ca5fed6f20bb3da5701927"
+    },
+    {
+      "archive": "Map001-K-PLASTER-001-review.zip",
+      "archive_sha256": "f07a7652d990ebbd00b2ca7a9da109f0d1af2fda9a7f4138c07d104a57ccf077",
+      "id": "K-PLASTER-001",
+      "resource": "res://MAT_URB_Plaster_Painted_001.tres",
+      "resource_sha256": "26d578b455fe25fac66845f48184ff9fc1feebe3e50d87ef43a67c023fd3e631"
+    }
+  ],
+  "matched_expected_texture_uids": 16,
+  "materials": [
+    {
+      "id": "K-ASPHALT-001",
+      "material": "res://MAT_URB_Asphalt_Dry_001.tres",
+      "verified_roles": {
+        "AO": {
+          "full_pixel_data_match": true,
+          "mip_levels_below_base": 0,
+          "native_rgba8_sha256": "e1f9fa4499dea089fe9014b1c9f58bbf07a2b0129024da2e6f557013689eac4f",
+          "resource": "res://textures/TEX_URB_Asphalt_Dry_001_AO.png",
+          "size": [
+            2048,
+            2048
+          ]
+        },
+        "BaseColor": {
+          "full_pixel_data_match": true,
+          "mip_levels_below_base": 0,
+          "native_rgba8_sha256": "270a293eb8bbeb4999b3405a74923b81d1beed0e14e6d0aca7afe688ac443533",
+          "resource": "res://textures/TEX_URB_Asphalt_Dry_001_BaseColor.png",
+          "size": [
+            2048,
+            2048
+          ]
+        },
+        "NormalGL": {
+          "full_pixel_data_match": true,
+          "mip_levels_below_base": 0,
+          "native_rgba8_sha256": "f21545040776a996015dee182501f8160f9622793d6e162d1a04c61153eaeeb7",
+          "resource": "res://textures/TEX_URB_Asphalt_Dry_001_NormalGL.png",
+          "size": [
+            2048,
+            2048
+          ]
+        },
+        "Roughness": {
+          "full_pixel_data_match": true,
+          "mip_levels_below_base": 0,
+          "native_rgba8_sha256": "3b93612cef7ddafcd94d449540a0ec8cdfe6351ceda909d0fa9f8687800ab3c6",
+          "resource": "res://textures/TEX_URB_Asphalt_Dry_001_Roughness.png",
+          "size": [
+            2048,
+            2048
+          ]
+        }
+      }
+    },
+    {
+      "id": "K-BRICK-001",
+      "material": "res://MAT_URB_Brick_Aged_001.tres",
+      "verified_roles": {
+        "AO": {
+          "full_pixel_data_match": true,
+          "mip_levels_below_base": 0,
+          "native_rgba8_sha256": "b637444180596733c3068cd629c0478729fd5b6a09f1c5332fdf3a2a688c52f7",
+          "resource": "res://textures/TEX_URB_Brick_Aged_001_AO.png",
+          "size": [
+            2048,
+            1024
+          ]
+        },
+        "BaseColor": {
+          "full_pixel_data_match": true,
+          "mip_levels_below_base": 0,
+          "native_rgba8_sha256": "43da79f9ddff656fc0dfacdf42030a04c2f958c2e818828e58aae8c1023bfaf8",
+          "resource": "res://textures/TEX_URB_Brick_Aged_001_BaseColor.png",
+          "size": [
+            2048,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "full_pixel_data_match": true,
+          "mip_levels_below_base": 0,
+          "native_rgba8_sha256": "2951dad09ca6af250459d9407c5f01dc6ab5f7be093dfedbf6fdd5c05b8aed14",
+          "resource": "res://textures/TEX_URB_Brick_Aged_001_NormalGL.png",
+          "size": [
+            2048,
+            1024
+          ]
+        },
+        "Roughness": {
+          "full_pixel_data_match": true,
+          "mip_levels_below_base": 0,
+          "native_rgba8_sha256": "0b643482ee8f5e25b54010b8a0537fb2357629703bd62a2c5223482017574f9e",
+          "resource": "res://textures/TEX_URB_Brick_Aged_001_Roughness.png",
+          "size": [
+            2048,
+            1024
+          ]
+        }
+      }
+    },
+    {
+      "id": "K-CONCRETE-001",
+      "material": "res://MAT_URB_Concrete_Cast_001.tres",
+      "verified_roles": {
+        "AO": {
+          "full_pixel_data_match": true,
+          "mip_levels_below_base": 0,
+          "native_rgba8_sha256": "afe94041e37cbfef7fc9f842f87eaa0bd0ee54f4584ee3ee17ec9891bf8e9abb",
+          "resource": "res://textures/TEX_URB_Concrete_Cast_001_AO.png",
+          "size": [
+            2048,
+            2048
+          ]
+        },
+        "BaseColor": {
+          "full_pixel_data_match": true,
+          "mip_levels_below_base": 0,
+          "native_rgba8_sha256": "24e535ec76e9ddf400abfaff32b07dac1509cde5eaf025b0abfd0cf85333c807",
+          "resource": "res://textures/TEX_URB_Concrete_Cast_001_BaseColor.png",
+          "size": [
+            2048,
+            2048
+          ]
+        },
+        "NormalGL": {
+          "full_pixel_data_match": true,
+          "mip_levels_below_base": 0,
+          "native_rgba8_sha256": "aeb260a5159f6224ecc6005d4810a718e823a04309ae4fff880fc7233d056e2b",
+          "resource": "res://textures/TEX_URB_Concrete_Cast_001_NormalGL.png",
+          "size": [
+            2048,
+            2048
+          ]
+        },
+        "Roughness": {
+          "full_pixel_data_match": true,
+          "mip_levels_below_base": 0,
+          "native_rgba8_sha256": "f00c1807b2b6b255c1df55cfcc04c1b93a9e68206926772b6f6ae72cb6433f81",
+          "resource": "res://textures/TEX_URB_Concrete_Cast_001_Roughness.png",
+          "size": [
+            2048,
+            2048
+          ]
+        }
+      }
+    },
+    {
+      "id": "K-PLASTER-001",
+      "material": "res://MAT_URB_Plaster_Painted_001.tres",
+      "verified_roles": {
+        "AO": {
+          "full_pixel_data_match": true,
+          "mip_levels_below_base": 0,
+          "native_rgba8_sha256": "0d6bc5c5e42dc74feb8b47701fab209aba70d7cbfee8e0ad8e94276021fa7bad",
+          "resource": "res://textures/TEX_URB_Plaster_Painted_001_AO.png",
+          "size": [
+            2048,
+            2048
+          ]
+        },
+        "BaseColor": {
+          "full_pixel_data_match": true,
+          "mip_levels_below_base": 0,
+          "native_rgba8_sha256": "4b6173b876b1027e42d948c6fb3045e8596409af20a7b3b1ad77f6d16d5121ac",
+          "resource": "res://textures/TEX_URB_Plaster_Painted_001_BaseColor.png",
+          "size": [
+            2048,
+            2048
+          ]
+        },
+        "NormalGL": {
+          "full_pixel_data_match": true,
+          "mip_levels_below_base": 0,
+          "native_rgba8_sha256": "8424770415eb5e6457ae3440e54893b7c975198aff16ec0f193d701c96c92599",
+          "resource": "res://textures/TEX_URB_Plaster_Painted_001_NormalGL.png",
+          "size": [
+            2048,
+            2048
+          ]
+        },
+        "Roughness": {
+          "full_pixel_data_match": true,
+          "mip_levels_below_base": 0,
+          "native_rgba8_sha256": "94db3a00b102b842f91f7a9189e0d0c08b78339d34fa17cb6c2f86d6c72ab46d",
+          "resource": "res://textures/TEX_URB_Plaster_Painted_001_Roughness.png",
+          "size": [
+            2048,
+            2048
+          ]
+        }
+      }
+    }
+  ],
+  "negative_controls": {
+    "K-ASPHALT-001": {
+      "wrong_roughness_binding_refused": true,
+      "wrong_uv_scale_refused": true
+    },
+    "K-BRICK-001": {
+      "wrong_roughness_binding_refused": true,
+      "wrong_uv_scale_refused": true
+    },
+    "K-CONCRETE-001": {
+      "wrong_roughness_binding_refused": true,
+      "wrong_uv_scale_refused": true
+    },
+    "K-PLASTER-001": {
+      "wrong_roughness_binding_refused": true,
+      "wrong_uv_scale_refused": true
+    }
+  },
+  "pass": true,
+  "post_import_digest_audit_pass": true,
+  "pre_tag": "exact saved standalone review zips",
+  "schema": 1,
+  "scope": "cold shared Godot material import and CPU readback ONLY; no draw, GPU, map placement, approval or baseline integration"
+}
