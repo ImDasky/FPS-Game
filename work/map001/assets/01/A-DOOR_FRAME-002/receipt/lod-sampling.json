@@ -1,0 +1,31 @@
+{
+  "algorithm": "Unique native vertices, all triangle centroids and all edge midpoints; nearest point on opposite native triangle mesh. Tested both directions.",
+  "switch_m": 9.0,
+  "projects_to": "Perspective pixel estimate only: 1920px wide, horizontal FOV 90deg, central ray.",
+  "Frame": {
+    "Near→Far": {
+      "n": 7958,
+      "p95_mm": 0.2708004030864686,
+      "worst_mm": 1.4000004157423973
+    },
+    "Far→Near": {
+      "n": 2486,
+      "p95_mm": 0.311086158035323,
+      "worst_mm": 1.39999995008111
+    },
+    "max_projected_distance_px_at_switch": 0.14933337767918903
+  },
+  "Buffers": {
+    "Near→Far": {
+      "n": 1806,
+      "p95_mm": 0.40296409861184657,
+      "worst_mm": 0.47578243538737297
+    },
+    "Far→Near": {
+      "n": 438,
+      "p95_mm": 0.39571980596520007,
+      "worst_mm": 0.4017708415631205
+    },
+    "max_projected_distance_px_at_switch": 0.05075012644131978
+  }
+}

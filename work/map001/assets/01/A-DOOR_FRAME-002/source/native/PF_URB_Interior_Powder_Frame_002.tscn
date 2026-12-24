@@ -1,0 +1,66 @@
+[gd_scene load_steps=13 format=3]
+[ext_resource type="Script" path="frame_mesh.gd" id="f"]
+[ext_resource type="Script" path="pads_mesh.gd" id="p"]
+[ext_resource type="StandardMaterial3D" path="material/MAT_Frame_Powder.tres" id="coat"]
+[ext_resource type="StandardMaterial3D" path="material/MAT_Frame_Buffer.tres" id="rubber"]
+[sub_resource type="PrimitiveMesh" id="fn"]
+script = ExtResource("f")
+[sub_resource type="PrimitiveMesh" id="ff"]
+script = ExtResource("f")
+distant = true
+[sub_resource type="PrimitiveMesh" id="pn"]
+script = ExtResource("p")
+[sub_resource type="PrimitiveMesh" id="pf"]
+script = ExtResource("p")
+distant = true
+[sub_resource type="BoxShape3D" id="jamb_skin"]
+size = Vector3(0.0077, 2.224, 0.155)
+[sub_resource type="BoxShape3D" id="jamb_stop"]
+size = Vector3(0.0163, 2.2163, 0.0184)
+[sub_resource type="BoxShape3D" id="head_skin"]
+size = Vector3(1.2326, 0.0077, 0.155)
+[sub_resource type="BoxShape3D" id="head_stop"]
+size = Vector3(1.2, 0.0163, 0.0184)
+[node name="TwoSidedFoldedInteriorCasing" type="Node3D"]
+metadata/id = "A-DOOR_FRAME-002"
+metadata/datum = "lower-left rear of 1248 × 2224 mm raw rough opening in 150 mm partition, origin on finished floor; final clear 1200 × 2200 mm"
+metadata/role = "static architectural frame only; no door leaf, action, lock or live-map changes"
+[node name="Near" type="Node3D" parent="."]
+[node name="Frame" type="MeshInstance3D" parent="Near"]
+mesh=SubResource("fn")
+material_override=ExtResource("coat")
+visibility_range_end = 9.0
+[node name="Buffers" type="MeshInstance3D" parent="Near"]
+mesh=SubResource("pn")
+material_override=ExtResource("rubber")
+visibility_range_end = 9.0
+[node name="Far" type="Node3D" parent="."]
+[node name="Frame" type="MeshInstance3D" parent="Far"]
+mesh=SubResource("ff")
+material_override=ExtResource("coat")
+visibility_range_begin = 9.0
+[node name="Buffers" type="MeshInstance3D" parent="Far"]
+mesh=SubResource("pf")
+material_override=ExtResource("rubber")
+visibility_range_begin = 9.0
+[node name="CollisionOutsideClear" type="StaticBody3D" parent="."]
+collision_layer=1
+collision_mask=0
+[node name="LeftSkin" type="CollisionShape3D" parent="CollisionOutsideClear"]
+position=Vector3(0.00385,1.112,0.075)
+shape=SubResource("jamb_skin")
+[node name="RightSkin" type="CollisionShape3D" parent="CollisionOutsideClear"]
+position=Vector3(1.24415,1.112,0.075)
+shape=SubResource("jamb_skin")
+[node name="HeadSkin" type="CollisionShape3D" parent="CollisionOutsideClear"]
+position=Vector3(0.624,2.22015,0.075)
+shape=SubResource("head_skin")
+[node name="LeftStop" type="CollisionShape3D" parent="CollisionOutsideClear"]
+position=Vector3(0.01585,1.10815,0.0629)
+shape=SubResource("jamb_stop")
+[node name="RightStop" type="CollisionShape3D" parent="CollisionOutsideClear"]
+position=Vector3(1.23215,1.10815,0.0629)
+shape=SubResource("jamb_stop")
+[node name="HeadStop" type="CollisionShape3D" parent="CollisionOutsideClear"]
+position=Vector3(0.624,2.20815,0.0629)
+shape=SubResource("head_stop")

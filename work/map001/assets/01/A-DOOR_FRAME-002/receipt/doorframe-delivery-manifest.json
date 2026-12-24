@@ -1,0 +1,333 @@
+{
+  "id": "A-DOOR_FRAME-002",
+  "human_name": "Powder-coated two-sided interior partition frame",
+  "map": "Urban Conflict 001",
+  "category": "A / door-frame",
+  "status": "VALIDATING; original native candidate, not credited as integrated, human review remains async",
+  "installation": "Copy source/native tree unchanged into working branch such as work/map001/assets/01/A-DOOR_FRAME-002/; instance PF_URB_Interior_Powder_Frame_002.tscn on 150 mm wall. Relative dependencies exercised in two clean roots, including unrelated deeper path. No live map/main changes.",
+  "original_scope": "1.248×2.224m rough; true clear 1.2×2.2m; steel surround, three folded members meeting at miters and three visible closed buffers; no door leaf or mechanism. Manifold 1.4mm sheet. Two active surf. 3252/972 total near/far triangles; switch 9m. Six static boxes avoid clear aperture.",
+  "source": "Original editable native procedural geometry and PNG manufacture scripts. Asset-local original finite-domain powder coating in maps; no new K completion; three small original PNGs total 268641 bytes. No new LFS-covered binary.",
+  "dependencies": "Core Godot 4.8 engine only; original three 512² maps relative + native material pair. Optional Cycles receiver uses pinned pre-existing plaster/concrete scans (no added maps from donor, see optional-receiving-lock.json).",
+  "review": "Independent receipt agrees all 25 true aperture rays clear, 9/9 shoulder/head wrong rays encounter frame. Native three true CharacterBody3D trajectories succeed and both near-shoulder negatives encounter actual frame. Correct native tangent and mipmap transfer, separate from target-GPU rendering.",
+  "visual": "Actual native mesh/normal/UV transferred to Blender 4.3 CPU Cycles, working once received. 13 is real 1.55m complete framing at 176 spp, 14 real inner miter, 06 true folded section; no GPU-game screenshot claim.",
+  "primary": "preview/actual-interior-door-frame.webp",
+  "do_not_count": "No independent game performance, full map environment or 90/100 art ruling, destructive interaction, multiplayer validation or main release claim.",
+  "per_file": {
+    "native": [
+      {
+        "path": "source/native/PF_URB_Frame_150mm_Receiver_Test_002.tscn",
+        "bytes": 1745,
+        "sha256": "9f68f851fa73e40d3552f40d694ed2224a0ed3cb12ba15e09b57c0472456c8a2"
+      },
+      {
+        "path": "source/native/PF_URB_Interior_Powder_Frame_002.tscn",
+        "bytes": 2980,
+        "sha256": "d746031d2d13b641de7a7ab806ab49df13482df688376e79307ad4b8ae6238e9"
+      },
+      {
+        "path": "source/native/frame_mesh.gd",
+        "bytes": 6453,
+        "sha256": "a267ad786220b9e2ea31abff6049282094454bcba2aa17998c053ec51bddea2c"
+      },
+      {
+        "path": "source/native/material/MAT_Frame_Buffer.tres",
+        "bytes": 227,
+        "sha256": "ba449990249b58a2c22fe2b4c6ac5946ce2c13ae001e233711fb28c102c2bd04"
+      },
+      {
+        "path": "source/native/material/MAT_Frame_Powder.tres",
+        "bytes": 673,
+        "sha256": "9f9a11f8ffee6eb260c517a5d6855770a7322de747466c0ac69f676787512f39"
+      },
+      {
+        "path": "source/native/material/TEX_Frame_Powder_BaseColor.png",
+        "bytes": 3457,
+        "sha256": "e020f08bfcb6a7232fb5b711f2d0b9df88c7e0e8ec55a44991410266468ae434"
+      },
+      {
+        "path": "source/native/material/TEX_Frame_Powder_BaseColor.png.import",
+        "bytes": 1139,
+        "sha256": "155e31e3760f0b90525c4b92dd9098b5e6ce7e6bb2c5b69f89fbe300400137ca"
+      },
+      {
+        "path": "source/native/material/TEX_Frame_Powder_NormalGL.png",
+        "bytes": 212287,
+        "sha256": "ae5303701b9040e10f7112c43fc0e987d00bedbe4be37f7f604b86c10924b7fa"
+      },
+      {
+        "path": "source/native/material/TEX_Frame_Powder_NormalGL.png.import",
+        "bytes": 1135,
+        "sha256": "cb35e5b20feda84722d84dcca23dde2c9ffb28b25667167472f0f19daac98e5e"
+      },
+      {
+        "path": "source/native/material/TEX_Frame_Powder_Roughness.png",
+        "bytes": 52897,
+        "sha256": "0ddfc937f6efd8ec3da7f207d0bc9888a30eda42e0d19cfdcc9b0465fcd67505"
+      },
+      {
+        "path": "source/native/material/TEX_Frame_Powder_Roughness.png.import",
+        "bytes": 1139,
+        "sha256": "8835f350baf50c682f7b64e2bb7a2c01f8dfae32908a5f46f537b2c67a500055"
+      },
+      {
+        "path": "source/native/pads_mesh.gd",
+        "bytes": 2229,
+        "sha256": "e675e0aeb3e906402189166a628e1544541c890da6c83bec8b5b3a45ccf4b2b2"
+      }
+    ],
+    "editable_source_and_doc": [
+      {
+        "path": "BRIEF.md",
+        "bytes": 701,
+        "sha256": "e988ee5e11cf68cde6d994f2eefbdf686acda69ec1d25c08a2368832323f6459"
+      },
+      {
+        "path": "source/README.md",
+        "bytes": 7167,
+        "sha256": "2b72cfa882b3a7eb4bb1f37677983af9f66cf1540f074a1db72491e175974378"
+      },
+      {
+        "path": "source/coating.py",
+        "bytes": 4256,
+        "sha256": "797ac8fa58fde7cd0b6573956df99eb0621eabbdc95b48d66674d0babed0a085"
+      },
+      {
+        "path": "source/compare_restore.py",
+        "bytes": 2058,
+        "sha256": "be83816bcf77d5028756b59931f22706f5232b2665b284294aec80877cf64ff9"
+      },
+      {
+        "path": "source/compare_views.py",
+        "bytes": 1622,
+        "sha256": "29db9cc8bf18b7d8331da4b1b8a302c62fe1674c8c997dbe070e48963e67adc3"
+      },
+      {
+        "path": "source/compose_preview.py",
+        "bytes": 1215,
+        "sha256": "68e48f662a428ea75761e202efd5778f5e17c59c7626a5db2839836bbd7e94ad"
+      },
+      {
+        "path": "source/film_periodicity.py",
+        "bytes": 1393,
+        "sha256": "e3865698b3915b0ee6d1408fc7c7cfb0e478a015a3817e4554c1a7ade3cc66dc"
+      },
+      {
+        "path": "source/independent_gate.py",
+        "bytes": 2751,
+        "sha256": "b8024ee25d2c9030daa5e1e08e767c3f63ec793814431ea2377379a7f3b77b45"
+      },
+      {
+        "path": "source/lod_probe.py",
+        "bytes": 1487,
+        "sha256": "9d972b66c3a1e57a23ff1b6e99a1d9de16f7cb3273108b2f8576b9cb931ce1e9"
+      },
+      {
+        "path": "source/manifest.py",
+        "bytes": 3380,
+        "sha256": "a9b78df296cf94be20f7a52ccd1dcc2a566fbe59c950c72e0b3984bde4059acd"
+      },
+      {
+        "path": "source/optional-receiving-lock.json",
+        "bytes": 1698,
+        "sha256": "5f1bcd602d08acc9e84b008b84497962efe9f169c239f367a7d4176b70409b65"
+      },
+      {
+        "path": "source/project.fixture",
+        "bytes": 129,
+        "sha256": "ad8ccd8683e61ba165d63634aad6215cb25ded9c5b6fde8fb9b0ff236a96c249"
+      },
+      {
+        "path": "source/qa.gd",
+        "bytes": 10171,
+        "sha256": "835f1a189e74638e828ec34fefcb6239eb2dab2fd62e754c11d84983278abcf1"
+      },
+      {
+        "path": "source/qa_channels.gd",
+        "bytes": 2280,
+        "sha256": "b5fd59e81b5c581a18ee767d9f563e92c806e313a3d7ced39cf4eaddb5ef992b"
+      },
+      {
+        "path": "source/qa_tangents.gd",
+        "bytes": 1926,
+        "sha256": "c42919cd72cccdebf0c59642f8b09c3116b3ebc6a1384f1b8f148ab782a468c2"
+      },
+      {
+        "path": "source/render.py",
+        "bytes": 9682,
+        "sha256": "aabcc60983658d3d96aa84201def65def94c55500f6ace3f1b6e2b34064ea9df"
+      },
+      {
+        "path": "source/stage.py",
+        "bytes": 854,
+        "sha256": "d3741481be57f4e7f0da2d8070e62322773afa2a21487f6ffd54e7fdac8d7b21"
+      },
+      {
+        "path": "source/stage_companion_scans.py",
+        "bytes": 730,
+        "sha256": "0e624afd0e1030c7349327039390b6daf7c0a8d463c9384ad9d2eb1412e1ca69"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "receipt/native-frame.json",
+        "bytes": 4421,
+        "sha256": "90bd2262fa5725227285c8fb1e3a9f306f632aad969510f84bb2147922837bd3"
+      },
+      {
+        "path": "receipt/native-material.json",
+        "bytes": 1442,
+        "sha256": "8c1e0afebf3417279230db9e7e3b4db7d2fdb62826f2df4a375da6489ff65846"
+      },
+      {
+        "path": "receipt/native-tangents.json",
+        "bytes": 1364,
+        "sha256": "2983200f85349bc40a5422df21ef86573ee916c6e2dd7146285e81a6cd535e73"
+      },
+      {
+        "path": "receipt/cold-import.log",
+        "bytes": 2792,
+        "sha256": "703599ac95eec9408c74b93d835547e700c2349500ebd8b6cadcf35879d626d7"
+      },
+      {
+        "path": "receipt/clean-receiving-parity.json",
+        "bytes": 1552,
+        "sha256": "6ba19dbab6d36ab1a21bfe44217bddaec90aef1896b6a9f441d5d294858805b0"
+      },
+      {
+        "path": "receipt/independent-geometry.json",
+        "bytes": 2744,
+        "sha256": "56d455ee0fac074a956ea6774962ed880a3619cdfdcb07d89e35499b218e2d62"
+      },
+      {
+        "path": "receipt/lod-sampling.json",
+        "bytes": 915,
+        "sha256": "e5ee9e00b780da50e55e7db83522aa5d7487d7db79058506d1cb1a4e5d6e93f9"
+      },
+      {
+        "path": "receipt/coating-source.json",
+        "bytes": 741,
+        "sha256": "7659eedf18d0d3c6bde831287d094e8699ebc03007a099d69f12c91431a85cfc"
+      },
+      {
+        "path": "receipt/film-tiling.json",
+        "bytes": 1282,
+        "sha256": "981a9951f59d0363ef3713c22a59e0a9602dcb5d9719c244bda23b26693901d8"
+      },
+      {
+        "path": "receipt/visual-comparison.json",
+        "bytes": 1954,
+        "sha256": "ce8f5b323fce241115c42636ee03322dd62c159d3654c9b063ec558758dcbf02"
+      },
+      {
+        "path": "receipt/independent-review.json",
+        "bytes": 1370,
+        "sha256": "79248c90ec20de606c5876b7ac19ff60eed594fffefb8857aba2cc129cf73a5c"
+      },
+      {
+        "path": "receipt/frozen-runtime.json",
+        "bytes": 2217,
+        "sha256": "31decd2c950d725f822cd089bd94382b449a37ebf710eb599a4e175a200a9507"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "preview/01-installed-player-eye.png",
+        "bytes": 519069,
+        "sha256": "941f8a54ff2ca2b72471dab719c2e795de710860b0332e9538070d2c7609ce9c"
+      },
+      {
+        "path": "preview/02-front-fold-and-miter.png",
+        "bytes": 569309,
+        "sha256": "ee484fedd3bbf0ee7bcddfd82be32f85d3100d71482f3197fb0e8a9c5169c87f"
+      },
+      {
+        "path": "preview/03-reverse-buffer-and-rabbet.png",
+        "bytes": 431550,
+        "sha256": "fe5695e8dde19a4786dd7309d477641f53e89dba4999b3c1e7ee8d07c0ee3f57"
+      },
+      {
+        "path": "preview/04-same-miter-clay.png",
+        "bytes": 564998,
+        "sha256": "264922d8c02a8b4446e5cc9db20714ea75410cf635a787a35dbcbf5fe44f29d5"
+      },
+      {
+        "path": "preview/05-same-miter-flat-negative.png",
+        "bytes": 554200,
+        "sha256": "ffc82439476da59b7fffdf8db3851986a54a979cf05513d23b17e8d1471d1db0"
+      },
+      {
+        "path": "preview/06-floor-end-physical-sheet.png",
+        "bytes": 339339,
+        "sha256": "6ffd39e39a749967e56aec2d0abda76836551e7f0ed4d07f708426d0f308f04e"
+      },
+      {
+        "path": "preview/07-floor-end-topology.png",
+        "bytes": 317970,
+        "sha256": "0206ae1d0eb113fdd256b580f8862793cbb6a8ab90711775d4c966ec75718e6d"
+      },
+      {
+        "path": "preview/08-wall-face-seated.png",
+        "bytes": 466204,
+        "sha256": "a612d9a342cf3d53ad344099664362f92fb8bc033a7815753c2dc6cdd1d5566a"
+      },
+      {
+        "path": "preview/09a-wrong-5mm-buried-rear.png",
+        "bytes": 460026,
+        "sha256": "ca4a5dbb996eabce052393228fe7a5ec71682637d0e9a8c4ceea150862a2db7b"
+      },
+      {
+        "path": "preview/09b-wrong-5mm-floated-rear.png",
+        "bytes": 472416,
+        "sha256": "4fe412e0e166216947eb2c2c816b76adc48a37de6a9fc05fdd5765ddebf512fe"
+      },
+      {
+        "path": "preview/10-installed-clearance-capsule-scale.png",
+        "bytes": 517181,
+        "sha256": "a8441cfca527755fe95cb2c30ad675da6124d42a879948dbf64aa0d5394ffb6e"
+      },
+      {
+        "path": "preview/11-actual-powder-shoulder-window.png",
+        "bytes": 414072,
+        "sha256": "75a04e5c831bf2e65bac2e82889b953ebd956f369a5fab4362654c6d2bc510b7"
+      },
+      {
+        "path": "preview/12-same-frame-flat-film.png",
+        "bytes": 412610,
+        "sha256": "e7965c9738446352a8e630167f1847043890cccb4179263f0f9a1545bbdaf967"
+      },
+      {
+        "path": "preview/13-full-installed-at-player-scale.png",
+        "bytes": 527741,
+        "sha256": "c15a0070dec7b60fbefec225d2161dda6f315086974579111dd917b382fe95c4"
+      },
+      {
+        "path": "preview/14-from-inside-formed-head-and-jamb.png",
+        "bytes": 578418,
+        "sha256": "0d7158677df377837ead05ee8ab47cbd0fa21db67cb220262e5b2de47c9cfa42"
+      },
+      {
+        "path": "preview/actual-interior-door-frame.webp",
+        "bytes": 38116,
+        "sha256": "524808ad30908334bcec49ccb9f26bf0a09c8b076e9db9b9d703fabafe8e70d6"
+      }
+    ]
+  },
+  "counts": {
+    "native": {
+      "files": 12,
+      "bytes": 286361
+    },
+    "editable_source_and_doc": {
+      "files": 18,
+      "bytes": 53500
+    },
+    "receipts": {
+      "files": 12,
+      "bytes": 22794
+    },
+    "evidence": {
+      "files": 16,
+      "bytes": 7183219
+    }
+  }
+}
