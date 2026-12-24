@@ -1,0 +1,23 @@
+# D-SIDEWALK-003 · shopfront threshold paving
+
+**New original native modular artwork.** A distinct straight commercial frontage with staggered large cast-concrete panel lanes and a narrower four-piece dressed limestone edge strip. Not the original D-SIDEWALK-001 two-panel slab, previous herringbone experiment, or a full road junction. All visual panels and joints are actual physical mesh shapes. No real-world construction, safety, accessibility, or urban infrastructure engineering is asserted.
+
+The 1.8 m-wide playing strip occupies original local x=.20..2.0 and runs four metres from z=0 to -4, with the same +.10 m nominal visual/proxy datum. The curb owns the remaining .20 m of the existing sidewalk pocket; the original curb and sidewalk share a node origin. Place this prefab at that same origin, not x+.20. Adjacent standard half-joint is kept as an actual recessed bed strip at y=.092; a regular 7 mm visible internal seam. All panels have genuine vertical faces and narrow real edge bevels, with selective local edge indentations. Main flat dressed panel tops are not claimed as fully displaced photogrammetric scans. Staggered transverse joints are physical; no herringbone texture masquerades as geometry. Finish and silhouettes remain subject to independent visual review.
+
+The exported optional continuous `create_walk_proxy` is a normal game-only static proxy matching the existing receiving strip. Disable when another appropriate game proxy already owns the intended walk surface. No gameplay, spawns, routes, navigation or real site changed by this asset. Near and far generated visual mesh resources are shared by compatible instances; no per-frame computation or shipping generated base64 mesh. Default near range ends at 16 metres; far up to 95 metres. Actual target hardware costs remain unmeasured.
+
+## Materials and source
+
+`source/shopfront_threshold.gd` is the original editable native generator. `source/D-SIDEWALK-003.tscn` requires *existing exact verified* `res://MAT_URB_Sidewalk_ConcreteShared.tres`, `res://MAT_URB_Curb_Limestone.tres`, and `res://MAT_URB_Sidewalk_Joint.tres`. Do not substitute gray fallback materials if missing. `shared-dependencies.json` enumerates exact original source resource paths, size and SHA.
+
+The recovered cast-concrete material is original project Concrete040 PBR. Dressed limestone uses the original D-CURB-001 licensed shared atlas, derived from Poly Haven Medieval Blocks 05 (Rob Tuytel, CC0), with the existing 4-band mapping and metric texel pitch retained on narrow top course. Actual stone underfloor faces and seam beds remain distinct original resource roles. No original GLB, archived source Blender binary or shared texture images are copied into this deliverable. No real infrastructure or recovered missing asset is claimed.
+
+The native proof host reuses D-SIDEWALK-001, D-CURB-001 and D-ROAD-001 exact existing models and PBR. Original Asphalt033 on the road fixture is proof-only. The nested source-only host needs the three known material resources and their verified textures; no original game model GLBs. Actual CPU Blender readback consumes the native triangle arrays, masks and real original material images only; not a Godot graphics capture and not proof of full-map installation.
+
+## Verify
+
+`tests/validate.gd` native detached tests: 108 actual grade rays across three consecutive bays, seven directly projected visual bed heights at .092m in both LODs, genuine slab top contacts, visual bounds, deliberate +20mm laterally shifted negative, four cross-module capsule routes (76 physics samples each), UV/tangent validity and small authoring-repack proof.
+
+A first topology read found degenerate collinear bevel transitions at fully fixed outside boundaries. R2 retains exact original exterior X/Z and grade and removes open edge pairings. `tests/audit.py` checks both LODs: seven concrete closed shells, four stone shells, sixteen closed bed prisms. Shared touching faces of the intentional bed grid are assigned by original prism bounds and outward normal; no two bed cells overlap positive volume. No in-game multiplayer or structural load proof implied.
+
+`tests/asset_only.gd` verifies relative script/prefab linkage under the intended repository destination, original material identity across both LODs, actual texture decodes, cached reusable scene reopen, and no prior GLB needed by the native prefab. `tests/render.py` renders actual receiver geometry with original maps and matched neutral straight-source and lifted negative reference views. No count increase unless all required production/quality gates are satisfied. Preserve known source dependencies and visual holds; awaiting actual target engine pixels and full map placement.

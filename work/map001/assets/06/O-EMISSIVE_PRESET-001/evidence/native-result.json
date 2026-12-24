@@ -1,0 +1,32 @@
+{
+  "asset_id": "O-EMISSIVE_PRESET-001",
+  "display": "headless",
+  "engine": "4.8-stable (official)",
+  "failures": [],
+  "observations": {
+    "actual_coupon_mesh_geometry_uv_normals": {
+      "bounds_m": "[P: (-0.202, -0.066, 0.0), S: (0.404, 0.132, 0.01)]",
+      "triangles": 76
+    },
+    "actual_source_albedo": [
+      0.529999971389771,
+      0.524999976158142,
+      0.490000009536743
+    ],
+    "deliberate_high_emission_rejected_against_low_preset": {
+      "source_original": 0.219999998807907,
+      "wrong": 1.60000002384186
+    },
+    "emissive_colour_neutral_and_low_preset": {
+      "colour": [
+        0.810000002384186,
+        0.790000021457672,
+        0.740000009536743
+      ],
+      "multiplier": 0.219999998807907,
+      "operator": 0
+    }
+  },
+  "pass": true,
+  "scope": "Actual standalone native opaque material binding, parameters, explicit material duplicates/off/overbright negative, diagnostic coupon fit and no Light3D or collision. No real native display, brightness measurement, emissive GI, signage or gameplay claim."
+}

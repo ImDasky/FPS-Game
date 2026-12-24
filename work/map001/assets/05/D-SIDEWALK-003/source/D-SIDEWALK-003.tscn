@@ -1,0 +1,12 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="shopfront_threshold.gd" id="1"]
+[ext_resource type="Material" path="res://MAT_URB_Sidewalk_ConcreteShared.tres" id="2"]
+[ext_resource type="Material" path="res://MAT_URB_Curb_Limestone.tres" id="3"]
+[ext_resource type="Material" path="res://MAT_URB_Sidewalk_Joint.tres" id="4"]
+
+[node name="SM_URB_ShopfrontThresholdPaving_003" type="Node3D"]
+script = ExtResource("1")
+concrete = ExtResource("2")
+limestone = ExtResource("3")
+bed = ExtResource("4")
