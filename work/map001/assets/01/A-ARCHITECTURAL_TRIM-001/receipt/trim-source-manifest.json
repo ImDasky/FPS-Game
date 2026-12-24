@@ -1,0 +1,180 @@
+{
+  "id": "A-ARCHITECTURAL_TRIM-001",
+  "revision": "R2 source-only candidate",
+  "scope": "Original half-metre shopfront pilaster base shoe. Godot 4.8 headless cold import, isolated native submesh plus held real V7 fit. CPU Blender 4.3.2 104 samples, matched actual examined meshes, not an in-game screenshot/acceptance. Candidate NOT integrated or art-approved; no changes to main.",
+  "upstream_seed": "ImDasky/FPS-Game@f6be5e1ba9b5a946ec475ac2424c33b4089506b5",
+  "dependencies": {
+    "runtime": {
+      "archive": "Map001-K-CONCRETE-001-Concrete040-review.zip",
+      "sha256": "f2b45a5deab924c647a07a199b09a456a6a4eb2d6d81ad20313ed25dca941861",
+      "files": {
+        "production/MAT_URB_Concrete_Cast_001.tres": "159433deb628f69d17aed961e008c7e8cdbf0363b1ca5fed6f20bb3da5701927",
+        "production/textures/TEX_URB_Concrete_Cast_001_AO.png": "ef97602421c7ab47d15be5c9e80586b927c69b8800ff098e42aea3da88885b25",
+        "production/textures/TEX_URB_Concrete_Cast_001_AO.png.import": "d42e348ef09f5e13f4ffd9f55631671a50728f58458c69df33eb3ea6ce402bfc",
+        "production/textures/TEX_URB_Concrete_Cast_001_BaseColor.png": "36a1a1ae05b7f6f7021b89a6a5f89d990e6eb395e922ce9d076397b55e15e142",
+        "production/textures/TEX_URB_Concrete_Cast_001_BaseColor.png.import": "b47b73c12fb6764ed107bf29ad16de8764b2f6e43cb781d6b0a4a2606d5ca7ff",
+        "production/textures/TEX_URB_Concrete_Cast_001_NormalGL.png": "9248761505af800b948f4c654246a432711903379d24e096d244ce3a4b791bab",
+        "production/textures/TEX_URB_Concrete_Cast_001_NormalGL.png.import": "a07b4d4c54ab72aa71c041810b6050d04226e3607d20f3644fddc77d87aa3736",
+        "production/textures/TEX_URB_Concrete_Cast_001_Roughness.png": "997f26f4e6ac9ae580ba6e517f9dd4989f1fc52d955fd48b5b2f910f9b6f36a5",
+        "production/textures/TEX_URB_Concrete_Cast_001_Roughness.png.import": "e48cd9710a76864300f6834d6cde65c06f116869d0d0365c8c10a0e823142f7c"
+      },
+      "license": "ambientCG Concrete040, CC0. Original authored architecture is separate from this scanned material.",
+      "metres_per_tile": 1.4,
+      "scope": "Four canonical registered runtime maps only (including approved RGB8 NormalGL); no texture substitution or regenerated maps."
+    },
+    "fit_only": {
+      "archive": "A-WALL-002-V7-Detached-Review.zip",
+      "sha256": "5f7395fd7ec3b6370b2bed40b378ab7c48ade35e3d18a9316502a97b7b5b6d06",
+      "runtime_dependency": false
+    }
+  },
+  "source": [
+    {
+      "path": "source/README.md",
+      "bytes": 4646,
+      "sha256": "1ea70249db5d6a59a255f3bfd0ea75d5d2fb5abe4d30b504ab7e3beee8dcbef2"
+    },
+    {
+      "path": "source/lod_probe.py",
+      "bytes": 1290,
+      "sha256": "2a61fb3cf9058369496a47524572d5c11c07ebf9c24b8cc050dfa756f0782b4e"
+    },
+    {
+      "path": "source/native/PF_URB_Shopfront_Pilaster_Base_050_001.tscn",
+      "bytes": 1200,
+      "sha256": "a0a2951e98ce42eda44a2c18a1b0addfdcaef5544551bba8bf700961b0f122c5"
+    },
+    {
+      "path": "source/native/SM_URB_Shopfront_Pilaster_Base_050_001.tres",
+      "bytes": 222,
+      "sha256": "891d832a05d886b737f5c08f57f659c63b28d34c3e2b5fc3bdba156ee6f0df1c"
+    },
+    {
+      "path": "source/native/SM_URB_Shopfront_Pilaster_Base_050_001_LOD1.tres",
+      "bytes": 240,
+      "sha256": "d373190587ac8f64ea38eb5d6e4568db08900b315f7bcab8376a782b718a20ae"
+    },
+    {
+      "path": "source/native/shopfront_shoe_mesh.gd",
+      "bytes": 6599,
+      "sha256": "011a80967a37bc6f8def4f6bd5467d19f869477b9d98b2f352e9cc8d3e00c313"
+    },
+    {
+      "path": "source/project.fixture",
+      "bytes": 130,
+      "sha256": "2b930a8e155b292349290c0bb29d5a2077f98e9fe9c244aeff8cb0c830f4d219"
+    },
+    {
+      "path": "source/qa.gd",
+      "bytes": 4640,
+      "sha256": "b699992fab14fe09227fc42d2e9f714ea1d99d966faf9ae3165cd768c1c869f2"
+    },
+    {
+      "path": "source/render_cpu.py",
+      "bytes": 7168,
+      "sha256": "d83e41851a66437d101bdbfffe750b4bd8c2567372dca97cfb5146b8b2d0fd37"
+    },
+    {
+      "path": "source/shared-material.lock.json",
+      "bytes": 1650,
+      "sha256": "3a0cdb139e8322a852f2d2748e979df2d42ffbfc032bfbaae673aa119f6de8c7"
+    },
+    {
+      "path": "source/stage_fixture.py",
+      "bytes": 2029,
+      "sha256": "8f46063f4660229068eee45b246797b50396aa179abc8b904d097b640c1d7a50"
+    },
+    {
+      "path": "source/uv_metric.py",
+      "bytes": 1050,
+      "sha256": "60332c9909daabbfce48ae58a47b31380964088de9525c82ddb75b1ebe11a58a"
+    },
+    {
+      "path": "source/wall_fit.gd",
+      "bytes": 3357,
+      "sha256": "89ac1091716b857fb0e7049ac7bceb44e8f241c97a8a3b5b0d0e588028738aa1"
+    }
+  ],
+  "receipts": [
+    {
+      "path": "receipt/final-cold-import.log",
+      "bytes": 4458,
+      "sha256": "147f1ed7d787552a51cfa09962ed36e0176b5b74104ed90dc0b097404034d559"
+    },
+    {
+      "path": "receipt/final-native.log",
+      "bytes": 1215,
+      "sha256": "c69f91306294f17727c6fc1fa97582a502a7c1b9b3e23336314b22cc85e6e3d4"
+    },
+    {
+      "path": "receipt/lod-distance.json",
+      "bytes": 423,
+      "sha256": "817d89da79bed912b76695a1a99bc699cf49ce861487f42250b7dc2f0c1f30bc"
+    },
+    {
+      "path": "receipt/matched-clay-control.json",
+      "bytes": 434,
+      "sha256": "e478e547ca0fc41b1a76ec88f537d3b5f7622045a72203cd5e48c3f960d7eaea"
+    },
+    {
+      "path": "receipt/native-receipt.json",
+      "bytes": 1655,
+      "sha256": "3d14e67cc269dc162c4fc5b969a6b031353c248b4ace7db1330c33c4789da344"
+    },
+    {
+      "path": "receipt/uv-stretch.json",
+      "bytes": 545,
+      "sha256": "4de26638a2fa5142c651a2ff23ace8ebeaefff6b64446ecfc066b21305c9c84b"
+    },
+    {
+      "path": "receipt/wall-fit.json",
+      "bytes": 6627,
+      "sha256": "130ce7816ba0a538db8c456f878a2966e84eaa8114cbbd30e3e0aed260b88c69"
+    }
+  ],
+  "visual": [
+    {
+      "path": "preview/01-finish.png",
+      "bytes": 515745,
+      "sha256": "49ea7258a42a81aafa93abed921cc9536afea7e4336efa49d03f4ba7f22f4bfa"
+    },
+    {
+      "path": "preview/02-clay.png",
+      "bytes": 396108,
+      "sha256": "7025015bebcea5108312af10db4e2b03e917b2f62ed8c661fe7e1e52189abee2"
+    },
+    {
+      "path": "preview/03-flat-negative.png",
+      "bytes": 381339,
+      "sha256": "8b8a3e9e0e3c6419a77c262aeed4b8719b8a6a680fa55ea49ef5ac931ddb386d"
+    },
+    {
+      "path": "preview/04-opposed-clay.png",
+      "bytes": 399802,
+      "sha256": "127c92cbd39048c940ff805683e017ac65a7643b00cb870dd5b7e50ea31716f2"
+    },
+    {
+      "path": "preview/05-opposed-finish.png",
+      "bytes": 522805,
+      "sha256": "0d125d17d0397d769e8a555810ed2115d81ad1491595d1d6767bce48da5f4d24"
+    },
+    {
+      "path": "preview/06-native-topology.png",
+      "bytes": 440358,
+      "sha256": "428095f137a8f717807b46b5c2fc8c3ed087c16293fb748f51ea77e390ab9669"
+    },
+    {
+      "path": "preview/07-wall-fit.png",
+      "bytes": 537300,
+      "sha256": "6b9186ff95d3e579b566fa1495189421900c4822a08a6d45974cd9924bfbf297"
+    },
+    {
+      "path": "preview/pilaster-shoe-actual.webp",
+      "bytes": 26522,
+      "sha256": "320582e56a1975ffd426eda291a98768cfe4215f9cf7f0287a11bd6151d2c1c8"
+    }
+  ],
+  "preview_note": "01 finish; 02 clay; 03 same-camera size-matched negative; 04 opposing clay; 05 opposing finish; 06 actual native topology; 07 actual V7 receiver with neutral seating gauge; 08 first-person height when available. At initial manifest creation 08 may still be rendering. All photos are CPU Blender companions, not native pixel proof.",
+  "primary_preview": "preview/pilaster-shoe-actual.webp",
+  "standard_3d_status": "HOLD / independent whole-asset art score and GPU/target-map checks outstanding. Only the revised concrete wrap independently passed in the sampled views."
+}

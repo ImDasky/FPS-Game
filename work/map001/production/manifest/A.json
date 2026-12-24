@@ -6009,7 +6009,7 @@
     "subcategory": "architectural-trim",
     "map": "Map_001",
     "baseline": true,
-    "description": "Reserve a distinct architectural trim configuration with a different physical function, construction or setting. Specify the exact non-duplicate design and reference before assignment.",
+    "description": "Original .5m shopfront pilaster base shoe, true modeled chamfer/ogee/quirk/recess, registered concrete finish; candidate held pending whole visual and engine graphics.",
     "assigned_agent": "01",
     "priority": 2,
     "dependencies": [
@@ -6018,7 +6018,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -6037,11 +6037,40 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
-    "texture_dependencies": [],
-    "prefab_references": [],
+    "review_history": [
+      {
+        "at": "2026-12-24T15:05Z",
+        "event": "VALIDATING",
+        "note": "Source and exact actual renders/receipts persisted. 3540/576 tris, corrected front p95 1.02:1, fresh native LOD/fit/wrong controls. No final art whole-asset gate, no GPU, external exact source archive not Git-integrated."
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-001/source/README.md",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-001/source/lod_probe.py",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-001/source/native/PF_URB_Shopfront_Pilaster_Base_050_001.tscn",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-001/source/native/SM_URB_Shopfront_Pilaster_Base_050_001.tres",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-001/source/native/SM_URB_Shopfront_Pilaster_Base_050_001_LOD1.tres",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-001/source/native/shopfront_shoe_mesh.gd",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-001/source/project.fixture",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-001/source/qa.gd",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-001/source/render_cpu.py",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-001/source/shared-material.lock.json",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-001/source/stage_fixture.py",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-001/source/uv_metric.py",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-001/source/wall_fit.gd"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-001/source/native/PF_URB_Shopfront_Pilaster_Base_050_001.tscn",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-001/source/native/SM_URB_Shopfront_Pilaster_Base_050_001.tres",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-001/source/native/SM_URB_Shopfront_Pilaster_Base_050_001_LOD1.tres",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-001/source/native/shopfront_shoe_mesh.gd"
+    ],
+    "texture_dependencies": [
+      "K-CONCRETE-001 exact archived runtime 4 maps; SHA manifest locked; not yet available as canonical Git receiving source"
+    ],
+    "prefab_references": [
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-001/source/native/PF_URB_Shopfront_Pilaster_Base_050_001.tscn"
+    ],
     "dimensions": null,
     "triangle_count": null,
     "texture_resolution": null,
@@ -6050,12 +6079,21 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "NATIVE_STAGING_PASS_SOURCE_DURABLE_ART_AND_MAIN_GATE_OPEN",
     "visual_quality_score": null,
-    "preview_paths": [],
+    "preview_paths": [
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-001/preview/01-finish.png",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-001/preview/02-clay.png",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-001/preview/03-flat-negative.png",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-001/preview/04-opposed-clay.png",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-001/preview/05-opposed-finish.png",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-001/preview/06-native-topology.png",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-001/preview/07-wall-fit.png",
+      "work/map001/assets/01/A-ARCHITECTURAL_TRIM-001/preview/pilaster-shoe-actual.webp"
+    ],
     "git_commit": null,
-    "licensing_provenance": null,
-    "usage_instructions": null,
+    "licensing_provenance": "Original architecture, ambientCG Concrete040 CC0 exact dependency; no extracted commercial assets.",
+    "usage_instructions": "Detached fit/native fixture only; V7 specific -18mm seating tested, no whole building or map.",
     "revision_history": []
   },
   {
