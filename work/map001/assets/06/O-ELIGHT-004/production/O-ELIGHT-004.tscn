@@ -1,0 +1,39 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="courtyard_path_shape.tscn" id="1_geometry"]
+[sub_resource type="CylinderShape3D" id="body_proxy"]
+height = 0.70
+radius = 0.075
+
+[node name="O_ELIGHT_004_CourtyardPathLuminaire" type="Node3D"]
+metadata/asset_id = "O-ELIGHT-004"
+metadata/pivot = "base centered at floor-visible seating datum Y=0; +Y up and +Z towards local receiver"
+metadata/output_scope = "static decorative courtyard visual asset and bounded local pool. Nonfunctional equipment; no global/game script."
+
+[node name="MoldedBodyAndOptic" parent="." instance=ExtResource("1_geometry")]
+
+[node name="PavementPool" type="SpotLight3D" parent="."]
+position = Vector3(0, 0.612, 0.109)
+rotation = Vector3(-2.39110108, 0, 0)
+light_color = Color(1,0.909,0.77,1)
+light_energy = 0.62
+light_specular = 0.27
+shadow_enabled = true
+shadow_bias = 0.026
+shadow_normal_bias = 0.39
+spot_range = 1.8
+spot_attenuation = 1.75
+spot_angle = 37.0
+spot_angle_attenuation = 0.98
+distance_fade_enabled = true
+distance_fade_begin = 7.0
+distance_fade_shadow = 5.0
+distance_fade_length = 3.0
+
+[node name="DecorativeBodyEnvelope" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="BodyVolume" type="CollisionShape3D" parent="DecorativeBodyEnvelope"]
+position = Vector3(0,0.35,0)
+shape = SubResource("body_proxy")

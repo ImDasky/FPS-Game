@@ -1,0 +1,82 @@
+[gd_scene load_steps=15 format=3]
+
+[ext_resource type="ArrayMesh" path="meshes/01_floor_seat_seal.obj" id="Mesh_0"]
+[ext_resource type="ArrayMesh" path="meshes/02_low_beveled_plinth.obj" id="Mesh_1"]
+[ext_resource type="ArrayMesh" path="meshes/03_tapered_decorative_body.obj" id="Mesh_2"]
+[ext_resource type="ArrayMesh" path="meshes/04_upper_body_retaining_ring.obj" id="Mesh_3"]
+[ext_resource type="ArrayMesh" path="meshes/05_rear_swept_optic_shield.obj" id="Mesh_4"]
+[ext_resource type="ArrayMesh" path="meshes/06_recessed_cream_underside.obj" id="Mesh_5"]
+[ext_resource type="ArrayMesh" path="meshes/07_visually_recessed_opal_optic.obj" id="Mesh_6"]
+[ext_resource type="ArrayMesh" path="meshes/08_spun_rounded_outer_shield.obj" id="Mesh_7"]
+[ext_resource type="ArrayMesh" path="meshes/09_thin_dark_cap_return.obj" id="Mesh_8"]
+
+[sub_resource type="StandardMaterial3D" id="PBR_0"]
+resource_name = "Bronze grey exterior powder-enamel"
+albedo_color = Color(0.324571399, 0.354199069, 0.347501149, 1)
+metallic = 0.14
+roughness = 0.46
+
+[sub_resource type="StandardMaterial3D" id="PBR_1"]
+resource_name = "Charcoal plinth seal"
+albedo_color = Color(0.21508199, 0.220916363, 0.212097513, 1)
+metallic = 0
+roughness = 0.77
+
+[sub_resource type="StandardMaterial3D" id="PBR_2"]
+resource_name = "Warm matte underside reflector"
+albedo_color = Color(0.701410718, 0.680704365, 0.618031424, 1)
+metallic = 0.05
+roughness = 0.53
+
+[sub_resource type="StandardMaterial3D" id="PBR_3"]
+resource_name = "Warm neutral recessed optic"
+albedo_color = Color(0.826657064, 0.803630987, 0.741905271, 1)
+metallic = 0
+roughness = 0.38
+emission_enabled = true
+emission = Color(0.592619373, 0.556393327, 0.473120623, 1)
+emission_energy_multiplier = 1.0
+
+[sub_resource type="StandardMaterial3D" id="PBR_4"]
+resource_name = "Dark satin retaining collar"
+albedo_color = Color(0.449203872, 0.466106575, 0.451667031, 1)
+metallic = 0.5
+roughness = 0.45
+
+[node name="OriginalCourtyardPathGeometry" type="Node3D"]
+
+[node name="Part_01_Floor_Seat_Seal" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_0")
+material_override = SubResource("PBR_1")
+
+[node name="Part_02_Low_Beveled_Plinth" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_1")
+material_override = SubResource("PBR_0")
+
+[node name="Part_03_Tapered_Decorative_Body" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_2")
+material_override = SubResource("PBR_0")
+
+[node name="Part_04_Upper_Body_Retaining_Ring" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_3")
+material_override = SubResource("PBR_4")
+
+[node name="Part_05_Rear_Swept_Optic_Shield" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_4")
+material_override = SubResource("PBR_0")
+
+[node name="Part_06_Recessed_Cream_Underside" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_5")
+material_override = SubResource("PBR_2")
+
+[node name="Part_07_Visually_Recessed_Opal_Optic" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_6")
+material_override = SubResource("PBR_3")
+
+[node name="Part_08_Spun_Rounded_Outer_Shield" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_7")
+material_override = SubResource("PBR_0")
+
+[node name="Part_09_Thin_Dark_Cap_Return" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Mesh_8")
+material_override = SubResource("PBR_4")

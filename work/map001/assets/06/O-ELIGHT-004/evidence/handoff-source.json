@@ -1,0 +1,164 @@
+{
+  "asset_id": "O-ELIGHT-004",
+  "revision": "R2: courtyard path luminaire; actual rear shield curved normals corrected only, positive signed volumes, bounded native floor receiver verified",
+  "repository_policy_pin": "f6be5e1ba9b5a946ec475ac2424c33b4089506b5",
+  "status": "VALIDATING: native structural/placement and clean relocation PASS; native visual, target map, performance, and independent score HOLD",
+  "direct_source": "The OBJ topology was computed directly from original parametric profiles; no preexisting binary read, extracted or re-encoded. Deterministic byte regeneration PASS. Canonical outputs contain no binary or encoded buffer.",
+  "filter_result": "All listed files unspecified; .glb AND .bin negative controls return lfs. None ignored.",
+  "negative_controls": [
+    "work/map001/assets/06/O-ELIGHT-004/negative_control.glb: filter: lfs",
+    "work/map001/assets/06/O-ELIGHT-004/negative_control.bin: filter: lfs"
+  ],
+  "suggested_repo_directory": "work/map001/assets/06/O-ELIGHT-004/",
+  "runtime": [
+    {
+      "path": "production/O-ELIGHT-004.tscn",
+      "bytes": 1353,
+      "sha256": "e18fae68a89ff3832b9c74738aeb9bee96cac4133858f49a7282905a46fcc5fc"
+    },
+    {
+      "path": "production/courtyard_path_shape.tscn",
+      "bytes": 3319,
+      "sha256": "381c4ac69ae0cc7b07866d6af94e9a95105503b847e29eb7479ebcd760e53cfa"
+    },
+    {
+      "path": "production/meshes/01_floor_seat_seal.obj",
+      "bytes": 56594,
+      "sha256": "89255e6c2fad02cc8f46a155bfe138b1cb49409bf284b491f662756a4ce039ca"
+    },
+    {
+      "path": "production/meshes/02_low_beveled_plinth.obj",
+      "bytes": 107910,
+      "sha256": "df41ee882d4c65076698d51809aebc05aad04f29831c528628e07eb40d9b9e7e"
+    },
+    {
+      "path": "production/meshes/03_tapered_decorative_body.obj",
+      "bytes": 162181,
+      "sha256": "b7efcac7a5527b264a32b95f57f2e5454e906e0a7280f7903c0a419985924d5b"
+    },
+    {
+      "path": "production/meshes/04_upper_body_retaining_ring.obj",
+      "bytes": 85420,
+      "sha256": "3ebd6529be5b47121f9dd94e45e2245d8fa6e9e97eae0dfe75a6a13b3dddb60e"
+    },
+    {
+      "path": "production/meshes/05_rear_swept_optic_shield.obj",
+      "bytes": 115199,
+      "sha256": "09128016035c64f9020dfe987518f0f6409f66149cf1867a7ac7314c6626433b"
+    },
+    {
+      "path": "production/meshes/06_recessed_cream_underside.obj",
+      "bytes": 115494,
+      "sha256": "a2ed51a8fcc46a0bc2c31438612292d546f94966de252b206286b6bfa6226785"
+    },
+    {
+      "path": "production/meshes/07_visually_recessed_opal_optic.obj",
+      "bytes": 80971,
+      "sha256": "2c8e69445a794ca6cbead7bbac4c9156f9b9d0f41023c4790bc7db106d2d3660"
+    },
+    {
+      "path": "production/meshes/08_spun_rounded_outer_shield.obj",
+      "bytes": 189195,
+      "sha256": "32db8ef333525343e64db5308bbc990a886ce170536033267ebd9dec48a18959"
+    },
+    {
+      "path": "production/meshes/09_thin_dark_cap_return.obj",
+      "bytes": 67659,
+      "sha256": "e905a03ffae8cf4a7c79af05c551c500aeecf174f0372bc5b1b4c1dd9d1834a3"
+    }
+  ],
+  "source": [
+    {
+      "path": "source/build_courtyard_path.py",
+      "bytes": 10544,
+      "sha256": "3ae25b4ea96098b92e728e0c514a5a270ef483e8f921732eff1e131401f1f8b5"
+    },
+    {
+      "path": "source/inspect_in_blender.py",
+      "bytes": 4227,
+      "sha256": "17dacea6d2b829c1d1130aded9d745d76ea3952ed233733c800dbc227c7b3b19"
+    },
+    {
+      "path": "source/verify_pack.py",
+      "bytes": 4589,
+      "sha256": "656cd0bc66670e5077d6cf5facefb789d651ee6c3ed5a5ff28bedfd9f9f30734"
+    },
+    {
+      "path": "source/verify_relocation.py",
+      "bytes": 2969,
+      "sha256": "b6dcb73e08d39dc98e1c8e81777283ab6d4440c7561c9106f5084f0f7211aa9d"
+    },
+    {
+      "path": "source/verify_topology.py",
+      "bytes": 2787,
+      "sha256": "930612886ad6ce651dd2b6c8b6e2de7ef4428d1457126acd59ed2d87c9b7c186"
+    }
+  ],
+  "native_qa_and_docs": [
+    {
+      "path": "production/project.godot",
+      "bytes": 472,
+      "sha256": "5725ac0b64958ef56036d75734dba87da1686520184e25e9aa790d2f56bf427d"
+    },
+    {
+      "path": "production/inspection/receiver.tscn",
+      "bytes": 1586,
+      "sha256": "6e44ef6f1afc8fdce1bf73de28e7d32180cb33f30875a37343ace30d8bb70848"
+    },
+    {
+      "path": "production/inspection/verify.gd",
+      "bytes": 8742,
+      "sha256": "d53ca6311d72208488b82c73b37f1e3c4a70fa2f1435e0617caed4bc3e28a1af"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5788,
+      "sha256": "955e07a1c028b1efe6982ddecf65fae544c242c95343cfc0e4e610436017f8f7"
+    }
+  ],
+  "technical_evidence": [
+    {
+      "path": "evidence/native-result.json",
+      "bytes": 2248,
+      "sha256": "b29542c70c484928d6bc845fc9b30248ea147545bfbffefb9438a539f5d2b3f4"
+    },
+    {
+      "path": "evidence/relocation.json",
+      "bytes": 515,
+      "sha256": "1a859ca01b2fd14d0e24a8d7cd0c841779f3ecd291a3bb2ee14923e6fae05884"
+    },
+    {
+      "path": "evidence/topology.json",
+      "bytes": 3632,
+      "sha256": "dba6b7afe9e98646f881db55697dcd52da7e5784f949df0d614eab29bf31b364"
+    },
+    {
+      "path": "evidence/normal-only-R2.json",
+      "bytes": 460,
+      "sha256": "de9e6466d470e9455c3436d76d80f03569381febe0858a44db6e6502f28aa22f"
+    },
+    {
+      "path": "evidence/native-graphics-capabilities.json",
+      "bytes": 652,
+      "sha256": "ac5298f3c7abed20eee3c6f786dec1c93f54b22cf6c6840012af6a8b90e5af56"
+    },
+    {
+      "path": "evidence/attributes-policy-input.json",
+      "bytes": 2724,
+      "sha256": "89106b4e5c7fb37a0236545bab0e8bd020de2142f685866311a958ddb839a6b3"
+    }
+  ],
+  "must_not_send": [
+    "fixture/**",
+    "xdg/**",
+    "production/.godot/**",
+    "production/**/*.import",
+    "production/**/*.uid",
+    "*.gltf",
+    "*.glb",
+    "*.bin",
+    "raw consoles/paths",
+    "unverified Godot visual or performance claim"
+  ],
+  "visual_hold": "Companion Blender 112-sample CPU actual-mesh stages only. No native rendered pixels. Subject to independent review."
+}
