@@ -1,0 +1,295 @@
+{
+  "id": "A-WINDOW_FRAME-002",
+  "rev": "R1",
+  "status": "VALIDATING. Solid model + receiver + specific native technical gates; no integrated, graded art, current game frame, baked-lighting pixels, target GPU, full mechanism or gameplay claims. Rejected lightmap option explicitly preserved.",
+  "canonical_root": "res://assets/map001/architecture/A-WINDOW_FRAME-002/",
+  "prior_dependencies": "Exact existing K-CONCRETE-001 and original A-DOOR_FRAME-002 powder/buffer. K-PLASTER-001 and A-INT-003 only for diagnostic setting. Do not copy the donor PNGs into a new library.",
+  "baseline_count_if_all_gates_pass": 1,
+  "groups": {
+    "native_editable_mesh_and_main_scene": [
+      {
+        "path": "source/native/PF_URB_Splayed_Hopper_Window_002.tscn",
+        "size": 9156,
+        "sha256": "5f4608c0c4cb36b3164c3a819483b923f53d775410c68bcc8c0367ef90b56130"
+      },
+      {
+        "path": "source/native/SM_URB_BasementHopper_Cast_002.obj",
+        "size": 354020,
+        "sha256": "b9e22a5a20ddc4995682dd713b1fad01467a8b245c26b1ccbdac6637426724dc"
+      },
+      {
+        "path": "source/native/SM_URB_BasementHopper_Cast_002.obj.import",
+        "size": 856,
+        "sha256": "9298cd5bcb1599c14e85aa728245479339e75e1835b4a37313fc0d6e598aae4c"
+      },
+      {
+        "path": "source/native/SM_URB_BasementHopper_Cast_LOD1_002.obj",
+        "size": 105803,
+        "sha256": "d1e8b0bf45d8e07fc648d99670a2992b57839b55842b8890aceda5ce592f6fd8"
+      },
+      {
+        "path": "source/native/SM_URB_BasementHopper_Cast_LOD1_002.obj.import",
+        "size": 881,
+        "sha256": "2b5213f5e2ee85274f40b40fafcaa264ad8dd32903c77d1f0d32e6f1726a3642"
+      },
+      {
+        "path": "source/native/SM_URB_BasementHopper_Gaskets_002.obj",
+        "size": 200413,
+        "sha256": "eb8bca42ce2f3e961559ebaa63fea9e0391e54748b6b9370623286421479f49c"
+      },
+      {
+        "path": "source/native/SM_URB_BasementHopper_Gaskets_002.obj.import",
+        "size": 870,
+        "sha256": "c4889aef6e66aadd3c0dd2e1bc6caec97d782e041151c7cf43e04de27199d8c3"
+      },
+      {
+        "path": "source/native/SM_URB_BasementHopper_Gaskets_LOD1_002.obj",
+        "size": 49628,
+        "sha256": "1ab031297a7827678e27455ece540f3ab446c439ce5ca2d3b1fb193f0c372fa4"
+      },
+      {
+        "path": "source/native/SM_URB_BasementHopper_Gaskets_LOD1_002.obj.import",
+        "size": 895,
+        "sha256": "9b0049e793a70c4d779b0690a17c8c17fad17d8b5efdd06eeb58b1895d712093"
+      },
+      {
+        "path": "source/native/SM_URB_BasementHopper_Steel_002.obj",
+        "size": 617501,
+        "sha256": "34c9bee8ac5a322f9971e46c6b477f83eee679bde4c193f3892fa3fe88c3c853"
+      },
+      {
+        "path": "source/native/SM_URB_BasementHopper_Steel_002.obj.import",
+        "size": 860,
+        "sha256": "7cc2b282ddf7e8e41be0e9372743ee649c4bb79f37aba4972c2d0705c56ad12f"
+      },
+      {
+        "path": "source/native/SM_URB_BasementHopper_Steel_LOD1_002.obj",
+        "size": 148767,
+        "sha256": "85487e724585e22d5d9fb93a18c53ee861f905fd02d29a57476a5c328aa67f7a"
+      },
+      {
+        "path": "source/native/SM_URB_BasementHopper_Steel_LOD1_002.obj.import",
+        "size": 884,
+        "sha256": "45931b8b543539553cbb460e1b215c348cf73418bbc251ced8ae21278dc43d59"
+      }
+    ],
+    "authoring_and_standards": [
+      {
+        "path": "source/RECEIVING.md",
+        "size": 5844,
+        "sha256": "c1663c409ce6f0620d4bdb133530ee8c85579a2c705c0ecddfc9de60b5b0f5f7"
+      },
+      {
+        "path": "source/Splayed_Hopper_Window_002.blend1",
+        "size": 92552,
+        "sha256": "052c746207cf646eedcc445de2adf2a5137ae7ba1bd2473714a99f2217285505"
+      },
+      {
+        "path": "source/assemble.py",
+        "size": 4283,
+        "sha256": "5eb2ea16b03b277b5946de082e495b7f71ee138c7b062b7d4852c328ddd0d5d4"
+      },
+      {
+        "path": "source/authoring_mesh.py",
+        "size": 4341,
+        "sha256": "4c130a6749c99c7707e1a67fda98442b1d2cf6b8202f89dc7cfb46621389cb9c"
+      },
+      {
+        "path": "source/check_solids.py",
+        "size": 2686,
+        "sha256": "3345c2fd87de0814b6478beffa45957da9647c8904c08ab9c4fdc9ff65f76dff"
+      },
+      {
+        "path": "source/concrete.lock.json",
+        "size": 1650,
+        "sha256": "3a0cdb139e8322a852f2d2748e979df2d42ffbfc032bfbaae673aa119f6de8c7"
+      },
+      {
+        "path": "source/door-runtime.lock.json",
+        "size": 2217,
+        "sha256": "31decd2c950d725f822cd089bd94382b449a37ebf710eb599a4e175a200a9507"
+      },
+      {
+        "path": "source/finish_editable.py",
+        "size": 3715,
+        "sha256": "cb3562cc8e5e2a95ed4485d8e75acf260c93ed1897caec98bca314f0edab2cce"
+      },
+      {
+        "path": "source/freeze_source.py",
+        "size": 2759,
+        "sha256": "1d0ac26e68a22070442139427d7d9346ba482ac8d164622eee901264425254fb"
+      },
+      {
+        "path": "source/make_hopper.py",
+        "size": 6651,
+        "sha256": "e40b0782af0094ba37cb4ff5247e564cee02cf015ff8316fd3170f309a8a8dc5"
+      },
+      {
+        "path": "source/physical_sections.py",
+        "size": 3333,
+        "sha256": "1847489fc97a4ad548b2c08a8de79d3dc484a598c25e09d60264b6a4a2417ae8"
+      },
+      {
+        "path": "source/plaster.lock.json",
+        "size": 2409,
+        "sha256": "ed8cd895261627e18dbcdd32b43424f72e2bae9d4038e6bb3fb6a6a4fd3284ca"
+      },
+      {
+        "path": "source/project.fixture",
+        "size": 189,
+        "sha256": "529b06dba535f40a88afff52c3b1e5744fb86cdc302ea8be773593f2c2a3e4be"
+      },
+      {
+        "path": "source/qa.gd",
+        "size": 6248,
+        "sha256": "623749b15b180062c0d08749987b517a28f9e2420c75d40dd88e31fc73719c39"
+      },
+      {
+        "path": "source/render.py",
+        "size": 8174,
+        "sha256": "68904b4917c086b8740c0393e0672b2774bf12af0fac516453e3d884dc08f1bb"
+      },
+      {
+        "path": "source/reopen_editable.py",
+        "size": 1266,
+        "sha256": "f3e013a145b97a2beb91f1242e33f619149a03386df31ec1aaf77e1307652175"
+      },
+      {
+        "path": "source/set_import.py",
+        "size": 664,
+        "sha256": "5d7de12d646ccd32508b3df5343fa22febf815bbef18153e2c71f7f65ce6ab4b"
+      },
+      {
+        "path": "source/stage.py",
+        "size": 1069,
+        "sha256": "c3f3c968bd7d55a9ce992c6404d3f7d30a9d067a4d696724be0fe9d69674089b"
+      }
+    ],
+    "editable_artist_binary": [
+      {
+        "path": "source/Splayed_Hopper_Window_002.blend",
+        "size": 107342,
+        "sha256": "dabdd4cf5237e992662bd1f8bbf6181da3aa3f366dbecd8a054c34a38293a476"
+      }
+    ],
+    "assembly_source": [
+      {
+        "path": "source/fixtures/PF_Hopper_In_2m_300mm_Host.tscn",
+        "size": 2739,
+        "sha256": "7817b8e304dfd479f1a891f5ee9c30cea88958181b91e0372f91ec456f521369"
+      },
+      {
+        "path": "source/fixtures/genuine_test_wall.gd",
+        "size": 926,
+        "sha256": "6448ac8416bcab1dac1e84cea3935a3161c02b01347f5b888353b236cf4c23ec"
+      }
+    ],
+    "optional_precharted_native": [
+      {
+        "path": "technical/secondary-uv/native/PF_URB_Splayed_Hopper_Charted_Full_002.tscn",
+        "size": 9600,
+        "sha256": "6568139103ac07e4e73a863eb9dd38b49fae13c949b2594fb9bb14c333ab5985"
+      },
+      {
+        "path": "technical/secondary-uv/native/SM_URB_BasementHopper_Cast_002_Charted.res",
+        "size": 140116,
+        "sha256": "0a95ed348e9bced531a49fc5a045dccbde04ec7c3e308a50f7ad932e58d5321a"
+      },
+      {
+        "path": "technical/secondary-uv/native/SM_URB_BasementHopper_Cast_LOD1_002_Charted.res",
+        "size": 38101,
+        "sha256": "c4f736b067eb34a6744df1b752da6fd93724f32115ee78b2266936718694e047"
+      },
+      {
+        "path": "technical/secondary-uv/native/SM_URB_BasementHopper_Gaskets_002_Charted.res",
+        "size": 85234,
+        "sha256": "76e911c29488bca43f1f490d0253849806226f71364364376f0935f658a2c464"
+      },
+      {
+        "path": "technical/secondary-uv/native/SM_URB_BasementHopper_Gaskets_LOD1_002_Charted.res",
+        "size": 21428,
+        "sha256": "a44ebad0e1be6e63b4c7bc0111e52faa5ceb2a3a8d7aa023b0277e01772cc454"
+      },
+      {
+        "path": "technical/secondary-uv/native/SM_URB_BasementHopper_Steel_002_Charted.res",
+        "size": 239364,
+        "sha256": "09f62cec22677803691079c7ed977d60a06408d9601d0d43ee7d9ebc40eb4f2d"
+      },
+      {
+        "path": "technical/secondary-uv/native/SM_URB_BasementHopper_Steel_LOD1_002_Charted.res",
+        "size": 60055,
+        "sha256": "1ef0b77d228e5e504a0b3f4e64549e58db3f09858a5320a0ccd8025787abf6ff"
+      }
+    ],
+    "source_chart_scripts_and_evidence": [
+      {
+        "path": "technical/secondary-uv/unwrap_exact.py",
+        "size": 1892,
+        "sha256": "f8f654cc8fea2258ca58cdc4893218a3004bce1dd7c5848f26764142bb93b14f"
+      },
+      {
+        "path": "technical/secondary-uv/bake_lightmap.gd",
+        "size": 2563,
+        "sha256": "dab69358ab66f606b9993009b8da538aee9064ccc7dc4dab096be5d50dccceed"
+      },
+      {
+        "path": "technical/secondary-uv/compare_reopen.gd",
+        "size": 3069,
+        "sha256": "c1f2ef83136347d86f1dca34f06b42dc2706bc3a4371133697af709b955cbba9"
+      },
+      {
+        "path": "technical/secondary-uv/audit_charts.py",
+        "size": 3564,
+        "sha256": "0c6ebbb79f2f5e6947d291f60b9a8247b117fcdded492b342f5eaa05d72849b0"
+      },
+      {
+        "path": "technical/secondary-uv/build.json",
+        "size": 2028,
+        "sha256": "81051cb24b8e797c59914e2ebee5c278cce788dcdebd2f2a87f8b95fad64c060"
+      },
+      {
+        "path": "technical/secondary-uv/cold-reopen.json",
+        "size": 2473,
+        "sha256": "903373bf715698ad6a12e7245a970054beda7e3e27aec0de751c08166ab3650a"
+      },
+      {
+        "path": "technical/secondary-uv/uv-overlap.json",
+        "size": 2987,
+        "sha256": "4ce66452494a8cb638c6845f2453b22cc4f92cf3364451772d07b46674b65748"
+      }
+    ],
+    "technical_evidence": [
+      {
+        "path": "receipt/r1/native-hopper.json",
+        "size": 16042,
+        "sha256": "e6b4f1464ccd5fd554275a93a429c3bcf6e29d1b7888e3ce4c4ff7992258c602"
+      },
+      {
+        "path": "receipt/r1/native-solids-metric.json",
+        "size": 2759,
+        "sha256": "29631ae089b7b542cff2d24babea380b25cef7cec27ea1ae52c095290890504e"
+      },
+      {
+        "path": "receipt/r1/physical-profile-and-two-lights.json",
+        "size": 3713,
+        "sha256": "c392a51414422fb618982e20e6fbbc0e25d1c8b8b9762e97178f5e1d4bcffb12"
+      },
+      {
+        "path": "receipt/r1/editable-cold-open.json",
+        "size": 4286,
+        "sha256": "e520a1490bd63ebbcfe816590670b0afa36b2f2b1bea581f81d1335450031a4f"
+      },
+      {
+        "path": "receipt/r1/rejected-automatic-uv2.json",
+        "size": 4651,
+        "sha256": "862c287a972142c1f4f7656e54d0dfffaed095368c47d9e76c0567d8449c4951"
+      },
+      {
+        "path": "receipt/authoring.json",
+        "size": 3479,
+        "sha256": "e599060a98ce0534983e137f56f19ce0bdd7c432ed5f980a843c63b05ecce3e1"
+      }
+    ]
+  },
+  "LFS_scope": "Only along the existing policy for .blend, optional static .res and all other tracked file patterns; contact root if no CLI authorization or quota. Source-native OBJ are editable mesh outputs of the original authored design, not text evasion for missing protected archive payloads."
+}
