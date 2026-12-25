@@ -198,7 +198,7 @@
     ],
     "technical_specifications": "12m street cross-section (8m carriageway + two 2m sidewalks), 4m longitudinal grid; exact joins and level walkable proxy only where applicable.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "READY",
+    "current_status": "IN_PROGRESS",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -222,6 +222,11 @@
         "at": "2026-12-25T15:29Z",
         "event": "READY",
         "note": "Distinct independently actionable brief; verify exact source/dependencies before authoring. No duplicate."
+      },
+      {
+        "at": "2026-12-25T16:18Z",
+        "event": "IN_PROGRESS",
+        "note": "Distinct 8×4m asphalt replacement area, true recessed seam separate geometry, native fixture underway."
       }
     ],
     "source_paths": [],
@@ -1086,7 +1091,7 @@
     ],
     "technical_specifications": "Original small modular concrete sidewalk curved corner transition, true eased perimeter and matched straight ends using recovered material source, not duplicate street threshold. Genuine original editable small native source and actual negative controls/render evidence; only verified existing shared material where applicable, no LFS bypass or integration claim.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "IN_PROGRESS",
+    "current_status": "REVIEW_PENDING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -1115,6 +1120,11 @@
         "at": "2026-12-25T16:02Z",
         "event": "IN_PROGRESS",
         "note": "Actual 2m curved concrete radial corner transition from measured exact D-CURB002 inner contact station; first editable mesh, optimizing covered tessellation."
+      },
+      {
+        "at": "2026-12-25T16:18Z",
+        "event": "REVIEW_PENDING",
+        "note": "Independently scoped 90, actual corrected two-leg material order and clay, native26/26, recovered source pins exact local; compact source and scope on branch, user notified. No integration or native graphics."
       }
     ],
     "source_paths": [],
@@ -1128,14 +1138,17 @@
     "lod": null,
     "destruction_compatibility": null,
     "producing_agent": "05",
-    "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
-    "visual_quality_score": null,
-    "preview_paths": [],
-    "git_commit": null,
+    "reviewing_agent": "04",
+    "validation_status": "SCOPED_NATIVE_PASS; TARGET_GRAPHICS_HOLD",
+    "visual_quality_score": 90,
+    "preview_paths": [
+      "work/map001/assets/05/D-SIDEWALK-004/r1/evidence/D-SIDEWALK-004-corrected-source-review.webp"
+    ],
+    "git_commit": "af8509a5580b80a544e524cbff0c7f109cbb1d07",
     "licensing_provenance": null,
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "human_visual_review": "AWAITING"
   },
   {
     "id": "D-SIDEWALK-005",
