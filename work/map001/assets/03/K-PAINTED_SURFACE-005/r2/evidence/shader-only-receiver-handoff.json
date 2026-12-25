@@ -1,0 +1,150 @@
+{
+  "asset_id": "K-PAINTED_SURFACE-005 R2 shader-only compatibility + optics study",
+  "base": "K-PAINTED_SURFACE-005/evidence/source-and-native-handoff.json (hold, not integrated)",
+  "proposal": "Opt-in shader frame from actual UV derivatives. No game changes, no mesh rewrite. Unknown/zero UV returns geometric normal. Matched optical-basis macro helps registered light response but does not establish full worn-material quality. Any request to apply only through normal root project workflow.",
+  "rejected": "Mesh copy test is not production; its readback failed vertex-normal byte-isolation/author-coupon no-write checks. Kept for trace only.",
+  "native_render": "Blender source photo plus engine import & independent software shader math; actual Godot graphical output/perf unavailable.",
+  "readback": {
+    "nodes": {
+      "Far": {
+        "restored": true,
+        "triangles": 920,
+        "untouched_native_source": {
+          "0": "3080167f4d86e04dcc10b60ab995ee5ee2f45445a5f3ba4a8a5d1b1b0b2feb44",
+          "1": "168b9cb050acd7be953e4fe336cea13deaa16a22f312002b196608f562ef7224",
+          "2": "e277133fb40dbfca05d00b700ec532491d27c140efd585d26d31284c3ac9b5af",
+          "4": "91320280205a1b1514d75a9dada4675d7f0f0242f4a29bc8fff9aaee1a405399",
+          "12": "418ca68ed80ac4adada29c19e80f6ae9443f39d3ffd329dce0d541b3711649cb"
+        }
+      },
+      "Near": {
+        "restored": true,
+        "triangles": 15400,
+        "untouched_native_source": {
+          "0": "0f18edfddfa09837c2631847860741003dcf7992fd96aa39e828ca8eda21b9a0",
+          "1": "723d93825d09adc09f8830869a9aeaede07c27d92db4b8fc6017a2e0c4f706f5",
+          "2": "5c5e4480cc5c949595828c960f39fbf424c5ec05e714bf93e0db60f5d022e251",
+          "4": "072afc31f5d74e3e7af65cda5d208129c6cff951acaa1d837499a0e40f63b811",
+          "12": "ecfa1b2e0a809a9afece1758a31615907ae7f818a7e970fdf7f9034b594c0ea0"
+        }
+      }
+    },
+    "native_checks": 24,
+    "shader_real_triangle_cases": 5632,
+    "native_detector_r1": [
+      "native tangent U reversed in all 7,801 near +561 far vertices of optional receiver; original world triplanar material independent of UV frame."
+    ]
+  },
+  "files": [
+    {
+      "path": "evidence/accepted-native-frame-adapter.json",
+      "sha": "c8d0b1f1338678a3b8be1c68513a4fb369532f7d73b664348e609e043a919105",
+      "bytes": 1136
+    },
+    {
+      "path": "evidence/macro-optical-basis.json",
+      "sha": "c607c9b19879fb3e0d3dc7fba88d17e1bc1262dcf4af719bdd8268a58b802ac0",
+      "bytes": 1902
+    },
+    {
+      "path": "evidence/native-optional-adapter-proof.json",
+      "sha": "a8d3f14767f1d4fe03ac5d8d50ac0026cfeb58dcdaaaf6b5a1bf0ac89ee4ba1d",
+      "bytes": 837
+    },
+    {
+      "path": "evidence/native-readback.json",
+      "sha": "2dcd67ad542961e04226099834131872e8447f57e59b15e61492fb4fa7da5644",
+      "bytes": 3495
+    },
+    {
+      "path": "evidence/real-source-UV-frame-GL.json",
+      "sha": "1d075c7894d108bbd66d9504296038e4206f368497af3552f6dd4a9482cb13f5",
+      "bytes": 2535
+    },
+    {
+      "path": "evidence/receiving-before-tangent-change.json",
+      "sha": "13d3b2edc786451917d7749ed92defc3136b2c17c503136eddd158b4d98f48f0",
+      "bytes": 1237
+    },
+    {
+      "path": "evidence/terrain-tangent-audit.json",
+      "sha": "eee463c11d50d1f0927e56a54dca7bcf65c32aa2e99fac2afb7add097ce28864",
+      "bytes": 1677
+    },
+    {
+      "path": "preview/01-matched-total-optical-basis.png",
+      "sha": "f8e687f610bbe7df6ddd8bcb16a485339b7e6bfedb2786124f7411c974bd5fc5",
+      "bytes": 495615
+    },
+    {
+      "path": "preview/normal-only-comparison.json",
+      "sha": "b6c1a763d727566fab602aa67650ea4f6f0cca67753e0186249771fa81f1ac8d",
+      "bytes": 1173
+    },
+    {
+      "path": "production/CourtOnExistingTerrain.gd",
+      "sha": "a69fd9e3cbe413774216e16f9bf073feb45674bf4944db75fe0c06771179eaab",
+      "bytes": 1220
+    },
+    {
+      "path": "production/UrbanCourtCoat.gdshader",
+      "sha": "97d6cccfb4277c1e91ac7950b21b80a40d2d9a2245141cfa336ae55e13a6670e",
+      "bytes": 2966
+    },
+    {
+      "path": "production/court_receiver_frame.gdshaderinc",
+      "sha": "01109e0a38c79d3b9172c62af74e2ccbcde6c27637cec6ad2a87d5cdc7b5205e",
+      "bytes": 783
+    },
+    {
+      "path": "source/frame_gl.py",
+      "sha": "5ac93f16b65744168982e630d8c6d63008df60ff5fb10b6934085bd3cfdead66",
+      "bytes": 4598
+    },
+    {
+      "path": "source/normal-basis-r2/UrbanCourtCoat.gdshader",
+      "sha": "9f683f477ad67d1883c102e566fa44b66ec5318c483994c09a1c37468fa0f2cd",
+      "bytes": 2576
+    },
+    {
+      "path": "source/normal_readback.py",
+      "sha": "69ef44a8471ddab03d8f912b4736c83ed5e17430d7bc09d2630488618562ab65",
+      "bytes": 2017
+    },
+    {
+      "path": "source/receiver_check.gd",
+      "sha": "0bb115ec17c7d89dc6add7cc31fdc44db406a6b578f0050f37c590b4a1025668",
+      "bytes": 2045
+    },
+    {
+      "path": "source/receiver_untouched.gd",
+      "sha": "72239f967376f79f85d7c6faf4f79d6227e00660d931a22bc32e67b5f980280b",
+      "bytes": 2849
+    },
+    {
+      "path": "source/rejected-mesh-reframe/CourtUvReceiver.gd",
+      "sha": "376b70700a238586c3dab4aa860efce81fe9950f1c714895c570f2fdfb143630",
+      "bytes": 3068
+    },
+    {
+      "path": "source/rejected-mesh-reframe/README.md",
+      "sha": "bf792a04c10c4e35ec5011fa35f0f8e2469dd4b3aac1a0c2ecbcf4a038885bbb",
+      "bytes": 421
+    },
+    {
+      "path": "source/render_ab.py",
+      "sha": "b93727a5aa327cf80569795900b1d4eec2d0448a45cd2873d7c23d3e5be4d22f",
+      "bytes": 1917
+    },
+    {
+      "path": "source/tangent_check.gd",
+      "sha": "ee267f7439f2824b473e3370517957f93c7925b92e0bb2b4806b3350ad2082bb",
+      "bytes": 3886
+    },
+    {
+      "path": "source/verify_vertex_frame.py",
+      "sha": "51316d135a42fd4764c4627f35bb71c7f7d61f2a571d0ffda255fe73386cc80e",
+      "bytes": 3562
+    }
+  ]
+}
