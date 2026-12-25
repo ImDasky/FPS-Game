@@ -1,0 +1,205 @@
+{
+  "id": "MAP001-SUPPORT-TWO-FRONTAGES",
+  "baseline_credit": 0,
+  "assembly_target_credit": 0,
+  "scope": "Isolated Godot assembly only, 2 x 4m adjoining existing facing modules, a separate real service opening, upper loggia, original shared finishes and paving. No per-asset performance, full artistic acceptance or playable-map claim.",
+  "runtime_uri": "res://assets/map001/assemblies/TwoAdjoiningShopfronts/PF_Map001_Two_Adjoining_Shopfront_Receiving_Study.tscn",
+  "bytes_verified_in_staged_host": 116,
+  "near_and_far_resources": 41,
+  "near_and_far_instances": 126,
+  "verified_receivers": {
+    "front_seam_sampled": 1092,
+    "front_escaped": 0,
+    "front_escaped_when_displaced_80mm": 180,
+    "right_angle_with_shortened_or_missing_receiver": [
+      {
+        "local_z_shift_m": 0,
+        "casts": 6681,
+        "escaped": 0,
+        "first_three_escaped": []
+      },
+      {
+        "local_z_shift_m": -0.05,
+        "casts": 6681,
+        "escaped": 1996,
+        "first_three_escaped": [
+          [
+            0.055,
+            -0.5997100000000001,
+            -0.09
+          ],
+          [
+            0.055,
+            -0.5997100000000001,
+            0
+          ],
+          [
+            0.055,
+            -0.5987100000000001,
+            -0.09
+          ]
+        ]
+      }
+    ],
+    "upper_bearing_positions_checked": 114,
+    "upper_max_abs_difference_m": 0.0,
+    "side_open_rays": 16,
+    "street_grade_hits": 205
+  },
+  "files": {
+    "reusable_native_study": [
+      {
+        "path": "source/native/PF_Map001_Two_Adjoining_Shopfront_Receiving_Study.tscn",
+        "sha256": "d6059618f56821cf407cddecc448b9944d66e40079f532ade0366c8ed21175ae",
+        "bytes": 5403
+      },
+      {
+        "path": "source/native/derived/Exact_Existing_ServiceReturn_Far.obj",
+        "sha256": "10d3ee1f9153b80643b3195b6bb3addd538477faec22488ad0008a85e0cd4980",
+        "bytes": 23733
+      },
+      {
+        "path": "source/native/derived/Exact_Existing_ServiceReturn_Near.obj",
+        "sha256": "07cd497542f824d1e772706c888c005f0ed1115f99abcffa24f0058d2733310e",
+        "bytes": 96317
+      },
+      {
+        "path": "source/native/derived/Original_Loggia_Rear_Portal_Receiver.tscn",
+        "sha256": "cd3fe94b7d10970fdf795dce03cfe59c40981562ecdf361c970654e1c1bdbec5",
+        "bytes": 1510
+      }
+    ],
+    "standards_and_source": [
+      {
+        "path": "BRIEF.md",
+        "sha256": "8c9dea163ae8fbca6ca22d04a136e34c3e7121e9ded06c61271d2b3ad592e4d7",
+        "bytes": 2891
+      },
+      {
+        "path": "source/freeze_receiving_study.py",
+        "sha256": "f6e62f53815064f27413842ea4adeb69b171e7de1229e757050f53e5e191551d",
+        "bytes": 3318
+      },
+      {
+        "path": "source/paired_east_interface.py",
+        "sha256": "86c96b68b1371c7ea01620a9d6941405421e228454e49cdd4205aa2d7f778429",
+        "bytes": 1628
+      },
+      {
+        "path": "source/photograph.py",
+        "sha256": "c3a4bbbd80b87783173750d1eab137981beb930374c3c2f669a743b54525849b",
+        "bytes": 8283
+      },
+      {
+        "path": "source/qa_assembly.gd",
+        "sha256": "4c192c8432b31bf7e015e90551adb0ab8cbfd99a21f3588be11eab4f9f5611ac",
+        "bytes": 7029
+      },
+      {
+        "path": "source/reuse_rear.py",
+        "sha256": "3aa189f7f2b994279aed67e6e1abe59ab9bd8c3073e18e7d0fa4cc7505102f28",
+        "bytes": 2488
+      },
+      {
+        "path": "source/scene.py",
+        "sha256": "882112bf5b50f8c687cabda09528002ec714bb2663b53b7c701dc5e3b8a05d71",
+        "bytes": 5107
+      },
+      {
+        "path": "source/sight_and_bearing.py",
+        "sha256": "49ff931aea120c4d345bd40c649b69797b34fade1f0d211d2b167908180231fa",
+        "bytes": 3488
+      },
+      {
+        "path": "source/stage.py",
+        "sha256": "77a424216064b384b29786abb2386682b6b57fd3c5ee53ae3e3c3bbcd2457c34",
+        "bytes": 2177
+      },
+      {
+        "path": "source/test_east_corner.py",
+        "sha256": "ff8ec584c588bd6fb61dcfb8b855b7e49205c3ac94fde58ed610bb6b5faef40d",
+        "bytes": 2357
+      },
+      {
+        "path": "source/verified_corner_normals.py",
+        "sha256": "754028c90b6c98dc94a552b69217ca06c6cf9f3e1e6f9d53e98fe0c7d9aaf294",
+        "bytes": 1060
+      }
+    ],
+    "technical_and_camera": [
+      {
+        "path": "receipt/poses.json",
+        "sha256": "1081ffe33950d9e9ffdd5dce8c196edfa35db944c4144ec52bf00b3def4abcb5",
+        "bytes": 3298
+      },
+      {
+        "path": "receipt/historical-reference-hashes.json",
+        "sha256": "5f83d0e5cf1e1611400676bfdbdab37b90ad11d9ccded2b1bb0986668d1154a7",
+        "bytes": 2625
+      },
+      {
+        "path": "receipt/unchanged-native-inputs.json",
+        "sha256": "e15116424d86c4f4f54f899e77cb5a2b17f3e522c2a2cb6b831732cc5a12b2e1",
+        "bytes": 32483
+      },
+      {
+        "path": "receipt/reused-rear-solid.json",
+        "sha256": "048ba4583dbb51cc62f29de4b984dabd8f8c77d3fd55d7f0cf078ac48b5e3966",
+        "bytes": 6445
+      },
+      {
+        "path": "receipt/native-assembly.json",
+        "sha256": "bb61fcb7927cd9ff1b1ec38c72626266bab6e8aae0446bc5c2c224b67d3014d9",
+        "bytes": 615
+      },
+      {
+        "path": "receipt/actual-visual-seam-and-support.json",
+        "sha256": "095b421a395eef3400dd6a276f37f7c0e846a8843d0b348b1bd65d53eabb3ba5",
+        "bytes": 25887
+      },
+      {
+        "path": "receipt/east-corner-row-seal.json",
+        "sha256": "9a64f686f9896ab9c4ab54c86410ba7c85d6be76ce20f37754898a905618dce3",
+        "bytes": 727
+      },
+      {
+        "path": "receipt/r3-native-fit.log",
+        "sha256": "6c53b0459f071503b3da5582277d1c6a7ab6c297ed4363b04c84563c5aa6540d",
+        "bytes": 118
+      },
+      {
+        "path": "receipt/r3-visual-interface.log",
+        "sha256": "13915166904eab7d95177211340a8333c351052cb1d169f7c7eb89bbfda0003c",
+        "bytes": 126
+      },
+      {
+        "path": "receipt/r3-east-interface.log",
+        "sha256": "502d7ec96be4cc8e92d0bbf3a3db4c11ff29b97db37f00bbd3281a7a2b0a4144",
+        "bytes": 145
+      },
+      {
+        "path": "receipt/camera-hero.json",
+        "sha256": "981eb051ece32c5717ac72d971018798429aa00d43089beddf04a3bd6209a97f",
+        "bytes": 6341
+      },
+      {
+        "path": "receipt/actual-native-scene-instances.json",
+        "sha256": "163d7aec2792ac561658963af4cc5da9a8ad64cf65487a9d6dd604245b570e83",
+        "bytes": 48100
+      }
+    ],
+    "actual_source_render_and_accessible_copy": [
+      {
+        "path": "preview/r3/01-actual-two-built-frontages-and-east-service-entry.png",
+        "sha256": "52e834049f988a5f3156197e841e471972591109f7acf6e5cbc931492887e047",
+        "bytes": 567829
+      },
+      {
+        "path": "preview/r3/01-actual-two-built-frontages-and-east-service-entry.webp",
+        "sha256": "37c038ca4bc1571835f4299665a01f6d6054deb21abe6c71457ee88f8592c989",
+        "bytes": 32074
+      }
+    ]
+  },
+  "diagnostic_input_caches_not_distributed": "Mesh JSON readbacks are scratch exports of exact hashed native source arrays and transforms; script regenerates them. Do not commit staged .godot caches, raw duplicates or any LFS bypass."
+}

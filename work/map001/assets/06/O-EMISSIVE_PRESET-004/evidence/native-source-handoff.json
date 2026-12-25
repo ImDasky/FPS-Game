@@ -1,0 +1,288 @@
+{
+  "asset_id": "O-EMISSIVE_PRESET-004",
+  "name": "Ravel, interrupted architectural opal inlay",
+  "category": "O: Lighting and atmosphere / emissive presets",
+  "revision": "R3: planar normal and true aperture LOD corrections",
+  "state": "VALIDATING",
+  "producing_agent": "06 lighting and integration",
+  "peer": "01 architecture",
+  "category_quantity": 1,
+  "completed_integrated_increment": 0,
+  "map_association": "Urban Conflict 001 / shared contemporary architectural trim",
+  "art_scope": "Near source forms/coating read passed. No overall score and no receiving game/GPU frame; not accepted for integration.",
+  "runtime_use": "Instance the scene with +Z facing out and back datum seated; or reuse just the opaque shader on physically separated inserts. No live lights or controller. Grid and dimensions in README.",
+  "runtime_dependencies": {
+    "01/A-DOOR_FRAME-002/source/native/material/TEX_Frame_Powder_BaseColor.png": "e020f08bfcb6a7232fb5b711f2d0b9df88c7e0e8ec55a44991410266468ae434",
+    "01/A-DOOR_FRAME-002/source/native/material/TEX_Frame_Powder_BaseColor.png.import": "155e31e3760f0b90525c4b92dd9098b5e6ce7e6bb2c5b69f89fbe300400137ca",
+    "01/A-DOOR_FRAME-002/source/native/material/TEX_Frame_Powder_Roughness.png": "0ddfc937f6efd8ec3da7f207d0bc9888a30eda42e0d19cfdcc9b0465fcd67505",
+    "01/A-DOOR_FRAME-002/source/native/material/TEX_Frame_Powder_Roughness.png.import": "8835f350baf50c682f7b64e2bb7a2c01f8dfae32908a5f46f537b2c67a500055",
+    "01/A-DOOR_FRAME-002/source/native/material/TEX_Frame_Powder_NormalGL.png": "ae5303701b9040e10f7112c43fc0e987d00bedbe4be37f7f604b86c10924b7fa",
+    "01/A-DOOR_FRAME-002/source/native/material/TEX_Frame_Powder_NormalGL.png.import": "cb35e5b20feda84722d84dcca23dde2c9ffb28b25667167472f0f19daac98e5e",
+    "03/K-PAINTED_SURFACE-004/production/MAT_URB_ArchitecturalPowder_UV0_004.tres": "f992708871159e02181bbed39f035b04e83481173ee35de74a314827c39ed222",
+    "03/K-PAINTED_SURFACE-004/production/MAT_URB_Powder_MetricUV_004.gdshader": "00222a520eaf1b21bbe05e286b65d5a41ba1e4f97a685e32c9a88e4e81338ff7",
+    "03/K-PAINTED_SURFACE-004/production/powder_profile.gdshaderinc": "19a98e290007bae937b4487f663ee89e8557498d16fe6cfbdb53507cbb73f6b6"
+  },
+  "dimensions_m": [
+    0.214,
+    0.031,
+    0.00778
+  ],
+  "triangles_by_lod": {
+    "Near": 6852,
+    "Far": 1972
+  },
+  "lod_range_m": {
+    "near_end": 2.4,
+    "far_begin": 2.4,
+    "far_end": 20.0
+  },
+  "collision": "none (cosmetic trim); receiving architecture owns collision",
+  "destruction": "detached cosmetic, no networked state",
+  "license_provenance": "Original project code, profiles and meshes. Existing original project powder inputs referenced at exact pins. No commercial game art; neutral demo backdrop is not a shipped dependency.",
+  "claim_boundaries": [
+    "No game map placement, target GPU render, frame time, physical illumination, dynamic LOD switching or independent 90/100 pass.",
+    "The Blender source treatment is a reference rendering of actual authored surfaces, not native Godot pixels. Inspected historical R1/R2 comparisons validate specific defects only."
+  ],
+  "files": {
+    "runtime": [
+      {
+        "rel": "production/MAT_URB_InterruptedWarmLine_004.tres",
+        "bytes": 384,
+        "sha256": "a19c91301d23974a68a4d66c2ba135e484d0130ee59796b1b97f69b7839eed92",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/production/MAT_URB_InterruptedWarmLine_004.tres"
+      },
+      {
+        "rel": "production/PF_URB_Ravel_InterruptedInlay_004.tscn",
+        "bytes": 2559,
+        "sha256": "1aea6741866a384e2d560222c00dd8cab48379089fb496308007481248294635",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/production/PF_URB_Ravel_InterruptedInlay_004.tscn"
+      },
+      {
+        "rel": "production/WarmBrokenLine.gdshader",
+        "bytes": 926,
+        "sha256": "3c2556b56a29f20f64bedb9f8f3c740db1621ce376440dd3b831478754a7c80a",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/production/WarmBrokenLine.gdshader"
+      },
+      {
+        "rel": "production/optics/Ravel_Four_Separate_Opal_Islands.obj",
+        "bytes": 288558,
+        "sha256": "c70980bc8242fdb0035b3117d419ee1f1a341f9e1ce145ee08171faa677cd3dc",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/production/optics/Ravel_Four_Separate_Opal_Islands.obj"
+      },
+      {
+        "rel": "production/optics/Ravel_Four_Separate_Opal_Islands_Far.obj",
+        "bytes": 72321,
+        "sha256": "6fe9e113a476d0674d1ca102732dc69842d6310d1d7c11604792b6e5024e1c7d",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/production/optics/Ravel_Four_Separate_Opal_Islands_Far.obj"
+      },
+      {
+        "rel": "production/optics/Ravel_Sheltered_Receiver.obj",
+        "bytes": 217697,
+        "sha256": "ec2967754c38080b7005dc45cda7cb56f765a26e2db995cbeb91a0b9f34c5567",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/production/optics/Ravel_Sheltered_Receiver.obj"
+      },
+      {
+        "rel": "production/optics/Ravel_Sheltered_Receiver_Far.obj",
+        "bytes": 95238,
+        "sha256": "c4a7e075eba49f69a3571e6f3710c135d43bf22c105eb39b46209ffe3b2e8222",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/production/optics/Ravel_Sheltered_Receiver_Far.obj"
+      },
+      {
+        "rel": "production/optics/Ravel_TrueFourPort_Fascia.obj",
+        "bytes": 1112185,
+        "sha256": "b5112c24ad2df2383f8f546ba7d0e974ea1e7ea1b24ab1bb4bc7aae6e6b896ea",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/production/optics/Ravel_TrueFourPort_Fascia.obj"
+      },
+      {
+        "rel": "production/optics/Ravel_TrueFourPort_Fascia_Far.obj",
+        "bytes": 286848,
+        "sha256": "9797bbc6bb9838508756e894f1efa2027594a77b7e9d2c43eb75ca05cbb5341d",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/production/optics/Ravel_TrueFourPort_Fascia_Far.obj"
+      }
+    ],
+    "source": [
+      {
+        "rel": "README.md",
+        "bytes": 6309,
+        "sha256": "366f62249cfb3f1b372ce844538c0b5e19bf04485d480586634e0ca43a266901",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/README.md"
+      },
+      {
+        "rel": "fixture/section-r2-held/author_channel_r2.py",
+        "bytes": 9090,
+        "sha256": "ac601eed0db68f91fdbab41421de4351cfe9eb965e6671b63ff4af7b309e95cf",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/fixture/section-r2-held/author_channel_r2.py"
+      },
+      {
+        "rel": "fixture/section-r2-held/original-profile-mesh.json",
+        "bytes": 3503,
+        "sha256": "a8ce2f4e7acef2eb0d0f7b992af734fe39678ac5aedfce5983d2beca77e141fa",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/fixture/section-r2-held/original-profile-mesh.json"
+      },
+      {
+        "rel": "source/author_channel.py",
+        "bytes": 9243,
+        "sha256": "2e07825bc21eb947afb957487f92c5dbd2f1562e435b295d71c5cb3fdc40e9ee",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/source/author_channel.py"
+      },
+      {
+        "rel": "source/fixture.py",
+        "bytes": 1700,
+        "sha256": "0ec13efa6d52c0618c35ca62192ec5509759d2cb6be0b61e3166f883e9cc0929",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/source/fixture.py"
+      },
+      {
+        "rel": "source/freeze_checkpoint.py",
+        "bytes": 4739,
+        "sha256": "e525c7d4deca1bc2ea4861e6a60228e7516b67dc49537f5c08e5a193cda63488",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/source/freeze_checkpoint.py"
+      },
+      {
+        "rel": "source/host.py",
+        "bytes": 2466,
+        "sha256": "0cf8d4b478865fd707da8d192e74c9f85ec91f526fa653d80d94b5f393cbb91c",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/source/host.py"
+      },
+      {
+        "rel": "source/render_ravel.py",
+        "bytes": 9248,
+        "sha256": "416e432e23b6edee5907ca4ade896d87f5afdf91a13dc0394430b37833389d80",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/source/render_ravel.py"
+      },
+      {
+        "rel": "source/reproduce_from_checkout.py",
+        "bytes": 3097,
+        "sha256": "9ba885ba677a5e13e51e3568bfc38129a11ee2929608759f7a5e6e6df3fc615d",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/source/reproduce_from_checkout.py"
+      },
+      {
+        "rel": "source/resume_ravel.py",
+        "bytes": 1836,
+        "sha256": "499c92f8b2dce4400161ddf3aec2c933ed3fa6b043eba02f148606c497a59c7d",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/source/resume_ravel.py"
+      },
+      {
+        "rel": "source/section_review.py",
+        "bytes": 3910,
+        "sha256": "2c01274e270c2b05ebacd5e8acd35590cae395b8f1f5bcfae3e01403661642f2",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/source/section_review.py"
+      },
+      {
+        "rel": "source/verify_blender_normals.py",
+        "bytes": 2129,
+        "sha256": "3050320cdbd730d0314adbfbe21c5a4a56e7ecf19e97ef2bdb84688fe5e23f4e",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/source/verify_blender_normals.py"
+      },
+      {
+        "rel": "source/verify_revision_delta.py",
+        "bytes": 2805,
+        "sha256": "cd5ff4f5b679ca92d591c14ec6f590bfadee5e48565a5521da01e0586896e363",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/source/verify_revision_delta.py"
+      }
+    ],
+    "inspection": [
+      {
+        "rel": "inspection/optical_loupe.gd",
+        "bytes": 1791,
+        "sha256": "06eed4e8a073920e29afa520acc269d3e0afd84b237e451596ddce24782eeb4e",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/inspection/optical_loupe.gd"
+      },
+      {
+        "rel": "inspection/optical_loupe.tscn",
+        "bytes": 1735,
+        "sha256": "501ad3f3c0ed0fb6adfef7cd645144c87f1c2f383d1e35ea1ae8cd65c9b761bc",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/inspection/optical_loupe.tscn"
+      },
+      {
+        "rel": "inspection/verify_loupe.gd",
+        "bytes": 2703,
+        "sha256": "29b2b5e1749b9a589500d6a3794dad72214b4196b05164a31868c600063d43f1",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/inspection/verify_loupe.gd"
+      },
+      {
+        "rel": "inspection/verify_ports.gd",
+        "bytes": 6399,
+        "sha256": "143ab9bb1576604b9e2319d2bbab1bdddebe70d114d3be5f1195e01118f53d70",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/inspection/verify_ports.gd"
+      }
+    ],
+    "evidence": [
+      {
+        "rel": "evidence/blender_corner_readback.json",
+        "bytes": 2465,
+        "sha256": "aafac0b172ee3b60b292ccee7e5c13db407d28fc175d919da73db36dd0586ee9",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/evidence/blender_corner_readback.json"
+      },
+      {
+        "rel": "evidence/existing-coating-source-pins.json",
+        "bytes": 1336,
+        "sha256": "79117d5cc345b7abae68e2dd887bf4d6bb3bbf8c6a0c694422bcab866af61a14",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/evidence/existing-coating-source-pins.json"
+      },
+      {
+        "rel": "evidence/independent-architecture-source-read.json",
+        "bytes": 1773,
+        "sha256": "6eb7e863ae0ffdd9c598e5684c7d1c914ba10c509820f898fcfd56508cf0414c",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/evidence/independent-architecture-source-read.json"
+      },
+      {
+        "rel": "evidence/original-profile-mesh.json",
+        "bytes": 3503,
+        "sha256": "93a9628e72edab1ab69f5925b11a66e5d6aa3a9d66d1b1d7fc28ade7f4d94ed1",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/evidence/original-profile-mesh.json"
+      },
+      {
+        "rel": "evidence/physical-slice-and-lod-holdout.json",
+        "bytes": 4429,
+        "sha256": "b0105cdcefe755f0ea68f8574811c5831998fa4526e63467fd727b0a9d9b94ed",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/evidence/physical-slice-and-lod-holdout.json"
+      },
+      {
+        "rel": "evidence/primary-loupe.json",
+        "bytes": 215,
+        "sha256": "9f84dba91a64e518aaa09d4ca086d9307ef14b7028d452afee2fdfc5d6b4adac",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/evidence/primary-loupe.json"
+      },
+      {
+        "rel": "evidence/primary-native.json",
+        "bytes": 2648,
+        "sha256": "4861c0f8cb23a1c1c95bb8fbad7dc19d602204d97bc1342f16a92cc62867f200",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/evidence/primary-native.json"
+      },
+      {
+        "rel": "evidence/r3-corrected-far-slice.json",
+        "bytes": 1644,
+        "sha256": "96c4269498cfa657d051b14515fba44e18ecc10a23e3001c0f69944eac79b08c",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/evidence/r3-corrected-far-slice.json"
+      },
+      {
+        "rel": "evidence/real-planar-normal-revision.json",
+        "bytes": 1740,
+        "sha256": "a9a86f574feb9dff5dfd39a627d287d2f37bb3c84e1598a30b5d597eb6020d49",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/evidence/real-planar-normal-revision.json"
+      },
+      {
+        "rel": "evidence/relocated-loupe.json",
+        "bytes": 215,
+        "sha256": "9f84dba91a64e518aaa09d4ca086d9307ef14b7028d452afee2fdfc5d6b4adac",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/evidence/relocated-loupe.json"
+      },
+      {
+        "rel": "evidence/relocated-native.json",
+        "bytes": 2648,
+        "sha256": "4861c0f8cb23a1c1c95bb8fbad7dc19d602204d97bc1342f16a92cc62867f200",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/evidence/relocated-native.json"
+      },
+      {
+        "rel": "evidence/scratch-checkout-rebuild.json",
+        "bytes": 2384,
+        "sha256": "1f45f18349456a52e1e8e2847b5bde8693df8d4653d76f5513f51fbf67dec349",
+        "repo": "work/map001/assets/06/O-EMISSIVE_PRESET-004/evidence/scratch-checkout-rebuild.json"
+      }
+    ]
+  },
+  "counts": {
+    "files": 38,
+    "bytes": 2174419
+  }
+}

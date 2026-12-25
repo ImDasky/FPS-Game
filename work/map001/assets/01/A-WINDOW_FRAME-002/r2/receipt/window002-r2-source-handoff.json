@@ -1,0 +1,389 @@
+{
+  "id": "A-WINDOW_FRAME-002",
+  "rev": "R2",
+  "state": "VALIDATING, with a bounded independent visual pass. Do not promote from this receipt.",
+  "scope": "Only the local terminal edit; originally received surfaces and baseline count unchanged.",
+  "target_resource_root": "res://assets/map001/architecture/A-WINDOW_FRAME-002/",
+  "sources": {
+    "runtime_primary": [
+      {
+        "path": "source/native/PF_URB_Splayed_Hopper_Window_002.tscn",
+        "bytes": 9156,
+        "sha256": "5f4608c0c4cb36b3164c3a819483b923f53d775410c68bcc8c0367ef90b56130",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "source/native/SM_URB_BasementHopper_Cast_002.obj",
+        "bytes": 354020,
+        "sha256": "b9e22a5a20ddc4995682dd713b1fad01467a8b245c26b1ccbdac6637426724dc",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "source/native/SM_URB_BasementHopper_Cast_002.obj.import",
+        "bytes": 856,
+        "sha256": "9298cd5bcb1599c14e85aa728245479339e75e1835b4a37313fc0d6e598aae4c",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "source/native/SM_URB_BasementHopper_Cast_LOD1_002.obj",
+        "bytes": 105803,
+        "sha256": "d1e8b0bf45d8e07fc648d99670a2992b57839b55842b8890aceda5ce592f6fd8",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "source/native/SM_URB_BasementHopper_Cast_LOD1_002.obj.import",
+        "bytes": 881,
+        "sha256": "2b5213f5e2ee85274f40b40fafcaa264ad8dd32903c77d1f0d32e6f1726a3642",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "source/native/SM_URB_BasementHopper_Gaskets_002.obj",
+        "bytes": 200413,
+        "sha256": "eb8bca42ce2f3e961559ebaa63fea9e0391e54748b6b9370623286421479f49c",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "source/native/SM_URB_BasementHopper_Gaskets_002.obj.import",
+        "bytes": 870,
+        "sha256": "c4889aef6e66aadd3c0dd2e1bc6caec97d782e041151c7cf43e04de27199d8c3",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "source/native/SM_URB_BasementHopper_Gaskets_LOD1_002.obj",
+        "bytes": 49628,
+        "sha256": "1ab031297a7827678e27455ece540f3ab446c439ce5ca2d3b1fb193f0c372fa4",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "source/native/SM_URB_BasementHopper_Gaskets_LOD1_002.obj.import",
+        "bytes": 895,
+        "sha256": "9b0049e793a70c4d779b0690a17c8c17fad17d8b5efdd06eeb58b1895d712093",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "source/native/SM_URB_BasementHopper_Steel_002.obj",
+        "bytes": 917080,
+        "sha256": "5886ec16af30715ccff65a2e86bd2bc78c72c8ffbef95e63f61a0a335892a166",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "source/native/SM_URB_BasementHopper_Steel_002.obj.import",
+        "bytes": 860,
+        "sha256": "7cc2b282ddf7e8e41be0e9372743ee649c4bb79f37aba4972c2d0705c56ad12f",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "source/native/SM_URB_BasementHopper_Steel_LOD1_002.obj",
+        "bytes": 215980,
+        "sha256": "57cd2d98f8f80483c10a748c34b6a1456bb577e8328e8ea5a6ae22b816a742cd",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "source/native/SM_URB_BasementHopper_Steel_LOD1_002.obj.import",
+        "bytes": 884,
+        "sha256": "45931b8b543539553cbb460e1b215c348cf73418bbc251ced8ae21278dc43d59",
+        "identical_R1_same_relative_path": true
+      }
+    ],
+    "artist_and_rebuild": [
+      {
+        "path": "source/RECEIVING.md",
+        "bytes": 2912,
+        "sha256": "9254be2a07677ea8b0fbe37ae135504580e71636ca96fefb4b548c353a98ed7a",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "source/Splayed_Hopper_Window_002.blend",
+        "bytes": 112927,
+        "sha256": "193451dc72b2b98c71a7dc74dfd90cf52a21698f7c5a7774187871312a32753e",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "source/assemble.py",
+        "bytes": 4283,
+        "sha256": "5eb2ea16b03b277b5946de082e495b7f71ee138c7b062b7d4852c328ddd0d5d4",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "source/authoring_mesh.py",
+        "bytes": 4341,
+        "sha256": "4c130a6749c99c7707e1a67fda98442b1d2cf6b8202f89dc7cfb46621389cb9c",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "source/check_solids.py",
+        "bytes": 2686,
+        "sha256": "3345c2fd87de0814b6478beffa45957da9647c8904c08ab9c4fdc9ff65f76dff",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "source/concrete.lock.json",
+        "bytes": 1650,
+        "sha256": "3a0cdb139e8322a852f2d2748e979df2d42ffbfc032bfbaae673aa119f6de8c7",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "source/door-runtime.lock.json",
+        "bytes": 2217,
+        "sha256": "31decd2c950d725f822cd089bd94382b449a37ebf710eb599a4e175a200a9507",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "source/finish_editable.py",
+        "bytes": 3715,
+        "sha256": "cb3562cc8e5e2a95ed4485d8e75acf260c93ed1897caec98bca314f0edab2cce",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "source/freeze_source.py",
+        "bytes": 3312,
+        "sha256": "915eb7f02fe0ccafa409ab61a218fe413090244f60a8fd7ac95d6a14c3f12e60",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "source/make_hopper.py",
+        "bytes": 7514,
+        "sha256": "aa4bc947fb413f2cb6f34ca0d73ebc332429a056919be7ad2a0fa750471ecd57",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "source/physical_sections.py",
+        "bytes": 3333,
+        "sha256": "9cd9cb1fdecbdea6e30b937f423e62a51be3f9ece01fd04807f26cd89ebcf10d",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "source/plaster.lock.json",
+        "bytes": 2409,
+        "sha256": "ed8cd895261627e18dbcdd32b43424f72e2bae9d4038e6bb3fb6a6a4fd3284ca",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "source/project.fixture",
+        "bytes": 189,
+        "sha256": "529b06dba535f40a88afff52c3b1e5744fb86cdc302ea8be773593f2c2a3e4be",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "source/qa.gd",
+        "bytes": 6259,
+        "sha256": "527aaffadbe88337424d07ffa67a76a69d47154f57ac98e4d3a617d12bb907af",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "source/render.py",
+        "bytes": 8174,
+        "sha256": "491e8a7b10ac56ae0eda6627753ce903cf18e4bb940963ee618128330038bdad",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "source/reopen_editable.py",
+        "bytes": 1266,
+        "sha256": "1af0b35bd958f9268b8fd295c137e00188d8391bcf36bbc86993f52d6e02f6e8",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "source/set_import.py",
+        "bytes": 664,
+        "sha256": "5d7de12d646ccd32508b3df5343fa22febf815bbef18153e2c71f7f65ce6ab4b",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "source/stage.py",
+        "bytes": 1069,
+        "sha256": "c3f3c968bd7d55a9ce992c6404d3f7d30a9d067a4d696724be0fe9d69674089b",
+        "identical_R1_same_relative_path": true
+      }
+    ],
+    "test_receiver": [
+      {
+        "path": "source/fixtures/PF_Hopper_In_2m_300mm_Host.tscn",
+        "bytes": 2739,
+        "sha256": "7817b8e304dfd479f1a891f5ee9c30cea88958181b91e0372f91ec456f521369",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "source/fixtures/genuine_test_wall.gd",
+        "bytes": 926,
+        "sha256": "6448ac8416bcab1dac1e84cea3935a3161c02b01347f5b888353b236cf4c23ec",
+        "identical_R1_same_relative_path": true
+      }
+    ],
+    "native_optional_static_lightmaps": [
+      {
+        "path": "technical/secondary-uv/native/PF_URB_Splayed_Hopper_Charted_Full_002.tscn",
+        "bytes": 9600,
+        "sha256": "6568139103ac07e4e73a863eb9dd38b49fae13c949b2594fb9bb14c333ab5985",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "technical/secondary-uv/native/SM_URB_BasementHopper_Cast_002_Charted.res",
+        "bytes": 140116,
+        "sha256": "0a95ed348e9bced531a49fc5a045dccbde04ec7c3e308a50f7ad932e58d5321a",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "technical/secondary-uv/native/SM_URB_BasementHopper_Cast_LOD1_002_Charted.res",
+        "bytes": 38101,
+        "sha256": "c4f736b067eb34a6744df1b752da6fd93724f32115ee78b2266936718694e047",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "technical/secondary-uv/native/SM_URB_BasementHopper_Gaskets_002_Charted.res",
+        "bytes": 85234,
+        "sha256": "76e911c29488bca43f1f490d0253849806226f71364364376f0935f658a2c464",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "technical/secondary-uv/native/SM_URB_BasementHopper_Gaskets_LOD1_002_Charted.res",
+        "bytes": 21428,
+        "sha256": "a44ebad0e1be6e63b4c7bc0111e52faa5ceb2a3a8d7aa023b0277e01772cc454",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "technical/secondary-uv/native/SM_URB_BasementHopper_Steel_002_Charted.res",
+        "bytes": 354253,
+        "sha256": "8ce8b8cbff37a94c3877dc033062284d7f61ac2373defb650e233aed1bebfc93",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "technical/secondary-uv/native/SM_URB_BasementHopper_Steel_LOD1_002_Charted.res",
+        "bytes": 86449,
+        "sha256": "816a52516b094c03e319184277c64f3dd5e4933774d28e995ca6509bdd1e456e",
+        "identical_R1_same_relative_path": false
+      }
+    ],
+    "technical_and_reproduction": [
+      {
+        "path": "technical/secondary-uv/unwrap_exact.py",
+        "bytes": 1892,
+        "sha256": "3d5652c7116591a790722d8c4eff2608455267e629a05a047d186d772492546a",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "technical/secondary-uv/bake_lightmap.gd",
+        "bytes": 2563,
+        "sha256": "dab69358ab66f606b9993009b8da538aee9064ccc7dc4dab096be5d50dccceed",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "technical/secondary-uv/compare_reopen.gd",
+        "bytes": 3069,
+        "sha256": "c1f2ef83136347d86f1dca34f06b42dc2706bc3a4371133697af709b955cbba9",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "technical/secondary-uv/audit_charts.py",
+        "bytes": 3564,
+        "sha256": "0c6ebbb79f2f5e6947d291f60b9a8247b117fcdded492b342f5eaa05d72849b0",
+        "identical_R1_same_relative_path": true
+      },
+      {
+        "path": "technical/secondary-uv/texel_budget.py",
+        "bytes": 1532,
+        "sha256": "f1d05e50fb3173d8b8dbf7779278bcc6724a53976e91e14663075c9c97c8f127",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "technical/secondary-uv/build.json",
+        "bytes": 2030,
+        "sha256": "7eae2c176c7802f3580d4071414b8feab33f30c99d6a1b1041790ad237630c03",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "technical/secondary-uv/cold-reopen.json",
+        "bytes": 2473,
+        "sha256": "382fae3cf427ee7dd343c55b86f8b5b2da4474864593f5fdf5ddae2bd97e2e31",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "technical/secondary-uv/uv-overlap.json",
+        "bytes": 2987,
+        "sha256": "2e6fdcf91f27bff6d6c871fab4ced223bccfe8b061a7d84840d04b1a3e116f45",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "technical/secondary-uv/chart-density-budget.json",
+        "bytes": 2716,
+        "sha256": "b9db1375b841a17286e973629d2aa720037eefbda2b53edcd26be974faeb0b7f",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "technical/terminal/verify_coped.py",
+        "bytes": 3625,
+        "sha256": "d96007209a7c12a696d6b5a152a223c5f05c89cdc2bf01cf19f615be59af74ab",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "technical/terminal/paired.py",
+        "bytes": 1248,
+        "sha256": "d883c672951518b209c7ae3da6eb0ff666aa244f1512e45a68ff823025a65789",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "technical/terminal/actual-nose-seating.json",
+        "bytes": 4391,
+        "sha256": "daffb9bc53e1349529c6adf316d94ccc8d082dff1df7ab2ab2c64eb67ba3f3a9",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "receipt/r2/native-hopper.json",
+        "bytes": 16043,
+        "sha256": "83cdf0b1125fb5bd022bd236e19b7aebb5690dc221835202b2c2e2d2c7a24fa6",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "receipt/r2/native-solids-metric.json",
+        "bytes": 2760,
+        "sha256": "e48b1eae7fe619b79c80e435098b366c78e825f64a8c1defd17d7657b4f1688f",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "receipt/r2/physical-profile-and-two-lights.json",
+        "bytes": 3713,
+        "sha256": "25a6d5de641ef4408e6619c0dd39b1b79d70cea8033c6a00125ebab6cca8557e",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "receipt/r2/editable-cold-open.json",
+        "bytes": 4271,
+        "sha256": "dceeb900dfe784e9db3f1f702708aba4ddc3649ce6ea4d412645dc3e4ae414db",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "receipt/authoring.json",
+        "bytes": 3450,
+        "sha256": "07b118302412f6b9ac909d52627b87361608d2da06915d995b7469e3c50a134d",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "review/r2-independent-endseat.json",
+        "bytes": 757,
+        "sha256": "1951e4eb6ed646be699e2159a966e4fcb0d376ee87077e8bd47eb12e7bc918bf",
+        "identical_R1_same_relative_path": false
+      }
+    ],
+    "visual_proof_of_correction": [
+      {
+        "path": "technical/terminal/actuals/01-original-blunt-cap-against-fixed-right-vertical.png",
+        "bytes": 315406,
+        "sha256": "d87e018f149ae6f15c1932a7024c5e57f2eea2aec087cd8176bd26103763975f",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "technical/terminal/final-actuals/02-original-steel-with-only-coped-termination.png",
+        "bytes": 315206,
+        "sha256": "1eaa517ec886b2adde78f54233ca4d47a254e6a5989a95bc10f11354d94bd6a6",
+        "identical_R1_same_relative_path": false
+      },
+      {
+        "path": "preview/r2/matched-original-and-coped-terminal.webp",
+        "bytes": 85060,
+        "sha256": "7e70baf1ac3027ec76fd0e0000e8b2fca72eca751e2a53bbd550f9b53d2d6b68",
+        "identical_R1_same_relative_path": false
+      }
+    ]
+  },
+  "runtime_notes": "Default supplied OBJ source uses existing project materials. Six separately charted optional native meshes with R2 geometry are for lightmap workflows, not a measured lighting bake. Generator source and native OBJ are original, not substitutions for LFS.",
+  "caveats": "Previous generic reusable R1 source is retained. .blend/.res and any other restricted patterns only through approved LFS. Local presence is not a remote upload. Integration branch, target device, playable-map GPU integration and overall art/human approval are not implied."
+}
