@@ -1,0 +1,142 @@
+{
+  "asset_id": "O-ELIGHT-005",
+  "revision": "R3",
+  "primary": {
+    "path": "previews/R3-01-final-bevel-normals-Blender.png",
+    "bytes": 556198,
+    "sha256": "fab76846e27611dadeac08b5f83b53ab09ab81cc1b11411340bc786efc203c9b"
+  },
+  "compact": {
+    "path": "previews/R3-review-sheet.jpg",
+    "bytes": 35390,
+    "sha256": "ce36daa484f53a5122b69234774de9fa993a85a642bdecff365aaefb857c804a"
+  },
+  "supporting": [
+    {
+      "path": "previews/R1-01-beauty-Blender.png",
+      "bytes": 555959,
+      "sha256": "521d5d77d5e6d0a4a165b9866b590b7102d4ec642fddb67f12c20951c0cf273d",
+      "pixels": [
+        850,
+        620
+      ],
+      "render": "Blender CPU Cycles source geometry; scope per recipe"
+    },
+    {
+      "path": "previews/R1-02-frontal-return-Blender.png",
+      "bytes": 449160,
+      "sha256": "174564041b60240e7d3b9107fd29b18f823e3a446fba3f7f31df50f4ef9f306b",
+      "pixels": [
+        760,
+        535
+      ],
+      "render": "Blender CPU Cycles source geometry; scope per recipe"
+    },
+    {
+      "path": "previews/R1-03-upper-geometry-clay-Blender.png",
+      "bytes": 414459,
+      "sha256": "50ae6925878efb6100f14c0ed4baa9a7153367e90e311618c794de00af5cb0a3",
+      "pixels": [
+        740,
+        550
+      ],
+      "render": "Blender CPU Cycles source geometry; scope per recipe"
+    },
+    {
+      "path": "previews/R1-04-wall-source-on-Blender.png",
+      "bytes": 439933,
+      "sha256": "3363dc61d8048528dec0ef80432d30d49a15cf7bb90100d82358e235bad443c3",
+      "pixels": [
+        790,
+        560
+      ],
+      "render": "Blender CPU Cycles source geometry; scope per recipe"
+    },
+    {
+      "path": "previews/R1-05-wall-source-off-Blender.png",
+      "bytes": 435871,
+      "sha256": "a27efa634834ca12839bb76422d62d715de0f2c2c41f9ad3bda651a49fc9be24",
+      "pixels": [
+        790,
+        560
+      ],
+      "render": "Blender CPU Cycles source geometry; scope per recipe"
+    },
+    {
+      "path": "previews/R2-01a-geometry-only-old-optic-Blender.png",
+      "bytes": 556545,
+      "sha256": "ecfa33ce4714f8181ee24d5fd5e6fb8bf1d7ce0e6e47447ff848da05fd6962db",
+      "pixels": [
+        850,
+        620
+      ],
+      "render": "Blender CPU Cycles source geometry; scope per recipe"
+    },
+    {
+      "path": "previews/R2-01b-final-lower-optic-Blender.png",
+      "bytes": 557024,
+      "sha256": "0c972e3f6c4e0d8dee3e295719a8be7835ed5d9b3b0e922a1dccc459548e59b9",
+      "pixels": [
+        850,
+        620
+      ],
+      "render": "Blender CPU Cycles source geometry; scope per recipe"
+    },
+    {
+      "path": "previews/R3-01-final-bevel-normals-Blender.png",
+      "bytes": 556198,
+      "sha256": "fab76846e27611dadeac08b5f83b53ab09ab81cc1b11411340bc786efc203c9b",
+      "pixels": [
+        850,
+        620
+      ],
+      "render": "Blender CPU Cycles source geometry; scope per recipe"
+    },
+    {
+      "path": "previews/R3-02-frontal-return-Blender.png",
+      "bytes": 448909,
+      "sha256": "746d6a6881b21a29ae850ef033fe2b27a884bb6ac4e4a42fffb2dd2904010644",
+      "pixels": [
+        760,
+        535
+      ],
+      "render": "Blender CPU Cycles source geometry; scope per recipe"
+    },
+    {
+      "path": "previews/R3-03-upper-geometry-clay-Blender.png",
+      "bytes": 414310,
+      "sha256": "af1d9e23de0c06976b59d15ad2464091dae43e44a7b71cb633d730db3b84bab7",
+      "pixels": [
+        740,
+        550
+      ],
+      "render": "Blender CPU Cycles source geometry; scope per recipe"
+    },
+    {
+      "path": "previews/R3-04-wall-source-on-Blender.png",
+      "bytes": 436350,
+      "sha256": "27881d757b45fa91a76ec06f04c5835ab4f9f24f32e8fb88f540885766a8aff9",
+      "pixels": [
+        790,
+        560
+      ],
+      "render": "Blender CPU Cycles source geometry; scope per recipe"
+    },
+    {
+      "path": "previews/R3-05-wall-source-off-Blender.png",
+      "bytes": 432026,
+      "sha256": "fc6c48a73d6fcc6ed7d12c36efb21964eafde00f58120944ea807303fabd274e",
+      "pixels": [
+        790,
+        560
+      ],
+      "render": "Blender CPU Cycles source geometry; scope per recipe"
+    }
+  ],
+  "source_recipe": {
+    "path": "source/inspect_in_blender.py",
+    "bytes": 5065,
+    "sha256": "a3a50ab0b3358d7429c8c8e0c941831d385c74f1c6784fb02c5767b016cb2b06"
+  },
+  "actual_review": "R2-vs-R3 matched geometry and emission; only normals on two end returns changed. R3 light on/off is proxy with common optic emission not native frame. Art and integration gates open."
+}

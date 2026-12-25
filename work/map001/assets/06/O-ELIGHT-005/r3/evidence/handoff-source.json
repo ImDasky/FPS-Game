@@ -1,0 +1,226 @@
+{
+  "asset_id": "O-ELIGHT-005",
+  "revision": "R3 original upward exterior wall grazer; R2 actual rounded endplates and reduced visual optic emission, R3 only curved strip normal shading; exact native light and geometry retained",
+  "repository_policy_pin": "f6be5e1ba9b5a946ec475ac2424c33b4089506b5",
+  "status": "VALIDATING: native structural/placement and clean relocation PASS; native visual, target map, performance, and independent score HOLD",
+  "direct_source": "The OBJ topology was computed directly from original parametric profiles; no preexisting binary read, extracted or re-encoded. Deterministic byte regeneration PASS. Canonical outputs contain no binary or encoded buffer.",
+  "filter_result": "All listed files unspecified; .glb AND .bin negative controls return lfs. None ignored.",
+  "negative_controls": [
+    "work/map001/assets/06/O-ELIGHT-005/negative_control.glb: filter: lfs",
+    "work/map001/assets/06/O-ELIGHT-005/negative_control.bin: filter: lfs"
+  ],
+  "suggested_repo_directory": "work/map001/assets/06/O-ELIGHT-005/",
+  "runtime": [
+    {
+      "path": "production/O-ELIGHT-005.tscn",
+      "bytes": 810,
+      "sha256": "e6c671bab0e6d244306ab5a74cbfd0232d55c63911fbe8fed42aa2394451692f"
+    },
+    {
+      "path": "production/reflected_wall_grazer_shape.tscn",
+      "bytes": 2830,
+      "sha256": "2bdcc908abfd72586deff5cb2239f246041f664a2d849b86ae8dc3913e85b2bb"
+    },
+    {
+      "path": "production/meshes/01_continuous_rear_seal.obj",
+      "bytes": 8671,
+      "sha256": "72c19dc007403238c3696f2f8b13a3f54384cb42e173afab016dc516176e1349"
+    },
+    {
+      "path": "production/meshes/02_folded_rear_collar.obj",
+      "bytes": 9613,
+      "sha256": "ee1ad8c7167b19149358c5fa940fa9a914f61db72369996e1ad77319452fe232"
+    },
+    {
+      "path": "production/meshes/03_upward_cast_housing.obj",
+      "bytes": 8469,
+      "sha256": "b1a897c9ef7260c3145de169c3af4c022a8a3500848b39b868d4d5cade8a872a"
+    },
+    {
+      "path": "production/meshes/04_closed_cast_end_return.obj",
+      "bytes": 44633,
+      "sha256": "e7f09a44938816da705a6a4d2f1cb55b12d127b506a962c52c5067a98961bdb0"
+    },
+    {
+      "path": "production/meshes/05_closed_cast_end_return.obj",
+      "bytes": 43869,
+      "sha256": "0cb1ba201da87479a9661046239663cb6cceb54bbdddd778546fcaf3636702a3"
+    },
+    {
+      "path": "production/meshes/06_dark_recess_tray.obj",
+      "bytes": 2926,
+      "sha256": "4928700590d147f2a6ec2a73f3a0ed0d5dd45f11777006cc1b24ba588cc1053e"
+    },
+    {
+      "path": "production/meshes/07_recessed_upper_optic.obj",
+      "bytes": 29685,
+      "sha256": "fd0038ad3a40ec5bb62cf5057bd82554147ef230d2f32057a09cb46241091458"
+    },
+    {
+      "path": "production/meshes/08_satin_seat_caps.obj",
+      "bytes": 17705,
+      "sha256": "809d57ef18cf2f8e6721ac8488bcc7d9cf8738f96db60769c623ef9abc33a403"
+    }
+  ],
+  "source": [
+    {
+      "path": "source/build_reflected_grazer.py",
+      "bytes": 11557,
+      "sha256": "ab45464f3cd8aa4185a883ea1953c6e33a8b711b973b947f4f40cd68a6a35d75"
+    },
+    {
+      "path": "source/inspect_in_blender.py",
+      "bytes": 5065,
+      "sha256": "a3a50ab0b3358d7429c8c8e0c941831d385c74f1c6784fb02c5767b016cb2b06"
+    },
+    {
+      "path": "source/verify_native_normal_revision.py",
+      "bytes": 4694,
+      "sha256": "980d5e17e2254f66aae8065186f10118c36ff8a2c276f3e7a0164bab49b5425d"
+    },
+    {
+      "path": "source/verify_pack.py",
+      "bytes": 4998,
+      "sha256": "07e414d55e64f983002e75369732f5ea6fd69b8b8e0db9359590d72d78919899"
+    },
+    {
+      "path": "source/verify_relocation.py",
+      "bytes": 3004,
+      "sha256": "f3bb84d542e140e66bdb33f607f15fade35997ff5f03466ae7343d5369fb7c3a"
+    },
+    {
+      "path": "source/verify_topology.py",
+      "bytes": 2783,
+      "sha256": "33df6196d4c956b04b7b7e9358fb16292eca6632b5fa7f8534ce4b6195039470"
+    }
+  ],
+  "native_qa_and_docs": [
+    {
+      "path": "production/project.godot",
+      "bytes": 482,
+      "sha256": "0e48c564aa9111e23bb529de562b70eae77e91ed30b4e90b505230ebc88af14f"
+    },
+    {
+      "path": "production/inspection/receiver.tscn",
+      "bytes": 1848,
+      "sha256": "5240f37bea9f6e77c3667c1a1f803ebc0fcd4d8d1d237d1ed8d096613a2049c1"
+    },
+    {
+      "path": "production/inspection/verify.gd",
+      "bytes": 8468,
+      "sha256": "118d42e218e6e98fbbad41f182f27f007e270a98c0be128dcf9569ab7bdc2561"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5425,
+      "sha256": "a06ec5137b3956c6a3654cbc4926ff3fd9a730af7a01a6cb5d8059de0a63fd7f"
+    }
+  ],
+  "technical_evidence": [
+    {
+      "path": "evidence/native-result.json",
+      "bytes": 2708,
+      "sha256": "26e7d5774baa4b066350100d26064faf8e79f7edfd78f61e7eaa090c0de10be1"
+    },
+    {
+      "path": "evidence/relocation.json",
+      "bytes": 529,
+      "sha256": "36d10e1b0c2b3beeacce801fec61f1500495c429e30c5a25772612cce1c6b0f7"
+    },
+    {
+      "path": "evidence/topology.json",
+      "bytes": 3209,
+      "sha256": "382a187bc8571d8fef00c0e8460f708bff180399bb9737dfa048650328097a6a"
+    },
+    {
+      "path": "evidence/revision-scope.json",
+      "bytes": 1173,
+      "sha256": "e2b65fe9113d30c5bfc1d5639d3387169419697fb182f51b221206a1fe070ab3"
+    },
+    {
+      "path": "evidence/r2-r3-normal-only-scope.json",
+      "bytes": 1396,
+      "sha256": "7c516ac89a1a76d0aa5541cf21cf12652b9fe6f695ecd9e1b2046aa5166dad42"
+    },
+    {
+      "path": "evidence/native-r2-r3-geometry-normal-receipt.json",
+      "bytes": 2342,
+      "sha256": "b980657ce395be5628e6a888f8ffd0e8db92f82f0b174188cae5f0adfe3b696f"
+    },
+    {
+      "path": "evidence/native-graphics-capabilities.json",
+      "bytes": 663,
+      "sha256": "5606a53e5929c0e2fc12f450cd701ad58a6d0951b45672b017247ccc8e2974ed"
+    },
+    {
+      "path": "evidence/attributes-policy-input.json",
+      "bytes": 2777,
+      "sha256": "af48450b6541bf1375b33726f194b98c113c666af1568eb6e0d0aa8e84b0303c"
+    }
+  ],
+  "prior_rejected_r1_r2_reproducible_control_source": [
+    {
+      "path": "prior-r1/source/build_reflected_grazer.py",
+      "bytes": 9620,
+      "sha256": "24af517e12d2033bdc9591d112eafea02a566d9d6522e57be92a366e801232fc"
+    },
+    {
+      "path": "prior-r1/evidence/native-result.json",
+      "bytes": 2707,
+      "sha256": "9507909e0cb826beabe4ac6a04034dd16e9f49c5c7d5de9118bef30e34380a53"
+    },
+    {
+      "path": "prior-r1/evidence/prior-source-pins.json",
+      "bytes": 3105,
+      "sha256": "30aef19984d3b9640c6f50834dd61ce51fb249686bba95102f3fbb6f58c34ad2"
+    },
+    {
+      "path": "prior-r1/evidence/relocation.json",
+      "bytes": 529,
+      "sha256": "36d10e1b0c2b3beeacce801fec61f1500495c429e30c5a25772612cce1c6b0f7"
+    },
+    {
+      "path": "prior-r1/evidence/topology.json",
+      "bytes": 3211,
+      "sha256": "650f1caa2ec78b21f2205e70d583b72d200fd712d4d908a0c2ab07f2202e2bf9"
+    },
+    {
+      "path": "prior-r2/source/build_reflected_grazer.py",
+      "bytes": 10482,
+      "sha256": "734a352d015cf93b0b5b502fcea6bcd3737e6acea71f490b76778bef49c557e0"
+    },
+    {
+      "path": "prior-r2/evidence/native-result.json",
+      "bytes": 2708,
+      "sha256": "26e7d5774baa4b066350100d26064faf8e79f7edfd78f61e7eaa090c0de10be1"
+    },
+    {
+      "path": "prior-r2/evidence/relocation.json",
+      "bytes": 529,
+      "sha256": "36d10e1b0c2b3beeacce801fec61f1500495c429e30c5a25772612cce1c6b0f7"
+    },
+    {
+      "path": "prior-r2/evidence/revision-scope.json",
+      "bytes": 1173,
+      "sha256": "e2b65fe9113d30c5bfc1d5639d3387169419697fb182f51b221206a1fe070ab3"
+    },
+    {
+      "path": "prior-r2/evidence/topology.json",
+      "bytes": 3213,
+      "sha256": "b440ccfdba133c8543eef507aad6bc4e037224f7df0791964460ba457556b735"
+    }
+  ],
+  "must_not_send": [
+    "fixture/**",
+    "xdg/**",
+    "production/.godot/**",
+    "production/**/*.import",
+    "production/**/*.uid",
+    "*.gltf",
+    "*.glb",
+    "*.bin",
+    "raw consoles/paths",
+    "unverified Godot visual or performance claim"
+  ],
+  "visual_hold": "Companion Blender 128-sample CPU actual-mesh stages only. No native rendered pixels. Subject to independent review."
+}
