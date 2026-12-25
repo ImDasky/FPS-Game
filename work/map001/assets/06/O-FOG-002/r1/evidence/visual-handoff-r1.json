@@ -1,0 +1,52 @@
+{
+  "asset": "O-FOG-002",
+  "technical_checks": "59 native data tests per independent cold host; 2 hosts. Color images are actual Blender CPU source + attenuation comparison; not game camera or GPU evidence.",
+  "actual_frames": [
+    {
+      "path": "evidence/actual-source-frames.json",
+      "size": 11202,
+      "sha256": "3b994a469e265993a20d21db46c3fd713274d9cec3173e03db0417abf70d0af7"
+    },
+    {
+      "path": "evidence/handoff-source.json",
+      "size": 3132,
+      "sha256": "97d3300096b5ffb79aa12139050258a6d29e2bd64d039c4832d7c047ee2873e5"
+    },
+    {
+      "path": "evidence/primary-native.json",
+      "size": 2974,
+      "sha256": "dab8e2abc5d9225937f9557d6383f8cdf05677aa4014f0a093fb11d2c835de1a"
+    },
+    {
+      "path": "evidence/relocated-native.json",
+      "size": 2974,
+      "sha256": "dab8e2abc5d9225937f9557d6383f8cdf05677aa4014f0a093fb11d2c835de1a"
+    },
+    {
+      "path": "previews/01-actual-original-court-off.png",
+      "size": 495587,
+      "sha256": "f2cae6a6e2e890332d42ea544e944dbf260736c4464c9ac1871c2fc59e10295e"
+    },
+    {
+      "path": "previews/02-grade-bound-low-veil.png",
+      "size": 478050,
+      "sha256": "ece843e5557d98c2406418bbaba1e4d8a04e747645ca1f8161765bedd9472219"
+    },
+    {
+      "path": "previews/03-height-off-same-depth-keys.png",
+      "size": 495587,
+      "sha256": "f2cae6a6e2e890332d42ea544e944dbf260736c4464c9ac1871c2fc59e10295e"
+    },
+    {
+      "path": "previews/04-wrong-grade-plus-8m.png",
+      "size": 388568,
+      "sha256": "f945ef82948fe7dcd9a8cb003cdd549acc7995c6c23637065e83656cf90ad417"
+    },
+    {
+      "path": "previews/CourtGrade-comparison.jpg",
+      "size": 94943,
+      "sha256": "4c14f0dcf59a392d02c1911e88c8fac35e81bf64fb51474a1e4cb023a89dc887"
+    }
+  ],
+  "visual_findings": "Corrected native material bindings on visible asphalt, ledges, limestone and V7. Correct veil lifts depressed paving with no change high on wall; deliberately incorrect world-grade washes the full courtyard. No interactivity, gameplay or peer sign-off is assumed."
+}

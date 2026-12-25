@@ -1,0 +1,120 @@
+{
+  "asset": "O-FOG-002",
+  "checks": 59,
+  "display_driver": "headless",
+  "engine": "4.8-stable (official)",
+  "failed": [],
+  "measurements": {
+    "actual_preserved_nonfog_properties": 85,
+    "changed_nonfog_properties": [],
+    "invalid_deep_basement_estimate": 0.907236307538312,
+    "maximum_estimated_difference_after_12m_rebase": 0.00000002365122142578,
+    "native_density_height": 0.061999998986721,
+    "native_depth_parameters": [
+      30.0,
+      102.0,
+      1.54999995231628,
+      0.0750000029802322
+    ],
+    "native_height_base": 0.349999994039536,
+    "native_rebased_height": 12.3500003814697,
+    "same_radius_native_positions_and_cpu_analytic_receiving_estimates": {
+      "22.0": {
+        "native_radius_m": [
+          22.0,
+          22.0,
+          22.0,
+          22.0,
+          22.0
+        ],
+        "previous_depth_only_estimate": [
+          0.000981116372552352,
+          0.000981116372552352,
+          0.000981116372552352,
+          0.000981116372552352,
+          0.000981116372552352
+        ],
+        "warm_height_and_depth_factor_estimate": [
+          0.148878167725531,
+          0.0888064966352673,
+          0.0153804925440123,
+          0.0,
+          0.0
+        ]
+      },
+      "55.0": {
+        "native_radius_m": [
+          55.0,
+          55.0,
+          55.0,
+          55.0,
+          55.0
+        ],
+        "previous_depth_only_estimate": [
+          0.0645477294920305,
+          0.0645477294920305,
+          0.0645477294920305,
+          0.0645477294920305,
+          0.0645477294920305
+        ],
+        "warm_height_and_depth_factor_estimate": [
+          0.148878167725531,
+          0.0888064966352673,
+          0.0153804925440123,
+          0.0103097174264726,
+          0.0103097174264726
+        ]
+      },
+      "8.0": {
+        "native_radius_m": [
+          8.0,
+          8.0,
+          8.0,
+          8.0,
+          8.0
+        ],
+        "previous_depth_only_estimate": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "warm_height_and_depth_factor_estimate": [
+          0.148878167725531,
+          0.0888064966352673,
+          0.0153804925440123,
+          0.0,
+          0.0
+        ]
+      },
+      "96.0": {
+        "native_radius_m": [
+          96.0,
+          95.9999923706055,
+          95.9999923706055,
+          96.0,
+          95.9999923706055
+        ],
+        "previous_depth_only_estimate": [
+          0.220872272605258,
+          0.220872253115649,
+          0.220872253115649,
+          0.220872272605258,
+          0.220872253115649
+        ],
+        "warm_height_and_depth_factor_estimate": [
+          0.148878167725531,
+          0.0888064966352673,
+          0.0727250842238925,
+          0.0727250898084086,
+          0.0727250842238925
+        ]
+      }
+    },
+    "wrong_unrebased_estimate": 0.0
+  },
+  "no_native_rendered_pixels": true,
+  "renderer": "gl_compatibility",
+  "result": "PASS_NATIVE_AND_DIAGNOSTIC"
+}
