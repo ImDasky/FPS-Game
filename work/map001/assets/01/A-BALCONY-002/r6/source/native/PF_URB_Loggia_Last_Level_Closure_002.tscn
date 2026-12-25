@@ -1,0 +1,22 @@
+[gd_scene format=3]
+[ext_resource type="Mesh" path="SM_URB_Loggia_CastDeck_002.obj" id="CastDeckNear"]
+[ext_resource type="Mesh" path="SM_URB_Loggia_CastDeck_LOD1_002.obj" id="CastDeckFar"]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="cast"]
+[sub_resource type="BoxShape3D" id="shape"]
+size = Vector3(4,0.165,1.65)
+[node name="TopClosureAtOrigin" type="Node3D"]
+metadata/role = "Only place at the last unoccupied upper-storey datum."
+[node name="DeckNear" type="MeshInstance3D" parent="."]
+mesh = ExtResource("CastDeckNear")
+material_override = ExtResource("cast")
+visibility_range_end = 13.0
+[node name="DeckFar" type="MeshInstance3D" parent="."]
+mesh = ExtResource("CastDeckFar")
+material_override = ExtResource("cast")
+visibility_range_begin = 13.0
+[node name="CeilingContact" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="Closure" type="CollisionShape3D" parent="CeilingContact"]
+position = Vector3(2,-0.0965,-0.825)
+shape = SubResource("shape")

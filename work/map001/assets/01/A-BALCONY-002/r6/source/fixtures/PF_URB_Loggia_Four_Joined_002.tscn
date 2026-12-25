@@ -1,0 +1,25 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-BALCONY-002/PF_URB_Shallow_Inset_Courtyard_Loggia_002.tscn" id="module"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-BALCONY-002/PF_URB_Loggia_Last_Level_Closure_002.tscn" id="cap"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-DOOR_FRAME-002/PF_URB_Interior_Powder_Frame_002.tscn" id="door"]
+[node name="ActualFourLoggiasAndExistingDoor" type="Node3D"]
+[node name="Loggia_0_0" parent="." instance=ExtResource("module")]
+position = Vector3(0.000000,0.000000,0.000000)
+[node name="OpenReceiver_0_0" parent="." instance=ExtResource("door")]
+position = Vector3(1.000000,0.000000,-1.650000)
+[node name="Loggia_1_0" parent="." instance=ExtResource("module")]
+position = Vector3(4.000000,0.000000,0.000000)
+[node name="OpenReceiver_1_0" parent="." instance=ExtResource("door")]
+position = Vector3(5.000000,0.000000,-1.650000)
+[node name="Loggia_0_1" parent="." instance=ExtResource("module")]
+position = Vector3(0.000000,3.000000,0.000000)
+[node name="OpenReceiver_0_1" parent="." instance=ExtResource("door")]
+position = Vector3(1.000000,3.000000,-1.650000)
+[node name="FinalClosure_0" parent="." instance=ExtResource("cap")]
+position = Vector3(0.000000,6.000000,0.000000)
+[node name="Loggia_1_1" parent="." instance=ExtResource("module")]
+position = Vector3(4.000000,3.000000,0.000000)
+[node name="OpenReceiver_1_1" parent="." instance=ExtResource("door")]
+position = Vector3(5.000000,3.000000,-1.650000)
+[node name="FinalClosure_1" parent="." instance=ExtResource("cap")]
+position = Vector3(4.000000,6.000000,0.000000)

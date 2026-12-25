@@ -1,0 +1,128 @@
+[gd_scene format=3]
+[ext_resource type="Mesh" path="SM_URB_Loggia_CastDeck_002.obj" id="CastDeckNear"]
+[ext_resource type="Mesh" path="SM_URB_Loggia_CastDeck_LOD1_002.obj" id="CastDeckFar"]
+[ext_resource type="Mesh" path="SM_URB_Loggia_Caps_002.obj" id="CapsNear"]
+[ext_resource type="Mesh" path="SM_URB_Loggia_Caps_LOD1_002.obj" id="CapsFar"]
+[ext_resource type="Mesh" path="SM_URB_Loggia_Apron_002.obj" id="ApronNear"]
+[ext_resource type="Mesh" path="SM_URB_Loggia_Apron_LOD1_002.obj" id="ApronFar"]
+[ext_resource type="Mesh" path="SM_URB_Loggia_Plaster_002.obj" id="PlasterNear"]
+[ext_resource type="Mesh" path="SM_URB_Loggia_Plaster_LOD1_002.obj" id="PlasterFar"]
+[ext_resource type="Mesh" path="SM_URB_Loggia_Fins_002.obj" id="FinsNear"]
+[ext_resource type="Mesh" path="SM_URB_Loggia_Fins_LOD1_002.obj" id="FinsFar"]
+[ext_resource type="Mesh" path="SM_URB_Loggia_Seals_002.obj" id="SealsNear"]
+[ext_resource type="Mesh" path="SM_URB_Loggia_Seals_LOD1_002.obj" id="SealsFar"]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="cast"]
+[ext_resource type="Material" path="res://MAT_URB_Plaster_Painted_001.tres" id="plaster"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Powder.tres" id="coat"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Buffer.tres" id="seal"]
+[sub_resource type="ConvexPolygonShape3D" id="shape_GradedWalkingFloor"]
+points = PackedVector3Array(0.000000,-0.179000,0.000000,0.000000,-0.012000,0.000000,0.000000,-0.179000,-1.500000,0.000000,0.000000,-1.500000,0.000000,-0.179000,-1.650000,0.000000,0.000000,-1.650000,4.000000,-0.179000,0.000000,4.000000,-0.012000,0.000000,4.000000,-0.179000,-1.500000,4.000000,0.000000,-1.500000,4.000000,-0.179000,-1.650000,4.000000,0.000000,-1.650000)
+[sub_resource type="BoxShape3D" id="shape_WestReturn"]
+size = Vector3(0.153000,2.833000,1.500000)
+[sub_resource type="BoxShape3D" id="shape_EastReturn"]
+size = Vector3(0.153000,2.833000,1.500000)
+[sub_resource type="ConvexPolygonShape3D" id="shape_WestSplayedShoulder"]
+points = PackedVector3Array(0.153000,-0.012000,-0.095000,0.153000,2.821000,-0.095000,0.249000,-0.012000,-0.276000,0.249000,2.821000,-0.276000,0.249000,-0.012000,-1.500000,0.249000,2.821000,-1.500000,0.153000,-0.012000,-1.500000,0.153000,2.821000,-1.500000)
+[sub_resource type="ConvexPolygonShape3D" id="shape_EastSplayedShoulder"]
+points = PackedVector3Array(3.847000,-0.012000,-0.095000,3.847000,2.821000,-0.095000,3.751000,-0.012000,-0.276000,3.751000,2.821000,-0.276000,3.751000,-0.012000,-1.500000,3.751000,2.821000,-1.500000,3.847000,-0.012000,-1.500000,3.847000,2.821000,-1.500000)
+[sub_resource type="BoxShape3D" id="shape_RearWest"]
+size = Vector3(1.000000,2.821000,0.150000)
+[sub_resource type="BoxShape3D" id="shape_RearEast"]
+size = Vector3(1.752000,2.821000,0.150000)
+[sub_resource type="BoxShape3D" id="shape_RearLintel"]
+size = Vector3(1.248000,0.597000,0.150000)
+[sub_resource type="BoxShape3D" id="shape_GalleryApron"]
+size = Vector3(3.694000,0.965000,0.179000)
+[sub_resource type="BoxShape3D" id="shape_PrivacySeat"]
+size = Vector3(1.115000,0.946000,0.260000)
+[sub_resource type="BoxShape3D" id="shape_Threshold"]
+size = Vector3(1.228000,0.011700,0.093000)
+[node name="InsetCourtyardLoggia" type="Node3D"]
+metadata/id = "A-BALCONY-002"
+metadata/usage = "4m wide / 3m level / 1.65m depth. Datum start front +Z at finish grade. Single lower floor per level; for the final top use the supplied separate top closure, do not stack two slabs."
+[node name="Near" type="Node3D" parent="."]
+[node name="CastDeck" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("CastDeckNear")
+material_override = ExtResource("cast")
+visibility_range_end = 13.0
+[node name="Caps" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("CapsNear")
+material_override = ExtResource("cast")
+visibility_range_end = 13.0
+[node name="Apron" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("ApronNear")
+material_override = ExtResource("cast")
+visibility_range_end = 7.0
+[node name="Plaster" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("PlasterNear")
+material_override = ExtResource("plaster")
+visibility_range_end = 13.0
+[node name="Fins" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("FinsNear")
+material_override = ExtResource("coat")
+visibility_range_end = 13.0
+[node name="Seals" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("SealsNear")
+material_override = ExtResource("seal")
+visibility_range_end = 13.0
+[node name="Far" type="Node3D" parent="."]
+[node name="CastDeck" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("CastDeckFar")
+material_override = ExtResource("cast")
+visibility_range_begin = 13.0
+[node name="Caps" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("CapsFar")
+material_override = ExtResource("cast")
+visibility_range_begin = 13.0
+[node name="Apron" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("ApronFar")
+material_override = ExtResource("cast")
+visibility_range_begin = 7.0
+[node name="Plaster" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("PlasterFar")
+material_override = ExtResource("plaster")
+visibility_range_begin = 13.0
+[node name="Fins" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("FinsFar")
+material_override = ExtResource("coat")
+visibility_range_begin = 13.0
+[node name="Seals" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("SealsFar")
+material_override = ExtResource("seal")
+visibility_range_begin = 13.0
+[node name="StructuralContact" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="GradedWalkingFloor" type="CollisionShape3D" parent="StructuralContact"]
+shape = SubResource("shape_GradedWalkingFloor")
+position = Vector3(0.000000,0.000000,0.000000)
+[node name="WestReturn" type="CollisionShape3D" parent="StructuralContact"]
+shape = SubResource("shape_WestReturn")
+position = Vector3(0.076500,1.404500,-0.750000)
+[node name="EastReturn" type="CollisionShape3D" parent="StructuralContact"]
+shape = SubResource("shape_EastReturn")
+position = Vector3(3.923500,1.404500,-0.750000)
+[node name="WestSplayedShoulder" type="CollisionShape3D" parent="StructuralContact"]
+shape = SubResource("shape_WestSplayedShoulder")
+position = Vector3(0.000000,0.000000,0.000000)
+[node name="EastSplayedShoulder" type="CollisionShape3D" parent="StructuralContact"]
+shape = SubResource("shape_EastSplayedShoulder")
+position = Vector3(0.000000,0.000000,0.000000)
+[node name="RearWest" type="CollisionShape3D" parent="StructuralContact"]
+shape = SubResource("shape_RearWest")
+position = Vector3(0.500000,1.410500,-1.575000)
+[node name="RearEast" type="CollisionShape3D" parent="StructuralContact"]
+shape = SubResource("shape_RearEast")
+position = Vector3(3.124000,1.410500,-1.575000)
+[node name="RearLintel" type="CollisionShape3D" parent="StructuralContact"]
+shape = SubResource("shape_RearLintel")
+position = Vector3(1.624000,2.522500,-1.575000)
+[node name="GalleryApron" type="CollisionShape3D" parent="StructuralContact"]
+shape = SubResource("shape_GalleryApron")
+position = Vector3(2.000000,0.470500,-0.112500)
+[node name="PrivacySeat" type="CollisionShape3D" parent="StructuralContact"]
+shape = SubResource("shape_PrivacySeat")
+position = Vector3(3.189500,0.461000,-0.325000)
+[node name="Threshold" type="CollisionShape3D" parent="StructuralContact"]
+shape = SubResource("shape_Threshold")
+position = Vector3(1.624000,0.005850,-1.453500)
