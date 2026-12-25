@@ -1,0 +1,264 @@
+{
+  "asset_id": "D-SIDEWALK-004",
+  "name": "Civic quarter-turn pedestrian return, 1.8 m poured radius; two 4 m perpendicular original walkway/curb receivers for fit only",
+  "status": "REVIEW_PENDING (static asset scope); not integrated or dependent game/map/hardware certified",
+  "production_prefab": {
+    "path": "map001-recovery/world/sidewalk-004-corner/source/D-SIDEWALK-004.tscn",
+    "bytes": 12461,
+    "sha256": "9223f663a97345eea6e13c5db68a2028f2ea224a41b51de5bdd9eca62940ac68"
+  },
+  "production_model": "Four native indexed, editable OBJ meshes, two per tier (cut concrete/eased mortar bed), deterministic dimensioned Python source, convex native quarter-footprint collision. Exact existing four-channel Concrete040 material; original native registered UV for slab geometry, reused joint material on bed. Phase-matched low-pass true 16-bit displacement. No new PBR material ID.",
+  "use": "Godot 4.8, metres, +Y up. Corner intended at (2,0,0), sector fills negative X/\u2212Z at y=.100 m. Use original D-CURB-002 unmirrored, D-SIDEWALK-003 and D-CURB-001 as north (0,0,4), east yaw \u221290\u00b0 at (2,0,\u22122). The mate assets are witnesses, not additional deliverables. Restore four shared cast texture resources and existing joint .tres at their original res:// paths or rebind in game.",
+  "provenance": "Original Map001 dimensioned radial geometry. Reused CC0 ambientCG Concrete040 maps from original Map001 K-CONCRETE-001. Reused actual original D-SIDEWALK-003 and D-CURB-001 and D-CURB-002 as receiving witnesses; existing shared limestone is not part of new candidate. CPU Blender evidence from Godot-decoded, not hardware Godot frames.",
+  "sources": [
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/author/assemble_native.py",
+      "bytes": 3045,
+      "sha256": "b379e8ceaca622b1d83069acb6eea42e275dc9e72489c0550834776b1e6c9615"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/author/build_corner.py",
+      "bytes": 7752,
+      "sha256": "d5c8e7ffa287ab18a4771010af70df475260dd318db06fc29b556bc75fbf5f49"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/author/measure_original_curb.py",
+      "bytes": 1662,
+      "sha256": "94cffcac85f8c05ba7c3d6300d8e4d774f567e316b4b3d4bfdb3836a44fd17ce"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/author/mesh_writer.py",
+      "bytes": 1762,
+      "sha256": "47e1d76453e5d20bed32c95fc228620284b442feaf66feb98a94b22df2e9e36d"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/author/registered-original-curb-sector.json",
+      "bytes": 17746,
+      "sha256": "66667225e68cb9d5fbc1a9d6284f34ee3871d7a02ac4a86178b03287878b51c6"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/source/D-SIDEWALK-004.tscn",
+      "bytes": 12461,
+      "sha256": "9223f663a97345eea6e13c5db68a2028f2ea224a41b51de5bdd9eca62940ac68"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/source/MAT_URB_CivicCorner004_RegisteredConcrete.tres",
+      "bytes": 756,
+      "sha256": "f101c11170598c38c7bdb5acf94b433273a829cae1c4697b68b3b3a34ea81111"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/source/SM_URB_CivicCorner004_far_Bed.obj",
+      "bytes": 308607,
+      "sha256": "de0c417e3f8416708f8d486469fcd9e7d7337cad8352c9809f4f71bd7656a3d2"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/source/SM_URB_CivicCorner004_far_Bed.obj.import",
+      "bytes": 811,
+      "sha256": "c167bd8cff5ea62f0a1dce3e37af5f3ab260d952d76f51322f51400b9e668962"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/source/SM_URB_CivicCorner004_far_Concrete.obj",
+      "bytes": 242550,
+      "sha256": "fe9084b975ee84bec5358d7b8f3648bcedb618e5c6376e7e6b1d07f1ad17e4e4"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/source/SM_URB_CivicCorner004_far_Concrete.obj.import",
+      "bytes": 836,
+      "sha256": "06eb10086e3a620f491cacaa9ee0a08006ca8f93e3d2d47e9cba5b4260c9054a"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/source/SM_URB_CivicCorner004_near_Bed.obj",
+      "bytes": 1044146,
+      "sha256": "eb95bdb3e38c3b5e0c107dfd1605aeb86550067cdfdc425c1926aa454101402b"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/source/SM_URB_CivicCorner004_near_Bed.obj.import",
+      "bytes": 817,
+      "sha256": "9dca748b80b4a5273145024e6b426426cfde26c6cf14e29767ff575e28106c59"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/source/SM_URB_CivicCorner004_near_Concrete.obj",
+      "bytes": 913831,
+      "sha256": "75afbae43e2b66bca97490a21bbe412ae9ed9dc372e4340adddc5082aeaa7733"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/source/SM_URB_CivicCorner004_near_Concrete.obj.import",
+      "bytes": 842,
+      "sha256": "c89ca06a32ce5bed1fd4837011f5ba4db0b2f43ea350433340e17fd93c8a5178"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/tests/actual_radii_and_handoffs.py",
+      "bytes": 3728,
+      "sha256": "25e7e9c6429ee3405b2c95ea9102f2cab96f340542fe4460b83175f5604adb05"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/tests/confirm_cold_triangles.py",
+      "bytes": 1699,
+      "sha256": "71e5354741b2143b424d04859e4c6a5c73887b33535ab0da732896b01b578b79"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/tests/freeze_checked_source.py",
+      "bytes": 5131,
+      "sha256": "cfff00cd8fc37cb90a531884ae2e7ea8cfd10879e0dc88bb83e1d6a5cdd67f49"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/tests/geometry_integrity.py",
+      "bytes": 3040,
+      "sha256": "817a3d9032d0f4b8ed1319150aa8f24c736bbf4755a7e454009d39b349078d49"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/tests/left_right_feature_handoff.py",
+      "bytes": 2407,
+      "sha256": "3722fda2267d4d242212d91e79d024407f985182799a9202b2e8fc5f9798531c"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/tests/physical_cast_height.py",
+      "bytes": 4493,
+      "sha256": "cf78436e1bf31fc597d7d6f32ab241ade9a5e7718dda4fbf49d12ecdcabb7d05"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/tests/render_corner.py",
+      "bytes": 6921,
+      "sha256": "389704024234736b58ade733f0399813d8cff7049e9621c3180b5b824e3c0502"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/tests/verify.gd",
+      "bytes": 4884,
+      "sha256": "3efde9eb020408fa4df37043d14da3b41603b88710d6d567230f8f8130c45459"
+    }
+  ],
+  "verified_shared_dependencies": [
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/host/MAT_URB_Curb_Joint.tres",
+      "bytes": 897,
+      "sha256": "9524a987da4843106e2bbecbe86b78bb963c167c95899c6db1d682b246a8a443"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/host/MAT_URB_Curb_Limestone.tres",
+      "bytes": 801,
+      "sha256": "3c3b57b17e7b5e964e17575efd0b0192e3e26b55a9ce83c7a5e222166b1925c4"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/host/MAT_URB_Sidewalk_ConcreteShared.tres",
+      "bytes": 855,
+      "sha256": "9835969d68e3fa06de4c43123b7a828e0b1b072c078f2640fd0b9203097b5a2f"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/host/MAT_URB_Sidewalk_Joint.tres",
+      "bytes": 897,
+      "sha256": "9524a987da4843106e2bbecbe86b78bb963c167c95899c6db1d682b246a8a443"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/host/textures/TEX_URB_Concrete_Cast_001_AO.png",
+      "bytes": 2787267,
+      "sha256": "ef97602421c7ab47d15be5c9e80586b927c69b8800ff098e42aea3da88885b25"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/host/textures/TEX_URB_Concrete_Cast_001_BaseColor.png",
+      "bytes": 9022503,
+      "sha256": "36a1a1ae05b7f6f7021b89a6a5f89d990e6eb395e922ce9d076397b55e15e142"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/host/textures/TEX_URB_Concrete_Cast_001_NormalGL.png",
+      "bytes": 9460920,
+      "sha256": "9248761505af800b948f4c654246a432711903379d24e096d244ce3a4b791bab"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/host/textures/TEX_URB_Concrete_Cast_001_Roughness.png",
+      "bytes": 2604952,
+      "sha256": "997f26f4e6ac9ae580ba6e517f9dd4989f1fc52d955fd48b5b2f910f9b6f36a5"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/host/textures/TEX_URB_Curb_Limestone_001_AO.png",
+      "bytes": 505415,
+      "sha256": "4089e5d21d6f1f821f8cb283ee5dd20608c9524d865e20c1333201a2d367dc3e"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/host/textures/TEX_URB_Curb_Limestone_001_Base.png",
+      "bytes": 1676932,
+      "sha256": "91d71147d14beb6b22f33ce7f65ed8c99edc5fdb8711f1ca262c827e2441802c"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/host/textures/TEX_URB_Curb_Limestone_001_NormalGL.png",
+      "bytes": 1557687,
+      "sha256": "319d738681a03daa2f0202decd999946f4248ed8eaf5261173367beec5ac233e"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/host/textures/TEX_URB_Curb_Limestone_001_Roughness.png",
+      "bytes": 344157,
+      "sha256": "4f105e8253502925ff3cea1e7a778734c2e3126b58f4f6ccae49433ba759dcb5"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/host/previous/D-CURB-001-Far.glb",
+      "bytes": 69036,
+      "sha256": "6e24ed9f51ead7c26187c18f67013d031be60261a2c8a11cd4d1d2b490f0cd4a"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/host/previous/D-CURB-001-Near.glb",
+      "bytes": 193080,
+      "sha256": "90b63bee409d679dc0d2730d2d004ef04f9820d6a22785b297a5ec9495a3c23d"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/host/previous/D-CURB-002-Far.glb",
+      "bytes": 77168,
+      "sha256": "5a8c026af0a180b3b25fefd3deaa4c330d0e77b49e1ffffa458f2851080185ae"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/host/previous/D-CURB-002-Near.glb",
+      "bytes": 278060,
+      "sha256": "c03557c03c7b90b9ac484e84cffdd6a0766e1012ddc942ffb95c3c6d3db71a2b"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/host/previous/D-SIDEWALK-003.tscn",
+      "bytes": 517,
+      "sha256": "d5d2cbf169673d6a273fa9d02fe5b6266654994fcab72d4e917ad69d397a3642"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/host/previous/shopfront_threshold.gd",
+      "bytes": 7306,
+      "sha256": "11b4c314fb86facb0194fff6a2405384a61e13ece4aafbafcf2ea8e0f7c38aa8"
+    }
+  ],
+  "native_and_geometry_evidence": [
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/evidence/proven-final-cold-native.json",
+      "bytes": 329,
+      "sha256": "7ca025f692acd40e12b4d060370d34202e21a8576b1add88d0ab3e5ecd1473e6"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/evidence/final-cold-oriented-surface-equivalence.json",
+      "bytes": 1210,
+      "sha256": "35d2e373877e31035bdea66b73cbd2a1a7fc05dc65d3e3fd2be74c2d4382e0e6"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/evidence/actual-native-cast-relief.json",
+      "bytes": 1370,
+      "sha256": "ba4c99cd012bfd84139bf30ca0bfdf188ac3f397cc756ee5ae7cdb23ef6b2f97"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/evidence/original-curve-and-two-visual-ends.json",
+      "bytes": 3375,
+      "sha256": "1ad5427b4c6c1e36c06078fcdc92fceeedb0e9290274482f3ad4690cb7760a7b"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/evidence/straight-orientation-and-rejection.json",
+      "bytes": 2209,
+      "sha256": "98a041c6dc74d5bb9d7e22ff2b978551d6577f29b82e0da4b9414fec17af884e"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/evidence/true-geometry-integrity.json",
+      "bytes": 12098,
+      "sha256": "4e3e13abce5053012e47100530877924dae135af18209fd20a4f3167b257a470"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/evidence/geometry-source.json",
+      "bytes": 9576,
+      "sha256": "20c8a02f15785d4fe0bffafaf469e468e19553543621c563b74b2156620d7c0b"
+    },
+    {
+      "path": "map001-recovery/world/sidewalk-004-corner/evidence/branch-brief.json",
+      "bytes": 2973,
+      "sha256": "3ede592cb5bcf54685d8fed778f17e55d9c52889709a5bc6f903a8ecbaf3a125"
+    }
+  ]
+}
