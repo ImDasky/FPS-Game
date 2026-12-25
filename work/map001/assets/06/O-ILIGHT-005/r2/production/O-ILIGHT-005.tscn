@@ -1,0 +1,116 @@
+[gd_scene load_steps=16 format=3]
+
+[ext_resource type="ArrayMesh" path="meshes/Near_01_PowderCarcass.obj" id="Near0"]
+[ext_resource type="ArrayMesh" path="meshes/Near_02_IvoryEndReturns.obj" id="Near1"]
+[ext_resource type="ArrayMesh" path="meshes/Near_03_SeatsSeals.obj" id="Near2"]
+[ext_resource type="ArrayMesh" path="meshes/Near_04_OpalPrism.obj" id="Near3"]
+[ext_resource type="ArrayMesh" path="meshes/Near_05_SpringReleases.obj" id="Near4"]
+[ext_resource type="ArrayMesh" path="meshes/Far_01_PowderCarcass.obj" id="Far0"]
+[ext_resource type="ArrayMesh" path="meshes/Far_02_IvoryEndReturns.obj" id="Far1"]
+[ext_resource type="ArrayMesh" path="meshes/Far_03_SeatsSeals.obj" id="Far2"]
+[ext_resource type="ArrayMesh" path="meshes/Far_04_OpalPrism.obj" id="Far3"]
+[ext_resource type="Material" path="../../../03/K-PAINTED_SURFACE-004/production/MAT_URB_ArchitecturalPowder_UV0_004.tres" id="Powder"]
+[ext_resource type="Material" path="../../../03/K-PLASTIC-003/production/MAT_URB_MouldLayIvory_003.tres" id="Mould"]
+
+[sub_resource type="StandardMaterial3D" id="M2"]
+resource_name = "Shadowed resilient seat and lens gasket"
+metallic = 0
+roughness = 0.81
+albedo_color = Color(0.095,0.101,0.100,1)
+
+
+[sub_resource type="StandardMaterial3D" id="M3"]
+resource_name = "Pressed warm opal with real lenticular face"
+metallic = 0
+roughness = 0.36
+albedo_color = Color(0.835,0.824,0.769,1)
+emission_enabled = true
+emission = Color(0.84,0.805,0.687,1)
+emission_energy_multiplier = 0.46
+
+[sub_resource type="StandardMaterial3D" id="M4"]
+resource_name = "Satin retained spring, exposed only at latch"
+metallic = 0.78
+roughness = 0.39
+albedo_color = Color(0.42,0.425,0.413,1)
+
+
+[sub_resource type="BoxShape3D" id="envelope"]
+size = Vector3(0.684,0.0331,0.05074)
+
+[node name="ShelfBatten005" type="Node3D"]
+metadata/asset_id = "O-ILIGHT-005"
+metadata/placement = "Origin at center of two upper mounting seats, Y-up; +Z room/front, -Z rear of shelf."
+
+[node name="Near" type="Node3D" parent="."]
+
+[node name="01_PowderCarcass" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("Near0")
+material_override = ExtResource("Powder")
+visibility_range_end = 5.0
+
+[node name="02_IvoryEndReturns" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("Near1")
+material_override = ExtResource("Mould")
+visibility_range_end = 5.0
+
+[node name="03_SeatsSeals" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("Near2")
+material_override = SubResource("M2")
+visibility_range_end = 5.0
+
+[node name="04_OpalPrism" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("Near3")
+material_override = SubResource("M3")
+visibility_range_end = 5.0
+
+[node name="05_SpringReleases" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("Near4")
+material_override = SubResource("M4")
+visibility_range_end = 5.0
+
+[node name="Far" type="Node3D" parent="."]
+
+[node name="01_PowderCarcass" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("Far0")
+material_override = ExtResource("Powder")
+visibility_range_begin = 5.0
+
+[node name="02_IvoryEndReturns" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("Far1")
+material_override = ExtResource("Mould")
+visibility_range_begin = 5.0
+
+[node name="03_SeatsSeals" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("Far2")
+material_override = SubResource("M2")
+visibility_range_begin = 5.0
+
+[node name="04_OpalPrism" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("Far3")
+material_override = SubResource("M3")
+visibility_range_begin = 5.0
+
+[node name="BiasedShelfWash" type="AreaLight3D" parent="."]
+position = Vector3(0,-0.0370,-0.0023)
+rotation = Vector3(-1.35263,0,0)
+light_color = Color(1,0.947,0.865,1)
+light_energy = 0.56
+light_specular = 0.49
+shadow_enabled = false
+light_cull_mask = 0
+area_size = Vector2(0.565,0.014)
+area_range = 0.94
+area_attenuation = 1.35
+area_normalize_energy = true
+distance_fade_enabled = true
+distance_fade_begin = 6.0
+distance_fade_shadow = 4.0
+distance_fade_length = 2.0
+
+[node name="OptionalQueryBody" type="StaticBody3D" parent="."]
+collision_layer = 0
+collision_mask = 0
+[node name="Envelope" type="CollisionShape3D" parent="OptionalQueryBody"]
+position = Vector3(0,-0.01655,0.00151)
+shape = SubResource("envelope")
