@@ -1,0 +1,14 @@
+from pathlib import Path
+import hashlib,json,tempfile,subprocess
+r=Path(__file__).resolve().parents[1];e=r/'evidence';sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest();dest='work/map001/assets/06/O-FLICKER-002/one-shot-r1'
+state=json.loads((e/'primary-native.json').read_text());live=json.loads((e/'primary-engine-loop.json').read_text());assert state['checks']==41 and live['checks']==16 and not state['failed'] and not live['failed']
+for name in ['native','engine-loop']:assert (e/('primary-'+name+'.json')).read_bytes()==(e/('relocated-'+name+'.json')).read_bytes()
+parts={'production':[p for p in sorted((r/'production').glob('*'))if p.suffix in {'.gd','.tscn','.tres'}],'detached_inspection':[p for p in sorted((r/'inspection').glob('*'))if p.suffix in {'.gd','.tscn'}],'editable_and_reproduction':[r/'README.md',*sorted((r/'source').glob('*.py'))],'cold_source_and_native_proof':[e/k for k in ['held-originals.json','primary-native.json','relocated-native.json','primary-engine-loop.json','relocated-engine-loop.json','repo-attributes.json']]}
+def rec(p):
+ rel=p.relative_to(r).as_posix();return {'path':rel,'sha256':sha(p),'bytes':p.stat().st_size,'suggested_repository_destination':dest+'/'+rel}
+s={k:list(map(rec,v))for k,v in parts.items()}
+att=json.loads((e/'repo-attributes.json').read_text())
+with tempfile.TemporaryDirectory(prefix='filter-',dir=r/'fixture')as tmp:
+ d=Path(tmp);subprocess.run(['git','init','-q',str(d)],check=True);(d/'.gitattributes').write_text(att['source_attributes']);files=[q['suggested_repository_destination']for rows in s.values()for q in rows]+[dest+'/unused.glb',dest+'/unused.bin'];out=subprocess.check_output(['git','-C',str(d),'check-attr','filter','--',*files],text=True).splitlines();assert all(i.endswith(': unspecified')for i in out[:-2])and all(i.endswith(': lfs')for i in out[-2:])
+j={'asset':'O-FLICKER-002','stage':'VALIDATING: dual cold source, temporal native input/control proof. GPU/artist/shipping acceptance distinct. No contribution to integrated count.','runtime_claim':'opt-in 18.65s finite local change; exact original rendering source and material handles restored if still controlled, suppress conflicting owners and preserve third-party property edits; no gameplay input or global exposure change.','files':s,'standards':'exact project .gitattributes '+att['ref']+' verified for all intended paths + 2 deliberately excluded LFS samples','negative_attr_controls':out[-2:],'checks_per_cold_native_root':state['checks']+live['checks'],'live_actual_light_min':live['actual_area_min'],'live_actual_lens_min':live['actual_diffuser_min'],'native_clock':'1200 native process frames under fixed 60Hz clock with real synthetic keyboard transitions; not device time or pixel evidence.'}
+dst=e/'frozen-source-handoff.json';dst.write_text(json.dumps(j,indent=2)+'\n');print(sha(dst),{k:len(v)for k,v in s.items()},sum(x['bytes']for v in s.values()for x in v))
