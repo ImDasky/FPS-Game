@@ -1,0 +1,55 @@
+{
+  "audio_particles_fragments": 0,
+  "collision_box_count": 12,
+  "data": {
+    "Far": {
+      "CPU_readback_stream_bytes_including_indices": 97920,
+      "surface_submissions_if_all_in_view_one_pass": 6,
+      "triangles": 1280
+    },
+    "Near": {
+      "CPU_readback_stream_bytes_including_indices": 349248,
+      "surface_submissions_if_all_in_view_one_pass": 6,
+      "triangles": 5776
+    }
+  },
+  "errors": [],
+  "instances_share_mesh_and_material_handles": true,
+  "measured_draw_calls": null,
+  "mode": "Native Godot actual resources, shared between two instances in 4.8 headless. Surface count is not a measured draw call. Original PNG/imported Images CPU readback only, not target GPU memory/frame time.",
+  "original_textures": {
+    "res://assets/map001/architecture/A-DOOR_FRAME-002/material/TEX_Frame_Powder_BaseColor.png": {
+      "decoded_cpu_bytes": 1048575,
+      "format": 4,
+      "mips_after_base": 9,
+      "stored_h": 512,
+      "stored_w": 512
+    },
+    "res://assets/map001/architecture/A-DOOR_FRAME-002/material/TEX_Frame_Powder_NormalGL.png": {
+      "decoded_cpu_bytes": 1048575,
+      "format": 4,
+      "mips_after_base": 9,
+      "stored_h": 512,
+      "stored_w": 512
+    },
+    "res://assets/map001/architecture/A-DOOR_FRAME-002/material/TEX_Frame_Powder_Roughness.png": {
+      "decoded_cpu_bytes": 349525,
+      "format": 0,
+      "mips_after_base": 9,
+      "stored_h": 512,
+      "stored_w": 512
+    }
+  },
+  "pass": true,
+  "sum_unique_decoded_image_bytes_with_existing_import_mips": 2446675,
+  "sum_unique_unpacked_position_normal_tangent_uv_index_bytes": 447168,
+  "target_GPU_ms": null,
+  "unique_actual_materials": [
+    "res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Powder.tres",
+    "res://assets/map001/architecture/A-WINDOW_FRAME-001/MAT_URB_Window_Seal_001.tres"
+  ],
+  "unique_mesh_resource_handles": 12,
+  "warnings": [
+    "Only three original 512px native powder maps are bound. No glass plane, fracture, particle, light, sound or target GPU benchmark belongs to this frame."
+  ]
+}

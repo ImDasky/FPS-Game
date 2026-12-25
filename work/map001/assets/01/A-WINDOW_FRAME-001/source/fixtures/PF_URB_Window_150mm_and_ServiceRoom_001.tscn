@@ -1,0 +1,71 @@
+[gd_scene load_steps=13 format=3]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-WINDOW_FRAME-001/PF_URB_Recessed_Four_Mitre_Window_001.tscn" id="frame"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-INT-003/PF_URB_ServiceRoom_Logbook_Alcove_003.tscn" id="old"]
+[ext_resource type="Script" path="genuine_test_wall.gd" id="author"]
+[ext_resource type="Material" path="res://MAT_URB_Plaster_Painted_001.tres" id="plaster"]
+[sub_resource type="PrimitiveMesh" id="mLeft"]
+script=ExtResource("author")
+dims=Vector3(0.37600000,3.00000000,0.15000000)
+origin=Vector3(0.18800000,1.50000000,0.07500000)
+[sub_resource type="BoxShape3D" id="cLeft"]
+size=Vector3(0.37600000,3.00000000,0.15000000)
+[sub_resource type="PrimitiveMesh" id="mRight"]
+script=ExtResource("author")
+dims=Vector3(0.37600000,3.00000000,0.15000000)
+origin=Vector3(1.81200000,1.50000000,0.07500000)
+[sub_resource type="BoxShape3D" id="cRight"]
+size=Vector3(0.37600000,3.00000000,0.15000000)
+[sub_resource type="PrimitiveMesh" id="mSillHost"]
+script=ExtResource("author")
+dims=Vector3(1.24800000,0.90000000,0.15000000)
+origin=Vector3(1.00000000,0.45000000,0.07500000)
+[sub_resource type="BoxShape3D" id="cSillHost"]
+size=Vector3(1.24800000,0.90000000,0.15000000)
+[sub_resource type="PrimitiveMesh" id="mLintel"]
+script=ExtResource("author")
+dims=Vector3(1.24800000,0.87600000,0.15000000)
+origin=Vector3(1.00000000,2.56200000,0.07500000)
+[sub_resource type="BoxShape3D" id="cLintel"]
+size=Vector3(1.24800000,0.87600000,0.15000000)
+[node name="Native_Window_and_Previous_Service_Room" type="Node3D"]
+metadata/scope="Detached fitted study; original window frame and intact prior native service niche; no new glass or gameplay credit."
+[node name="Frame" instance=ExtResource("frame") parent="."]
+position=Vector3(0.376,0.9,0)
+[node name="EarlierServiceWall" instance=ExtResource("old") parent="."]
+position=Vector3(0,0,-2.05)
+[node name="Host" type="StaticBody3D" parent="."]
+collision_layer=1
+collision_mask=0
+[node name="Left" type="MeshInstance3D" parent="Host"]
+mesh=SubResource("mLeft")
+material_override=ExtResource("plaster")
+[node name="LeftShape" type="CollisionShape3D" parent="Host"]
+shape=SubResource("cLeft")
+position=Vector3(0.18800000,1.50000000,0.07500000)
+[node name="Right" type="MeshInstance3D" parent="Host"]
+mesh=SubResource("mRight")
+material_override=ExtResource("plaster")
+[node name="RightShape" type="CollisionShape3D" parent="Host"]
+shape=SubResource("cRight")
+position=Vector3(1.81200000,1.50000000,0.07500000)
+[node name="SillHost" type="MeshInstance3D" parent="Host"]
+mesh=SubResource("mSillHost")
+material_override=ExtResource("plaster")
+[node name="SillHostShape" type="CollisionShape3D" parent="Host"]
+shape=SubResource("cSillHost")
+position=Vector3(1.00000000,0.45000000,0.07500000)
+[node name="Lintel" type="MeshInstance3D" parent="Host"]
+mesh=SubResource("mLintel")
+material_override=ExtResource("plaster")
+[node name="LintelShape" type="CollisionShape3D" parent="Host"]
+shape=SubResource("cLintel")
+position=Vector3(1.00000000,2.56200000,0.07500000)
+[node name="PlayerEye1550mm" type="Camera3D" parent="."]
+position=Vector3(1.56,1.55,2.60)
+rotation=Vector3(-0.016,0.217,0)
+fov=56.0
+current=true
+[node name="Slant" type="DirectionalLight3D" parent="."]
+rotation=Vector3(-0.64,-0.65,0)
+light_energy=1.28
+shadow_enabled=true

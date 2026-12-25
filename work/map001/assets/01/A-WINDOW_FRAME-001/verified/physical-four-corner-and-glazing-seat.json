@@ -1,0 +1,395 @@
+{
+  "asset": "A-WINDOW_FRAME-001",
+  "scope": "Inert fictitious static window kit in Godot. Measured both sets of actual near/far triangle readbacks and rigidly shifted negative inserts. No glass, weather performance or structural rating; units mm except where specified.",
+  "lods": {
+    "Near": {
+      "miter_cap_checks": [
+        {
+          "corner": 0,
+          "both_cap_triangles": [
+            188,
+            188
+          ],
+          "developed_cut_vertices_coincident_10um": 190,
+          "cut_area_mm2_each": [
+            1950.2790798517703,
+            1950.2790798517703
+          ],
+          "worst_plane_gap_mm": 3.117308894776828e-15,
+          "opposed_signed_normals": [
+            1.0,
+            -1.0
+          ],
+          "deliberate_5mm_separation_range_mm": [
+            4.999999999999995,
+            5.000000000000004
+          ]
+        },
+        {
+          "corner": 1,
+          "both_cap_triangles": [
+            188,
+            188
+          ],
+          "developed_cut_vertices_coincident_10um": 190,
+          "cut_area_mm2_each": [
+            1950.2809812797586,
+            1950.2809812797586
+          ],
+          "worst_plane_gap_mm": 4.1915042272582964e-05,
+          "opposed_signed_normals": [
+            0.999999976054711,
+            -0.999999976054711
+          ],
+          "deliberate_5mm_separation_range_mm": [
+            4.999958084957662,
+            5.000041061566322
+          ]
+        },
+        {
+          "corner": 2,
+          "both_cap_triangles": [
+            188,
+            188
+          ],
+          "developed_cut_vertices_coincident_10um": 190,
+          "cut_area_mm2_each": [
+            1950.2815470097053,
+            1950.2815470097053
+          ],
+          "worst_plane_gap_mm": 4.990186912626455e-05,
+          "opposed_signed_normals": [
+            0.9999999451590244,
+            -0.9999999451590244
+          ],
+          "deliberate_5mm_separation_range_mm": [
+            4.999950098130737,
+            5.0000343918351415
+          ]
+        },
+        {
+          "corner": 3,
+          "both_cap_triangles": [
+            188,
+            188
+          ],
+          "developed_cut_vertices_coincident_10um": 190,
+          "cut_area_mm2_each": [
+            1950.2796447458993,
+            1950.2796447458993
+          ],
+          "worst_plane_gap_mm": 4.1767529839441576e-05,
+          "opposed_signed_normals": [
+            0.9999999794560849,
+            -0.9999999794560849
+          ],
+          "deliberate_5mm_separation_range_mm": [
+            4.999959449460031,
+            5.000041767529773
+          ]
+        }
+      ],
+      "actual_rubber_seat_span_mm": {
+        "n": 72,
+        "min": 7.999999999999993,
+        "max": 7.999999999999993,
+        "mean": 7.999999999999994
+      },
+      "nominal_groove_floor_from_raw_aperture_mm": {
+        "n": 72,
+        "min": 32.999999999999915,
+        "max": 33.0,
+        "mean": 32.99999999999996
+      },
+      "bearing_sample_distances_inside_witness_edge_mm": {
+        "n": 72,
+        "min": 12.000000000000004,
+        "max": 12.999999999999998,
+        "mean": 12.533333333333333
+      },
+      "glass_edge_d38mm_floor_clearance_mm": {
+        "n": 72,
+        "min": 5.0,
+        "max": 5.000000000000085,
+        "mean": 5.000000000000043
+      },
+      "too_large_edge_d30mm_into_metal_mm": {
+        "n": 72,
+        "min": 2.9999999999999147,
+        "max": 3.0,
+        "mean": 2.9999999999999574
+      },
+      "clear_slot_without_removable_seals_mm": {
+        "n": 72,
+        "min": 24.2664,
+        "max": 28.250200000000003,
+        "mean": 26.292583333333337
+      },
+      "front_apron_rear_contact_mm": {
+        "n": 72,
+        "min": 150.0,
+        "max": 150.0,
+        "mean": 150.0
+      },
+      "rear_apron_front_contact_mm": {
+        "n": 72,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "matched_seat_and_negatives": {
+        "8mm-witness": {
+          "rear_gap_positive_mm": {
+            "n": 72,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0
+          },
+          "front_gap_positive_mm": {
+            "n": 72,
+            "min": -1.0408340855860843e-14,
+            "max": -1.0408340855860843e-14,
+            "mean": -1.0408340855860843e-14
+          }
+        },
+        "6mm-too-thin": {
+          "rear_gap_positive_mm": {
+            "n": 72,
+            "min": 1.0000000000000009,
+            "max": 1.0000000000000009,
+            "mean": 1.0000000000000009
+          },
+          "front_gap_positive_mm": {
+            "n": 72,
+            "min": 0.9999999999999896,
+            "max": 0.9999999999999896,
+            "mean": 0.9999999999999896
+          }
+        },
+        "12mm-too-thick": {
+          "rear_gap_positive_mm": {
+            "n": 72,
+            "min": -2.0000000000000018,
+            "max": -2.0000000000000018,
+            "mean": -2.0000000000000018
+          },
+          "front_gap_positive_mm": {
+            "n": 72,
+            "min": -2.0000000000000107,
+            "max": -2.0000000000000107,
+            "mean": -2.0000000000000107
+          }
+        },
+        "8mm-forward-2mm": {
+          "rear_gap_positive_mm": {
+            "n": 72,
+            "min": 1.999999999999988,
+            "max": 1.999999999999988,
+            "mean": 1.9999999999999878
+          },
+          "front_gap_positive_mm": {
+            "n": 72,
+            "min": -1.9999999999999982,
+            "max": -1.9999999999999982,
+            "mean": -1.9999999999999984
+          }
+        }
+      }
+    },
+    "Far": {
+      "miter_cap_checks": [
+        {
+          "corner": 0,
+          "both_cap_triangles": [
+            36,
+            36
+          ],
+          "developed_cut_vertices_coincident_10um": 38,
+          "cut_area_mm2_each": [
+            1952.533972211831,
+            1952.533972211831
+          ],
+          "worst_plane_gap_mm": 2.803852439990778e-15,
+          "opposed_signed_normals": [
+            1.0,
+            -1.0
+          ],
+          "deliberate_5mm_separation_range_mm": [
+            4.999999999999996,
+            5.000000000000004
+          ]
+        },
+        {
+          "corner": 1,
+          "both_cap_triangles": [
+            36,
+            36
+          ],
+          "developed_cut_vertices_coincident_10um": 38,
+          "cut_area_mm2_each": [
+            1952.5360029631272,
+            1952.5360029631272
+          ],
+          "worst_plane_gap_mm": 3.928086592638505e-05,
+          "opposed_signed_normals": [
+            0.9999999998422305,
+            -0.9999999998422305
+          ],
+          "deliberate_5mm_separation_range_mm": [
+            4.999960719134008,
+            5.00003842739186
+          ]
+        },
+        {
+          "corner": 2,
+          "both_cap_triangles": [
+            36,
+            36
+          ],
+          "developed_cut_vertices_coincident_10um": 38,
+          "cut_area_mm2_each": [
+            1952.536680822887,
+            1952.536680822887
+          ],
+          "worst_plane_gap_mm": 4.990186912567128e-05,
+          "opposed_signed_normals": [
+            0.9999999996639494,
+            -0.9999999996639494
+          ],
+          "deliberate_5mm_separation_range_mm": [
+            4.999950098130739,
+            5.000034391828237
+          ]
+        },
+        {
+          "corner": 3,
+          "both_cap_triangles": [
+            36,
+            36
+          ],
+          "developed_cut_vertices_coincident_10um": 38,
+          "cut_area_mm2_each": [
+            1952.534650053358,
+            1952.534650053358
+          ],
+          "worst_plane_gap_mm": 4.1767527962596705e-05,
+          "opposed_signed_normals": [
+            0.999999999899935,
+            -0.999999999899935
+          ],
+          "deliberate_5mm_separation_range_mm": [
+            4.999960108004691,
+            5.000041767527897
+          ]
+        }
+      ],
+      "actual_rubber_seat_span_mm": {
+        "n": 72,
+        "min": 7.999999999999993,
+        "max": 7.999999999999993,
+        "mean": 7.999999999999994
+      },
+      "nominal_groove_floor_from_raw_aperture_mm": {
+        "n": 72,
+        "min": 32.999999999999915,
+        "max": 33.0,
+        "mean": 32.99999999999996
+      },
+      "bearing_sample_distances_inside_witness_edge_mm": {
+        "n": 72,
+        "min": 12.000000000000004,
+        "max": 12.999999999999998,
+        "mean": 12.533333333333333
+      },
+      "glass_edge_d38mm_floor_clearance_mm": {
+        "n": 72,
+        "min": 5.0,
+        "max": 5.000000000000085,
+        "mean": 5.000000000000043
+      },
+      "too_large_edge_d30mm_into_metal_mm": {
+        "n": 72,
+        "min": 2.9999999999999147,
+        "max": 3.0,
+        "mean": 2.9999999999999574
+      },
+      "clear_slot_without_removable_seals_mm": {
+        "n": 72,
+        "min": 24.076599999999996,
+        "max": 28.1507,
+        "mean": 26.19610833333333
+      },
+      "front_apron_rear_contact_mm": {
+        "n": 72,
+        "min": 150.0,
+        "max": 150.0,
+        "mean": 150.0
+      },
+      "rear_apron_front_contact_mm": {
+        "n": 72,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "matched_seat_and_negatives": {
+        "8mm-witness": {
+          "rear_gap_positive_mm": {
+            "n": 72,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0
+          },
+          "front_gap_positive_mm": {
+            "n": 72,
+            "min": -1.0408340855860843e-14,
+            "max": -1.0408340855860843e-14,
+            "mean": -1.0408340855860843e-14
+          }
+        },
+        "6mm-too-thin": {
+          "rear_gap_positive_mm": {
+            "n": 72,
+            "min": 1.0000000000000009,
+            "max": 1.0000000000000009,
+            "mean": 1.0000000000000009
+          },
+          "front_gap_positive_mm": {
+            "n": 72,
+            "min": 0.9999999999999896,
+            "max": 0.9999999999999896,
+            "mean": 0.9999999999999896
+          }
+        },
+        "12mm-too-thick": {
+          "rear_gap_positive_mm": {
+            "n": 72,
+            "min": -2.0000000000000018,
+            "max": -2.0000000000000018,
+            "mean": -2.0000000000000018
+          },
+          "front_gap_positive_mm": {
+            "n": 72,
+            "min": -2.0000000000000107,
+            "max": -2.0000000000000107,
+            "mean": -2.0000000000000107
+          }
+        },
+        "8mm-forward-2mm": {
+          "rear_gap_positive_mm": {
+            "n": 72,
+            "min": 1.999999999999988,
+            "max": 1.999999999999988,
+            "mean": 1.9999999999999878
+          },
+          "front_gap_positive_mm": {
+            "n": 72,
+            "min": -1.9999999999999982,
+            "max": -1.9999999999999982,
+            "mean": -1.9999999999999984
+          }
+        }
+      }
+    }
+  },
+  "pass": true
+}

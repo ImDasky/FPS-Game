@@ -1,0 +1,89 @@
+{
+  "algorithm": "Unique native vertices, all triangle centroids and all edge midpoints; nearest point on opposite native triangle mesh. Tested both directions.",
+  "switch_m": 10.0,
+  "projects_to": "Perspective pixel estimate only: 1920px wide, horizontal FOV 90deg, central ray.",
+  "Bottom": {
+    "identical_source_position_and_index_streams": false,
+    "Near→Far": {
+      "n": 2270,
+      "p95_mm": 0.22330069623421878,
+      "worst_mm": 0.9289049776270986
+    },
+    "Far→Near": {
+      "n": 446,
+      "p95_mm": 0.28061866760253906,
+      "worst_mm": 0.8058341918513179
+    },
+    "max_projected_distance_px_at_switch": 0.08917487785220146
+  },
+  "Right": {
+    "identical_source_position_and_index_streams": false,
+    "Near→Far": {
+      "n": 2270,
+      "p95_mm": 0.22709666518494487,
+      "worst_mm": 0.9912693640217185
+    },
+    "Far→Near": {
+      "n": 446,
+      "p95_mm": 0.2899791579693556,
+      "worst_mm": 0.5776958423666656
+    },
+    "max_projected_distance_px_at_switch": 0.09516185894608498
+  },
+  "Top": {
+    "identical_source_position_and_index_streams": false,
+    "Near→Far": {
+      "n": 2270,
+      "p95_mm": 0.22443885973189026,
+      "worst_mm": 0.9442043956369162
+    },
+    "Far→Near": {
+      "n": 446,
+      "p95_mm": 0.28061866760253906,
+      "worst_mm": 0.8058566600084305
+    },
+    "max_projected_distance_px_at_switch": 0.09064362198114395
+  },
+  "Left": {
+    "identical_source_position_and_index_streams": false,
+    "Near→Far": {
+      "n": 2270,
+      "p95_mm": 0.22293666552286595,
+      "worst_mm": 0.7975103217177093
+    },
+    "Far→Near": {
+      "n": 446,
+      "p95_mm": 0.2899864048231393,
+      "worst_mm": 0.805852934718132
+    },
+    "max_projected_distance_px_at_switch": 0.07736188173294067
+  },
+  "FaceAprons": {
+    "identical_source_position_and_index_streams": false,
+    "Near→Far": {
+      "n": 4608,
+      "p95_mm": 0.33856177469715476,
+      "worst_mm": 1.0806025238707662
+    },
+    "Far→Near": {
+      "n": 1152,
+      "p95_mm": 0.2693574642762542,
+      "worst_mm": 0.9154186700470746
+    },
+    "max_projected_distance_px_at_switch": 0.10373784229159355
+  },
+  "Seal": {
+    "identical_source_position_and_index_streams": false,
+    "Near→Far": {
+      "n": 3648,
+      "p95_mm": 0.167168807820417,
+      "worst_mm": 0.9182125795632601
+    },
+    "Far→Near": {
+      "n": 912,
+      "p95_mm": 0.14859171642456204,
+      "worst_mm": 0.7813441334292293
+    },
+    "max_projected_distance_px_at_switch": 0.08814840763807297
+  }
+}
