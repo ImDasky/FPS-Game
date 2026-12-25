@@ -1,0 +1,92 @@
+{
+  "asset_id": "O-COLOR_GRADE-001",
+  "revision": "R2 original restrained SDR toe/shoulder (R1 max3 too close to identity)",
+  "status": "VALIDATING \u2014 detached native data and two real source-frame A/Bs; no native framebuffer/GPU/hardware/map or independent overall score",
+  "repository_target": "work/map001/assets/06/O-COLOR_GRADE-001/",
+  "repository_attributes_pinned": "f021031f9852c2fcf62b0a27b21d40eb496797ea",
+  "runtime": [
+    {
+      "path": "production/LUT_URB_NeutralCourtyard_SDR_001.tres",
+      "bytes": 4325,
+      "sha256": "9e6b5d9bbe49f68300ac2f35baf0363ad6d4e7a0cdd5968b04898eaeea78f221"
+    },
+    {
+      "path": "production/ApplySdrGradeToCopy.gd",
+      "bytes": 957,
+      "sha256": "da0cc5717939255bbf8e63215967214579083d05a9793a03689295a581754f8e"
+    }
+  ],
+  "reproduction_sources": [
+    {
+      "path": "README.md",
+      "bytes": 3433,
+      "sha256": "5e4baaddf781d59c8f761066fceb27e9ef3fdade96ef36a02390fe9200fb4b9a"
+    },
+    {
+      "path": "source/build_grade.py",
+      "bytes": 2183,
+      "sha256": "a968d149ec3345f90f8a60220a3374a528f383c9cf4145442dfd7e39f7750cb5"
+    },
+    {
+      "path": "source/cold_receiving.py",
+      "bytes": 1649,
+      "sha256": "2bf92c381eadc1eb85714cf0b230867b100b0e5129a1010ae587116be5f8a2ec"
+    },
+    {
+      "path": "source/index_handoff.py",
+      "bytes": 3381,
+      "sha256": "9412309a8f25d632340826b57714487d3934c8af4b4b5d279419f5a66e600652"
+    },
+    {
+      "path": "source/render_receiving.py",
+      "bytes": 5409,
+      "sha256": "e3063d058524e07b777e3d27c1dbb52d6c7ae0b9ff6ff5029a9e576a5773b93d"
+    }
+  ],
+  "native_checks": [
+    {
+      "path": "production/project.godot",
+      "bytes": 183,
+      "sha256": "b0d636ee3c34cfda4258a3e5353837b30a760283753b3d78455df056fc14ea19"
+    },
+    {
+      "path": "production/inspection/verify.gd",
+      "bytes": 8439,
+      "sha256": "d7d0cc6d1141a8090c57572f473d4d11d7776c07f21c70010e0c3499f5686ce9"
+    }
+  ],
+  "technical_receipts": [
+    {
+      "path": "evidence/authored-anchors.json",
+      "bytes": 787,
+      "sha256": "55894df2e05bce534e40dbf45e6d28b9b5c9ffda574931224111e4a686b5b430"
+    },
+    {
+      "path": "evidence/primary-native.json",
+      "bytes": 884,
+      "sha256": "fe2c5c11eb94ad26c89d7cfcde206ea0273f563c294a9b5f43465e313db76754"
+    },
+    {
+      "path": "evidence/relocated-native.json",
+      "bytes": 884,
+      "sha256": "fe2c5c11eb94ad26c89d7cfcde206ea0273f563c294a9b5f43465e313db76754"
+    },
+    {
+      "path": "evidence/primary-native-lut.json",
+      "bytes": 28686,
+      "sha256": "b0d35221734e08f29ace6fe92f4b3ae7775fc836478c29c9aeddf65b28ebaa00"
+    },
+    {
+      "path": "evidence/actual-sdr-receiving.json",
+      "bytes": 4722,
+      "sha256": "1cafbff3c8d03044de55d73cf1acb9d12f58739f31347a967d385b80c8d23706"
+    }
+  ],
+  "required_runtime_external_dependencies": [],
+  "optional_only_receiving_donors": [
+    "O-FOG-002 no-fog Blender seat and source maps",
+    "B-AWNING-001 actual mounted renderer source; immutable reference pinnings in actual-sdr-receiving.json"
+  ],
+  "size_note": "actual native generated texture image 8192 bytes headless; not measured GPU residency/VRAM",
+  "unchanged_host": "No project.godot outside isolated test, no default native environment, no shipping map or main edits."
+}

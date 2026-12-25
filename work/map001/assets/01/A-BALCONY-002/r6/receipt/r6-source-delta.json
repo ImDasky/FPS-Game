@@ -1,0 +1,309 @@
+{
+  "asset_id": "A-BALCONY-002",
+  "revision": "R6 targeted cast flute terminations; same candidate, not additional baseline",
+  "base_manifest_path": "A-BALCONY-002/receipt/loggia-native-source-manifest.json",
+  "base_manifest_sha256": "f90d083c3c6872ee71e1f9773582691986bb877913d8cc30b7759b76364b4e1b",
+  "status": "VALIDATING. No separate numeric scoped art pass, native graphical/live game or hardware acceptance at freeze.",
+  "instructions": "Overlay exact changed source files on the R5 native/source tree; all other pinned sources are byte-for-byte identical. Detached observed sibling R6 reviews belong to 002, not separate inventory. Do not commit .blend as a REST blob.",
+  "files": {
+    "changed_source": [
+      {
+        "path": "source/RECEIVING.md",
+        "bytes": 7783,
+        "sha256": "cc8da367791a372f6d6f66551b4e9e679150ac60cbcea556544e5a68f858a3d4"
+      },
+      {
+        "path": "source/freeze_r6.py",
+        "bytes": 2663,
+        "sha256": "19d756c80a4e483b79fa960b347aeb85817788c67e0a5b48c592dc288c078d03"
+      },
+      {
+        "path": "source/make_loggia.py",
+        "bytes": 13143,
+        "sha256": "112fa66bf5708970d774e5a24b3feb766a7f869c9ac3cb48fb5202264b8d9a1b"
+      },
+      {
+        "path": "source/native/PF_URB_Shallow_Inset_Courtyard_Loggia_002.tscn",
+        "bytes": 7506,
+        "sha256": "80c5c20d726b991cfd7637d48e0d8250ae835ffe434a30144200c8adef555f7b"
+      },
+      {
+        "path": "source/native/SM_URB_Loggia_Apron_002.obj",
+        "bytes": 1060964,
+        "sha256": "d5e2a09b2d7e7d90699fecdfc8b7af79cf8ff5239fd39f1e24d3bd61e8fff602"
+      },
+      {
+        "path": "source/native/SM_URB_Loggia_Apron_LOD1_002.obj",
+        "bytes": 273459,
+        "sha256": "54797db764ece88f17712e5a66d937b5f405678fe3ebd5e5b9aecb6a9e3ab92b"
+      },
+      {
+        "path": "source/qa.gd",
+        "bytes": 5960,
+        "sha256": "0c58908197d5a5d9cb967b2f6558920d08dc3fc99b0e1b25c1a03179e8ae87dd"
+      },
+      {
+        "path": "source/render.py",
+        "bytes": 9777,
+        "sha256": "db06ac79d2c3f9a4e68b7c91162b43162655cb00c14d4c0aca222abaf8c4e8de"
+      },
+      {
+        "path": "source/scenes.py",
+        "bytes": 4891,
+        "sha256": "edbd4bc713420d029426caa87b745111cb800fc44a760fe18c0f37099d7b317f"
+      },
+      {
+        "path": "source/terminal_compare.py",
+        "bytes": 3641,
+        "sha256": "024881a439dbd9a05683dfda55f78f5c5bf762cc0a1c9333d826f3931d47a5f4"
+      },
+      {
+        "path": "source/test_editable.py",
+        "bytes": 1268,
+        "sha256": "7cb4aff929fec49f1fb3eda7f2d17961be214a5072d062bd579205e255e057d1"
+      }
+    ],
+    "unchanged_exact_source_from_r5": [
+      {
+        "path": "source/check_solids.py",
+        "bytes": 2607,
+        "sha256": "dca80e1ba85d0a64118cc1f80c3a423b4afaf953845a35674f1faad67573b0dc"
+      },
+      {
+        "path": "source/concrete.lock.json",
+        "bytes": 1650,
+        "sha256": "3a0cdb139e8322a852f2d2748e979df2d42ffbfc032bfbaae673aa119f6de8c7"
+      },
+      {
+        "path": "source/door-runtime.lock.json",
+        "bytes": 2217,
+        "sha256": "31decd2c950d725f822cd089bd94382b449a37ebf710eb599a4e175a200a9507"
+      },
+      {
+        "path": "source/editable_finish.py",
+        "bytes": 3830,
+        "sha256": "404cd6b1d93f71fb72a8ffe10d5450ab1531b417dfbd1fc0c7671d9a8253ac77"
+      },
+      {
+        "path": "source/fixtures/PF_URB_Loggia_Four_Joined_002.tscn",
+        "bytes": 1668,
+        "sha256": "c987454103b622d5e7b0666ad466a474c51497eda6e58e845b0fabac87bc4b2a"
+      },
+      {
+        "path": "source/lod_probe.py",
+        "bytes": 1733,
+        "sha256": "37d1e6b9751925aa9ae6272233e7cec816a10477581462253b69136cd25a2e8f"
+      },
+      {
+        "path": "source/native/PF_URB_Loggia_Last_Level_Closure_002.tscn",
+        "bytes": 1020,
+        "sha256": "11a9504e51e9b556465db28172867e7dd38b08e1cffa400ef5f714655ef8917d"
+      },
+      {
+        "path": "source/native/SM_URB_Loggia_Apron_002.obj.import",
+        "bytes": 816,
+        "sha256": "53010462c3213ffd6ebcbf8592c01d5bc62d7c49ea40a810c526a47a37273fb5"
+      },
+      {
+        "path": "source/native/SM_URB_Loggia_Apron_LOD1_002.obj.import",
+        "bytes": 841,
+        "sha256": "9cda33f8675f8709afa9d952ffe6b9bb8dce9b10fcb3f2111c2e4ce8dec2bf80"
+      },
+      {
+        "path": "source/native/SM_URB_Loggia_Caps_002.obj",
+        "bytes": 228767,
+        "sha256": "7eeb7e5ac8178cff0665c31b0488587c7c7043c0832642ff1d1310bf1b291d80"
+      },
+      {
+        "path": "source/native/SM_URB_Loggia_Caps_002.obj.import",
+        "bytes": 810,
+        "sha256": "c3b6605b6226c5d87f2eebee013a89a65bc730ced100ef98791a3ceeedba646d"
+      },
+      {
+        "path": "source/native/SM_URB_Loggia_Caps_LOD1_002.obj",
+        "bytes": 54911,
+        "sha256": "cde5b61abb06084b354c638d9e5605549b84cc1396d0f14834d49a430e3de91a"
+      },
+      {
+        "path": "source/native/SM_URB_Loggia_Caps_LOD1_002.obj.import",
+        "bytes": 836,
+        "sha256": "49ccef3ac71e012a963cb2b7d4b0c4dda79763136d3f137872427305c135be6f"
+      },
+      {
+        "path": "source/native/SM_URB_Loggia_CastDeck_002.obj",
+        "bytes": 85059,
+        "sha256": "b8aa6f2320b4ebc725cc85fa89aeea8efe064eacc879359970f61b6290bb6400"
+      },
+      {
+        "path": "source/native/SM_URB_Loggia_CastDeck_002.obj.import",
+        "bytes": 830,
+        "sha256": "9c3cfea81a0a56a2d9f69c56d3fce545747521c79a44e30f091989cc04ea2383"
+      },
+      {
+        "path": "source/native/SM_URB_Loggia_CastDeck_LOD1_002.obj",
+        "bytes": 12317,
+        "sha256": "783a345d787f2786b67a53464c5b7a7393ba5165e3826c9c43d49ed3e041dff0"
+      },
+      {
+        "path": "source/native/SM_URB_Loggia_CastDeck_LOD1_002.obj.import",
+        "bytes": 856,
+        "sha256": "c8fe67fa8eda2b4ed4183572302965f5727619c6e12561f32ee5e0d2b1aa4ae4"
+      },
+      {
+        "path": "source/native/SM_URB_Loggia_Fins_002.obj",
+        "bytes": 468342,
+        "sha256": "7fab169751850b7e29b6e28bb14e3b5a8036816a3ff6b4e797d7be2876300036"
+      },
+      {
+        "path": "source/native/SM_URB_Loggia_Fins_002.obj.import",
+        "bytes": 811,
+        "sha256": "bd178a573d2f132c791d53ad165415771c983e636d69b8804d3e570eaf98da25"
+      },
+      {
+        "path": "source/native/SM_URB_Loggia_Fins_LOD1_002.obj",
+        "bytes": 89106,
+        "sha256": "8b82260cf2912bc734d6f3bb35e46636ca03c425441757840384f2acc80b55ee"
+      },
+      {
+        "path": "source/native/SM_URB_Loggia_Fins_LOD1_002.obj.import",
+        "bytes": 836,
+        "sha256": "a7e05a370800f1b3b0d9eee3ce40d1b9fa897ac08a1a6e8cf5a9ac84f2088b47"
+      },
+      {
+        "path": "source/native/SM_URB_Loggia_Plaster_002.obj",
+        "bytes": 122098,
+        "sha256": "c65c33f642c57047a24d1b7e8770e7f10d1fc1131401a5d1d3b977c923ebfeaa"
+      },
+      {
+        "path": "source/native/SM_URB_Loggia_Plaster_002.obj.import",
+        "bytes": 825,
+        "sha256": "2e88023b9daa7f6fd50de20ea8798ac79f3a129032154ed5fc2522dc9f824512"
+      },
+      {
+        "path": "source/native/SM_URB_Loggia_Plaster_LOD1_002.obj",
+        "bytes": 27861,
+        "sha256": "b57bb538b683e24ad7837e754717b30445d311f0d99306a8e88a1f92be942117"
+      },
+      {
+        "path": "source/native/SM_URB_Loggia_Plaster_LOD1_002.obj.import",
+        "bytes": 850,
+        "sha256": "ec156b137cf8d0662677a3af25bc1775c626c7083b3f2272ff2839bada6902fb"
+      },
+      {
+        "path": "source/native/SM_URB_Loggia_Seals_002.obj",
+        "bytes": 42655,
+        "sha256": "6044a9edf8a300155722a6a0d9653a4aa55aa7ba1feee7dde77055d7c291daa9"
+      },
+      {
+        "path": "source/native/SM_URB_Loggia_Seals_002.obj.import",
+        "bytes": 816,
+        "sha256": "81db655ea1975977bc8db1a1e791175cc07380bd1c477444cdb9ba6c4a4b53b4"
+      },
+      {
+        "path": "source/native/SM_URB_Loggia_Seals_LOD1_002.obj",
+        "bytes": 9580,
+        "sha256": "938aca25ddff0f44ab2eef998dc127e7036a2c100f0f67ed959092350563d3d4"
+      },
+      {
+        "path": "source/native/SM_URB_Loggia_Seals_LOD1_002.obj.import",
+        "bytes": 840,
+        "sha256": "004a1449bc4ab3effe93224a79b4d1c62aea14a9c666a74a20d64a778bdd08e4"
+      },
+      {
+        "path": "source/plaster.lock.json",
+        "bytes": 2409,
+        "sha256": "ed8cd895261627e18dbcdd32b43424f72e2bae9d4038e6bb3fb6a6a4fd3284ca"
+      },
+      {
+        "path": "source/project.fixture",
+        "bytes": 180,
+        "sha256": "e6cb0fb0ceea59fee365ea70c6a9bdec1a718114c511f090674e3dbd97057a36"
+      },
+      {
+        "path": "source/stage.py",
+        "bytes": 1199,
+        "sha256": "95dd6f1a0e4ff2048592cb6acd7c82ab53e30cd9b9d24c52f522d16cc4aa1510"
+      },
+      {
+        "path": "source/surface_witnesses.py",
+        "bytes": 3070,
+        "sha256": "555086040d5f7b13e23ffec8b70d501e7fa1cc9df68890d75d80626e01973a94"
+      }
+    ],
+    "actual_technical_checks": [
+      {
+        "path": "receipt/r6/native-assembly.json",
+        "bytes": 5037,
+        "sha256": "ae681c96282c7b20fbf7fb2ca2435239067faaebb1dd34b3a1fd2b053be988ae"
+      },
+      {
+        "path": "receipt/r6/native-solids-metric.json",
+        "bytes": 5258,
+        "sha256": "9c61bf84bbd2f07b7754543fde2a89dcfa4cb58851981670ccdfd74cacbb5150"
+      },
+      {
+        "path": "receipt/r6/physical-witnesses.json",
+        "bytes": 2279,
+        "sha256": "935b2e9473f2a6dae176dcc5e1c4548a7e465c91be9ec3f767a7df6bed74a467"
+      },
+      {
+        "path": "receipt/r6/editable-cold-open.json",
+        "bytes": 8316,
+        "sha256": "c0261712c4987a85da1d8c99b555da46d6f8ce611732acec803cc160b90eafe1"
+      },
+      {
+        "path": "receipt/r6/actual-both-terminal-profile-comparison.json",
+        "bytes": 3084,
+        "sha256": "92a5996c542d23f97259cd561e87e4a5329efaf661d7e6dd7c1361a861a3bc7c"
+      },
+      {
+        "path": "receipt/r6/lod-sampling.json",
+        "bytes": 2516,
+        "sha256": "4909f88b14e4a6eea90bd4bc9ac973477d07802afbe8058d231ab279da20313b"
+      },
+      {
+        "path": "receipt/r6/native.log",
+        "bytes": 97,
+        "sha256": "7bacd7002bed3f03f65211578d1f1e60b9248ebde48a95c73fa2bd8185e68c7f"
+      },
+      {
+        "path": "receipt/r6/import.log",
+        "bytes": 7742,
+        "sha256": "c63d10a17bc23b8fd6719b5376594d139b46d5550e85aec9b951abf8edb9a26b"
+      }
+    ],
+    "actual_raking_clay": [
+      {
+        "path": "preview/r6/10-actual-raking-textureless-cast-flutes.png",
+        "bytes": 415698,
+        "sha256": "1fa87069f2af412581a297cf3ba96785024b8d3fbde609261545934c01b4dd92"
+      },
+      {
+        "path": "preview/r6/10-actual-raking-textureless-cast-flutes.webp",
+        "bytes": 9528,
+        "sha256": "7b2764c84b2ec547ca447ee9e0af664c9161add995a9a3ed386839472b9680e3"
+      }
+    ]
+  },
+  "lfs_only_editable_binary": {
+    "path": "source/Inset_Loggia_4m_002.blend",
+    "bytes": 238839,
+    "sha256": "663f2d56753d9f1b75d7f9f57b5a067e7ddeba0536105dcb7f069abefdd21658"
+  },
+  "tech": {
+    "native_checks": 448,
+    "native_failures": 0,
+    "near_tris": 17580,
+    "far_tris": 4640,
+    "near_detailed_apron_lod_switch_m": 7,
+    "other_lod_switch_m": 13,
+    "non_apron_meshes_byte_exact": 10,
+    "native_visual_frame_exists": false
+  },
+  "pending": [
+    "same-angle source material close",
+    "independent review of radial crown and larger asset",
+    "target graphical receiving scene and hardware performance",
+    "Ben asynchronous review"
+  ]
+}

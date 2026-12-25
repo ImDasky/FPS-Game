@@ -1,0 +1,100 @@
+{
+  "asset_id": "O-EMISSIVE_PRESET-002",
+  "revision": "R3 native optical surface over original R2 backprint; same asset ID",
+  "stage": "Detached native data and Blender source studies; no score, GPU, game or integration",
+  "required_existing_R2_handoff_sha256": "1b6ff37026a64697ab89baba61ffc15431834a4541697004e5d2a16800d9e1eb",
+  "actual_changed_files": [
+    {
+      "path": "production/material/MAT_URB_InteriorAmberIndex_002.tres",
+      "bytes": 684,
+      "sha256": "2c1e525f98a1ac0c450c119c381b52a3f5891324194c5b5692ad12e12d4e22fd",
+      "replaces_r2_SHA256": "a6708985122a3fa55add3d0d5177f0cec20b200e074b56c0577fe6906a7b7316"
+    },
+    {
+      "path": "production/material/amber_index.gdshader",
+      "bytes": 1184,
+      "sha256": "6ecf7381bcf0c9f4b01d389282f9df9b3026680f8d2653ad0fe3987a232b7910",
+      "replaces_r2_SHA256": "acda5a292930ae8072e0e8b2bc94b94508c581ebd882d6e0550e8e6bda2e774a"
+    },
+    {
+      "path": "production/inspection/verify.gd",
+      "bytes": 8149,
+      "sha256": "280dc28d6e052ea83567f642c1e7de2468b99f6a6c1a7e9681526256e3d2be8b",
+      "replaces_r2_SHA256": "b0625ac1eaad82364b1a617a374e7555787cfc9dcd0027f2502907f75b659970"
+    },
+    {
+      "path": "source/render_actual.py",
+      "bytes": 6394,
+      "sha256": "d08131585cc1e1413c4de86a55bb1cb0e3f11edf09b1318f98d6d4596b52b6c6",
+      "replaces_r2_SHA256": "f486788ffab9a2de340c4ee59463b8d44f7cb027e8d997c49447551178b7514b"
+    },
+    {
+      "path": "source/verify_relocation.py",
+      "bytes": 1958,
+      "sha256": "9375343746b87ea07f2fe7ae64c0e5b5e8b584888ca8ba69c771d1effd5a7359",
+      "replaces_r2_SHA256": "742d5917f56559e272287fe726b078baa700461ee0ff7a0bba5caa592f943adc"
+    }
+  ],
+  "new_documents_and_tools": [
+    {
+      "path": "README.md",
+      "bytes": 2314,
+      "sha256": "63ecf8aa016691f4ae730a02ed7aed3ae2bf5e65d379268d5211d8fae706ff2f"
+    },
+    {
+      "path": "source/index_delta.py",
+      "bytes": 2095,
+      "sha256": "077308996dc24afc3e9bd171171f8131910b340602114bcdf110864cc8153da1"
+    }
+  ],
+  "identical_dependencies_reuse_without_duplication": [
+    {
+      "path": "production/material/TX_URB_AmberIndex04_Control.png",
+      "bytes": 15068,
+      "sha256": "fbeb1f1e6f10f7b0a2ab85b958382b475b59b2fda9c34e0542275b4eef0243e9"
+    },
+    {
+      "path": "production/material/TX_URB_AmberIndex04_Control.png.import",
+      "bytes": 1098,
+      "sha256": "0f861c3ff4a31c586f190f7521103544726ec509236f0d4c8677cf14a0eea703"
+    },
+    {
+      "path": "production/inspection/amber_index_inspection_coupon.obj",
+      "bytes": 108881,
+      "sha256": "78cb48a109862fe1dc66da5285a7b92942d5bd88c5381ef3fb52257cab10da61"
+    },
+    {
+      "path": "production/inspection/inspection.tscn",
+      "bytes": 384,
+      "sha256": "8c331aea6f47dce3022ef1e29fab7c6b2b07ee1fed88d673ca12650cad6dbbc4"
+    },
+    {
+      "path": "production/project.godot",
+      "bytes": 264,
+      "sha256": "43c192be4077672d6b0e5c5e0acc93043abbac90a38a04eaef199a163ab9197b"
+    },
+    {
+      "path": "source/make_indicator.py",
+      "bytes": 6303,
+      "sha256": "37f7382caa574ca2e5ac151858ac70665a8af99051f137f2ebcb054b5aca9d80"
+    },
+    {
+      "path": "source/enforce_import_policy.py",
+      "bytes": 686,
+      "sha256": "de60c43ace4a232ca6b183e43b0b5a2deba09cd0754dc5d4261aa1b10320d3ca"
+    }
+  ],
+  "primary_and_relocated_native_results": [
+    {
+      "path": "evidence/primary-native-result.json",
+      "bytes": 1972,
+      "sha256": "2c68430e5a2d43450f9ead06ecba6606973f63a124fc94d10f43b2ef2d766bfd"
+    },
+    {
+      "path": "evidence/relocation-native-result.json",
+      "bytes": 1972,
+      "sha256": "2c68430e5a2d43450f9ead06ecba6606973f63a124fc94d10f43b2ef2d766bfd"
+    }
+  ],
+  "destination": "work/map001/assets/06/O-EMISSIVE_PRESET-002/; preserve R2; no new baseline count"
+}

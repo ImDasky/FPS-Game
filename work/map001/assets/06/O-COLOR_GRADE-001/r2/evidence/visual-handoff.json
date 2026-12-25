@@ -1,0 +1,32 @@
+{
+  "asset_id": "O-COLOR_GRADE-001",
+  "scope": "VALIDATING \u2014 detached native data and two real source-frame A/Bs; no native framebuffer/GPU/hardware/map or independent overall score",
+  "source": {
+    "path": "evidence/handoff-source.json",
+    "bytes": 3298,
+    "sha256": "3c4678628f6482389db2cf0c34f06037fcc39ce8d7ff40ee4a8726d37915b594"
+  },
+  "images": [
+    {
+      "path": "previews/SDR-grade-courtyard-and-facade.jpg",
+      "bytes": 110267,
+      "sha256": "0b86fabb536c8d946a46977e5455ff452030f8da35dbf3a7c015a201022b5369"
+    },
+    {
+      "path": "previews/awning-graded-actual-lut.png",
+      "bytes": 711270,
+      "sha256": "4ee6903ee54a83f82720f873679c0f50870318add6e3d9c413ccbf78e2acd35d"
+    },
+    {
+      "path": "previews/lower-courtyard-graded-actual-lut.png",
+      "bytes": 434739,
+      "sha256": "41474fa074927abf46286cd2699069ccc05b7ae2bb5777f70e243fa9d442a241"
+    }
+  ],
+  "metrics": {
+    "path": "evidence/actual-sdr-receiving.json",
+    "bytes": 4722,
+    "sha256": "1cafbff3c8d03044de55d73cf1acb9d12f58739f31347a967d385b80c8d23706"
+  },
+  "notes": "Only pointwise LUT changes the compared pixels, no changes in underlying art or lighting."
+}
