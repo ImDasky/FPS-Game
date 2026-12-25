@@ -1,0 +1,12 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-CORNER-002/PF_URB_Rounded_Interior_Return_002.tscn" id="turn"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-INT-003/PF_URB_ServiceRoom_Logbook_Alcove_003.tscn" id="straight"]
+[ext_resource type="Script" path="apply_receiver_phase.gd" id="phase"]
+[node name="ServiceRoomCornerWing" type="Node3D"]
+script=ExtResource("phase")
+[node name="Turn" parent="." instance=ExtResource("turn")]
+[node name="Incoming" parent="." instance=ExtResource("straight")]
+position = Vector3(-2,0,0)
+[node name="Outgoing" parent="." instance=ExtResource("straight")]
+position = Vector3(0.35,0,-0.50)
+rotation = Vector3(0,1.570796327,0)

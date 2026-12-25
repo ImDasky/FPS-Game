@@ -1,0 +1,47 @@
+{
+  "algorithm": "Unique native vertices, all triangle centroids and all edge midpoints; nearest point on opposite native triangle mesh. Tested both directions.",
+  "switch_m": 11.0,
+  "projects_to": "Perspective pixel estimate only: 1920px wide, horizontal FOV 90deg, central ray.",
+  "OuterBullnose": {
+    "identical_source_position_and_index_streams": false,
+    "Near→Far": {
+      "n": 5090,
+      "p95_mm": 0.2592183882370591,
+      "worst_mm": 0.8729969849810004
+    },
+    "Far→Near": {
+      "n": 746,
+      "p95_mm": 0.23856300686020404,
+      "worst_mm": 0.3972291306126863
+    },
+    "max_projected_distance_px_at_switch": 0.07618882778016003
+  },
+  "InnerCove": {
+    "identical_source_position_and_index_streams": false,
+    "Near→Far": {
+      "n": 302,
+      "p95_mm": 0.2919093822129071,
+      "worst_mm": 0.3508915542624891
+    },
+    "Far→Near": {
+      "n": 158,
+      "p95_mm": 0.2799791400320828,
+      "worst_mm": 0.3598192415665835
+    },
+    "max_projected_distance_px_at_switch": 0.031402406536720016
+  },
+  "StudChannels": {
+    "identical_source_position_and_index_streams": true,
+    "Near→Far": {
+      "n": 172,
+      "p95_mm": 0.0,
+      "worst_mm": 0.0
+    },
+    "Far→Near": {
+      "n": 172,
+      "p95_mm": 0.0,
+      "worst_mm": 0.0
+    },
+    "max_projected_distance_px_at_switch": 0.0
+  }
+}
