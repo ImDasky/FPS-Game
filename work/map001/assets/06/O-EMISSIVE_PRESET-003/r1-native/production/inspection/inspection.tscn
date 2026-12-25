@@ -1,0 +1,205 @@
+[gd_scene load_steps=12 format=3]
+
+[ext_resource type="ArrayMesh" path="infill_coupon_256x128x6.obj" id="1"]
+[ext_resource type="ShaderMaterial" path="../material/MAT_URB_EtchedIvoryInfill_003.tres" id="2"]
+[ext_resource type="ArrayMesh" path="folded_louver_witness.obj" id="3"]
+[ext_resource type="Script" path="view_controls.gd" id="4"]
+
+[sub_resource type="StandardMaterial3D" id="A_Plate"]
+albedo_color = Color(0.57, 0.36, 0.22, 1)
+roughness = 0.63
+
+[sub_resource type="StandardMaterial3D" id="A_Folds"]
+albedo_color = Color(0.15, 0.275, 0.3, 1)
+roughness = 0.34
+
+[sub_resource type="StandardMaterial3D" id="B_Plate"]
+albedo_color = Color(0.16, 0.22, 0.235, 1)
+roughness = 0.63
+
+[sub_resource type="StandardMaterial3D" id="B_Folds"]
+albedo_color = Color(0.72, 0.69, 0.55, 1)
+roughness = 0.34
+
+[sub_resource type="BoxMesh" id="BackingPlate"]
+size = Vector3(0.320, 0.181, 0.008)
+
+[sub_resource type="Environment" id="StudioWorld"]
+background_mode = 1
+background_color = Color(0.10, 0.11, 0.12, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.78, 0.83, 0.84, 1)
+ambient_light_energy = 0.44
+
+[node name="EtchedIvoryQA" type="Node3D"]
+script = ExtResource("4")
+
+[node name="Environment" type="WorldEnvironment" parent="."]
+environment = SubResource("StudioWorld")
+
+[node name="Camera" type="Camera3D" parent="."]
+position = Vector3(0.012, 0.006, 0.42)
+rotation_degrees = Vector3(-0.80, 1.61, 0)
+near = 0.014
+far = 6.0
+fov = 24.2
+current = true
+
+[node name="SingleInspectionKey" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-26, -32, 0)
+light_energy = 0.72
+shadow_enabled = true
+
+[node name="PhysicalInfill" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1")
+material_override = ExtResource("2")
+cast_shadow = 0
+
+[node name="BackingA" type="Node3D" parent="."]
+visible = true
+
+[node name="OpaqueBoard" type="MeshInstance3D" parent="BackingA"]
+position = Vector3(0, 0, -0.052)
+mesh = SubResource("BackingPlate")
+material_override = SubResource("A_Plate")
+
+[node name="Fold00" type="MeshInstance3D" parent="BackingA"]
+position = Vector3(-0.144000, 0, -0.028)
+rotation_degrees = Vector3(0, 0, 12.0)
+mesh = ExtResource("3")
+material_override = SubResource("A_Folds")
+
+[node name="Fold01" type="MeshInstance3D" parent="BackingA"]
+position = Vector3(-0.120000, 0, -0.028)
+rotation_degrees = Vector3(0, 0, 12.0)
+mesh = ExtResource("3")
+material_override = SubResource("A_Folds")
+
+[node name="Fold02" type="MeshInstance3D" parent="BackingA"]
+position = Vector3(-0.096000, 0, -0.028)
+rotation_degrees = Vector3(0, 0, 12.0)
+mesh = ExtResource("3")
+material_override = SubResource("A_Folds")
+
+[node name="Fold03" type="MeshInstance3D" parent="BackingA"]
+position = Vector3(-0.072000, 0, -0.028)
+rotation_degrees = Vector3(0, 0, 12.0)
+mesh = ExtResource("3")
+material_override = SubResource("A_Folds")
+
+[node name="Fold04" type="MeshInstance3D" parent="BackingA"]
+position = Vector3(-0.048000, 0, -0.028)
+rotation_degrees = Vector3(0, 0, 12.0)
+mesh = ExtResource("3")
+material_override = SubResource("A_Folds")
+
+[node name="Fold05" type="MeshInstance3D" parent="BackingA"]
+position = Vector3(-0.024000, 0, -0.028)
+rotation_degrees = Vector3(0, 0, 12.0)
+mesh = ExtResource("3")
+material_override = SubResource("A_Folds")
+
+[node name="Fold06" type="MeshInstance3D" parent="BackingA"]
+position = Vector3(0.000000, 0, -0.028)
+rotation_degrees = Vector3(0, 0, 12.0)
+mesh = ExtResource("3")
+material_override = SubResource("A_Folds")
+
+[node name="Fold07" type="MeshInstance3D" parent="BackingA"]
+position = Vector3(0.024000, 0, -0.028)
+rotation_degrees = Vector3(0, 0, 12.0)
+mesh = ExtResource("3")
+material_override = SubResource("A_Folds")
+
+[node name="Fold08" type="MeshInstance3D" parent="BackingA"]
+position = Vector3(0.048000, 0, -0.028)
+rotation_degrees = Vector3(0, 0, 12.0)
+mesh = ExtResource("3")
+material_override = SubResource("A_Folds")
+
+[node name="Fold09" type="MeshInstance3D" parent="BackingA"]
+position = Vector3(0.072000, 0, -0.028)
+rotation_degrees = Vector3(0, 0, 12.0)
+mesh = ExtResource("3")
+material_override = SubResource("A_Folds")
+
+[node name="Fold10" type="MeshInstance3D" parent="BackingA"]
+position = Vector3(0.096000, 0, -0.028)
+rotation_degrees = Vector3(0, 0, 12.0)
+mesh = ExtResource("3")
+material_override = SubResource("A_Folds")
+
+[node name="Fold11" type="MeshInstance3D" parent="BackingA"]
+position = Vector3(0.120000, 0, -0.028)
+rotation_degrees = Vector3(0, 0, 12.0)
+mesh = ExtResource("3")
+material_override = SubResource("A_Folds")
+
+[node name="Fold12" type="MeshInstance3D" parent="BackingA"]
+position = Vector3(0.144000, 0, -0.028)
+rotation_degrees = Vector3(0, 0, 12.0)
+mesh = ExtResource("3")
+material_override = SubResource("A_Folds")
+
+[node name="BackingB" type="Node3D" parent="."]
+visible = false
+
+[node name="OpaqueBoard" type="MeshInstance3D" parent="BackingB"]
+position = Vector3(0, 0, -0.052)
+mesh = SubResource("BackingPlate")
+material_override = SubResource("B_Plate")
+
+[node name="Fold00" type="MeshInstance3D" parent="BackingB"]
+position = Vector3(-0.140000, 0, -0.023)
+rotation_degrees = Vector3(0, 0, -22.0)
+mesh = ExtResource("3")
+material_override = SubResource("B_Folds")
+
+[node name="Fold01" type="MeshInstance3D" parent="BackingB"]
+position = Vector3(-0.104000, 0, -0.023)
+rotation_degrees = Vector3(0, 0, -22.0)
+mesh = ExtResource("3")
+material_override = SubResource("B_Folds")
+
+[node name="Fold02" type="MeshInstance3D" parent="BackingB"]
+position = Vector3(-0.068000, 0, -0.023)
+rotation_degrees = Vector3(0, 0, -22.0)
+mesh = ExtResource("3")
+material_override = SubResource("B_Folds")
+
+[node name="Fold03" type="MeshInstance3D" parent="BackingB"]
+position = Vector3(-0.032000, 0, -0.023)
+rotation_degrees = Vector3(0, 0, -22.0)
+mesh = ExtResource("3")
+material_override = SubResource("B_Folds")
+
+[node name="Fold04" type="MeshInstance3D" parent="BackingB"]
+position = Vector3(0.004000, 0, -0.023)
+rotation_degrees = Vector3(0, 0, -22.0)
+mesh = ExtResource("3")
+material_override = SubResource("B_Folds")
+
+[node name="Fold05" type="MeshInstance3D" parent="BackingB"]
+position = Vector3(0.040000, 0, -0.023)
+rotation_degrees = Vector3(0, 0, -22.0)
+mesh = ExtResource("3")
+material_override = SubResource("B_Folds")
+
+[node name="Fold06" type="MeshInstance3D" parent="BackingB"]
+position = Vector3(0.076000, 0, -0.023)
+rotation_degrees = Vector3(0, 0, -22.0)
+mesh = ExtResource("3")
+material_override = SubResource("B_Folds")
+
+[node name="Fold07" type="MeshInstance3D" parent="BackingB"]
+position = Vector3(0.112000, 0, -0.023)
+rotation_degrees = Vector3(0, 0, -22.0)
+mesh = ExtResource("3")
+material_override = SubResource("B_Folds")
+
+[node name="Fold08" type="MeshInstance3D" parent="BackingB"]
+position = Vector3(0.148000, 0, -0.023)
+rotation_degrees = Vector3(0, 0, -22.0)
+mesh = ExtResource("3")
+material_override = SubResource("B_Folds")
+

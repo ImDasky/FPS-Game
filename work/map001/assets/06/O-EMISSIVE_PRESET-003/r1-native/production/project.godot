@@ -1,0 +1,11 @@
+config_version=5
+[application]
+config/name="Detached etched privacy infill inspection"
+run/main_scene="res://inspection/inspection.tscn"
+[display]
+window/size/viewport_width=840
+window/size/viewport_height=500
+[rendering]
+renderer/rendering_method="gl_compatibility"
+[threading]
+worker_pool/max_threads=2
