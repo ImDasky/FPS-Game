@@ -3911,7 +3911,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "IN_PROGRESS",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -3940,6 +3940,11 @@
         "at": "2026-12-26T16:00Z",
         "event": "IN_PROGRESS",
         "note": "Original actual 4m ceiling module physical 116mm through aperture and 18mm returned flange geometry authored, 10 native mesh files source first, headless receiver pending. Distinct from coupon and closed 001."
+      },
+      {
+        "at": "2026-12-26T16:14Z",
+        "event": "VALIDATING",
+        "note": "Corrected explicit UV2 importer passes 39 real native checks; actual 10 mesh source and 50-member R1 source freeze. 4-way Calder fit actual 124 central seats/tier, 104 bay support contacts, wrong height/misalignment reject. CPU actual optics separate. First editable source saved; full R1 freeze local pending."
       }
     ],
     "source_paths": [],
@@ -3954,10 +3959,10 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "R1_NATIVE39_ACTUAL_FOUR_LOD_FIT_ART_PENDING",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
+    "git_commit": "1ae90daa607300833b72c02da93ce1040a582ba3",
     "licensing_provenance": null,
     "usage_instructions": null,
     "revision_history": []
