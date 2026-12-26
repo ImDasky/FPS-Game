@@ -1,0 +1,96 @@
+{
+  "asset": "D-CURB-004",
+  "revision": "R2 physical bearing correction. Validation only; rendering pending.",
+  "destination": "work/map001/assets/05/D-CURB-004/r2",
+  "files": [
+    {
+      "path": "world-1226/curb004-r2/source/civic_rill_return.gd",
+      "relative": "source/civic_rill_return.gd",
+      "bytes": 6943,
+      "sha256": "a39af24e1a4cfde1d2fb68dd91ac06b53c6b9973b8081c5967a2315bc75a8816"
+    },
+    {
+      "path": "world-1226/curb004-r2/source/civic_rill_return.gd.uid",
+      "relative": "source/civic_rill_return.gd.uid",
+      "bytes": 20,
+      "sha256": "82cb46f22badf66846f4d82e48123705683968cd86d11da4db6a8e77b2b007cf"
+    },
+    {
+      "path": "world-1226/curb004-r2/source/D-CURB-004.tscn",
+      "relative": "source/D-CURB-004.tscn",
+      "bytes": 391,
+      "sha256": "31c9114bf8b4780f73ffb181c658f8de3527ecb29aa792b9d8fc150a55feabab"
+    },
+    {
+      "path": "world-1226/curb004-r2/README.md",
+      "relative": "README.md",
+      "bytes": 2011,
+      "sha256": "9f767a788e68171d32e77a0f264e7ad8759751fa5ac225dd23ba57fdd91fbc2b"
+    },
+    {
+      "path": "world-1226/curb004-r2/shared-dependencies.json",
+      "relative": "shared-dependencies.json",
+      "bytes": 2346,
+      "sha256": "5c3ad2b2eaa8cc50bfe8cbd5b1cbc344b846c0aaa8fd0fdc920e5b1e8b96d23f"
+    },
+    {
+      "path": "world-1226/curb004-r2/tests/inspect_native.gd",
+      "relative": "tests/inspect_native.gd",
+      "bytes": 4173,
+      "sha256": "1607cc1b8f0b9052e3e9d185364975a8a24aaa36def713a232f58227dcb64b77"
+    },
+    {
+      "path": "world-1226/curb004-r2/tests/snapshot_straight.gd",
+      "relative": "tests/snapshot_straight.gd",
+      "bytes": 952,
+      "sha256": "dae1a4459387ff41ce3c02376d092b216b8a4509c26beb30cbc63a571a1ba93a"
+    },
+    {
+      "path": "world-1226/curb004-r2/tests/fit_mesh.py",
+      "relative": "tests/fit_mesh.py",
+      "bytes": 5002,
+      "sha256": "085870f88e9b856a5dc351032dd59ffc7f2178cba8a1b73c4bbd67836915ae58"
+    },
+    {
+      "path": "world-1226/curb004-r2/tests/render_source.py",
+      "relative": "tests/render_source.py",
+      "bytes": 7713,
+      "sha256": "ecaee33f19cf9afe2b909b62ada11e4744d6508a348cc2be570e166daf6fca81"
+    },
+    {
+      "path": "world-1226/curb004-r2/evidence/native.json",
+      "relative": "evidence/native.json",
+      "bytes": 1311,
+      "sha256": "98dd8734fb6cf89c8fde6be0829659338896594f2b0cb7f753d421295b43c13b"
+    },
+    {
+      "path": "world-1226/curb004-r2/evidence/native.log",
+      "relative": "evidence/native.log",
+      "bytes": 184,
+      "sha256": "1fbc9a366da95dc0ae6c3068566c8b42d7fac4ab6801435648a57f5ca8ae3a73"
+    },
+    {
+      "path": "world-1226/curb004-r2/evidence/actual-fit-and-depth.json",
+      "relative": "evidence/actual-fit-and-depth.json",
+      "bytes": 5061,
+      "sha256": "8165072376e5fd4651dedfb3479d0e19a70464ee90d418c7e99b81e36f3a4af5"
+    },
+    {
+      "path": "world-1226/curb004-r2/evidence/straight-success.log",
+      "relative": "evidence/straight-success.log",
+      "bytes": 225,
+      "sha256": "fd02fa08e0a2a28c72cc3bb2f0335cfe8c592059e39476daf7c07e43a0217521"
+    }
+  ],
+  "negative_prior_evidence": {
+    "path": "world-1226/curb004/evidence/actual-fit-and-depth.json",
+    "relative": "evidence/actual-fit-and-depth.json",
+    "bytes": 5108,
+    "sha256": "1b7eff9b621b2b990e3d4513c161e5bae324bf9ab3db4cffc910d1c3ead46dcf"
+  },
+  "notes": [
+    "R1 introduced an unintended slant behind tiny edge nicks: up to 0.27623 mm early on 86 mm top bearing far. R2 limits nick shoulder by actual locked top support 49 mm behind face. No texture/material bytes modified.",
+    "76 upper bearing rays per tier .10000000149 m; 5 joint backing rays per tier .093m. Original 9 closed positive solids, no unpaired edges/degenerates per tier. 99 native positive-vs-flat cheek probes each: 16.846\u201319.100 mm local blind recess. All 10 unaffected stations identical. 8 \u00d7 117 real terminal points across both ends, both native LODs and positive rebuilt original straight, all match; all 8 \u00d7 73 positive samples fail shifted20mm control.",
+    "Independent visual assessment, target graphics, owner review, receiver collision/sloped road authoring and game/graphics budget remain open. Results are source CPU native data, not high-end native GPU or map proof."
+  ]
+}
