@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" load_steps=5 format=3]
+
+[ext_resource type="Shader" path="res://Map001/Props/B-BENCH-003/MAT_SilvoCastSkin.gdshader" id="s"]
+[ext_resource type="Texture2D" path="res://Map001/Props/B-BENCH-003/textures/Silvo_CastAndZinc_BaseColor.png" id="c"]
+[ext_resource type="Texture2D" path="res://Map001/Props/B-BENCH-003/textures/Silvo_CastAndZinc_NormalGL.png" id="n"]
+[ext_resource type="Texture2D" path="res://Map001/Props/B-BENCH-003/textures/Silvo_CastAndZinc_Roughness.png" id="r"]
+
+[resource]
+resource_name = "Silvo cast enamel and underside zinc retainers"
+shader = ExtResource("s")
+shader_parameter/metal_color = ExtResource("c")
+shader_parameter/metal_normal = ExtResource("n")
+shader_parameter/metal_rough = ExtResource("r")

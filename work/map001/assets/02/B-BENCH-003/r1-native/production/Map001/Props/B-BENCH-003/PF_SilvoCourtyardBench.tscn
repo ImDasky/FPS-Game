@@ -1,0 +1,124 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="ArrayMesh" path="res://Map001/Props/B-BENCH-003/meshes/SM_Silvo_wood_Near.obj" id="Nearwood"]
+[ext_resource type="ArrayMesh" path="res://Map001/Props/B-BENCH-003/meshes/SM_Silvo_steel_Near.obj" id="Nearsteel"]
+[ext_resource type="ArrayMesh" path="res://Map001/Props/B-BENCH-003/meshes/SM_Silvo_wood_Far.obj" id="Farwood"]
+[ext_resource type="ArrayMesh" path="res://Map001/Props/B-BENCH-003/meshes/SM_Silvo_steel_Far.obj" id="Farsteel"]
+[ext_resource type="Material" path="res://Map001/Props/B-BENCH-003/MAT_SilvoExteriorTimber.tres" id="w"]
+[ext_resource type="Material" path="res://Map001/Props/B-BENCH-003/MAT_SilvoCastSkin.tres" id="f"]
+[ext_resource type="Shape3D" path="res://Map001/Props/B-BENCH-003/COL_SilvoCastApertures.tres" id="cast"]
+
+[sub_resource type="BoxShape3D" id="castfoot"]
+size = Vector3(0.05700000, 0.00900000, 0.08100000)
+
+[sub_resource type="BoxShape3D" id="seat"]
+size = Vector3(1.52200000, 0.01820000, 0.06050000)
+
+[sub_resource type="BoxShape3D" id="back"]
+size = Vector3(1.52000000, 0.06400000, 0.01700000)
+
+[node name="SilvoCourtyardBench" type="Node3D"]
+metadata/asset_id = "B-BENCH-003"
+metadata/scope = "Static courtyard bench with real arm/brace apertures, five seat and three back slats. No sitting interaction or real-world specification."
+
+[node name="Nearwood" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Nearwood")
+material_override = ExtResource("w")
+visibility_range_end = 13.0
+visibility_range_end_margin = 0.42
+
+[node name="Nearsteel" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Nearsteel")
+material_override = ExtResource("f")
+visibility_range_end = 13.0
+visibility_range_end_margin = 0.42
+
+[node name="Farwood" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Farwood")
+material_override = ExtResource("w")
+visibility_range_begin = 13.0
+visibility_range_begin_margin = 0.42
+visibility_range_end = 62.0
+visibility_range_end_margin = 1.2
+
+[node name="Farsteel" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Farsteel")
+material_override = ExtResource("f")
+visibility_range_begin = 13.0
+visibility_range_begin_margin = 0.42
+visibility_range_end = 62.0
+visibility_range_end_margin = 1.2
+
+[node name="StaticMovement" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="CastOpenSideL" type="CollisionShape3D" parent="StaticMovement"]
+position = Vector3(-0.78800000, 0.00000000, 0.00000000)
+rotation = Vector3(0.00000000, 0.00000000, 0.00000000)
+shape = ExtResource("cast")
+
+[node name="RearFootL" type="CollisionShape3D" parent="StaticMovement"]
+position = Vector3(-0.78800000, 0.00450000, -0.26770000)
+rotation = Vector3(0.00000000, 0.00000000, 0.00000000)
+shape = SubResource("castfoot")
+
+[node name="FrontFootL" type="CollisionShape3D" parent="StaticMovement"]
+position = Vector3(-0.78800000, 0.00450000, 0.25300000)
+rotation = Vector3(0.00000000, 0.00000000, 0.00000000)
+shape = SubResource("castfoot")
+
+[node name="CastOpenSideR" type="CollisionShape3D" parent="StaticMovement"]
+position = Vector3(0.78800000, 0.00000000, 0.00000000)
+rotation = Vector3(0.00000000, 0.00000000, 0.00000000)
+shape = ExtResource("cast")
+
+[node name="RearFootR" type="CollisionShape3D" parent="StaticMovement"]
+position = Vector3(0.78800000, 0.00450000, -0.26770000)
+rotation = Vector3(0.00000000, 0.00000000, 0.00000000)
+shape = SubResource("castfoot")
+
+[node name="FrontFootR" type="CollisionShape3D" parent="StaticMovement"]
+position = Vector3(0.78800000, 0.00450000, 0.25300000)
+rotation = Vector3(0.00000000, 0.00000000, 0.00000000)
+shape = SubResource("castfoot")
+
+[node name="IndividualSeat1" type="CollisionShape3D" parent="StaticMovement"]
+position = Vector3(0.00000000, 0.41493612, -0.14400000)
+rotation = Vector3(0.01933266, 0.00000000, 0.00000000)
+shape = SubResource("seat")
+
+[node name="IndividualSeat2" type="CollisionShape3D" parent="StaticMovement"]
+position = Vector3(0.00000000, 0.41466603, -0.07200000)
+rotation = Vector3(-0.01183191, 0.00000000, 0.00000000)
+shape = SubResource("seat")
+
+[node name="IndividualSeat3" type="CollisionShape3D" parent="StaticMovement"]
+position = Vector3(0.00000000, 0.41664000, 0.00000000)
+rotation = Vector3(-0.04297353, 0.00000000, 0.00000000)
+shape = SubResource("seat")
+
+[node name="IndividualSeat4" type="CollisionShape3D" parent="StaticMovement"]
+position = Vector3(0.00000000, 0.42085803, 0.07200000)
+rotation = Vector3(-0.07403199, 0.00000000, 0.00000000)
+shape = SubResource("seat")
+
+[node name="IndividualSeat5" type="CollisionShape3D" parent="StaticMovement"]
+position = Vector3(0.00000000, 0.42732012, 0.14400000)
+rotation = Vector3(-0.10494806, 0.00000000, 0.00000000)
+shape = SubResource("seat")
+
+[node name="ContinuousBack1" type="CollisionShape3D" parent="StaticMovement"]
+position = Vector3(0.00000000, 0.50600000, -0.21439800)
+rotation = Vector3(-0.24215315, 0.00000000, 0.00000000)
+shape = SubResource("back")
+
+[node name="ContinuousBack2" type="CollisionShape3D" parent="StaticMovement"]
+position = Vector3(0.00000000, 0.61300000, -0.24082700)
+rotation = Vector3(-0.24215315, 0.00000000, 0.00000000)
+shape = SubResource("back")
+
+[node name="ContinuousBack3" type="CollisionShape3D" parent="StaticMovement"]
+position = Vector3(0.00000000, 0.71900000, -0.26700900)
+rotation = Vector3(-0.24215315, 0.00000000, 0.00000000)
+shape = SubResource("back")

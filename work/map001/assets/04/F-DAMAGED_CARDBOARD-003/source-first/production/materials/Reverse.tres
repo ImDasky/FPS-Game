@@ -1,0 +1,16 @@
+[gd_resource type="ORMMaterial3D" load_steps=4 format=3]
+
+[ext_resource type="Texture2D" path="../maps/Reverse_Color.png" id="t1"]
+[ext_resource type="Texture2D" path="../maps/Reverse_Normal.png" id="t2"]
+[ext_resource type="Texture2D" path="../maps/Reverse_ORM.png" id="t3"]
+
+[resource]
+resource_name = "Mallow_Reverse"
+albedo_color = Color(1,1,1,1)
+albedo_texture = ExtResource("t1")
+normal_enabled = true
+normal_scale = 0.6
+normal_texture = ExtResource("t2")
+orm_texture = ExtResource("t3")
+texture_filter = 5
+texture_repeat = false
