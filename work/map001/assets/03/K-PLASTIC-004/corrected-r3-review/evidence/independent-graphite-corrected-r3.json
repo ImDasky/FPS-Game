@@ -1,0 +1,43 @@
+{
+  "asset": "K-PLASTIC-004",
+  "revision": "R3 new correction to render normal transport",
+  "reviewer": "Agent04, independent of material author",
+  "source": "actual Blender CPU source and detached native receipts, not target engine framebuffer",
+  "decision": "PASS only for a static installed graphite polymer shopfront threshold; asynchronous human review. Prior score not used.",
+  "score_axes": {
+    "geometry_silhouette": 18,
+    "material_response": 22,
+    "construction_read": 18,
+    "art_direction": 14,
+    "technical_readiness_scoped": 18
+  },
+  "total": 90,
+  "basis": {
+    "geometry": "Crown/valley shape survives gray; removing the rib profile loses the actual silhouette and rake shadow. Installed end reads like cut extruded stock.",
+    "material": "Actual variable roughness gives crests a more focused grazing streak relative to wider, flat response on the matched fixed-roughness control. Actual dielectric keeps raised crowns a paler charcoal than forced metallic; the difference is visible, not dramatic. Outside of the receiving context it could still be read as a dark metal.",
+    "construction": "Repeating profile, uniform cut, clean seat and restrained fresh stock appropriate at this scale. It is not evidence of an aged cut or broad generic plastic material.",
+    "art": "Restrained graphite works next to lighter shopfront paving; no artificial universally shiny or worn strips.",
+    "technical": "Reviewed matching native cold and relocated receipt hashes, receiving fit, explicit 0.05-degree per-corner transfer bound and matched negatives. No Godot graphics, in-game LOD/GPU or hardware conclusions."
+  },
+  "assets_examined": {
+    "frozen-six-actual.jpg": "3ad5eda3878f3ca496b1d5963b22a914d394a404fd8edd47dfebd0ef6b5287a9",
+    "corrected-optics-four-actual.jpg": "d8489df700bfaa2fc057c878b9e6440548967c0dd9fe13c3a7d278adb54b55d7",
+    "corrected-run.json": "d904c60dd922d96c75577b28f3a4a6a59d6ad26b20829ceb332576f93f80c571",
+    "05-crown-and-valley-close.png": "f7937e1ca9d30bd6aeea54a78856ffd3af628487088e5f488829304aa857c322",
+    "06-matched-constant-roughness.png": "9507dde2a4afe9d1376c17a872f3b27784f0196ca490763a4f7364e97b28d282",
+    "09-raking-card-actual-dielectric.png": "cd82f41dae628178d30d49044bde6c5ae0fc928bcb8cec32962153ed5724973e",
+    "10-raking-card-wrong-metal.png": "73533c067e10b9c7efed849627013c91d58f73350d29679bdde95587ac5ec477"
+  },
+  "independent_image_comparison": {
+    "roughness": {
+      "central_window_RGB8_absolute_mean": 8.7172,
+      "window_pixel_channels_abs_over_3_fraction": 0.348,
+      "method": "same inner rectangle x=.19-.80, y=.25-.65 in each full matched image; controls and visual interpretation, not score by metric"
+    },
+    "metal_flag": {
+      "central_window_RGB8_absolute_mean": 23.2826,
+      "window_pixel_channels_abs_over_3_fraction": 0.9875,
+      "method": "same inner rectangle x=.19-.80, y=.25-.65 in each full matched image; controls and visual interpretation, not score by metric"
+    }
+  }
+}
