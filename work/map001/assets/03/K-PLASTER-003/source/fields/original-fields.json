@@ -1,0 +1,67 @@
+{
+  "id": "K-PLASTER-003",
+  "authorship": "Original synthetic physical construction game art; no scan, no retrieved image, no empirical field-material certification.",
+  "units": "mm",
+  "tile_mm": 384.0,
+  "resolution": 1536,
+  "coarse_N": 256,
+  "mesh_height_range_calibration_mm": [
+    -0.32,
+    0.76
+  ],
+  "sampled_macro_extent_mm": [
+    -0.20500269532203674,
+    0.4918072521686554
+  ],
+  "dense_extent_mm": [
+    -0.22877240180969238,
+    0.5092051029205322
+  ],
+  "high16_clipped_count": 0,
+  "sampled_worn_fraction_above_0.1": 0.028578016493055556,
+  "roughness_p1_p50_p99": [
+    0.6237117022275924,
+    0.8000947833061218,
+    0.8365997672080994
+  ],
+  "process": {
+    "finite_blade_courses": 15,
+    "individually_localized_worn_skim_regions": 5,
+    "individual_subsurface_sand_lenses": 14200,
+    "individual_gas_or_pullout_pores": 1170
+  },
+  "channels": {
+    "BaseColor": "sRGB, no baked shadows",
+    "AO_Rough_Wear": "linear R=short-range occlusion, G=roughness B=skim loss, no metallic",
+    "MeshHeight": "256x256 L8 grid vertices (-.32 to +.76 mm)",
+    "NormalPhysical": "OpenGL tangent normal from remaining h after bilinear coarse-grid reconstruction",
+    "NormalFlat": "OpenGL tangent normal from full original height",
+    "Height16": "1536 square calibrated full height, editable source"
+  },
+  "files": {
+    "Farrow_AO_Rough_Wear.png": {
+      "bytes": 386091,
+      "sha256": "71e7fceaab183f7a351057a1fd6748f11b01922d05531299dd3b1df12d02b5e4"
+    },
+    "Farrow_BaseColor.png": {
+      "bytes": 126825,
+      "sha256": "b4ac71700b18c3d9b5cc9e5990ba58f09bc046e42ccf9d077663dc073fa65ee7"
+    },
+    "Farrow_Height16.png": {
+      "bytes": 1789974,
+      "sha256": "795e11d2ad1dc1c6370a55639be297ed7d2235e919d534e43b72d344b185ec7b"
+    },
+    "Farrow_MeshHeight.png": {
+      "bytes": 15791,
+      "sha256": "408b3d6d49d2a7c9b82fc3e7269f19833b62f12ef9ef34ae382ee8bf2ab233b3"
+    },
+    "Farrow_NormalFlat.png": {
+      "bytes": 692278,
+      "sha256": "fbbafab5136e1a9ee18d651b44d71b00e67e07f3430aa42417fc4573e22c9580"
+    },
+    "Farrow_NormalPhysical.png": {
+      "bytes": 744733,
+      "sha256": "2b99a84f7242ebfed036efbfa529e684a21e218d1f861828728922fbc16aa646"
+    }
+  }
+}
