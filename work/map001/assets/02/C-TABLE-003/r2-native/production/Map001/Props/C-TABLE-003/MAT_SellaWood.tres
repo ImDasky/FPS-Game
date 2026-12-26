@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" load_steps=6 format=3]
+
+[ext_resource type="Shader" path="res://Map001/Props/C-TABLE-003/MAT_SellaWood.gdshader" id="sh"]
+[ext_resource type="Texture2D" path="res://Map001/Props/C-TABLE-003/textures/Wood092_Color.png" id="face_color"]
+[ext_resource type="Texture2D" path="res://Map001/Props/C-TABLE-003/textures/Wood092_Roughness.png" id="face_rough"]
+[ext_resource type="Texture2D" path="res://Map001/Props/C-TABLE-003/textures/Wood092_NormalGL.png" id="face_normal"]
+[ext_resource type="Texture2D" path="res://Map001/Props/C-TABLE-003/textures/Sella_original_endcut.png" id="end_color"]
+
+[resource]
+shader = ExtResource("sh")
+shader_parameter/face_color = ExtResource("face_color")
+shader_parameter/face_rough = ExtResource("face_rough")
+shader_parameter/face_normal = ExtResource("face_normal")
+shader_parameter/end_color = ExtResource("end_color")

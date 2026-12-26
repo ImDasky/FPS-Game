@@ -1,0 +1,138 @@
+{
+  "asset": "O-FLICKER-003",
+  "provenance": "Real 116-spp CPU source wash and separate 148-spp close matte/optic from original native shelf. Fixed core native light/lens energy; restrained color drift only. Masks traced on actual geometry of the same camera and pose. Means of fixed samples; no conversion of noisy independent PNGs into certifiable photometry; not a native framebuffer or full pass.",
+  "source_png_sha": {
+    "00-steady-original": "3c49479168bb742f49b6940abb1a6760257a647852472108a334a0116c3d2009",
+    "01-restrained-cool-plateau": "41b6ba867db58a54b6a4eae7f7951c50de3337de7efd6af41cb33f768948d86f",
+    "02-wrong-source-only": "1383cb4d9739e93d0b2b5e247ab259861d2cd1e460a52a66884a9fbca4e5e4ca",
+    "00-optic-original": "c23ce440c8aaf64d17b4329b1c1e78e624effb787c00f21edb2b34c97b7260ab",
+    "01-optic-paired": "2a824b3c90e48c3a0b4b4d4b03dc22d828b098222276b8eb9441aebe7ab362ce",
+    "02-optic-split": "e9e4211421a339620aaab6b4a3ddf76ddbc5cbf5c56a051422201a57e6faf47e"
+  },
+  "actual_endpoint_class_metrics": {
+    "matched": {
+      "restricted_receiver": {
+        "actual_sampled_pixel_count": 45412,
+        "avg_displayed_rgb_original": [
+          142.929,
+          133.003,
+          124.364
+        ],
+        "paired_minus_base_rgb_codes": [
+          -3.711,
+          0.959,
+          5.344
+        ],
+        "wrong_source_only_minus_base_rgb_codes": [
+          -3.656,
+          0.944,
+          5.269
+        ],
+        "paired_minus_wrong_rgb_codes": [
+          -0.055,
+          0.015,
+          0.076
+        ]
+      },
+      "unlit_hardware": {
+        "actual_sampled_pixel_count": 4592,
+        "avg_displayed_rgb_original": [
+          35.66,
+          36.67,
+          33.413
+        ],
+        "paired_minus_base_rgb_codes": [
+          -0.441,
+          0.113,
+          0.6
+        ],
+        "wrong_source_only_minus_base_rgb_codes": [
+          -0.302,
+          0.073,
+          0.392
+        ],
+        "paired_minus_wrong_rgb_codes": [
+          -0.139,
+          0.04,
+          0.207
+        ]
+      },
+      "visible_opal": {
+        "actual_sampled_pixel_count": 0
+      }
+    },
+    "under": {
+      "restricted_receiver": {
+        "actual_sampled_pixel_count": 929,
+        "avg_displayed_rgb_original": [
+          67.68,
+          59.267,
+          53.133
+        ],
+        "paired_minus_base_rgb_codes": [
+          -3.046,
+          0.707,
+          3.893
+        ],
+        "wrong_source_only_minus_base_rgb_codes": [
+          -3.006,
+          0.7,
+          3.848
+        ],
+        "paired_minus_wrong_rgb_codes": [
+          -0.04,
+          0.008,
+          0.045
+        ]
+      },
+      "unlit_hardware": {
+        "actual_sampled_pixel_count": 737,
+        "avg_displayed_rgb_original": [
+          39.29,
+          38.536,
+          33.756
+        ],
+        "paired_minus_base_rgb_codes": [
+          -1.498,
+          0.383,
+          2.072
+        ],
+        "wrong_source_only_minus_base_rgb_codes": [
+          -1.103,
+          0.282,
+          1.512
+        ],
+        "paired_minus_wrong_rgb_codes": [
+          -0.395,
+          0.1,
+          0.56
+        ]
+      },
+      "visible_opal": {
+        "actual_sampled_pixel_count": 762,
+        "avg_displayed_rgb_original": [
+          182.238,
+          173.646,
+          157.547
+        ],
+        "paired_minus_base_rgb_codes": [
+          -6.152,
+          1.699,
+          9.747
+        ],
+        "wrong_source_only_minus_base_rgb_codes": [
+          -1.93,
+          0.571,
+          2.625
+        ],
+        "paired_minus_wrong_rgb_codes": [
+          -4.222,
+          1.129,
+          7.122
+        ]
+      }
+    }
+  },
+  "primary": "previews/Sorel-Matched-Actual.webp",
+  "primary_sha256": "4e51f826a4970f5ef56199155aba14bc80c420e65352f4d4252af9fc49c32d8b"
+}

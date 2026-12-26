@@ -1,0 +1,78 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="ArrayMesh" path="res://Map001/Props/C-TABLE-003/meshes/SM_Sella_wood_Near.obj" id="Nearwood"]
+[ext_resource type="ArrayMesh" path="res://Map001/Props/C-TABLE-003/meshes/SM_Sella_fitting_Near.obj" id="Nearfitting"]
+[ext_resource type="ArrayMesh" path="res://Map001/Props/C-TABLE-003/meshes/SM_Sella_wood_Far.obj" id="Farwood"]
+[ext_resource type="ArrayMesh" path="res://Map001/Props/C-TABLE-003/meshes/SM_Sella_fitting_Far.obj" id="Farfitting"]
+[ext_resource type="Material" path="res://Map001/Props/C-TABLE-003/MAT_SellaWood.tres" id="wm"]
+[ext_resource type="Material" path="res://Map001/Props/C-TABLE-003/MAT_SellaFittings.tres" id="fm"]
+
+[sub_resource type="BoxShape3D" id="topt"]
+size = Vector3(0.975,0.024,0.330)
+
+[sub_resource type="BoxShape3D" id="apron"]
+size = Vector3(0.850,0.12,0.252)
+
+[sub_resource type="BoxShape3D" id="leg"]
+size = Vector3(0.028,0.64,0.030)
+
+[sub_resource type="BoxShape3D" id="rear"]
+size = Vector3(0.850,0.027,0.019)
+
+[node name="SellaConsole" type="Node3D"]
+
+[node name="Nearwood" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Nearwood")
+material_override = ExtResource("wm")
+visibility_range_end = 13.5
+visibility_range_end_margin = 0.35
+
+[node name="Nearfitting" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Nearfitting")
+material_override = ExtResource("fm")
+visibility_range_end = 13.5
+visibility_range_end_margin = 0.35
+
+[node name="Farwood" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Farwood")
+material_override = ExtResource("wm")
+visibility_range_begin = 13.5
+visibility_range_begin_margin = 0.35
+
+[node name="Farfitting" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Farfitting")
+material_override = ExtResource("fm")
+visibility_range_begin = 13.5
+visibility_range_begin_margin = 0.35
+
+[node name="StaticMovement" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="StileWB" type="CollisionShape3D" parent="StaticMovement"]
+position = Vector3(-0.432, 0.32, -0.122)
+shape = SubResource("leg")
+
+[node name="StileWF" type="CollisionShape3D" parent="StaticMovement"]
+position = Vector3(-0.432, 0.32, 0.122)
+shape = SubResource("leg")
+
+[node name="StileEB" type="CollisionShape3D" parent="StaticMovement"]
+position = Vector3(0.432, 0.32, -0.122)
+shape = SubResource("leg")
+
+[node name="StileEF" type="CollisionShape3D" parent="StaticMovement"]
+position = Vector3(0.432, 0.32, 0.122)
+shape = SubResource("leg")
+
+[node name="WorkingTop" type="CollisionShape3D" parent="StaticMovement"]
+position = Vector3(0, 0.7875, 0)
+shape = SubResource("topt")
+
+[node name="DrawerFrame" type="CollisionShape3D" parent="StaticMovement"]
+position = Vector3(0, 0.716, 0)
+shape = SubResource("apron")
+
+[node name="RearStretcher" type="CollisionShape3D" parent="StaticMovement"]
+position = Vector3(0, 0.243, -0.1228)
+shape = SubResource("rear")
