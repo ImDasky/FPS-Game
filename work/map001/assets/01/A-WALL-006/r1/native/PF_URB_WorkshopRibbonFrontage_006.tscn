@@ -1,0 +1,134 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="res://MAT_URB_Plaster_Painted_001.tres" id="skin"]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="sills"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Powder.tres" id="frames"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Buffer.tres" id="rubber"]
+[ext_resource type="Material" path="MAT_URB_SeatedCommercialGlass_006.tres" id="glass"]
+[ext_resource type="Shape3D" path="COL_URB_RibbonOpenShellAndSill_006.tres" id="static_shell"]
+[ext_resource type="Mesh" path="SM_URB_ThroughRibbonWall_006.obj" id="ThroughRibbonWallNear"]
+[ext_resource type="Mesh" path="SM_URB_ThroughRibbonWall_LOD1_006.obj" id="ThroughRibbonWallFar"]
+[ext_resource type="Mesh" path="SM_URB_ThreeCastWeatherSills_006.obj" id="ThreeCastWeatherSillsNear"]
+[ext_resource type="Mesh" path="SM_URB_ThreeCastWeatherSills_LOD1_006.obj" id="ThreeCastWeatherSillsFar"]
+[ext_resource type="Mesh" path="SM_URB_HollowRibbonFrames_006.obj" id="HollowRibbonFramesNear"]
+[ext_resource type="Mesh" path="SM_URB_HollowRibbonFrames_LOD1_006.obj" id="HollowRibbonFramesFar"]
+[ext_resource type="Mesh" path="SM_URB_RecessedGlazingSeals_006.obj" id="RecessedGlazingSealsNear"]
+[ext_resource type="Mesh" path="SM_URB_RecessedGlazingSeals_LOD1_006.obj" id="RecessedGlazingSealsFar"]
+[ext_resource type="Mesh" path="SM_URB_InsetSillJointBeds_006.obj" id="bedsMesh"]
+[ext_resource type="Mesh" path="SM_URB_RibbonGlass_Left_006.obj" id="paneLeft"]
+[ext_resource type="Mesh" path="SM_URB_RibbonGlass_Wide_006.obj" id="paneWide"]
+[ext_resource type="Mesh" path="SM_URB_RibbonGlass_Right_006.obj" id="paneRight"]
+[sub_resource type="BoxShape3D" id="shape_West"]
+size = Vector3(0.041,1.059,0.069)
+[sub_resource type="BoxShape3D" id="shape_East"]
+size = Vector3(0.041,1.059,0.069)
+[sub_resource type="BoxShape3D" id="shape_Head"]
+size = Vector3(3.312,0.041,0.069)
+[sub_resource type="BoxShape3D" id="shape_Base"]
+size = Vector3(3.312,0.041,0.069)
+[sub_resource type="BoxShape3D" id="shape_Mullion1"]
+size = Vector3(0.0444,1.059,0.059)
+[sub_resource type="BoxShape3D" id="shape_Mullion2"]
+size = Vector3(0.0444,1.059,0.059)
+[sub_resource type="BoxShape3D" id="shape_PaneLeft"]
+size = Vector3(0.717,1.053,0.007)
+[sub_resource type="BoxShape3D" id="shape_PaneWide"]
+size = Vector3(1.655,1.053,0.007)
+[sub_resource type="BoxShape3D" id="shape_PaneRight"]
+size = Vector3(0.762,1.053,0.007)
+[node name="WorkshopRibbonFrontage006" type="Node3D"]
+metadata/asset_id = "A-WALL-006"
+metadata/role = "4 x 4 x 0.25 m fixed decorative three-light commercial frontage. Local +Z street. Static only. No multiplayer destruction or real structural claim."
+[node name="Near" type="Node3D" parent="."]
+[node name="ThroughRibbonWall" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("ThroughRibbonWallNear")
+material_override = ExtResource("skin")
+visibility_range_end = 13.0
+[node name="ThreeCastWeatherSills" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("ThreeCastWeatherSillsNear")
+material_override = ExtResource("sills")
+visibility_range_end = 13.0
+[node name="HollowRibbonFrames" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("HollowRibbonFramesNear")
+material_override = ExtResource("frames")
+visibility_range_end = 13.0
+[node name="RecessedGlazingSeals" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("RecessedGlazingSealsNear")
+material_override = ExtResource("rubber")
+visibility_range_end = 13.0
+[node name="Far" type="Node3D" parent="."]
+[node name="ThroughRibbonWall" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("ThroughRibbonWallFar")
+material_override = ExtResource("skin")
+visibility_range_begin = 13.0
+[node name="ThreeCastWeatherSills" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("ThreeCastWeatherSillsFar")
+material_override = ExtResource("sills")
+visibility_range_begin = 13.0
+[node name="HollowRibbonFrames" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("HollowRibbonFramesFar")
+material_override = ExtResource("frames")
+visibility_range_begin = 13.0
+[node name="RecessedGlazingSeals" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("RecessedGlazingSealsFar")
+material_override = ExtResource("rubber")
+visibility_range_begin = 13.0
+[node name="ContinuousBedJoints" type="MeshInstance3D" parent="."]
+mesh = ExtResource("bedsMesh")
+material_override = ExtResource("rubber")
+[node name="Glazing" type="Node3D" parent="."]
+[node name="Left" type="StaticBody3D" parent="Glazing"]
+collision_layer = 1
+collision_mask = 0
+[node name="ActualLaminatedSheet" type="MeshInstance3D" parent="Glazing/Left"]
+mesh = ExtResource("paneLeft")
+material_override = ExtResource("glass")
+cast_shadow = 0
+[node name="IntactGlassContact" type="CollisionShape3D" parent="Glazing/Left"]
+shape = SubResource("shape_PaneLeft")
+position = Vector3(0.7475,1.9735,0.1315)
+[node name="Wide" type="StaticBody3D" parent="Glazing"]
+collision_layer = 1
+collision_mask = 0
+[node name="ActualLaminatedSheet" type="MeshInstance3D" parent="Glazing/Wide"]
+mesh = ExtResource("paneWide")
+material_override = ExtResource("glass")
+cast_shadow = 0
+[node name="IntactGlassContact" type="CollisionShape3D" parent="Glazing/Wide"]
+shape = SubResource("shape_PaneWide")
+position = Vector3(1.9775,1.9735,0.1315)
+[node name="Right" type="StaticBody3D" parent="Glazing"]
+collision_layer = 1
+collision_mask = 0
+[node name="ActualLaminatedSheet" type="MeshInstance3D" parent="Glazing/Right"]
+mesh = ExtResource("paneRight")
+material_override = ExtResource("glass")
+cast_shadow = 0
+[node name="IntactGlassContact" type="CollisionShape3D" parent="Glazing/Right"]
+shape = SubResource("shape_PaneRight")
+position = Vector3(3.23,1.9735,0.1315)
+[node name="EnvelopeContact" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="RealMasonryAndWeatheringSill" type="CollisionShape3D" parent="EnvelopeContact"]
+shape = ExtResource("static_shell")
+[node name="FrameContact" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="West" type="CollisionShape3D" parent="FrameContact"]
+shape = SubResource("shape_West")
+position = Vector3(0.3645,1.9735,0.1135)
+[node name="East" type="CollisionShape3D" parent="FrameContact"]
+shape = SubResource("shape_East")
+position = Vector3(3.6355,1.9735,0.1135)
+[node name="Head" type="CollisionShape3D" parent="FrameContact"]
+shape = SubResource("shape_Head")
+position = Vector3(2,2.5235,0.1135)
+[node name="Base" type="CollisionShape3D" parent="FrameContact"]
+shape = SubResource("shape_Base")
+position = Vector3(2,1.4235,0.1135)
+[node name="Mullion1" type="CollisionShape3D" parent="FrameContact"]
+shape = SubResource("shape_Mullion1")
+position = Vector3(1.128,1.9735,0.113)
+[node name="Mullion2" type="CollisionShape3D" parent="FrameContact"]
+shape = SubResource("shape_Mullion2")
+position = Vector3(2.827,1.9735,0.113)

@@ -1,0 +1,353 @@
+{
+  "id": "K-PLASTIC-004 R3 / corrected source-camera normal transfer",
+  "status": "VALIDATING, independent visual rereview separate; old 90 withdrawn and not inherited.",
+  "origin": "Unmodified native material/art source restored from Git, 6a1be85 and shared proof helper 8b62d94; display transfer correction only.",
+  "scope": "Actual 10 swatch and 2 installed Blender CPU source frames; detached Godot 4.8 import/ArrayMesh/material/threshold fit only, no Godot graphical frame, game placement or target-GPU/performance certification.",
+  "why": "Previous visual transfer produced ~4.69\u00b0 p95 / 6.29\u00b0 max. Smooth flags now assigned before split normals and checked against original per-corner normals after transfer.",
+  "native_comparisons": {
+    "native-cold-compact.json": {
+      "source": {
+        "bytes": 2607,
+        "sha256": "650a8282c702a440e83260bda96808151a21fbb5ce7bc25a2b86dd2c3af599ad"
+      },
+      "historical": {
+        "bytes": 2607,
+        "sha256": "650a8282c702a440e83260bda96808151a21fbb5ce7bc25a2b86dd2c3af599ad"
+      },
+      "json_equal": true,
+      "permitted_equal_field": null
+    },
+    "native-relocated-compact.json": {
+      "source": {
+        "bytes": 2507,
+        "sha256": "d4ce22415935b8e0867e0b3144a96eaa4157453acd825297b32f37dca98bc5a3"
+      },
+      "historical": {
+        "bytes": 2507,
+        "sha256": "d4ce22415935b8e0867e0b3144a96eaa4157453acd825297b32f37dca98bc5a3"
+      },
+      "json_equal": true,
+      "permitted_equal_field": null
+    },
+    "receiver-compact.json": {
+      "source": {
+        "bytes": 3107,
+        "sha256": "10254239ff44f28d48d5fa97b87ec2b0b3a346bc84f2bf9bcca29221959ecdd3"
+      },
+      "historical": {
+        "bytes": 3107,
+        "sha256": "10254239ff44f28d48d5fa97b87ec2b0b3a346bc84f2bf9bcca29221959ecdd3"
+      },
+      "json_equal": true,
+      "permitted_equal_field": null
+    }
+  },
+  "all_source_corner_results": [
+    {
+      "source": "swatch/near/0",
+      "corners": 5184,
+      "p95_deg": 0.005338572471160504,
+      "max_deg": 0.02054291883531525,
+      "corners_exceeding_limit": 0,
+      "limit_deg": 0.05
+    },
+    {
+      "source": "swatch/near/1",
+      "corners": 15564,
+      "p95_deg": 0.0012364340394683468,
+      "max_deg": 0.0012364340394683468,
+      "corners_exceeding_limit": 0,
+      "limit_deg": 0.05
+    },
+    {
+      "source": "swatch/far/0",
+      "corners": 6,
+      "p95_deg": 0.0008742775538815605,
+      "max_deg": 0.0008742775538815605,
+      "corners_exceeding_limit": 0,
+      "limit_deg": 0.05
+    },
+    {
+      "source": "swatch/far/1",
+      "corners": 30,
+      "p95_deg": 0.0012364340394683468,
+      "max_deg": 0.0012364340394683468,
+      "corners_exceeding_limit": 0,
+      "limit_deg": 0.05
+    },
+    {
+      "source": "swatch/sphere/0",
+      "corners": 12288,
+      "p95_deg": 0.019180440761564777,
+      "max_deg": 0.036982461124795175,
+      "corners_exceeding_limit": 0,
+      "limit_deg": 0.05
+    },
+    {
+      "source": "swatch/flat/0",
+      "corners": 6,
+      "p95_deg": 0.0008742775538815605,
+      "max_deg": 0.0008742775538815605,
+      "corners_exceeding_limit": 0,
+      "limit_deg": 0.05
+    },
+    {
+      "source": "swatch/near/0",
+      "corners": 5184,
+      "p95_deg": 0.005338572471160504,
+      "max_deg": 0.02054291883531525,
+      "corners_exceeding_limit": 0,
+      "limit_deg": 0.05
+    },
+    {
+      "source": "swatch/near/1",
+      "corners": 15564,
+      "p95_deg": 0.0012364340394683468,
+      "max_deg": 0.0012364340394683468,
+      "corners_exceeding_limit": 0,
+      "limit_deg": 0.05
+    },
+    {
+      "source": "swatch/far/0",
+      "corners": 6,
+      "p95_deg": 0.0008742775538815605,
+      "max_deg": 0.0008742775538815605,
+      "corners_exceeding_limit": 0,
+      "limit_deg": 0.05
+    },
+    {
+      "source": "swatch/far/1",
+      "corners": 30,
+      "p95_deg": 0.0012364340394683468,
+      "max_deg": 0.0012364340394683468,
+      "corners_exceeding_limit": 0,
+      "limit_deg": 0.05
+    },
+    {
+      "source": "swatch/sphere/0",
+      "corners": 12288,
+      "p95_deg": 0.019180440761564777,
+      "max_deg": 0.036982461124795175,
+      "corners_exceeding_limit": 0,
+      "limit_deg": 0.05
+    },
+    {
+      "source": "swatch/flat/0",
+      "corners": 6,
+      "p95_deg": 0.0008742775538815605,
+      "max_deg": 0.0008742775538815605,
+      "corners_exceeding_limit": 0,
+      "limit_deg": 0.05
+    },
+    {
+      "source": "hosted/donor/0",
+      "corners": 8868,
+      "p95_deg": 0.004290509020320812,
+      "max_deg": 0.013367390240991598,
+      "corners_exceeding_limit": 0,
+      "limit_deg": 0.05
+    },
+    {
+      "source": "hosted/donor/1",
+      "corners": 4656,
+      "p95_deg": 0.004506649025045127,
+      "max_deg": 0.015870209425743218,
+      "corners_exceeding_limit": 0,
+      "limit_deg": 0.05
+    },
+    {
+      "source": "hosted/donor/2",
+      "corners": 576,
+      "p95_deg": 0.0012364340394683468,
+      "max_deg": 0.0012364340394683468,
+      "corners_exceeding_limit": 0,
+      "limit_deg": 0.05
+    },
+    {
+      "source": "hosted/insert/0",
+      "corners": 5184,
+      "p95_deg": 0.005133521986513595,
+      "max_deg": 0.02054674022070427,
+      "corners_exceeding_limit": 0,
+      "limit_deg": 0.05
+    },
+    {
+      "source": "hosted/insert/1",
+      "corners": 15564,
+      "p95_deg": 0.0012364340394683468,
+      "max_deg": 0.0012364340394683468,
+      "corners_exceeding_limit": 0,
+      "limit_deg": 0.05
+    }
+  ],
+  "matched_roughness_and_metal_control_measurements": [
+    {
+      "roi_xyxy": [
+        160,
+        90,
+        570,
+        360
+      ],
+      "count_pixels": 110700,
+      "actual_mean_rgb8": [
+        99.68151092529297,
+        100.63072204589844,
+        99.55683898925781
+      ],
+      "control_mean_rgb8": [
+        90.86105346679688,
+        92.10567474365234,
+        91.21470642089844
+      ],
+      "median_abs_dif_rgb8": 1.0,
+      "p95_abs_dif_rgb8": 34.0,
+      "fraction_channels_abs_gt_2": 0.35823547124360133
+    },
+    {
+      "roi_xyxy": [
+        265,
+        138,
+        630,
+        322
+      ],
+      "count_pixels": 67160,
+      "actual_mean_rgb8": [
+        80.68843078613281,
+        81.9011459350586,
+        81.42586517333984
+      ],
+      "control_mean_rgb8": [
+        56.904197692871094,
+        58.261436462402344,
+        57.50208282470703
+      ],
+      "median_abs_dif_rgb8": 24.0,
+      "p95_abs_dif_rgb8": 26.0,
+      "fraction_channels_abs_gt_2": 1.0
+    }
+  ],
+  "actual_readbacks": {
+    "run/home/data/godot/app_userdata/K004 original graphite rib optics/near-native.json": {
+      "bytes": 1646097,
+      "sha256": "f445e39b1f94b592ae52ef5b057cb2a1be5bcf0c84aefe92d40f72c30a5ad087"
+    },
+    "run/home/data/godot/app_userdata/K004 original graphite rib optics/far-native.json": {
+      "bytes": 3897,
+      "sha256": "a876e3ee787d5b5e9e991b2fd82db977416abd00bb6a82ff427137baa00a2c67"
+    },
+    "run/home/data/godot/app_userdata/K004 original graphite rib optics/sphere-native.json": {
+      "bytes": 521841,
+      "sha256": "343db496c9f93147c309fba2386e01b1103b032b39577efa70fbbc4a4b9a98f5"
+    },
+    "run/home/data/godot/app_userdata/K004 original graphite rib optics/flat-native.json": {
+      "bytes": 682,
+      "sha256": "f873546f2b363e3bd2abb7a6373d0b6447244fede01ace430b105e09d2fa0fd1"
+    },
+    "run/receiver-home/data/godot/app_userdata/K004 original graphite rib optics/receiver-near.json": {
+      "bytes": 1163080,
+      "sha256": "4db7ba3615469c99359b8f428a9ce7dca8598d1d9be60cdb81bb12ddd6b8c4d5"
+    },
+    "run/receiver-home/data/godot/app_userdata/K004 original graphite rib optics/receiver-far.json": {
+      "bytes": 403624,
+      "sha256": "e43386af48d4abc520714abc3b86738ad15849e19ebba49dc6505562d1649827"
+    },
+    "run/receiver-home/data/godot/app_userdata/K004 original graphite rib optics/strip65cm.json": {
+      "bytes": 1167313,
+      "sha256": "ce2dd69a5d96ffab6ce1b94ab97b680d2518381088a137aa466a53529d6d8fd7"
+    }
+  },
+  "artifact_pins": {
+    "previews/01-actual-profile-and-sphere.png": {
+      "bytes": 570828,
+      "sha256": "63231011fd5464f6e8ff271e9613d07f66ce9c8ea6be1a19b54ffc5c5453eeae"
+    },
+    "previews/02-actual-grazing-end.png": {
+      "bytes": 481196,
+      "sha256": "beedfe8e0ae5f85d12919a45f1908a609f160f9ff965c88f252577fa7e0bdc61"
+    },
+    "previews/03-true-gray-geometry.png": {
+      "bytes": 447883,
+      "sha256": "7bd174cdefc3135e0bb00c4760595d62860c368aac3d42bae8048d9eb00420c3"
+    },
+    "previews/04-true-gray-flat-negative.png": {
+      "bytes": 421391,
+      "sha256": "6c2fd9d87db1dc23deb2811038c379e8ba2533a295d1eb27778b210a2d4564a0"
+    },
+    "previews/05-crown-and-valley-close.png": {
+      "bytes": 423113,
+      "sha256": "f7937e1ca9d30bd6aeea54a78856ffd3af628487088e5f488829304aa857c322"
+    },
+    "previews/06-matched-constant-roughness.png": {
+      "bytes": 396077,
+      "sha256": "9507dde2a4afe9d1376c17a872f3b27784f0196ca490763a4f7364e97b28d282"
+    },
+    "previews/07-flat-two-repeat.png": {
+      "bytes": 462093,
+      "sha256": "c40d5110141e88cb5ff04ca6890dd2abc6819ee4bb38bac31c8fed25953bd3d4"
+    },
+    "previews/08-low-light-alternate.png": {
+      "bytes": 423154,
+      "sha256": "9e6d2815a1d0fa22a90fb96e8ef1c66a1bf138de1147d03fa4d332f7c5eae486"
+    },
+    "previews/09-raking-card-actual-dielectric.png": {
+      "bytes": 387566,
+      "sha256": "cd82f41dae628178d30d49044bde6c5ae0fc928bcb8cec32962153ed5724973e"
+    },
+    "previews/10-raking-card-wrong-metal.png": {
+      "bytes": 385733,
+      "sha256": "73533c067e10b9c7efed849627013c91d58f73350d29679bdde95587ac5ec477"
+    },
+    "receiver-previews/11-shopfront-standing.png": {
+      "bytes": 486321,
+      "sha256": "d42313d210b4f93b5e45dcb927f115d0949f7634568cc35e8168f87dedbbeab1"
+    },
+    "receiver-previews/12-actual-crown-receiver.png": {
+      "bytes": 508320,
+      "sha256": "edcb8185599b32584efc486991ac3b8901f32626ffacc34b16db316d9548362a"
+    },
+    "source/render.py": {
+      "bytes": 9401,
+      "sha256": "eaca3da73841f6e2259ff69e4944f0bfba6fc69f1b3148d5e8580b668f34ef77"
+    },
+    "source/render_receiver.py": {
+      "bytes": 4371,
+      "sha256": "738c70bbd4cef676067a8633b669fc9d8242ccd409d149218419ff8423c21c00"
+    },
+    "source/verified_corner_normals.py": {
+      "bytes": 1060,
+      "sha256": "754028c90b6c98dc94a552b69217ca06c6cf9f3e1e6f9d53e98fe0c7d9aaf294"
+    },
+    "source/validate_corrected_delivery.py": {
+      "bytes": 4256,
+      "sha256": "58e317356c34f6f7a2efd50afbd11f4426dc1b2afe98af22a985d15c9f591f89"
+    },
+    "previews/corner-readback.json": {
+      "bytes": 1150,
+      "sha256": "a7b88cd1f23c66ff68e0fbf967096c040f27649f1f8e01d228f511b83e9dc63e"
+    },
+    "previews/render-ledger.json": {
+      "bytes": 13194,
+      "sha256": "354690eadbdb90e593ca218e0311f59b7aa7eb2729144c55e9651dfb6cc8f783"
+    },
+    "receiver-previews/hosted-corner-readback.json": {
+      "bytes": 2115,
+      "sha256": "d1db9fe8f0e45d640228c98ec44a3ace31ce53ecdc6af362c8b836b5d52e2a0d"
+    },
+    "receiver-previews/receiver-photo-ledger.json": {
+      "bytes": 2099,
+      "sha256": "f85b9e3547bbb7963e39a5b0f121b548ad4e2495266facf07599ade300c2e719"
+    },
+    "evidence/optics-four-source.json": {
+      "bytes": 888,
+      "sha256": "9008224d6e86cd423e1eec43a4a99edadc548c765a0e621e0f978d378cbce855"
+    },
+    "evidence/frozen-six-actual.jpg": {
+      "bytes": 131497,
+      "sha256": "3ad5eda3878f3ca496b1d5963b22a914d394a404fd8edd47dfebd0ef6b5287a9"
+    },
+    "evidence/corrected-optics-four-actual.jpg": {
+      "bytes": 142158,
+      "sha256": "d8489df700bfaa2fc057c878b9e6440548967c0dd9fe13c3a7d278adb54b55d7"
+    }
+  }
+}

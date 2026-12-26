@@ -1,0 +1,296 @@
+{
+  "id": "A-WALL-006",
+  "state": "VALIDATING; technical source/physics only, awaiting real visual inspection, no score or integration",
+  "native_Godot": "4.8.stable.official.6b1d9928d, 45/45 passed",
+  "rebuild_byte_exact": "15/15 original production meshes, scene, glass material, collider",
+  "source_art": "4 x 4 x .25 m original commercial frontage, three physical windows with original 7 mm sheets on held-in hollow profiles. Two real cast-sill construction joints, real scan displacement and localized handling notch.",
+  "near_far_triangle_total": [
+    10232,
+    2904
+  ],
+  "files": [
+    {
+      "path": "RECEIVING.md",
+      "bytes": 3110,
+      "sha256": "8942641d8e4315a022a5085577e111a1fc1397cf2c28e702326d3589cacb7b95",
+      "git_blob_sha": "baa9c1115205a5a78e9048d5e1cddb6674b633fb"
+    },
+    {
+      "path": "source/build_glazing.py",
+      "bytes": 5817,
+      "sha256": "e2533b8446b239e5e9182dc7dcbd12eb0b72b774d98a9b88be452d573a628061",
+      "git_blob_sha": "9503e62c4814c7ce8cd891096962aaa299355cf2"
+    },
+    {
+      "path": "source/cast-height.lock.json",
+      "bytes": 411,
+      "sha256": "2e14fe677a99b42029e64f370d1b33d6e9a1e5af375724908e0cdf4e0868167c",
+      "git_blob_sha": "7343dd89c9fbcf805ed60c00662fd6a82b05d7b7"
+    },
+    {
+      "path": "source/concrete.lock.json",
+      "bytes": 1650,
+      "sha256": "3a0cdb139e8322a852f2d2748e979df2d42ffbfc032bfbaae673aa119f6de8c7",
+      "git_blob_sha": "a72168d716dc3d08176ea4ffd1316c06953cfe28"
+    },
+    {
+      "path": "source/door-runtime.lock.json",
+      "bytes": 2217,
+      "sha256": "31decd2c950d725f822cd089bd94382b449a37ebf710eb599a4e175a200a9507",
+      "git_blob_sha": "4c96307ba8f2b6466f8f4360705bcdd775702e6b"
+    },
+    {
+      "path": "source/finish_sill.py",
+      "bytes": 4258,
+      "sha256": "48f38a1f04f8bdb21aae42334d5109943c930296754353dc45fc76c5dc3d5cb0",
+      "git_blob_sha": "1abea0845933168a206bec8f2d1a7f4027b7fe93"
+    },
+    {
+      "path": "source/make_native.py",
+      "bytes": 6228,
+      "sha256": "89c18dcc829f3a6cc4af7989e73ae772d50b4168218649b992b5ed40be1f8d8c",
+      "git_blob_sha": "70e93d7fc268963a687bafbcf9b876bc51fe5d60"
+    },
+    {
+      "path": "source/make_ribbon.py",
+      "bytes": 6222,
+      "sha256": "e04ff3c03ceee28f213e9947c4bee508b626660c48c46b81cc37465bff5e441f",
+      "git_blob_sha": "917defd8963e5d0b373869a878786f4342b69787"
+    },
+    {
+      "path": "source/mesh_gate.py",
+      "bytes": 2196,
+      "sha256": "7dd0ba6fbdd0feb99882697b9ceb1120bee86c4a85d0531fcaf96abd8227612e",
+      "git_blob_sha": "e79136f961ca111cf53ba8a84c114567b1097610"
+    },
+    {
+      "path": "source/plaster.lock.json",
+      "bytes": 2409,
+      "sha256": "ed8cd895261627e18dbcdd32b43424f72e2bae9d4038e6bb3fb6a6a4fd3284ca",
+      "git_blob_sha": "b9a098cc68a6c41959ee8f4198443aa255bfd98a"
+    },
+    {
+      "path": "source/qa.gd",
+      "bytes": 7507,
+      "sha256": "f27d540016b48ffad6145fb9e2160199ef47ae039bd3601fc9a0fe1515f6943c",
+      "git_blob_sha": "07c488f3ad1ca67da34af6ec6026ae3246959419"
+    },
+    {
+      "path": "source/rebuild.py",
+      "bytes": 1748,
+      "sha256": "86b6e90009d72a8ccc97d9b8b2de0d6b96b71149ab6e9a47b365ef7af7144a36",
+      "git_blob_sha": "bf93721f1c943a309a847afdd0374dc594bcc01a"
+    },
+    {
+      "path": "source/stage.py",
+      "bytes": 1457,
+      "sha256": "f40151ac68b42d4f0cd704acb2dbc4fed680b13e557eb1798a8dff38019938bd",
+      "git_blob_sha": "5141d873be95649f3c636823247f3a5504aad857"
+    },
+    {
+      "path": "fixtures/PF_URB_JoinedWorkshopFrontages_006.tscn",
+      "bytes": 359,
+      "sha256": "f92a394102ce68f1be7d0266bcae2a7785c19fe3b448ab27b1653dd07d272552",
+      "git_blob_sha": "8171beace395deff7ef35625b7d5586820cc9436"
+    },
+    {
+      "path": "fixtures/project.fixture",
+      "bytes": 218,
+      "sha256": "db3153daa349e14988b8485af1040dfdbec9cd3948b7836a278253f14aeee574",
+      "git_blob_sha": "f4bfeedf481c396514d94844be61e1a117a4ea28"
+    },
+    {
+      "path": "native/COL_URB_RibbonOpenShellAndSill_006.tres",
+      "bytes": 14817,
+      "sha256": "a8e3e00a3cc516cfb3a9e50fd047de6c92673f7b07e05b6230c83a70b88ea217",
+      "git_blob_sha": "75a6cbd42581df4f891a6e2bb9423e8e109727a5"
+    },
+    {
+      "path": "native/MAT_URB_SeatedCommercialGlass_006.tres",
+      "bytes": 260,
+      "sha256": "97a68a489099f83f2139198f5daa69bc481f31c56ce9f58c0f78de32339004f6",
+      "git_blob_sha": "1e597ce5be369ebb26bc57cb6a0ea1d87ded8908"
+    },
+    {
+      "path": "native/PF_URB_WorkshopRibbonFrontage_006.tscn",
+      "bytes": 6971,
+      "sha256": "b52ad8c7ea971e06ca55a5dd53d98abce0bf9d06a9ffe026b6d6e5485396879d",
+      "git_blob_sha": "5dfa2ea33d0ca44bb00a21ed00422e1f5773302b"
+    },
+    {
+      "path": "native/SM_URB_HollowRibbonFrames_006.obj",
+      "bytes": 136822,
+      "sha256": "3481b3b2212b78acb9f21f2d3603cb44c4d92d847d5c255efb8f0ba68908071d",
+      "git_blob_sha": "f53dd780d29bbd3022699a7e576213a19706454c"
+    },
+    {
+      "path": "native/SM_URB_HollowRibbonFrames_006.obj.import",
+      "bytes": 842,
+      "sha256": "8d2efb9022df60a3fbbbe2d94e7c295e178128c5db2c3d0523dd6d9482203fea",
+      "git_blob_sha": "89d75a47215382f9574c877ca0cacd44eb02ff55"
+    },
+    {
+      "path": "native/SM_URB_HollowRibbonFrames_LOD1_006.obj",
+      "bytes": 65294,
+      "sha256": "4cfad13f47c9844944627b45d5a172b72cdfe2e1f1c1ae640435827fb898ee17",
+      "git_blob_sha": "7d248104d6865dea659a9666e53348f5f3af31f6"
+    },
+    {
+      "path": "native/SM_URB_HollowRibbonFrames_LOD1_006.obj.import",
+      "bytes": 867,
+      "sha256": "0651595c6200de4569dc714420a071f96dae4a271e4ce9b1567dfda9e5aed874",
+      "git_blob_sha": "c5930d39ec56cfb70f0a3fbdd4e5532d75454cee"
+    },
+    {
+      "path": "native/SM_URB_InsetSillJointBeds_006.obj",
+      "bytes": 3157,
+      "sha256": "2ef9c7f6cbdadf7b34488f1777924ad99d881de4fa6aa1caf49ec387d6b65f57",
+      "git_blob_sha": "414ec5b3893d6908c4e36279b261082e220af6c4"
+    },
+    {
+      "path": "native/SM_URB_InsetSillJointBeds_006.obj.import",
+      "bytes": 841,
+      "sha256": "fd2404142ab6afa44c0d89efecfd507cf122135c6421401a8b93a5d1258a4a71",
+      "git_blob_sha": "c75731de0d5fcdcd07c9793cbfc562ba652a4bac"
+    },
+    {
+      "path": "native/SM_URB_RecessedGlazingSeals_006.obj",
+      "bytes": 59361,
+      "sha256": "bfc537fd082b1bab402d173e9d1d2dda4de34cf33eb79d0fa17a0e027b93b4e9",
+      "git_blob_sha": "43be3c4d9824c4e08605885e768212c67a775634"
+    },
+    {
+      "path": "native/SM_URB_RecessedGlazingSeals_006.obj.import",
+      "bytes": 851,
+      "sha256": "ff5894d91e600cdc5dfc1c48d210c9fe64716767048bd3a33c8538a58947b958",
+      "git_blob_sha": "cfe67e045a3d7576e015629575c216c8854c44e3"
+    },
+    {
+      "path": "native/SM_URB_RecessedGlazingSeals_LOD1_006.obj",
+      "bytes": 38991,
+      "sha256": "bc606598e678723ba3b6325936e17ca9b2c46197d3c5e797d18a2829c208f961",
+      "git_blob_sha": "4779ee77a45ab79104ed3f957d028b0751115c2b"
+    },
+    {
+      "path": "native/SM_URB_RecessedGlazingSeals_LOD1_006.obj.import",
+      "bytes": 877,
+      "sha256": "50fb3b2e689f923666270985f572345db3f6243e6a45613f32b6738248041837",
+      "git_blob_sha": "38832ff0d017532014e3465e4e380a1cdb43d01c"
+    },
+    {
+      "path": "native/SM_URB_RibbonGlass_Left_006.obj",
+      "bytes": 1796,
+      "sha256": "8051530b30cd33efd89ed2264aa4e50235acc9b4f8379e73808dd08095b9fb92",
+      "git_blob_sha": "e029d79eab1ce260fab406a74604d28251d3a8f7"
+    },
+    {
+      "path": "native/SM_URB_RibbonGlass_Left_006.obj.import",
+      "bytes": 832,
+      "sha256": "98bfd6baec99be095042745712735ced90d2bc1dc72fd0f81f919be1996fbc0a",
+      "git_blob_sha": "58b4225cdd5e6bdee13e3efd7d255187bf41b2ed"
+    },
+    {
+      "path": "native/SM_URB_RibbonGlass_Right_006.obj",
+      "bytes": 1767,
+      "sha256": "b06622d259c8aacb80c764be2258e64d046556a0bc16dccd4a87df55c90ba879",
+      "git_blob_sha": "70723259ac87112d242f84d628b420fe2497ef02"
+    },
+    {
+      "path": "native/SM_URB_RibbonGlass_Right_006.obj.import",
+      "bytes": 837,
+      "sha256": "185fcd8038a5c73968c2b1435a29d3b5d53e536c61f5262d598b3a2cd6bc96c7",
+      "git_blob_sha": "813627d6f785c7b4b9f029fe41a1b34f0efd595d"
+    },
+    {
+      "path": "native/SM_URB_RibbonGlass_Wide_006.obj",
+      "bytes": 1756,
+      "sha256": "92f396746777640fefca02f171c9a723af34f0b06478d874557616c8eff2656f",
+      "git_blob_sha": "4dcfc6cad1a330b175d44f4140d9d2c2172e2863"
+    },
+    {
+      "path": "native/SM_URB_RibbonGlass_Wide_006.obj.import",
+      "bytes": 832,
+      "sha256": "70246e9998231a3b6786bea9b3f2698dd4a7d04db64555be9a7b3fd1025188f7",
+      "git_blob_sha": "38182bf2849eb6832754b50051c302f718b0a5bb"
+    },
+    {
+      "path": "native/SM_URB_ThreeCastWeatherSills_006.obj",
+      "bytes": 533656,
+      "sha256": "1fa166b0211c1be06e2059cd4a157339367a27f804380267852cbfeaa65b6607",
+      "git_blob_sha": "f4596cefad67d1a05da90d82e41454ae89bf8958"
+    },
+    {
+      "path": "native/SM_URB_ThreeCastWeatherSills_006.obj.import",
+      "bytes": 856,
+      "sha256": "4c40cac1332abcc77c863b600fa146f9aa89a9e9401ce3d2f2cb792e0b2471da",
+      "git_blob_sha": "7fd7784fcdf8ec6812bc2745cd9bfc4e4fd06ceb"
+    },
+    {
+      "path": "native/SM_URB_ThreeCastWeatherSills_LOD1_006.obj",
+      "bytes": 64095,
+      "sha256": "87182bc41b0dcc99de51b0b2fda00c659a7e731ab8f3fabc4a10d326747eb5b5",
+      "git_blob_sha": "ec8a2af679b66c0d303a000d487cb4032ba656d3"
+    },
+    {
+      "path": "native/SM_URB_ThreeCastWeatherSills_LOD1_006.obj.import",
+      "bytes": 882,
+      "sha256": "9b3785dffdd12c9a1e2ac1d2fb8b47292fe04328f3c0c0d67320e9f5a2bfea3a",
+      "git_blob_sha": "3069456f9cf42169c023ce1e16193ec81d5c7a0a"
+    },
+    {
+      "path": "native/SM_URB_ThroughRibbonWall_006.obj",
+      "bytes": 37380,
+      "sha256": "c3441da61ac7da2bab4d4cee08eb4737ffa904d11309e70651cb57945bda881e",
+      "git_blob_sha": "ec67e97c7291620a8e16b55dab28653403304a39"
+    },
+    {
+      "path": "native/SM_URB_ThroughRibbonWall_006.obj.import",
+      "bytes": 836,
+      "sha256": "30964ae392ed20fb30929ef04bbee4cef6aaa43d90b475f930980cc1ef31c1cf",
+      "git_blob_sha": "07a0aaf1f25f5a9b0b31cc4bc5419903e5b0f7d8"
+    },
+    {
+      "path": "native/SM_URB_ThroughRibbonWall_LOD1_006.obj",
+      "bytes": 14544,
+      "sha256": "17631f33a7c4a1f25b9fa8085b2fea4402569a35dee17e502216d2951540ba58",
+      "git_blob_sha": "72c303b25c8940b0f208c8b48ea7916767d0a04d"
+    },
+    {
+      "path": "native/SM_URB_ThroughRibbonWall_LOD1_006.obj.import",
+      "bytes": 861,
+      "sha256": "8e8f115bce8947b777e8c61341ce9c5d39bc9bf80bb701c8b9a1a0ce34a62ae0",
+      "git_blob_sha": "9fefe807b5b97fd696979266dc2523feafaca8e6"
+    },
+    {
+      "path": "checks/formed-stone-sill.json",
+      "bytes": 990,
+      "sha256": "3200aafd2b10d078472dd8b7cd548f4e82953cadd3b5261cf05422bf27e3a846",
+      "git_blob_sha": "212f6fd32c0f7b021c51fd5bb6591abc7453bb9d"
+    },
+    {
+      "path": "checks/actual-native-frontage.json",
+      "bytes": 19361,
+      "sha256": "9863fe7bccada2aa8e1f9e20bee39bc8734ea37cddad42bdd471cf8f0eda2b2f",
+      "git_blob_sha": "ba7f4cdedee68ae787ee4aab06f11c321608c7a1"
+    },
+    {
+      "path": "checks/preflight-before-miter-UV-repair.json",
+      "bytes": 5658,
+      "sha256": "0ee078bc814de0b338af6534e0e8cceeb5740d4ba708380822d5043633071ccc",
+      "git_blob_sha": "0601de15ce9c093674d0ada9c9bab439e2a618f8"
+    },
+    {
+      "path": "checks/preflight-after-miter-UV-repair.json",
+      "bytes": 5651,
+      "sha256": "33d651433cd8e61c492efcd9c8639c086aad6ea1cd4131aa1fee3dc9436c1630",
+      "git_blob_sha": "07d171249e539af4de1711b150c61cfde9e052c7"
+    },
+    {
+      "path": "checks/second-native-rebuild.json",
+      "bytes": 3044,
+      "sha256": "44c87ca469013d7b6c1dcfbc3f9ca05ae84193b77ec68bc718378c31f451ea34",
+      "git_blob_sha": "068f9a3bd02a0475078f33957c74dffaf485a778"
+    }
+  ],
+  "bytes": 1071392
+}
