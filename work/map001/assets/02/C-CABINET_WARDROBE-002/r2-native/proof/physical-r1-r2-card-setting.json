@@ -1,0 +1,82 @@
+{
+  "asset": "C-CABINET_WARDROBE-002",
+  "cause": "R1 shadowed air between card and actual drawn drawer; R2 physical metal pan closes this locally without flattening pocket. Negative signed gap = tiny visual bed overlap.",
+  "control_R1": {
+    "Near": {
+      "path": "SM_VelinFlatFile_Near.obj",
+      "sha256": "1c4b875addb5b824cd8abd7a0b781f0f97eabcaff8a08be0936e78ba4776e6cb",
+      "direct_drawer_to_paper_airgap_mm": [
+        1.5899999999999803,
+        1.5899999999999803
+      ],
+      "samples": 75,
+      "pan_present": false,
+      "mount_pan_to_face_mm": null,
+      "paper_to_pan_mm": null,
+      "side_rim_to_pan_mm": null,
+      "rim_samples": 0
+    },
+    "Far": {
+      "path": "SM_VelinFlatFile_Far.obj",
+      "sha256": "e08aa7fcea536e7fe138f6c5cfd85ea88a09df7ee9c63a4d9a2b5c8f8f84a035",
+      "direct_drawer_to_paper_airgap_mm": [
+        1.5899999999999803,
+        1.5899999999999803
+      ],
+      "samples": 75,
+      "pan_present": false,
+      "mount_pan_to_face_mm": null,
+      "paper_to_pan_mm": null,
+      "side_rim_to_pan_mm": null,
+      "rim_samples": 0
+    }
+  },
+  "candidate_R2": {
+    "Near": {
+      "path": "SM_VelinFlatFile_Near.obj",
+      "sha256": "33a75de7bb726ff449ab99d414307c40a65a42d8aad66aefb198677ccff1718e",
+      "direct_drawer_to_paper_airgap_mm": [
+        1.5899999999999803,
+        1.5899999999999803
+      ],
+      "samples": 75,
+      "pan_present": true,
+      "mount_pan_to_face_mm": [
+        -0.3750000000000142,
+        -0.3750000000000142
+      ],
+      "paper_to_pan_mm": [
+        -0.03500000000000725,
+        -0.03500000000000725
+      ],
+      "side_rim_to_pan_mm": [
+        -0.09500000000001174,
+        -0.09500000000001174
+      ],
+      "rim_samples": 30
+    },
+    "Far": {
+      "path": "SM_VelinFlatFile_Far.obj",
+      "sha256": "2a008f6b0ad8f54846d32c6e853ca86077b936baadc574be6dd0e785435c4592",
+      "direct_drawer_to_paper_airgap_mm": [
+        1.5899999999999803,
+        1.5899999999999803
+      ],
+      "samples": 75,
+      "pan_present": true,
+      "mount_pan_to_face_mm": [
+        -0.3750000000000142,
+        -0.3750000000000142
+      ],
+      "paper_to_pan_mm": [
+        -0.03500000000000725,
+        -0.03500000000000725
+      ],
+      "side_rim_to_pan_mm": [
+        -0.09500000000001174,
+        -0.09500000000001174
+      ],
+      "rim_samples": 30
+    }
+  }
+}

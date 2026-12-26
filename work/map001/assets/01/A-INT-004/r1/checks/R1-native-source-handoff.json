@@ -1,0 +1,151 @@
+{
+  "id": "A-INT-004",
+  "revision": "R1 post-reset original exhibition arch, no previous original source recovered",
+  "state": "IN_PROGRESS / initial source-native and technical gates passed, visual and independent review pending",
+  "source_scope": "complete editable authoring, native meshes/sidecars/prefab/420-tri collider, optional real three-bay joined fixture. Shared donor scans are existing, not re-exported.",
+  "native": {
+    "engine": "4.8.stable.official.6b1d9928d",
+    "pass": 30,
+    "fail": 0,
+    "mesh_bounds_m": [
+      2,
+      3,
+      0.15
+    ],
+    "near_triangles": 10112,
+    "far_triangles": 1412,
+    "joined_front_samples": 104,
+    "deliberate_70mm_seam_gap_detected": 13,
+    "clay_flat_loss_of_depth_detected": true,
+    "source_106mm_seat_on_near_far_and_collision": true,
+    "fresh_plaster_import_sidecars": true
+  },
+  "files": [
+    {
+      "path": "RECEIVING.md",
+      "bytes": 3399,
+      "sha256": "f6c0513e6edacfcfd769d08ea8e075b08ca0907f2503636cd6ca9b847eaa72d0",
+      "git_blob_sha": "d17a946e01b090ddb44bcdb9bf87cb8e2408e740"
+    },
+    {
+      "path": "checks/authored.json",
+      "bytes": 729,
+      "sha256": "d1aa5f95cc8e6280f5b76d480fc63b8c4c6a18a92d88bd8cefd488565744e4de",
+      "git_blob_sha": "573f87966e8eb25a019d9536f55f58e4a09a2429"
+    },
+    {
+      "path": "checks/native-qa.json",
+      "bytes": 10304,
+      "sha256": "c013c32cf2706cdac2ee068316854a9759409908e62bfdf4c1c8433ed33a80a1",
+      "git_blob_sha": "3dfa68ed83709cb4f86fe43ddfe508f23bc91be7"
+    },
+    {
+      "path": "checks/real-shell-and-manifold.json",
+      "bytes": 1260,
+      "sha256": "00b50c246944143beddfbf042f50a8dab2f9a4d4a9b70494cad9cb61d1af226f",
+      "git_blob_sha": "1df7602aa23d2e041d55163265afb91d08751a67"
+    },
+    {
+      "path": "fixtures/PF_URB_Exhibition_Return_Three_Bays_004.tscn",
+      "bytes": 780,
+      "sha256": "221d25f60c0b6cdb116f046948fd37c6281d516a3037afa69f0ef7cea6393db0",
+      "git_blob_sha": "8c24292e980e50c60273725e89a00a17f2eb194b"
+    },
+    {
+      "path": "fixtures/project.fixture",
+      "bytes": 227,
+      "sha256": "7d14d12627c2ab713deca736b21fdd1758968a94cbe8aa78246900854f3f3d06",
+      "git_blob_sha": "9acd12f06d223ffefa677ce77e6d5e6f22aa5aa6"
+    },
+    {
+      "path": "native/COL_URB_ArchedExhibitionNiche_004.tres",
+      "bytes": 24068,
+      "sha256": "f069d63f88015bda0598fc86b37ee88c6678bcd6f939ee55b50f04960c98df44",
+      "git_blob_sha": "7370796e039a139a40eb0ba7b951bad4da397fa6"
+    },
+    {
+      "path": "native/PF_URB_ArchedExhibitionNiche_004.tscn",
+      "bytes": 1051,
+      "sha256": "9f7322ee562b708ddbcd7f4de87bbb1fbdd8fdfa005d40ced66c656be80d4660",
+      "git_blob_sha": "46c4726aa32e869539851d0cd977613a6f4fd768"
+    },
+    {
+      "path": "native/SM_URB_ArchedExhibitionNiche_004.obj",
+      "bytes": 745470,
+      "sha256": "dae2912a182fc25961173616046a145385984076085757387e271398737185b4",
+      "git_blob_sha": "979b03d08e91f16f8e4657ba28e7b608348f476d"
+    },
+    {
+      "path": "native/SM_URB_ArchedExhibitionNiche_004.obj.import",
+      "bytes": 856,
+      "sha256": "b62f50deb04ff1021aebcf2efa1fe302fefaac2536e7b8665444ec906052589a",
+      "git_blob_sha": "a88fa0efe6c15262cb6da15ad99377992592e8b5"
+    },
+    {
+      "path": "native/SM_URB_ArchedExhibitionNiche_004_LOD1.obj",
+      "bytes": 88942,
+      "sha256": "b593ccb8cba380ff19726b2bf1cc7fb3fbb3997149425384481130f7d903a8e6",
+      "git_blob_sha": "c5560c0424f29d6b2d9126d83d454540b137e91b"
+    },
+    {
+      "path": "native/SM_URB_ArchedExhibitionNiche_004_LOD1.obj.import",
+      "bytes": 881,
+      "sha256": "a5089b8fa72cb0a20cdd9d123027d5b34125e34f2d179d7fe0d138b7a73df4cd",
+      "git_blob_sha": "43d8d6353f880982a7b286ca9bc5ab15546d85e4"
+    },
+    {
+      "path": "preview/managed-original-normal-transfer.json",
+      "bytes": 1549,
+      "sha256": "2f32a3a034acc9a6730ef5066c012c6bf7325093f1ceaeeefb7952b0d572afe1",
+      "git_blob_sha": "3eeaa4b69bc57b80dffbdaf2a29df71aabcfbcb0"
+    },
+    {
+      "path": "source/check_shell.py",
+      "bytes": 3347,
+      "sha256": "183d2b47795dc94b8bb24ec375ad2193285f9f43540a4076ed6f43d6bf1cc437",
+      "git_blob_sha": "3f76391aca9d22943c9131728a1d7052a4658e60"
+    },
+    {
+      "path": "source/make_niche.py",
+      "bytes": 7524,
+      "sha256": "ef966f5b05f8b75e350b192154f7141a22d83def0a2be4bf192e0c14159465a6",
+      "git_blob_sha": "cca4138ddae8c7b84af208f5cfbc02248fb74b81"
+    },
+    {
+      "path": "source/make_prefab.py",
+      "bytes": 2572,
+      "sha256": "f1110b997558d2d32d78a68b7140a52bf06e2bb3ceaf001a260dc71ba3e2ab94",
+      "git_blob_sha": "137203bb768b2f687514999f00a5f7cf6d5b71df"
+    },
+    {
+      "path": "source/plaster.lock.json",
+      "bytes": 2409,
+      "sha256": "ed8cd895261627e18dbcdd32b43424f72e2bae9d4038e6bb3fb6a6a4fd3284ca",
+      "git_blob_sha": "b9a098cc68a6c41959ee8f4198443aa255bfd98a"
+    },
+    {
+      "path": "source/qa.gd",
+      "bytes": 7387,
+      "sha256": "57001fdefa441f1e3ab9a62942d6e3edcdd0d4c6aa1356833ef0c6a6eb2c4cbb",
+      "git_blob_sha": "bc4a1833a8cf563bb654284e2d7c9033a6ba09cc"
+    },
+    {
+      "path": "source/render.py",
+      "bytes": 8518,
+      "sha256": "ee6a8fc52ecbaa6a42d4d4e6065f9858b1f646bcc587c24236dada7634f41f55",
+      "git_blob_sha": "2a3bd42aeb20c6e3cb39183062aac3425ccd78fc"
+    },
+    {
+      "path": "source/stage.py",
+      "bytes": 1588,
+      "sha256": "7e3e13bdd53d379163dc286caa8c8be95d4dcbec2cfb2ee922c4f4fba7f49219",
+      "git_blob_sha": "78b271c13dff1ace4dc7ad71667b00688d31a299"
+    }
+  ],
+  "total_bytes": 912861,
+  "pending": [
+    "actual rendered visual review, independent close-range art gate",
+    "native graphical Godot frame, representative map/GPU/performance budgets",
+    "human review asynchronous only if submitted, main not authorized"
+  ]
+}
