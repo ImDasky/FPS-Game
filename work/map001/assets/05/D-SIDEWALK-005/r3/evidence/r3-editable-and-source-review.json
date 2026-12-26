@@ -1,0 +1,161 @@
+{
+  "asset": "D-SIDEWALK-005 R3",
+  "specific_scope": "2m sidewalk game planting bay. A single physically registered 570 × 970 mm contiguous soil source; 2m R4 streetscape attachment. Not integrated or full/AAA review.",
+  "source_specs": "Meter / Y-up, -Z, x.2..2.0, z 0..−2. Primary regions 4 cast panels, 4 real stone mitres plus four closed joint connections, true soil bowl; 17,498 to 2,644 triangles, one cached four-surface mesh per tier; optional static collision uses lower detail engine geometry.",
+  "compact_sources": {
+    "evidence/actual-capsule-and-original-joins.json": [
+      3204,
+      "e516584ff0b7ca8102ace17c0888c27125b581459a16f402453fca2d930a7f14"
+    ],
+    "evidence/bounded-soil-scan.json": [
+      33377,
+      "a6fb86ad8e29306c760bb984b72dc1321928b66290c086fa46cd31456df4db26"
+    ],
+    "evidence/independent-motif-repeat-probes.json": [
+      29149,
+      "c9698863314b6c5ef3ecc0c90f8a22ccd1c3fb4e7cbfa9a012cbdb6a0e005f33"
+    ],
+    "evidence/native.json": [
+      3903,
+      "42a69bac23ca15e06b5979704268e7433f5faefd42bd53eb416caa77599e430a"
+    ],
+    "evidence/physical-mesh-inspection.json": [
+      19154,
+      "156dc2f301029bc905648120516b36432d411fd596fde920799cd53f30f696eb"
+    ],
+    "evidence/soil-source.json": [
+      3623,
+      "ed84a0bb1f0848b141af0b128342261363da4f401bc311691d2ab91f7a535e8f"
+    ],
+    "source/D-SIDEWALK-005.tscn": [
+      808,
+      "3b60256eb653b7705c51c57ce8c3b209987226ffbb8249380379eb5c4276f21a"
+    ],
+    "source/PF_Map001_PlantingBay_NativeJoin.tscn": [
+      482,
+      "966bc4808d24bfcd164cdf1961a21ef2fb62db6d3c61b85d91b733625940f9a2"
+    ],
+    "source/bounded_soil_intake.py": [
+      2768,
+      "266d96a5a101810997968849094728c763140094938af28bfcfe626b37632362"
+    ],
+    "source/check_bounded_soil.py": [
+      2204,
+      "7798a755111853502f85a4e3511ddbc6d393e16a5776c51c15c0434a36b1b475"
+    ],
+    "source/maps/soil_color.png.import": [
+      1047,
+      "0344cebb9186de05f98d420c2b635e720545cbb2c1753d61734e1d6c61052464"
+    ],
+    "source/maps/soil_height8.png.import": [
+      1054,
+      "eb79bdae58b2c983c04eac68384ca66f71fca508a7508900811a9adb7b0f461b"
+    ],
+    "source/maps/soil_normal_gl.png.import": [
+      1058,
+      "d56614963b6b79a0eada86f0ada22847a8b85103b7a2b5f408cb435fd4f52374"
+    ],
+    "source/maps/soil_orm.png.import": [
+      1041,
+      "36b9c5896ee5f0f63631a37d86a47b6d292bf8fc930bf15a129fc3e931ee510a"
+    ],
+    "source/organic-soil.tres": [
+      693,
+      "726b50439a8102fcd967698cd5068edcd4501b59640c3ff7899125c8cbb6b5e1"
+    ],
+    "source/urban_planting_bay.gd": [
+      12618,
+      "28f61b984085fecb7972404292c78fd01e6ce03f696c06bdc015677fce595282"
+    ],
+    "tests/geometry_check.py": [
+      1876,
+      "c773c66af02182e7d0183ca46107a1fd587ecc42b33b6c3dd3825c41e2c86f0c"
+    ],
+    "tests/render_source.py": [
+      7823,
+      "61eb7ba57eb854bbb00103cc0fd386383ee560f9c537ecf8e699d3b7e7c18ae3"
+    ],
+    "tests/salient_repeat_probe.py": [
+      2911,
+      "cfbe0ae4c36e2734a6f523b0b62ef84b4e8f0f00555f30d8af90d3608649cbb6"
+    ],
+    "tests/verify_native.gd": [
+      6313,
+      "33af80e93eab9e3da27dd8c143cd9316a449ca44c0f0ff3e0eb2bfa3fb5e3b9e"
+    ],
+    "tests/verify_walk.gd": [
+      3244,
+      "c70a660f390d6302823ac81cb468df08abb5cdf6a84b0ae4def620b55ac41ca8"
+    ]
+  },
+  "native": {
+    "all_checks": 38,
+    "failures": [],
+    "min_max_soil_hit_y_m": [
+      0.0604348927736282,
+      0.0764188915491104
+    ],
+    "clear_raised_probes": 49,
+    "filled_incorrect_lid_hits": 49,
+    "exact_topology": true,
+    "walks_88_ticks_zero_walls": 4,
+    "two_true_end_grades": 64,
+    "misaligned_gap_rejects": 16,
+    "original_floor": "D-SIDEWALK-001 R4 original Near/Far GLB with original resources, native test showcase"
+  },
+  "original_pbr": {
+    "Diffuse": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/brown_mud/brown_mud_diff_2k.png",
+      "filename": "brown_mud_diff_2k.png",
+      "provider_md5": "ffc9062843d8d0ca36b15bdf815c3bfb",
+      "bytes": 7393206,
+      "sha256": "4709452f41154926d6d6355207044fb13b8bedc2b234f2870bb3e0d5bd5a026d"
+    },
+    "nor_gl": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/brown_mud/brown_mud_nor_gl_2k.png",
+      "filename": "brown_mud_nor_gl_2k.png",
+      "provider_md5": "f722dd7040d0bfe4f040646cd595ad14",
+      "bytes": 8710573,
+      "sha256": "06f04240c8aad947bb37acd118763e92736f57c8edaf27e95fe8185d32bbbabd"
+    },
+    "arm": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud/brown_mud_arm_2k.jpg",
+      "filename": "brown_mud_arm_2k.jpg",
+      "provider_md5": "621cff0bbee0ec2f979a1237e3262020",
+      "bytes": 853175,
+      "sha256": "57c0b38133ce6a6e9d25368ddbdf27e7a99458961cb5f4fb778deef3845e23e4"
+    },
+    "Displacement": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/brown_mud/brown_mud_disp_2k.png",
+      "filename": "brown_mud_disp_2k.png",
+      "provider_md5": "bc23ed5de4eba4c5e118ce400034d123",
+      "bytes": 2002655,
+      "sha256": "c75285ef351f683c35f419c3ed9fe5460f71f01719935baafc877ddac2ac9b93"
+    }
+  },
+  "crop_pngs": {
+    "soil_color.png": {
+      "bytes": 2568715,
+      "sha256": "4429be2aa637a2a612874db88137a004db208d3722351059bba442e4b565bd40"
+    },
+    "soil_height8.png": {
+      "bytes": 437125,
+      "sha256": "70220602b4908fbcff44c225d42aaa392447018dd6c5835e31b74d2be1c13918"
+    },
+    "soil_normal_gl.png": {
+      "bytes": 2432381,
+      "sha256": "f5b6d55e0987e9191effb51cb4984ffb8a4a1feb1ef3f7dd51df873f96413c71"
+    },
+    "soil_orm.png": {
+      "bytes": 1702240,
+      "sha256": "fb57cd265503aa2eba8262d2f8d40593aeee4ab8301d3c5450b091b29a4deb98"
+    }
+  },
+  "source_review": "Agent03 visually checked actual full R3 source: distinctive long off-center stem, bent twig, larger clods and pale points do not visibly recur in the same surroundings at intended presentation. Separate 76 salient feature tests still reveal a small cracked-earth motif near an edge, now documented; no claim every natural feature globally unique. R1/R2 documented rejected source selections.",
+  "review_files": [
+    "previews/01-walking-past-actual-planting-bay.png",
+    "previews/02-stone-and-solid-soil-close.png",
+    "previews/chat-r2-r3-walk-past.jpg"
+  ],
+  "mode": "Actual Godot headless loads & triangles, real Blender Cycles CPU renders. No native GPU/map placement/performance or art score claimed."
+}

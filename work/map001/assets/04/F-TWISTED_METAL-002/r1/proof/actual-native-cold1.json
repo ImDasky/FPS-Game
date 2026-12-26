@@ -1,0 +1,629 @@
+{
+  "checks": [
+    {
+      "name": "native prefab",
+      "pass": true
+    },
+    {
+      "name": "original correctly registered inert ID",
+      "pass": true
+    },
+    {
+      "name": "passive loose dressing no gameplay collider",
+      "pass": true
+    },
+    {
+      "name": "Near one native draw surface",
+      "pass": true
+    },
+    {
+      "name": "Near shared native packed-ORM, independent albedo and UV-space normal",
+      "pass": true
+    },
+    {
+      "name": "Near finite LOD range",
+      "pass": true
+    },
+    {
+      "name": "Near UV, normal and tangent arrays finite",
+      "pass": true
+    },
+    {
+      "name": "Near 30 cm heel, proper units + zero-grade pivot",
+      "pass": true
+    },
+    {
+      "name": "Near deliberately wrong double width rejected",
+      "pass": true
+    },
+    {
+      "name": "Near actual hem",
+      "pass": true
+    },
+    {
+      "name": "Near flat comparison hem",
+      "pass": true
+    },
+    {
+      "name": "Near actual face_neighbors",
+      "pass": true
+    },
+    {
+      "name": "Near flat comparison face_neighbors",
+      "pass": true
+    },
+    {
+      "name": "Near actual pierced_center_and_margin",
+      "pass": true
+    },
+    {
+      "name": "Near flat comparison pierced_center_and_margin",
+      "pass": true
+    },
+    {
+      "name": "Near actual eye_outside_rim",
+      "pass": true
+    },
+    {
+      "name": "Near flat comparison eye_outside_rim",
+      "pass": true
+    },
+    {
+      "name": "Near three distinct mesh support contacts bracket real center of mass",
+      "pass": true
+    },
+    {
+      "name": "Far one native draw surface",
+      "pass": true
+    },
+    {
+      "name": "Far shared native packed-ORM, independent albedo and UV-space normal",
+      "pass": true
+    },
+    {
+      "name": "Far finite LOD range",
+      "pass": true
+    },
+    {
+      "name": "Far UV, normal and tangent arrays finite",
+      "pass": true
+    },
+    {
+      "name": "Far 30 cm heel, proper units + zero-grade pivot",
+      "pass": true
+    },
+    {
+      "name": "Far deliberately wrong double width rejected",
+      "pass": true
+    },
+    {
+      "name": "Far actual hem",
+      "pass": true
+    },
+    {
+      "name": "Far flat comparison hem",
+      "pass": true
+    },
+    {
+      "name": "Far actual face_neighbors",
+      "pass": true
+    },
+    {
+      "name": "Far flat comparison face_neighbors",
+      "pass": true
+    },
+    {
+      "name": "Far actual pierced_center_and_margin",
+      "pass": true
+    },
+    {
+      "name": "Far flat comparison pierced_center_and_margin",
+      "pass": true
+    },
+    {
+      "name": "Far actual eye_outside_rim",
+      "pass": true
+    },
+    {
+      "name": "Far flat comparison eye_outside_rim",
+      "pass": true
+    },
+    {
+      "name": "same material reused on both LODs",
+      "pass": true
+    },
+    {
+      "name": "lower LOD uses <37% of near triangles",
+      "pass": true
+    },
+    {
+      "name": "BaseColor 576x512 exact base pixels and complete mips",
+      "pass": true
+    },
+    {
+      "name": "NormalGL 576x512 exact base pixels and complete mips",
+      "pass": true
+    },
+    {
+      "name": "ORM 576x512 exact base pixels and complete mips",
+      "pass": true
+    },
+    {
+      "name": "original shopfront visible geometry beneath all three actual support contacts",
+      "pass": true
+    },
+    {
+      "name": "original shopfront actual physics independently under three support contacts",
+      "pass": true
+    },
+    {
+      "name": "wrong support (+4 mm) leaves daylight at all seats",
+      "pass": true
+    }
+  ],
+  "count": 40,
+  "data": {
+    "Far": {
+      "actual_bbox": [
+        "(-0.158996, 0.0, -0.055984)",
+        "(0.139457, 0.051329, 0.060153)"
+      ],
+      "nearest_native_support_m": [
+        0.00419035460799932,
+        3.60511103281169e-06,
+        9.97605980046501e-07
+      ],
+      "stored_cpu_attribute_arrays_bytes": 116784,
+      "surface_samples": {
+        "eye_outside_rim": [
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          }
+        ],
+        "face_neighbors": [
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          }
+        ],
+        "hem": [
+          {
+            "negative_flat_count": 2,
+            "open_air_gap_mm": 5.10107730662767,
+            "positive_count": 4,
+            "two_sheet_thicknesses_mm": [
+              0.87882931117978,
+              0.905465390778316
+            ]
+          },
+          {
+            "negative_flat_count": 2,
+            "open_air_gap_mm": 5.01704660478223,
+            "positive_count": 4,
+            "two_sheet_thicknesses_mm": [
+              0.894123438894158,
+              0.910000141232984
+            ]
+          },
+          {
+            "negative_flat_count": 2,
+            "open_air_gap_mm": 5.14047022198868,
+            "positive_count": 4,
+            "two_sheet_thicknesses_mm": [
+              0.836078476478134,
+              0.839333569811323
+            ]
+          },
+          {
+            "negative_flat_count": 2,
+            "open_air_gap_mm": 5.09764669484756,
+            "positive_count": 4,
+            "two_sheet_thicknesses_mm": [
+              0.820784400200804,
+              0.813333487482391
+            ]
+          },
+          {
+            "negative_flat_count": 2,
+            "open_air_gap_mm": 5.12588212605946,
+            "positive_count": 4,
+            "two_sheet_thicknesses_mm": [
+              0.855294134305051,
+              0.81000003404927
+            ]
+          },
+          {
+            "negative_flat_count": 2,
+            "open_air_gap_mm": 5.04176441130089,
+            "positive_count": 4,
+            "two_sheet_thicknesses_mm": [
+              0.870588284210027,
+              0.81000015512123
+            ]
+          },
+          {
+            "negative_flat_count": 2,
+            "open_air_gap_mm": 5.07197557596932,
+            "positive_count": 4,
+            "two_sheet_thicknesses_mm": [
+              0.904801763411099,
+              0.887941619384196
+            ]
+          },
+          {
+            "negative_flat_count": 2,
+            "open_air_gap_mm": 5.00431014962139,
+            "positive_count": 4,
+            "two_sheet_thicknesses_mm": [
+              0.904801790769041,
+              0.898088462348732
+            ]
+          },
+          {
+            "negative_flat_count": 2,
+            "open_air_gap_mm": 5.19371176830657,
+            "positive_count": 4,
+            "two_sheet_thicknesses_mm": [
+              0.8159338196547,
+              0.811197494877135
+            ]
+          },
+          {
+            "negative_flat_count": 2,
+            "open_air_gap_mm": 5.11181141176566,
+            "positive_count": 4,
+            "two_sheet_thicknesses_mm": [
+              0.804492429496634,
+              0.811197373805177
+            ]
+          },
+          {
+            "negative_flat_count": 2,
+            "open_air_gap_mm": 5.08098389951147,
+            "positive_count": 4,
+            "two_sheet_thicknesses_mm": [
+              0.946010937441028,
+              0.932847859945119
+            ]
+          },
+          {
+            "negative_flat_count": 2,
+            "open_air_gap_mm": 4.99901539174196,
+            "positive_count": 4,
+            "two_sheet_thicknesses_mm": [
+              0.937508889682803,
+              0.947943306985628
+            ]
+          }
+        ],
+        "pierced_center_and_margin": [
+          {
+            "negative_flat_count": 0,
+            "positive_count": 0
+          },
+          {
+            "negative_flat_count": 0,
+            "positive_count": 0
+          },
+          {
+            "negative_flat_count": 0,
+            "positive_count": 0
+          },
+          {
+            "negative_flat_count": 0,
+            "positive_count": 0
+          },
+          {
+            "negative_flat_count": 0,
+            "positive_count": 0
+          }
+        ]
+      },
+      "triangles": 2636
+    },
+    "Near": {
+      "actual_bbox": [
+        "(-0.158996, 0.0, -0.055984)",
+        "(0.139457, 0.051329, 0.060276)"
+      ],
+      "nearest_native_support_m": [
+        4.00151566282148e-06,
+        3.90607510780683e-06,
+        1.10289352051041e-06
+      ],
+      "stored_cpu_attribute_arrays_bytes": 316896,
+      "surface_samples": {
+        "eye_outside_rim": [
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          }
+        ],
+        "face_neighbors": [
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          },
+          {
+            "negative_flat_count": 2,
+            "positive_count": 2
+          }
+        ],
+        "hem": [
+          {
+            "negative_flat_count": 2,
+            "open_air_gap_mm": 5.11003320988366,
+            "positive_count": 4,
+            "two_sheet_thicknesses_mm": [
+              0.837653287713972,
+              0.882188757325392
+            ]
+          },
+          {
+            "negative_flat_count": 2,
+            "open_air_gap_mm": 5.0640561685968,
+            "positive_count": 4,
+            "two_sheet_thicknesses_mm": [
+              0.837923254063134,
+              0.85594350927732
+            ]
+          },
+          {
+            "negative_flat_count": 2,
+            "open_air_gap_mm": 5.1462218350806,
+            "positive_count": 4,
+            "two_sheet_thicknesses_mm": [
+              0.811111234971922,
+              0.839333569811323
+            ]
+          },
+          {
+            "negative_flat_count": 2,
+            "open_air_gap_mm": 5.09999962807459,
+            "positive_count": 4,
+            "two_sheet_thicknesses_mm": [
+              0.811111234971922,
+              0.813333487482391
+            ]
+          },
+          {
+            "negative_flat_count": 2,
+            "open_air_gap_mm": 5.13111095264315,
+            "positive_count": 4,
+            "two_sheet_thicknesses_mm": [
+              0.85555559263551,
+              0.854444375436594
+            ]
+          },
+          {
+            "negative_flat_count": 2,
+            "open_air_gap_mm": 5.02999976694575,
+            "positive_count": 4,
+            "two_sheet_thicknesses_mm": [
+              0.884444488997972,
+              0.854444496508553
+            ]
+          },
+          {
+            "negative_flat_count": 2,
+            "open_air_gap_mm": 5.07420387944654,
+            "positive_count": 4,
+            "two_sheet_thicknesses_mm": [
+              0.904624628915281,
+              0.869459848284096
+            ]
+          },
+          {
+            "negative_flat_count": 2,
+            "open_air_gap_mm": 5.00432389645248,
+            "positive_count": 4,
+            "two_sheet_thicknesses_mm": [
+              0.904624662546361,
+              0.869459848284095
+            ]
+          },
+          {
+            "negative_flat_count": 2,
+            "open_air_gap_mm": 5.13829595758848,
+            "positive_count": 4,
+            "two_sheet_thicknesses_mm": [
+              0.85370373106676,
+              0.878000060882969
+            ]
+          },
+          {
+            "negative_flat_count": 2,
+            "open_air_gap_mm": 5.06333302949885,
+            "positive_count": 4,
+            "two_sheet_thicknesses_mm": [
+              0.841777749356425,
+              0.87666663887578
+            ]
+          },
+          {
+            "negative_flat_count": 2,
+            "open_air_gap_mm": 5.10390106341254,
+            "positive_count": 4,
+            "two_sheet_thicknesses_mm": [
+              0.981817622052149,
+              0.913748374480397
+            ]
+          },
+          {
+            "negative_flat_count": 2,
+            "open_air_gap_mm": 5.04019373484835,
+            "positive_count": 4,
+            "two_sheet_thicknesses_mm": [
+              0.956212076863534,
+              0.921376894844204
+            ]
+          }
+        ],
+        "pierced_center_and_margin": [
+          {
+            "negative_flat_count": 0,
+            "positive_count": 0
+          },
+          {
+            "negative_flat_count": 0,
+            "positive_count": 0
+          },
+          {
+            "negative_flat_count": 0,
+            "positive_count": 0
+          },
+          {
+            "negative_flat_count": 0,
+            "positive_count": 0
+          },
+          {
+            "negative_flat_count": 0,
+            "positive_count": 0
+          }
+        ]
+      },
+      "triangles": 7800
+    },
+    "receiver": {
+      "actual_collider_top": [
+        0.0999999940395355,
+        0.0999999940395355,
+        0.0999999940395355
+      ],
+      "actual_top": [
+        0.0999999940395355,
+        0.0999999940395355,
+        0.0999999940395355
+      ]
+    },
+    "textures": {
+      "BaseColor": {
+        "decoded_base_and_mips_bytes": 1179639,
+        "match": true,
+        "mip_levels": 9
+      },
+      "NormalGL": {
+        "decoded_base_and_mips_bytes": 1179639,
+        "match": true,
+        "mip_levels": 9
+      },
+      "ORM": {
+        "decoded_base_and_mips_bytes": 1179639,
+        "match": true,
+        "mip_levels": 9
+      }
+    }
+  },
+  "engine": "4.8-stable (official)",
+  "failed": [],
+  "scope": "Real headless Godot array/import/seat check; no native graphical or target GPU claim"
+}

@@ -1,0 +1,49 @@
+{
+  "basis": "Face matched by three original vertex identities, Euclidean nearest match with actual metric residual reported. Compare corner normals at the same original OBJ vertex/face for every actual imported triangle, incl cut seams. 3-way cyclic corner order used as wrong control.",
+  "results": {
+    "Godot_4_8": {
+      "SM_Halden_Far": {
+        "maximum_vertex_spatial_pairing_distance_mm": 0.004882840726886952,
+        "p95_vertex_spatial_pairing_distance_mm": 0.004488916147352938,
+        "corners": 7908,
+        "unmatched_faces": 0,
+        "max_degrees": 0.011389,
+        "p95_degrees": 0.006113,
+        "over_0p15_degrees": 0,
+        "deliberate_rotated_corner_order_over_2_degrees": 2992
+      },
+      "SM_Halden_Near": {
+        "maximum_vertex_spatial_pairing_distance_mm": 0.004868120895506523,
+        "p95_vertex_spatial_pairing_distance_mm": 0.0044759534475600484,
+        "corners": 23400,
+        "unmatched_faces": 0,
+        "max_degrees": 0.014234,
+        "p95_degrees": 0.005719,
+        "over_0p15_degrees": 0,
+        "deliberate_rotated_corner_order_over_2_degrees": 7202
+      }
+    },
+    "Blender_4_3_2": {
+      "SM_Halden_Far": {
+        "maximum_vertex_spatial_pairing_distance_mm": 9.026311874179058e-06,
+        "p95_vertex_spatial_pairing_distance_mm": 6.189783149392376e-06,
+        "corners": 7908,
+        "unmatched_faces": 0,
+        "max_degrees": 0.670585,
+        "p95_degrees": 0.01108,
+        "over_0p15_degrees": 47,
+        "deliberate_rotated_corner_order_over_2_degrees": 2992
+      },
+      "SM_Halden_Near": {
+        "maximum_vertex_spatial_pairing_distance_mm": 1.013676054882002e-05,
+        "p95_vertex_spatial_pairing_distance_mm": 6.487530691595406e-06,
+        "corners": 23400,
+        "unmatched_faces": 0,
+        "max_degrees": 0.670877,
+        "p95_degrees": 0.01231,
+        "over_0p15_degrees": 151,
+        "deliberate_rotated_corner_order_over_2_degrees": 7202
+      }
+    }
+  }
+}

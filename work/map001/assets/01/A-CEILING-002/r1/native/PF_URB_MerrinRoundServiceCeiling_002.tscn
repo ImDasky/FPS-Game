@@ -1,0 +1,69 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="res://MAT_URB_Plaster_Painted_001.tres" id="plaster"]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="concrete"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Powder.tres" id="coat"]
+[ext_resource type="Shape3D" path="COL_URB_ActualOpenServiceCeiling_002.tres" id="contact"]
+[ext_resource type="Mesh" path="SM_URB_ServiceCeilingSubstrate_002.obj" id="ServiceCeilingSubstrateNear"]
+[ext_resource type="Mesh" path="SM_URB_ServiceCeilingSubstrate_LOD1_002.obj" id="ServiceCeilingSubstrateFar"]
+[ext_resource type="Mesh" path="SM_URB_CeilingPerimeterSeat_002.obj" id="CeilingPerimeterSeatNear"]
+[ext_resource type="Mesh" path="SM_URB_CeilingPerimeterSeat_LOD1_002.obj" id="CeilingPerimeterSeatFar"]
+[ext_resource type="Mesh" path="SM_URB_SteppedDoubleSoffitFields_002.obj" id="SteppedDoubleSoffitFieldsNear"]
+[ext_resource type="Mesh" path="SM_URB_SteppedDoubleSoffitFields_LOD1_002.obj" id="SteppedDoubleSoffitFieldsFar"]
+[ext_resource type="Mesh" path="SM_URB_PiercedCentralServiceCassette_002.obj" id="PiercedCentralServiceCassetteNear"]
+[ext_resource type="Mesh" path="SM_URB_PiercedCentralServiceCassette_LOD1_002.obj" id="PiercedCentralServiceCassetteFar"]
+[ext_resource type="Mesh" path="SM_URB_SpunServiceSocketReturn_002.obj" id="SpunServiceSocketReturnNear"]
+[ext_resource type="Mesh" path="SM_URB_SpunServiceSocketReturn_LOD1_002.obj" id="SpunServiceSocketReturnFar"]
+[node name="MerrinRoundServiceCeiling002" type="Node3D"]
+metadata/asset_id = "A-CEILING-002"
+metadata/envelope_m = Vector3(4,0.16,4)
+metadata/usage = "Static original 4m ceiling. World +Y plenum; -Y room. One genuine 116mm nominal through-seat at local (2,0,2), not an electric device. No fixture or operational gameplay systems bundled."
+[node name="ActualRoundMountDatum" type="Marker3D" parent="."]
+position = Vector3(2,0,2)
+metadata/clear_diameter_m = 0.116
+[node name="Near" type="Node3D" parent="."]
+[node name="ServiceCeilingSubstrate" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("ServiceCeilingSubstrateNear")
+material_override = ExtResource("concrete")
+visibility_range_end = 14.0
+[node name="CeilingPerimeterSeat" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("CeilingPerimeterSeatNear")
+material_override = ExtResource("plaster")
+visibility_range_end = 14.0
+[node name="SteppedDoubleSoffitFields" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("SteppedDoubleSoffitFieldsNear")
+material_override = ExtResource("plaster")
+visibility_range_end = 14.0
+[node name="PiercedCentralServiceCassette" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("PiercedCentralServiceCassetteNear")
+material_override = ExtResource("plaster")
+visibility_range_end = 14.0
+[node name="SpunServiceSocketReturn" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("SpunServiceSocketReturnNear")
+material_override = ExtResource("coat")
+visibility_range_end = 14.0
+[node name="Far" type="Node3D" parent="."]
+[node name="ServiceCeilingSubstrate" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("ServiceCeilingSubstrateFar")
+material_override = ExtResource("concrete")
+visibility_range_begin = 14.0
+[node name="CeilingPerimeterSeat" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("CeilingPerimeterSeatFar")
+material_override = ExtResource("plaster")
+visibility_range_begin = 14.0
+[node name="SteppedDoubleSoffitFields" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("SteppedDoubleSoffitFieldsFar")
+material_override = ExtResource("plaster")
+visibility_range_begin = 14.0
+[node name="PiercedCentralServiceCassette" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("PiercedCentralServiceCassetteFar")
+material_override = ExtResource("plaster")
+visibility_range_begin = 14.0
+[node name="SpunServiceSocketReturn" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("SpunServiceSocketReturnFar")
+material_override = ExtResource("coat")
+visibility_range_begin = 14.0
+[node name="StaticCeiling" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="ActualPerforatedEnvelope" type="CollisionShape3D" parent="StaticCeiling"]
+shape = ExtResource("contact")

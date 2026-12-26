@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" load_steps=5 format=3]
+
+[ext_resource type="Shader" path="res://Map001/Props/C-CHAIR-003/MAT_IdraUpholstery.gdshader" id="s"]
+[ext_resource type="Texture2D" path="res://Map001/Props/C-CHAIR-003/textures/Idra_Hopsack_BaseColor.png" id="c"]
+[ext_resource type="Texture2D" path="res://Map001/Props/C-CHAIR-003/textures/Idra_Hopsack_NormalGL.png" id="n"]
+[ext_resource type="Texture2D" path="res://Map001/Props/C-CHAIR-003/textures/Idra_Hopsack_Roughness.png" id="r"]
+
+[resource]
+resource_name = "Idra original slate 2-over-2 hopsack and welt"
+shader = ExtResource("s")
+shader_parameter/weave_color = ExtResource("c")
+shader_parameter/weave_normal = ExtResource("n")
+shader_parameter/weave_rough = ExtResource("r")

@@ -1,0 +1,12 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-CEILING-002/PF_URB_MerrinRoundServiceCeiling_002.tscn" id="s"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-INT-005/PF_URB_ServiceInspectionPartition_005.tscn" id="c"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-WALL-006/PF_URB_WorkshopRibbonFrontage_006.tscn" id="w"]
+[node name="ExistingAssetsTwoWallSoffitMockup" type="Node3D"]
+metadata/scope = "Detached open-sided retail workshop bay for real structural modular fit: two opposite original 4m walls support one 4m soffit. No final map, production assembly count, gameplay, lighting fixture or new environment assets implied."
+[node name="MerrinOverhead" parent="." instance=ExtResource("s")]
+position = Vector3(0,4,0)
+[node name="OriginalSouthServicePartition" parent="." instance=ExtResource("c")]
+position = Vector3(0,0,-0.18)
+[node name="OriginalNorthGlazedFrontage" parent="." instance=ExtResource("w")]
+position = Vector3(0,0,3.93)
