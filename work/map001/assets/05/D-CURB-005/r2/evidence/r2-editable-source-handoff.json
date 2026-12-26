@@ -1,0 +1,117 @@
+{
+  "asset": "D-CURB-005",
+  "revision": "R2 (fixes previous real split inconsistency)",
+  "destination": "work/map001/assets/05/D-CURB-005/r2",
+  "source_and_checks": [
+    {
+      "path": "world-1226/curb005-r2/source/D-CURB-005.tscn",
+      "relative": "source/D-CURB-005.tscn",
+      "bytes": 1046,
+      "sha256": "28599b641dc56073d587021e492165806a24a6d5018855aaa7fb4e2ef05d93c7"
+    },
+    {
+      "path": "world-1226/curb005-r2/source/lowered_stone_crossing.gd",
+      "relative": "source/lowered_stone_crossing.gd",
+      "bytes": 8079,
+      "sha256": "5f3e9c423059203b61532e7656e4a97a05cad89582ebeeb6b0c9801837f6d7dc"
+    },
+    {
+      "path": "world-1226/curb005-r2/source/lowered_stone_crossing.gd.uid",
+      "relative": "source/lowered_stone_crossing.gd.uid",
+      "bytes": 19,
+      "sha256": "008250d86bb299effea0040ebaf4ee92ca5ce87b2dd068c9ef052c4f01ccaec4"
+    },
+    {
+      "path": "world-1226/curb005-r2/shared-dependencies.json",
+      "relative": "shared-dependencies.json",
+      "bytes": 3349,
+      "sha256": "98df60f4ae9d7fb0c1d58e837451ed269d08326d2c8d5f4c3b8caab5a0de3685"
+    },
+    {
+      "path": "world-1226/curb005-r2/README.md",
+      "relative": "README.md",
+      "bytes": 2658,
+      "sha256": "aec659d1dafdaa451bad0c57b2088f2d54abdcfdb7352c3cca7fe5f4ecef17d1"
+    },
+    {
+      "path": "world-1226/curb005-r2/tests/verify_native.gd",
+      "relative": "tests/verify_native.gd",
+      "bytes": 4807,
+      "sha256": "e1bc19656305f5a21b0d01030290ad77b819ce5897ea47140a95e275e4b97dc5"
+    },
+    {
+      "path": "world-1226/curb005-r2/tests/physical_sweep.py",
+      "relative": "tests/physical_sweep.py",
+      "bytes": 5298,
+      "sha256": "a27076daeedfcbbf5f62c78d97d3d6862d31d53897b0688a2ef1a50247f4673c"
+    },
+    {
+      "path": "world-1226/curb005-r2/tests/measure_weld.py",
+      "relative": "tests/measure_weld.py",
+      "bytes": 1886,
+      "sha256": "87baacecb8a696f0d4f7b85fe70d0827d28ff640b4f7ab318e665289f15fc07a"
+    },
+    {
+      "path": "world-1226/curb005-r2/tests/verify_walk.gd",
+      "relative": "tests/verify_walk.gd",
+      "bytes": 4097,
+      "sha256": "104348d3f78224ce3325c9392cd63b696a58f80a90e5426aa2f6dad3a6ece4a7"
+    },
+    {
+      "path": "world-1226/curb005-r2/tests/render_source.py",
+      "relative": "tests/render_source.py",
+      "bytes": 6657,
+      "sha256": "29078b73dd1bc06ab4687f9e0b0ef305d0799f7c74d1e5656359bb94454bc187"
+    },
+    {
+      "path": "world-1226/curb005-r2/evidence/native.json",
+      "relative": "evidence/native.json",
+      "bytes": 8581,
+      "sha256": "48dea473ab84b53350befca986c236eeee16696284f0206272c5539a0c6a3109"
+    },
+    {
+      "path": "world-1226/curb005-r2/evidence/native.log",
+      "relative": "evidence/native.log",
+      "bytes": 154,
+      "sha256": "504172e3ca2bd0eb19de7b07d6dc049296e143dc4160b201a9eeb673a3bf9b3b"
+    },
+    {
+      "path": "world-1226/curb005-r2/evidence/physical-sweep.json",
+      "relative": "evidence/physical-sweep.json",
+      "bytes": 57258,
+      "sha256": "893de5a6fe85d3dcc35ebd288be561c99d930949e39ab64a41d39d04d7093f36"
+    },
+    {
+      "path": "world-1226/curb005-r2/evidence/physical-sweep.log",
+      "relative": "evidence/physical-sweep.log",
+      "bytes": 854,
+      "sha256": "17b82859c640ca8d4e29216ed2703c4e8fbfe468bd028af6bbdfb7d0570689dc"
+    },
+    {
+      "path": "world-1226/curb005-r2/evidence/exact-coordinate-topology.json",
+      "relative": "evidence/exact-coordinate-topology.json",
+      "bytes": 2052,
+      "sha256": "2cea155bcbdbc96ddb4eba36154a558c2d8914cdb9fa148924c438dc2ecbbe6f"
+    },
+    {
+      "path": "world-1226/curb005-r2/evidence/actual-weld.log",
+      "relative": "evidence/actual-weld.log",
+      "bytes": 271,
+      "sha256": "50b87ba92435c78532c4df5f29a0a4cf66cf6a203c85a1c8d1246b332af8f56f"
+    },
+    {
+      "path": "world-1226/curb005-r2/evidence/actual-capsule-and-original-joins.json",
+      "relative": "evidence/actual-capsule-and-original-joins.json",
+      "bytes": 2287,
+      "sha256": "85b9b1cf47b8a4889125309243cbcb725a8232e15cf43e0fc19904b3a414096d"
+    },
+    {
+      "path": "world-1226/curb005-r2/evidence/actual-walk-fixed.log",
+      "relative": "evidence/actual-walk-fixed.log",
+      "bytes": 111,
+      "sha256": "a1fdefee0a1cd4e4a93071351d17fdbc2201c910f13865fd35b73d79bd9d26c2"
+    }
+  ],
+  "requires_exact_shared_donors": true,
+  "state": "VALIDATING. Native and movement checked. Unreviewed visual assets rendering; missing target hardware, game and performance proof."
+}

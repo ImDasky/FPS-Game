@@ -1,0 +1,89 @@
+{
+  "basis": "Face matched by three original vertex identities, Euclidean nearest match with actual metric residual reported. Compare corner normals at the same original OBJ vertex/face for every actual imported triangle, incl cut seams. 3-way cyclic corner order used as wrong control.",
+  "results": {
+    "Godot_4_8": {
+      "Far_Body": {
+        "maximum_vertex_spatial_pairing_distance_mm": 0.0023127921038627913,
+        "p95_vertex_spatial_pairing_distance_mm": 0.002131763630114731,
+        "corners": 1428,
+        "unmatched_faces": 0,
+        "max_degrees": 0.009998,
+        "p95_degrees": 0.006852,
+        "over_0p15_degrees": 0,
+        "deliberate_rotated_corner_order_over_2_degrees": 681
+      },
+      "Far_Glaze": {
+        "maximum_vertex_spatial_pairing_distance_mm": 0.002191484022607062,
+        "p95_vertex_spatial_pairing_distance_mm": 0.0020356237933320167,
+        "corners": 948,
+        "unmatched_faces": 0,
+        "max_degrees": 0.017026,
+        "p95_degrees": 0.007208,
+        "over_0p15_degrees": 0,
+        "deliberate_rotated_corner_order_over_2_degrees": 366
+      },
+      "Near_Body": {
+        "maximum_vertex_spatial_pairing_distance_mm": 0.0023532929439568583,
+        "p95_vertex_spatial_pairing_distance_mm": 0.002129648399902082,
+        "corners": 16908,
+        "unmatched_faces": 0,
+        "max_degrees": 0.016166,
+        "p95_degrees": 0.007086,
+        "over_0p15_degrees": 0,
+        "deliberate_rotated_corner_order_over_2_degrees": 7176
+      },
+      "Near_Glaze": {
+        "maximum_vertex_spatial_pairing_distance_mm": 0.0022108305543719307,
+        "p95_vertex_spatial_pairing_distance_mm": 0.0020259554243002072,
+        "corners": 6108,
+        "unmatched_faces": 0,
+        "max_degrees": 0.02294,
+        "p95_degrees": 0.007208,
+        "over_0p15_degrees": 0,
+        "deliberate_rotated_corner_order_over_2_degrees": 1670
+      }
+    },
+    "Blender_4_3_2": {
+      "Far_Body": {
+        "maximum_vertex_spatial_pairing_distance_mm": 5.258458163119565e-06,
+        "p95_vertex_spatial_pairing_distance_mm": 4.613022949322405e-06,
+        "corners": 1428,
+        "unmatched_faces": 0,
+        "max_degrees": 0.022677,
+        "p95_degrees": 0.004022,
+        "over_0p15_degrees": 0,
+        "deliberate_rotated_corner_order_over_2_degrees": 681
+      },
+      "Far_Glaze": {
+        "maximum_vertex_spatial_pairing_distance_mm": 5.6663672196955626e-06,
+        "p95_vertex_spatial_pairing_distance_mm": 5.172379925134157e-06,
+        "corners": 948,
+        "unmatched_faces": 0,
+        "max_degrees": 0.028305,
+        "p95_degrees": 0.00587,
+        "over_0p15_degrees": 0,
+        "deliberate_rotated_corner_order_over_2_degrees": 366
+      },
+      "Near_Body": {
+        "maximum_vertex_spatial_pairing_distance_mm": 5.9285237905595646e-06,
+        "p95_vertex_spatial_pairing_distance_mm": 4.510443695341626e-06,
+        "corners": 16908,
+        "unmatched_faces": 0,
+        "max_degrees": 0.027982,
+        "p95_degrees": 0.002939,
+        "over_0p15_degrees": 0,
+        "deliberate_rotated_corner_order_over_2_degrees": 7178
+      },
+      "Near_Glaze": {
+        "maximum_vertex_spatial_pairing_distance_mm": 5.6663672196955626e-06,
+        "p95_vertex_spatial_pairing_distance_mm": 4.971136015919733e-06,
+        "corners": 6108,
+        "unmatched_faces": 0,
+        "max_degrees": 0.175108,
+        "p95_degrees": 0.012161,
+        "over_0p15_degrees": 3,
+        "deliberate_rotated_corner_order_over_2_degrees": 1670
+      }
+    }
+  }
+}

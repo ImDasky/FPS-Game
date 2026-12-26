@@ -1,0 +1,287 @@
+{
+  "id": "K-PLASTER-003 R4",
+  "authority": "Actual original Farrow R4 construction on 5 registered CC0 photographs/derived measured-source channels from Grey Plaster 03 / Rob Tuytel, https://polyhaven.com/a/grey_plaster_03. Not an untouched scan and metric relief is authored. Whole donor rejected for repeated defects; use only audited bounded region.",
+  "pinned_sources": {
+    "AO": {
+      "filename": "grey_plaster_03_ao_4k.png",
+      "bytes": 36262526,
+      "provider_md5": "d36c1fd4b8065e0eec15a70ca4c94689",
+      "sha256": "8ea7c90c4df25dfd66efde30bc114c488781a8af7ccb8831dca5038746c7fd72",
+      "canonical_source": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/grey_plaster_03/grey_plaster_03_ao_4k.png"
+    },
+    "Diffuse": {
+      "filename": "grey_plaster_03_diff_4k.png",
+      "bytes": 102330879,
+      "provider_md5": "1c47ea0ecd8f5f7196ae490d8291a072",
+      "sha256": "4bd7aa05363edd7d8518288f601b413f220fc04476ace2ddf3fab3e2966f73c8",
+      "canonical_source": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/grey_plaster_03/grey_plaster_03_diff_4k.png"
+    },
+    "Displacement": {
+      "filename": "grey_plaster_03_disp_4k.png",
+      "bytes": 27580190,
+      "provider_md5": "704416189b93be888b860a83fa6eb264",
+      "sha256": "a8439dd264e3c342b82fdfe2cb94b52baf9f1dbdfdcecde90494b36404fc4b9c",
+      "canonical_source": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/grey_plaster_03/grey_plaster_03_disp_4k.png"
+    },
+    "Rough": {
+      "filename": "grey_plaster_03_rough_4k.png",
+      "bytes": 37099699,
+      "provider_md5": "dc251404351c3a97e897d7c3f58e2296",
+      "sha256": "ba76327b918199af707a88732964a511c9eb12326dd56ea2dd81fcae3f7538f2",
+      "canonical_source": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/grey_plaster_03/grey_plaster_03_rough_4k.png"
+    },
+    "nor_gl": {
+      "filename": "grey_plaster_03_nor_gl_4k.png",
+      "bytes": 96548352,
+      "provider_md5": "1282267801132932d78bf44c7bf2a115",
+      "sha256": "b809023eda52f1740c5f79cd338a39754b16da9823447c717d0301fc79c830eb",
+      "canonical_source": "https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/grey_plaster_03/grey_plaster_03_nor_gl_4k.png"
+    }
+  },
+  "width_mm": 384.0,
+  "raw_resolution": 4096,
+  "registered_source_origin_mm_xy": [
+    106.0,
+    518.0
+  ],
+  "source_rect_in_pixel_xyxy": [
+    434,
+    2121,
+    2057,
+    3744
+  ],
+  "output_N": 1536,
+  "overlap_mm": 12.0,
+  "overlap_method": "same constrained low-cost boundary cut for all PBR fields, 0.5mm transition; full 384 mm symmetric repeat verified separately",
+  "seam_paths": {
+    "vertical_xy_sha256": "6bfc2526d7eaecefb05b0474e9d9429e3b5ab51b83f31cb5a2453270a23f525b",
+    "horizontal_xy_sha256": "bf9aa4d44c13bbce794842969ae884bcf2144c9528989ec14b47451f177bde4e"
+  },
+  "16bit_alpha_range_image_and_count_below_97pct": {
+    "AO": [
+      65533,
+      65535,
+      65535,
+      0
+    ],
+    "Diffuse": [
+      65533,
+      65535,
+      65535,
+      0
+    ],
+    "Displacement": [
+      65533,
+      65535,
+      65535,
+      0
+    ],
+    "Rough": [
+      65533,
+      65535,
+      65535,
+      0
+    ],
+    "nor_gl": [
+      65533,
+      65535,
+      65535,
+      0
+    ]
+  },
+  "input_crop_repeat_screen": {
+    "scope": "Targeted surgical change to acquisition region from same registered public CC0 chart; original blade fields, physical scale, joining logic, shaders and construction retained. Earlier R3 input screen missed a visible doublet (R3 actual matched render r .823\u2013.878); this stronger feature survey now catches 24 candidate pairs on R3. Chosen R4 region had zero above stronger role thresholds; neutral color similarity alone is insufficient. Not a proof without actual matched output and negative controls.",
+    "r3_positive_control": {
+      "xywh": [
+        45,
+        302,
+        410,
+        410
+      ],
+      "n": 1386,
+      "evaluated": 11001,
+      "strong_pairs": 24,
+      "max_joint": 0.872953474521637,
+      "top": [
+        [
+          0.872953474521637,
+          [
+            268,
+            31
+          ],
+          [
+            126,
+            258
+          ],
+          0,
+          {
+            "Diffuse": 0.909396767616272,
+            "Displacement": 0.872953474521637,
+            "Rough": 0.9091823101043701,
+            "AO": 0.9064905047416687,
+            "nor_gl": 0.9094255566596985
+          }
+        ],
+        [
+          0.826856791973114,
+          [
+            117,
+            231
+          ],
+          [
+            245,
+            231
+          ],
+          0,
+          {
+            "Diffuse": 0.8279416561126709,
+            "Displacement": 0.9361131191253662,
+            "Rough": 0.826856791973114,
+            "AO": 0.9133133888244629,
+            "nor_gl": 0.841258704662323
+          }
+        ],
+        [
+          0.825096070766449,
+          [
+            87,
+            140
+          ],
+          [
+            152,
+            307
+          ],
+          0,
+          {
+            "Diffuse": 0.8273386359214783,
+            "Displacement": 0.9526889324188232,
+            "Rough": 0.825096070766449,
+            "AO": 0.8267319798469543,
+            "nor_gl": 0.6709761023521423
+          }
+        ],
+        [
+          0.8213768601417542,
+          [
+            112,
+            220
+          ],
+          [
+            239,
+            220
+          ],
+          0,
+          {
+            "Diffuse": 0.8230338096618652,
+            "Displacement": 0.9612752795219421,
+            "Rough": 0.8213768601417542,
+            "AO": 0.8985627889633179,
+            "nor_gl": 0.8176579475402832
+          }
+        ]
+      ],
+      "original_R3_suspect_y128_verified": true
+    },
+    "choice": {
+      "xywh": [
+        108,
+        530,
+        410,
+        410
+      ],
+      "n": 1368,
+      "evaluated": 11001,
+      "strong_pairs": 0,
+      "max_joint": 0.6055927276611328,
+      "top": [
+        [
+          0.6055927276611328,
+          [
+            45,
+            30
+          ],
+          [
+            288,
+            54
+          ],
+          0,
+          {
+            "Diffuse": 0.6055927276611328,
+            "Displacement": 0.7336040139198303,
+            "Rough": 0.6070207953453064,
+            "AO": 0.622810959815979,
+            "nor_gl": 0.5687224268913269
+          }
+        ]
+      ],
+      "original_R3_suspect_y128_verified": false
+    },
+    "selection_1k_xywh": [
+      108,
+      530,
+      410,
+      410
+    ],
+    "chosen_source_origin_mm_xy": [
+      106.0,
+      518.0
+    ],
+    "input_sha256": {
+      "AO": "8ea7c90c4df25dfd66efde30bc114c488781a8af7ccb8831dca5038746c7fd72",
+      "Diffuse": "4bd7aa05363edd7d8518288f601b413f220fc04476ace2ddf3fab3e2966f73c8",
+      "Displacement": "a8439dd264e3c342b82fdfe2cb94b52baf9f1dbdfdcecde90494b36404fc4b9c",
+      "Rough": "ba76327b918199af707a88732964a511c9eb12326dd56ea2dd81fcae3f7538f2",
+      "nor_gl": "b809023eda52f1740c5f79cd338a39754b16da9823447c717d0301fc79c830eb"
+    }
+  },
+  "tool_fields": 11,
+  "actual_geometry_range_mm": [
+    -0.1664961595004753,
+    0.21063799576603554
+  ],
+  "native_height_calibration_mm": [
+    -0.44,
+    0.62
+  ],
+  "source_height16_calibration_mm": [
+    -0.75,
+    0.95
+  ],
+  "full_height_range_mm": [
+    -0.17449719898351762,
+    0.22459422612190247
+  ],
+  "deposition_max_mm": 0.13755643303474363,
+  "roughness_p1_p50_p99": [
+    0.4661470899967655,
+    0.635476436764461,
+    0.7976910588088881
+  ],
+  "pbr_roles": "Nonmetal; R short-range AO, G roughness, B substrate pore mask. Near normal excludes physical lower-scale slopes, far retains full native shape equivalent. No emissive, opacity, albedo-multiplied AO or claim of field measurement.",
+  "files": {
+    "Farrow_AO_Rough_Wear.png": {
+      "sha256": "a1ba967c794a7e745724bdeaee81ca2207c54a675f2483e828334510160e6adc",
+      "bytes": 3058170
+    },
+    "Farrow_BaseColor.png": {
+      "sha256": "80f91e390f1e3a83b65790715d58645fcc904039b8f3ab0a55aec0d2b0e7a1df",
+      "bytes": 4033854
+    },
+    "Farrow_Height16.png": {
+      "sha256": "91996d61c9840e6be44d19fc20df7cd6b21fb17812b64ca2c96255deae5e598b",
+      "bytes": 2960895
+    },
+    "Farrow_MeshHeight.png": {
+      "sha256": "98ad241ce82d2a4bfb962cb6931429ce6656aaf0850ddc86250bededb78d9f6e",
+      "bytes": 16115
+    },
+    "Farrow_NormalFlat.png": {
+      "sha256": "6920e76d5fceaa8408bfac6be5010babd83dcb522719e50cf29deaddad17e3c4",
+      "bytes": 2752022
+    },
+    "Farrow_NormalPhysical.png": {
+      "sha256": "2011afcc6854c07c83111de6226809efa86d16e105eb1914e0d697575c35d408",
+      "bytes": 2751015
+    }
+  }
+}

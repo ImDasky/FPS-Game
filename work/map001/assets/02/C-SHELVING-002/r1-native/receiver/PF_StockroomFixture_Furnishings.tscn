@@ -1,0 +1,16 @@
+[gd_scene load_steps=5 format=3]
+[ext_resource type="PackedScene" path="res://Map001/Props/C-SHELVING-001/PF_Stockroom_Aisle_2Bay.tscn" id="a10"]
+[ext_resource type="PackedScene" path="res://Map001/Props/C-SHELVING-002/PF_MarinDisplay.tscn" id="marin"]
+[ext_resource type="PackedScene" path="res://Map001/Props/C-TABLE-003/PF_SellaConsole.tscn" id="sella"]
+[ext_resource type="PackedScene" path="res://Map001/Props/C-PLATE_CUP_BOTTLE-001/C-PLATE_CUP_BOTTLE-001.tscn" id="rook"]
+[node name="UrbanShopFittingStudy" type="Node3D"]
+metadata/scope = "Detached shop fixture receiver, not actual game map"
+[node name="OriginalStockroom" parent="." instance=ExtResource("a10")]
+[node name="Marin" parent="." instance=ExtResource("marin")]
+position = Vector3(2.035, 0, -0.332)
+[node name="RookMidShelf" parent="Marin" instance=ExtResource("rook")]
+position = Vector3(0.245, 0.5329, -0.052)
+[node name="Sella" parent="." instance=ExtResource("sella")]
+position = Vector3(-1.920, 0, -0.4737)
+[node name="RookOnConsole" parent="Sella" instance=ExtResource("rook")]
+position = Vector3(0.204, 0.7995, 0.085)

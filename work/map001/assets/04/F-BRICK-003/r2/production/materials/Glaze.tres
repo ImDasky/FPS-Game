@@ -1,0 +1,19 @@
+[gd_resource type="StandardMaterial3D" load_steps=4 format=3]
+
+[ext_resource type="Texture2D" path="../maps/Glaze_Color.png" id="base"]
+[ext_resource type="Texture2D" path="../maps/Glaze_Rough.png" id="rough"]
+[ext_resource type="Texture2D" path="../maps/Glaze_Normal.png" id="normal"]
+
+[resource]
+resource_name = "Bracken_Glaze_003"
+albedo_texture = ExtResource("base")
+roughness_texture = ExtResource("rough")
+roughness_texture_channel = 0
+normal_enabled = true
+normal_texture = ExtResource("normal")
+normal_scale = 0.7
+roughness = 1.0
+metallic = 0.0
+metallic_specular = 0.55
+texture_filter = 5
+texture_repeat = false
