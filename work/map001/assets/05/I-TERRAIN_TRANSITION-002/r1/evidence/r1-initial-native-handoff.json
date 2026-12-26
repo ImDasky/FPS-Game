@@ -1,0 +1,204 @@
+{
+  "asset": "I-TERRAIN_TRANSITION-002",
+  "revision": "R1",
+  "destination": "work/map001/assets/05/I-TERRAIN_TRANSITION-002/r1",
+  "status": "VALIDATING, actual native meshes and two physical-negative controls observed; independent art/target/map/GPU pending",
+  "source_files": [
+    {
+      "path": "world-1226/terrain002/README.md",
+      "relative": "README.md",
+      "bytes": 2895,
+      "sha256": "be9af06944568caf46057b088a22adb191110bfe6e4b7f9b3ca782b4ae6899eb"
+    },
+    {
+      "path": "world-1226/terrain002/shared-dependencies.json",
+      "relative": "shared-dependencies.json",
+      "bytes": 1208,
+      "sha256": "8e48522cf21797375ec9ce0e3e310bcd88d09438898fccb2f6b4a815794754cf"
+    },
+    {
+      "path": "world-1226/terrain002/source/I-TERRAIN_TRANSITION-002.tscn",
+      "relative": "source/I-TERRAIN_TRANSITION-002.tscn",
+      "bytes": 508,
+      "sha256": "112f9934adb9296a95749d714fccc0637600d80b3b8d85b0dea5de72ad85ec98"
+    },
+    {
+      "path": "world-1226/terrain002/source/eroded_shoulder.gd",
+      "relative": "source/eroded_shoulder.gd",
+      "bytes": 8378,
+      "sha256": "ffdb756c258b29ab54bee9300fdac7777fa0cd967b8b66fd93c20e871e54825b"
+    },
+    {
+      "path": "world-1226/terrain002/source/eroded_shoulder.gd.uid",
+      "relative": "source/eroded_shoulder.gd.uid",
+      "bytes": 19,
+      "sha256": "b3fe2f26903f2d0ce2b628c3c4ccf21adc8f84a345f0a5ce935f9532437c622f"
+    },
+    {
+      "path": "world-1226/terrain002/source/gravel-edge.tres",
+      "relative": "source/gravel-edge.tres",
+      "bytes": 690,
+      "sha256": "a88a28bc5874b29fc35e1a54a1dac2501b8ba2d907c13ebac913da7d325576c7"
+    },
+    {
+      "path": "world-1226/terrain002/source/intake.py",
+      "relative": "source/intake.py",
+      "bytes": 1605,
+      "sha256": "1308c91a4affbb758cdac93386c18f37ffdb60bf39dbc0d437365c090acf09ec"
+    },
+    {
+      "path": "world-1226/terrain002/source/build_registered_channels.py",
+      "relative": "source/build_registered_channels.py",
+      "bytes": 2745,
+      "sha256": "c9bbbc69614014c38a5823640cfaff0a982ebd2d31f8e5d538eddc879a8a2a36"
+    },
+    {
+      "path": "world-1226/terrain002/source/screen_reference.py",
+      "relative": "source/screen_reference.py",
+      "bytes": 2957,
+      "sha256": "6fb1f257afd6aac67b6d418b080bf981f1472656837e618dcd99cf2c379a54b7"
+    },
+    {
+      "path": "world-1226/terrain002/source/screen_narrow_edge.py",
+      "relative": "source/screen_narrow_edge.py",
+      "bytes": 2975,
+      "sha256": "716ec2fbbe165c3b0edab1068ba30deee4926888f6cae984cdced2e7ecb9b22a"
+    },
+    {
+      "path": "world-1226/terrain002/source/design-frozen-before-narrow-screen.json",
+      "relative": "source/design-frozen-before-narrow-screen.json",
+      "bytes": 835,
+      "sha256": "ef35787531f5bb9ea25e94ccb8e5aad859d4300ac56cac32bd4f95f7f26a86d7"
+    },
+    {
+      "path": "world-1226/terrain002/tests/verify_native.gd",
+      "relative": "tests/verify_native.gd",
+      "bytes": 6542,
+      "sha256": "fa7e9d74119990da28ef31c84695da91e3f824b49b1d05954fbbe43f8e5b2b6f"
+    },
+    {
+      "path": "world-1226/terrain002/tests/actual_mesh_checks.py",
+      "relative": "tests/actual_mesh_checks.py",
+      "bytes": 5212,
+      "sha256": "8dafc56a426686cd57f0d209510baaacab2f629613147b0bd8c8bf50f55cb0fa"
+    },
+    {
+      "path": "world-1226/terrain002/evidence/source-intake.json",
+      "relative": "evidence/source-intake.json",
+      "bytes": 2355,
+      "sha256": "d85b2d16faee78d3959e2e9542f5638ced9dda92e41a9ef9fa7b90d39ed4f164"
+    },
+    {
+      "path": "world-1226/terrain002/evidence/registered-crop.json",
+      "relative": "evidence/registered-crop.json",
+      "bytes": 1650,
+      "sha256": "df5fa0b051276c21ced636fc09acaad4b401a30928f9dd15f0fd888b21b9cd52"
+    },
+    {
+      "path": "world-1226/terrain002/evidence/donor-window-diagnostic.json",
+      "relative": "evidence/donor-window-diagnostic.json",
+      "bytes": 21535,
+      "sha256": "0623ed3c7c713c43c70e5ddb33d4b56d42e8111498e1fd95f3b304b7f592452c"
+    },
+    {
+      "path": "world-1226/terrain002/evidence/narrow-edge-screen.json",
+      "relative": "evidence/narrow-edge-screen.json",
+      "bytes": 46045,
+      "sha256": "46a932ce3a9a7322ce33c7ba31aa8d7c7b4fc47e87efa6f095da204e1d86c34e"
+    },
+    {
+      "path": "world-1226/terrain002/evidence/native-test.json",
+      "relative": "evidence/native-test.json",
+      "bytes": 4975,
+      "sha256": "9dd7837a29c34ca877f26504bfbb7aa8934ed0622b8412f035a7c740edd8acfa"
+    },
+    {
+      "path": "world-1226/terrain002/evidence/native-final.log",
+      "relative": "evidence/native-final.log",
+      "bytes": 198,
+      "sha256": "d58fadeb68b7b26f5825b278159f3e023aaabad1caa7e58cb1e6299bf8c13347"
+    },
+    {
+      "path": "world-1226/terrain002/evidence/actual-geometry.json",
+      "relative": "evidence/actual-geometry.json",
+      "bytes": 19026,
+      "sha256": "5746c1622cca9b392888515ed4e75035c8f668020791432dd10389ddbd525f2d"
+    },
+    {
+      "path": "world-1226/terrain002/evidence/geometry.log",
+      "relative": "evidence/geometry.log",
+      "bytes": 191,
+      "sha256": "376662e7942357259d56870da1483ae8e968660c438c9750a0b172ad51ba335d"
+    },
+    {
+      "path": "world-1226/terrain002/inputs/info.json",
+      "relative": "inputs/info.json",
+      "bytes": 927,
+      "sha256": "8daae8d15cd3ff484e158599c9b95666a49a17c5b3b08f5af6c925dac755d3fa"
+    },
+    {
+      "path": "world-1226/terrain002/inputs/files.json",
+      "relative": "inputs/files.json",
+      "bytes": 29406,
+      "sha256": "b91b92e8a64aa9e4f16143ae523bb3316b5c031f1dae3a43377a483c18a0b19f"
+    },
+    {
+      "path": "world-1226/terrain002/source/textures/gravel_edge_color.png.import",
+      "relative": "source/textures/gravel_edge_color.png.import",
+      "bytes": 1072,
+      "sha256": "4596372093cb8032120b1466b9a06d3de38484890db4136e9b7ac80b4219fb97"
+    },
+    {
+      "path": "world-1226/terrain002/source/textures/gravel_edge_height16_rg.png.import",
+      "relative": "source/textures/gravel_edge_height16_rg.png.import",
+      "bytes": 1091,
+      "sha256": "c76a1ef7a04f7b00f32a22affe9e8be6e71acf94f800d191958b2a5543104554"
+    },
+    {
+      "path": "world-1226/terrain002/source/textures/gravel_edge_normal_gl.png.import",
+      "relative": "source/textures/gravel_edge_normal_gl.png.import",
+      "bytes": 1084,
+      "sha256": "672e2dda2999c32afbd1e62d112f4e04e8ea7a4cbe971987c85de9284beffbf4"
+    },
+    {
+      "path": "world-1226/terrain002/source/textures/gravel_edge_orm.png.import",
+      "relative": "source/textures/gravel_edge_orm.png.import",
+      "bytes": 1065,
+      "sha256": "14001afa0ffdfe9deb042bbaa4d9dce36dfb903783f0f693a40b0b1ea835c334"
+    }
+  ],
+  "actual_binary_outputs": [
+    {
+      "path": "world-1226/terrain002/source/textures/gravel_edge_color.png",
+      "relative": "source/textures/gravel_edge_color.png",
+      "bytes": 2262534,
+      "sha256": "13ce84faf702c76d3c87376dfcb461f4795019f4d7a6197617a3935660bb02e8"
+    },
+    {
+      "path": "world-1226/terrain002/source/textures/gravel_edge_height16_rg.png",
+      "relative": "source/textures/gravel_edge_height16_rg.png",
+      "bytes": 1765322,
+      "sha256": "52a01508f456a0205c7e61f0b1768d39d029c00d751ad42dff31696839ebf3f4"
+    },
+    {
+      "path": "world-1226/terrain002/source/textures/gravel_edge_height16_source.png",
+      "relative": "source/textures/gravel_edge_height16_source.png",
+      "bytes": 1526042,
+      "sha256": "c6e039d0352bbbc1b3f9bf5a8409c85ba20ab39be2c6d1ce50ccaa4594aeedd1"
+    },
+    {
+      "path": "world-1226/terrain002/source/textures/gravel_edge_normal_gl.png",
+      "relative": "source/textures/gravel_edge_normal_gl.png",
+      "bytes": 2156219,
+      "sha256": "a83214d5bbf5395446b6341caac0d4566abe39ffe80782d7ebabc20e9cb9be3e"
+    },
+    {
+      "path": "world-1226/terrain002/source/textures/gravel_edge_orm.png",
+      "relative": "source/textures/gravel_edge_orm.png",
+      "bytes": 1400569,
+      "sha256": "5083b419030f50c470383470fcc70fbcdd7ed752adba7c731bcadd1d6361b81e"
+    }
+  ],
+  "ordinary_source_can_reproduce_native_channels": true,
+  "not_counted": true
+}

@@ -1,0 +1,185 @@
+{
+  "scope": "Original registered source geometry, shader-matched donor PBR inputs and new CPU-lit setup. Repeated members / contextual supports do not count as new production assets. Not a native game scene or Godot rendering claim.",
+  "source_renderer": "4.3.2 Cycles CPU scene-linear EXR; not camera AgX screenshot",
+  "quick": false,
+  "common_denoised": false,
+  "spp_max": 256,
+  "width_full": 790,
+  "height_full": 474,
+  "samples_adaptive_threshold": 0.017999999225139618,
+  "actual_input_files": {
+    "TEX_URB_Concrete_Cast_001_BaseColor.png": {
+      "sha256": "36a1a1ae05b7f6f7021b89a6a5f89d990e6eb395e922ce9d076397b55e15e142",
+      "bytes": 9022503
+    },
+    "TEX_URB_Concrete_Cast_001_AO.png": {
+      "sha256": "ef97602421c7ab47d15be5c9e80586b927c69b8800ff098e42aea3da88885b25",
+      "bytes": 2787267
+    },
+    "TEX_URB_Concrete_Cast_001_Roughness.png": {
+      "sha256": "997f26f4e6ac9ae580ba6e517f9dd4989f1fc52d955fd48b5b2f910f9b6f36a5",
+      "bytes": 2604952
+    },
+    "TEX_URB_Concrete_Cast_001_NormalGL.png": {
+      "sha256": "9248761505af800b948f4c654246a432711903379d24e096d244ce3a4b791bab",
+      "bytes": 9460920
+    },
+    "TEX_URB_Plaster_Painted_001_BaseColor.png": {
+      "sha256": "868dd2815dcfcf97dd15187a52d5a625e15c9b1303c298602be878ad83e0cbbf",
+      "bytes": 7980191
+    },
+    "TEX_URB_Plaster_Painted_001_AO.png": {
+      "sha256": "c8f133af67c91a4935a5ef26899f8ee50bf8743b27c1b1b35eb1bd00dd08eaa5",
+      "bytes": 2134929
+    },
+    "TEX_URB_Plaster_Painted_001_Roughness.png": {
+      "sha256": "e1471cd5e9ad7e9bd14db2a3e587cb47ed7ac7ee4241e8ce58fcd5db1e53ffc4",
+      "bytes": 1744329
+    },
+    "TEX_URB_Plaster_Painted_001_NormalGL.png": {
+      "sha256": "e176b1ed5b287a728b87d3453fa6944347171f2ce265957422ddd43b2f078ad0",
+      "bytes": 8325391
+    },
+    "TEX_Frame_Powder_BaseColor.png": {
+      "sha256": "e020f08bfcb6a7232fb5b711f2d0b9df88c7e0e8ec55a44991410266468ae434",
+      "bytes": 3457
+    },
+    "TEX_Frame_Powder_Roughness.png": {
+      "sha256": "0ddfc937f6efd8ec3da7f207d0bc9888a30eda42e0d19cfdcc9b0465fcd67505",
+      "bytes": 52897
+    },
+    "TEX_Frame_Powder_NormalGL.png": {
+      "sha256": "ae5303701b9040e10f7112c43fc0e987d00bedbe4be37f7f604b86c10924b7fa",
+      "bytes": 212287
+    },
+    "SM_URB_Loggia_CastDeck_002.obj": {
+      "sha256": "b8aa6f2320b4ebc725cc85fa89aeea8efe064eacc879359970f61b6290bb6400",
+      "bytes": 85059
+    },
+    "SM_URB_Loggia_Caps_002.obj": {
+      "sha256": "7eeb7e5ac8178cff0665c31b0488587c7c7043c0832642ff1d1310bf1b291d80",
+      "bytes": 228767
+    },
+    "SM_URB_Loggia_Apron_002.obj": {
+      "sha256": "d5e2a09b2d7e7d90699fecdfc8b7af79cf8ff5239fd39f1e24d3bd61e8fff602",
+      "bytes": 1060964
+    },
+    "SM_URB_Loggia_Plaster_002.obj": {
+      "sha256": "c65c33f642c57047a24d1b7e8770e7f10d1fc1131401a5d1d3b977c923ebfeaa",
+      "bytes": 122098
+    },
+    "SM_URB_Loggia_Fins_002.obj": {
+      "sha256": "7fab169751850b7e29b6e28bb14e3b5a8036816a3ff6b4e797d7be2876300036",
+      "bytes": 468342
+    },
+    "SM_URB_Loggia_Seals_002.obj": {
+      "sha256": "6044a9edf8a300155722a6a0d9653a4aa55aa7ba1feee7dde77055d7c291daa9",
+      "bytes": 42655
+    },
+    "RookMug_BaseColor.png": {
+      "sha256": "27514a954295ad62ef9639e9aee19041cc50f1ee05d898c68ee7b4a49503a9f4",
+      "bytes": 23686
+    },
+    "RookMug_Roughness.png": {
+      "sha256": "f8e52fcc1e86854b1d02b8224eb19cb227d39ef301666fe333f64bcfa3ad32a9",
+      "bytes": 11437
+    },
+    "RookMug_NormalGL.png": {
+      "sha256": "2acd30fd57cb7b9e8ab704aaf019b56dd71f470c44df8ed4a9790dd3c9d990ff",
+      "bytes": 16607
+    },
+    "SM_RookMug_Near.obj": {
+      "sha256": "56e03715012a2c8de24c3dfe9296a0bc71206a840711bb8db762015c1e1cb90c",
+      "bytes": 674113
+    }
+  },
+  "actual_normals_and_triangles": {
+    "CastDeck": {
+      "tris": 732,
+      "corners": 2196,
+      "max_normal_difference_deg": 0.053833,
+      "p95_deg": 0.003222
+    },
+    "Caps": {
+      "tris": 1920,
+      "corners": 5760,
+      "max_normal_difference_deg": 0.028179,
+      "p95_deg": 0.003414
+    },
+    "Apron": {
+      "tris": 9752,
+      "corners": 29256,
+      "max_normal_difference_deg": 0.023567,
+      "p95_deg": 0.002334
+    },
+    "Plaster": {
+      "tris": 1044,
+      "corners": 3132,
+      "max_normal_difference_deg": 0.022212,
+      "p95_deg": 0.003235
+    },
+    "Fins": {
+      "tris": 3756,
+      "corners": 11268,
+      "max_normal_difference_deg": 0.028791,
+      "p95_deg": 0.003227
+    },
+    "Seals": {
+      "tris": 376,
+      "corners": 1128,
+      "max_normal_difference_deg": 0.026984,
+      "p95_deg": 0.015372
+    },
+    "Rook mug R3": {
+      "tris": 7328,
+      "corners": 21984,
+      "max_normal_difference_deg": 0.001152,
+      "p95_deg": 0.000363
+    }
+  },
+  "mug_support_z_blender_m": [
+    0.9539332985877991,
+    0.9539332985877991,
+    0.9539332985877991,
+    0.9521133303642273,
+    0.9557532668113708
+  ],
+  "actual_mug_foot_seating": {
+    "ring_vertices": 128,
+    "misses": 0,
+    "adjusted_max_abs_m": 5.960464477539063e-08,
+    "wrong_upright_span_m": 0.004908144474029541,
+    "slope_degrees": 4.9531771780225835
+  },
+  "cameras_blender_m_lens_mm": [
+    [
+      "threshold",
+      [
+        1.83,
+        2.34,
+        1.55
+      ],
+      [
+        0.41,
+        -4.8,
+        1.39
+      ],
+      32
+    ],
+    [
+      "parapet",
+      [
+        1.29,
+        0.81,
+        1.17
+      ],
+      [
+        1.47,
+        0.11,
+        0.968
+      ],
+      50
+    ]
+  ],
+  "mesh_licenses": "Original Map001 geometry. Known shared donor materials: ambientCG Concrete040 CC0; Poly Haven painted plaster, Amal Kumar CC0; original project powder and mug original authored ceramic."
+}

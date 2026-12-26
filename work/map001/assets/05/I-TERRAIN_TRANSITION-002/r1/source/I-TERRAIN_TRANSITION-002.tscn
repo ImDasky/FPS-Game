@@ -1,0 +1,12 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="eroded_shoulder.gd" id="1"]
+[ext_resource type="Material" path="res://MAT_URB_Asphalt033.tres" id="2"]
+[ext_resource type="Material" path="gravel-edge.tres" id="3"]
+[ext_resource type="Texture2D" path="textures/gravel_edge_height16_rg.png" id="4"]
+
+[node name="ErodedAsphaltServiceVerge" type="Node3D"]
+script = ExtResource("1")
+asphalt_material = ExtResource("2")
+aggregate_material = ExtResource("3")
+registered_height = ExtResource("4")
