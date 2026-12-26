@@ -1,0 +1,11 @@
+from pathlib import Path
+import sys
+a=Path(sys.argv[1]);p=a/'production'
+spec={'LimeBody':('Lime',(1.,1.,1.),1.,1.),'MineralCut':('Lime',(.89,.86,.80),.89,.55),'PrimerField':('Lime',(1.17,1.14,1.05),.94,.53),'PrimerRim':('Lime',(1.1,1.09,1.02),.98,.52),'PaintFace':('Film',(1.,1.,1.),1.,1.),'PaintFilmEdge':('Film',(1.09,1.06,1.01),1.1,.32),'PaintReverse':('Lime',(.82,.92,.85),.92,.46)}
+for key,(src,tint,grit,ns) in spec.items():
+ s='[gd_resource type="StandardMaterial3D" format=3]\n\n'
+ for i,k in enumerate(['BaseColor','AO_Rough_Transfer','NormalGL'],1):s+='[ext_resource type="Texture2D" path="Leda_'+src+'_'+k+'.png" id="'+str(i)+'"]\n'
+ s+='\n[resource]\nresource_name = "Leda / '+key+'"\nmetallic = 0\nmetallic_specular = '+('0.34' if src=='Film' else '0.28')+'\nalbedo_color = Color('+', '.join(map(str,(*tint,1.)))+')\nalbedo_texture = ExtResource("1")\nroughness = '+str(min(grit,1.))+'\nroughness_texture = ExtResource("2")\nroughness_texture_channel = 1\nao_enabled = true\nao_texture = ExtResource("2")\nao_texture_channel = 0\nao_light_affect = 0\nnormal_enabled = true\nnormal_scale = '+str(ns)+'\nnormal_texture = ExtResource("3")\ntexture_filter = 4\n'
+ (p/('MAT_URB_Leda_'+key+'.tres')).write_text(s)
+s='@tool\nextends MeshInstance3D\n## Inert 192 by 144mm finish; no gameplay collision. Positive Z faces the room.\nconst N=preload("SM_URB_LedaLime_near.obj")\nconst F=preload("SM_URB_LedaLime_far.obj")\nconst roles={\n'+',\n'.join('"'+k+'":preload("MAT_URB_Leda_'+k+'.tres")' for k in spec)+'\n}\n@export_enum("Physical close","Reduced physical") var detail:int=0:\n set(v):\n  detail=clampi(v,0,1)\n  if is_inside_tree():refresh()\nfunc _ready():refresh()\nfunc identify(m:ArrayMesh,si:int)->String:\n var q:=m.surface_get_name(si);if roles.has(q):return q\n var r=m.surface_get_material(si)\n return r.resource_name if r else ""\nfunc refresh():\n mesh=N if detail==0 else F\n for i in mesh.get_surface_count():\n  var key:=identify(mesh,i)\n  assert(roles.has(key),"Unexpected Leda source material: "+key)\n  if roles.has(key):set_surface_override_material(i,roles[key])\n'
+(p/'LedaLimeWitness.gd').write_text(s);(p/'PF_URB_LedaLime_004.tscn').write_text('[gd_scene format=3]\n\n[ext_resource type="Script" path="LedaLimeWitness.gd" id="1"]\n\n[node name="Leda192mmDetachedFilm" type="MeshInstance3D"]\nscript = ExtResource("1")\n')

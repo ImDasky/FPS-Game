@@ -1,0 +1,27 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="ArrayMesh" path="res://Map001/Props/B-PLANTER-003/meshes/SM_OstraBasinAndSaucer_Near.obj" id="n"]
+[ext_resource type="ArrayMesh" path="res://Map001/Props/B-PLANTER-003/meshes/SM_OstraBasinAndSaucer_Far.obj" id="f"]
+[ext_resource type="Material" path="res://Map001/Props/B-PLANTER-003/MAT_OstraCeramic.tres" id="m"]
+[ext_resource type="Shape3D" path="res://Map001/Props/B-PLANTER-003/COL_Ostra_StaticHollow.tres" id="col"]
+
+[node name="OstraCourtyardPlanter" type="Node3D"]
+metadata/asset_id = "B-PLANTER-003"
+metadata/scope = "Intact unplanted static courtyard stoneware. No vegetation, pickup, destruction or fluid simulation."
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("n")
+material_override = ExtResource("m")
+visibility_range_end = 6.5
+visibility_range_end_margin = 0.25
+[node name="Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("f")
+material_override = ExtResource("m")
+visibility_range_begin = 6.5
+visibility_range_begin_margin = 0.25
+visibility_range_end = 35.0
+visibility_range_end_margin = 1.0
+[node name="StaticMovement" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="HollowPotAndSaucer" type="CollisionShape3D" parent="StaticMovement"]
+shape = ExtResource("col")

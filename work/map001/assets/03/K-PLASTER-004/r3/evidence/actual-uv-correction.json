@@ -1,0 +1,285 @@
+{
+  "id": "K-PLASTER-004 R3",
+  "cause": "R2 projected wall UVs onto vertical torn sidewalls, so there was zero UV area on these real physical faces. R3 locally unwraps their arc length and true coating thickness. The original face material images, contours, lift and physical thickness have not moved.",
+  "readbacks": {
+    "near": {
+      "native_geometry_unchanged_at_10nm_per_original_triangle": true,
+      "collapsed_on_R2": 1470,
+      "collapsed_on_R3": 0,
+      "old_breakdown": {
+        "LimeBody": {
+          "triangles": 6027,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 9.322268681415195e-07,
+          "triangle_position_hash_10nm": "ff5f821cb77e9f1c38a020fb1d02c4909326020773870524ffdf8dfab8724292"
+        },
+        "MineralCut": {
+          "triangles": 441,
+          "degenerate_uv_area": 294,
+          "minimum_double_uv_area": 0.0,
+          "triangle_position_hash_10nm": "51173f7c16e24e9013f11898f6c486e90d93998fdacca11b3bea63dcbbb5a867"
+        },
+        "PrimerField": {
+          "triangles": 2646,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 4.363484418233409e-06,
+          "triangle_position_hash_10nm": "ec50258f53ce245c460ba5cfc1e328c2c7743b58132b0970a400cb3e054463d4"
+        },
+        "PrimerRim": {
+          "triangles": 3234,
+          "degenerate_uv_area": 588,
+          "minimum_double_uv_area": 0.0,
+          "triangle_position_hash_10nm": "0533488283288f92b487950f5704caf96cb82de97802e07c08d641ebce6840ac"
+        },
+        "PaintFace": {
+          "triangles": 4116,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 2.6890874469385106e-06,
+          "triangle_position_hash_10nm": "d182de466c362a0ef1a758ad7c41b88ea0c7e495e1e8bd3535da6caca1a932ca"
+        },
+        "PaintFilmEdge": {
+          "triangles": 588,
+          "degenerate_uv_area": 588,
+          "minimum_double_uv_area": 0.0,
+          "triangle_position_hash_10nm": "50ae69502ae1fb02b549465ed790eeab72137ddb34e37e98c1ea63fc71d80248"
+        },
+        "PaintReverse": {
+          "triangles": 4116,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 2.6890874469385106e-06,
+          "triangle_position_hash_10nm": "4b8cfa2cbd05500e39a24cb8660d71038a5b298105f4b4ab87b89432e4010450"
+        }
+      },
+      "corrected": {
+        "LimeBody": {
+          "triangles": 6027,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 9.322268681415195e-07,
+          "triangle_position_hash_10nm": "ff5f821cb77e9f1c38a020fb1d02c4909326020773870524ffdf8dfab8724292"
+        },
+        "MineralCut": {
+          "triangles": 441,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 0.00048130732295721733,
+          "triangle_position_hash_10nm": "51173f7c16e24e9013f11898f6c486e90d93998fdacca11b3bea63dcbbb5a867"
+        },
+        "PrimerField": {
+          "triangles": 2646,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 4.363484418233409e-06,
+          "triangle_position_hash_10nm": "ec50258f53ce245c460ba5cfc1e328c2c7743b58132b0970a400cb3e054463d4"
+        },
+        "PrimerRim": {
+          "triangles": 3234,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 3.0728141382501478e-06,
+          "triangle_position_hash_10nm": "0533488283288f92b487950f5704caf96cb82de97802e07c08d641ebce6840ac"
+        },
+        "PaintFace": {
+          "triangles": 4116,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 2.6890874469385106e-06,
+          "triangle_position_hash_10nm": "d182de466c362a0ef1a758ad7c41b88ea0c7e495e1e8bd3535da6caca1a932ca"
+        },
+        "PaintFilmEdge": {
+          "triangles": 588,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 1.6027834206525323e-06,
+          "triangle_position_hash_10nm": "50ae69502ae1fb02b549465ed790eeab72137ddb34e37e98c1ea63fc71d80248"
+        },
+        "PaintReverse": {
+          "triangles": 4116,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 2.6890874469385106e-06,
+          "triangle_position_hash_10nm": "4b8cfa2cbd05500e39a24cb8660d71038a5b298105f4b4ab87b89432e4010450"
+        }
+      }
+    },
+    "far": {
+      "native_geometry_unchanged_at_10nm_per_original_triangle": true,
+      "collapsed_on_R2": 1210,
+      "collapsed_on_R3": 0,
+      "old_breakdown": {
+        "LimeBody": {
+          "triangles": 2541,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 5.497137060220737e-06,
+          "triangle_position_hash_10nm": "9b52f58d1e83e08e624372baf033148c3d61df3725577648f065884ebfa0f746"
+        },
+        "MineralCut": {
+          "triangles": 363,
+          "degenerate_uv_area": 242,
+          "minimum_double_uv_area": 0.0,
+          "triangle_position_hash_10nm": "eac9c1c427c874e32e7a16fd928eba85c7657a6c92a8a8602314da7565f2ef83"
+        },
+        "PrimerField": {
+          "triangles": 1694,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 1.3505946949259085e-05,
+          "triangle_position_hash_10nm": "e55b48f2e681ec04c8d86554c388e59205e7a5107a418c5b7cbb0922a046cca6"
+        },
+        "PrimerRim": {
+          "triangles": 2178,
+          "degenerate_uv_area": 484,
+          "minimum_double_uv_area": 0.0,
+          "triangle_position_hash_10nm": "a3a9942f3ef92369d78570a62da1e1d0095cb1b343e0a2733c2fcc3ef6a8e07a"
+        },
+        "PaintFace": {
+          "triangles": 2178,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 7.529226852653469e-06,
+          "triangle_position_hash_10nm": "9a940e55629e93b8bfe352967b196384d1346aca3d59b388877178d08f14682c"
+        },
+        "PaintFilmEdge": {
+          "triangles": 484,
+          "degenerate_uv_area": 484,
+          "minimum_double_uv_area": 0.0,
+          "triangle_position_hash_10nm": "f82ae5a16c119657461e817cee94e76a8c042ce015d5140c264ea3673ddb59c9"
+        },
+        "PaintReverse": {
+          "triangles": 2178,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 7.529226852653468e-06,
+          "triangle_position_hash_10nm": "c6be6bd6e568d3fd274fe41b6849785f9ec4a5db9e3900887fdab24c97d6d8c9"
+        }
+      },
+      "corrected": {
+        "LimeBody": {
+          "triangles": 2541,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 5.497137060220737e-06,
+          "triangle_position_hash_10nm": "9b52f58d1e83e08e624372baf033148c3d61df3725577648f065884ebfa0f746"
+        },
+        "MineralCut": {
+          "triangles": 363,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 0.00048130732295721733,
+          "triangle_position_hash_10nm": "eac9c1c427c874e32e7a16fd928eba85c7657a6c92a8a8602314da7565f2ef83"
+        },
+        "PrimerField": {
+          "triangles": 1694,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 1.3506023812219807e-05,
+          "triangle_position_hash_10nm": "e55b48f2e681ec04c8d86554c388e59205e7a5107a418c5b7cbb0922a046cca6"
+        },
+        "PrimerRim": {
+          "triangles": 2178,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 3.0726976731896784e-06,
+          "triangle_position_hash_10nm": "a3a9942f3ef92369d78570a62da1e1d0095cb1b343e0a2733c2fcc3ef6a8e07a"
+        },
+        "PaintFace": {
+          "triangles": 2178,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 7.529226852653469e-06,
+          "triangle_position_hash_10nm": "9a940e55629e93b8bfe352967b196384d1346aca3d59b388877178d08f14682c"
+        },
+        "PaintFilmEdge": {
+          "triangles": 484,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 1.6027834206524203e-06,
+          "triangle_position_hash_10nm": "f82ae5a16c119657461e817cee94e76a8c042ce015d5140c264ea3673ddb59c9"
+        },
+        "PaintReverse": {
+          "triangles": 2178,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 7.529226852653468e-06,
+          "triangle_position_hash_10nm": "c6be6bd6e568d3fd274fe41b6849785f9ec4a5db9e3900887fdab24c97d6d8c9"
+        }
+      }
+    },
+    "bonded_control": {
+      "native_geometry_unchanged_at_10nm_per_original_triangle": true,
+      "collapsed_on_R2": 1470,
+      "collapsed_on_R3": 0,
+      "old_breakdown": {
+        "LimeBody": {
+          "triangles": 6027,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 9.322268681415195e-07,
+          "triangle_position_hash_10nm": "ff5f821cb77e9f1c38a020fb1d02c4909326020773870524ffdf8dfab8724292"
+        },
+        "MineralCut": {
+          "triangles": 441,
+          "degenerate_uv_area": 294,
+          "minimum_double_uv_area": 0.0,
+          "triangle_position_hash_10nm": "51173f7c16e24e9013f11898f6c486e90d93998fdacca11b3bea63dcbbb5a867"
+        },
+        "PrimerField": {
+          "triangles": 2646,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 4.363484418233409e-06,
+          "triangle_position_hash_10nm": "ec50258f53ce245c460ba5cfc1e328c2c7743b58132b0970a400cb3e054463d4"
+        },
+        "PrimerRim": {
+          "triangles": 3234,
+          "degenerate_uv_area": 588,
+          "minimum_double_uv_area": 0.0,
+          "triangle_position_hash_10nm": "0533488283288f92b487950f5704caf96cb82de97802e07c08d641ebce6840ac"
+        },
+        "PaintFace": {
+          "triangles": 4116,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 2.6890874469385106e-06,
+          "triangle_position_hash_10nm": "fca57dbf7e70490f943b57e19484a1214a51b61355066e862763b521db126d79"
+        },
+        "PaintFilmEdge": {
+          "triangles": 588,
+          "degenerate_uv_area": 588,
+          "minimum_double_uv_area": 0.0,
+          "triangle_position_hash_10nm": "946544b5848286e4ba5196d01347f46ffe1d23d197e7c0972a3be0344be6e341"
+        },
+        "PaintReverse": {
+          "triangles": 4116,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 2.6890874469385106e-06,
+          "triangle_position_hash_10nm": "58380b7633bc1f0615e45748be483b1395ce14419ec2d0236fc3c52dd7e9924e"
+        }
+      },
+      "corrected": {
+        "LimeBody": {
+          "triangles": 6027,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 9.322268681415195e-07,
+          "triangle_position_hash_10nm": "ff5f821cb77e9f1c38a020fb1d02c4909326020773870524ffdf8dfab8724292"
+        },
+        "MineralCut": {
+          "triangles": 441,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 0.00048130732295721733,
+          "triangle_position_hash_10nm": "51173f7c16e24e9013f11898f6c486e90d93998fdacca11b3bea63dcbbb5a867"
+        },
+        "PrimerField": {
+          "triangles": 2646,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 4.363484418233409e-06,
+          "triangle_position_hash_10nm": "ec50258f53ce245c460ba5cfc1e328c2c7743b58132b0970a400cb3e054463d4"
+        },
+        "PrimerRim": {
+          "triangles": 3234,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 3.0728141382501478e-06,
+          "triangle_position_hash_10nm": "0533488283288f92b487950f5704caf96cb82de97802e07c08d641ebce6840ac"
+        },
+        "PaintFace": {
+          "triangles": 4116,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 2.6890874469385106e-06,
+          "triangle_position_hash_10nm": "fca57dbf7e70490f943b57e19484a1214a51b61355066e862763b521db126d79"
+        },
+        "PaintFilmEdge": {
+          "triangles": 588,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 1.6027360878456329e-06,
+          "triangle_position_hash_10nm": "946544b5848286e4ba5196d01347f46ffe1d23d197e7c0972a3be0344be6e341"
+        },
+        "PaintReverse": {
+          "triangles": 4116,
+          "degenerate_uv_area": 0,
+          "minimum_double_uv_area": 2.6890874469385106e-06,
+          "triangle_position_hash_10nm": "58380b7633bc1f0615e45748be483b1395ce14419ec2d0236fc3c52dd7e9924e"
+        }
+      }
+    }
+  }
+}

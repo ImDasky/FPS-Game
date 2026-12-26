@@ -1,0 +1,429 @@
+{
+  "asset": "A-INT-005",
+  "state": "VALIDATING, geometry/source and recovered-data fit verified. No native graphics, performance or final score.",
+  "previous_source_manifest": "bec943dfdcbdb77d519b95002495568f28ff287c2ad3f8aa5de5ea5226efa544",
+  "r1_held_negative": "48 points per level penetrate receiving flange by 1.60mm",
+  "r2_technical": "65 base native, 48 fixed pad sites and 18 moving pad sites per tier, 130 liner-wall clearance rays, 28 flange seat tests, both hinge pin fits, two actual open/closed neighboring instances; fits pass. Previous source does not.",
+  "near_far_triangles": [
+    7072,
+    2792
+  ],
+  "unchanged_native_files": "32/34 native files (13/15 OBJ plus same sidecars, prefab, 2 colliders, coating resource); only fixed hinge seat OBJ files changed.",
+  "files": [
+    {
+      "path": "RECEIVING.md",
+      "bytes": 4397,
+      "sha256": "1308593355b3fc8823705ede672af4e12c3b9787ff2313e124e6e45ccd6e777b",
+      "git_blob_sha": "e6000472e70393ad5806a43cd80d089dd3cec9ed",
+      "same_path_and_bytes_as_R1": false
+    },
+    {
+      "path": "source/build_prefab.py",
+      "bytes": 5343,
+      "sha256": "f5a38cda85a766b9c05eac0af7faabecb280fe54888ebcdebfce50d574df7f46",
+      "git_blob_sha": "2bdc3dd918f5736b6b1d26293767c4ca7d8061d9",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "source/door-runtime.lock.json",
+      "bytes": 2217,
+      "sha256": "31decd2c950d725f822cd089bd94382b449a37ebf710eb599a4e175a200a9507",
+      "git_blob_sha": "4c96307ba8f2b6466f8f4360705bcdd775702e6b",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "source/form_leaf.py",
+      "bytes": 6486,
+      "sha256": "5df58cbf7d9d0afbae417d096737e8515a5f50bbef625f4dc85fa4e50ebea5d6",
+      "git_blob_sha": "40538aad0a6e177b38126f4e8f4eb8c52e1464a5",
+      "same_path_and_bytes_as_R1": false
+    },
+    {
+      "path": "source/form_partition.py",
+      "bytes": 3857,
+      "sha256": "44ed052849aab17c4f3adb002f07da40b3cbf99b3c63ea7a16054835d63ad2d6",
+      "git_blob_sha": "6310341aeb7388cbd19b2d39939ea0462a26a2d6",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "source/measure_fits.py",
+      "bytes": 5722,
+      "sha256": "99430b3f19e476f13f7e071ccf651281c66664839b75c7dcba19c6f874800cfa",
+      "git_blob_sha": "32f8925e446da7487651f0e7fcc8b5aeabe54bbc",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "source/mesh_gate.py",
+      "bytes": 2196,
+      "sha256": "7dd0ba6fbdd0feb99882697b9ceb1120bee86c4a85d0531fcaf96abd8227612e",
+      "git_blob_sha": "e79136f961ca111cf53ba8a84c114567b1097610",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "source/part_io.py",
+      "bytes": 1985,
+      "sha256": "b2ec739885b7e4162be40e4773507da6bddf8d80f920a79a515b67c85803766b",
+      "git_blob_sha": "b7212381bccf988a1d251d9c1ed2d987745f599c",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "source/plaster.lock.json",
+      "bytes": 2409,
+      "sha256": "ed8cd895261627e18dbcdd32b43424f72e2bae9d4038e6bb3fb6a6a4fd3284ca",
+      "git_blob_sha": "b9a098cc68a6c41959ee8f4198443aa255bfd98a",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "source/qa.gd",
+      "bytes": 8208,
+      "sha256": "b78bbcf9bbe855adca0ca9367ab33d4e55bdca5dd5a7dc29263d450fec14c379",
+      "git_blob_sha": "26f157710a60e9027739149eeb4e0a95897fd19b",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "source/rebuild.py",
+      "bytes": 1095,
+      "sha256": "4d03ea044515dfd7088306a1cb34e51007c3406d205fca2892b5ed4fe5da8178",
+      "git_blob_sha": "f9e0a944b848d63f3dbbefee52a2ceb1047d26be",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "source/render.py",
+      "bytes": 8387,
+      "sha256": "30765df3c28304faddbdbcfb23e51ff2ebaa03eb814e95d2ecb18bdb5d94c5e4",
+      "git_blob_sha": "6fc23bd3a295c5b04d4ffb786e724d9d1586a8fd",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "source/stage.py",
+      "bytes": 1367,
+      "sha256": "0f5957a68506021dc50eca9899e31d566e5ba0b24e58014cac3dc9427c701b2d",
+      "git_blob_sha": "18edf6a73b1fd8504ae74de39dbf50bac673615e",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "fixtures/PF_URB_ClosedAndOpenServiceWall_005.tscn",
+      "bytes": 443,
+      "sha256": "51a893cacb266b7ba3729293e872102a77de386e4ecba12a7edd3152425ce5fe",
+      "git_blob_sha": "fb3f87a3bbb3a789a2f25e9c4af4d2f46f38859c",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "fixtures/joined_pose.gd",
+      "bytes": 236,
+      "sha256": "0206a0b578a26ab87ff7d16a94f638913e69d262675c8726dd9bea8ebaf403c0",
+      "git_blob_sha": "b3b7bedba7702a7a0ecbeb11839d521eea788bf8",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "fixtures/project.fixture",
+      "bytes": 240,
+      "sha256": "014f51e4ba79066abaeff4adddf2dcaa67b05e9f65d470bd247c48d9dd56aa5a",
+      "git_blob_sha": "208b4646142f4e938a2e6c0ce349a5a5667a0eaf",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/COL_URB_CabinetBackingAndPartition_005.tres",
+      "bytes": 33021,
+      "sha256": "c59ee23750558b71e5407d7b880495054313c20b4a2d1268e9008ac497307b8e",
+      "git_blob_sha": "4848240d28f81d5b90b0bda6a44914e60c8774cb",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/COL_URB_HungServiceSkinAndCup_005.tres",
+      "bytes": 37601,
+      "sha256": "8c0b17d258cdc6a49661814867dc6c6fa0483edbd8581252397c5c249d3d105a",
+      "git_blob_sha": "0b989785b2c02661cdae3d5cf9cd53ea4e4a37e9",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/MAT_URB_CharcoalGripEnamel_005.tres",
+      "bytes": 874,
+      "sha256": "02c8524f664740110ac4721bab583438d995cd7cc750e05484f046782f838fb6",
+      "git_blob_sha": "0e10b5f31bc4474a824e8ac6de71b402f0b97e68",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/PF_URB_ServiceInspectionPartition_005.tscn",
+      "bytes": 6042,
+      "sha256": "5d3666c2ae1eba0441ce01398560c2c957c548c61b1ab70206a330de702bf73c",
+      "git_blob_sha": "ee49a849fa2ada40f713469108685da4532bd2c4",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_BlindServicePartition_005.obj",
+      "bytes": 61891,
+      "sha256": "739e15d7c837cce7dc2080e3ccb261d5b3d26654cf851d1c56601ebfb227e4b8",
+      "git_blob_sha": "026d413c94c219fff1acebf74ce8452cbdc1c499",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_BlindServicePartition_005.obj.import",
+      "bytes": 855,
+      "sha256": "79c1d09ffe64fc6c3318c189fb8b75036d7fbe495d8a6fc6c94e52e2ef0bf06f",
+      "git_blob_sha": "008529349ccb73eaff7b868aab66f8c24f2e517a",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_BlindServicePartition_LOD1_005.obj",
+      "bytes": 13593,
+      "sha256": "a5ad7aaad027184371d7655fdb414a734689ab4726f8d2ed19ce02f1f4779049",
+      "git_blob_sha": "b02e5116e54d28f0129112827bca30f8386955b1",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_BlindServicePartition_LOD1_005.obj.import",
+      "bytes": 880,
+      "sha256": "c3ead571deec9b6072103560ba4d5ebcbaff96584408eea4272afbbf98457c5a",
+      "git_blob_sha": "9c03a7c50aa65184a70fec48bf7e1893f4c21491",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_FixedServiceHingeSeats_005.obj",
+      "bytes": 118529,
+      "sha256": "ecf079f210d15b7727cf822911837b805fe32d3984eda2508376e436425a281d",
+      "git_blob_sha": "60911c64410ea46069d6de27b64fcb5cd9d69e95",
+      "same_path_and_bytes_as_R1": false
+    },
+    {
+      "path": "native/SM_URB_FixedServiceHingeSeats_005.obj.import",
+      "bytes": 859,
+      "sha256": "d8b1c161fc69b235ced4068186bbece1605f7a1bf35b5e466a010ffa1d828fb0",
+      "git_blob_sha": "a9cc1556d21b7e7bba6480d72d71d641b57fe83a",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_FixedServiceHingeSeats_LOD1_005.obj",
+      "bytes": 54686,
+      "sha256": "2bc83b8b7b54efcf2b66dedca4ceca4b051705b8e0b2d24d876ad274dbb80c81",
+      "git_blob_sha": "4b6de8369d58465accd79f37b12e1a21b5ae6e7d",
+      "same_path_and_bytes_as_R1": false
+    },
+    {
+      "path": "native/SM_URB_FixedServiceHingeSeats_LOD1_005.obj.import",
+      "bytes": 885,
+      "sha256": "16dac2e3b1dd657b4807dc40c7dd12a43632949f1e81c2cc2edb6fa73be5b909",
+      "git_blob_sha": "5415d42bde73fec57edf966b0660753a447f2d6b",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_FoldedServiceLeaf_005.obj",
+      "bytes": 54618,
+      "sha256": "d7d5e311d6df65b902fb9d018eb4d8cb6f9b24083c5fe1d25d34ea52137ff023",
+      "git_blob_sha": "26a93cb97f1d355e7b5412b74fb35221fbb0e0cf",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_FoldedServiceLeaf_005.obj.import",
+      "bytes": 835,
+      "sha256": "8809cdcb22f60b75c515baf525188f20e876db71f6c74feda502f6ea200bebf6",
+      "git_blob_sha": "37202a5e88f5e4942a16c859daaa4cd3bcd97c04",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_FoldedServiceLeaf_LOD1_005.obj",
+      "bytes": 22462,
+      "sha256": "d4f7da8e76ca292da6d1368cda4224876ac6dcc7528b34763d9311a3e8d52cd6",
+      "git_blob_sha": "9e9e29354b0e85ec4bc22223eef6d6a0fdc8f794",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_FoldedServiceLeaf_LOD1_005.obj.import",
+      "bytes": 860,
+      "sha256": "64d5bae915c8d8dd385f486153f7cbdfe3e781d526a7cdd7f7ec7eb880c50d5c",
+      "git_blob_sha": "35a32d31dc5b9e5c2270e56e66879c45f20efedd",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_HungThreeKnuckleLeaves_005.obj",
+      "bytes": 61535,
+      "sha256": "5b0a49da23164691905d7acfa3034492dd61dc89765fd972d2793c0049b6ea8a",
+      "git_blob_sha": "bab31181554e9c196658b1a5b5d53c267f84e271",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_HungThreeKnuckleLeaves_005.obj.import",
+      "bytes": 860,
+      "sha256": "0d93063c5689c7abeb19100cfc7f5771a1fec0a34ac857b7315e61e08a133d17",
+      "git_blob_sha": "79267351f97b7281571a107d0bea74e61a3a9731",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_HungThreeKnuckleLeaves_LOD1_005.obj",
+      "bytes": 27369,
+      "sha256": "e405fe4608d2940982a807bdac50dff2c6fea1ff663b9cfa2862ebfb76ef5826",
+      "git_blob_sha": "e7383114aa24cf8860531c9605b81d5492efaeef",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_HungThreeKnuckleLeaves_LOD1_005.obj.import",
+      "bytes": 885,
+      "sha256": "0fbc0a5f66204f51a9c28ad989047a212f891ec7470e0261dd0a62a41c66e2b6",
+      "git_blob_sha": "98f8a28c9e960d4c912481d5ca5b038a435da6a5",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_LinedServiceCabinet_005.obj",
+      "bytes": 87040,
+      "sha256": "2a59c0617e9b6860dd0728bebae592fef8afae3f01357b2979be0dd20586f38f",
+      "git_blob_sha": "67057463c741147d9170599a323bf1931f9e64b0",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_LinedServiceCabinet_005.obj.import",
+      "bytes": 845,
+      "sha256": "a8a672b81e427cd5a6f1744c223cab975d1f0497d63132379c9af623fca35455",
+      "git_blob_sha": "d527d2cd0ecc976a2fdb5f61b1ca07fb577fda0f",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_LinedServiceCabinet_LOD1_005.obj",
+      "bytes": 24507,
+      "sha256": "f86f3965a1b9cba71aa4a4f55a31bd7b18116d23f77acb70f48bb23b2b445681",
+      "git_blob_sha": "f212a55483e93d33a334e2831487e5c107c02a31",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_LinedServiceCabinet_LOD1_005.obj.import",
+      "bytes": 870,
+      "sha256": "0e40bcc5f5c65f07ca6e19d193ef76ccacd391a9a920f22b88597b5da043f2af",
+      "git_blob_sha": "aed6b6c8b690ea2e81123a25a3e2b003aff82903",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_PressedPickupCup_005.obj",
+      "bytes": 57418,
+      "sha256": "cefb7f6fa6b10e04cc3ddaac3642870d84ee1a04a0cc61671913e4abd04bcdcd",
+      "git_blob_sha": "8312349ef0cde26cf35c27e8ad5f7c633912875d",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_PressedPickupCup_005.obj.import",
+      "bytes": 830,
+      "sha256": "b575f47757939092bad52f48667c0bd9a2980471c372e83d6966d5212f5edc30",
+      "git_blob_sha": "baa208185dcad1d60aac1dae2e6e43d0b9eb1ef9",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_PressedPickupCup_LOD1_005.obj",
+      "bytes": 16236,
+      "sha256": "07fd6ccd70471f53289b271f5a5793c1b8aeae3513e309a4ffb274764be4b8f4",
+      "git_blob_sha": "edfbedc45746710d89a1fc3d7dcb89d739db2b12",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_PressedPickupCup_LOD1_005.obj.import",
+      "bytes": 855,
+      "sha256": "03e4932b758195022a51bfb841ae9882cccab83f01cc8ba156e57c2a23d47ebd",
+      "git_blob_sha": "4899c881cca2599a5b4e8cf1dd05ef48166d92a1",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_ServiceJournalPins_005.obj",
+      "bytes": 48973,
+      "sha256": "5f67443b61d11f2faaf2d47227e8bbae95616b798de0a12443cd8de5529f5ffa",
+      "git_blob_sha": "2e88789096038c11f5770d1be7aa21551537275f",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_ServiceJournalPins_005.obj.import",
+      "bytes": 840,
+      "sha256": "d5c4373d3e59870ef7e621966825177f541f28085fd06e4db9d72752de7fec2f",
+      "git_blob_sha": "65b114c074bcc41a28f382cc3d590dc5b9cfa632",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_ServiceJournalPins_LOD1_005.obj",
+      "bytes": 20534,
+      "sha256": "f01be3d8e24924df971797ef05d513bb7bac9af9c876ab0cb81deaa080123c48",
+      "git_blob_sha": "f9a067638bb03bffe7bafdb36b5590549a6f6874",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_ServiceJournalPins_LOD1_005.obj.import",
+      "bytes": 865,
+      "sha256": "7c095e7394cbb2822d4b2f2357404a3df314d86a03c1619c4f3ad215ea669de9",
+      "git_blob_sha": "184a67e3cd57366d7858e2bfd7fd303ad30836c2",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_TwoRearHatStiffeners_005.obj",
+      "bytes": 7788,
+      "sha256": "994d6b71a459804c05180afeac876b4b0ce41abd1bfc560f55a3fd0956ba3805",
+      "git_blob_sha": "fa6a01a7667ba031be0a5bd4cfc0e8ae40247cec",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "native/SM_URB_TwoRearHatStiffeners_005.obj.import",
+      "bytes": 850,
+      "sha256": "48b1f4273243bf56f7968379b76446880af24a4da7c6e935e94ba17144133ba2",
+      "git_blob_sha": "d2f264f2c9ca877c786626d8182d2899fe755e88",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "checks/original-wall-and-liner.json",
+      "bytes": 506,
+      "sha256": "91767f99e10c1732d99af871e76c5d1b71bf0d12ed8c8b483ddfca667ec27b19",
+      "git_blob_sha": "29df6c798f609b3ad4df46ccaaeb9bf64ea61f77",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "checks/original-leaf-and-pins.json",
+      "bytes": 1371,
+      "sha256": "e7e3e204cc30037188bcfb5e1ba44d0ce7f7806065b1d576f8215a4f154606b1",
+      "git_blob_sha": "6c82a343ba3a3f90f00fd17c7e5becb9895c706b",
+      "same_path_and_bytes_as_R1": false
+    },
+    {
+      "path": "checks/native-shape-policy.json",
+      "bytes": 233,
+      "sha256": "b1920eb1c036676de357a306f88b4240b9b55ce4a3ece663e3940205b3d01382",
+      "git_blob_sha": "0f1226cf87e1784304d2ea5332c005aadb5f9a91",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "checks/before-pin-winding-repair.json",
+      "bytes": 7560,
+      "sha256": "92064ec634d47028360cc770fcdf28b0721f5cb707305efc6629421b59b7494a",
+      "git_blob_sha": "e1e8d7abad1628bdede3828ece8d8d468c9d7227",
+      "same_path_and_bytes_as_R1": true
+    },
+    {
+      "path": "checks/shell-and-hinge-finished.json",
+      "bytes": 7098,
+      "sha256": "32922a8775414cf32ebfc4ad805344b5d34dcb8681fa90444702cceeebeb92af",
+      "git_blob_sha": "29e859c096580098c305d27a87a673599076f3cb",
+      "same_path_and_bytes_as_R1": false
+    },
+    {
+      "path": "checks/actual-native-cabinet-partition.json",
+      "bytes": 31195,
+      "sha256": "5bd0e9df8d7a2d9dce3545f9d7c48906eed4daf2b2b3ef7d81ba654af6bcbbe4",
+      "git_blob_sha": "f5726ec173b1427d7d3cb8c3deef1cb67dc07a37",
+      "same_path_and_bytes_as_R1": false
+    },
+    {
+      "path": "checks/second-source-regeneration.json",
+      "bytes": 3781,
+      "sha256": "775d09bb1397d93a6e7b01e6f9b17d04342feaaffed834dfe38678f8428a98be",
+      "git_blob_sha": "df0870739460cade318b12d5961c6b82b9212115",
+      "same_path_and_bytes_as_R1": false
+    },
+    {
+      "path": "checks/R1-measured-fixed-pad-failure.json",
+      "bytes": 4647,
+      "sha256": "2ed24da75bd5729e51f0c385d78265f9bf70c63dd5dd56a76a987d1717258778",
+      "git_blob_sha": "a425676d0674dbc291fe6704b41c1ceb6d3609f0",
+      "same_path_and_bytes_as_R1": false
+    },
+    {
+      "path": "checks/actual-liner-pins-and-pad-mates.json",
+      "bytes": 4659,
+      "sha256": "6bc25c98b76aaf444795d6bf21b5898c53103c1a713093e788898640f1849a43",
+      "git_blob_sha": "f2921cc3d33a71fc1d65cc5bd5c2d99f8a9ea580",
+      "same_path_and_bytes_as_R1": false
+    }
+  ],
+  "total_bytes": 883229,
+  "nonidentical_R1_path_items": 10
+}

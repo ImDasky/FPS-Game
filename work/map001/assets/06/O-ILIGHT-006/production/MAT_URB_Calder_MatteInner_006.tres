@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" load_steps=4 format=3]
+[ext_resource type="Texture2D" path="../../../01/A-DOOR_FRAME-002/source/native/material/TEX_Frame_Powder_BaseColor.png" id="color"]
+[ext_resource type="Texture2D" path="../../../01/A-DOOR_FRAME-002/source/native/material/TEX_Frame_Powder_Roughness.png" id="rough"]
+[ext_resource type="Texture2D" path="../../../01/A-DOOR_FRAME-002/source/native/material/TEX_Frame_Powder_NormalGL.png" id="normal"]
+[resource]
+resource_name = "Calder / recessed charcoal powder, original 64mm source under deep-absorbing pigment"
+albedo_color = Color(0.59,0.58,0.57,1)
+albedo_texture = ExtResource("color")
+roughness = 1.0
+roughness_texture = ExtResource("rough")
+roughness_texture_channel = 0
+metallic_specular = 0.34
+normal_enabled = true
+normal_scale = 0.125
+normal_texture = ExtResource("normal")
+texture_filter = 5

@@ -1,0 +1,47 @@
+[gd_scene load_steps=9 format=3]
+[ext_resource type="PackedScene" path="../production/PF_URB_Calder_RecessedDownlight_006.tscn" id="unit"]
+[ext_resource type="Script" path="SocketCoupon.gd" id="hole"]
+[sub_resource type="Environment" id="e"]
+background_mode = 1
+background_color = Color(0.14, 0.16, 0.17, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.58, 0.66, 0.72, 1)
+ambient_light_energy = 0.18
+tonemap_mode = 2
+[sub_resource type="StandardMaterial3D" id="board"]
+albedo_color = Color(0.54,0.535,0.509,1)
+roughness = 0.80
+[sub_resource type="BoxMesh" id="floor"]
+size = Vector3(2.8, 0.035, 2.8)
+material = SubResource("board")
+[sub_resource type="StandardMaterial3D" id="cardsurface"]
+albedo_color = Color(0.65,0.63,0.59,1)
+roughness = 0.76
+[sub_resource type="BoxMesh" id="card"]
+size = Vector3(0.24, 0.012, 0.24)
+material = SubResource("cardsurface")
+[node name="Calder_DetachedOpticalCase" type="Node3D"]
+metadata/usage = "Independent editable coupon, not an existing gameplay ceiling. Compare layer-4 lit receiver tile with identically surfaced layer-8 control."
+[node name="Environment" type="WorldEnvironment" parent="."]
+environment = SubResource("e")
+[node name="Coupon" type="Node3D" parent="."]
+script = ExtResource("hole")
+[node name="Calder" parent="." instance=ExtResource("unit")]
+receiver_mask = 4
+[node name="NeutralFloor" type="MeshInstance3D" parent="."]
+position = Vector3(0,-1.4175,0)
+layers = 4
+mesh = SubResource("floor")
+[node name="InReceiverSet" type="MeshInstance3D" parent="."]
+position = Vector3(-0.17,-1.394,0)
+layers = 4
+mesh = SubResource("card")
+[node name="ExcludedWitness" type="MeshInstance3D" parent="."]
+position = Vector3(0.17,-1.394,0)
+layers = 8
+mesh = SubResource("card")
+[node name="ViewingCamera" type="Camera3D" parent="."]
+position = Vector3(0,-0.83,1.42)
+rotation = Vector3(-0.352,0,0)
+fov = 52.0
+current = true
