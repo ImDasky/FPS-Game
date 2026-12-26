@@ -1,0 +1,114 @@
+{
+  "asset": "D-CURB-004",
+  "revision": "R1 source checkpoint, visual pending",
+  "destination": "work/map001/assets/05/D-CURB-004/r1",
+  "use": "Store files at relative names from curb004/. Source requires exact original material dependencies at their pinned res:// paths. No .blend required as Godot-generated editable native asset. No GUI/GPU or artistic acceptance.",
+  "files": [
+    {
+      "path": "world-1226/curb004/source/civic_rill_return.gd",
+      "bytes": 6888,
+      "sha256": "071ead4700f1e9638b5af6115f2fa9ba0a05ca253cab1ee1787b286ff7e6c50a",
+      "relative": "source/civic_rill_return.gd"
+    },
+    {
+      "path": "world-1226/curb004/source/civic_rill_return.gd.uid",
+      "bytes": 20,
+      "sha256": "82cb46f22badf66846f4d82e48123705683968cd86d11da4db6a8e77b2b007cf",
+      "relative": "source/civic_rill_return.gd.uid"
+    },
+    {
+      "path": "world-1226/curb004/source/D-CURB-004.tscn",
+      "bytes": 391,
+      "sha256": "31c9114bf8b4780f73ffb181c658f8de3527ecb29aa792b9d8fc150a55feabab",
+      "relative": "source/D-CURB-004.tscn"
+    },
+    {
+      "path": "world-1226/curb004/tests/inspect_native.gd",
+      "bytes": 4173,
+      "sha256": "1607cc1b8f0b9052e3e9d185364975a8a24aaa36def713a232f58227dcb64b77",
+      "relative": "tests/inspect_native.gd"
+    },
+    {
+      "path": "world-1226/curb004/README.md",
+      "bytes": 1682,
+      "sha256": "fb7b53ab512687cf12e0149cf8eb6317260212b5bafb4f794494a2fa060d8dee",
+      "relative": "README.md"
+    },
+    {
+      "path": "world-1226/curb004/shared-dependencies.json",
+      "bytes": 2346,
+      "sha256": "5c3ad2b2eaa8cc50bfe8cbd5b1cbc344b846c0aaa8fd0fdc920e5b1e8b96d23f",
+      "relative": "shared-dependencies.json"
+    },
+    {
+      "path": "world-1226/curb004/evidence/native.json",
+      "bytes": 1311,
+      "sha256": "12af013a3548ac5259564877fe415b6c3e6ea9e32927e38fd6ebe1eef66e4be2",
+      "relative": "evidence/native.json"
+    },
+    {
+      "path": "world-1226/curb004/evidence/native.log",
+      "bytes": 184,
+      "sha256": "fe842f4c5e5610fbb0342c46a3dd5f56f43ebdf1b587c6b7f90ac1857bf2fcfd",
+      "relative": "evidence/native.log"
+    }
+  ],
+  "native_original_study": {
+    "near_triangles": 9528,
+    "far_triangles": 2422,
+    "point": "Removed extra longitudinal tessellation and hidden carving-profile rows on the three uncut stones only, preserving actual named chip and cut stations."
+  },
+  "native_final": {
+    "Far": {
+      "triangles": 1420,
+      "vertices": 3331
+    },
+    "Near": {
+      "triangles": 3904,
+      "vertices": 8917
+    },
+    "checks": [
+      "asset loads",
+      "Near exists",
+      "Near instanced shared ArrayMesh",
+      "Near two actual native material roles",
+      "Near:0 UV and normals",
+      "Near:0 generated tangents",
+      "Near:0 four PBR handles",
+      "Near:0:albedo_texture decoded",
+      "Near:0:normal_texture decoded",
+      "Near:0:roughness_texture decoded",
+      "Near:0:ao_texture decoded",
+      "Near:1 UV and normals",
+      "Near:1 generated tangents",
+      "Near:1 four PBR handles",
+      "Near:1:albedo_texture decoded",
+      "Near:1:normal_texture decoded",
+      "Near:1:roughness_texture decoded",
+      "Near:1:ao_texture decoded",
+      "Far exists",
+      "Far instanced shared ArrayMesh",
+      "Far two actual native material roles",
+      "Far:0 UV and normals",
+      "Far:0 generated tangents",
+      "Far:0 four PBR handles",
+      "Far:0:albedo_texture decoded",
+      "Far:0:normal_texture decoded",
+      "Far:0:roughness_texture decoded",
+      "Far:0:ao_texture decoded",
+      "Far:1 UV and normals",
+      "Far:1 generated tangents",
+      "Far:1 four PBR handles",
+      "Far:1:albedo_texture decoded",
+      "Far:1:normal_texture decoded",
+      "Far:1:roughness_texture decoded",
+      "Far:1:ao_texture decoded",
+      "far geometry reduction not just material swap",
+      "LOD boundary 16m",
+      "decorative trim owns no phantom collision span",
+      "original sidewalk receiver instantiates with its own grade"
+    ],
+    "failures": [],
+    "godot": "4.8-stable (official)"
+  }
+}

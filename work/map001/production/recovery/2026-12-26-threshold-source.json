@@ -1,0 +1,114 @@
+{
+  "asset": "D-SIDEWALK-003 R2",
+  "status": "restored from exact source, not a new revision or integration",
+  "branch_read": "0a5a16aacd417f7d2d8c342c4b70d5c54982bde4",
+  "source_pins": [
+    {
+      "path": "world-1226/sources/threshold/D-SIDEWALK-003.tscn",
+      "bytes": 517,
+      "sha256": "d5d2cbf169673d6a273fa9d02fe5b6266654994fcab72d4e917ad69d397a3642"
+    },
+    {
+      "path": "world-1226/sources/threshold/shopfront_threshold.gd",
+      "bytes": 7306,
+      "sha256": "11b4c314fb86facb0194fff6a2405384a61e13ece4aafbafcf2ea8e0f7c38aa8"
+    },
+    {
+      "path": "world-1226/sources/threshold/shopfront_threshold.gd.uid",
+      "bytes": 20,
+      "sha256": "5763f08c5341da704ac8eac3a89138abef507059d7d36733652f9886108fbc26"
+    },
+    {
+      "path": "world-1226/sources/threshold/shared-dependencies.json",
+      "bytes": 2346,
+      "sha256": "5c3ad2b2eaa8cc50bfe8cbd5b1cbc344b846c0aaa8fd0fdc920e5b1e8b96d23f"
+    }
+  ],
+  "exact_shared_dependencies": [
+    {
+      "path": "MAT_URB_Curb_Limestone.tres",
+      "bytes": 801,
+      "sha256": "3c3b57b17e7b5e964e17575efd0b0192e3e26b55a9ce83c7a5e222166b1925c4"
+    },
+    {
+      "path": "MAT_URB_Sidewalk_ConcreteShared.tres",
+      "bytes": 855,
+      "sha256": "9835969d68e3fa06de4c43123b7a828e0b1b072c078f2640fd0b9203097b5a2f"
+    },
+    {
+      "path": "MAT_URB_Sidewalk_Joint.tres",
+      "bytes": 897,
+      "sha256": "9524a987da4843106e2bbecbe86b78bb963c167c95899c6db1d682b246a8a443"
+    },
+    {
+      "path": "textures/TEX_URB_Concrete_Cast_001_AO.png",
+      "bytes": 2787267,
+      "sha256": "ef97602421c7ab47d15be5c9e80586b927c69b8800ff098e42aea3da88885b25"
+    },
+    {
+      "path": "textures/TEX_URB_Concrete_Cast_001_BaseColor.png",
+      "bytes": 9022503,
+      "sha256": "36a1a1ae05b7f6f7021b89a6a5f89d990e6eb395e922ce9d076397b55e15e142"
+    },
+    {
+      "path": "textures/TEX_URB_Concrete_Cast_001_NormalGL.png",
+      "bytes": 9460920,
+      "sha256": "9248761505af800b948f4c654246a432711903379d24e096d244ce3a4b791bab"
+    },
+    {
+      "path": "textures/TEX_URB_Concrete_Cast_001_Roughness.png",
+      "bytes": 2604952,
+      "sha256": "997f26f4e6ac9ae580ba6e517f9dd4989f1fc52d955fd48b5b2f910f9b6f36a5"
+    },
+    {
+      "path": "textures/TEX_URB_Curb_Limestone_001_AO.png",
+      "bytes": 505415,
+      "sha256": "4089e5d21d6f1f821f8cb283ee5dd20608c9524d865e20c1333201a2d367dc3e"
+    },
+    {
+      "path": "textures/TEX_URB_Curb_Limestone_001_Base.png",
+      "bytes": 1676932,
+      "sha256": "91d71147d14beb6b22f33ce7f65ed8c99edc5fdb8711f1ca262c827e2441802c"
+    },
+    {
+      "path": "textures/TEX_URB_Curb_Limestone_001_NormalGL.png",
+      "bytes": 1557687,
+      "sha256": "319d738681a03daa2f0202decd999946f4248ed8eaf5261173367beec5ac233e"
+    },
+    {
+      "path": "textures/TEX_URB_Curb_Limestone_001_Roughness.png",
+      "bytes": 344157,
+      "sha256": "4f105e8253502925ff3cea1e7a778734c2e3126b58f4f6ccae49433ba759dcb5"
+    }
+  ],
+  "actual_signed_donor_recovery": "Four concrete maps extracted from original Map001-K-CONCRETE-001-Concrete040-review.zip, CRC clean. Four limestone atlas maps reconstructed from original repo R2 build_stone_atlas.py and exact matching Poly Haven downloadable 2K PNG bytes. Three native .tres came from existing repo. No extra file was inferred from a hash.",
+  "donor_file_pins": [
+    {
+      "path": "world-1226/sources/donors/limestone-donor/medieval_blocks_05_ao_2k.png",
+      "bytes": 3696961,
+      "sha256": "b95f07ba0d85ee1c3abcb8960957da2f455c64df1d1a17fffc73b3a86c959266"
+    },
+    {
+      "path": "world-1226/sources/donors/limestone-donor/medieval_blocks_05_diff_2k.png",
+      "bytes": 7692153,
+      "sha256": "a20187c2167708c3ec780db03e54c1e951a880f843198599fe69adb8f15e014e"
+    },
+    {
+      "path": "world-1226/sources/donors/limestone-donor/medieval_blocks_05_nor_gl_2k.png",
+      "bytes": 8126790,
+      "sha256": "aa305968b44064d9fcbb2b0b95fdb9b10c63b278238c4a8e5fc8a9ddb86b7298"
+    },
+    {
+      "path": "world-1226/sources/donors/limestone-donor/medieval_blocks_05_rough_2k.png",
+      "bytes": 7290947,
+      "sha256": "83f1a3ff250dd8d3d45fcb0b104efb70d4639a7031d0aab6a4ae52cdefdb6a06"
+    }
+  ],
+  "atlas_build_recipe": {
+    "path": "world-1226/sources/donors/source/build_stone_atlas.py",
+    "bytes": 4470,
+    "sha256": "34b1e44f93114e1b800ebfb5171f6f0644ac7cf4d18f98ced898e88a1e301613"
+  },
+  "official_reference": "https://polyhaven.com/a/medieval_blocks_05",
+  "native_result": "Restored actual D-SIDEWALK-003 instantiated in detached Godot 4.8 SceneTree with its own WalkGrade and real mesh, data only. No screen or frame rate claim."
+}

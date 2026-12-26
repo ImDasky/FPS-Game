@@ -1,0 +1,8 @@
+# D-CURB-004 · Civic rill return (R1)
+Original 4 m dry-dressed limestone dogleg: the road-facing edge changes lateral offset by 0.5 m without grade change. Four eased, individually cut stones sit on five recessed bedding seams. The third has a blind, locally relieved heel; it has a solid back and no opening or drainage function. The threshold remains +0.10 m; front is local X=0 at the first terminal and X=0.5 at the second. Forward −Z, meters, identity transforms.
+
+The .tscn and its @tool GDScript are the editable native production model; the shared, cached two-surface ArrayMeshes are generated once per material set, 16 m LOD cut and 95 m far cull (provisional, measurable budget not established). These are genuine physical near/far meshes, not displaced shader planes. Distinct from the 90-degree outside corner, low transition and dropped crossing. Decorative stone trim: no vehicle, cover, navigation, destruction, drainage or gameplay component. Placement needs its own existing host collision where appropriate.
+
+Copy the source scene/script together. Install the exact two standard .tres and all eight recovered shared maps at res:// paths. See shared-dependencies.json for the floor fixture's third .tres. The limestone uses the established 4-band atlas, registered original CC0 Poly Haven Medieval Blocks 05, Rob Tuytel. The bedding uses the existing ambientCG Concrete040 CC0 maps. No new material ID or duplicate PBR artwork.
+
+Initial native checks use Godot 4.8 Compatibility headless; this source-only checkpoint is NOT an engine framebuffer, GPU benchmark or map integration. The matched close/gray/flat inspection must still pass before any scoped review.

@@ -1,0 +1,283 @@
+{
+  "asset": "C-SHELVING-001",
+  "base_tris_per_bay": 9600,
+  "blocked": [
+    {
+      "axis": 1,
+      "blocked": true,
+      "capsule_diameter": 0.6,
+      "first_contact": "AisleReturn",
+      "fixed_path_z": 0.504,
+      "height": 1.7,
+      "known_narrow": true,
+      "max_ground_height_error_m": 0.00000000372529029846191,
+      "standing_eye_height": 1.55,
+      "steps_accepted": 10,
+      "terminal_x": -1.64822268486023
+    },
+    {
+      "axis": -1,
+      "blocked": true,
+      "capsule_diameter": 0.6,
+      "first_contact": "AisleReturn",
+      "fixed_path_z": 0.504,
+      "height": 1.7,
+      "known_narrow": true,
+      "max_ground_height_error_m": 0.00000000372529029846191,
+      "standing_eye_height": 1.55,
+      "steps_accepted": 10,
+      "terminal_x": 1.64822268486023
+    }
+  ],
+  "budgets_note": "Native resource variable payload; excludes allocation, metadata, draw/GPU cost. Two art mesh instances with one shared material per bay. Three unique 2048 atlas image sources shared between instances.",
+  "candidate": "A10/G218; new optional static colliders + paired detached stockroom receiver; exact visual donor untouched",
+  "checks": [
+    {
+      "pass": true,
+      "test": "Exact recovered source GLB"
+    },
+    {
+      "pass": true,
+      "test": "Player-eye receiver marker"
+    },
+    {
+      "pass": true,
+      "test": "Two exact instanced racks and two mesh surfaces each"
+    },
+    {
+      "pass": true,
+      "test": "Shared mesh for RackFrameAndFixedDecks"
+    },
+    {
+      "pass": true,
+      "test": "Shared actual single material for RackFrameAndFixedDecks"
+    },
+    {
+      "pass": true,
+      "test": "Valid decreasing LOD 0 for RackFrameAndFixedDecks"
+    },
+    {
+      "pass": true,
+      "test": "LOD valid source indices 0 RackFrameAndFixedDecks"
+    },
+    {
+      "pass": true,
+      "test": "Native LODs actually present for RackFrameAndFixedDecks"
+    },
+    {
+      "pass": true,
+      "test": "Shared mesh for CentreDeckPair"
+    },
+    {
+      "pass": true,
+      "test": "Shared actual single material for CentreDeckPair"
+    },
+    {
+      "pass": true,
+      "test": "Valid decreasing LOD 0 for CentreDeckPair"
+    },
+    {
+      "pass": true,
+      "test": "LOD valid source indices 0 CentreDeckPair"
+    },
+    {
+      "pass": true,
+      "test": "Valid decreasing LOD 1 for CentreDeckPair"
+    },
+    {
+      "pass": true,
+      "test": "LOD valid source indices 1 CentreDeckPair"
+    },
+    {
+      "pass": true,
+      "test": "Native LODs actually present for CentreDeckPair"
+    },
+    {
+      "pass": true,
+      "test": "Original near count and meaningful LOD reduction"
+    },
+    {
+      "pass": true,
+      "test": "11 positive contact shapes per rack, no catch-all box"
+    },
+    {
+      "pass": true,
+      "test": "RackLeft shoe seats close to floor -1/-1"
+    },
+    {
+      "pass": true,
+      "test": "RackLeft shoe seats close to floor -1/1"
+    },
+    {
+      "pass": true,
+      "test": "RackLeft shoe seats close to floor 1/-1"
+    },
+    {
+      "pass": true,
+      "test": "RackLeft shoe seats close to floor 1/1"
+    },
+    {
+      "pass": true,
+      "test": "RackLeft deck proxy contact 0.325"
+    },
+    {
+      "pass": true,
+      "test": "RackLeft deck proxy contact 0.929"
+    },
+    {
+      "pass": true,
+      "test": "RackLeft deck proxy contact 1.53"
+    },
+    {
+      "pass": true,
+      "test": "RackLeft no phantom solid filling open shelves 0.5"
+    },
+    {
+      "pass": true,
+      "test": "RackLeft no phantom solid filling open shelves 1.1"
+    },
+    {
+      "pass": true,
+      "test": "RackLeft no phantom solid filling open shelves 1.8"
+    },
+    {
+      "pass": true,
+      "test": "RackRight shoe seats close to floor -1/-1"
+    },
+    {
+      "pass": true,
+      "test": "RackRight shoe seats close to floor -1/1"
+    },
+    {
+      "pass": true,
+      "test": "RackRight shoe seats close to floor 1/-1"
+    },
+    {
+      "pass": true,
+      "test": "RackRight shoe seats close to floor 1/1"
+    },
+    {
+      "pass": true,
+      "test": "RackRight deck proxy contact 0.325"
+    },
+    {
+      "pass": true,
+      "test": "RackRight deck proxy contact 0.929"
+    },
+    {
+      "pass": true,
+      "test": "RackRight deck proxy contact 1.53"
+    },
+    {
+      "pass": true,
+      "test": "RackRight no phantom solid filling open shelves 0.5"
+    },
+    {
+      "pass": true,
+      "test": "RackRight no phantom solid filling open shelves 1.1"
+    },
+    {
+      "pass": true,
+      "test": "RackRight no phantom solid filling open shelves 1.8"
+    },
+    {
+      "pass": true,
+      "test": "Actual 0.60m capsule clears both racks, direction=1"
+    },
+    {
+      "pass": true,
+      "test": "Actual 0.60m capsule clears both racks, direction=-1"
+    },
+    {
+      "pass": true,
+      "test": "Same shelf pair blocks deliberately compressed aisle, direction=1"
+    },
+    {
+      "pass": true,
+      "test": "Same shelf pair blocks deliberately compressed aisle, direction=-1"
+    },
+    {
+      "pass": true,
+      "test": "Restoring fixture alone restores same walk"
+    }
+  ],
+  "clear": [
+    {
+      "axis": 1,
+      "blocked": false,
+      "capsule_diameter": 0.6,
+      "first_contact": "",
+      "fixed_path_z": 0.627,
+      "height": 1.7,
+      "known_narrow": false,
+      "max_ground_height_error_m": 0.00000000372529029846191,
+      "standing_eye_height": 1.55,
+      "steps_accepted": 96,
+      "terminal_x": 2.26600003242493
+    },
+    {
+      "axis": -1,
+      "blocked": false,
+      "capsule_diameter": 0.6,
+      "first_contact": "",
+      "fixed_path_z": 0.627,
+      "height": 1.7,
+      "known_narrow": false,
+      "max_ground_height_error_m": 0.00000000372529029846191,
+      "standing_eye_height": 1.55,
+      "steps_accepted": 96,
+      "terminal_x": -2.26600003242493
+    }
+  ],
+  "clear_after_restore": {
+    "axis": 1,
+    "blocked": false,
+    "capsule_diameter": 0.6,
+    "first_contact": "",
+    "fixed_path_z": 0.627,
+    "height": 1.7,
+    "known_narrow": false,
+    "max_ground_height_error_m": 0.00000000372529029846191,
+    "standing_eye_height": 1.55,
+    "steps_accepted": 96,
+    "terminal_x": 2.26600003242493
+  },
+  "coarsest_tris_per_bay": 4652,
+  "failed": [],
+  "godot": "4.8-stable (official)",
+  "lod_index_payload_bytes": 29688,
+  "native_lod": [
+    {
+      "base": 9008,
+      "component": "RackFrameAndFixedDecks",
+      "levels": [
+        {
+          "index_bytes": 27024,
+          "native_metric": 0.354284524917603,
+          "tris": 4504
+        }
+      ],
+      "vertices": 12040
+    },
+    {
+      "base": 592,
+      "component": "CentreDeckPair",
+      "levels": [
+        {
+          "index_bytes": 1776,
+          "native_metric": 0.0283098015934229,
+          "tris": 296
+        },
+        {
+          "index_bytes": 888,
+          "native_metric": 0.149486601352692,
+          "tris": 148
+        }
+      ],
+      "vertices": 604
+    }
+  ],
+  "pass": true,
+  "reported_base_vertex_attribute_index_payload_bytes": 259904,
+  "saw_native_graphics": false
+}

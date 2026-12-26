@@ -1,0 +1,56 @@
+{
+  "asset": "K-PLASTER-001",
+  "kind": "source recovery, not a new deliverable or adjusted material",
+  "identity": "Existing native MAT recovered from Git; five original supplier maps reacquired and five runtime files byte-for-byte rebuilt. Source identity, not original archived ZIP or graphical proof.",
+  "source": "Painted Plaster Wall by Amal Kumar, Poly Haven, CC0. Same original source, same resolution and bytes.",
+  "replay": "Pillow 11.1.0 / PNG compression level 6. Decode PNG unsigned 16-bit (FFmpeg RGB48BE for RGB), round(value / 257) to 8 bit (RNE); preserve height16. Embedded shader/encoding unchanged.",
+  "files": [
+    {
+      "channel": "Diffuse",
+      "source_uri": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/painted_plaster_wall/painted_plaster_wall_diff_2k.png",
+      "source_bytes": 22706294,
+      "source_sha256": "5d3e476d633d873f2f9f443936a7d3f6a5830b5486c9bd704cef7c1f89dbb3cc",
+      "runtime_path": "production/textures/TEX_URB_Plaster_Painted_001_BaseColor.png",
+      "runtime_bytes": 7980191,
+      "runtime_sha256": "868dd2815dcfcf97dd15187a52d5a625e15c9b1303c298602be878ad83e0cbbf"
+    },
+    {
+      "channel": "nor_gl",
+      "source_uri": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/painted_plaster_wall/painted_plaster_wall_nor_gl_2k.png",
+      "source_bytes": 22789885,
+      "source_sha256": "322041257ab0dad1a1a1c18d98bc28689136103f6a64d4849f7aa3ae5b8b090f",
+      "runtime_path": "production/textures/TEX_URB_Plaster_Painted_001_NormalGL.png",
+      "runtime_bytes": 8325391,
+      "runtime_sha256": "e176b1ed5b287a728b87d3453fa6944347171f2ce265957422ddd43b2f078ad0"
+    },
+    {
+      "channel": "Rough",
+      "source_uri": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/painted_plaster_wall/painted_plaster_wall_rough_2k.png",
+      "source_bytes": 6836443,
+      "source_sha256": "e355a47f007bcf8b50c9e2f9edfc9f45d85501eefc63a822fd82c2dbc7ab34ea",
+      "runtime_path": "production/textures/TEX_URB_Plaster_Painted_001_Roughness.png",
+      "runtime_bytes": 1744329,
+      "runtime_sha256": "e1471cd5e9ad7e9bd14db2a3e587cb47ed7ac7ee4241e8ce58fcd5db1e53ffc4"
+    },
+    {
+      "channel": "AO",
+      "source_uri": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/painted_plaster_wall/painted_plaster_wall_ao_2k.png",
+      "source_bytes": 5607988,
+      "source_sha256": "36296ff55976d0890b1efdb657f9acce6360231afec2b3567b46bba1d9a5ffdc",
+      "runtime_path": "production/textures/TEX_URB_Plaster_Painted_001_AO.png",
+      "runtime_bytes": 2134929,
+      "runtime_sha256": "c8f133af67c91a4935a5ef26899f8ee50bf8743b27c1b1b35eb1bd00dd08eaa5"
+    },
+    {
+      "channel": "Displacement",
+      "source_uri": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/painted_plaster_wall/painted_plaster_wall_disp_2k.png",
+      "source_bytes": 6821414,
+      "source_sha256": "d06ef5198c90a6d2bd0cbecb2b15bdbcb572d43c06c5ca2f7ca792dff120ffbb",
+      "runtime_path": "production/textures/TEX_URB_Plaster_Painted_001_HeightSource16.png",
+      "runtime_bytes": 6749566,
+      "runtime_sha256": "a0d14e98958dd64b0432478dc36f8c65f1f8687b68734cfc6ddcd03615ad692e"
+    }
+  ],
+  "native_material_sha256": "26d578b455fe25fac66845f48184ff9fc1feebe3e50d87ef43a67c023fd3e631",
+  "held": "Four original import sidecar UIDs are not hashed-identical restores at this checkpoint; reimport guarded separately. Do not count again."
+}
