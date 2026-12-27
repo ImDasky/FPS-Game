@@ -1,0 +1,43 @@
+[
+  {
+    "tier": "Near",
+    "file": "Serrin_NormalNearMatchedGL.png",
+    "sha256": "e891f9e4d6e16a42055926e068209b6b108fd9d938f913016db903a9d3f14979",
+    "bytes": 2694831,
+    "sampled_actual_triangular_surface_points": 2457600,
+    "p50_p95_p99_max_residual_reconstruction_error_degrees": [
+      0.17872423249913835,
+      0.26944120412422157,
+      0.29654955111305414,
+      0.3745819869914733
+    ],
+    "p50_p95_p99_max_wrong_full_normal_on_actual_geometry_degrees": [
+      1.36147010484101,
+      8.53283640886444,
+      14.01414640251927,
+      38.33686325104202
+    ],
+    "native_transfer": "Analytical source TBN/geometry. Native Godot array correspondence checked separately; no claims about GPU pixels."
+  },
+  {
+    "tier": "Far",
+    "file": "Serrin_NormalFarMatchedGL.png",
+    "sha256": "8a087584783e04c2262471bbbdbe1f5ea88f782a6981d6bec61202572ee95a8f",
+    "bytes": 2705927,
+    "sampled_actual_triangular_surface_points": 2457600,
+    "p50_p95_p99_max_residual_reconstruction_error_degrees": [
+      0.16420930159855696,
+      0.25981125236027697,
+      0.2913648246735054,
+      0.3625605503236904
+    ],
+    "p50_p95_p99_max_wrong_full_normal_on_actual_geometry_degrees": [
+      0.31944521306129503,
+      2.104706614831349,
+      5.802860247485901,
+      21.027552621143137
+    ],
+    "native_transfer": "Analytical source TBN/geometry. Native Godot array correspondence checked separately; no claims about GPU pixels.",
+    "actual_triangle_raster_samples": 2457600
+  }
+]

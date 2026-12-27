@@ -1,0 +1,191 @@
+{
+  "01-actual-player-distance": {
+    "sha256": "63d4e6cd79bb975d2eb89415f9edcd478e85932e8e5a02226e5c81a2e61108f6",
+    "bytes": 485515,
+    "source": "Blender 4.3.2 Cycles CPU from actual imported Godot point/normal/UV/index arrays; no native GPU or game screenshots",
+    "actual_corner_transfer": "actual-corner-transfer.json",
+    "source_mesh": "Near",
+    "no_textures_or_maps": false,
+    "camera_m": [
+      0.392,
+      -0.83,
+      0.325
+    ],
+    "look_at_m": [
+      0.38,
+      0,
+      0.261
+    ],
+    "distance_m": 0.8325502936351429,
+    "focal_mm": 34,
+    "lighting": "neutral",
+    "samples_max": 64,
+    "pixels": [
+      720,
+      540
+    ],
+    "note": "Whole usable panel, 0.84 m lens-to-target. Active actual native near mesh, concrete pigment and corrected near roughness/normal."
+  },
+  "02-actual-grazing-seam": {
+    "sha256": "be300c9c845b2b069742d1f237d14fa019a6871c83b67afcef4153284b6f33b3",
+    "bytes": 463027,
+    "source": "Blender 4.3.2 Cycles CPU from actual imported Godot point/normal/UV/index arrays; no native GPU or game screenshots",
+    "actual_corner_transfer": "actual-corner-transfer.json",
+    "source_mesh": "Near",
+    "no_textures_or_maps": false,
+    "camera_m": [
+      0.232,
+      -0.175,
+      0.47
+    ],
+    "look_at_m": [
+      0.265,
+      0.0,
+      0.397
+    ],
+    "distance_m": 0.1924655701209601,
+    "focal_mm": 38,
+    "lighting": "rake",
+    "samples_max": 64,
+    "pixels": [
+      720,
+      540
+    ],
+    "note": "Actual first joint and adjacent grain, viewing-distance 0.192 m, natural mineral response."
+  },
+  "03-clay-actual-rake": {
+    "sha256": "11db2fa2a5f35610527fc30d5ee4ce934dacb98d833547128ee92e39f9d9fc45",
+    "bytes": 344994,
+    "source": "Blender 4.3.2 Cycles CPU from actual imported Godot point/normal/UV/index arrays; no native GPU or game screenshots",
+    "actual_corner_transfer": "actual-corner-transfer.json",
+    "source_mesh": "Near",
+    "no_textures_or_maps": true,
+    "camera_m": [
+      0.232,
+      -0.175,
+      0.47
+    ],
+    "look_at_m": [
+      0.265,
+      0.0,
+      0.397
+    ],
+    "distance_m": 0.1924655701209601,
+    "focal_mm": 38,
+    "lighting": "rake",
+    "samples_max": 64,
+    "pixels": [
+      720,
+      540
+    ],
+    "note": "Exact camera/light for 04: uniform clay only, no textures or normal maps."
+  },
+  "04-clay-flat-control": {
+    "sha256": "1d006d4b95c3ac31443ce6b92497b64fff083a3b328bbc5350a822009a73c9dc",
+    "bytes": 307766,
+    "source": "Blender 4.3.2 Cycles CPU from actual imported Godot point/normal/UV/index arrays; no native GPU or game screenshots",
+    "actual_corner_transfer": "actual-corner-transfer.json",
+    "source_mesh": "FlatControl",
+    "no_textures_or_maps": true,
+    "camera_m": [
+      0.232,
+      -0.175,
+      0.47
+    ],
+    "look_at_m": [
+      0.265,
+      0.0,
+      0.397
+    ],
+    "distance_m": 0.1924655701209601,
+    "focal_mm": 38,
+    "lighting": "rake",
+    "samples_max": 64,
+    "pixels": [
+      720,
+      540
+    ],
+    "note": "Identical camera/light/clay; deliberate native planar-front negative, same footprint and thickness."
+  },
+  "05-clay-reverse": {
+    "sha256": "8dee4cc78aaaf01147af2711350af37f3cb7bc2b4efd40bf98e1df56d468687f",
+    "bytes": 345470,
+    "source": "Blender 4.3.2 Cycles CPU from actual imported Godot point/normal/UV/index arrays; no native GPU or game screenshots",
+    "actual_corner_transfer": "actual-corner-transfer.json",
+    "source_mesh": "Near",
+    "no_textures_or_maps": true,
+    "camera_m": [
+      0.232,
+      -0.175,
+      0.47
+    ],
+    "look_at_m": [
+      0.265,
+      0.0,
+      0.397
+    ],
+    "distance_m": 0.1924655701209601,
+    "focal_mm": 38,
+    "lighting": "reverse",
+    "samples_max": 64,
+    "pixels": [
+      720,
+      540
+    ],
+    "note": "Same geometry/eye, deliberately reversed directional source."
+  },
+  "06-lower-seam-alternate": {
+    "sha256": "b8c32f73ee0307b9bcf954c8f56939b7ecc2d5b4e8be01d533e97bf5ff4bf1ac",
+    "bytes": 482458,
+    "source": "Blender 4.3.2 Cycles CPU from actual imported Godot point/normal/UV/index arrays; no native GPU or game screenshots",
+    "actual_corner_transfer": "actual-corner-transfer.json",
+    "source_mesh": "Near",
+    "no_textures_or_maps": false,
+    "camera_m": [
+      0.591,
+      -0.248,
+      0.176
+    ],
+    "look_at_m": [
+      0.58,
+      0,
+      0.15
+    ],
+    "distance_m": 0.24960168142939793,
+    "focal_mm": 35,
+    "lighting": "low",
+    "samples_max": 64,
+    "pixels": [
+      720,
+      540
+    ],
+    "note": "Separate lower two-board junction, 0.25 m source-only local view."
+  },
+  "07-distance-far": {
+    "sha256": "cdf7f5fe2130eee3bc05bca1006dd28ff4cafea689f8b9ac499ad8065e8b1021",
+    "bytes": 484691,
+    "source": "Blender 4.3.2 Cycles CPU from actual imported Godot point/normal/UV/index arrays; no native GPU or game screenshots",
+    "actual_corner_transfer": "actual-corner-transfer.json",
+    "source_mesh": "Far",
+    "no_textures_or_maps": false,
+    "camera_m": [
+      0.392,
+      -0.83,
+      0.325
+    ],
+    "look_at_m": [
+      0.38,
+      0,
+      0.261
+    ],
+    "distance_m": 0.8325502936351429,
+    "focal_mm": 34,
+    "lighting": "neutral",
+    "samples_max": 64,
+    "pixels": [
+      720,
+      540
+    ],
+    "note": "Same neutral overview of the actual reduced 8,848-triangle tier, with independently compensated optics. Only this inherited descriptive caption was corrected; pixels are unchanged."
+  }
+}

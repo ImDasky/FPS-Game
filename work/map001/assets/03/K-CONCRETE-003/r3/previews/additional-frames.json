@@ -1,0 +1,98 @@
+{
+  "08-actual-four-adjoining-panels": {
+    "sha256": "c84eabc7f485bd702abbca40bf413c0a421c357999dbd65807fbe5e689e67585",
+    "bytes": 468077,
+    "source": "Blender 4.3.2 Cycles CPU; native Godot 4.8 geometry/UV/normals; not Godot GPU/map pixels.",
+    "source_mesh": "2 \u00d7 Near + 2 \u00d7 Far, canonical tiles",
+    "scope": "Four actual identical-skin 768\u00d7512 mm instances arranged checkerwise by LOD. No UV phasing, tint variation, retouching, cover or repeat suppression. Intended to expose real larger-scale repeat behavior.",
+    "camera_m": [
+      0.785,
+      -1.65,
+      0.615
+    ],
+    "look_at_m": [
+      0.768,
+      0,
+      0.512
+    ],
+    "focal_length_mm": 33,
+    "light": "neutral",
+    "max_path_samples": 64,
+    "resolution_px": [
+      720,
+      540
+    ]
+  },
+  "09-coated-flat-optical-control": {
+    "sha256": "23801dc7fde930a3f2bbdf13f5fd3c92cd09cd32e6291de507f8b024d79d1373",
+    "bytes": 461480,
+    "source": "Blender 4.3.2 Cycles CPU; native Godot 4.8 geometry/UV/normals; not Godot GPU/map pixels.",
+    "source_mesh": "FlatControl with production flat/full tangent optics",
+    "scope": "Same close camera and lighting as 02; coated flat negative, not uniform clay and not a displaced wall.",
+    "camera_m": [
+      0.232,
+      -0.175,
+      0.47
+    ],
+    "look_at_m": [
+      0.265,
+      0,
+      0.397
+    ],
+    "focal_length_mm": 38,
+    "light": "rake",
+    "max_path_samples": 64,
+    "resolution_px": [
+      720,
+      540
+    ]
+  },
+  "10-godot-sphere-neutral": {
+    "sha256": "23e93e412c5f116206e1e185bbd68ac9e1a844e10550826b9764b568cd3636a8",
+    "bytes": 413876,
+    "source": "Blender 4.3.2 Cycles CPU; native Godot 4.8 geometry/UV/normals; not Godot GPU/map pixels.",
+    "source_mesh": "Godot SphereMesh plus actual production Flat material",
+    "scope": "Material response only; equator physical 768 mm circumference, UV compresses at poles. This display mesh contains no board-profile displacement.",
+    "camera_m": [
+      0.103,
+      -0.462,
+      0.085
+    ],
+    "look_at_m": [
+      0,
+      0,
+      0
+    ],
+    "focal_length_mm": 43,
+    "light": "neutral",
+    "max_path_samples": 64,
+    "resolution_px": [
+      720,
+      540
+    ]
+  },
+  "11-godot-sphere-rake": {
+    "sha256": "8c1a61c5573364e771fd09f3c090a949e88d8b28f7cdcf559e4fb4e5d7a1344f",
+    "bytes": 401944,
+    "source": "Blender 4.3.2 Cycles CPU; native Godot 4.8 geometry/UV/normals; not Godot GPU/map pixels.",
+    "source_mesh": "Godot SphereMesh plus actual production Flat material",
+    "scope": "Material response only; equator physical 768 mm circumference, UV compresses at poles. This display mesh contains no board-profile displacement.",
+    "camera_m": [
+      0.103,
+      -0.462,
+      0.085
+    ],
+    "look_at_m": [
+      0,
+      0,
+      0
+    ],
+    "focal_length_mm": 43,
+    "light": "rake",
+    "max_path_samples": 64,
+    "resolution_px": [
+      720,
+      540
+    ]
+  }
+}
