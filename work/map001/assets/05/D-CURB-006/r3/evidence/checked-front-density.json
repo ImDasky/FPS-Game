@@ -1,0 +1,85 @@
+{
+  "scope": "Face-corner identity + actual source texel-density on the twelve original lower fronts. New correction from the old R1 branch, not a recovery of historical R2. No grade, pixels or GPU implied.",
+  "tiers": {
+    "Near": {
+      "old_file_sha": "235603b9819d20d8a053e0340dc170b3a197098ecc31cbc9219b927ccdf1407a",
+      "new_file_sha": "178da6823e86186d1a831be6836027e11a541fbfe597f6b40cf0bb472b2c55ef",
+      "all_face_triangles": 19888,
+      "unchanged_nonfront_faces": 18182,
+      "front_triangles": 1706,
+      "lower_triangles_in_negative_control": 878,
+      "twelve_groups": {
+        "Existing_sett_01": 144,
+        "Existing_sett_02": 136,
+        "Existing_sett_03": 148,
+        "Existing_sett_04": 124,
+        "Existing_sett_05": 144,
+        "Existing_sett_06": 174,
+        "Existing_sett_07": 140,
+        "Existing_sett_08": 144,
+        "Existing_sett_09": 132,
+        "Existing_sett_10": 136,
+        "Existing_sett_11": 140,
+        "Existing_sett_12": 144
+      },
+      "old_lower_v_pixels_per_m_range": [
+        362.11713114754065,
+        362.1171311475412
+      ],
+      "new_full_front_v_pixels_per_m_range": [
+        1023.9978830895989,
+        1024.0015258136152
+      ],
+      "new_u_pixels_per_m_range": [
+        1023.984000000571,
+        1024.03423031827
+      ],
+      "upper_lip_verified_vertices": 451,
+      "worst_original_to_new_lip_register_error_px": 0.0,
+      "minimum_to_atlas_cell_border_px": 12.28799615999992
+    },
+    "Far": {
+      "old_file_sha": "f8d66d647836ac55cf6ceafd8b531b1537dd70ac9afa9f9c827a47ca9e44ee78",
+      "new_file_sha": "a23074ac7c19bb2976c10b03455a339b299386a4db0f749d3139d563a6ff0b34",
+      "all_face_triangles": 4934,
+      "unchanged_nonfront_faces": 4236,
+      "front_triangles": 698,
+      "lower_triangles_in_negative_control": 354,
+      "twelve_groups": {
+        "Existing_sett_01": 60,
+        "Existing_sett_02": 56,
+        "Existing_sett_03": 56,
+        "Existing_sett_04": 56,
+        "Existing_sett_05": 60,
+        "Existing_sett_06": 62,
+        "Existing_sett_07": 60,
+        "Existing_sett_08": 60,
+        "Existing_sett_09": 56,
+        "Existing_sett_10": 56,
+        "Existing_sett_11": 56,
+        "Existing_sett_12": 60
+      },
+      "old_lower_v_pixels_per_m_range": [
+        362.11713114754065,
+        362.1171311475412
+      ],
+      "new_full_front_v_pixels_per_m_range": [
+        1023.9979599696786,
+        1024.001528536824
+      ],
+      "new_u_pixels_per_m_range": [
+        1023.984000000571,
+        1024.0170344156454
+      ],
+      "upper_lip_verified_vertices": 189,
+      "worst_original_to_new_lip_register_error_px": 0.0,
+      "minimum_to_atlas_cell_border_px": 12.28799615999992
+    }
+  },
+  "unchanged": {
+    "CroppedDutchman-Near.obj": "cf7467b9724579e1aef3e19e59aa2c4c0053d5f63c0733c17d08353de6787fd6",
+    "SeatedJoints-Near.obj": "84d8441ffd05fe03e3d822203b1b191175aadef8f4212935267ea7520669478b",
+    "CroppedDutchman-Far.obj": "495004be51bd5cace4a6ea7986aa4e7d205d65ed174f216e03186f319141733a",
+    "SeatedJoints-Far.obj": "3fa273ca6d650ee4e39eb65bee38de77d8b5f5db3631d902d5478c00145aedda"
+  }
+}
