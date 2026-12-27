@@ -1,0 +1,66 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="Material" path="materials/Face.tres" id="Face"]
+[ext_resource type="Material" path="materials/Reverse.tres" id="Reverse"]
+[ext_resource type="Material" path="materials/Core.tres" id="Core"]
+[ext_resource type="Material" path="materials/Adhesive.tres" id="Adhesive"]
+[ext_resource type="ArrayMesh" path="meshes/Near_Face.obj" id="Near_Face"]
+[ext_resource type="ArrayMesh" path="meshes/Near_Reverse.obj" id="Near_Reverse"]
+[ext_resource type="ArrayMesh" path="meshes/Near_Core.obj" id="Near_Core"]
+[ext_resource type="ArrayMesh" path="meshes/Near_Adhesive.obj" id="Near_Adhesive"]
+[ext_resource type="ArrayMesh" path="meshes/Far_Face.obj" id="Far_Face"]
+[ext_resource type="ArrayMesh" path="meshes/Far_Reverse.obj" id="Far_Reverse"]
+[ext_resource type="ArrayMesh" path="meshes/Far_Core.obj" id="Far_Core"]
+[ext_resource type="ArrayMesh" path="meshes/Far_Adhesive.obj" id="Far_Adhesive"]
+
+[node name="Mallow_Collapsed_Produce_End" type="Node3D"]
+metadata/asset_id = "F-DAMAGED_CARDBOARD-003"
+metadata/use = "Dry flattened paper produce-container end; loose passive floor decoration only"
+
+[node name="Near_Face" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near_Face")
+material_override = ExtResource("Face")
+visibility_range_begin = 0.0
+visibility_range_end = 3.4
+
+[node name="Near_Reverse" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near_Reverse")
+material_override = ExtResource("Reverse")
+visibility_range_begin = 0.0
+visibility_range_end = 3.4
+
+[node name="Near_Core" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near_Core")
+material_override = ExtResource("Core")
+visibility_range_begin = 0.0
+visibility_range_end = 3.4
+
+[node name="Near_Adhesive" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near_Adhesive")
+material_override = ExtResource("Adhesive")
+visibility_range_begin = 0.0
+visibility_range_end = 3.4
+
+[node name="Far_Face" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far_Face")
+material_override = ExtResource("Face")
+visibility_range_begin = 3.4
+visibility_range_end = 18.0
+
+[node name="Far_Reverse" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far_Reverse")
+material_override = ExtResource("Reverse")
+visibility_range_begin = 3.4
+visibility_range_end = 18.0
+
+[node name="Far_Core" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far_Core")
+material_override = ExtResource("Core")
+visibility_range_begin = 3.4
+visibility_range_end = 18.0
+
+[node name="Far_Adhesive" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far_Adhesive")
+material_override = ExtResource("Adhesive")
+visibility_range_begin = 3.4
+visibility_range_end = 18.0
