@@ -1246,7 +1246,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "VALIDATING",
+    "current_status": "REVISION_REQUIRED",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -1275,6 +1275,11 @@
         "at": "2026-12-26T16:29Z",
         "event": "VALIDATING",
         "note": "Original tiled mirror washroom bay actual 28 mesh source checkpoint fully preserved including two original held sill UV meshes, later R3 corrects real lip fit: 94 native, 603 actual seat samples/tier, 0 >0.12 mm intrusions; actual 16-bit relief, 50MB decoded RGB8 same. R3 source/visual pending full freeze."
+      },
+      {
+        "at": "2026-12-27T16:00Z",
+        "event": "REVISION_REQUIRED",
+        "note": "Reset lost R3 actual source. New independently authored R4 exact core/native source committed; 113 headless and 1312 physical seats per LOD. Actual first mirror CPU failure held; R4.1 physical interface correction underway."
       }
     ],
     "source_paths": [],
@@ -1292,7 +1297,7 @@
     "validation_status": "R3_NATIVE94_PHYSICAL_SEAT603_ART_PENDING",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": "6aba179c083ba6ecb1dc8358c990844e52f9400e",
+    "git_commit": "dcc669e27b27adf5709cffc09079441b71a6cfdd",
     "licensing_provenance": null,
     "usage_instructions": null,
     "revision_history": []
