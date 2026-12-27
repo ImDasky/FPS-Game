@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://D-SIDEWALK-001.tscn" id="r4"]
+[ext_resource type="PackedScene" path="res://Map001/Props/B-PLANTER-003/PF_OstraCourtyardPlanter.tscn" id="ostra"]
+[ext_resource type="PackedScene" path="res://Map001/Props/B-BENCH-003/PF_SilvoCourtyardBench.tscn" id="silvo"]
+
+[node name="VerifiedCourtTest" type="Node3D"]
+metadata/scope = "Local detached two-prop R4 contact fixture, not approved Map001 placement."
+
+[node name="Sidewalk" parent="." instance=ExtResource("r4")]
+
+[node name="Ostra" parent="." instance=ExtResource("ostra")]
+transform = Transform3D(0.999999408529, 0.001087631492, 0.000000000000, -0.001087631491, 0.999999408042, 0.000031194189, 0.000000033928, -0.000031194171, 0.999999999513, 1.700000000000, 0.100373375090, -0.310000000000)
+
+[node name="Silvo" parent="." instance=ExtResource("silvo")]
+transform = Transform3D(0.000000218636, -0.000492790402, 0.999999878579, -0.000443668762, 0.999999780158, 0.000492790451, -0.999999901579, -0.000443668815, 0.000000000000, 1.281428571429, 0.100037386330, -2.320000000000)

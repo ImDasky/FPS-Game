@@ -1,0 +1,15 @@
+# Actual two-prop receiving fixture — 2026-12-27
+
+This detached Godot 4.8 Compatibility test places the original Ostra (B-PLANTER-003 R1) and Silvo (B-BENCH-003 R1) on the real D-SIDEWALK-001 R4 panels. This is a **new** reproducible pose after interruption, not the lost historical placement, not a claim of full Map001 integration, and not new inventory.
+
+## Inputs
+Use a clean Godot host with unchanged `res://Map001/Props/B-PLANTER-003/`, `res://Map001/Props/B-BENCH-003/`, and `res://Map001/Props/C-TABLE-003/` (Silvo's shared Wood092 originals and Sella end grain). The pinned native source manifests in the integration branch are the authority. Mount the original R4 D-SIDEWALK-001 Near/Far GLBs and `D-SIDEWALK-001.tscn` in the host root as the actual scene references; also provide `sidewalk_lod.gd`, its concrete/joint material resources and source textures at the URLs declared by those resources. Do not replace missing GLBs with a flat box. A saved Git LFS pointer is not a GLB. Exact native mesh SHA256s, as read by the verifier, are in `new-two-prop-R4-contact.json`.
+
+## Reproduce
+1. Copy the test scene and GDScript verifier to the root of the detached host; do not overwrite original project settings.
+2. Fit test: `python3 fit_actual_court.py <original-R4-GLB-dir> <host> <report-dir>` (NumPy). The output is a new holdout survey of the true source meshes in metres, converted to millimetres in the report.
+3. `godot --headless --editor --import --path <host>`, then `godot --headless --path <host> --script res://verify_court_native.gd -- <absolute-native-report.json>`. The test loads the actual Near/Far surfaces, not the simplified sidewalk collider. Intentional +6 mm lifts and the incorrect perfectly level grade must be caught.
+4. The optional Blender preview has **no textures, normal maps or displacement shaders**. It displays the genuine native Near meshes with neutral clay, a studio backdrop and studio lighting: `blender -b -t 2 -P render_actual_clay.py -- <host> <contact-json> <png>`. This is CPU source inspection, not Godot-rendered gameplay. With this Blender build OpenImageDenoise is unavailable, so the supplied renderer disables denoising rather than claiming a denoised output.
+
+## Result
+Both rigid transforms were independently selected on non-overlapping parts of the slab; neither prop, its shaders, the underlying walking proxy, nor original street geometry was changed. Each candidate came from 72 discrete poses; solver fit used 99 stations per planter tier and 68 per bench tier. Unused positions (291 and 292 per prop tier, respectively) were checked with both receiver LODs. Independently, Godot's native imported triangle data passed 36/36 assertions and 312 distinct source/receiver/station intersection comparisons across all four LOD combinations per prop. In Godot the largest absolute contact separation measured 0.0231 mm (Ostra) and 0.0890 mm (Silvo). Flat-collider-only placement errs by around 0.5 mm, and all +6 mm controls fail the fit. These numerical bounds describe these isolated sampled surfaces, not load-bearing engineering, target-device performance, or completed-map placement.
