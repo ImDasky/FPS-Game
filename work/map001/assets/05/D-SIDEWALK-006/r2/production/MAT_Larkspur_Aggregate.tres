@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" load_steps=4 format=3]
+[ext_resource type="Texture2D" path="res://larkspur/maps/aggregate-color.png" id="c"]
+[ext_resource type="Texture2D" path="res://larkspur/maps/aggregate-normalgl.png" id="n"]
+[ext_resource type="Texture2D" path="res://larkspur/maps/aggregate-orm.png" id="o"]
+[resource]
+albedo_texture = ExtResource("c")
+metallic = 0.0
+roughness_texture = ExtResource("o")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_scale = 0.72
+normal_texture = ExtResource("n")
+ao_enabled = true
+ao_texture = ExtResource("o")
+ao_texture_channel = 0
+texture_repeat = false

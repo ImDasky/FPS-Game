@@ -1,0 +1,144 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://larkspur/CastField-Near.obj" id="CastFieldNear"]
+[ext_resource type="ArrayMesh" path="res://larkspur/CastField-Far.obj" id="CastFieldFar"]
+[ext_resource type="Material" path="res://MAT_URB_Sidewalk_ConcreteShared.tres" id="MCastField"]
+[ext_resource type="ArrayMesh" path="res://larkspur/SeatedJoints-Near.obj" id="SeatedJointsNear"]
+[ext_resource type="ArrayMesh" path="res://larkspur/SeatedJoints-Far.obj" id="SeatedJointsFar"]
+[ext_resource type="Material" path="res://MAT_URB_Sidewalk_Joint.tres" id="MSeatedJoints"]
+[ext_resource type="ArrayMesh" path="res://larkspur/OldPatch-Near.obj" id="OldPatchNear"]
+[ext_resource type="ArrayMesh" path="res://larkspur/OldPatch-Far.obj" id="OldPatchFar"]
+[ext_resource type="Material" path="res://larkspur/MAT_Larkspur_BondedPatch.tres" id="MOldPatch"]
+[ext_resource type="ArrayMesh" path="res://larkspur/GalvanizedRim-Near.obj" id="GalvanizedRimNear"]
+[ext_resource type="ArrayMesh" path="res://larkspur/GalvanizedRim-Far.obj" id="GalvanizedRimFar"]
+[ext_resource type="Material" path="res://MAT_URB_Zinc_Weathered_001.tres" id="MGalvanizedRim"]
+[ext_resource type="ArrayMesh" path="res://larkspur/RemovableAggregate-Near.tres" id="RemovableAggregateNear"]
+[ext_resource type="ArrayMesh" path="res://larkspur/RemovableAggregate-Far.tres" id="RemovableAggregateFar"]
+[ext_resource type="Material" path="res://larkspur/MAT_Larkspur_Aggregate.tres" id="MRemovableAggregate"]
+[ext_resource type="ArrayMesh" path="res://larkspur/LidSockets-Near.tres" id="LidSocketsNear"]
+[ext_resource type="ArrayMesh" path="res://larkspur/LidSockets-Far.tres" id="LidSocketsFar"]
+[ext_resource type="Material" path="res://MAT_URB_Zinc_Weathered_001.tres" id="MLidSockets"]
+
+[sub_resource type="BoxShape3D" id="WestWalk"]
+size = Vector3(0.6004500, 0.1300000, 4.0000000)
+
+[sub_resource type="BoxShape3D" id="EastWalk"]
+size = Vector3(0.5404500, 0.1300000, 4.0000000)
+
+[sub_resource type="BoxShape3D" id="NorthWalk"]
+size = Vector3(0.6591000, 0.1300000, 2.5844500)
+
+[sub_resource type="BoxShape3D" id="SouthWalk"]
+size = Vector3(0.6591000, 0.1300000, 0.6644500)
+
+[sub_resource type="BoxShape3D" id="SleeveBase"]
+size = Vector3(0.6591000, 0.0040000, 0.7511000)
+
+[sub_resource type="BoxShape3D" id="LidProxy"]
+size = Vector3(0.6591000, 0.0267000, 0.7511000)
+
+[node name="LarkspurCourtInspectionBay" type="Node3D"]
+
+[node name="Near" type="Node3D" parent="."]
+
+[node name="CastField" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("CastFieldNear")
+material_override = ExtResource("MCastField")
+visibility_range_begin = 0.0
+visibility_range_end = 13.0
+
+[node name="SeatedJoints" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("SeatedJointsNear")
+material_override = ExtResource("MSeatedJoints")
+visibility_range_begin = 0.0
+visibility_range_end = 13.0
+
+[node name="OldPatch" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("OldPatchNear")
+material_override = ExtResource("MOldPatch")
+visibility_range_begin = 0.0
+visibility_range_end = 13.0
+
+[node name="GalvanizedRim" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("GalvanizedRimNear")
+material_override = ExtResource("MGalvanizedRim")
+visibility_range_begin = 0.0
+visibility_range_end = 13.0
+
+[node name="RemovableAggregate" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("RemovableAggregateNear")
+material_override = ExtResource("MRemovableAggregate")
+visibility_range_begin = 0.0
+visibility_range_end = 13.0
+
+[node name="LidSockets" type="MeshInstance3D" parent="Near/RemovableAggregate"]
+mesh = ExtResource("LidSocketsNear")
+material_override = ExtResource("MLidSockets")
+visibility_range_begin = 0.0
+visibility_range_end = 13.0
+
+[node name="Far" type="Node3D" parent="."]
+
+[node name="CastField" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("CastFieldFar")
+material_override = ExtResource("MCastField")
+visibility_range_begin = 13.0
+visibility_range_end = 85.0
+
+[node name="SeatedJoints" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("SeatedJointsFar")
+material_override = ExtResource("MSeatedJoints")
+visibility_range_begin = 13.0
+visibility_range_end = 85.0
+
+[node name="OldPatch" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("OldPatchFar")
+material_override = ExtResource("MOldPatch")
+visibility_range_begin = 13.0
+visibility_range_end = 85.0
+
+[node name="GalvanizedRim" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("GalvanizedRimFar")
+material_override = ExtResource("MGalvanizedRim")
+visibility_range_begin = 13.0
+visibility_range_end = 85.0
+
+[node name="RemovableAggregate" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("RemovableAggregateFar")
+material_override = ExtResource("MRemovableAggregate")
+visibility_range_begin = 13.0
+visibility_range_end = 85.0
+
+[node name="LidSockets" type="MeshInstance3D" parent="Far/RemovableAggregate"]
+mesh = ExtResource("LidSocketsFar")
+material_override = ExtResource("MLidSockets")
+visibility_range_begin = 13.0
+visibility_range_end = 85.0
+
+[node name="WalkingField" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="WestWalk" type="CollisionShape3D" parent="WalkingField"]
+position = Vector3(0.5002250, 0.0350000, -2.0000000)
+shape = SubResource("WestWalk")
+
+[node name="EastWalk" type="CollisionShape3D" parent="WalkingField"]
+position = Vector3(1.7297750, 0.0350000, -2.0000000)
+shape = SubResource("EastWalk")
+
+[node name="NorthWalk" type="CollisionShape3D" parent="WalkingField"]
+position = Vector3(1.1300000, 0.0350000, -1.2922250)
+shape = SubResource("NorthWalk")
+
+[node name="SouthWalk" type="CollisionShape3D" parent="WalkingField"]
+position = Vector3(1.1300000, 0.0350000, -3.6677750)
+shape = SubResource("SouthWalk")
+
+[node name="SleeveBase" type="CollisionShape3D" parent="WalkingField"]
+position = Vector3(1.1300000, 0.0500000, -2.9600000)
+shape = SubResource("SleeveBase")
+
+[node name="LidProxy" type="CollisionShape3D" parent="WalkingField"]
+position = Vector3(1.1300000, 0.0849500, -2.9600000)
+shape = SubResource("LidProxy")

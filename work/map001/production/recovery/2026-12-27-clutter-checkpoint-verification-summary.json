@@ -1,0 +1,118 @@
+{
+  "branch": "production/map001/integration",
+  "asof": "2026-12-27T16:20:55.415739+00:00",
+  "meaning": "Independent per-member ordinary Git downloads and SHA-256 comparisons at named pins. Not a complete project/component inventory, not 9 assets, not a count of approved/integrated assets. A package can have the same payload in multiple revisions.",
+  "revisions": [
+    {
+      "name": "Harrow",
+      "asset_id": "F-DAMAGED_CARDBOARD-002",
+      "revision": "R4",
+      "verified_input_pin": "32f4bb0328599ca4488195dfbf4dc8b97d6d36f6",
+      "actual_matching_members": 80,
+      "actual_payload_bytes_counting_revisions": 9558846,
+      "receipt": "clutter-remote-byte-audit-with-Bracken-R1.json",
+      "receipt_sha256": "c4b15f7cb2afd1726c1d6888cef0e48dfc49d45e55f36b0009a932312e08f460"
+    },
+    {
+      "name": "Halden",
+      "asset_id": "F-TWISTED_METAL-002",
+      "revision": "R1",
+      "verified_input_pin": "32f4bb0328599ca4488195dfbf4dc8b97d6d36f6",
+      "actual_matching_members": 43,
+      "actual_payload_bytes_counting_revisions": 4180001,
+      "receipt": "clutter-remote-byte-audit-with-Bracken-R1.json",
+      "receipt_sha256": "c4b15f7cb2afd1726c1d6888cef0e48dfc49d45e55f36b0009a932312e08f460"
+    },
+    {
+      "name": "Bracken",
+      "asset_id": "F-BRICK-003",
+      "revision": "R2",
+      "verified_input_pin": "32f4bb0328599ca4488195dfbf4dc8b97d6d36f6",
+      "actual_matching_members": 53,
+      "actual_payload_bytes_counting_revisions": 1113306,
+      "receipt": "clutter-remote-byte-audit-with-Bracken-R1.json",
+      "receipt_sha256": "c4b15f7cb2afd1726c1d6888cef0e48dfc49d45e55f36b0009a932312e08f460"
+    },
+    {
+      "name": "BrackenR1",
+      "asset_id": "F-BRICK-003",
+      "revision": "R1",
+      "verified_input_pin": "32f4bb0328599ca4488195dfbf4dc8b97d6d36f6",
+      "actual_matching_members": 48,
+      "actual_payload_bytes_counting_revisions": 1345960,
+      "receipt": "clutter-remote-byte-audit-with-Bracken-R1.json",
+      "receipt_sha256": "c4b15f7cb2afd1726c1d6888cef0e48dfc49d45e55f36b0009a932312e08f460"
+    },
+    {
+      "name": "Mallow",
+      "asset_id": "F-DAMAGED_CARDBOARD-003",
+      "revision": "original source-first 52 of 53",
+      "verified_input_pin": "1560d4e3e4d678f300c5a9e3c0b3925e36022170",
+      "actual_matching_members": 52,
+      "actual_payload_bytes_counting_revisions": 9640714,
+      "receipt": "reaudit-mallow-original-52.json",
+      "receipt_sha256": "83c58c276f40cd171807e219059ab175d83b011f61fc2548f06514031cac7fae"
+    },
+    {
+      "name": "Mallow",
+      "asset_id": "F-DAMAGED_CARDBOARD-003",
+      "revision": "R2",
+      "verified_input_pin": "0104f81a280f4696173d911a09e63f9f7b1ce044",
+      "actual_matching_members": 57,
+      "actual_payload_bytes_counting_revisions": 10249955,
+      "receipt": "reaudit-mallow-r2.json",
+      "receipt_sha256": "1e69caa1c33d9f797df3d8e634831f974b8468aa4ef4898087e5bebdc13abcaf"
+    },
+    {
+      "name": "Comber",
+      "asset_id": "F-GLASS_PILE-002",
+      "revision": "initial source",
+      "verified_input_pin": "628df277c63ee80e36486ec0ce3eb7be69e178e4",
+      "actual_matching_members": 22,
+      "actual_payload_bytes_counting_revisions": 1335475,
+      "receipt": "reaudit-comber-early-22.json",
+      "receipt_sha256": "5fb1fac1ceceb88b22e7f93a1fca58dc3d5020152ac4406d6de3eb5a6fdf3b40"
+    },
+    {
+      "name": "Comber",
+      "asset_id": "F-GLASS_PILE-002",
+      "revision": "R3",
+      "verified_input_pin": "7e89d1a91165a52f38818331bdf93dfd9841a718",
+      "actual_matching_members": 43,
+      "actual_payload_bytes_counting_revisions": 1434216,
+      "receipt": "reaudit-comber-r3.json",
+      "receipt_sha256": "1385b177d0fdb8d1e3c77ea44f78368413d3e3cb227730fc6ba32440a3ff0272"
+    },
+    {
+      "name": "Comber",
+      "asset_id": "F-GLASS_PILE-002",
+      "revision": "R4",
+      "verified_input_pin": "3b447dc945559f63d8f097ae27f409b22e8cbcda",
+      "actual_matching_members": 64,
+      "actual_payload_bytes_counting_revisions": 1546298,
+      "receipt": "reaudit-comber-r4.json",
+      "receipt_sha256": "6e5d2cd8e19b81199e71c3f24bb8ce649ce869aed02f26c6ae69f5d7ef3ff43a"
+    }
+  ],
+  "distinct_asset_ids": [
+    "F-BRICK-003",
+    "F-DAMAGED_CARDBOARD-002",
+    "F-DAMAGED_CARDBOARD-003",
+    "F-GLASS_PILE-002",
+    "F-TWISTED_METAL-002"
+  ],
+  "revision_count": 9,
+  "member_reads": 462,
+  "read_bytes_across_revisions": 40404771,
+  "distinct_git_blobs_in_these_reads": 346,
+  "bytes_deduplicated_by_actual_git_blob": 29634616,
+  "not_recovered_as_archived": [
+    "Mallow early 44,251-byte proof/Mallow-actual-form-and-sections.jpg (under r1 and source-first)",
+    "Historical Halden R2/R3(b); separately newly authored postreset-far-v1 is not same revision",
+    "Historical Bracken R3(b); separately newly authored postreset-bed-v1 is not same revision"
+  ],
+  "pending_new_handoffs_when_checked_at_1560d4e3": [
+    "Halden postreset-far-v1",
+    "Bracken postreset-bed-v1"
+  ]
+}

@@ -1,0 +1,708 @@
+{
+  "engine": "4.8-stable (official)",
+  "errors": [],
+  "materials": [
+    {
+      "held_visibility": "CPU resource load + material binding, not framebuffer proof",
+      "id": "K-CONCRETE-001",
+      "material": "MAT_URB_Concrete_Cast_001.tres",
+      "native_slots": [
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "24e535ec76e9ddf400abfaff32b07dac1509cde5eaf025b0abfd0cf85333c807",
+          "native_format": 4,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Concrete_Cast_001_BaseColor.png",
+          "role": "BaseColor",
+          "source_format": 4,
+          "uid": "uid://cn377y7ghfv5o"
+        },
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "aeb260a5159f6224ecc6005d4810a718e823a04309ae4fff880fc7233d056e2b",
+          "native_format": 4,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Concrete_Cast_001_NormalGL.png",
+          "role": "NormalGL",
+          "source_format": 4,
+          "uid": "uid://bhtgqoc8b0jwu"
+        },
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "f00c1807b2b6b255c1df55cfcc04c1b93a9e68206926772b6f6ae72cb6433f81",
+          "native_format": 0,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Concrete_Cast_001_Roughness.png",
+          "role": "Roughness",
+          "source_format": 0,
+          "uid": "uid://dmv3ko4lhyse5"
+        },
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "afe94041e37cbfef7fc9f842f87eaa0bd0ee54f4584ee3ee17ec9891bf8e9abb",
+          "native_format": 0,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Concrete_Cast_001_AO.png",
+          "role": "AO",
+          "source_format": 0,
+          "uid": "uid://dd6y6iifker36"
+        }
+      ]
+    },
+    {
+      "held_visibility": "CPU resource load + material binding, not framebuffer proof",
+      "id": "K-BRICK-001",
+      "material": "MAT_URB_Brick_Aged_001.tres",
+      "native_slots": [
+        {
+          "level0_rgba8_bytes": 8388608,
+          "level0_rgba8_sha256": "43da79f9ddff656fc0dfacdf42030a04c2f958c2e818828e58aae8c1023bfaf8",
+          "native_format": 4,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            1024
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Brick_Aged_001_BaseColor.png",
+          "role": "BaseColor",
+          "source_format": 4,
+          "uid": "uid://cux1f3yb0t7qf"
+        },
+        {
+          "level0_rgba8_bytes": 8388608,
+          "level0_rgba8_sha256": "2951dad09ca6af250459d9407c5f01dc6ab5f7be093dfedbf6fdd5c05b8aed14",
+          "native_format": 4,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            1024
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Brick_Aged_001_NormalGL.png",
+          "role": "NormalGL",
+          "source_format": 4,
+          "uid": "uid://koln2nu51afq"
+        },
+        {
+          "level0_rgba8_bytes": 8388608,
+          "level0_rgba8_sha256": "0b643482ee8f5e25b54010b8a0537fb2357629703bd62a2c5223482017574f9e",
+          "native_format": 0,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            1024
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Brick_Aged_001_Roughness.png",
+          "role": "Roughness",
+          "source_format": 0,
+          "uid": "uid://bbpxyxnawgiu7"
+        },
+        {
+          "level0_rgba8_bytes": 8388608,
+          "level0_rgba8_sha256": "b637444180596733c3068cd629c0478729fd5b6a09f1c5332fdf3a2a688c52f7",
+          "native_format": 0,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            1024
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Brick_Aged_001_AO.png",
+          "role": "AO",
+          "source_format": 0,
+          "uid": "uid://b0pfungcsi83d"
+        }
+      ]
+    },
+    {
+      "held_visibility": "CPU resource load + material binding, not framebuffer proof",
+      "id": "K-PLASTER-001",
+      "material": "MAT_URB_Plaster_Painted_001.tres",
+      "native_slots": [
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "4b6173b876b1027e42d948c6fb3045e8596409af20a7b3b1ad77f6d16d5121ac",
+          "native_format": 4,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Plaster_Painted_001_BaseColor.png",
+          "role": "BaseColor",
+          "source_format": 4,
+          "uid": "uid://dsjcbf7023kvb"
+        },
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "8424770415eb5e6457ae3440e54893b7c975198aff16ec0f193d701c96c92599",
+          "native_format": 4,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Plaster_Painted_001_NormalGL.png",
+          "role": "NormalGL",
+          "source_format": 4,
+          "uid": "uid://dq6h36ws0p11w"
+        },
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "94db3a00b102b842f91f7a9189e0d0c08b78339d34fa17cb6c2f86d6c72ab46d",
+          "native_format": 0,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Plaster_Painted_001_Roughness.png",
+          "role": "Roughness",
+          "source_format": 0,
+          "uid": "uid://burh4dem4bfmk"
+        },
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "0d6bc5c5e42dc74feb8b47701fab209aba70d7cbfee8e0ad8e94276021fa7bad",
+          "native_format": 0,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Plaster_Painted_001_AO.png",
+          "role": "AO",
+          "source_format": 0,
+          "uid": "uid://c4va8ypg66fhg"
+        }
+      ]
+    },
+    {
+      "held_visibility": "CPU resource load + material binding, not framebuffer proof",
+      "id": "K-CERAMIC_TILE-001",
+      "material": "MAT_URB_Ceramic_Warm_001.tres",
+      "native_slots": [
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "8330bb4133848ae042ee399cf3e2efa183a629c7bf7a570eaf2e5e0f07fb0a26",
+          "native_format": 4,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Ceramic_Warm_001_BaseColor.png",
+          "role": "BaseColor",
+          "source_format": 4,
+          "uid": "uid://d1qiatkvhcwj6"
+        },
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "95a2a73fda3eb848ef3aab9a84e0016138540393076ed139e87edfd97a92b0f7",
+          "native_format": 4,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Ceramic_Warm_001_NormalGL.png",
+          "role": "NormalGL",
+          "source_format": 4,
+          "uid": "uid://kkdel3k2ebmx"
+        },
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "9b7034ab15d6f66db8407c92bd426b1a1ca374cbd3c0d8bfbf612c8d40dba97b",
+          "native_format": 0,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Ceramic_Warm_001_Roughness.png",
+          "role": "Roughness",
+          "source_format": 0,
+          "uid": "uid://kbtb820n7gxs"
+        },
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "0eac6c40bd8fa7763301d3ab6d7ded64c3f71e2ea2ee943a3b38af3864d0f3cc",
+          "native_format": 0,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Ceramic_Warm_001_AO.png",
+          "role": "AO",
+          "source_format": 0,
+          "uid": "uid://b7pke7jgmljm5"
+        }
+      ]
+    },
+    {
+      "held_visibility": "CPU resource load + material binding, not framebuffer proof",
+      "id": "K-METAL-001",
+      "material": "MAT_URB_Zinc_Weathered_001.tres",
+      "native_slots": [
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "a219f26a1ea72003944afd259fa654ed45f3817b49620a2b9f62b7b57402ef5f",
+          "native_format": 4,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Zinc_Weathered_001_BaseColor.png",
+          "role": "BaseColor",
+          "source_format": 4,
+          "uid": "uid://uxyyswsccqh6"
+        },
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "d24d56e30efe853162a9b93cb91aef7b77bf3a3010795e5fdfc1283498dac963",
+          "native_format": 4,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Zinc_Weathered_001_NormalGL.png",
+          "role": "NormalGL",
+          "source_format": 4,
+          "uid": "uid://cowykgs3eo5o5"
+        },
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "b5f93dcb3b95c84e9635bf5a89a69fa9c8a18f0ed97a90b38cb662455fc05aec",
+          "native_format": 0,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Zinc_Weathered_001_Roughness.png",
+          "role": "Roughness",
+          "source_format": 0,
+          "uid": "uid://cgr7sast5n26b"
+        },
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "dffab0dd410657cb30c7b2fd7f2586a4792e8472e58882b3532581f8111a646d",
+          "native_format": 0,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Zinc_Weathered_001_AO.png",
+          "role": "AO",
+          "source_format": 0,
+          "uid": "uid://c1dhe85vbavlv"
+        },
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "ece4ed9e568c4d78b5d139f7ae0a2b9a85b40bf655df49972162dd03f5bfffc4",
+          "native_format": 0,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Zinc_Weathered_001_Metallic.png",
+          "role": "Metallic",
+          "source_format": 0,
+          "uid": "uid://dcmfxt14tcr8"
+        }
+      ]
+    },
+    {
+      "held_visibility": "CPU resource load + material binding, not framebuffer proof",
+      "id": "K-ASPHALT-001",
+      "material": "MAT_URB_Asphalt_Dry_001.tres",
+      "native_slots": [
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "270a293eb8bbeb4999b3405a74923b81d1beed0e14e6d0aca7afe688ac443533",
+          "native_format": 5,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Asphalt_Dry_001_BaseColor.png",
+          "role": "BaseColor",
+          "source_format": 5,
+          "uid": "uid://rod3m4258ae5"
+        },
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "f21545040776a996015dee182501f8160f9622793d6e162d1a04c61153eaeeb7",
+          "native_format": 5,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Asphalt_Dry_001_NormalGL.png",
+          "role": "NormalGL",
+          "source_format": 5,
+          "uid": "uid://bfm28f2ctr13s"
+        },
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "3b93612cef7ddafcd94d449540a0ec8cdfe6351ceda909d0fa9f8687800ab3c6",
+          "native_format": 0,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Asphalt_Dry_001_Roughness.png",
+          "role": "Roughness",
+          "source_format": 0,
+          "uid": "uid://bmrib47ws8ym4"
+        },
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "e1f9fa4499dea089fe9014b1c9f58bbf07a2b0129024da2e6f557013689eac4f",
+          "native_format": 0,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Asphalt_Dry_001_AO.png",
+          "role": "AO",
+          "source_format": 0,
+          "uid": "uid://brkpxs63xqlw4"
+        }
+      ]
+    },
+    {
+      "held_visibility": "CPU resource load + material binding, not framebuffer proof",
+      "id": "K-STONE-001",
+      "material": "MAT_URB_Stone_Plinth_001.tres",
+      "native_slots": [
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "f2c183495db88cdf448fb2b40dc487d5f3ea2159762bf04b00841fe65f1445a6",
+          "native_format": 4,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Stone_Plinth_001_BaseColor.png",
+          "role": "BaseColor",
+          "source_format": 4,
+          "uid": "uid://b82s7oda7np72"
+        },
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "d7381b4e2beac027c0e42f80890af63be156804b3e59edda4185a84201bc2975",
+          "native_format": 4,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Stone_Plinth_001_NormalGL.png",
+          "role": "NormalGL",
+          "source_format": 4,
+          "uid": "uid://bkpv7gba8i1ui"
+        },
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "6b5ae42f7f041b7c6ee22be349e3f4f2f067f76cd00f6f43b2e37439055c6c04",
+          "native_format": 0,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Stone_Plinth_001_Roughness.png",
+          "role": "Roughness",
+          "source_format": 0,
+          "uid": "uid://dhmqifrghngr"
+        },
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "beeab90d0547c874eabe5cb04567bff7404607ce6f1f5512912a8cbbd5b4d6c8",
+          "native_format": 0,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Stone_Plinth_001_AO.png",
+          "role": "AO",
+          "source_format": 0,
+          "uid": "uid://oy76s44c7nhr"
+        }
+      ]
+    },
+    {
+      "held_visibility": "CPU resource load + material binding, not framebuffer proof",
+      "id": "K-WOOD-001",
+      "material": "MAT_URB_Wood_Utility_001.tres",
+      "native_slots": [
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "a4f6b6f2d0090185473a2fe19aed8e97e5f4ba16d6caabe23545f349f5f1b640",
+          "native_format": 4,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Wood_Utility_001_BaseColor.png",
+          "role": "BaseColor",
+          "source_format": 4,
+          "uid": "uid://dyyg77wa0me1r"
+        },
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "0d7bdd652d6bf252ec928a55067833e6ed172c343214abc147fb0cecb548628e",
+          "native_format": 4,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Wood_Utility_001_NormalGL.png",
+          "role": "NormalGL",
+          "source_format": 4,
+          "uid": "uid://csbojalxl2anc"
+        },
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "bd555ad55be4a31e8fcb2bef0024d6f9816f680369316a7cfd3758f5ecdf447b",
+          "native_format": 0,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Wood_Utility_001_Roughness.png",
+          "role": "Roughness",
+          "source_format": 0,
+          "uid": "uid://clddtmafscc55"
+        },
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "a799d6d4adedad637a89f0816db316b933d97b57951741b66c3d83b76d734046",
+          "native_format": 0,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Wood_Utility_001_AO.png",
+          "role": "AO",
+          "source_format": 0,
+          "uid": "uid://dag5xyy0rmwft"
+        }
+      ]
+    },
+    {
+      "held_visibility": "CPU resource load + material binding, not framebuffer proof",
+      "id": "K-FABRIC-001",
+      "material": "MAT_URB_RoughLinen_001.tres",
+      "native_slots": [
+        {
+          "level0_rgba8_bytes": 16809984,
+          "level0_rgba8_sha256": "1fa8e43f57d86df4320396c319fe6f6af761a5e1d96dcb4a998a1be30b9c3ad4",
+          "native_format": 4,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2052
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_RoughLinen_001_BaseColor.png",
+          "role": "BaseColor",
+          "source_format": 4,
+          "uid": "uid://cysyh1xw0rm2v"
+        },
+        {
+          "level0_rgba8_bytes": 16809984,
+          "level0_rgba8_sha256": "1dad6123d17c80c3339e3f653f5121534b5c37c47a7d8469f01ff07f4cf423bf",
+          "native_format": 4,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2052
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_RoughLinen_001_NormalGL.png",
+          "role": "NormalGL",
+          "source_format": 4,
+          "uid": "uid://bqudjortvhlr7"
+        },
+        {
+          "level0_rgba8_bytes": 16809984,
+          "level0_rgba8_sha256": "58fffc9dba3b25522f35c77d41654e07cfeeabe57b7ca6e81212f46484b8b747",
+          "native_format": 0,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2052
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_RoughLinen_001_Roughness.png",
+          "role": "Roughness",
+          "source_format": 0,
+          "uid": "uid://vggqbgppt1jr"
+        },
+        {
+          "level0_rgba8_bytes": 16809984,
+          "level0_rgba8_sha256": "45491ecb77d8ab2dd4766646efa1db389f76136fce944169ed98c9afb40c4bdc",
+          "native_format": 0,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2052
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_RoughLinen_001_AO.png",
+          "role": "AO",
+          "source_format": 0,
+          "uid": "uid://dhu0pg2ochh3n"
+        }
+      ]
+    },
+    {
+      "held_visibility": "CPU resource load + material binding, not framebuffer proof",
+      "id": "K-METAL-002",
+      "material": "MAT_URB_Corrugated_Iron_001.tres",
+      "native_slots": [
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "285c8ce05dcc1ee802258bc79dc858433e71cd10637634cc6f2d0ae33a52bdef",
+          "native_format": 4,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Corrugated_Iron_001_BaseColor.png",
+          "role": "BaseColor",
+          "source_format": 4,
+          "uid": "uid://db3osd5lrhai6"
+        },
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "93ef62d6eb67e26f085d9106d51fcd55d4a001fab4f202df138d7d95a427647a",
+          "native_format": 4,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Corrugated_Iron_001_NormalGL.png",
+          "role": "NormalGL",
+          "source_format": 4,
+          "uid": "uid://bqer0wquue4qv"
+        },
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "310626e353cfb9c44995665b8f1a7fe0b1e113ee1a6287f68cfdc1e81d32d3a1",
+          "native_format": 0,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Corrugated_Iron_001_Roughness.png",
+          "role": "Roughness",
+          "source_format": 0,
+          "uid": "uid://cusevea0g6amq"
+        },
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "aa6d57bcbeb41a61d2ad3b2544f2e1750c944ebba95c8851aed53fd72a0c5902",
+          "native_format": 0,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Corrugated_Iron_001_AO.png",
+          "role": "AO",
+          "source_format": 0,
+          "uid": "uid://sojku18pubpl"
+        },
+        {
+          "level0_rgba8_bytes": 16777216,
+          "level0_rgba8_sha256": "8d26cce4668de6f5a520e53a05aa90b7bdc7365fc96ff26a36f73f0b4218fbfb",
+          "native_format": 0,
+          "native_mipmap_count": 0,
+          "native_size": [
+            2048,
+            2048
+          ],
+          "native_source_level0_identical": true,
+          "path": "res://textures/TEX_URB_Corrugated_Iron_001_Metallic.png",
+          "role": "Metallic",
+          "source_format": 0,
+          "uid": "uid://clns3v437lppw"
+        }
+      ]
+    }
+  ],
+  "scope": "Ten restored original materials in one fresh detached QA project. All 42 active inputs resolved; K-METAL-002 tested the documented flat/full-normal resource only, not the separate shaped/corrugated residual map. Actual compiled native Texture2D level-zero RGBA8 and source-decode equality, unique binding and mesh creation. No GPU or play-state claims.",
+  "unique_sampled_texture_uids": 42
+}

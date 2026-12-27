@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" load_steps=5 format=3]
+
+[ext_resource type="Shader" path="res://Map001/Props/C-BED_MATTRESS-001/MAT_MereWoven.gdshader" id="s"]
+[ext_resource type="Texture2D" path="res://Map001/Props/C-BED_MATTRESS-001/textures/Mere_WovenRoles_BaseColor.png" id="pigment"]
+[ext_resource type="Texture2D" path="res://Map001/Props/C-BED_MATTRESS-001/textures/Mere_WovenRoles_ARH.png" id="arh"]
+[ext_resource type="Texture2D" path="res://Map001/Props/C-BED_MATTRESS-001/textures/Mere_WovenRoles_NormalGL.png" id="relief"]
+
+[resource]
+resource_name = "Mere welt"
+shader = ExtResource("s")
+shader_parameter/pigment = ExtResource("pigment")
+shader_parameter/arh = ExtResource("arh")
+shader_parameter/relief = ExtResource("relief")
+shader_parameter/role_row = 1
+shader_parameter/normal_strength = 0.63
+shader_parameter/finish_multiplier = Vector3(1, 1, 1)
