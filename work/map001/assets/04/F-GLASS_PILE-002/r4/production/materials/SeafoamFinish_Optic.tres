@@ -1,0 +1,19 @@
+[gd_resource type="ShaderMaterial" load_steps=5 format=3]
+
+[ext_resource type="Shader" path="Comber_CloseOptical.gdshader" id="s"]
+[ext_resource type="Texture2D" path="../maps/Comber_Control.png" id="mask"]
+[ext_resource type="Texture2D" path="../maps/Comber_MicroNormalGL.png" id="n"]
+
+[ext_resource type="Texture2D" path="../maps/SeafoamFinish_WallCaliper.png" id="h"]
+
+[resource]
+resource_name = "Comber_SeafoamFinish_near_opaque_screen_optical"
+shader = ExtResource("s")
+shader_parameter/tint_face = Color(0.67, 0.827, 0.745, 1)
+shader_parameter/tint_edge = Color(0.32, 0.555, 0.442, 1)
+shader_parameter/extinction = 0.162
+shader_parameter/surface_data = ExtResource("mask")
+shader_parameter/micro_normal = ExtResource("n")
+shader_parameter/shell_mm = 2.85
+shader_parameter/absorption_per_m = Vector3(162, 32, 79)
+shader_parameter/mesh_caliper = ExtResource("h")

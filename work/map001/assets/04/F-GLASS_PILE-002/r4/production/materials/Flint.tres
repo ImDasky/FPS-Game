@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" load_steps=4 format=3]
+
+[ext_resource type="Shader" path="Comber_TumbledGlass.gdshader" id="s"]
+[ext_resource type="Texture2D" path="../maps/Comber_Control.png" id="mask"]
+[ext_resource type="Texture2D" path="../maps/Comber_MicroNormalGL.png" id="n"]
+
+[resource]
+resource_name = "Comber_Flint_realtime_tinted_glass"
+shader = ExtResource("s")
+shader_parameter/tint_face = Color(0.869, 0.909, 0.877, 1)
+shader_parameter/tint_edge = Color(0.64, 0.755, 0.665, 1)
+shader_parameter/extinction = 0.095
+shader_parameter/surface_data = ExtResource("mask")
+shader_parameter/micro_normal = ExtResource("n")
