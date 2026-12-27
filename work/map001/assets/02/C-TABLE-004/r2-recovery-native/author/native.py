@@ -17,7 +17,8 @@ uniform float micro_strength : hint_range(0.0,1.0);
 void fragment(){
  vec2 p=fract(UV);
  // Respect the actual role-local physical repeat. Keep the atlas footprint bounded to the assigned band.
- float y=mix(1.0/1024.0,1.0-1.0/1024.0,p.y);
+ float guard=clamp(0.6*max(abs(dFdx(UV.y)),abs(dFdy(UV.y))),1.0/512.0,.249);
+ float y=mix(guard,1.0-guard,p.y);
  vec2 q=vec2(p.x,(float(role_row)+y)*.25);
  vec2 dx=dFdx(UV)*vec2(1.0,.25), dy=dFdy(UV)*vec2(1.0,.25);
  ALBEDO=textureGrad(base,q,dx,dy).rgb;

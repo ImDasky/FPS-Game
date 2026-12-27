@@ -126,7 +126,8 @@ def screw(i,sgn,far):
   ring=[]
   for j in range(1 if radius==0 else n):
    a=j*math.tau/n;rr=radius*(1+.14*math.cos(6*(a+phase)))if form=='lobes' else radius
-   ring.append(p.add(loc(i,128+rr*math.cos(a),y,u+rr*math.sin(a))))
+   # R2.1: measured R2 countersinks held 0.233–0.264 mm radial air. Slide only the six independently authored heads axially, without enlarging any ear or touching the unperforated top.
+   ring.append(p.add(loc(i,128+rr*math.cos(a),y+.265,u+rr*math.sin(a))))
   rings.append(ring)
  for j in range(len(rings)-1):p.connect(rings[j],rings[j+1])
  return p
