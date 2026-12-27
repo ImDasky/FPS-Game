@@ -1,0 +1,9 @@
+# Kestrel House / O-COLOR_GRADE-002 — recovery R2
+
+A reusable native Godot 4.8 display-referred SDR grade for sheltered contemporary interiors next to cool daylight. This is a **new authored replacement candidate**. The missing R1 source is not reconstructed; this does not inherit its approval or equal its bytes.
+
+Use the 1D GradientTexture resource under `production/` with the existing project's opt-in `O-COLOR_GRADE-001/r2/production/ApplySdrGradeToCopy.gd`: call `variant_of(original_environment, lut)`, check for a non-null return, then bind the returned private copy only in the intended scene. Do not change the master environment. A live pre-existing grade is refused by default. The effect is a selective warmth in the middle, not an orange exposure boost, bake, light change, film emulation or white-balance fix. Blacks, deep shadows and whites remain neutral. The three independently sampled curves are monotonic and are not a generic preset recolor.
+
+Sources: original authored control points and deterministic smooth ramps in `source/build_grade.py`; no external LUT, music, or commercial game assets. Runtime uses no new script. In the existing project tree, run `python3 source/build_grade.py`, then `python3 source/cold.py --repo /path/to/FPS-Game`. The test verifies the adapter and original Relay receiver file using pinned SHA-256 and exercises both at two independent tree depths. Consumes a 512×1 HDR GradientTexture and the existing Environment adjustment stage. Native output readback: RGBAF, 8,192 bytes; GPU memory, visual throughput, map placement, Forward+ and HDR output are not measured.
+
+The reconstructed candidate should be reviewed visually in context with a neutral profile and a deliberately over-warm control. A headless data read is not a screenshot or film/game-grade approval. Ben's main branch stays untouched.

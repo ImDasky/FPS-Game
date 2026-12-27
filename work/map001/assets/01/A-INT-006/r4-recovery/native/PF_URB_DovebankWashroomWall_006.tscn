@@ -1,0 +1,156 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="res://MAT_URB_Plaster_Painted_001.tres" id="plaster"]
+[ext_resource type="Material" path="res://MAT_URB_Ceramic_Warm_001.tres" id="ceramic"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Powder.tres" id="coat"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Buffer.tres" id="buffer"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-INT-006/MAT_URB_ClosedMirrorSilver_006.tres" id="silver"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-INT-006/MAT_URB_PolishedMirrorGlazing_006.tres" id="glass"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_BlindSanitaryWall_006.obj" id="BlindSanitaryWallNear"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_DovebankCourse1_006.obj" id="DovebankCourse1Near"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_DovebankCourse2_006.obj" id="DovebankCourse2Near"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_DovebankCourse3_006.obj" id="DovebankCourse3Near"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_DovebankCourse4_006.obj" id="DovebankCourse4Near"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_DovebankCourse5_006.obj" id="DovebankCourse5Near"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_DovebankCourse6_006.obj" id="DovebankCourse6Near"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_DovebankCourse7_006.obj" id="DovebankCourse7Near"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_RecessedCeramicBeds_006.obj" id="RecessedCeramicBedsNear"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_RolledTileEdgeTermination_006.obj" id="RolledTileEdgeTerminationNear"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_ThreeFiredReturnSills_006.obj" id="ThreeFiredReturnSillsNear"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_SealedBackSilver_006.obj" id="SealedBackSilverNear"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_PolishedMirrorFrontSheet_006.obj" id="PolishedMirrorFrontSheetNear"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_FourMirrorSupportPads_006.obj" id="FourMirrorSupportPadsNear"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_BlindSanitaryWall_LOD1_006.obj" id="BlindSanitaryWallFar"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_DovebankCourse1_LOD1_006.obj" id="DovebankCourse1Far"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_DovebankCourse2_LOD1_006.obj" id="DovebankCourse2Far"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_DovebankCourse3_LOD1_006.obj" id="DovebankCourse3Far"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_DovebankCourse4_LOD1_006.obj" id="DovebankCourse4Far"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_DovebankCourse5_LOD1_006.obj" id="DovebankCourse5Far"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_DovebankCourse6_LOD1_006.obj" id="DovebankCourse6Far"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_DovebankCourse7_LOD1_006.obj" id="DovebankCourse7Far"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_RecessedCeramicBeds_LOD1_006.obj" id="RecessedCeramicBedsFar"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_RolledTileEdgeTermination_LOD1_006.obj" id="RolledTileEdgeTerminationFar"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_ThreeFiredReturnSills_LOD1_006.obj" id="ThreeFiredReturnSillsFar"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_SealedBackSilver_LOD1_006.obj" id="SealedBackSilverFar"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_PolishedMirrorFrontSheet_LOD1_006.obj" id="PolishedMirrorFrontSheetFar"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-006/SM_URB_FourMirrorSupportPads_LOD1_006.obj" id="FourMirrorSupportPadsFar"]
+[ext_resource type="Shape3D" path="res://assets/map001/architecture/A-INT-006/COL_URB_DovebankActualRecess_006.tres" id="contact"]
+[node name="DovebankCeramicMirrorPartition" type="Node3D"]
+[node name="Near" type="Node3D" parent="."]
+[node name="BlindSanitaryWall" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("BlindSanitaryWallNear")
+material_override = ExtResource("plaster")
+visibility_range_end = 12.0
+[node name="DovebankCourse1" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("DovebankCourse1Near")
+material_override = ExtResource("ceramic")
+visibility_range_end = 12.0
+[node name="DovebankCourse2" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("DovebankCourse2Near")
+material_override = ExtResource("ceramic")
+visibility_range_end = 12.0
+[node name="DovebankCourse3" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("DovebankCourse3Near")
+material_override = ExtResource("ceramic")
+visibility_range_end = 12.0
+[node name="DovebankCourse4" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("DovebankCourse4Near")
+material_override = ExtResource("ceramic")
+visibility_range_end = 12.0
+[node name="DovebankCourse5" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("DovebankCourse5Near")
+material_override = ExtResource("ceramic")
+visibility_range_end = 12.0
+[node name="DovebankCourse6" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("DovebankCourse6Near")
+material_override = ExtResource("ceramic")
+visibility_range_end = 12.0
+[node name="DovebankCourse7" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("DovebankCourse7Near")
+material_override = ExtResource("ceramic")
+visibility_range_end = 12.0
+[node name="RecessedCeramicBeds" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("RecessedCeramicBedsNear")
+material_override = ExtResource("ceramic")
+visibility_range_end = 12.0
+[node name="RolledTileEdgeTermination" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("RolledTileEdgeTerminationNear")
+material_override = ExtResource("coat")
+visibility_range_end = 12.0
+[node name="ThreeFiredReturnSills" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("ThreeFiredReturnSillsNear")
+material_override = ExtResource("ceramic")
+visibility_range_end = 12.0
+[node name="SealedBackSilver" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("SealedBackSilverNear")
+material_override = ExtResource("silver")
+visibility_range_end = 12.0
+[node name="PolishedMirrorFrontSheet" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("PolishedMirrorFrontSheetNear")
+material_override = ExtResource("glass")
+visibility_range_end = 12.0
+[node name="FourMirrorSupportPads" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("FourMirrorSupportPadsNear")
+material_override = ExtResource("buffer")
+visibility_range_end = 12.0
+[node name="Far" type="Node3D" parent="."]
+[node name="BlindSanitaryWall" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("BlindSanitaryWallFar")
+material_override = ExtResource("plaster")
+visibility_range_begin = 12.0
+[node name="DovebankCourse1" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("DovebankCourse1Far")
+material_override = ExtResource("ceramic")
+visibility_range_begin = 12.0
+[node name="DovebankCourse2" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("DovebankCourse2Far")
+material_override = ExtResource("ceramic")
+visibility_range_begin = 12.0
+[node name="DovebankCourse3" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("DovebankCourse3Far")
+material_override = ExtResource("ceramic")
+visibility_range_begin = 12.0
+[node name="DovebankCourse4" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("DovebankCourse4Far")
+material_override = ExtResource("ceramic")
+visibility_range_begin = 12.0
+[node name="DovebankCourse5" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("DovebankCourse5Far")
+material_override = ExtResource("ceramic")
+visibility_range_begin = 12.0
+[node name="DovebankCourse6" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("DovebankCourse6Far")
+material_override = ExtResource("ceramic")
+visibility_range_begin = 12.0
+[node name="DovebankCourse7" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("DovebankCourse7Far")
+material_override = ExtResource("ceramic")
+visibility_range_begin = 12.0
+[node name="RecessedCeramicBeds" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("RecessedCeramicBedsFar")
+material_override = ExtResource("ceramic")
+visibility_range_begin = 12.0
+[node name="RolledTileEdgeTermination" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("RolledTileEdgeTerminationFar")
+material_override = ExtResource("coat")
+visibility_range_begin = 12.0
+[node name="ThreeFiredReturnSills" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("ThreeFiredReturnSillsFar")
+material_override = ExtResource("ceramic")
+visibility_range_begin = 12.0
+[node name="SealedBackSilver" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("SealedBackSilverFar")
+material_override = ExtResource("silver")
+visibility_range_begin = 12.0
+[node name="PolishedMirrorFrontSheet" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("PolishedMirrorFrontSheetFar")
+material_override = ExtResource("glass")
+visibility_range_begin = 12.0
+[node name="FourMirrorSupportPads" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("FourMirrorSupportPadsFar")
+material_override = ExtResource("buffer")
+visibility_range_begin = 12.0
+[node name="StaticWall" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="ActualCoreMirrorAndSill" type="CollisionShape3D" parent="StaticWall"]
+shape = ExtResource("contact")
