@@ -1,0 +1,232 @@
+{
+	"checks": [
+		{
+			"name": "both actual native scenes load",
+			"pass": true
+		},
+		{
+			"name": "one near one far, flat outside actual prefab",
+			"pass": true
+		},
+		{
+			"name": "Near actual native mesh",
+			"pass": true
+		},
+		{
+			"name": "Near native triangle totals preserved",
+			"pass": true
+		},
+		{
+			"name": "Near authored normals, UVs, tangent frame",
+			"pass": true
+		},
+		{
+			"name": "Near meter dimensions",
+			"pass": true
+		},
+		{
+			"name": "Near separate finished face and return",
+			"pass": true
+		},
+		{
+			"name": "Near native resolved PBR policies",
+			"pass": true
+		},
+		{
+			"name": "Near appropriate matched or flat optics",
+			"pass": true
+		},
+		{
+			"name": "Near texture resolutions",
+			"pass": true
+		},
+		{
+			"name": "Near all data finite and faces point out",
+			"pass": true
+		},
+		{
+			"name": "Near metric point identities transfer",
+			"pass": true
+		},
+		{
+			"name": "Near native relief range transfers",
+			"pass": true
+		},
+		{
+			"name": "near contains >1.5mm real topography",
+			"pass": true
+		},
+		{
+			"name": "Far actual native mesh",
+			"pass": true
+		},
+		{
+			"name": "Far native triangle totals preserved",
+			"pass": true
+		},
+		{
+			"name": "Far authored normals, UVs, tangent frame",
+			"pass": true
+		},
+		{
+			"name": "Far meter dimensions",
+			"pass": true
+		},
+		{
+			"name": "Far separate finished face and return",
+			"pass": true
+		},
+		{
+			"name": "Far native resolved PBR policies",
+			"pass": true
+		},
+		{
+			"name": "Far appropriate matched or flat optics",
+			"pass": true
+		},
+		{
+			"name": "Far texture resolutions",
+			"pass": true
+		},
+		{
+			"name": "Far all data finite and faces point out",
+			"pass": true
+		},
+		{
+			"name": "Far metric point identities transfer",
+			"pass": true
+		},
+		{
+			"name": "Far native relief range transfers",
+			"pass": true
+		},
+		{
+			"name": "active distance handoff has distinct reduced geometry",
+			"pass": true
+		},
+		{
+			"name": "FlatControl actual native mesh",
+			"pass": true
+		},
+		{
+			"name": "FlatControl native triangle totals preserved",
+			"pass": true
+		},
+		{
+			"name": "FlatControl authored normals, UVs, tangent frame",
+			"pass": true
+		},
+		{
+			"name": "FlatControl meter dimensions",
+			"pass": true
+		},
+		{
+			"name": "FlatControl separate finished face and return",
+			"pass": true
+		},
+		{
+			"name": "FlatControl native resolved PBR policies",
+			"pass": true
+		},
+		{
+			"name": "FlatControl appropriate matched or flat optics",
+			"pass": true
+		},
+		{
+			"name": "FlatControl texture resolutions",
+			"pass": true
+		},
+		{
+			"name": "FlatControl all data finite and faces point out",
+			"pass": true
+		},
+		{
+			"name": "FlatControl metric point identities transfer",
+			"pass": true
+		},
+		{
+			"name": "FlatControl native relief range transfers",
+			"pass": true
+		},
+		{
+			"name": "matched flat control has no topography",
+			"pass": true
+		},
+		{
+			"name": "Near optically registered source and deliberate wrong-normal negative control",
+			"pass": true
+		},
+		{
+			"name": "Far optically registered source and deliberate wrong-normal negative control",
+			"pass": true
+		}
+	],
+	"engine": "4.8-stable (official)",
+	"errors": [],
+	"native_mesh_readbacks": [
+		{
+			"actual_zrange_mm": [
+				-0.671120011247694,
+				1.17746996693313
+			],
+			"face_vertices": 39565,
+			"kind": "Near",
+			"max_vertex_z_error_mm": 0.0000317338854074478,
+			"missing_registered_samples": 0,
+			"native_first_uv": [
+				0.0,
+				0.00126649881713092
+			],
+			"outward_points": 39565,
+			"sample_count": 46,
+			"surface_names": [
+				"Registered mineral face",
+				"Undecorated cut return"
+			],
+			"triangles": 80712
+		},
+		{
+			"actual_zrange_mm": [
+				-0.418429990531877,
+				0.866970047354698
+			],
+			"face_vertices": 2793,
+			"kind": "Far",
+			"max_vertex_z_error_mm": 0.000022275373339653,
+			"missing_registered_samples": 0,
+			"native_first_uv": [
+				0.0,
+				0.0227206833660603
+			],
+			"outward_points": 2793,
+			"sample_count": 44,
+			"surface_names": [
+				"Registered mineral face",
+				"Undecorated cut return"
+			],
+			"triangles": 6000
+		},
+		{
+			"actual_zrange_mm": [
+				0.0,
+				0.0
+			],
+			"face_vertices": 35,
+			"kind": "FlatControl",
+			"max_vertex_z_error_mm": 0.0,
+			"missing_registered_samples": 0,
+			"native_first_uv": [
+				0.0,
+				0.250537872314453
+			],
+			"outward_points": 35,
+			"sample_count": 17,
+			"surface_names": [
+				"Registered mineral face",
+				"Undecorated cut return"
+			],
+			"triangles": 108
+		}
+	],
+	"scope": "Godot headless import + native CPU mesh/material and actual geometric coordinates; no Godot rendered pixels, GPU timing or game map placement."
+}

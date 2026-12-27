@@ -1,0 +1,212 @@
+{
+  "id": "K-CONCRETE-003 / Serrin new R1",
+  "scope": "Source first; no GPU/map/visual acceptance. A true analytic first-person witness is paired separately.",
+  "tile_mm": [
+    768.0,
+    512.0
+  ],
+  "size_px": [
+    1152,
+    768
+  ],
+  "authored_height_encoding_mm": [
+    -1.1,
+    1.85
+  ],
+  "genuine_relief_percentiles_mm": [
+    -0.8111451864242554,
+    -0.32022279798984526,
+    -0.1782289370894432,
+    0.04174296744167805,
+    0.28455619513988495,
+    0.5563587099313745,
+    1.2281475067138672
+  ],
+  "mineral_source_crop_px": [
+    221,
+    614,
+    1366.4171142578125,
+    1384.92578125
+  ],
+  "mineral_nominal_pitch_mm": 0.68359375,
+  "working_pitch_mm": 0.6666666666666666,
+  "single_bounded_periodic_join_mm": 15.333333333333332,
+  "wood_structure_tensor_long_axis_xy": [
+    0.001455870340578258,
+    -0.999998927116394
+  ],
+  "wood_anisotropy": 10.936570167541504,
+  "timber_disjoint_regions": [
+    {
+      "board": 1,
+      "y_mm": [
+        0.0,
+        118.0
+      ],
+      "wood_source_xyxy": [
+        24.0,
+        62.0,
+        182.0,
+        849.0
+      ],
+      "grain_reversed_along_world_x": false,
+      "negative_height_correlation": -0.9981199007842073,
+      "grain_p05_p95_mm": [
+        -0.206837297976017,
+        0.20968199223279885
+      ]
+    },
+    {
+      "board": 2,
+      "y_mm": [
+        118.0,
+        256.0
+      ],
+      "wood_source_xyxy": [
+        237.0,
+        104.0,
+        405.0,
+        938.0
+      ],
+      "grain_reversed_along_world_x": true,
+      "negative_height_correlation": -0.99634747176156,
+      "grain_p05_p95_mm": [
+        -0.1789799526333809,
+        0.1683356568217276
+      ]
+    },
+    {
+      "board": 3,
+      "y_mm": [
+        256.0,
+        363.0
+      ],
+      "wood_source_xyxy": [
+        461.0,
+        39.0,
+        648.0,
+        831.0
+      ],
+      "grain_reversed_along_world_x": false,
+      "negative_height_correlation": -0.9999752789470712,
+      "grain_p05_p95_mm": [
+        -0.2987218052148819,
+        0.2870062083005905
+      ]
+    },
+    {
+      "board": 4,
+      "y_mm": [
+        363.0,
+        512.0
+      ],
+      "wood_source_xyxy": [
+        720.0,
+        122.0,
+        928.0,
+        956.0
+      ],
+      "grain_reversed_along_world_x": true,
+      "negative_height_correlation": -0.9973358124379138,
+      "grain_p05_p95_mm": [
+        -0.17563919275999068,
+        0.176872420310974
+      ]
+    }
+  ],
+  "joint_fin_regions": [
+    {
+      "seam_mm": 0.0,
+      "lost_intervals_along_x_mm": [
+        69.0,
+        493.0
+      ],
+      "max_added_mm": 0.6299991011619568
+    },
+    {
+      "seam_mm": 118.0,
+      "lost_intervals_along_x_mm": [
+        183.0,
+        584.0
+      ],
+      "max_added_mm": 0.7899999022483826
+    },
+    {
+      "seam_mm": 256.0,
+      "lost_intervals_along_x_mm": [
+        297.0,
+        675.0
+      ],
+      "max_added_mm": 0.9499999284744263
+    },
+    {
+      "seam_mm": 363.0,
+      "lost_intervals_along_x_mm": [
+        411.0,
+        766.0
+      ],
+      "max_added_mm": 1.109999179840088
+    }
+  ],
+  "source_checks": {
+    "timber_pigment_used": false,
+    "wood_height_only": true,
+    "complete_wood_height_sha256": "b9cec6f35c1bbb3eca21d35d4ed705f1c79867de623eb3eaba0eafb66a021d98",
+    "mineral_source_zip_sha256": "074c9a63e5eefaa4cf1d665069ea041978944587aec582e63859b6079087611c",
+    "authored_fields_finite": true,
+    "reused_photograph_to_paint_a_fake_seam": false
+  },
+  "files": [
+    {
+      "name": "Serrin_BaseColor.png",
+      "size": [
+        1152,
+        768
+      ],
+      "mode": "RGB",
+      "bytes": 1745605,
+      "sha256": "2a968c3126a50159a888c7ccfef7fcee0f567093571be5dbbe9a18479318910f"
+    },
+    {
+      "name": "Serrin_ORM.png",
+      "size": [
+        1152,
+        768
+      ],
+      "mode": "RGB",
+      "bytes": 1283589,
+      "sha256": "e4741913c6ba981c966d7c9040828bbf456f3517a793c9a7fe213798f9406fbb"
+    },
+    {
+      "name": "Serrin_NormalMicroGL.png",
+      "size": [
+        1152,
+        768
+      ],
+      "mode": "RGB",
+      "bytes": 1466969,
+      "sha256": "88d1d9b474db345b28b5ba0eba1c870df704237443934f80a4c5d6671f86a06d"
+    },
+    {
+      "name": "Serrin_NormalFlatGL.png",
+      "size": [
+        1152,
+        768
+      ],
+      "mode": "RGB",
+      "bytes": 1520214,
+      "sha256": "1a144ee024e9b6ecfc1ff4ebd02b40d8f9b2d4be31bda17bf03744a295b8506a"
+    },
+    {
+      "name": "Serrin_Relief16.png",
+      "size": [
+        1152,
+        768
+      ],
+      "mode": "I;16",
+      "bytes": 1401305,
+      "sha256": "30e5d72b5f631c0d2e5da3dc2b5725e63148a886c81bac0b7fba758bb49b2d62"
+    }
+  ],
+  "performance": "No measured target rendering budget or game integration."
+}
