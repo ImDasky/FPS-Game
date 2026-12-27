@@ -1,0 +1,58 @@
+{
+  "meshes": [
+    {
+      "mesh": "SM_URB_RolledTileEdgeTermination_006.obj",
+      "bytes": 205926,
+      "sha256": "d807283151d6d36fe7ad20e36410522b971ff609bcf18c2be46470948944af01",
+      "tris": 2520,
+      "shells": 1,
+      "slo_min_signed_m3": 0.00014594493450506216,
+      "min_geometric_corner_normal_dot": 0.9999999410687016,
+      "min_2area_m2": 5.916236231665501e-07,
+      "edge_fail": 0,
+      "UV0_collapsed_tris": 0,
+      "negative_volume_components": 0
+    },
+    {
+      "mesh": "SM_URB_RolledTileEdgeTermination_LOD1_006.obj",
+      "bytes": 43805,
+      "sha256": "f2d6df293f528e26731435014d0c5812eea24f7c542b28af8ce01aac57b73c30",
+      "tris": 552,
+      "shells": 1,
+      "slo_min_signed_m3": 0.0001398537251635027,
+      "min_geometric_corner_normal_dot": 0.9999999440361231,
+      "min_2area_m2": 2.170367562765029e-06,
+      "edge_fail": 0,
+      "UV0_collapsed_tris": 0,
+      "negative_volume_components": 0
+    },
+    {
+      "mesh": "SM_URB_ThreeFiredReturnSills_006.obj",
+      "bytes": 11542,
+      "sha256": "44549ffb2003b89ebe5ba37863ba7a9a9631888fc3d5e9d9e160411c94e20845",
+      "tris": 192,
+      "shells": 3,
+      "slo_min_signed_m3": 0.0011079414750000578,
+      "min_geometric_corner_normal_dot": 0.9999999603577779,
+      "min_2area_m2": 1.964999999999167e-05,
+      "edge_fail": 0,
+      "UV0_collapsed_tris": 0,
+      "negative_volume_components": 0
+    },
+    {
+      "mesh": "SM_URB_ThreeFiredReturnSills_LOD1_006.obj",
+      "bytes": 7939,
+      "sha256": "573478775ecccdebb964ec26e4dd29684bb03a28d2d4d712af94fac4b27a66a0",
+      "tris": 132,
+      "shells": 3,
+      "slo_min_signed_m3": 0.0010968425249999571,
+      "min_geometric_corner_normal_dot": 0.9999999690803596,
+      "min_2area_m2": 7.200000000000012e-05,
+      "edge_fail": 0,
+      "UV0_collapsed_tris": 0,
+      "negative_volume_components": 0
+    }
+  ],
+  "bad_meshes": 0,
+  "test": "actual OBJ: zero collapsed UV triangles, all individual closed positive-volume shells, opposing manifold edges and normal-direction tests. No optical or GPU assertion."
+}

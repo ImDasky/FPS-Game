@@ -1,0 +1,301 @@
+{
+  "asset": "A-INT-006",
+  "revision": "R4 re-author from exact R1; genuine new revision, not historical R3",
+  "scope": "actual decoded OBJ triangles from immutable R1 and four new R4 objects. No native graphics, gameplay engine placement or integrated claim.",
+  "tiers": {
+    "Near": {
+      "original_R1": {
+        "mesh_sha256": "9767cc5e8ac886d1e9932673a6c59ffaec11ea8f141e67210a6c08292362b6f2",
+        "actual_intersecting_triangle_pairs": {
+          "wall": 25,
+          "sill": 54,
+          "grout": 546,
+          "tile_course_1": 0,
+          "tile_course_2": 0,
+          "tile_course_3": 231,
+          "tile_course_4": 102,
+          "tile_course_5": 91,
+          "tile_course_6": 82,
+          "tile_course_7": 215
+        },
+        "all_pairs": 1346,
+        "actual_plaster_probe_count": 1312,
+        "actual_gap_mm": [
+          0.7631778717041016,
+          2.029925584793091,
+          2.681255340576172
+        ],
+        "per_side_mm": {
+          "left": [
+            2.017855644226074,
+            2.681255340576172
+          ],
+          "right": [
+            2.017974853515625,
+            2.6810169219970703
+          ],
+          "sill": [
+            1.7865300178527832,
+            2.280890941619873
+          ],
+          "head": [
+            0.7631778717041016,
+            1.4678239822387695
+          ]
+        },
+        "sites_within_neg0_03_pos0_12mm": 0,
+        "wrong_3mm_shift_rejected": 1312
+      },
+      "new_R4": {
+        "mesh_sha256": "d807283151d6d36fe7ad20e36410522b971ff609bcf18c2be46470948944af01",
+        "actual_intersecting_triangle_pairs": {
+          "wall": 0,
+          "sill": 0,
+          "grout": 0,
+          "tile_course_1": 0,
+          "tile_course_2": 0,
+          "tile_course_3": 0,
+          "tile_course_4": 0,
+          "tile_course_5": 0,
+          "tile_course_6": 0,
+          "tile_course_7": 0
+        },
+        "all_pairs": 0,
+        "actual_plaster_probe_count": 1312,
+        "actual_gap_mm": [
+          0.029802322387695312,
+          0.030040740966796875,
+          0.030159950256347656
+        ],
+        "per_side_mm": {
+          "left": [
+            0.030040740966796875,
+            0.030040740966796875
+          ],
+          "right": [
+            0.029802322387695312,
+            0.030040740966796875
+          ],
+          "sill": [
+            0.030040740966796875,
+            0.030100345611572266
+          ],
+          "head": [
+            0.030040740966796875,
+            0.030159950256347656
+          ]
+        },
+        "sites_within_neg0_03_pos0_12mm": 1312,
+        "wrong_3mm_shift_rejected": 1312
+      },
+      "mirror": {
+        "central_unpadded": [
+          {
+            "xy": [
+              2.0,
+              1.38
+            ],
+            "glass_mm": 6.100006401538849,
+            "mount_min_z": null,
+            "mount_max_z": null,
+            "rear_silver_z": 0.10944999754428864
+          }
+        ],
+        "four_pads": [
+          {
+            "xy": [
+              1.418,
+              1.112
+            ],
+            "glass_mm": 6.099991500377655,
+            "mount_min_z": 0.08399999886751175,
+            "mount_max_z": 0.10944999754428864,
+            "rear_silver_z": 0.10945000499486923
+          },
+          {
+            "xy": [
+              1.418,
+              1.686
+            ],
+            "glass_mm": 6.099998950958252,
+            "mount_min_z": 0.08399999886751175,
+            "mount_max_z": 0.10944999754428864,
+            "rear_silver_z": 0.10944999754428864
+          },
+          {
+            "xy": [
+              2.582,
+              1.112
+            ],
+            "glass_mm": 6.099998950958252,
+            "mount_min_z": 0.08399999886751175,
+            "mount_max_z": 0.10944999754428864,
+            "rear_silver_z": 0.10944999754428864
+          },
+          {
+            "xy": [
+              2.582,
+              1.686
+            ],
+            "glass_mm": 6.099998950958252,
+            "mount_min_z": 0.08399999886751175,
+            "mount_max_z": 0.10944999754428864,
+            "rear_silver_z": 0.10944999754428864
+          }
+        ]
+      },
+      "sill": {
+        "same_vertex_coordinates_same_face_position_indices": true,
+        "changed_uv_count": 159,
+        "triangles": 192
+      }
+    },
+    "Far": {
+      "original_R1": {
+        "mesh_sha256": "cd2c4eb45f7271bd4c08bb275d2cc8800319a17bb5e9c58714ea108f2d14ace1",
+        "actual_intersecting_triangle_pairs": {
+          "wall": 16,
+          "sill": 30,
+          "grout": 373,
+          "tile_course_1": 0,
+          "tile_course_2": 0,
+          "tile_course_3": 118,
+          "tile_course_4": 50,
+          "tile_course_5": 52,
+          "tile_course_6": 44,
+          "tile_course_7": 122
+        },
+        "all_pairs": 805,
+        "actual_plaster_probe_count": 1312,
+        "actual_gap_mm": [
+          0.8227825164794922,
+          2.7407407760620117,
+          4.19306755065918
+        ],
+        "per_side_mm": {
+          "left": [
+            2.68399715423584,
+            4.192948341369629
+          ],
+          "right": [
+            2.6836395263671875,
+            4.19306755065918
+          ],
+          "sill": [
+            2.1013617515563965,
+            4.057347774505615
+          ],
+          "head": [
+            0.8227825164794922,
+            3.7862062454223633
+          ]
+        },
+        "sites_within_neg0_03_pos0_12mm": 0,
+        "wrong_3mm_shift_rejected": 1271
+      },
+      "new_R4": {
+        "mesh_sha256": "f2d6df293f528e26731435014d0c5812eea24f7c542b28af8ce01aac57b73c30",
+        "actual_intersecting_triangle_pairs": {
+          "wall": 0,
+          "sill": 0,
+          "grout": 0,
+          "tile_course_1": 0,
+          "tile_course_2": 0,
+          "tile_course_3": 0,
+          "tile_course_4": 0,
+          "tile_course_5": 0,
+          "tile_course_6": 0,
+          "tile_course_7": 0
+        },
+        "all_pairs": 0,
+        "actual_plaster_probe_count": 1312,
+        "actual_gap_mm": [
+          0.029802322387695312,
+          0.030040740966796875,
+          0.030159950256347656
+        ],
+        "per_side_mm": {
+          "left": [
+            0.029921531677246094,
+            0.030040740966796875
+          ],
+          "right": [
+            0.029802322387695312,
+            0.030040740966796875
+          ],
+          "sill": [
+            0.029981136322021484,
+            0.030100345611572266
+          ],
+          "head": [
+            0.030040740966796875,
+            0.030159950256347656
+          ]
+        },
+        "sites_within_neg0_03_pos0_12mm": 1312,
+        "wrong_3mm_shift_rejected": 1312
+      },
+      "mirror": {
+        "central_unpadded": [
+          {
+            "xy": [
+              2.0,
+              1.38
+            ],
+            "glass_mm": 6.100006401538849,
+            "mount_min_z": null,
+            "mount_max_z": null,
+            "rear_silver_z": 0.10944999754428864
+          }
+        ],
+        "four_pads": [
+          {
+            "xy": [
+              1.418,
+              1.112
+            ],
+            "glass_mm": 6.099991500377655,
+            "mount_min_z": 0.08399999886751175,
+            "mount_max_z": 0.10944999754428864,
+            "rear_silver_z": 0.10945000499486923
+          },
+          {
+            "xy": [
+              1.418,
+              1.686
+            ],
+            "glass_mm": 6.099998950958252,
+            "mount_min_z": 0.08399999886751175,
+            "mount_max_z": 0.10944999754428864,
+            "rear_silver_z": 0.10944999754428864
+          },
+          {
+            "xy": [
+              2.582,
+              1.112
+            ],
+            "glass_mm": 6.099998950958252,
+            "mount_min_z": 0.08399999886751175,
+            "mount_max_z": 0.10944999754428864,
+            "rear_silver_z": 0.10944999754428864
+          },
+          {
+            "xy": [
+              2.582,
+              1.686
+            ],
+            "glass_mm": 6.099998950958252,
+            "mount_min_z": 0.08399999886751175,
+            "mount_max_z": 0.10944999754428864,
+            "rear_silver_z": 0.10944999754428864
+          }
+        ]
+      },
+      "sill": {
+        "same_vertex_coordinates_same_face_position_indices": true,
+        "changed_uv_count": 114,
+        "triangles": 132
+      }
+    }
+  }
+}

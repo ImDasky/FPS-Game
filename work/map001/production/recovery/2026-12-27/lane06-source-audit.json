@@ -1,0 +1,105 @@
+{
+  "type": "observed source-backup audit; independent of approval, integration, graphics, and completeness",
+  "repository": "ImDasky/FPS-Game",
+  "pinned_commit": "32f4bb0328599ca4488195dfbf4dc8b97d6d36f6",
+  "audit_at": "2026-12-27T15:39:24Z",
+  "unique_verified_git_bodies": 180,
+  "total_verified_bytes": 3117670,
+  "asset_source_manifest_and_primary_preview_bodies": 137,
+  "distinct_freeze_file_entries": 126,
+  "integrity": "Original ordinary file bodies were retrieved from the pinned Git contents API, SHA-1 Git blob identities recomputed, and every provided SHA-256 / size in frozen source and dependency maps matched; no missing or mismatching body in the targeted set. Full-lane directory checks separately use listing metadata.",
+  "verified_body_inventory_digest": "8c57d7192d81fb07dd5fae3e88a4f26cbbcd09ac51add214da7520fc5976003f",
+  "verified_body_inventory_sort": "SHA-256 of compact ASCII JSON of [[repo_path,git_blob_sha1,sha256,size],...] sorted bytewise by path",
+  "frozen_manifests": [
+    [
+      "O-ILIGHT-006/evidence/native-core-freeze.json",
+      19,
+      "c305b7ca3ed56eee607896f1380db796a36527e54b1984f4378f38a57485e410"
+    ],
+    [
+      "O-ILIGHT-006/receiver-ceiling002/evidence/fit-source-freeze.json",
+      3,
+      "6a97e1bce49025fc1a3ac474bfa2c4409f1685a7ca2c06f5c9514d0c20cd337c"
+    ],
+    [
+      "O-EXPOSURE-002/evidence/native-core-freeze.json",
+      8,
+      "fd4215876c47c55153ec304c203c66cbecfb4a51de475f53a0c7b2dbbc6982de"
+    ],
+    [
+      "O-EXPOSURE-002/evidence/source-visual-handoff.json",
+      12,
+      "6a25d581abffa35932048a8ac92cd9495f50de48e3fb1290c51712844c378e28"
+    ],
+    [
+      "O-FLICKER-003/evidence/native-core-freeze.json",
+      10,
+      "1e6ea38756ca7531ba7ae2564d111735a3aecb7edf49a075ecdf4a52a533c1a1"
+    ],
+    [
+      "O-FLICKER-003/evidence/source-visual-handoff.json",
+      15,
+      "b08b8c5e39aeee8aa5dcb73172da5efe0bf2176c9748f107946bdec0153987d0"
+    ],
+    [
+      "M-STEAM-002/evidence/native-core-freeze.json",
+      15,
+      "139f49574089edc4f51b83e992c7d5b54a7fb2be51d95758e0f87a90d22246d5"
+    ],
+    [
+      "M-STEAM-002/r2/evidence/native-core-freeze.json",
+      14,
+      "609835b970f72dc9bc837456fd3d246390da954aa2fd60f18d476bd3e91eb39d"
+    ],
+    [
+      "M-WATER_LEAK-001/evidence/native-core-freeze.json",
+      8,
+      "d53c45f6eaadbf6f989cb8ffc5b119c9ed61d8f1353d0549ad47cef4e69b115b"
+    ],
+    [
+      "M-WATER_LEAK-001/evidence/receiver-source-freeze.json",
+      8,
+      "8b17c6a02e06f3f0afa98360e7545986a0076477513a7f6489bddc669a22754c"
+    ],
+    [
+      "M-WATER_LEAK-001/r2/evidence/native-core-freeze.json",
+      14,
+      "cd55badc0ad1febd491089046d555393d0011b135037f3297cf2822d378d53c8"
+    ]
+  ],
+  "explicit_extra_visual": {
+    "file": "O-ILIGHT-006/receiver-ceiling002/previews/Merrin-Calder-Actual-Fit.webp",
+    "bytes": 48216,
+    "sha256": "0c4b5142a739e41940b0c409266c5575a8c1862f70e9733d2247c4ab18a7824e"
+  },
+  "native_replay": {
+    "engine": "4.8.stable.official.6b1d9928d",
+    "asset": "M-WATER_LEAK-001",
+    "R1": "41 checks passed with the exact original R1 runtime in two new, differently nested projects; both receipts match GitHub bytes",
+    "R2": "41 inherited + 18 optics checks passed in each of two clean hosts; 4/4 fresh receipts match GitHub bytes",
+    "inherited_receipt_sha256": "bc81e4bc90c4af33dc433deb569062dcbcc92abd53f84c7e31d2eae068e99198",
+    "optical_receipt_sha256": "9b3a6f6f110b938be608e2861541b960d41651243128272aaef92d50daa54fed",
+    "limits": "Dummy/headless native data, not actual water-pixel capture, target GPU, receiver re-run or game/map placement."
+  },
+  "lane_directory_inventory": {
+    "top_level_directories": 70,
+    "production_wav_ids": 42,
+    "production_wav_body_sizes_sum": 112330968,
+    "auxiliary_revision_wavs": 2,
+    "not_source_backups": [
+      "O-ELIGHT-005 (4 files: 3 documents, review JPG)",
+      "O-EMISSIVE_PRESET-002 (6 files, no native scene or material)",
+      "O-EMISSIVE_PRESET-004 (3 files: 2 documents, review JPG)"
+    ],
+    "no_canonical_asset_directory": [
+      "O-COLOR_GRADE-002",
+      "M-FLOATING_DUST-002"
+    ],
+    "r2_optical_media_not_in_directory": [
+      "M-WATER_LEAK-001 R2",
+      "M-STEAM-002 R2"
+    ],
+    "limits": "Use canonical working/integration branch only; a missing branch directory is not proof content never existed elsewhere. Current exact-title Library scan yielded no relevant source package for the missing two IDs."
+  },
+  "no_new_count_or_promotion": true
+}
