@@ -1,0 +1,110 @@
+{
+  "meshes": [
+    {
+      "mesh": "SM_URB_AlderwickDrawnReceiverAndLedge_007.obj",
+      "bytes": 91409,
+      "sha256": "cd252464597e88d6df4b30b6b2f8f50487cf9b7fa2b769d1c16070b595063fdc",
+      "tris": 1176,
+      "shells": 1,
+      "slo_min_signed_m3": 0.0007192738068277568,
+      "min_geometric_corner_normal_dot": 0.9999999429853044,
+      "min_2area_m2": 1.91896261456539e-06,
+      "edge_fail": 0,
+      "UV0_collapsed_tris": 0,
+      "negative_volume_components": 0
+    },
+    {
+      "mesh": "SM_URB_AlderwickDrawnReceiverAndLedge_LOD1_007.obj",
+      "bytes": 26270,
+      "sha256": "25328ec624235660aa202445e4f495468c9d9a2d10909c024a114d4083379c9e",
+      "tris": 360,
+      "shells": 1,
+      "slo_min_signed_m3": 0.0007012099764786995,
+      "min_geometric_corner_normal_dot": 0.9999999543768052,
+      "min_2area_m2": 9.659055574888441e-06,
+      "edge_fail": 0,
+      "UV0_collapsed_tris": 0,
+      "negative_volume_components": 0
+    },
+    {
+      "mesh": "SM_URB_AlderwickFourIsolatedSeats_007.obj",
+      "bytes": 59895,
+      "sha256": "bba82495b22299746bcccddd1cb0bc43ad114f2457e4e25e52fdc81b0451b0f7",
+      "tris": 960,
+      "shells": 4,
+      "slo_min_signed_m3": 2.5838604405766164e-06,
+      "min_geometric_corner_normal_dot": 0.9999999529970838,
+      "min_2area_m2": 5.150802073462268e-07,
+      "edge_fail": 0,
+      "UV0_collapsed_tris": 0,
+      "negative_volume_components": 0
+    },
+    {
+      "mesh": "SM_URB_AlderwickFourIsolatedSeats_LOD1_007.obj",
+      "bytes": 22737,
+      "sha256": "d724aba01c5f74df6926b02bc006a2014b790f786f24f25bdf75079132f0fea0",
+      "tris": 384,
+      "shells": 4,
+      "slo_min_signed_m3": 2.5535962933307126e-06,
+      "min_geometric_corner_normal_dot": 0.9999999575106967,
+      "min_2area_m2": 2.472785627626903e-06,
+      "edge_fail": 0,
+      "UV0_collapsed_tris": 0,
+      "negative_volume_components": 0
+    },
+    {
+      "mesh": "SM_URB_AlderwickHemmedLiftoutCarrier_007.obj",
+      "bytes": 59807,
+      "sha256": "25d3ed21f5a2528e92889ce63d8dbfe0a92f3fadd6aac3eb571ea188e3bf2ab6",
+      "tris": 768,
+      "shells": 1,
+      "slo_min_signed_m3": 0.0006038727829837114,
+      "min_geometric_corner_normal_dot": 0.9999999302405623,
+      "min_2area_m2": 1.502250273755849e-06,
+      "edge_fail": 0,
+      "UV0_collapsed_tris": 0,
+      "negative_volume_components": 0
+    },
+    {
+      "mesh": "SM_URB_AlderwickHemmedLiftoutCarrier_LOD1_007.obj",
+      "bytes": 17530,
+      "sha256": "c2ea99b143ca82f1a2cde68c22212d434eeeaa6b331ff9427a75b1e1e95beb96",
+      "tris": 240,
+      "shells": 1,
+      "slo_min_signed_m3": 0.0006053619773533092,
+      "min_geometric_corner_normal_dot": 0.9999999575507148,
+      "min_2area_m2": 8.954819734645753e-06,
+      "edge_fail": 0,
+      "UV0_collapsed_tris": 0,
+      "negative_volume_components": 0
+    },
+    {
+      "mesh": "SM_URB_AlderwickSteppedBlindPartition_007.obj",
+      "bytes": 62666,
+      "sha256": "644f7de112bfe479e2c13f9fdad300286257e7b9e75724c04bad55e6540206d8",
+      "tris": 864,
+      "shells": 1,
+      "slo_min_signed_m3": 0.7788242124085982,
+      "min_geometric_corner_normal_dot": 0.9999999465282083,
+      "min_2area_m2": 1.2938439210739133e-06,
+      "edge_fail": 0,
+      "UV0_collapsed_tris": 0,
+      "negative_volume_components": 0
+    },
+    {
+      "mesh": "SM_URB_AlderwickSteppedBlindPartition_LOD1_007.obj",
+      "bytes": 13576,
+      "sha256": "6180cda050494867c2dce1c0b17f0db6208ad85959d3bfeba3bc246433780887",
+      "tris": 216,
+      "shells": 1,
+      "slo_min_signed_m3": 0.77884500972946,
+      "min_geometric_corner_normal_dot": 0.9999999411691017,
+      "min_2area_m2": 1.6803095853145172e-05,
+      "edge_fail": 0,
+      "UV0_collapsed_tris": 0,
+      "negative_volume_components": 0
+    }
+  ],
+  "bad_meshes": 0,
+  "test": "actual OBJ: zero collapsed UV triangles, all individual closed positive-volume shells, opposing manifold edges and normal-direction tests. No optical or GPU assertion."
+}
