@@ -1,0 +1,5 @@
+# C-TABLE-005 / Elsen compact office writing table
+
+Existing private Map001 C manifest at 31d9f5c33eb93fc8cdf2a49399976980a2d0fd54: READY / original compact office writing table with actual cable aperture, separate support trestles and edge trim. No desk subtree existed in the actual production lane at branch head 27530fa4a180fca69071b15cb6fdb9eb9730295b. New contemporary civilian static map prop: 1.120 × 0.640 m, 0.735m working surface. Target an everyday public-service desk, not a dining table or another Tressa.
+
+The design uses a sage linoleum top, bent edge band, substantial physical aperture through every worktop layer, inserted black rounded cable bushing, two independent painted bent-steel end frames, four standing glides, and discreet underside attachment hardware. All physical dimensions are for game art, not real fabrication. Preserve the empty cable corridor in visible geometry and collision; keep knees clear, native scale metres Y-up, subject to camera-facing material, lower-detail, mesh topology, collision and plausible use tests. No asset count, quality score or game placement on the basis of this brief.

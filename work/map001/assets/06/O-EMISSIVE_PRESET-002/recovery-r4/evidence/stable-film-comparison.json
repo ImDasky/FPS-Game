@@ -1,0 +1,199 @@
+{
+  "scope": "Same-wall matched-camera actual source studies. No blur, spatial denoising, native framebuffer or whole-asset grade. Upper/lower are real source Cycles light-transport passes; native sheet coverage is applied in linear light before the source display transform. The RGB WebPs preserve decoded source pixels. Display-neighborhood statistics are a diagnostic, not an image modification. An actual target-device Godot gamma/transparency check remains open.",
+  "inputs": {
+    "02-dim-active": {
+      "method": "Two registered real source geometry radiance passes before AgX; lower times (1 - 0.036 \u00d7 coverage) plus 0.036 \u00d7 premultiplied real upper layer. No blur, denoising, fake sparkle or new GPU pixels. Opaque upper uses same roughness, specular, coat, normals and actual 1.5 mm shell. Backfaces suppressed as before.",
+      "covered_ge95_pixels": 92733,
+      "outside_alpha0_pixels": 166304,
+      "partial_coverage_pixels": 2728,
+      "mask_image_sha256": "52384a8d57786737d2254530e453ca39d77f53b7785c63ab2cbd140fbac9cca2",
+      "linear_layer_sha256": {
+        "lower": "ff37e39975c905776174e2b355d3d0b1393ec15085131b8eca3fe4300b6c3720",
+        "optical-layer": "25653edd5a6810dae103649e1a80ef66be8023d738773e66ca1f0212c34c6a52"
+      },
+      "source_png_sha256": "1bc4f72a7b04d419d6573c07705b70c978f23022e013685c69ed5a1f3a783115",
+      "published_lossless_sha256": "9ae7c70ff2ee95eb66fc7b5e5ddc6da27ce6f2bc3dd1ba85950800b323278741",
+      "render": {
+        "view": "02-dim-active",
+        "eye": [
+          0.52,
+          1.62,
+          0.855
+        ],
+        "target": [
+          0.76,
+          1.56,
+          0.255
+        ],
+        "lens_mm": 44,
+        "optical_sheet": true,
+        "emission": 0.8,
+        "strip_light_x": 0.86,
+        "dark_room": true,
+        "sha256": "1bc4f72a7b04d419d6573c07705b70c978f23022e013685c69ed5a1f3a783115"
+      }
+    },
+    "04-left-cover": {
+      "method": "Two registered real source geometry radiance passes before AgX; lower times (1 - 0.036 \u00d7 coverage) plus 0.036 \u00d7 premultiplied real upper layer. No blur, denoising, fake sparkle or new GPU pixels. Opaque upper uses same roughness, specular, coat, normals and actual 1.5 mm shell. Backfaces suppressed as before.",
+      "covered_ge95_pixels": 92730,
+      "outside_alpha0_pixels": 166295,
+      "partial_coverage_pixels": 2750,
+      "mask_image_sha256": "52384a8d57786737d2254530e453ca39d77f53b7785c63ab2cbd140fbac9cca2",
+      "linear_layer_sha256": {
+        "lower": "10cc0624a09ca0ecfd05fd9bdd7d36e5c96cdcf04ff288c943a1f5137a0f5741",
+        "optical-layer": "7840be691f648e3995503372cd1d1b5040581cc8581e70de1e7a9e71a27815e5"
+      },
+      "source_png_sha256": "5fe21ffd4f40adcc1a0cd7021079e676d8c1d7cf5a8e362bf085c6bd9933636a",
+      "published_lossless_sha256": "21f04ac4c206d49a92abdc1608dc9883c6c4e838132a70ca9e1043cfc0d4fae2",
+      "render": {
+        "view": "04-left-cover",
+        "eye": [
+          0.52,
+          1.62,
+          0.855
+        ],
+        "target": [
+          0.76,
+          1.56,
+          0.255
+        ],
+        "lens_mm": 44,
+        "optical_sheet": true,
+        "emission": 0.8,
+        "strip_light_x": 0.89,
+        "dark_room": false,
+        "sha256": "5fe21ffd4f40adcc1a0cd7021079e676d8c1d7cf5a8e362bf085c6bd9933636a"
+      }
+    },
+    "06-right-cover": {
+      "method": "Two registered real source geometry radiance passes before AgX; lower times (1 - 0.036 \u00d7 coverage) plus 0.036 \u00d7 premultiplied real upper layer. No blur, denoising, fake sparkle or new GPU pixels. Opaque upper uses same roughness, specular, coat, normals and actual 1.5 mm shell. Backfaces suppressed as before.",
+      "covered_ge95_pixels": 92730,
+      "outside_alpha0_pixels": 166295,
+      "partial_coverage_pixels": 2748,
+      "mask_image_sha256": "52384a8d57786737d2254530e453ca39d77f53b7785c63ab2cbd140fbac9cca2",
+      "linear_layer_sha256": {
+        "lower": "b32f548622cc5a0759c66afcc416b8b458fb44acbd6be3b4836ab11eb5597d30",
+        "optical-layer": "2ca38147ef4adecda8b2ff65f81a1e2709ffb2d9fc224fcb34ed46691ca2d67e"
+      },
+      "source_png_sha256": "972df21956203e6cd72709fd3bbe77a037f764f5ff57200add385e165517d74a",
+      "published_lossless_sha256": "f73416bbccc7487ccf29f89564560eb4068bb22be8479de75537b88d2e721dcd",
+      "render": {
+        "view": "06-right-cover",
+        "eye": [
+          0.52,
+          1.62,
+          0.855
+        ],
+        "target": [
+          0.76,
+          1.56,
+          0.255
+        ],
+        "lens_mm": 44,
+        "optical_sheet": true,
+        "emission": 0.8,
+        "strip_light_x": 1.22,
+        "dark_room": false,
+        "sha256": "972df21956203e6cd72709fd3bbe77a037f764f5ff57200add385e165517d74a"
+      }
+    }
+  },
+  "dim_source_grain": {
+    "clear dark shoulder": {
+      "xyxy": [
+        235,
+        147,
+        266,
+        261
+      ],
+      "pixels": 3534,
+      "stochastic_mean_and_p95": [
+        5.021011375212225,
+        15.1404
+      ],
+      "stable_mean_and_p95": [
+        1.0896642331635547,
+        3.0
+      ]
+    },
+    "dark upper field": {
+      "xyxy": [
+        175,
+        121,
+        475,
+        137
+      ],
+      "pixels": 4800,
+      "stochastic_mean_and_p95": [
+        1.7217476250000001,
+        8.212599999999995
+      ],
+      "stable_mean_and_p95": [
+        0.5900972083333335,
+        2.0
+      ]
+    },
+    "right dark field": {
+      "xyxy": [
+        475,
+        161,
+        527,
+        225
+      ],
+      "pixels": 3328,
+      "stochastic_mean_and_p95": [
+        0.5146246394230775,
+        1.7151999999999958
+      ],
+      "stable_mean_and_p95": [
+        0.27950913461538485,
+        0.9278000000000013
+      ]
+    },
+    "wall negative control": {
+      "xyxy": [
+        15,
+        118,
+        45,
+        258
+      ],
+      "pixels": 4200,
+      "stochastic_mean_and_p95": [
+        1.4178048095238096,
+        4.365349999999984
+      ],
+      "stable_mean_and_p95": [
+        1.3923628571428575,
+        4.284800000000004
+      ]
+    }
+  },
+  "cover_bearing_hilight": {
+    "04-left-cover": {
+      "interior_central_rect_xyxy": [
+        84,
+        121,
+        507,
+        239
+      ],
+      "reference_removed_original_cover": "05-left-no-cover",
+      "top_decile_cutoff_display_luma": 42.859600000000015,
+      "selected_pixels": 5032,
+      "mean_x": 275.1295707472178,
+      "mean_y": 183.44296502384736
+    },
+    "06-right-cover": {
+      "interior_central_rect_xyxy": [
+        84,
+        121,
+        507,
+        239
+      ],
+      "reference_removed_original_cover": "07-right-no-cover",
+      "top_decile_cutoff_display_luma": 43.78739999999999,
+      "selected_pixels": 5023,
+      "mean_x": 476.6569779016524,
+      "mean_y": 186.91439378857257
+    }
+  }
+}

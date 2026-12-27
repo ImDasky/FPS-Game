@@ -1,0 +1,36 @@
+[gd_scene load_steps=8 format=3]
+[ext_resource type="Script" path="EditableIndexControl.gd" id="control"]
+[ext_resource type="Material" path="../MAT_URB_Varris_AmberBackprint_002.tres" id="ink"]
+[ext_resource type="ArrayMesh" path="BrushedCarrier.tres" id="carrier"]
+[ext_resource type="ArrayMesh" path="OpalBackprint.tres" id="letters"]
+[ext_resource type="ArrayMesh" path="ProtectiveCover.tres" id="cover"]
+[sub_resource type="StandardMaterial3D" id="back"]
+resource_name = "Dark baked carrier"
+albedo_color = Color(0.058,0.054,0.05,1)
+roughness = 0.54
+metallic_specular = 0.38
+[sub_resource type="StandardMaterial3D" id="film"]
+resource_name = "Clear faced turned PMMA edge"
+albedo_color = Color(0.96,0.97,0.98,0.036)
+roughness = 0.104
+metallic_specular = 0.53
+transparency = 1
+clearcoat_enabled = true
+clearcoat = 0.78
+clearcoat_roughness = 0.099
+[node name="VarrisIndex04EditorReady" type="Node3D"]
+script = ExtResource("control")
+metadata/asset_id = "O-EMISSIVE_PRESET-002"
+metadata/variant = "Visible native editor and runtime assembly, same R4 material and geometry. Z=0 return faces wall."
+[node name="BrushedCarrier" type="MeshInstance3D" parent="."]
+mesh = ExtResource("carrier")
+material_override = SubResource("back")
+cast_shadow = 0
+[node name="OpalBackprint" type="MeshInstance3D" parent="."]
+mesh = ExtResource("letters")
+material_override = ExtResource("ink")
+cast_shadow = 0
+[node name="ProtectiveCover" type="MeshInstance3D" parent="."]
+mesh = ExtResource("cover")
+material_override = SubResource("film")
+cast_shadow = 0

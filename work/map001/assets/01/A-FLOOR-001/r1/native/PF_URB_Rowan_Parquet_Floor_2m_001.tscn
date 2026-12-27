@@ -1,0 +1,37 @@
+[gd_scene format=3]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-FLOOR-001/SM_URB_RowanRegisteredFingers_Near_001.tres" id="near"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-FLOOR-001/SM_URB_RowanRegisteredFingers_Far_001.tres" id="far"]
+[ext_resource type="Material" path="res://assets/map001/shared/materials/RowanParquet/MAT_URB_RowanOriginalVarnishedParquet.tres" id="wood"]
+[ext_resource type="Material" path="res://assets/map001/shared/materials/RowanParquet/MAT_URB_RowanBondLine.tres" id="bond"]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="slabmat"]
+[sub_resource type="BoxMesh" id="bed"]
+size = Vector3(2,0.003,2)
+[sub_resource type="BoxMesh" id="slab"]
+size = Vector3(2,0.133,2)
+[sub_resource type="BoxShape3D" id="proxy"]
+size = Vector3(2,0.15,2)
+[node name="RowanResidentialParquet001" type="Node3D"]
+metadata/asset_id = "A-FLOOR-001"
+metadata/clarification = "2m grid. Finish at Y=0; +Y up; near/far shared wood meshes. Static interior floor, not destruction or gameplay code."
+[node name="NearParquet" type="MeshInstance3D" parent="."]
+mesh = ExtResource("near")
+material_override = ExtResource("wood")
+visibility_range_end = 4.5
+[node name="FarParquet" type="MeshInstance3D" parent="."]
+mesh = ExtResource("far")
+material_override = ExtResource("wood")
+visibility_range_begin = 4.5
+[node name="ReceivingBond" type="MeshInstance3D" parent="."]
+position = Vector3(1,-0.0155,1)
+mesh = SubResource("bed")
+material_override = ExtResource("bond")
+[node name="ExistingConcreteSubfloor" type="MeshInstance3D" parent="."]
+position = Vector3(1,-0.0835,1)
+mesh = SubResource("slab")
+material_override = ExtResource("slabmat")
+[node name="FloorContact" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="NominalWalkingSurface" type="CollisionShape3D" parent="FloorContact"]
+position = Vector3(1,-0.075,1)
+shape = SubResource("proxy")
