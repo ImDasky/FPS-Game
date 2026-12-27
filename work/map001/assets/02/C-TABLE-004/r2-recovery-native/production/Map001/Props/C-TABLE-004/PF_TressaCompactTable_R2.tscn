@@ -23,7 +23,7 @@ height = 0.007
 
 [sub_resource type="CapsuleShape3D" id="leg_0"]
 radius = 0.0084
-height = 0.376040866
+height = 0.374234627
 
 [sub_resource type="CapsuleShape3D" id="leg_1"]
 radius = 0.0084
@@ -47,7 +47,7 @@ height = 0.064800000
 
 [node name="TressaRecoveryR2" type="Node3D"]
 metadata/asset_id = "C-TABLE-004"
-metadata/revision = "R2-recovery-new-source"
+metadata/revision = "R2.2-recovery-new-source"
 metadata/scope = "Inert static urban side table, no moving or real equipment function."
 
 [node name="Near_tray" type="MeshInstance3D" parent="."]
@@ -115,15 +115,15 @@ position = Vector3(0,0.4998,0)
 shape = SubResource("top")
 
 [node name="Tube1_1" type="CollisionShape3D" parent="StaticMovement"]
-transform = Transform3D(0.997109645, -0.075933065, -0.002554543, 0.075976023, 0.996545865, 0.033525839, -0.000000000, -0.033623022, 0.999434586, 0.197527567, 0.186000000, 0.045600004)
+transform = Transform3D(0.997109645, -0.075933065, -0.002554543, 0.075976023, 0.996545865, 0.033525839, -0.000000000, -0.033623022, 0.999434586, 0.197458990, 0.186900000, 0.045569638)
 shape = SubResource("leg_0")
 
 [node name="Tube2_1" type="CollisionShape3D" parent="StaticMovement"]
-transform = Transform3D(0.997741853, 0.067084924, 0.003287644, -0.067165434, 0.996545865, 0.048837920, 0.000000000, -0.048948452, 0.998801306, -0.138254545, 0.186000000, 0.148263889)
+transform = Transform3D(0.997741853, 0.067084924, 0.003287644, -0.067165434, 0.996545865, 0.048837920, 0.000000000, -0.048948452, 0.998801306, -0.138193959, 0.186900000, 0.148219683)
 shape = SubResource("leg_0")
 
 [node name="Tube3_1" type="CollisionShape3D" parent="StaticMovement"]
-transform = Transform3D(0.999960586, 0.008848142, -0.000733108, -0.008878460, 0.996545865, -0.082568220, 0.000000000, 0.082571474, 0.996585145, -0.059273022, 0.186000000, -0.193863893)
+transform = Transform3D(0.999960586, 0.008848142, -0.000733108, -0.008878460, 0.996545865, -0.082568220, 0.000000000, 0.082571474, 0.996585145, -0.059265031, 0.186900000, -0.193789321)
 shape = SubResource("leg_0")
 
 [node name="Tube1_2" type="CollisionShape3D" parent="StaticMovement"]

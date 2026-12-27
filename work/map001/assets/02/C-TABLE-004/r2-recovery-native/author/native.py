@@ -20,7 +20,10 @@ void fragment(){
  float guard=clamp(0.6*max(abs(dFdx(UV.y)),abs(dFdy(UV.y))),1.0/512.0,.249);
  float y=mix(guard,1.0-guard,p.y);
  vec2 q=vec2(p.x,(float(role_row)+y)*.25);
- vec2 dx=dFdx(UV)*vec2(1.0,.25), dy=dFdy(UV)*vec2(1.0,.25);
+ vec2 du=dFdx(UV), dv=dFdy(UV);
+ // Cap footprint at level 7 in the 512-pixel role tile: a 512x2048 atlas has 11 native mips; its final levels combine different material roles.
+ float cap=min(1.0,.25/max(max(length(du),length(dv)),.0000001));
+ vec2 dx=du*vec2(1.0,.25)*cap,dy=dv*vec2(1.0,.25)*cap;
  ALBEDO=textureGrad(base,q,dx,dy).rgb;
  ROUGHNESS=textureGrad(rgh,q,dx,dy).r;
  NORMAL_MAP=textureGrad(nrm,q,dx,dy).rgb; NORMAL_MAP_DEPTH=micro_strength; METALLIC=metal_fraction;
@@ -39,15 +42,17 @@ coords=[];ds='';nodes='';local=ctrline(False)
 # One shared slender capsule per section and repeated feet use the same shape resources. Open volume stays under the top.
 idx=[0,8,12,16,21,24,32]
 for j,(a,b) in enumerate(zip(idx[:-1],idx[1:])):
- lng=float(np.linalg.norm(local[b]-local[a]))*.001;ds+=f'\n[sub_resource type="CapsuleShape3D" id="leg_{j}"]\nradius = 0.0084\nheight = {lng+.0168:.9f}\n'
+ p0=local[a].copy();p1=local[b].copy()
+ if j==0:p0+=(p1-p0)*((8.80-p0[1])/(p1[1]-p0[1])) # Keep first round cap above the actual grade; visible rubber sole provides the base.
+ lng=float(np.linalg.norm(p1-p0))*.001;ds+=f'\n[sub_resource type="CapsuleShape3D" id="leg_{j}"]\nradius = 0.0084\nheight = {lng+.0168:.9f}\n'
  for i in range(3):
-  f=loc(i,*local[a])*.001;t=loc(i,*local[b])*.001;d=t-f;v=d/np.linalg.norm(d);axis=np.array([0.,0.,1.]) if abs(v[2])<.87 else np.array([1.,0.,0.]);u=np.cross(v,axis);u/=np.linalg.norm(u);w=np.cross(u,v);basis=np.stack([u,v,w],1);data=np.r_[basis.ravel(),(f+t)*.5]
+  f=loc(i,*p0)*.001;t=loc(i,*p1)*.001;d=t-f;v=d/np.linalg.norm(d);axis=np.array([0.,0.,1.]) if abs(v[2])<.87 else np.array([1.,0.,0.]);u=np.cross(v,axis);u/=np.linalg.norm(u);w=np.cross(u,v);basis=np.stack([u,v,w],1);data=np.r_[basis.ravel(),(f+t)*.5]
   nodes+=f'\n[node name="Tube{i+1}_{j+1}" type="CollisionShape3D" parent="StaticMovement"]\ntransform = Transform3D('+', '.join(f'{x:.9f}' for x in data)+f')\nshape = SubResource("leg_{j}")\n'
 for i in range(3):
  p=loc(i,217,3.5,13)*.001
  nodes+=f'\n[node name="Sole{i+1}" type="CollisionShape3D" parent="StaticMovement"]\nposition = Vector3('+', '.join(f'{x:.9f}'for x in p)+')\nshape = SubResource("sole")\n'
 txt+='\n[sub_resource type="CylinderShape3D" id="top"]\nradius = 0.26035\nheight = 0.0108\n\n[sub_resource type="CylinderShape3D" id="sole"]\nradius = 0.01015\nheight = 0.007\n'+ds
-txt+='\n[node name="TressaRecoveryR2" type="Node3D"]\nmetadata/asset_id = "C-TABLE-004"\nmetadata/revision = "R2-recovery-new-source"\nmetadata/scope = "Inert static urban side table, no moving or real equipment function."\n'
+txt+='\n[node name="TressaRecoveryR2" type="Node3D"]\nmetadata/asset_id = "C-TABLE-004"\nmetadata/revision = "R2.2-recovery-new-source"\nmetadata/scope = "Inert static urban side table, no moving or real equipment function."\n'
 for tier in ['Near','Far']:
  for n in ROLES:
   txt+=f'\n[node name="{tier}_{n}" type="MeshInstance3D" parent="."]\nmesh = ExtResource("{tier+n}")\nmaterial_override = ExtResource("{n}")\n'

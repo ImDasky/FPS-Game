@@ -1,0 +1,133 @@
+{
+  "asset": "C-TABLE-004 Tressa R2.2 new-source recovery, same inventory ID",
+  "checks": [
+    "actual shared shader resource",
+    "original correct physical role: tray",
+    "coating/civilian metal material: tray",
+    "actual local image tray/base",
+    "actual local image tray/rgh",
+    "actual local image tray/nrm",
+    "two same role native bindings tray",
+    "matched distance tiers tray",
+    "original correct physical role: frame",
+    "coating/civilian metal material: frame",
+    "actual local image frame/base",
+    "actual local image frame/rgh",
+    "actual local image frame/nrm",
+    "two same role native bindings frame",
+    "matched distance tiers frame",
+    "original correct physical role: zinc",
+    "coating/civilian metal material: zinc",
+    "actual local image zinc/base",
+    "actual local image zinc/rgh",
+    "actual local image zinc/nrm",
+    "two same role native bindings zinc",
+    "matched distance tiers zinc",
+    "original correct physical role: rubber",
+    "coating/civilian metal material: rubber",
+    "actual local image rubber/base",
+    "actual local image rubber/rgh",
+    "actual local image rubber/nrm",
+    "two same role native bindings rubber",
+    "matched distance tiers rubber",
+    "actual lower-resolution mips + level0 bytes intact base",
+    "actual lower-resolution mips + level0 bytes intact rgh",
+    "actual lower-resolution mips + level0 bytes intact nrm",
+    "native role mesh Near/tray",
+    "native UVs and normals Near/tray",
+    "native role mesh Near/frame",
+    "native UVs and normals Near/frame",
+    "native role mesh Near/zinc",
+    "native UVs and normals Near/zinc",
+    "native role mesh Near/rubber",
+    "native UVs and normals Near/rubber",
+    "full native triangle total Near",
+    "true four physical hem crossings Near",
+    "cut return ends below upper skirt Near",
+    "native role mesh Far/tray",
+    "native UVs and normals Far/tray",
+    "native role mesh Far/frame",
+    "native UVs and normals Far/frame",
+    "native role mesh Far/zinc",
+    "native UVs and normals Far/zinc",
+    "native role mesh Far/rubber",
+    "native UVs and normals Far/rubber",
+    "full native triangle total Far",
+    "true four physical hem crossings Far",
+    "cut return ends below upper skirt Far",
+    "actual top cylinder hit",
+    "outside round top does not become solid box corner",
+    "open space between tripod legs remains open",
+    "orthogonal clear under-table test",
+    "actual physics sole reaches supporting grade 1",
+    "actual physics sole reaches supporting grade 2",
+    "actual physics sole reaches supporting grade 3"
+  ],
+  "details": {
+    "Far": {
+      "actual_hem_sites": 37,
+      "hem_void_mm": [
+        2.61648559570312,
+        2.72634887695312
+      ],
+      "other_height_two_crossings": 37,
+      "role_counts": {
+        "frame": 3672,
+        "rubber": 1092,
+        "tray": 2640,
+        "zinc": 1296
+      },
+      "triangles": 8700
+    },
+    "Near": {
+      "actual_hem_sites": 37,
+      "hem_void_mm": [
+        2.64544677734375,
+        2.77169799804688
+      ],
+      "other_height_two_crossings": 37,
+      "role_counts": {
+        "frame": 12912,
+        "rubber": 2184,
+        "tray": 11264,
+        "zinc": 3888
+      },
+      "triangles": 30248
+    },
+    "actual_foot_y_m": [
+      0.000000000465661287307739,
+      0.000000000465661287307739,
+      0.000000000465661287307739
+    ],
+    "actual_top_y_m": 0.505200028419495,
+    "original_texture_rows": {
+      "base": {
+        "height": 2048,
+        "level0_identical": true,
+        "mip_levels": 11,
+        "raw_format": 4,
+        "width": 512
+      },
+      "nrm": {
+        "height": 2048,
+        "level0_identical": true,
+        "mip_levels": 11,
+        "raw_format": 4,
+        "width": 512
+      },
+      "rgh": {
+        "height": 2048,
+        "level0_identical": true,
+        "mip_levels": 11,
+        "raw_format": 0,
+        "width": 512
+      }
+    }
+  },
+  "engine": "4.8-stable (official)",
+  "failures": [],
+  "native_graphics": false,
+  "passed": true,
+  "scope": "Actual Godot 4.8 resource import, UVs/normals/LOD, original image data, triangle rays and native physics. No game/GPU/benchmarked FPS or whole-asset approval.",
+  "target_gpu": false
+}
