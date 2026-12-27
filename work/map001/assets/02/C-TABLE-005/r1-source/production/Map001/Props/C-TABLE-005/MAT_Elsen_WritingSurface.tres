@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" load_steps=4 format=3]
+[ext_resource type="Texture2D" path="res://Map001/Props/C-TABLE-005/textures/Elsen_PressedSheet_BaseColor.png" id="c"]
+[ext_resource type="Texture2D" path="res://Map001/Props/C-TABLE-005/textures/Elsen_PressedSheet_NormalGL.png" id="n"]
+[ext_resource type="Texture2D" path="res://Map001/Props/C-TABLE-005/textures/Elsen_PressedSheet_ARH.png" id="p"]
+[resource]
+resource_name = "Elsen / integral sage sheet; 0.420m calibrated grain field"
+albedo_texture = ExtResource("c")
+roughness = 1.0
+roughness_texture = ExtResource("p")
+roughness_texture_channel = 1
+metallic = 0.0
+ao_enabled = true
+ao_texture = ExtResource("p")
+ao_texture_channel = 0
+normal_enabled = true
+normal_scale = 0.85
+normal_texture = ExtResource("n")
+texture_filter = 5

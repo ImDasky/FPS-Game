@@ -1,0 +1,47 @@
+{
+  "asset": "A-FLOOR-001 Rowan native R1",
+  "original_captures": {
+    "eye": "82d1b92ed25ab6423993694447c3a4ede00d5d5c47c88b8c3c8cc581f6a618ca",
+    "close": "c3ebaeeb11b330057e75e011dae30e43c867fe86fa8bbcf66d39dc3e91d5c553",
+    "photo-flat": "df1196e50cd4191806f9ae4ba9139c772b31e79ab924ece327885339e88b48ef",
+    "clay": "f57a3f5a929ab56d49e0ab0a5935222c6daea5f5897dfc03287a438882339576",
+    "flat": "c5a5c5aecaee4f4c0b07955b92f20a307fd9ba0a51e9879928f9bf778272c20d",
+    "neutral": "c89517c4ed15e19aa411cf3d7006a34517f64e1bab29aefb3f57be11920747a4",
+    "quarter": "95f9fc8050d188cfaa79e87d2201de87e17d065e91edcfa54dfcee6d3a85564e",
+    "top": "337897f22cd6ab679d45910781b06a62be955ae3f63b48733ef08507b8288496",
+    "wire": "4fca10b9de0d6e7c79fecd4013f0b1a0e28346c3ce234a390bbaf2e81478b97a"
+  },
+  "separately_registered_controls": {
+    "close__photo-flat": {
+      "image_dimensions": [
+        816,
+        545
+      ],
+      "area_absmean_difference_over_6_sRGB_levels": 27213,
+      "area_absmean_difference_over_12": 12604,
+      "absmean_per_pixel_P50_95_99_max": [
+        1.0,
+        7.333333492279053,
+        32.0,
+        119.0
+      ],
+      "observation": "Difference along the true finished stave lips and butt joints; identical camera/control, no combined-frame GPU claim."
+    },
+    "clay__flat": {
+      "image_dimensions": [
+        816,
+        545
+      ],
+      "area_absmean_difference_over_6_sRGB_levels": 15529,
+      "area_absmean_difference_over_12": 7496,
+      "absmean_per_pixel_P50_95_99_max": [
+        0.3333333432674408,
+        4.0,
+        17.66666603088379,
+        104.66666412353516
+      ],
+      "observation": "Difference along the true finished stave lips and butt joints; identical camera/control, no combined-frame GPU claim."
+    }
+  },
+  "qualification": "Matched optical negative keeps true photos/normal/roughness projected across a flat coplanar replacement. Gray pair disables these channels in both views. Rendered only in Blender CPU from measured source, no achieved target FPS or AAA score implied."
+}

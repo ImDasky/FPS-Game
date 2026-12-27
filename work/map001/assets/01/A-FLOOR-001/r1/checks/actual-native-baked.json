@@ -1,0 +1,164 @@
+{
+  "asset": "A-FLOOR-001 Rowan R1",
+  "checks": [
+    {
+      "check": "four-bay native fixture imports",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Near actual source geometry expanded on native resource",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Near physical native wood faces and one draw surface",
+      "observed": {
+        "arrays_read_usec": 7354,
+        "indexed_positions": 54740,
+        "triangles": 73508
+      },
+      "pass": true
+    },
+    {
+      "check": "Near genuine nonplanar 14 mm positive thickness and grid-contained world bounds",
+      "observed": [
+        0.000339999998686835,
+        1.9996600151062,
+        -0.0140000004321337,
+        0.000790000020060688,
+        0.000339999998686835,
+        1.9996600151062
+      ],
+      "pass": true
+    },
+    {
+      "check": "Near native winding exposes real top and closed timber undersides",
+      "observed": [
+        34408,
+        7820
+      ],
+      "pass": true
+    },
+    {
+      "check": "Near zero degenerate geometry, primary and secondary UVs",
+      "observed": [
+        0,
+        0,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "check": "Near finite unit normal and tangent basis; tangent perpendicular to normal",
+      "observed": [
+        0,
+        0.000328660011291504
+      ],
+      "pass": true
+    },
+    {
+      "check": "Near runtime arrays have one matched set of surface coordinates, tangents and valid secondary UV hints",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Near actual shared 2048² albedo, GL normal, roughness and AO imported at original dimensions",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Near four placements share the identical mesh rather than building 391 separate drawing surfaces per bay",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Far actual source geometry expanded on native resource",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Far physical native wood faces and one draw surface",
+      "observed": {
+        "arrays_read_usec": 844,
+        "indexed_positions": 13294,
+        "triangles": 13294
+      },
+      "pass": true
+    },
+    {
+      "check": "Far genuine nonplanar 14 mm positive thickness and grid-contained world bounds",
+      "observed": [
+        0.000339999998686835,
+        1.9996600151062,
+        -0.0140000004321337,
+        0.000739599985536188,
+        0.000339999998686835,
+        1.9996600151062
+      ],
+      "pass": true
+    },
+    {
+      "check": "Far native winding exposes real top and closed timber undersides",
+      "observed": [
+        1564,
+        2346
+      ],
+      "pass": true
+    },
+    {
+      "check": "Far zero degenerate geometry, primary and secondary UVs",
+      "observed": [
+        0,
+        0,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "check": "Far finite unit normal and tangent basis; tangent perpendicular to normal",
+      "observed": [
+        0,
+        0.000277042388916016
+      ],
+      "pass": true
+    },
+    {
+      "check": "Far runtime arrays have one matched set of surface coordinates, tangents and valid secondary UV hints",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Far actual shared 2048² albedo, GL normal, roughness and AO imported at original dimensions",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Far four placements share the identical mesh rather than building 391 separate drawing surfaces per bay",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "1089 distributed floor contacts across four differently rotated real placements",
+      "observed": [
+        1089,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "check": "four off-edge negative controls find no invented infinite ground",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "check": "actual 4.5 m native LOD gates align",
+      "observed": null,
+      "pass": true
+    }
+  ],
+  "engine": "4.8-stable (official)",
+  "failed": [],
+  "pass": true,
+  "scope": "Godot Compatibility headless: real native scene, arrays and PhysicsServer3D, not native GPU pixels, game placement or frame-time/integration"
+}

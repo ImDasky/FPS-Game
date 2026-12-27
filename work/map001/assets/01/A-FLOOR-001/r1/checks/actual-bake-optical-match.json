@@ -1,0 +1,32 @@
+{
+  "asset": "A-FLOOR-001 Rowan",
+  "engine": "4.8-stable (official)",
+  "pass": true,
+  "source": "actual fresh Godot .tres source versus on-disk compressed standard native ArrayMesh. Not a GPU benchmark.",
+  "tiers": {
+    "Far": {
+      "all_indices_winding_equal": true,
+      "compiled_mesh_max_normal_difference_deg": 0.00364789381219206,
+      "compiled_mesh_max_tangent_difference_deg": 0.00916850926819391,
+      "engine_type_on_disk": "ArrayMesh",
+      "every_primary_uv_equal": true,
+      "every_secondary_uv_equal": true,
+      "native_positions_equal": true,
+      "pass": true,
+      "per_vertex_values_compared": 13294,
+      "total_tangent_handedness_changes": 0
+    },
+    "Near": {
+      "all_indices_winding_equal": true,
+      "compiled_mesh_max_normal_difference_deg": 0.00413529892948421,
+      "compiled_mesh_max_tangent_difference_deg": 0.00886289582218553,
+      "engine_type_on_disk": "ArrayMesh",
+      "every_primary_uv_equal": true,
+      "every_secondary_uv_equal": true,
+      "native_positions_equal": true,
+      "pass": true,
+      "per_vertex_values_compared": 54740,
+      "total_tangent_handedness_changes": 0
+    }
+  }
+}

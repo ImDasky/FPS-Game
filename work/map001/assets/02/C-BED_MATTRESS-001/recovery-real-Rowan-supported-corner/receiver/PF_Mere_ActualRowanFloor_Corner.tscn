@@ -1,0 +1,26 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://PF_Mere_ActualPlasterCorner_BedsideSet.tscn" id="set"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-FLOOR-001/PF_URB_Rowan_Parquet_Floor_2m_001.tscn" id="parquet"]
+
+[node name="MereSupportedResidentialCorner" type="Node3D"]
+metadata/scope = "Detached furnishing proof on four floor modules, not a completed map or apartment assembly."
+
+[node name="Contents" parent="." instance=ExtResource("set")]
+[node name="Parquet" type="Node3D" parent="."]
+
+[node name="Bay00" parent="Parquet" instance=ExtResource("parquet")]
+position = Vector3(-1.650000,0,-2.000000)
+rotation = Vector3(0,3.141592654,0)
+
+[node name="Bay01" parent="Parquet" instance=ExtResource("parquet")]
+position = Vector3(-3.650000,0,0.000000)
+rotation = Vector3(0,1.570796327,0)
+
+[node name="Bay10" parent="Parquet" instance=ExtResource("parquet")]
+position = Vector3(0.350000,0,-4.000000)
+rotation = Vector3(0,4.712388980,0)
+
+[node name="Bay11" parent="Parquet" instance=ExtResource("parquet")]
+position = Vector3(-1.650000,0,-2.000000)
+rotation = Vector3(0,0.000000000,0)

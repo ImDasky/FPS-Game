@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://SM_URB_CorrugatedPanel_Repaired_Near.obj" id="1"]
+[ext_resource type="ArrayMesh" path="res://SM_URB_CorrugatedPanel_Repaired_Far.obj" id="2"]
+[ext_resource type="ArrayMesh" path="res://SM_URB_CorrugatedPanel_Repaired_FlatControl.obj" id="3"]
+[ext_resource type="Material" path="res://MAT_URB_Corrugated_Iron_Shaped_001.tres" id="4"]
+[ext_resource type="Material" path="res://MAT_URB_Corrugated_Iron_001.tres" id="5"]
+
+[sub_resource type="StandardMaterial3D" id="Cut"]
+resource_name = "Thin cut open edge of decorative source witness"
+albedo_color = Color(0.32,0.34,0.36,1)
+metallic = 0.93
+roughness = 0.49
+
+[node name="CorrugatedFiveRibMaterialWitness" type="Node3D"]
+
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("4")
+surface_material_override/1 = SubResource("Cut")
+visibility_range_end = 4.0
+
+[node name="Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("2")
+surface_material_override/0 = ExtResource("4")
+surface_material_override/1 = SubResource("Cut")
+visibility_range_begin = 4.0
+
+[node name="FlatControl" type="MeshInstance3D" parent="."]
+visible = false
+mesh = ExtResource("3")
+surface_material_override/0 = ExtResource("5")
+surface_material_override/1 = SubResource("Cut")

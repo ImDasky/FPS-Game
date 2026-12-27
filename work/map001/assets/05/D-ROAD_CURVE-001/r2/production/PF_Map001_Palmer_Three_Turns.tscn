@@ -1,0 +1,67 @@
+[gd_scene load_steps=5 format=3]
+[ext_resource type="PackedScene" path="res://palmer/PF_URB_Palmer_Turn_4m.tscn" id="bend"]
+[ext_resource type="PackedScene" path="res://D-ROAD-001.tscn" id="road"]
+[ext_resource type="PackedScene" path="res://D-CURB-001.tscn" id="curb"]
+[ext_resource type="PackedScene" path="res://D-SIDEWALK-001.tscn" id="walk"]
+
+[node name="PalmerThreeBendTest" type="Node3D"]
+
+[node name="EntryOriginal" type="Node3D" parent="."]
+position = Vector3(4, 0, 4)
+rotation = Vector3(0, 0, 0)
+
+[node name="Road" parent="EntryOriginal" instance=ExtResource("road")]
+position = Vector3(-4, 0, 0)
+rotation = Vector3(0, 0, 0)
+
+[node name="InnerCurb" parent="EntryOriginal" instance=ExtResource("curb")]
+position = Vector3(4, 0, 0)
+rotation = Vector3(0, 0, 0)
+
+[node name="InnerWalk" parent="EntryOriginal" instance=ExtResource("walk")]
+position = Vector3(4, 0, 0)
+rotation = Vector3(0, 0, 0)
+
+[node name="OuterCurb" parent="EntryOriginal" instance=ExtResource("curb")]
+position = Vector3(-4, 0, -4)
+rotation = Vector3(0, 3.14159265, 0)
+
+[node name="OuterWalk" parent="EntryOriginal" instance=ExtResource("walk")]
+position = Vector3(-4, 0, -4)
+rotation = Vector3(0, 3.14159265, 0)
+
+[node name="Turn0" parent="." instance=ExtResource("bend")]
+position = Vector3(0, 0, 0)
+rotation = Vector3(0, 0, 0)
+
+[node name="Turn1" parent="." instance=ExtResource("bend")]
+position = Vector3(0.62307692, 0, -4.98461538)
+rotation = Vector3(0, -0.24870999, 0)
+
+[node name="Turn2" parent="." instance=ExtResource("bend")]
+position = Vector3(2.4539645, 0, -9.66248521)
+rotation = Vector3(0, -0.49741998, 0)
+
+[node name="ExitOriginal" type="Node3D" parent="."]
+position = Vector3(8.31727811, 0, -11.03053254)
+rotation = Vector3(0, -0.74612997, 0)
+
+[node name="Road" parent="ExitOriginal" instance=ExtResource("road")]
+position = Vector3(-4, 0, 0)
+rotation = Vector3(0, 0, 0)
+
+[node name="InnerCurb" parent="ExitOriginal" instance=ExtResource("curb")]
+position = Vector3(4, 0, 0)
+rotation = Vector3(0, 0, 0)
+
+[node name="InnerWalk" parent="ExitOriginal" instance=ExtResource("walk")]
+position = Vector3(4, 0, 0)
+rotation = Vector3(0, 0, 0)
+
+[node name="OuterCurb" parent="ExitOriginal" instance=ExtResource("curb")]
+position = Vector3(-4, 0, -4)
+rotation = Vector3(0, 3.14159265, 0)
+
+[node name="OuterWalk" parent="ExitOriginal" instance=ExtResource("walk")]
+position = Vector3(-4, 0, -4)
+rotation = Vector3(0, 3.14159265, 0)

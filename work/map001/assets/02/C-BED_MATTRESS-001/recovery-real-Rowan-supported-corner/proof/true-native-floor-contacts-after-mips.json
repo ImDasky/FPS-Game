@@ -1,0 +1,553 @@
+{
+  "approaches": [
+    {
+      "actual_start_end_z_m": [
+        -0.540166556835175,
+        -2.49714589118958
+      ],
+      "ceiling_frames": 0,
+      "grounded_frames": 115,
+      "native_character_origin_y_minmax_m": [
+        0.880773484706879,
+        0.880891382694244
+      ],
+      "observed_frames": 115,
+      "touched_basement_tile_bodies": [
+        "/root/MereSupportedResidentialCorner/Parquet/Bay11/FloorContact",
+        "/root/MereSupportedResidentialCorner/Parquet/Bay10/FloorContact"
+      ],
+      "wall_frames": 0
+    },
+    {
+      "actual_start_end_z_m": [
+        -2.34983325004578,
+        -0.392806947231293
+      ],
+      "ceiling_frames": 0,
+      "grounded_frames": 115,
+      "native_character_origin_y_minmax_m": [
+        0.880765676498413,
+        0.880933701992035
+      ],
+      "observed_frames": 115,
+      "touched_basement_tile_bodies": [
+        "/root/MereSupportedResidentialCorner/Parquet/Bay10/FloorContact",
+        "/root/MereSupportedResidentialCorner/Parquet/Bay11/FloorContact"
+      ],
+      "wall_frames": 0
+    }
+  ],
+  "checks": [
+    "four actual 2m original editable parquet modules",
+    "exact original parquet mesh triangles Near",
+    "actual sole remains supported on true surfaced boards, bed (-0.427191, 0.0, -0.094182)",
+    "actual sole remains supported on true surfaced boards, bed (-1.372794, 0.0, -0.094182)",
+    "actual sole remains supported on true surfaced boards, bed (-0.427191, 0.0, -2.035788)",
+    "actual sole remains supported on true surfaced boards, bed (-1.372794, 0.0, -2.035788)",
+    "6mm physical wrong-float rejected at all observed bed contact stations",
+    "actual sole remains supported on true surfaced boards, table (-1.508837, 0.0, -0.348364)",
+    "actual sole remains supported on true surfaced boards, table (-1.870307, 0.0, -0.242946)",
+    "actual sole remains supported on true surfaced boards, table (-1.780867, 0.0, -0.608699)",
+    "6mm physical wrong-float rejected at all observed table contact stations",
+    "four physical bed feet and three physical table soles Near/Near",
+    "actual sole remains supported on true surfaced boards, bed (-0.427191, 0.0, -0.094182)",
+    "actual sole remains supported on true surfaced boards, bed (-1.372794, 0.0, -0.094182)",
+    "actual sole remains supported on true surfaced boards, bed (-0.427191, 0.0, -2.035788)",
+    "actual sole remains supported on true surfaced boards, bed (-1.372794, 0.0, -2.035788)",
+    "6mm physical wrong-float rejected at all observed bed contact stations",
+    "actual sole remains supported on true surfaced boards, table (-1.508835, 0.0, -0.348364)",
+    "actual sole remains supported on true surfaced boards, table (-1.870308, 0.0, -0.242947)",
+    "actual sole remains supported on true surfaced boards, table (-1.780866, 0.0, -0.608699)",
+    "6mm physical wrong-float rejected at all observed table contact stations",
+    "four physical bed feet and three physical table soles Far/Near",
+    "exact original parquet mesh triangles Far",
+    "actual sole remains supported on true surfaced boards, bed (-0.427191, 0.0, -0.094182)",
+    "actual sole remains supported on true surfaced boards, bed (-1.372794, 0.0, -0.094182)",
+    "actual sole remains supported on true surfaced boards, bed (-0.427191, 0.0, -2.035788)",
+    "actual sole remains supported on true surfaced boards, bed (-1.372794, 0.0, -2.035788)",
+    "6mm physical wrong-float rejected at all observed bed contact stations",
+    "actual sole remains supported on true surfaced boards, table (-1.508837, 0.0, -0.348364)",
+    "actual sole remains supported on true surfaced boards, table (-1.870307, 0.0, -0.242946)",
+    "actual sole remains supported on true surfaced boards, table (-1.780867, 0.0, -0.608699)",
+    "6mm physical wrong-float rejected at all observed table contact stations",
+    "four physical bed feet and three physical table soles Near/Far",
+    "actual sole remains supported on true surfaced boards, bed (-0.427191, 0.0, -0.094182)",
+    "actual sole remains supported on true surfaced boards, bed (-1.372794, 0.0, -0.094182)",
+    "actual sole remains supported on true surfaced boards, bed (-0.427191, 0.0, -2.035788)",
+    "actual sole remains supported on true surfaced boards, bed (-1.372794, 0.0, -2.035788)",
+    "6mm physical wrong-float rejected at all observed bed contact stations",
+    "actual sole remains supported on true surfaced boards, table (-1.508835, 0.0, -0.348364)",
+    "actual sole remains supported on true surfaced boards, table (-1.870308, 0.0, -0.242947)",
+    "actual sole remains supported on true surfaced boards, table (-1.780866, 0.0, -0.608699)",
+    "6mm physical wrong-float rejected at all observed table contact stations",
+    "four physical bed feet and three physical table soles Far/Far",
+    "complete true grounded capsule passage on the parquet in either direction",
+    "actual character crosses the shared 2m bay junction",
+    "complete true grounded capsule passage on the parquet in either direction",
+    "actual character crosses the shared 2m bay junction",
+    "outside the 4×4 native floor footprint is not presented as supported"
+  ],
+  "engine": "4.8-stable (official)",
+  "failures": [],
+  "floor_mesh_and_prop_lod_pairings": {
+    "Far/Far": {
+      "bed": {
+        "open_joint_samples": 3,
+        "pads": [
+          {
+            "genuine_wood_support_sites": 13,
+            "native_pad_center_m": [
+              -0.427190780639648,
+              0.0,
+              -0.0941822826862335
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              0.100000381469727,
+              0.100000381469727,
+              0.100000381469727
+            ],
+            "unbridged_boundary_samples": 0
+          },
+          {
+            "genuine_wood_support_sites": 11,
+            "native_pad_center_m": [
+              -1.37279415130615,
+              0.0,
+              -0.094182163476944
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              -0.0291059017181396,
+              -0.00909185409545898,
+              0.0121603012084961
+            ],
+            "unbridged_boundary_samples": 2
+          },
+          {
+            "genuine_wood_support_sites": 13,
+            "native_pad_center_m": [
+              -0.427190959453583,
+              0.0,
+              -2.03578782081604
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              -0.312934637069702,
+              -0.250238418579102,
+              -0.192470788955688
+            ],
+            "unbridged_boundary_samples": 0
+          },
+          {
+            "genuine_wood_support_sites": 12,
+            "native_pad_center_m": [
+              -1.37279427051544,
+              0.0,
+              -2.03578782081604
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              0.0272483825683594,
+              0.0489697456359863,
+              0.0871691703796387
+            ],
+            "unbridged_boundary_samples": 1
+          }
+        ],
+        "ray_hits": 49,
+        "wrong_6mm_excluded": 49
+      },
+      "table": {
+        "open_joint_samples": 0,
+        "pads": [
+          {
+            "genuine_wood_support_sites": 13,
+            "native_pad_center_m": [
+              -1.50883507728577,
+              0.0,
+              -0.348363906145096
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              -0.0605634450912476,
+              -0.0503544807434082,
+              -0.0401457548141479
+            ],
+            "unbridged_boundary_samples": 0
+          },
+          {
+            "genuine_wood_support_sites": 13,
+            "native_pad_center_m": [
+              -1.87030839920044,
+              0.0,
+              -0.242946565151215
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              -0.0560159683227539,
+              -0.0458681583404541,
+              -0.0357202291488647
+            ],
+            "unbridged_boundary_samples": 0
+          },
+          {
+            "genuine_wood_support_sites": 13,
+            "native_pad_center_m": [
+              -1.78086578845978,
+              0.0,
+              -0.608698725700378
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              0.00671863555908203,
+              0.0109014511108398,
+              0.0150841474533081
+            ],
+            "unbridged_boundary_samples": 0
+          }
+        ],
+        "ray_hits": 39,
+        "wrong_6mm_excluded": 39
+      }
+    },
+    "Far/Near": {
+      "bed": {
+        "open_joint_samples": 1,
+        "pads": [
+          {
+            "genuine_wood_support_sites": 13,
+            "native_pad_center_m": [
+              -0.427190780639648,
+              0.0,
+              -0.0941822826862335
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              0.103837490081787,
+              0.119564533233643,
+              0.13529109954834
+            ],
+            "unbridged_boundary_samples": 0
+          },
+          {
+            "genuine_wood_support_sites": 12,
+            "native_pad_center_m": [
+              -1.37279415130615,
+              0.0,
+              -0.094182163476944
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              -0.0537352561950684,
+              -0.0392563343048096,
+              0.151390075683594
+            ],
+            "unbridged_boundary_samples": 1
+          },
+          {
+            "genuine_wood_support_sites": 13,
+            "native_pad_center_m": [
+              -0.427190959453583,
+              0.0,
+              -2.03578782081604
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              -0.400000095367432,
+              -0.400000095367432,
+              -0.400000095367432
+            ],
+            "unbridged_boundary_samples": 0
+          },
+          {
+            "genuine_wood_support_sites": 13,
+            "native_pad_center_m": [
+              -1.37279427051544,
+              0.0,
+              -2.03578782081604
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              0.0536584854125977,
+              0.129135131835938,
+              0.236551761627197
+            ],
+            "unbridged_boundary_samples": 0
+          }
+        ],
+        "ray_hits": 51,
+        "wrong_6mm_excluded": 51
+      },
+      "table": {
+        "open_joint_samples": 0,
+        "pads": [
+          {
+            "genuine_wood_support_sites": 13,
+            "native_pad_center_m": [
+              -1.50883507728577,
+              0.0,
+              -0.348363906145096
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              -0.0609577894210815,
+              -0.0428299903869629,
+              -0.0229198932647705
+            ],
+            "unbridged_boundary_samples": 0
+          },
+          {
+            "genuine_wood_support_sites": 13,
+            "native_pad_center_m": [
+              -1.87030839920044,
+              0.0,
+              -0.242946565151215
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              -0.0148169994354248,
+              0.00276613235473633,
+              0.0144443511962891
+            ],
+            "unbridged_boundary_samples": 0
+          },
+          {
+            "genuine_wood_support_sites": 13,
+            "native_pad_center_m": [
+              -1.78086578845978,
+              0.0,
+              -0.608698725700378
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              -0.000000119209289550781,
+              0.0,
+              0.0
+            ],
+            "unbridged_boundary_samples": 0
+          }
+        ],
+        "ray_hits": 39,
+        "wrong_6mm_excluded": 39
+      }
+    },
+    "Near/Far": {
+      "bed": {
+        "open_joint_samples": 3,
+        "pads": [
+          {
+            "genuine_wood_support_sites": 13,
+            "native_pad_center_m": [
+              -0.427190780639648,
+              0.0,
+              -0.0941822826862335
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              0.100000381469727,
+              0.100000381469727,
+              0.100000381469727
+            ],
+            "unbridged_boundary_samples": 0
+          },
+          {
+            "genuine_wood_support_sites": 11,
+            "native_pad_center_m": [
+              -1.37279415130615,
+              0.0,
+              -0.094182163476944
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              -0.0291059017181396,
+              -0.00909185409545898,
+              0.0121603012084961
+            ],
+            "unbridged_boundary_samples": 2
+          },
+          {
+            "genuine_wood_support_sites": 13,
+            "native_pad_center_m": [
+              -0.427190959453583,
+              0.0,
+              -2.03578782081604
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              -0.312934637069702,
+              -0.250238418579102,
+              -0.192470788955688
+            ],
+            "unbridged_boundary_samples": 0
+          },
+          {
+            "genuine_wood_support_sites": 12,
+            "native_pad_center_m": [
+              -1.37279427051544,
+              0.0,
+              -2.03578782081604
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              0.0272483825683594,
+              0.0489697456359863,
+              0.0871691703796387
+            ],
+            "unbridged_boundary_samples": 1
+          }
+        ],
+        "ray_hits": 49,
+        "wrong_6mm_excluded": 49
+      },
+      "table": {
+        "open_joint_samples": 0,
+        "pads": [
+          {
+            "genuine_wood_support_sites": 13,
+            "native_pad_center_m": [
+              -1.50883650779724,
+              0.0,
+              -0.348364472389221
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              -0.060563325881958,
+              -0.0503547191619873,
+              -0.0401461124420166
+            ],
+            "unbridged_boundary_samples": 0
+          },
+          {
+            "genuine_wood_support_sites": 13,
+            "native_pad_center_m": [
+              -1.87030696868896,
+              0.0,
+              -0.242946416139603
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              -0.0560133457183838,
+              -0.0458652973175049,
+              -0.035717248916626
+            ],
+            "unbridged_boundary_samples": 0
+          },
+          {
+            "genuine_wood_support_sites": 13,
+            "native_pad_center_m": [
+              -1.78086709976196,
+              0.0,
+              -0.608698904514313
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              0.00672006607055664,
+              0.0109028816223145,
+              0.0150852203369141
+            ],
+            "unbridged_boundary_samples": 0
+          }
+        ],
+        "ray_hits": 39,
+        "wrong_6mm_excluded": 39
+      }
+    },
+    "Near/Near": {
+      "bed": {
+        "open_joint_samples": 1,
+        "pads": [
+          {
+            "genuine_wood_support_sites": 13,
+            "native_pad_center_m": [
+              -0.427190780639648,
+              0.0,
+              -0.0941822826862335
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              0.103837490081787,
+              0.119564533233643,
+              0.13529109954834
+            ],
+            "unbridged_boundary_samples": 0
+          },
+          {
+            "genuine_wood_support_sites": 12,
+            "native_pad_center_m": [
+              -1.37279415130615,
+              0.0,
+              -0.094182163476944
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              -0.0537352561950684,
+              -0.0392563343048096,
+              0.151390075683594
+            ],
+            "unbridged_boundary_samples": 1
+          },
+          {
+            "genuine_wood_support_sites": 13,
+            "native_pad_center_m": [
+              -0.427190959453583,
+              0.0,
+              -2.03578782081604
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              -0.400000095367432,
+              -0.400000095367432,
+              -0.400000095367432
+            ],
+            "unbridged_boundary_samples": 0
+          },
+          {
+            "genuine_wood_support_sites": 13,
+            "native_pad_center_m": [
+              -1.37279427051544,
+              0.0,
+              -2.03578782081604
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              0.0536584854125977,
+              0.129135131835938,
+              0.236551761627197
+            ],
+            "unbridged_boundary_samples": 0
+          }
+        ],
+        "ray_hits": 51,
+        "wrong_6mm_excluded": 51
+      },
+      "table": {
+        "open_joint_samples": 0,
+        "pads": [
+          {
+            "genuine_wood_support_sites": 13,
+            "native_pad_center_m": [
+              -1.50883650779724,
+              0.0,
+              -0.348364472389221
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              -0.060960054397583,
+              -0.0428273677825928,
+              -0.0229175090789795
+            ],
+            "unbridged_boundary_samples": 0
+          },
+          {
+            "genuine_wood_support_sites": 13,
+            "native_pad_center_m": [
+              -1.87030696868896,
+              0.0,
+              -0.242946416139603
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              -0.0148117542266846,
+              0.00276565551757812,
+              0.0144443511962891
+            ],
+            "unbridged_boundary_samples": 0
+          },
+          {
+            "genuine_wood_support_sites": 13,
+            "native_pad_center_m": [
+              -1.78086709976196,
+              0.0,
+              -0.608698904514313
+            ],
+            "sole_minus_actual_wood_mm_minmedianmax": [
+              -0.000000119209289550781,
+              0.0,
+              0.0
+            ],
+            "unbridged_boundary_samples": 0
+          }
+        ],
+        "ray_hits": 39,
+        "wrong_6mm_excluded": 39
+      }
+    }
+  },
+  "passed": true,
+  "scope": "Actual original wood surface triangles under physical furnishing soles and real Godot character locomotion across a two-bay seam, in a detached four-bay furnished stage only. Not a complete map or performance/visual approval.",
+  "surface_contacts": 356
+}

@@ -1,0 +1,39 @@
+{
+  "scope": "Three separate fresh Godot 4.8 processes per tier/type on the shared CPU executor, after file import. Measured obtaining the resource plus its triangle arrays; not FPS, GPU, game startup, or guaranteed target-hardware times.",
+  "tiers": {
+    "Near": {
+      "timings_ms_source": [
+        1970.187,
+        769.868,
+        1725.962
+      ],
+      "timings_ms_baked": [
+        35.356,
+        73.886,
+        17.031
+      ],
+      "median_ms_source": 1725.962,
+      "median_ms_baked": 35.356,
+      "source_free_game_resource": "SM_URB_RowanBakedFingers_Near_001.res",
+      "resource_bytes": 1049716,
+      "resource_sha256": "cb062337c33450758cc68e83b318b8720351baa72b7aa48f85053025e25407a5"
+    },
+    "Far": {
+      "timings_ms_source": [
+        347.197,
+        852.81,
+        404.992
+      ],
+      "timings_ms_baked": [
+        3.183,
+        12.971,
+        2.758
+      ],
+      "median_ms_source": 404.992,
+      "median_ms_baked": 3.183,
+      "source_free_game_resource": "SM_URB_RowanBakedFingers_Far_001.res",
+      "resource_bytes": 232074,
+      "resource_sha256": "327fad15e47389c3f9eb4fbc778c90a292db0b66cc1d0ce7ece61379fb522c33"
+    }
+  }
+}
