@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="PackedScene" path="res://CornerFixture/PF_URB_Rounded_Return_Two_Prior_Walls_002.tscn" id="corner"]
+[ext_resource type="PackedScene" path="res://Map001/Props/C-BED_MATTRESS-001/PF_MereResidentialSingle.tscn" id="bed"]
+[ext_resource type="PackedScene" path="res://Map001/Props/C-TABLE-004/PF_TressaCompactTable_R2.tscn" id="table"]
+[ext_resource type="PackedScene" path="res://Map001/Props/C-PLATE_CUP_BOTTLE-001/C-PLATE_CUP_BOTTLE-001.tscn" id="mug"]
+
+[node name="MereTwoWallBedsideFixture" type="Node3D"]
+metadata/scope = "Detached 3-prop asset fitting against true A-CORNER-002 + 2 actual plaster A-INT-003 walls. Bed faces plain inward side. No authored floor, official apartment placement, or gameplay claim."
+
+[node name="Corner" parent="." instance=ExtResource("corner")]
+
+[node name="Mere" parent="." instance=ExtResource("bed")]
+position = Vector3(-0.90,0,-1.065)
+rotation = Vector3(0,3.14159265,0)
+
+[node name="Tressa" parent="." instance=ExtResource("table")]
+position = Vector3(-1.72,0,-0.40)
+
+[node name="Rook" parent="." instance=ExtResource("mug")]
+position = Vector3(-1.75,0.5052,-0.412)
+rotation = Vector3(0,-0.69,0)

@@ -1,0 +1,126 @@
+{
+  "asset": "C-BED_MATTRESS-001 Mere R1.2",
+  "checks": [
+    "real native residential furnishing ID",
+    "native actual role Near/wood",
+    "finite imported unit normals and UVs Near/wood",
+    "matched LOD and material wood",
+    "genuine existing CC0 Wood092 finish resource",
+    "existing shared wood actual dependency face_color",
+    "existing shared wood actual dependency face_rough",
+    "existing shared wood actual dependency face_normal",
+    "existing shared wood actual dependency end_color",
+    "native actual role Near/felt",
+    "finite imported unit normals and UVs Near/felt",
+    "matched LOD and material felt",
+    "genuine original four-role woven shader felt",
+    "correct independent woven family felt",
+    "native actual role Near/ticking",
+    "finite imported unit normals and UVs Near/ticking",
+    "matched LOD and material ticking",
+    "genuine original four-role woven shader ticking",
+    "correct independent woven family ticking",
+    "native actual role Near/welt",
+    "finite imported unit normals and UVs Near/welt",
+    "matched LOD and material welt",
+    "genuine original four-role woven shader welt",
+    "correct independent woven family welt",
+    "native actual role Near/linen",
+    "finite imported unit normals and UVs Near/linen",
+    "matched LOD and material linen",
+    "genuine original four-role woven shader linen",
+    "correct independent woven family linen",
+    "native actual role Near/blanket",
+    "finite imported unit normals and UVs Near/blanket",
+    "matched LOD and material blanket",
+    "genuine original four-role woven shader blanket",
+    "correct independent woven family blanket",
+    "verified full imported triangle count Near",
+    "native actual role Far/wood",
+    "finite imported unit normals and UVs Far/wood",
+    "native actual role Far/felt",
+    "finite imported unit normals and UVs Far/felt",
+    "native actual role Far/ticking",
+    "finite imported unit normals and UVs Far/ticking",
+    "native actual role Far/welt",
+    "finite imported unit normals and UVs Far/welt",
+    "native actual role Far/linen",
+    "finite imported unit normals and UVs Far/linen",
+    "native actual role Far/blanket",
+    "finite imported unit normals and UVs Far/blanket",
+    "verified full imported triangle count Far",
+    "four actual local textile patches plus native mips pigment",
+    "four actual local textile patches plus native mips arh",
+    "four actual local textile patches plus native mips relief",
+    "actual grade sole collider -0.472/-0.97",
+    "actual grade sole collider -0.472/0.97",
+    "actual grade sole collider 0.472/-0.97",
+    "actual grade sole collider 0.472/0.97",
+    "rounded mattress support interpolates original working surface",
+    "clear view under middle of real frame",
+    "same side ray hits real side rail higher up",
+    "rounded mattress corner excludes empty AABB corner",
+    "open physical reveal between two curved ash boards -0.38",
+    "solid lower board positive control -0.38",
+    "solid upper board positive control -0.38",
+    "open physical reveal between two curved ash boards 0.0",
+    "solid lower board positive control 0.0",
+    "solid upper board positive control 0.0",
+    "open physical reveal between two curved ash boards 0.38",
+    "solid lower board positive control 0.38",
+    "solid upper board positive control 0.38"
+  ],
+  "engine": "4.8-stable (official)",
+  "failures": [],
+  "measured": {
+    "Far": {
+      "surface_roles": {
+        "blanket": 5468,
+        "felt": 256,
+        "linen": 984,
+        "ticking": 2112,
+        "welt": 1680,
+        "wood": 2704
+      },
+      "triangles": 13204
+    },
+    "Near": {
+      "surface_roles": {
+        "blanket": 18740,
+        "felt": 512,
+        "linen": 4520,
+        "ticking": 4512,
+        "welt": 6328,
+        "wood": 6992
+      },
+      "triangles": 41604
+    },
+    "original_textiles": {
+      "arh": {
+        "level_zero_identical": true,
+        "mip_count": 11,
+        "size": "(768.0, 3072.0)"
+      },
+      "pigment": {
+        "level_zero_identical": true,
+        "mip_count": 11,
+        "size": "(768.0, 3072.0)"
+      },
+      "relief": {
+        "level_zero_identical": true,
+        "mip_count": 11,
+        "size": "(768.0, 3072.0)"
+      }
+    },
+    "sole_physics_y_m": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "native_pixels": false,
+  "passed": true,
+  "scope": "Actual Godot 4.8 detached native import, resources, geometry, UVs, physics, LOD and textile bytes; independent source seating and visual review have additional gates. No apartment placement or target performance claim.",
+  "target_hardware_profiling": false
+}

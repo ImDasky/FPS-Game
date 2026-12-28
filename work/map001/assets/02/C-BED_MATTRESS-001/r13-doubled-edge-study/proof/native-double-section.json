@@ -1,0 +1,31 @@
+{
+  "engine": "4.8-stable (official)",
+  "expected_known_control": false,
+  "failures": [],
+  "native_sections": {
+    "Far": {
+      "flatter_control_sections": 36,
+      "largest_open_under_hem_mm": 2.64031332817819,
+      "meridian_probes": 261,
+      "outer_layer_thickness_mm": [
+        0.999992702148688,
+        1.55308074339968
+      ],
+      "real_four_cross_sections": 62,
+      "single_sheet_sections": 129
+    },
+    "Near": {
+      "flatter_control_sections": 36,
+      "largest_open_under_hem_mm": 2.45540327775598,
+      "meridian_probes": 261,
+      "outer_layer_thickness_mm": [
+        1.00001788992756,
+        1.53851931929216
+      ],
+      "real_four_cross_sections": 63,
+      "single_sheet_sections": 128
+    }
+  },
+  "passed": true,
+  "scope": "Direct actual imported Godot vertices in millimetres, not renderer pixels. Control is the same correctly wrapped tablecloth/mattress without the later doubled band. Static asset only."
+}

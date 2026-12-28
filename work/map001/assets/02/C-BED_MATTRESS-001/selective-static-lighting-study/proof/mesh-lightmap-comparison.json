@@ -1,0 +1,507 @@
+{
+  "scope": "Actual Godot native source vs isolated native XAtlas import. Secondary UV strict interiors are sampled in the real per-mesh atlas at 3x each nominal dimension, with strict shared boundaries excluded. Does not guarantee below-sample separations, full game application, a graphics device, baked lux or frame time.",
+  "engine": "4.8-stable (official)",
+  "native_options": {
+    "previous_generate_lightmap_uv2": false,
+    "candidate_generate_lightmap_uv2": true,
+    "candidate_texel_size_m": 0.035
+  },
+  "rows": [
+    {
+      "mesh": "Near-wood",
+      "source_secondary_channel_vertices": 0,
+      "candidate_secondary_channel_vertices": 5899,
+      "primary_and_geometry": {
+        "source_triangles": 6992,
+        "result_triangles": 6992,
+        "one_to_one_same_source_triangle_matches": 6992,
+        "total_duplicated_vertex_count_for_seams": 362,
+        "max_corresponding_position_mm": 0.0,
+        "max_primary_uv_change": 0.0,
+        "max_normal_angle_deg": 1.2e-06,
+        "surface_area_before_after_m2": [
+          4.47306748,
+          4.47306748
+        ]
+      },
+      "unmatched_geometry": {
+        "unmatched_source_triangle_count": 0,
+        "surface_area_of_unmatched_mm2": 0.0,
+        "unmatched_triangle_area_mm2_minmax": [],
+        "unmatched_world_AABB_m": []
+      },
+      "secondary": {
+        "native_hint": [
+          154,
+          150
+        ],
+        "subtexel_sampling_factor": 3,
+        "out_of_bounds_vertices": 0,
+        "zero_area_triangles": 0,
+        "triangles_subpixel_on_sample_grid": 4626,
+        "chart_normalized_area": 0.397505,
+        "atlas_probe_cells": 207900,
+        "chart_covered_probe_cells": 76941,
+        "overlapping_interior_probe_cells": 0,
+        "max_chart_layers_at_probe": 1
+      }
+    },
+    {
+      "mesh": "Far-wood",
+      "source_secondary_channel_vertices": 0,
+      "candidate_secondary_channel_vertices": 3385,
+      "primary_and_geometry": {
+        "source_triangles": 2704,
+        "result_triangles": 2704,
+        "one_to_one_same_source_triangle_matches": 2704,
+        "total_duplicated_vertex_count_for_seams": 46,
+        "max_corresponding_position_mm": 0.0,
+        "max_primary_uv_change": 0.0,
+        "max_normal_angle_deg": 1.2e-06,
+        "surface_area_before_after_m2": [
+          4.44171946,
+          4.44171946
+        ]
+      },
+      "unmatched_geometry": {
+        "unmatched_source_triangle_count": 0,
+        "surface_area_of_unmatched_mm2": 0.0,
+        "unmatched_triangle_area_mm2_minmax": [],
+        "unmatched_world_AABB_m": []
+      },
+      "secondary": {
+        "native_hint": [
+          194,
+          194
+        ],
+        "subtexel_sampling_factor": 3,
+        "out_of_bounds_vertices": 0,
+        "zero_area_triangles": 0,
+        "triangles_subpixel_on_sample_grid": 948,
+        "chart_normalized_area": 0.310949,
+        "atlas_probe_cells": 338724,
+        "chart_covered_probe_cells": 99537,
+        "overlapping_interior_probe_cells": 0,
+        "max_chart_layers_at_probe": 1
+      }
+    },
+    {
+      "mesh": "Near-felt",
+      "source_secondary_channel_vertices": 0,
+      "candidate_secondary_channel_vertices": 712,
+      "primary_and_geometry": {
+        "source_triangles": 512,
+        "result_triangles": 512,
+        "one_to_one_same_source_triangle_matches": 512,
+        "total_duplicated_vertex_count_for_seams": 16,
+        "max_corresponding_position_mm": 0.0293255,
+        "max_primary_uv_change": 0.000434875,
+        "max_normal_angle_deg": 0.0099817,
+        "surface_area_before_after_m2": [
+          0.00875591,
+          0.00875654
+        ]
+      },
+      "unmatched_geometry": {
+        "unmatched_source_triangle_count": 0,
+        "surface_area_of_unmatched_mm2": 0.0,
+        "unmatched_triangle_area_mm2_minmax": [],
+        "unmatched_world_AABB_m": []
+      },
+      "secondary": {
+        "native_hint": [
+          22,
+          22
+        ],
+        "subtexel_sampling_factor": 3,
+        "out_of_bounds_vertices": 0,
+        "zero_area_triangles": 0,
+        "triangles_subpixel_on_sample_grid": 430,
+        "chart_normalized_area": 0.052757,
+        "atlas_probe_cells": 4356,
+        "chart_covered_probe_cells": 124,
+        "overlapping_interior_probe_cells": 0,
+        "max_chart_layers_at_probe": 1
+      }
+    },
+    {
+      "mesh": "Far-felt",
+      "source_secondary_channel_vertices": 0,
+      "candidate_secondary_channel_vertices": 368,
+      "primary_and_geometry": {
+        "source_triangles": 256,
+        "result_triangles": 256,
+        "one_to_one_same_source_triangle_matches": 256,
+        "total_duplicated_vertex_count_for_seams": 0,
+        "max_corresponding_position_mm": 0.0293255,
+        "max_primary_uv_change": 0.000444412,
+        "max_normal_angle_deg": 0.0108787,
+        "surface_area_before_after_m2": [
+          0.00863274,
+          0.00863235
+        ]
+      },
+      "unmatched_geometry": {
+        "unmatched_source_triangle_count": 0,
+        "surface_area_of_unmatched_mm2": 0.0,
+        "unmatched_triangle_area_mm2_minmax": [],
+        "unmatched_world_AABB_m": []
+      },
+      "secondary": {
+        "native_hint": [
+          26,
+          22
+        ],
+        "subtexel_sampling_factor": 3,
+        "out_of_bounds_vertices": 0,
+        "zero_area_triangles": 0,
+        "triangles_subpixel_on_sample_grid": 155,
+        "chart_normalized_area": 0.052294,
+        "atlas_probe_cells": 5148,
+        "chart_covered_probe_cells": 170,
+        "overlapping_interior_probe_cells": 0,
+        "max_chart_layers_at_probe": 1
+      }
+    },
+    {
+      "mesh": "Near-ticking",
+      "source_secondary_channel_vertices": 0,
+      "candidate_secondary_channel_vertices": 2770,
+      "primary_and_geometry": {
+        "source_triangles": 4512,
+        "result_triangles": 4512,
+        "one_to_one_same_source_triangle_matches": 4512,
+        "total_duplicated_vertex_count_for_seams": 78,
+        "max_corresponding_position_mm": 0.0287443,
+        "max_primary_uv_change": 0.000269115,
+        "max_normal_angle_deg": 0.0100895,
+        "surface_area_before_after_m2": [
+          4.28473817,
+          4.28474397
+        ]
+      },
+      "unmatched_geometry": {
+        "unmatched_source_triangle_count": 0,
+        "surface_area_of_unmatched_mm2": 0.0,
+        "unmatched_triangle_area_mm2_minmax": [],
+        "unmatched_world_AABB_m": []
+      },
+      "secondary": {
+        "native_hint": [
+          78,
+          78
+        ],
+        "subtexel_sampling_factor": 3,
+        "out_of_bounds_vertices": 0,
+        "zero_area_triangles": 0,
+        "triangles_subpixel_on_sample_grid": 1386,
+        "chart_normalized_area": 0.687532,
+        "atlas_probe_cells": 54756,
+        "chart_covered_probe_cells": 36697,
+        "overlapping_interior_probe_cells": 0,
+        "max_chart_layers_at_probe": 1
+      }
+    },
+    {
+      "mesh": "Far-ticking",
+      "source_secondary_channel_vertices": 0,
+      "candidate_secondary_channel_vertices": 1376,
+      "primary_and_geometry": {
+        "source_triangles": 2112,
+        "result_triangles": 2112,
+        "one_to_one_same_source_triangle_matches": 2112,
+        "total_duplicated_vertex_count_for_seams": 48,
+        "max_corresponding_position_mm": 0.0284314,
+        "max_primary_uv_change": 0.000269115,
+        "max_normal_angle_deg": 0.0472979,
+        "surface_area_before_after_m2": [
+          4.28336787,
+          4.28336982
+        ]
+      },
+      "unmatched_geometry": {
+        "unmatched_source_triangle_count": 0,
+        "surface_area_of_unmatched_mm2": 0.0,
+        "unmatched_triangle_area_mm2_minmax": [],
+        "unmatched_world_AABB_m": []
+      },
+      "secondary": {
+        "native_hint": [
+          82,
+          86
+        ],
+        "subtexel_sampling_factor": 3,
+        "out_of_bounds_vertices": 0,
+        "zero_area_triangles": 0,
+        "triangles_subpixel_on_sample_grid": 533,
+        "chart_normalized_area": 0.594766,
+        "atlas_probe_cells": 63468,
+        "chart_covered_probe_cells": 36914,
+        "overlapping_interior_probe_cells": 0,
+        "max_chart_layers_at_probe": 1
+      }
+    },
+    {
+      "mesh": "Near-welt",
+      "source_secondary_channel_vertices": 0,
+      "candidate_secondary_channel_vertices": 6436,
+      "primary_and_geometry": {
+        "source_triangles": 6328,
+        "result_triangles": 6328,
+        "one_to_one_same_source_triangle_matches": 6328,
+        "total_duplicated_vertex_count_for_seams": 20,
+        "max_corresponding_position_mm": 0.028789,
+        "max_primary_uv_change": 0.000270128,
+        "max_normal_angle_deg": 0.3975296,
+        "surface_area_before_after_m2": [
+          0.14622334,
+          0.14618834
+        ]
+      },
+      "unmatched_geometry": {
+        "unmatched_source_triangle_count": 0,
+        "surface_area_of_unmatched_mm2": 0.0,
+        "unmatched_triangle_area_mm2_minmax": [],
+        "unmatched_world_AABB_m": []
+      },
+      "secondary": {
+        "native_hint": [
+          190,
+          182
+        ],
+        "subtexel_sampling_factor": 3,
+        "out_of_bounds_vertices": 0,
+        "zero_area_triangles": 0,
+        "triangles_subpixel_on_sample_grid": 5533,
+        "chart_normalized_area": 0.00513,
+        "atlas_probe_cells": 311220,
+        "chart_covered_probe_cells": 2296,
+        "overlapping_interior_probe_cells": 0,
+        "max_chart_layers_at_probe": 1
+      }
+    },
+    {
+      "mesh": "Far-welt",
+      "source_secondary_channel_vertices": 0,
+      "candidate_secondary_channel_vertices": 1794,
+      "primary_and_geometry": {
+        "source_triangles": 1680,
+        "result_triangles": 1680,
+        "one_to_one_same_source_triangle_matches": 1680,
+        "total_duplicated_vertex_count_for_seams": 26,
+        "max_corresponding_position_mm": 0.0287294,
+        "max_primary_uv_change": 0.00026989,
+        "max_normal_angle_deg": 0.8897452,
+        "surface_area_before_after_m2": [
+          0.14029799,
+          0.14031798
+        ]
+      },
+      "unmatched_geometry": {
+        "unmatched_source_triangle_count": 0,
+        "surface_area_of_unmatched_mm2": 0.0,
+        "unmatched_triangle_area_mm2_minmax": [],
+        "unmatched_world_AABB_m": []
+      },
+      "secondary": {
+        "native_hint": [
+          134,
+          130
+        ],
+        "subtexel_sampling_factor": 3,
+        "out_of_bounds_vertices": 0,
+        "zero_area_triangles": 0,
+        "triangles_subpixel_on_sample_grid": 1129,
+        "chart_normalized_area": 0.01219,
+        "atlas_probe_cells": 156780,
+        "chart_covered_probe_cells": 1781,
+        "overlapping_interior_probe_cells": 0,
+        "max_chart_layers_at_probe": 1
+      }
+    },
+    {
+      "mesh": "Near-linen",
+      "source_secondary_channel_vertices": 0,
+      "candidate_secondary_channel_vertices": 2656,
+      "primary_and_geometry": {
+        "source_triangles": 4520,
+        "result_triangles": 4520,
+        "one_to_one_same_source_triangle_matches": 4520,
+        "total_duplicated_vertex_count_for_seams": 58,
+        "max_corresponding_position_mm": 0.0093728,
+        "max_primary_uv_change": 0.000240803,
+        "max_normal_angle_deg": 0.0105828,
+        "surface_area_before_after_m2": [
+          0.49868749,
+          0.49868783
+        ]
+      },
+      "unmatched_geometry": {
+        "unmatched_source_triangle_count": 0,
+        "surface_area_of_unmatched_mm2": 0.0,
+        "unmatched_triangle_area_mm2_minmax": [],
+        "unmatched_world_AABB_m": []
+      },
+      "secondary": {
+        "native_hint": [
+          34,
+          30
+        ],
+        "subtexel_sampling_factor": 3,
+        "out_of_bounds_vertices": 0,
+        "zero_area_triangles": 0,
+        "triangles_subpixel_on_sample_grid": 701,
+        "chart_normalized_area": 0.584286,
+        "atlas_probe_cells": 9180,
+        "chart_covered_probe_cells": 5247,
+        "overlapping_interior_probe_cells": 0,
+        "max_chart_layers_at_probe": 1
+      }
+    },
+    {
+      "mesh": "Far-linen",
+      "source_secondary_channel_vertices": 0,
+      "candidate_secondary_channel_vertices": 697,
+      "primary_and_geometry": {
+        "source_triangles": 984,
+        "result_triangles": 984,
+        "one_to_one_same_source_triangle_matches": 984,
+        "total_duplicated_vertex_count_for_seams": 31,
+        "max_corresponding_position_mm": 0.009343,
+        "max_primary_uv_change": 0.000239849,
+        "max_normal_angle_deg": 0.0112736,
+        "surface_area_before_after_m2": [
+          0.49636624,
+          0.49636484
+        ]
+      },
+      "unmatched_geometry": {
+        "unmatched_source_triangle_count": 0,
+        "surface_area_of_unmatched_mm2": 0.0,
+        "unmatched_triangle_area_mm2_minmax": [],
+        "unmatched_world_AABB_m": []
+      },
+      "secondary": {
+        "native_hint": [
+          30,
+          34
+        ],
+        "subtexel_sampling_factor": 3,
+        "out_of_bounds_vertices": 0,
+        "zero_area_triangles": 0,
+        "triangles_subpixel_on_sample_grid": 0,
+        "chart_normalized_area": 0.546809,
+        "atlas_probe_cells": 9180,
+        "chart_covered_probe_cells": 4834,
+        "overlapping_interior_probe_cells": 0,
+        "max_chart_layers_at_probe": 1
+      }
+    },
+    {
+      "mesh": "Near-blanket",
+      "source_secondary_channel_vertices": 0,
+      "candidate_secondary_channel_vertices": 10385,
+      "primary_and_geometry": {
+        "source_triangles": 18740,
+        "result_triangles": 18456,
+        "one_to_one_same_source_triangle_matches": 18456,
+        "total_duplicated_vertex_count_for_seams": 84,
+        "max_corresponding_position_mm": 0.0143349,
+        "max_primary_uv_change": 0.000171304,
+        "max_normal_angle_deg": 0.1386284,
+        "surface_area_before_after_m2": [
+          1.80848612,
+          1.8078828
+        ]
+      },
+      "unmatched_geometry": {
+        "unmatched_source_triangle_count": 284,
+        "surface_area_of_unmatched_mm2": 604.55613,
+        "unmatched_triangle_area_mm2_minmax": [
+          0.373446,
+          2.281896
+        ],
+        "unmatched_world_AABB_m": [
+          [
+            -0.466224,
+            0.354614,
+            0.239165
+          ],
+          [
+            0.46963,
+            0.460982,
+            0.280942
+          ]
+        ]
+      },
+      "secondary": {
+        "native_hint": [
+          62,
+          62
+        ],
+        "subtexel_sampling_factor": 3,
+        "out_of_bounds_vertices": 0,
+        "zero_area_triangles": 2,
+        "triangles_subpixel_on_sample_grid": 4572,
+        "chart_normalized_area": 0.503727,
+        "atlas_probe_cells": 34596,
+        "chart_covered_probe_cells": 17158,
+        "overlapping_interior_probe_cells": 0,
+        "max_chart_layers_at_probe": 1
+      }
+    },
+    {
+      "mesh": "Far-blanket",
+      "source_secondary_channel_vertices": 0,
+      "candidate_secondary_channel_vertices": 3394,
+      "primary_and_geometry": {
+        "source_triangles": 5468,
+        "result_triangles": 5316,
+        "one_to_one_same_source_triangle_matches": 5316,
+        "total_duplicated_vertex_count_for_seams": 80,
+        "max_corresponding_position_mm": 0.0143051,
+        "max_primary_uv_change": 0.000170946,
+        "max_normal_angle_deg": 0.3469513,
+        "surface_area_before_after_m2": [
+          1.80874934,
+          1.80814548
+        ]
+      },
+      "unmatched_geometry": {
+        "unmatched_source_triangle_count": 152,
+        "surface_area_of_unmatched_mm2": 605.86698,
+        "unmatched_triangle_area_mm2_minmax": [
+          0.373296,
+          6.481987
+        ],
+        "unmatched_world_AABB_m": [
+          [
+            -0.466225,
+            0.354616,
+            0.239146
+          ],
+          [
+            0.46963,
+            0.460987,
+            0.280851
+          ]
+        ]
+      },
+      "secondary": {
+        "native_hint": [
+          62,
+          62
+        ],
+        "subtexel_sampling_factor": 3,
+        "out_of_bounds_vertices": 0,
+        "zero_area_triangles": 4,
+        "triangles_subpixel_on_sample_grid": 973,
+        "chart_normalized_area": 0.514731,
+        "atlas_probe_cells": 34596,
+        "chart_covered_probe_cells": 17664,
+        "overlapping_interior_probe_cells": 0,
+        "max_chart_layers_at_probe": 1
+      }
+    }
+  ]
+}

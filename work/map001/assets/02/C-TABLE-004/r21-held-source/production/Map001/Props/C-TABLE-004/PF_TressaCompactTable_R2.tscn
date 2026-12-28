@@ -1,0 +1,199 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://Map001/Props/C-TABLE-004/meshes/SM_Tressa_R2_tray_Near.obj" id="Neartray"]
+[ext_resource type="ArrayMesh" path="res://Map001/Props/C-TABLE-004/meshes/SM_Tressa_R2_frame_Near.obj" id="Nearframe"]
+[ext_resource type="ArrayMesh" path="res://Map001/Props/C-TABLE-004/meshes/SM_Tressa_R2_zinc_Near.obj" id="Nearzinc"]
+[ext_resource type="ArrayMesh" path="res://Map001/Props/C-TABLE-004/meshes/SM_Tressa_R2_rubber_Near.obj" id="Nearrubber"]
+[ext_resource type="ArrayMesh" path="res://Map001/Props/C-TABLE-004/meshes/SM_Tressa_R2_tray_Far.obj" id="Fartray"]
+[ext_resource type="ArrayMesh" path="res://Map001/Props/C-TABLE-004/meshes/SM_Tressa_R2_frame_Far.obj" id="Farframe"]
+[ext_resource type="ArrayMesh" path="res://Map001/Props/C-TABLE-004/meshes/SM_Tressa_R2_zinc_Far.obj" id="Farzinc"]
+[ext_resource type="ArrayMesh" path="res://Map001/Props/C-TABLE-004/meshes/SM_Tressa_R2_rubber_Far.obj" id="Farrubber"]
+[ext_resource type="Material" path="res://Map001/Props/C-TABLE-004/MAT_Tressa_R2_tray.tres" id="tray"]
+[ext_resource type="Material" path="res://Map001/Props/C-TABLE-004/MAT_Tressa_R2_frame.tres" id="frame"]
+[ext_resource type="Material" path="res://Map001/Props/C-TABLE-004/MAT_Tressa_R2_zinc.tres" id="zinc"]
+[ext_resource type="Material" path="res://Map001/Props/C-TABLE-004/MAT_Tressa_R2_rubber.tres" id="rubber"]
+
+[sub_resource type="CylinderShape3D" id="top"]
+radius = 0.26035
+height = 0.0108
+
+[sub_resource type="CylinderShape3D" id="sole"]
+radius = 0.01015
+height = 0.007
+
+[sub_resource type="CapsuleShape3D" id="leg_0"]
+radius = 0.0084
+height = 0.376040866
+
+[sub_resource type="CapsuleShape3D" id="leg_1"]
+radius = 0.0084
+height = 0.085728678
+
+[sub_resource type="CapsuleShape3D" id="leg_2"]
+radius = 0.0084
+height = 0.055650324
+
+[sub_resource type="CapsuleShape3D" id="leg_3"]
+radius = 0.0084
+height = 0.037417484
+
+[sub_resource type="CapsuleShape3D" id="leg_4"]
+radius = 0.0084
+height = 0.026578292
+
+[sub_resource type="CapsuleShape3D" id="leg_5"]
+radius = 0.0084
+height = 0.064800000
+
+[node name="TressaRecoveryR2" type="Node3D"]
+metadata/asset_id = "C-TABLE-004"
+metadata/revision = "R2-recovery-new-source"
+metadata/scope = "Inert static urban side table, no moving or real equipment function."
+
+[node name="Near_tray" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Neartray")
+material_override = ExtResource("tray")
+visibility_range_end = 5.5
+visibility_range_end_margin = 0.25
+
+[node name="Near_frame" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Nearframe")
+material_override = ExtResource("frame")
+visibility_range_end = 5.5
+visibility_range_end_margin = 0.25
+
+[node name="Near_zinc" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Nearzinc")
+material_override = ExtResource("zinc")
+visibility_range_end = 5.5
+visibility_range_end_margin = 0.25
+
+[node name="Near_rubber" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Nearrubber")
+material_override = ExtResource("rubber")
+visibility_range_end = 5.5
+visibility_range_end_margin = 0.25
+
+[node name="Far_tray" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Fartray")
+material_override = ExtResource("tray")
+visibility_range_begin = 5.5
+visibility_range_begin_margin = 0.25
+visibility_range_end = 35.0
+visibility_range_end_margin = 1.0
+
+[node name="Far_frame" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Farframe")
+material_override = ExtResource("frame")
+visibility_range_begin = 5.5
+visibility_range_begin_margin = 0.25
+visibility_range_end = 35.0
+visibility_range_end_margin = 1.0
+
+[node name="Far_zinc" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Farzinc")
+material_override = ExtResource("zinc")
+visibility_range_begin = 5.5
+visibility_range_begin_margin = 0.25
+visibility_range_end = 35.0
+visibility_range_end_margin = 1.0
+
+[node name="Far_rubber" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Farrubber")
+material_override = ExtResource("rubber")
+visibility_range_begin = 5.5
+visibility_range_begin_margin = 0.25
+visibility_range_end = 35.0
+visibility_range_end_margin = 1.0
+
+[node name="StaticMovement" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="FormedTop" type="CollisionShape3D" parent="StaticMovement"]
+position = Vector3(0,0.4998,0)
+shape = SubResource("top")
+
+[node name="Tube1_1" type="CollisionShape3D" parent="StaticMovement"]
+transform = Transform3D(0.997109645, -0.075933065, -0.002554543, 0.075976023, 0.996545865, 0.033525839, -0.000000000, -0.033623022, 0.999434586, 0.197527567, 0.186000000, 0.045600004)
+shape = SubResource("leg_0")
+
+[node name="Tube2_1" type="CollisionShape3D" parent="StaticMovement"]
+transform = Transform3D(0.997741853, 0.067084924, 0.003287644, -0.067165434, 0.996545865, 0.048837920, 0.000000000, -0.048948452, 0.998801306, -0.138254545, 0.186000000, 0.148263889)
+shape = SubResource("leg_0")
+
+[node name="Tube3_1" type="CollisionShape3D" parent="StaticMovement"]
+transform = Transform3D(0.999960586, 0.008848142, -0.000733108, -0.008878460, 0.996545865, -0.082568220, 0.000000000, 0.082571474, 0.996585145, -0.059273022, 0.186000000, -0.193863893)
+shape = SubResource("leg_0")
+
+[node name="Tube1_2" type="CollisionShape3D" parent="StaticMovement"]
+transform = Transform3D(0.998472588, -0.055190431, -0.002550899, 0.055249351, 0.997407784, 0.046100132, -0.000000000, -0.046170653, 0.998933567, 0.181986335, 0.399375000, 0.037969381)
+shape = SubResource("leg_1")
+
+[node name="Tube2_2" type="CollisionShape3D" parent="StaticMovement"]
+transform = Transform3D(0.997712448, 0.067580174, 0.001670483, -0.067600817, 0.997407784, 0.024654461, 0.000000000, -0.024710989, 0.999694637, -0.123875616, 0.399375000, 0.138620099)
+shape = SubResource("leg_1")
+
+[node name="Tube3_2" type="CollisionShape3D" parent="StaticMovement"]
+transform = Transform3D(0.999922857, -0.012389743, 0.000880420, 0.012420985, 0.997407784, -0.070876174, -0.000000000, 0.070881642, 0.997484733, -0.058110719, 0.399375000, -0.176589480)
+shape = SubResource("leg_1")
+
+[node name="Tube1_3" type="CollisionShape3D" parent="StaticMovement"]
+transform = Transform3D(0.965657058, -0.257977210, -0.030890229, 0.259820029, 0.958807969, 0.114807806, -0.000000000, -0.118890868, 0.992907328, 0.175072984, 0.452375000, 0.034068666)
+shape = SubResource("leg_2")
+
+[node name="Tube2_3" type="CollisionShape3D" parent="StaticMovement"]
+transform = Transform3D(0.971963072, 0.231951117, 0.038554703, -0.235133549, 0.958807969, 0.159372186, 0.000000000, -0.163969384, 0.986465428, -0.117040822, 0.452375000, 0.134583319)
+shape = SubResource("leg_2")
+
+[node name="Tube3_3" type="CollisionShape3D" parent="StaticMovement"]
+transform = Transform3D(0.999631799, 0.026026093, -0.007675193, -0.027134224, 0.958807969, -0.282756102, 0.000000000, 0.282860252, 0.959161132, -0.058032162, 0.452375000, -0.168651985)
+shape = SubResource("leg_2")
+
+[node name="Tube1_4" type="CollisionShape3D" parent="StaticMovement"]
+transform = Transform3D(0.663854053, -0.736790654, -0.128208146, 0.747862151, 0.654026229, 0.113806397, -0.000000000, -0.171432858, 0.985195806, 0.162466351, 0.477742188, 0.029991934)
+shape = SubResource("leg_3")
+
+[node name="Tube2_4" type="CollisionShape3D" parent="StaticMovement"]
+transform = Transform3D(0.784576930, 0.516860537, 0.342482447, -0.620031484, 0.654026229, 0.433371263, 0.000000000, -0.552362995, 0.833603696, -0.107206952, 0.477742188, 0.125704020)
+shape = SubResource("leg_3")
+
+[node name="Tube3_4" type="CollisionShape3D" parent="StaticMovement"]
+transform = Transform3D(0.947844625, 0.219930117, -0.230697444, -0.318732752, 0.654026229, -0.686046008, 0.000000000, 0.723795852, 0.690014177, -0.055259398, 0.477742188, -0.155695954)
+shape = SubResource("leg_3")
+
+[node name="Tube1_5" type="CollisionShape3D" parent="StaticMovement"]
+transform = Transform3D(0.271771794, -0.947210320, -0.170096154, 0.962361726, 0.267493023, 0.048035303, -0.000000000, -0.176748669, 0.984256018, 0.150239916, 0.485792188, 0.027360527)
+shape = SubResource("leg_4")
+
+[node name="Tube2_5" type="CollisionShape3D" parent="StaticMovement"]
+transform = Transform3D(0.392577885, 0.626673997, 0.673173310, -0.919718764, 0.267493023, 0.287341049, 0.000000000, -0.731933865, 0.681375680, -0.098814870, 0.485792188, 0.116431321)
+shape = SubResource("leg_4")
+
+[node name="Tube3_5" type="CollisionShape3D" parent="StaticMovement"]
+transform = Transform3D(0.000000000, 0.320536323, 0.947236225, 0.959298758, 0.267493023, -0.090517263, -0.282393152, 0.908682534, -0.307490096, -0.051425047, 0.485792188, -0.143791848)
+shape = SubResource("leg_4")
+
+[node name="Tube1_6" type="CollisionShape3D" parent="StaticMovement"]
+transform = Transform3D(0.000000000, -0.983843693, -0.179029573, 1.000000000, 0.000000000, 0.000000000, -0.000000000, -0.179029573, 0.983843693, 0.121996618, 0.487100000, 0.022199667)
+shape = SubResource("leg_5")
+
+[node name="Tube2_6" type="CollisionShape3D" parent="StaticMovement"]
+transform = Transform3D(0.000000000, 0.646966005, 0.762518845, -1.000000000, 0.000000000, 0.000000000, 0.000000000, -0.762518845, 0.646966005, -0.080223785, 0.487100000, 0.094552337)
+shape = SubResource("leg_5")
+
+[node name="Tube3_6" type="CollisionShape3D" parent="StaticMovement"]
+transform = Transform3D(0.000000000, 0.336877688, 0.941548418, 1.000000000, 0.000000000, 0.000000000, 0.000000000, 0.941548418, -0.336877688, -0.041772833, 0.487100000, -0.116752004)
+shape = SubResource("leg_5")
+
+[node name="Sole1" type="CollisionShape3D" parent="StaticMovement"]
+position = Vector3(0.211166697, 0.003500000, 0.051639385)
+shape = SubResource("sole")
+
+[node name="Sole2" type="CollisionShape3D" parent="StaticMovement"]
+position = Vector3(-0.150304368, 0.003500000, 0.157056031)
+shape = SubResource("sole")
+
+[node name="Sole3" type="CollisionShape3D" parent="StaticMovement"]
+position = Vector3(-0.060862329, 0.003500000, -0.208695417)
+shape = SubResource("sole")

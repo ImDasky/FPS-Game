@@ -1,0 +1,84 @@
+{
+  "actual_receiver": {
+    "Far/Far": {
+      "bed_table_gap_mm": 64.6499395370483,
+      "ceramic_gap_mm": [
+        0.00006103515625,
+        0.0001220703125
+      ],
+      "headboard_wall_clearance_mm": [
+        49.0080146789551,
+        65.9775009155273
+      ],
+      "mug_foot_sections": 29,
+      "true_wood_plaster_sections": 55
+    },
+    "Far/Near": {
+      "bed_table_gap_mm": 64.6499395370483,
+      "ceramic_gap_mm": [
+        0.00006103515625,
+        0.0001220703125
+      ],
+      "headboard_wall_clearance_mm": [
+        49.0080146789551,
+        65.9775009155273
+      ],
+      "mug_foot_sections": 29,
+      "true_wood_plaster_sections": 55
+    },
+    "Near/Far": {
+      "bed_table_gap_mm": 64.6499395370483,
+      "ceramic_gap_mm": [
+        0.00006103515625,
+        0.000152587890625
+      ],
+      "headboard_wall_clearance_mm": [
+        49.0077819824219,
+        65.9912719726562
+      ],
+      "mug_foot_sections": 29,
+      "true_wood_plaster_sections": 55
+    },
+    "Near/Near": {
+      "bed_table_gap_mm": 64.6499395370483,
+      "ceramic_gap_mm": [
+        0.000030517578125,
+        0.0001220703125
+      ],
+      "headboard_wall_clearance_mm": [
+        49.0077819824219,
+        65.9912719726562
+      ],
+      "mug_foot_sections": 29,
+      "true_wood_plaster_sections": 55
+    }
+  },
+  "checks": [
+    "unchanged genuine two-wall joint and receiver transforms",
+    "all three actual inventory props loaded",
+    "genuine bed-to-side-table horizontal gap Near",
+    "true headboard to original plaster skin in 55 distinct sections Near/Near",
+    "wrong 110mm move into wall rejected Near/Near",
+    "actual ceramic sole on true table, 29 sites Near/Near",
+    "true headboard to original plaster skin in 55 distinct sections Near/Far",
+    "wrong 110mm move into wall rejected Near/Far",
+    "actual ceramic sole on true table, 29 sites Near/Far",
+    "genuine bed-to-side-table horizontal gap Far",
+    "true headboard to original plaster skin in 55 distinct sections Far/Near",
+    "wrong 110mm move into wall rejected Far/Near",
+    "actual ceramic sole on true table, 29 sites Far/Near",
+    "true headboard to original plaster skin in 55 distinct sections Far/Far",
+    "wrong 110mm move into wall rejected Far/Far",
+    "actual ceramic sole on true table, 29 sites Far/Far",
+    "85 actual standing-capsule placements along open bedside aisle",
+    "wrong inward route clips real bed",
+    "wrong outward route clips original outgoing plaster wall",
+    "explicit absence of authored floor; do not claim grounded walking"
+  ],
+  "engine": "4.8-stable (official)",
+  "failures": [],
+  "open_side_aisle_samples": 85,
+  "passed": true,
+  "scope": "Detached real A-CORNER-002 + two A-INT-003 inward plain plaster returns; complete Mere/Tressa/Rook production resources. Module has no authored floor. Standing shape clearance only, not a walk/nav match, in-map placement, target GPU or proof of a finished apartment.",
+  "total_ceramic_contacts": 116
+}

@@ -1,0 +1,128 @@
+{
+  "scope": "Read exported garment triangles, coordinates and ordinary OBJ UVs without importing producer code. Upper surface UV continuity excludes intentional true-cut side material entries. Periodic coordinates compared modulo one tile. Edge section shows real doubled cloth, not a painted stripe.",
+  "tiers": {
+    "Near": {
+      "control": {
+        "actual_upper_faces": 9100,
+        "internal_edges_with_two_triangles": 13515,
+        "edges_with_physical_weave_jump_over_0p075_tile": 193,
+        "largest_periodic_discontinuity": 0.49995500000000015,
+        "area_weighted_quantiles_uv_metric": [
+          0.7969,
+          0.8893,
+          0.9986,
+          1.0039,
+          1.0063
+        ]
+      },
+      "new": {
+        "actual_upper_faces": 9100,
+        "internal_edges_with_two_triangles": 13515,
+        "edges_with_physical_weave_jump_over_0p075_tile": 0,
+        "largest_periodic_discontinuity": 0.0,
+        "area_weighted_quantiles_uv_metric": [
+          0.8104,
+          0.9274,
+          0.9992,
+          1.0008,
+          1.0394
+        ]
+      },
+      "measured_meridians": 19,
+      "section_pairs": 95,
+      "real_band_width_mm": [
+        21.6,
+        52.0
+      ],
+      "hem_thickness_mm": [
+        1.02389,
+        1.64367
+      ],
+      "fixed_outer_edge_minus_body_mm": [
+        -0.21033,
+        -0.1208
+      ],
+      "inner_return_minus_body_mm": [
+        0.16946,
+        2.29273
+      ],
+      "visible_lip_above_base_mm": [
+        1.16577,
+        3.50367
+      ],
+      "control_has_no_doubled_hem": true,
+      "checks": {
+        "weave_jump_fixed": true,
+        "real_return_not_flat_mask": true,
+        "locally_lifted_lip": true,
+        "outer_edge_held": true,
+        "solid_lip_remains_over_main_surface": true,
+        "not_uniform_stencil_width": true,
+        "body_texel_scale_stays_close_in_most_of_area": true
+      },
+      "passed": true
+    },
+    "Far": {
+      "control": {
+        "actual_upper_faces": 2590,
+        "internal_edges_with_two_triangles": 3813,
+        "edges_with_physical_weave_jump_over_0p075_tile": 114,
+        "largest_periodic_discontinuity": 0.4987510000000004,
+        "area_weighted_quantiles_uv_metric": [
+          0.7632,
+          0.8993,
+          0.9986,
+          1.0037,
+          1.0062
+        ]
+      },
+      "new": {
+        "actual_upper_faces": 2590,
+        "internal_edges_with_two_triangles": 3813,
+        "edges_with_physical_weave_jump_over_0p075_tile": 0,
+        "largest_periodic_discontinuity": 0.0,
+        "area_weighted_quantiles_uv_metric": [
+          0.7923,
+          0.9352,
+          0.9991,
+          1.0,
+          1.0203
+        ]
+      },
+      "measured_meridians": 19,
+      "section_pairs": 95,
+      "real_band_width_mm": [
+        21.6,
+        52.0
+      ],
+      "hem_thickness_mm": [
+        1.02715,
+        1.64411
+      ],
+      "fixed_outer_edge_minus_body_mm": [
+        -0.20085,
+        -0.10067
+      ],
+      "inner_return_minus_body_mm": [
+        0.16997,
+        2.46173
+      ],
+      "visible_lip_above_base_mm": [
+        1.12145,
+        3.67522
+      ],
+      "control_has_no_doubled_hem": true,
+      "checks": {
+        "weave_jump_fixed": true,
+        "real_return_not_flat_mask": true,
+        "locally_lifted_lip": true,
+        "outer_edge_held": true,
+        "solid_lip_remains_over_main_surface": true,
+        "not_uniform_stencil_width": true,
+        "body_texel_scale_stays_close_in_most_of_area": true
+      },
+      "passed": true
+    }
+  },
+  "passed": true
+}
