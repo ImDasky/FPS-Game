@@ -407,7 +407,7 @@
     ],
     "technical_specifications": "12m street cross-section (8m carriageway + two 2m sidewalks), 4m longitudinal grid; exact joins and level walkable proxy only where applicable. Source production brief only: Original modular level T-junction using verified road pitch, curb and sidewalk material; exact terminal/walking grade and physically distinct kerb arcs, no gameplay rule change.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "READY",
+    "current_status": "REVISION_REQUIRED",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -431,10 +431,46 @@
         "at": "2026-12-28T15:51Z",
         "event": "READY",
         "note": "Distinct independent scope defined; foundation convention available; no claim source acquired or asset produced."
+      },
+      {
+        "at": "2026-12-28T16:32Z",
+        "event": "REVISION_REQUIRED",
+        "note": "Calver R2 94/94 twice and actual 5-route Relay controller proof; stone ends scoped separation; mortar art hold. R3 portability optional, not shipping material improvement."
       }
     ],
-    "source_paths": [],
-    "production_paths": [],
+    "source_paths": [
+      "work/map001/assets/05/D-INTERSECTION-001/r1/source/D-INTERSECTION-001-Calver-Editable.reopen.json",
+      "work/map001/assets/05/D-INTERSECTION-001/r1/source/author_junction.py",
+      "work/map001/assets/05/D-INTERSECTION-001/r1/source/calver_header.py",
+      "work/map001/assets/05/D-INTERSECTION-001/r1/source/form_leads.py",
+      "work/map001/assets/05/D-INTERSECTION-001/r1/source/layout.py",
+      "work/map001/assets/05/D-INTERSECTION-001/r1/source/make_native.py",
+      "work/map001/assets/05/D-INTERSECTION-001/r1/source/pack_editable.py",
+      "work/map001/assets/05/D-INTERSECTION-001/r1/source/rebuild_from_restored_sources.py",
+      "work/map001/assets/05/D-INTERSECTION-001/r1/source/render_calver.py",
+      "work/map001/assets/05/D-INTERSECTION-001/r1/source/stage_host.py",
+      "work/map001/assets/05/D-INTERSECTION-001/r2/source/D-INTERSECTION-001-Calver-R2-Editable.reopen.json",
+      "work/map001/assets/05/D-INTERSECTION-001/r2/source/apply_revised_curbs_to_editable.py",
+      "work/map001/assets/05/D-INTERSECTION-001/r2/source/audit_curved_footway_texel_scale.py",
+      "work/map001/assets/05/D-INTERSECTION-001/r2/source/make_registered_review_board.py",
+      "work/map001/assets/05/D-INTERSECTION-001/r2/source/render_registered_joint.py",
+      "work/map001/assets/05/D-INTERSECTION-001/r2/source/render_three_actual_neighbors.py",
+      "work/map001/assets/05/D-INTERSECTION-001/r2/source/restore_complete_editable.py",
+      "work/map001/assets/05/D-INTERSECTION-001/r2/source/shape_existing_kerfs.py",
+      "work/map001/assets/05/D-INTERSECTION-001/r2/source/test_cold_hosts.py",
+      "work/map001/assets/05/D-INTERSECTION-001/r3/source/D-INTERSECTION-001-Calver-R3-Editable.reopen.json",
+      "work/map001/assets/05/D-INTERSECTION-001/r3/source/apply_metric_paving_to_editable.py",
+      "work/map001/assets/05/D-INTERSECTION-001/r3/source/register_original_concrete_in_real_meters.py",
+      "work/map001/assets/05/D-INTERSECTION-001/r3/source/render_walk_density.py",
+      "work/map001/assets/05/D-INTERSECTION-001/r3/source/restore_complete_editable.py",
+      "work/map001/assets/05/D-INTERSECTION-001/r3/source/test_photo_scale_in_hosts.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/05/D-INTERSECTION-001/r1/production/CalverCore.tscn",
+      "work/map001/assets/05/D-INTERSECTION-001/r1/production/CalverLead15.tscn",
+      "work/map001/assets/05/D-INTERSECTION-001/r1/production/PF_Map001_Calver_Three_Port_Proof.tscn",
+      "work/map001/assets/05/D-INTERSECTION-001/r1/production/PF_URB_Calver_Yard_T_Junction.tscn"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -445,31 +481,47 @@
     "destruction_compatibility": null,
     "producing_agent": "05",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "Calver R2 94/94 twice and actual 5-route Relay controller proof; stone ends scoped separation; mortar art hold. R3 portability optional, not shipping material improvement.",
     "visual_quality_score": null,
-    "preview_paths": [],
-    "git_commit": null,
+    "preview_paths": [
+      "work/map001/assets/05/D-INTERSECTION-001/r1/previews/Calver-clay.png",
+      "work/map001/assets/05/D-INTERSECTION-001/r1/previews/Calver-eye.png",
+      "work/map001/assets/05/D-INTERSECTION-001/r1/previews/Calver-overview.png",
+      "work/map001/assets/05/D-INTERSECTION-001/r1/previews/Calver-reverse.png",
+      "work/map001/assets/05/D-INTERSECTION-001/r1/previews/Calver-stone.png",
+      "work/map001/assets/05/D-INTERSECTION-001/r1/previews/Calver-topology.png",
+      "work/map001/assets/05/D-INTERSECTION-001/r2/previews/Calver-Yard-actual-joint-comparison.jpg",
+      "work/map001/assets/05/D-INTERSECTION-001/r2/previews/Calver-clay.png",
+      "work/map001/assets/05/D-INTERSECTION-001/r2/previews/Calver-eye.png",
+      "work/map001/assets/05/D-INTERSECTION-001/r2/previews/Calver-stone.png",
+      "work/map001/assets/05/D-INTERSECTION-001/r2/previews/assembled/Calver-approach-eye.png",
+      "work/map001/assets/05/D-INTERSECTION-001/r2/previews/assembled/Calver-assembly.png",
+      "work/map001/assets/05/D-INTERSECTION-001/r2/previews/r1-control/Calver-jointone.png",
+      "work/map001/assets/05/D-INTERSECTION-001/r2/previews/r1-control/Calver-jointoneclay.png",
+      "work/map001/assets/05/D-INTERSECTION-001/r2/previews/r2-exact-restored/Calver-jointone.png",
+      "work/map001/assets/05/D-INTERSECTION-001/r2/previews/r2-exact-restored/Calver-jointoneclay.png"
+    ],
+    "git_commit": "bb0a6ebfa8cd73f2f680be1aa39e3893b5c44aaa",
     "licensing_provenance": null,
     "usage_instructions": null,
     "revision_history": []
   },
   {
     "id": "D-INTERSECTION-002",
-    "asset_name": "intersection — distinct production slot 2",
+    "asset_name": "Level four-way compact city crossing",
     "category": "D",
     "subcategory": "intersection",
     "map": "Map_001",
     "baseline": true,
-    "description": "Reserve a distinct intersection configuration with a different physical function, construction or setting. Specify the exact non-duplicate design and reference before assignment.",
+    "description": "Independent modular four-arm crossing using verified same-width road and sidewalk conventions, real continuous curb returns, native join/grade checks. Distinct from Calver T.",
     "assigned_agent": "05",
     "priority": 2,
     "dependencies": [
-      "MAP001-FOUNDATION-PROVISIONAL",
-      "NON_DUPLICATE_VARIANT_BRIEF"
+      "MAP001-FOUNDATION-PROVISIONAL"
     ],
-    "technical_specifications": "12m street cross-section (8m carriageway + two 2m sidewalks), 4m longitudinal grid; exact joins and level walkable proxy only where applicable.",
+    "technical_specifications": "12m street cross-section (8m carriageway + two 2m sidewalks), 4m longitudinal grid; exact joins and level walkable proxy only where applicable. Independent modular four-arm crossing using verified same-width road and sidewalk conventions, real continuous curb returns, native join/grade checks. Distinct from Calver T.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "READY",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -488,7 +540,13 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
+    "review_history": [
+      {
+        "at": "2026-12-28T16:32Z",
+        "event": "READY",
+        "note": "Independent original scope, no produced asset claim."
+      }
+    ],
     "source_paths": [],
     "production_paths": [],
     "texture_dependencies": [],
@@ -770,21 +828,20 @@
   },
   {
     "id": "D-ROAD_CURVE-003",
-    "asset_name": "road curve — distinct production slot 3",
+    "asset_name": "Shallow offset S-bend connector",
     "category": "D",
     "subcategory": "road-curve",
     "map": "Map_001",
     "baseline": true,
-    "description": "Reserve a distinct road curve configuration with a different physical function, construction or setting. Specify the exact non-duplicate design and reference before assignment.",
+    "description": "Distinct original paired shallow curvature alignment between level terminals, no duplicated Palmer or broad-radius. Verify exact terminal join/ground grades and physical surface.",
     "assigned_agent": "05",
     "priority": 2,
     "dependencies": [
-      "MAP001-FOUNDATION-PROVISIONAL",
-      "NON_DUPLICATE_VARIANT_BRIEF"
+      "MAP001-FOUNDATION-PROVISIONAL"
     ],
-    "technical_specifications": "12m street cross-section (8m carriageway + two 2m sidewalks), 4m longitudinal grid; exact joins and level walkable proxy only where applicable.",
+    "technical_specifications": "12m street cross-section (8m carriageway + two 2m sidewalks), 4m longitudinal grid; exact joins and level walkable proxy only where applicable. Distinct original paired shallow curvature alignment between level terminals, no duplicated Palmer or broad-radius. Verify exact terminal join/ground grades and physical surface.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "READY",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -803,7 +860,13 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
+    "review_history": [
+      {
+        "at": "2026-12-28T16:32Z",
+        "event": "READY",
+        "note": "Independent original scope, no produced asset claim."
+      }
+    ],
     "source_paths": [],
     "production_paths": [],
     "texture_dependencies": [],
@@ -1871,7 +1934,7 @@
     ],
     "technical_specifications": "12m street cross-section (8m carriageway + two 2m sidewalks), 4m longitudinal grid; exact joins and level walkable proxy only where applicable. Source production brief only: Original static precast streetscape divider, physically rounded cast rim and anchor relief, licensed concrete, seated support rays and LOD. Game prop only, no real-world protective specification.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "READY",
+    "current_status": "IN_PROGRESS",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -1895,6 +1958,11 @@
         "at": "2026-12-28T15:51Z",
         "event": "READY",
         "note": "Distinct independent scope defined; foundation convention available; no claim source acquired or asset produced."
+      },
+      {
+        "at": "2026-12-28T16:32Z",
+        "event": "IN_PROGRESS",
+        "note": "New decorative low static street partition source started."
       }
     ],
     "source_paths": [],
@@ -1909,7 +1977,7 @@
     "destruction_compatibility": null,
     "producing_agent": "05",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "New decorative low static street partition source started.",
     "visual_quality_score": null,
     "preview_paths": [],
     "git_commit": null,

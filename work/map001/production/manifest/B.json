@@ -240,21 +240,20 @@
   },
   {
     "id": "B-TRASH_CAN_DUMPSTER-004",
-    "asset_name": "trash can dumpster — distinct production slot 4",
+    "asset_name": "Small indoor sorting receptacle",
     "category": "B",
     "subcategory": "trash-can-dumpster",
     "map": "Map_001",
     "baseline": true,
-    "description": "Reserve a distinct trash can dumpster configuration with a different physical function, construction or setting. Specify the exact non-duplicate design and reference before assignment.",
+    "description": "Original compact rectangular double-opening indoor static receptacle with true dimensional lips, liners and separate foot base; distinct from cylindrical Fenwick and wheeled bin.",
     "assigned_agent": "02",
     "priority": 3,
     "dependencies": [
-      "MAP001-FOUNDATION-PROVISIONAL",
-      "NON_DUPLICATE_VARIANT_BRIEF"
+      "MAP001-FOUNDATION-PROVISIONAL"
     ],
-    "technical_specifications": "Real metric prop; stable source/pivot; physical support and believable construction.",
+    "technical_specifications": "Real metric prop; stable source/pivot; physical support and believable construction. Original compact rectangular double-opening indoor static receptacle with true dimensional lips, liners and separate foot base; distinct from cylindrical Fenwick and wheeled bin.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "READY",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -273,7 +272,13 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
+    "review_history": [
+      {
+        "at": "2026-12-28T16:32Z",
+        "event": "READY",
+        "note": "Independent original scope, no produced asset claim."
+      }
+    ],
     "source_paths": [],
     "production_paths": [],
     "texture_dependencies": [],
@@ -650,7 +655,7 @@
     ],
     "technical_specifications": "Real metric prop; stable source/pivot; physical support and believable construction.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "READY",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -674,10 +679,43 @@
         "at": "2026-12-26T16:30Z",
         "event": "READY",
         "note": "Independently scoped distinct original game asset; verify precise compatible source before implementation. Preserve existing project."
+      },
+      {
+        "at": "2026-12-28T16:32Z",
+        "event": "VALIDATING",
+        "note": "Nerlow 34/34 twice plus 12 receiver groups; native physical support, first curve source preview held about wood ends."
       }
     ],
-    "source_paths": [],
-    "production_paths": [],
+    "source_paths": [
+      "work/map001/assets/02/B-BENCH-004/r1/author/assemble.py",
+      "work/map001/assets/02/B-BENCH-004/r1/author/finishes.py",
+      "work/map001/assets/02/B-BENCH-004/r1/author/geometry.py",
+      "work/map001/assets/02/B-BENCH-004/r1/author/meshlib.py",
+      "work/map001/assets/02/B-BENCH-004/r1/author/native.py",
+      "work/map001/assets/02/B-BENCH-004/r1/author/ordinary_cdt.py",
+      "work/map001/assets/02/B-BENCH-004/r1/author/registered_relief.py",
+      "work/map001/assets/02/B-BENCH-004/r1/author/render.py",
+      "work/map001/assets/02/B-BENCH-004/r1/author/reopen.py",
+      "work/map001/assets/02/B-BENCH-004/r1/author/restore_source_stock.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/02/B-BENCH-004/r1/production/Map001/Props/B-BENCH-004/PF_NerlowCrescentCourtyardBench.tscn",
+      "work/map001/assets/02/B-BENCH-004/r1/production/Map001/Props/B-BENCH-004/materials/MAT_Nerlow_endcut.tres",
+      "work/map001/assets/02/B-BENCH-004/r1/production/Map001/Props/B-BENCH-004/materials/MAT_Nerlow_rail.tres",
+      "work/map001/assets/02/B-BENCH-004/r1/production/Map001/Props/B-BENCH-004/materials/MAT_Nerlow_rubber.tres",
+      "work/map001/assets/02/B-BENCH-004/r1/production/Map001/Props/B-BENCH-004/materials/MAT_Nerlow_stone.tres",
+      "work/map001/assets/02/B-BENCH-004/r1/production/Map001/Props/B-BENCH-004/materials/MAT_Nerlow_timber.tres",
+      "work/map001/assets/02/B-BENCH-004/r1/production/Map001/Props/B-BENCH-004/meshes/SM_Nerlow_endcut_Far.obj",
+      "work/map001/assets/02/B-BENCH-004/r1/production/Map001/Props/B-BENCH-004/meshes/SM_Nerlow_endcut_Near.obj",
+      "work/map001/assets/02/B-BENCH-004/r1/production/Map001/Props/B-BENCH-004/meshes/SM_Nerlow_rail_Far.obj",
+      "work/map001/assets/02/B-BENCH-004/r1/production/Map001/Props/B-BENCH-004/meshes/SM_Nerlow_rail_Near.obj",
+      "work/map001/assets/02/B-BENCH-004/r1/production/Map001/Props/B-BENCH-004/meshes/SM_Nerlow_rubber_Far.obj",
+      "work/map001/assets/02/B-BENCH-004/r1/production/Map001/Props/B-BENCH-004/meshes/SM_Nerlow_rubber_Near.obj",
+      "work/map001/assets/02/B-BENCH-004/r1/production/Map001/Props/B-BENCH-004/meshes/SM_Nerlow_stone_Far.obj",
+      "work/map001/assets/02/B-BENCH-004/r1/production/Map001/Props/B-BENCH-004/meshes/SM_Nerlow_stone_Near.obj",
+      "work/map001/assets/02/B-BENCH-004/r1/production/Map001/Props/B-BENCH-004/meshes/SM_Nerlow_timber_Far.obj",
+      "work/map001/assets/02/B-BENCH-004/r1/production/Map001/Props/B-BENCH-004/meshes/SM_Nerlow_timber_Near.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -688,10 +726,10 @@
     "destruction_compatibility": null,
     "producing_agent": "02",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "Nerlow 34/34 twice plus 12 receiver groups; native physical support, first curve source preview held about wood ends.",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
+    "git_commit": "bb0a6ebfa8cd73f2f680be1aa39e3893b5c44aaa",
     "licensing_provenance": null,
     "usage_instructions": null,
     "revision_history": []

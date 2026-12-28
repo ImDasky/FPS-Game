@@ -1671,7 +1671,7 @@
     ],
     "technical_specifications": "Godot native light, controlled exposure and contrast; renderer-specific capability; in-engine visual review required. Source production brief only: Godot Environment resource using existing pipeline, original representative receiving scenes and contrast/exposure comparisons; actual GPU/GI not implied, no global replacement without fit.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "READY",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source and engine-compatible output where applicable",
       "real preview evidence",
@@ -1692,10 +1692,36 @@
         "at": "2026-12-28T15:51Z",
         "event": "READY",
         "note": "Distinct independent scope defined; foundation convention available; no claim source acquired or asset produced."
+      },
+      {
+        "at": "2026-12-28T16:32Z",
+        "event": "VALIDATING",
+        "note": "Overcourt fixed exposure 36/36 twice, genuine corrected CPU optical scoped improvement after invalidating earlier normal error; no whole or GPU claim."
       }
     ],
-    "source_paths": [],
-    "production_paths": [],
+    "source_paths": [
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r1/source/cold_host.py",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r1/source/courtyard-assembly.json",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r1/source/measure_sky.py",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r1/source/overcast-model.json",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r1/source/probe_world_orientation.py",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r1/source/render.py",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r2/optical-replay-verified-normals/source/compare_photometry.py",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r2/optical-replay-verified-normals/source/compare_receivers.py",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r2/optical-replay-verified-normals/source/probe_wall_import.py",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r2/optical-replay-verified-normals/source/probe_wall_import_corrected.py",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r2/optical-replay-verified-normals/source/render_verified_normals.py",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r2/source/cold_host.py",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r2/source/compare_photometry.py",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r2/source/exposure-correction.json",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r2/source/render_photometry.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r1/production/CAM_URB_OvercastBaseline_001.tres",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r1/production/ENV_URB_OvercastCourtyard_001.tres",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r1/production/courtyard-diffuse-sky.gdshader",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r2/production/ENV_URB_OvercastCourtyard_001_R2.tres"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -1706,10 +1732,23 @@
     "destruction_compatibility": null,
     "producing_agent": "06",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "Overcourt fixed exposure 36/36 twice, genuine corrected CPU optical scoped improvement after invalidating earlier normal error; no whole or GPU claim.",
     "visual_quality_score": null,
-    "preview_paths": [],
-    "git_commit": null,
+    "preview_paths": [
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r1/previews/court-overcast.png",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r2/optical-replay-verified-normals/previews/court-matched-exposure-grid.jpg",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r2/optical-replay-verified-normals/previews/court-overcast-gain1.png",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r2/optical-replay-verified-normals/previews/court-overcast-gain2.png",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r2/optical-replay-verified-normals/previews/court-overcast-gain3.png",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r2/optical-replay-verified-normals/previews/court-overcast-gain4.png",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r2/optical-replay-verified-normals/previews/receiver-correction-before-after.jpg",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r2/previews/court-matched-exposure-grid.jpg",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r2/previews/court-overcast-gain1.png",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r2/previews/court-overcast-gain2.png",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r2/previews/court-overcast-gain3.png",
+      "work/map001/assets/06/O-GLOBAL_LIGHTING-001/r2/previews/court-overcast-gain4.png"
+    ],
+    "git_commit": "bb0a6ebfa8cd73f2f680be1aa39e3893b5c44aaa",
     "licensing_provenance": null,
     "usage_instructions": null,
     "revision_history": []
