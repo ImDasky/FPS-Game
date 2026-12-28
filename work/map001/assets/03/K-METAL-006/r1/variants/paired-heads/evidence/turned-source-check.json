@@ -1,0 +1,55 @@
+{
+  "asset": "K-METAL-006 Beryl same-slot R1.1 paired material for 4 recessed crown heads only",
+  "why": "Original brushed contact face flowed implausibly through all four fasteners. Geometry is unchanged, using registered regional alloy base, protected slot floors and independent concentric turning instead. Outer face, authored contact, physical fit and receiver unchanged.",
+  "input_crops": [
+    {
+      "n": "ExteriorAlloy_diff.png",
+      "bytes": 2139083,
+      "sha256": "cc912b5e7ff5c0ef313fdb312e48f1be0429dfe90a84e4517cb2530356718b12"
+    },
+    {
+      "n": "ExteriorAlloy_nor_gl.png",
+      "bytes": 1012521,
+      "sha256": "72227cd1e9db7f782c48b10834181d7761b00f2a490df7f497622a9330991c4d"
+    },
+    {
+      "n": "ExteriorAlloy_rough.png",
+      "bytes": 961194,
+      "sha256": "c522f673f3809db993061f31a4c869d3ed4afac4eaa527777e9d6e6bc25b1e75"
+    }
+  ],
+  "stock_license": "CC0 https://polyhaven.com/license",
+  "package_reuses": "Canonical R1 accepted geometry/source, not a new inventory slot.",
+  "atlas_px": [
+    512,
+    512
+  ],
+  "physical_chart_mm_per_cell": 7.4,
+  "frequency_mm": 0.147,
+  "fine_turn_microns_amplitude": 1.55,
+  "head_meshes": [
+    {
+      "tier": "Near",
+      "input": "SM_URB_Beryl_Heads_Near.obj",
+      "source_sha256": "b73632991e2a56f67fc71c51c3ee30cfc3c3459c9f850134c27b39cc01c80a51",
+      "output": "SM_URB_Beryl_Heads_Near_R11.obj",
+      "sha256": "2a34c40ce1a0de4ec20dd90535b2e95933cbc2f457f3946a6859dd52b27a3e20",
+      "positions_unchanged": 1064,
+      "normals_unchanged": 1432,
+      "triangles_unchanged": 2112,
+      "zero_uv_area": 0
+    },
+    {
+      "tier": "Far",
+      "input": "SM_URB_Beryl_Heads_Far.obj",
+      "source_sha256": "8a6a03725a281698dc711347d0f99355a088e02fbc7fcaf5db44ecf291aae666",
+      "output": "SM_URB_Beryl_Heads_Far_R11.obj",
+      "sha256": "b09be7cfcafda737646f877a373a48f46f10075cf841b4397b79cd078a2037ac",
+      "positions_unchanged": 520,
+      "normals_unchanged": 728,
+      "triangles_unchanged": 1024,
+      "zero_uv_area": 0
+    }
+  ],
+  "visual": "Unreviewed until mounted A/B. This is not a mechanical design."
+}
