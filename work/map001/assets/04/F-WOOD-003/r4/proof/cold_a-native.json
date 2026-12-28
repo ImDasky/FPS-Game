@@ -1,0 +1,323 @@
+{
+  "checks": [
+    {
+      "check": "original Godot prefab",
+      "pass": true
+    },
+    {
+      "check": "exact asset ID + two tiers",
+      "pass": true
+    },
+    {
+      "check": "static inert decoration not gameplay obstacle",
+      "pass": true
+    },
+    {
+      "check": "Near finite positions normals UV and tangents",
+      "pass": true
+    },
+    {
+      "check": "Near source triangle count",
+      "pass": true
+    },
+    {
+      "check": "Near geometry scale",
+      "pass": true
+    },
+    {
+      "check": "Near true range",
+      "pass": true
+    },
+    {
+      "check": "Near shared genuine scan-sampled PBR",
+      "pass": true
+    },
+    {
+      "check": "Near physically separate lower/upper source surfaces at stations",
+      "pass": true
+    },
+    {
+      "check": "Near flattened wrong negative control cannot pass gauge",
+      "pass": true
+    },
+    {
+      "check": "Near actual original visible and physical continuous sidewalk seat",
+      "pass": true
+    },
+    {
+      "check": "Near 4mm floating negative rejected",
+      "pass": true
+    },
+    {
+      "check": "Far finite positions normals UV and tangents",
+      "pass": true
+    },
+    {
+      "check": "Far source triangle count",
+      "pass": true
+    },
+    {
+      "check": "Far geometry scale",
+      "pass": true
+    },
+    {
+      "check": "Far true range",
+      "pass": true
+    },
+    {
+      "check": "Far shared genuine scan-sampled PBR",
+      "pass": true
+    },
+    {
+      "check": "Far physically separate lower/upper source surfaces at stations",
+      "pass": true
+    },
+    {
+      "check": "Far flattened wrong negative control cannot pass gauge",
+      "pass": true
+    },
+    {
+      "check": "Far actual original visible and physical continuous sidewalk seat",
+      "pass": true
+    },
+    {
+      "check": "Far 4mm floating negative rejected",
+      "pass": true
+    },
+    {
+      "check": "same exact R3 Near and Far mesh objects; no substitute",
+      "pass": true
+    },
+    {
+      "check": "new material affects both R4 tiers; original untouched",
+      "pass": true
+    },
+    {
+      "check": "Color exact level-zero samples / 9 mip levels",
+      "pass": true
+    },
+    {
+      "check": "Color every protected texel in broad face, reverse, long sides and remaining atlas unchanged",
+      "pass": true
+    },
+    {
+      "check": "Color actual registered end fields differ; unmodified-R3 negative fails",
+      "pass": true
+    },
+    {
+      "check": "Roughness exact level-zero samples / 9 mip levels",
+      "pass": true
+    },
+    {
+      "check": "Roughness every protected texel in broad face, reverse, long sides and remaining atlas unchanged",
+      "pass": true
+    },
+    {
+      "check": "Roughness actual registered end fields differ; unmodified-R3 negative fails",
+      "pass": true
+    },
+    {
+      "check": "NormalGL exact level-zero samples / 9 mip levels",
+      "pass": true
+    },
+    {
+      "check": "NormalGL every protected texel in broad face, reverse, long sides and remaining atlas unchanged",
+      "pass": true
+    },
+    {
+      "check": "NormalGL actual registered end fields differ; unmodified-R3 negative fails",
+      "pass": true
+    }
+  ],
+  "count": 32,
+  "engine": "4.8-stable (official)",
+  "failed": [],
+  "measured": {
+    "Color": {
+      "changed_within_9800": 9799,
+      "identical_outside_uv_end_padding": 252344,
+      "old_equals_new_inside": 1
+    },
+    "Far": {
+      "actual_arrays_bytes": 202416,
+      "receiver": [
+        -0.0299999993294477,
+        0.100000001490116
+      ],
+      "sections": [
+        {
+          "error_um": 0.728901303367196,
+          "lower_mm": 4.66781611672032,
+          "upper_mm": 12.1836007574304
+        },
+        {
+          "error_um": 0.475548131402895,
+          "lower_mm": 3.68729170291488,
+          "upper_mm": 11.4367126673288
+        },
+        {
+          "error_um": 0.470663942471125,
+          "lower_mm": 4.10728996100436,
+          "upper_mm": 11.9020841023106
+        },
+        {
+          "error_um": 0.526110679958947,
+          "lower_mm": 0.989923266043444,
+          "upper_mm": 8.5802936906164
+        },
+        {
+          "error_um": 0.435448448228223,
+          "lower_mm": 0.306555844814188,
+          "upper_mm": 8.09645065566561
+        },
+        {
+          "error_um": 0.418302530242579,
+          "lower_mm": 0.710343000794437,
+          "upper_mm": 8.61432912225121
+        },
+        {
+          "error_um": 0.275904824119377,
+          "lower_mm": 1.00129923295717,
+          "upper_mm": 9.04542318513117
+        },
+        {
+          "error_um": 0.428498088452878,
+          "lower_mm": 0.603559065738427,
+          "upper_mm": 8.26842538012327
+        },
+        {
+          "error_um": 0.312635314888079,
+          "lower_mm": 1.07105023377768,
+          "upper_mm": 8.83441223997989
+        },
+        {
+          "error_um": 0.475169193251204,
+          "lower_mm": 9.58476376658516,
+          "upper_mm": 16.2787391155446
+        },
+        {
+          "error_um": 0.398892386902633,
+          "lower_mm": 9.09171619156698,
+          "upper_mm": 15.6935648684016
+        },
+        {
+          "error_um": 0.3807112527697,
+          "lower_mm": 9.76985641802272,
+          "upper_mm": 16.4748937546427
+        },
+        {
+          "error_um": 0.890574972694375,
+          "lower_mm": 19.8144775687763,
+          "upper_mm": 24.8976910040329
+        },
+        {
+          "error_um": 0.539508450820431,
+          "lower_mm": 19.4161166981207,
+          "upper_mm": 24.5218632156905
+        },
+        {
+          "error_um": 1.26832282654893,
+          "lower_mm": 20.3216812361541,
+          "upper_mm": 25.2982427689862
+        }
+      ],
+      "triangles": 5228
+    },
+    "Near": {
+      "actual_arrays_bytes": 366960,
+      "receiver": [
+        -0.0299999993294477,
+        0.100000001490116
+      ],
+      "sections": [
+        {
+          "error_um": 0.653551460647744,
+          "lower_mm": 4.66657431183942,
+          "upper_mm": 12.1740939194538
+        },
+        {
+          "error_um": 0.536023061490851,
+          "lower_mm": 3.68306101754156,
+          "upper_mm": 11.5063960279101
+        },
+        {
+          "error_um": 0.453411997548142,
+          "lower_mm": 4.10261242988799,
+          "upper_mm": 11.9754706182555
+        },
+        {
+          "error_um": 0.467701711530984,
+          "lower_mm": 0.982112986371339,
+          "upper_mm": 8.59247633605957
+        },
+        {
+          "error_um": 0.463632645946398,
+          "lower_mm": 0.299868739945754,
+          "upper_mm": 8.07314441772949
+        },
+        {
+          "error_um": 0.297222521718947,
+          "lower_mm": 0.705822785072641,
+          "upper_mm": 8.59559066586648
+        },
+        {
+          "error_um": 0.444930819453251,
+          "lower_mm": 0.985536314666412,
+          "upper_mm": 9.02225542153792
+        },
+        {
+          "error_um": 0.0766181160963969,
+          "lower_mm": 0.585644832998509,
+          "upper_mm": 8.32655296678103
+        },
+        {
+          "error_um": 0.208750558127607,
+          "lower_mm": 1.06403943983796,
+          "upper_mm": 8.83894291815065
+        },
+        {
+          "error_um": 0.279310629500151,
+          "lower_mm": 9.58854503832819,
+          "upper_mm": 16.3100579125239
+        },
+        {
+          "error_um": 0.396811781273876,
+          "lower_mm": 9.07766415526051,
+          "upper_mm": 15.7082293833179
+        },
+        {
+          "error_um": 0.25589819975351,
+          "lower_mm": 9.74764464419308,
+          "upper_mm": 16.4572343016542
+        },
+        {
+          "error_um": 0.41887145963565,
+          "lower_mm": 19.8057840929718,
+          "upper_mm": 24.9394036747086
+        },
+        {
+          "error_um": 0.740824349341335,
+          "lower_mm": 19.3595779526512,
+          "upper_mm": 24.5111296471668
+        },
+        {
+          "error_um": 0.314484343622023,
+          "lower_mm": 20.3105429991974,
+          "upper_mm": 25.3234690055096
+        }
+      ],
+      "triangles": 9652
+    },
+    "NormalGL": {
+      "changed_within_9800": 9589,
+      "identical_outside_uv_end_padding": 252344,
+      "old_equals_new_inside": 211
+    },
+    "Roughness": {
+      "changed_within_9800": 9800,
+      "identical_outside_uv_end_padding": 252344,
+      "old_equals_new_inside": 0
+    }
+  },
+  "scope": "Actual native Godot Compatibility source import and detached receiver; no GPU/render/performance/map claims."
+}
