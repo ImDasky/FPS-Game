@@ -1,0 +1,42 @@
+{
+  "method": "Actual two native-engine mesh captures evaluated in identical Blender Cycles CPU cameras. Matched interior sample region avoids the small studio background visible at the far edge. Clay uses one common solid neutral material, no diffuse textures, no normal maps. Differences in luma are not estimates of geometric depth and include camera-space sampling. Physically measured depth is in measured-native-geometry-across-panels.json.",
+  "areas": {
+    "bounds_xyxy": [
+      65,
+      54,
+      730,
+      510
+    ],
+    "image_wh": [
+      800,
+      570
+    ]
+  },
+  "same_camera_setback_m": 0.238,
+  "values": {
+    "surface_skin_before_and_after": {
+      "sha256_A": "8f44d83734f756a402577d0003294aa44f5349bbc397a34989ed2300f9839139",
+      "sha256_B": "6c2a1f34b526dc49a4a337d158c430fbd69f8193bb3f73f343f2ec9175ef428b",
+      "sample_count": 303240,
+      "mean_absolute_difference_8bit": 7.133035514021656,
+      "rms_difference_8bit": 9.945451076707124,
+      "fraction_absolute_luma_difference_at_least_two_codes": 0.8030734731565756,
+      "own_visible_luma_std_8bit": [
+        8.10625986769801,
+        6.129426896465566
+      ]
+    },
+    "constant_gray_no_normal_map_before_and_after": {
+      "sha256_A": "141131e09b544a13671f6ef2aff7ff10097fbe686b60f21af3b394ea2a2a4bbd",
+      "sha256_B": "dc388b947cd22e229287e92dadb2668b47f1e54084752cfe98d99110ad16a066",
+      "sample_count": 303240,
+      "mean_absolute_difference_8bit": 2.5353022478136595,
+      "rms_difference_8bit": 3.6386557118285796,
+      "fraction_absolute_luma_difference_at_least_two_codes": 0.49913929560743964,
+      "own_visible_luma_std_8bit": [
+        3.487830614670451,
+        2.25461577171099
+      ]
+    }
+  }
+}

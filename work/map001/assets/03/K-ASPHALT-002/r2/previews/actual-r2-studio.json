@@ -1,0 +1,293 @@
+{
+  "renderer": "4.3.2 Cycles CPU using genuine native R2 capture arrays. No Godot game/GPU, map reflection or performance claim.",
+  "studio": "A .49x.58m 6.8W studio aperture and a separate physically modeled charcoal card exchange sides. Fixed fill, camera, exposure and actual materials across two folded light conditions. Mask red=authored optical coverage, green=actual material domain.",
+  "source_vertex_transfers": [
+    {
+      "tag": "WetNear",
+      "surface": 0,
+      "tris": 59168,
+      "max_normal_transfer_delta": 0.0013177888467907906
+    },
+    {
+      "tag": "WetNear",
+      "surface": 1,
+      "tris": 1378,
+      "max_normal_transfer_delta": 3.639582428149879e-05
+    },
+    {
+      "tag": "ExposedBed",
+      "surface": 0,
+      "tris": 59168,
+      "max_normal_transfer_delta": 0.0014818288618698716
+    },
+    {
+      "tag": "ExposedBed",
+      "surface": 1,
+      "tris": 1378,
+      "max_normal_transfer_delta": 3.639582428149879e-05
+    }
+  ],
+  "frames": [
+    {
+      "name": "01-wet-left-window.png",
+      "bytes": 563790,
+      "sha256": "280c81853a4aecdd966b2c8324ff5b65198de9ae9573a33f44711497ecc9a5c5",
+      "native": "WetNear",
+      "studio_light_side": "left",
+      "mode": "pbr",
+      "camera": [
+        0.19,
+        0.386,
+        0.342
+      ],
+      "target": [
+        0.218,
+        -0.205,
+        0.0
+      ],
+      "key_real_position": [
+        -0.08500000089406967,
+        -0.8600000143051147,
+        0.39500001072883606
+      ],
+      "card_real_position": [
+        0.550000011920929,
+        -0.800000011920929,
+        0.38499999046325684
+      ],
+      "native_mesh_loaded": "res://Map001/Materials/K-ASPHALT-002-R2/SM_URB_Serein_WetNear.obj"
+    },
+    {
+      "name": "02-dry-left-window.png",
+      "bytes": 568611,
+      "sha256": "3eb7dca3bf0ee12980b31e6eaccb788ddb59f178c3a62e70789c8cdccd86707d",
+      "native": "ExposedBed",
+      "studio_light_side": "left",
+      "mode": "pbr",
+      "camera": [
+        0.19,
+        0.386,
+        0.342
+      ],
+      "target": [
+        0.218,
+        -0.205,
+        0.0
+      ],
+      "key_real_position": [
+        -0.08500000089406967,
+        -0.8600000143051147,
+        0.39500001072883606
+      ],
+      "card_real_position": [
+        0.550000011920929,
+        -0.800000011920929,
+        0.38499999046325684
+      ],
+      "native_mesh_loaded": "res://Map001/Materials/K-ASPHALT-002-R2/SM_URB_Serein_ExposedBed.obj"
+    },
+    {
+      "name": "03-wet-right-window.png",
+      "bytes": 561611,
+      "sha256": "16c8e5457451a045dc8f5553c9a06cb9702831d289eea10a04d4a93f9cc996d0",
+      "native": "WetNear",
+      "studio_light_side": "right",
+      "mode": "pbr",
+      "camera": [
+        0.19,
+        0.386,
+        0.342
+      ],
+      "target": [
+        0.218,
+        -0.205,
+        0.0
+      ],
+      "key_real_position": [
+        0.5899999737739563,
+        -0.8600000143051147,
+        0.39500001072883606
+      ],
+      "card_real_position": [
+        -0.10499999672174454,
+        -0.800000011920929,
+        0.38499999046325684
+      ],
+      "native_mesh_loaded": "res://Map001/Materials/K-ASPHALT-002-R2/SM_URB_Serein_WetNear.obj"
+    },
+    {
+      "name": "04-dry-right-window.png",
+      "bytes": 559844,
+      "sha256": "1b339ed92cd7d302392c28c602622ca09e23a1bf6cf64bbc97387c38caa001f6",
+      "native": "ExposedBed",
+      "studio_light_side": "right",
+      "mode": "pbr",
+      "camera": [
+        0.19,
+        0.386,
+        0.342
+      ],
+      "target": [
+        0.218,
+        -0.205,
+        0.0
+      ],
+      "key_real_position": [
+        0.5899999737739563,
+        -0.8600000143051147,
+        0.39500001072883606
+      ],
+      "card_real_position": [
+        -0.10499999672174454,
+        -0.800000011920929,
+        0.38499999046325684
+      ],
+      "native_mesh_loaded": "res://Map001/Materials/K-ASPHALT-002-R2/SM_URB_Serein_ExposedBed.obj"
+    },
+    {
+      "name": "05-wet-geometry-shallow.png",
+      "bytes": 463954,
+      "sha256": "c615f485bb1f1b23724f18976db0c3f69f5c584b62439118ce306aeb602bf8aa",
+      "native": "WetNear",
+      "studio_light_side": "left",
+      "mode": "clay",
+      "camera": [
+        0.114,
+        -0.032,
+        0.084
+      ],
+      "target": [
+        0.165,
+        -0.277,
+        -0.002
+      ],
+      "key_real_position": [
+        -0.08500000089406967,
+        -0.8600000143051147,
+        0.39500001072883606
+      ],
+      "card_real_position": [
+        0.550000011920929,
+        -0.800000011920929,
+        0.38499999046325684
+      ],
+      "native_mesh_loaded": "res://Map001/Materials/K-ASPHALT-002-R2/SM_URB_Serein_WetNear.obj"
+    },
+    {
+      "name": "06-exposed-geometry-shallow.png",
+      "bytes": 470620,
+      "sha256": "579455822a02955b60aa7eda1e52db67111ba7b7bcf64eb0b211ef203ed582a7",
+      "native": "ExposedBed",
+      "studio_light_side": "left",
+      "mode": "clay",
+      "camera": [
+        0.114,
+        -0.032,
+        0.084
+      ],
+      "target": [
+        0.165,
+        -0.277,
+        -0.002
+      ],
+      "key_real_position": [
+        -0.08500000089406967,
+        -0.8600000143051147,
+        0.39500001072883606
+      ],
+      "card_real_position": [
+        0.550000011920929,
+        -0.800000011920929,
+        0.38499999046325684
+      ],
+      "native_mesh_loaded": "res://Map001/Materials/K-ASPHALT-002-R2/SM_URB_Serein_ExposedBed.obj"
+    },
+    {
+      "name": "07-registered-wet-region.png",
+      "bytes": 272961,
+      "sha256": "280ac1469ee639f1a2990db2fa86240cadbb32b2931a2998da19f0165e8dade4",
+      "native": "WetNear",
+      "studio_light_side": "left",
+      "mode": "mask",
+      "camera": [
+        0.19,
+        0.386,
+        0.342
+      ],
+      "target": [
+        0.218,
+        -0.205,
+        0.0
+      ],
+      "key_real_position": [
+        -0.08500000089406967,
+        -0.8600000143051147,
+        0.39500001072883606
+      ],
+      "card_real_position": [
+        0.550000011920929,
+        -0.800000011920929,
+        0.38499999046325684
+      ],
+      "native_mesh_loaded": "res://Map001/Materials/K-ASPHALT-002-R2/SM_URB_Serein_WetNear.obj"
+    },
+    {
+      "name": "08-wet-at-first-person-distance.png",
+      "bytes": 507157,
+      "sha256": "56a61c0c7dfc1150fbc3c2f0cec603ca5d8bcbd344143c1690a42cc585f78253",
+      "native": "WetNear",
+      "studio_light_side": "right",
+      "mode": "pbr",
+      "camera": [
+        0.114,
+        -0.032,
+        0.084
+      ],
+      "target": [
+        0.165,
+        -0.277,
+        -0.002
+      ],
+      "key_real_position": [
+        0.5899999737739563,
+        -0.8600000143051147,
+        0.39500001072883606
+      ],
+      "card_real_position": [
+        -0.10499999672174454,
+        -0.800000011920929,
+        0.38499999046325684
+      ],
+      "native_mesh_loaded": "res://Map001/Materials/K-ASPHALT-002-R2/SM_URB_Serein_WetNear.obj"
+    },
+    {
+      "name": "09-unfilled-at-first-person-distance.png",
+      "bytes": 510836,
+      "sha256": "4b7753420c1da14fdbc567ae413b9808b6e317ce7241048e7e92f95511922c2a",
+      "native": "ExposedBed",
+      "studio_light_side": "right",
+      "mode": "pbr",
+      "camera": [
+        0.114,
+        -0.032,
+        0.084
+      ],
+      "target": [
+        0.165,
+        -0.277,
+        -0.002
+      ],
+      "key_real_position": [
+        0.5899999737739563,
+        -0.8600000143051147,
+        0.39500001072883606
+      ],
+      "card_real_position": [
+        -0.10499999672174454,
+        -0.800000011920929,
+        0.38499999046325684
+      ],
+      "native_mesh_loaded": "res://Map001/Materials/K-ASPHALT-002-R2/SM_URB_Serein_ExposedBed.obj"
+    }
+  ]
+}

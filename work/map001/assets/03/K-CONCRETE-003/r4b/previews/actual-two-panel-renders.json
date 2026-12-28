@@ -1,0 +1,145 @@
+{
+  "scope": "Actual Godot-imported triangles/UVs/normals and decoded original material images rendered in Blender Cycles CPU. Two authored panels, not whole-map proof; no GPU or art grade.",
+  "source_normals": [
+    {
+      "tag": "A",
+      "surface": 0,
+      "native_triangles": 102912,
+      "max_verified_corner_normal_delta": 0.0011299262987449765
+    },
+    {
+      "tag": "A",
+      "surface": 1,
+      "native_triangles": 2760,
+      "max_verified_corner_normal_delta": 4.2963034502463415e-05
+    },
+    {
+      "tag": "B",
+      "surface": 0,
+      "native_triangles": 102912,
+      "max_verified_corner_normal_delta": 0.0010276080574840307
+    },
+    {
+      "tag": "B",
+      "surface": 1,
+      "native_triangles": 2760,
+      "max_verified_corner_normal_delta": 4.2963034502463415e-05
+    }
+  ],
+  "frames": [
+    {
+      "name": "01-joined-original-and-secondary.png",
+      "bytes": 693753,
+      "sha256": "079575870a868dbb16553094ff5f65785f04dcc20a3cc590482572a91d95332e",
+      "left": "A",
+      "right": "B",
+      "textureless": false,
+      "camera_m": [
+        0.768,
+        -1.34,
+        0.256
+      ],
+      "aim_m": [
+        0.768,
+        0,
+        0.256
+      ],
+      "actual_native_mesh": "Near from distinct authored A/B"
+    },
+    {
+      "name": "02-duplicated-original-control.png",
+      "bytes": 706591,
+      "sha256": "4a2d168445c4d8e5125ece96858827d6f9b8cc1d381094cb40954884f984637b",
+      "left": "A",
+      "right": "A",
+      "textureless": false,
+      "camera_m": [
+        0.768,
+        -1.34,
+        0.256
+      ],
+      "aim_m": [
+        0.768,
+        0,
+        0.256
+      ],
+      "actual_native_mesh": "Original A repeated as identical raw-control inputs; no UV offsets or tint tricks"
+    },
+    {
+      "name": "03-secondary-actual-fin-close.png",
+      "bytes": 526501,
+      "sha256": "6c2a1f34b526dc49a4a337d158c430fbd69f8193bb3f73f343f2ec9175ef428b",
+      "left": null,
+      "right": "B",
+      "textureless": false,
+      "camera_m": [
+        1.287,
+        -0.238,
+        0.447
+      ],
+      "aim_m": [
+        1.371,
+        0,
+        0.392
+      ],
+      "actual_native_mesh": "Near from distinct authored A/B"
+    },
+    {
+      "name": "04-original-same-coordinate-close.png",
+      "bytes": 556524,
+      "sha256": "8f44d83734f756a402577d0003294aa44f5349bbc397a34989ed2300f9839139",
+      "left": null,
+      "right": "A",
+      "textureless": false,
+      "camera_m": [
+        1.287,
+        -0.238,
+        0.447
+      ],
+      "aim_m": [
+        1.371,
+        0,
+        0.392
+      ],
+      "actual_native_mesh": "Near from distinct authored A/B"
+    },
+    {
+      "name": "05-secondary-clay-close.png",
+      "bytes": 417384,
+      "sha256": "dc388b947cd22e229287e92dadb2668b47f1e54084752cfe98d99110ad16a066",
+      "left": null,
+      "right": "B",
+      "textureless": true,
+      "camera_m": [
+        1.287,
+        -0.238,
+        0.447
+      ],
+      "aim_m": [
+        1.371,
+        0,
+        0.392
+      ],
+      "actual_native_mesh": "Near from distinct authored A/B"
+    },
+    {
+      "name": "06-original-clay-identical-close.png",
+      "bytes": 430848,
+      "sha256": "141131e09b544a13671f6ef2aff7ff10097fbe686b60f21af3b394ea2a2a4bbd",
+      "left": null,
+      "right": "A",
+      "textureless": true,
+      "camera_m": [
+        1.287,
+        -0.238,
+        0.447
+      ],
+      "aim_m": [
+        1.371,
+        0,
+        0.392
+      ],
+      "actual_native_mesh": "Near from distinct authored A/B"
+    }
+  ]
+}

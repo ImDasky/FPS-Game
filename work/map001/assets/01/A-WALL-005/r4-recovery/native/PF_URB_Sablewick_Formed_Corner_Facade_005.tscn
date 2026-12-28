@@ -1,0 +1,119 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="cast"]
+[ext_resource type="Material" path="res://MAT_URB_Plaster_Painted_001.tres" id="plaster"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-WALL-005/material/MAT_URB_SablewickSage_005.tres" id="green"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-WALL-005/material/MAT_URB_SablewickIvory_005.tres" id="ivory"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-005/SM_URB_SablewickWallGround_005.obj" id="NearWallGround"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-005/SM_URB_SablewickUpperPlaster_005.obj" id="NearUpperPlaster"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-005/SM_URB_SablewickSettingBed_005.obj" id="NearSettingBed"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-005/SM_URB_SablewickCastToe_005.obj" id="NearCastToe"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-005/SM_URB_SablewickGlazedField_005.obj" id="NearGlazedField"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-005/SM_URB_SablewickFormedListel_005.obj" id="NearFormedListel"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-005/SM_URB_SablewickWallGround_LOD1_005.obj" id="FarWallGround"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-005/SM_URB_SablewickUpperPlaster_LOD1_005.obj" id="FarUpperPlaster"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-005/SM_URB_SablewickSettingBed_LOD1_005.obj" id="FarSettingBed"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-005/SM_URB_SablewickCastToe_LOD1_005.obj" id="FarCastToe"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-005/SM_URB_SablewickGlazedField_LOD1_005.obj" id="FarGlazedField"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-005/SM_URB_SablewickFormedListel_LOD1_005.obj" id="FarFormedListel"]
+[sub_resource type="StandardMaterial3D" id="bed"]
+albedo_color = Color(0.345,0.342,0.305,1)
+roughness = 0.89
+[sub_resource type="ConvexPolygonShape3D" id="Base0"]
+margin = 0.0
+points = PackedVector3Array(0.00000000,0.00000000,0.00000000,3.75000000,0.00000000,0.00000000,3.75000000,0.00000000,0.29300000,0.00000000,0.00000000,0.29300000,0.00000000,0.14300000,0.00000000,3.75000000,0.14300000,0.00000000,3.75000000,0.14300000,0.29300000,0.00000000,0.14300000,0.29300000)
+[sub_resource type="ConvexPolygonShape3D" id="Base1"]
+margin = 0.0
+points = PackedVector3Array(3.75000000,0.00000000,0.00000000,3.75000000,0.00000000,0.29300000,3.84000000,0.00000000,0.29300000,3.85592720,0.00000000,0.29237422,3.87175620,0.00000000,0.29050073,3.88738941,0.00000000,0.28739109,3.90273045,0.00000000,0.28306447,3.91768474,0.00000000,0.27754755,3.93216007,0.00000000,0.27087432,3.94606721,0.00000000,0.26308595,3.95932041,0.00000000,0.25423045,3.97183795,0.00000000,0.24436241,3.98354268,0.00000000,0.23354268,3.99436241,0.00000000,0.22183795,4.00423045,0.00000000,0.20932041,4.01308595,0.00000000,0.19606721,4.02087432,0.00000000,0.18216007,4.02754755,0.00000000,0.16768474,4.03306447,0.00000000,0.15273045,4.03739109,0.00000000,0.13738941,4.04050073,0.00000000,0.12175620,4.04237422,0.00000000,0.10592720,4.04300000,0.00000000,0.09000000,4.04300000,0.00000000,0.00000000,3.75000000,0.14300000,0.00000000,3.75000000,0.14300000,0.29300000,3.84000000,0.14300000,0.29300000,3.85592720,0.14300000,0.29237422,3.87175620,0.14300000,0.29050073,3.88738941,0.14300000,0.28739109,3.90273045,0.14300000,0.28306447,3.91768474,0.14300000,0.27754755,3.93216007,0.14300000,0.27087432,3.94606721,0.14300000,0.26308595,3.95932041,0.14300000,0.25423045,3.97183795,0.14300000,0.24436241,3.98354268,0.14300000,0.23354268,3.99436241,0.14300000,0.22183795,4.00423045,0.14300000,0.20932041,4.01308595,0.14300000,0.19606721,4.02087432,0.14300000,0.18216007,4.02754755,0.14300000,0.16768474,4.03306447,0.14300000,0.15273045,4.03739109,0.14300000,0.13738941,4.04050073,0.14300000,0.12175620,4.04237422,0.14300000,0.10592720,4.04300000,0.14300000,0.09000000,4.04300000,0.14300000,0.00000000)
+[sub_resource type="ConvexPolygonShape3D" id="Base2"]
+margin = 0.0
+points = PackedVector3Array(3.75000000,0.00000000,-0.50000000,4.04300000,0.00000000,-0.50000000,4.04300000,0.00000000,0.00000000,3.75000000,0.00000000,0.00000000,3.75000000,0.14300000,-0.50000000,4.04300000,0.14300000,-0.50000000,4.04300000,0.14300000,0.00000000,3.75000000,0.14300000,0.00000000)
+[sub_resource type="ConvexPolygonShape3D" id="Body0"]
+margin = 0.0
+points = PackedVector3Array(0.00000000,0.14300000,0.00000000,3.75000000,0.14300000,0.00000000,3.75000000,0.14300000,0.27100000,0.00000000,0.14300000,0.27100000,0.00000000,1.14500000,0.00000000,3.75000000,1.14500000,0.00000000,3.75000000,1.14500000,0.27100000,0.00000000,1.14500000,0.27100000)
+[sub_resource type="ConvexPolygonShape3D" id="Body1"]
+margin = 0.0
+points = PackedVector3Array(3.75000000,0.14300000,0.00000000,3.75000000,0.14300000,0.27100000,3.84000000,0.14300000,0.27100000,3.85420110,0.14300000,0.27044204,3.86831464,0.14300000,0.26877159,3.88225361,0.14300000,0.26599896,3.89593208,0.14300000,0.26214123,3.90926570,0.14300000,0.25722220,3.92217228,0.14300000,0.25127218,3.93457224,0.14300000,0.24432787,3.94638913,0.14300000,0.23643208,3.95755010,0.14300000,0.22763348,3.96798633,0.14300000,0.21798633,3.97763348,0.14300000,0.20755010,3.98643208,0.14300000,0.19638913,3.99432787,0.14300000,0.18457224,4.00127218,0.14300000,0.17217228,4.00722220,0.14300000,0.15926570,4.01214123,0.14300000,0.14593208,4.01599896,0.14300000,0.13225361,4.01877159,0.14300000,0.11831464,4.02044204,0.14300000,0.10420110,4.02100000,0.14300000,0.09000000,4.02100000,0.14300000,0.00000000,3.75000000,1.14500000,0.00000000,3.75000000,1.14500000,0.27100000,3.84000000,1.14500000,0.27100000,3.85420110,1.14500000,0.27044204,3.86831464,1.14500000,0.26877159,3.88225361,1.14500000,0.26599896,3.89593208,1.14500000,0.26214123,3.90926570,1.14500000,0.25722220,3.92217228,1.14500000,0.25127218,3.93457224,1.14500000,0.24432787,3.94638913,1.14500000,0.23643208,3.95755010,1.14500000,0.22763348,3.96798633,1.14500000,0.21798633,3.97763348,1.14500000,0.20755010,3.98643208,1.14500000,0.19638913,3.99432787,1.14500000,0.18457224,4.00127218,1.14500000,0.17217228,4.00722220,1.14500000,0.15926570,4.01214123,1.14500000,0.14593208,4.01599896,1.14500000,0.13225361,4.01877159,1.14500000,0.11831464,4.02044204,1.14500000,0.10420110,4.02100000,1.14500000,0.09000000,4.02100000,1.14500000,0.00000000)
+[sub_resource type="ConvexPolygonShape3D" id="Body2"]
+margin = 0.0
+points = PackedVector3Array(3.75000000,0.14300000,-0.50000000,4.02100000,0.14300000,-0.50000000,4.02100000,0.14300000,0.00000000,3.75000000,0.14300000,0.00000000,3.75000000,1.14500000,-0.50000000,4.02100000,1.14500000,-0.50000000,4.02100000,1.14500000,0.00000000,3.75000000,1.14500000,0.00000000)
+[sub_resource type="ConvexPolygonShape3D" id="Upper0"]
+margin = 0.0
+points = PackedVector3Array(0.00000000,1.14500000,0.00000000,3.75000000,1.14500000,0.00000000,3.75000000,1.14500000,0.27050000,0.00000000,1.14500000,0.27050000,0.00000000,3.00000000,0.00000000,3.75000000,3.00000000,0.00000000,3.75000000,3.00000000,0.27050000,0.00000000,3.00000000,0.27050000)
+[sub_resource type="ConvexPolygonShape3D" id="Upper1"]
+margin = 0.0
+points = PackedVector3Array(3.75000000,1.14500000,0.00000000,3.75000000,1.14500000,0.27050000,3.84000000,1.14500000,0.27050000,3.85416187,1.14500000,0.26994358,3.86823642,1.14500000,0.26827775,3.88213689,1.14500000,0.26551277,3.89577757,1.14500000,0.26166570,3.90907436,1.14500000,0.25676026,3.92194529,1.14500000,0.25082668,3.93431099,1.14500000,0.24390155,3.94609524,1.14500000,0.23602757,3.95722537,1.14500000,0.22725328,3.96763277,1.14500000,0.21763277,3.97725328,1.14500000,0.20722537,3.98602757,1.14500000,0.19609524,3.99390155,1.14500000,0.18431099,4.00082668,1.14500000,0.17194529,4.00676026,1.14500000,0.15907436,4.01166570,1.14500000,0.14577757,4.01551277,1.14500000,0.13213689,4.01827775,1.14500000,0.11823642,4.01994358,1.14500000,0.10416187,4.02050000,1.14500000,0.09000000,4.02050000,1.14500000,0.00000000,3.75000000,3.00000000,0.00000000,3.75000000,3.00000000,0.27050000,3.84000000,3.00000000,0.27050000,3.85416187,3.00000000,0.26994358,3.86823642,3.00000000,0.26827775,3.88213689,3.00000000,0.26551277,3.89577757,3.00000000,0.26166570,3.90907436,3.00000000,0.25676026,3.92194529,3.00000000,0.25082668,3.93431099,3.00000000,0.24390155,3.94609524,3.00000000,0.23602757,3.95722537,3.00000000,0.22725328,3.96763277,3.00000000,0.21763277,3.97725328,3.00000000,0.20722537,3.98602757,3.00000000,0.19609524,3.99390155,3.00000000,0.18431099,4.00082668,3.00000000,0.17194529,4.00676026,3.00000000,0.15907436,4.01166570,3.00000000,0.14577757,4.01551277,3.00000000,0.13213689,4.01827775,3.00000000,0.11823642,4.01994358,3.00000000,0.10416187,4.02050000,3.00000000,0.09000000,4.02050000,3.00000000,0.00000000)
+[sub_resource type="ConvexPolygonShape3D" id="Upper2"]
+margin = 0.0
+points = PackedVector3Array(3.75000000,1.14500000,-0.50000000,4.02050000,1.14500000,-0.50000000,4.02050000,1.14500000,0.00000000,3.75000000,1.14500000,0.00000000,3.75000000,3.00000000,-0.50000000,4.02050000,3.00000000,-0.50000000,4.02050000,3.00000000,0.00000000,3.75000000,3.00000000,0.00000000)
+[node name="SablewickShopfront" type="Node3D"]
+[node name="Near" type="Node3D" parent="."]
+[node name="WallGround" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("NearWallGround")
+material_override = ExtResource("cast")
+visibility_range_end = 12.0
+[node name="UpperPlaster" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("NearUpperPlaster")
+material_override = ExtResource("plaster")
+visibility_range_end = 12.0
+[node name="SettingBed" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("NearSettingBed")
+material_override = SubResource("bed")
+visibility_range_end = 12.0
+[node name="CastToe" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("NearCastToe")
+material_override = ExtResource("cast")
+visibility_range_end = 12.0
+[node name="GlazedField" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("NearGlazedField")
+material_override = ExtResource("green")
+visibility_range_end = 12.0
+[node name="FormedListel" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("NearFormedListel")
+material_override = ExtResource("ivory")
+visibility_range_end = 12.0
+[node name="Far" type="Node3D" parent="."]
+[node name="WallGround" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("FarWallGround")
+material_override = ExtResource("cast")
+visibility_range_begin = 12.0
+[node name="UpperPlaster" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("FarUpperPlaster")
+material_override = ExtResource("plaster")
+visibility_range_begin = 12.0
+[node name="SettingBed" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("FarSettingBed")
+material_override = SubResource("bed")
+visibility_range_begin = 12.0
+[node name="CastToe" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("FarCastToe")
+material_override = ExtResource("cast")
+visibility_range_begin = 12.0
+[node name="GlazedField" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("FarGlazedField")
+material_override = ExtResource("green")
+visibility_range_begin = 12.0
+[node name="FormedListel" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("FarFormedListel")
+material_override = ExtResource("ivory")
+visibility_range_begin = 12.0
+[node name="MasonryContact" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="Base0" type="CollisionShape3D" parent="MasonryContact"]
+shape = SubResource("Base0")
+[node name="Base1" type="CollisionShape3D" parent="MasonryContact"]
+shape = SubResource("Base1")
+[node name="Base2" type="CollisionShape3D" parent="MasonryContact"]
+shape = SubResource("Base2")
+[node name="Body0" type="CollisionShape3D" parent="MasonryContact"]
+shape = SubResource("Body0")
+[node name="Body1" type="CollisionShape3D" parent="MasonryContact"]
+shape = SubResource("Body1")
+[node name="Body2" type="CollisionShape3D" parent="MasonryContact"]
+shape = SubResource("Body2")
+[node name="Upper0" type="CollisionShape3D" parent="MasonryContact"]
+shape = SubResource("Upper0")
+[node name="Upper1" type="CollisionShape3D" parent="MasonryContact"]
+shape = SubResource("Upper1")
+[node name="Upper2" type="CollisionShape3D" parent="MasonryContact"]
+shape = SubResource("Upper2")

@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3]
+[ext_resource type="Shader" path="res://assets/map001/architecture/A-WALL-005/material/SablewickOriginalEnamel.gdshader" id="sh"]
+[ext_resource type="Texture2D" path="res://assets/map001/architecture/A-WALL-005/material/TEX_URB_Sablewick_FiredBody_005.jpg" id="color"]
+[ext_resource type="Texture2D" path="res://assets/map001/architecture/A-WALL-005/material/TEX_URB_Sablewick_OpticalRoles_005.png" id="op"]
+[ext_resource type="Texture2D" path="res://assets/map001/architecture/A-WALL-005/material/TEX_URB_Sablewick_ReliefNormalGL_005.png" id="normal"]
+[resource]
+shader = ExtResource("sh")
+shader_parameter/captured_ceramic = ExtResource("color")
+shader_parameter/captured_roles = ExtResource("op")
+shader_parameter/captured_relief = ExtResource("normal")
+shader_parameter/linear_enamel = Vector3(0.14, 0.265, 0.207)
+shader_parameter/wear_under_enamel = 0.36
+shader_parameter/base_roughness = 0.162
+shader_parameter/capture_roughness_amount = 0.17
+shader_parameter/relief_read = 0.19
+shader_parameter/amount_of_glaze = 0.58

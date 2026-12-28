@@ -1,0 +1,75 @@
+{
+	"assets_integrated": 0,
+	"checks": 68,
+	"deduped_native_top_stations": 29929,
+	"engine": "4.8-stable (official)",
+	"errors": [],
+	"headless_native_data_only": true,
+	"max_native_source_error_mm": [
+		0.0000000578254460373989,
+		0.0000000972032545600021
+	],
+	"max_native_xz_lattice_error_microns": 0.0596046447753906,
+	"mesh": {
+		"ExposedBed": {
+			"mesh": "res://Map001/Materials/K-ASPHALT-002/SM_URB_Serein_ExposedBed.obj",
+			"tris": 60546,
+			"unique_top_xy": 29929
+		},
+		"WetFar": {
+			"mesh": "res://Map001/Materials/K-ASPHALT-002/SM_URB_Serein_WetFar.obj",
+			"tris": 4044,
+			"unique_top_xy": 1936
+		},
+		"WetNear": {
+			"mesh": "res://Map001/Materials/K-ASPHALT-002/SM_URB_Serein_WetNear.obj",
+			"tris": 60546,
+			"unique_top_xy": 29929
+		}
+	},
+	"native_water_rise_mm": [
+		0.0,
+		1.55010027810931
+	],
+	"one_mm_wrong_water_rejected": 361,
+	"registered_source_stations": 361,
+	"source_textures": {
+		"captured_dry_normal": {
+			"format": 5,
+			"mip_levels": 11,
+			"original_size": "(2048, 2048)",
+			"role": "res://textures/TEX_URB_Asphalt_Dry_001_NormalGL.png"
+		},
+		"captured_occlusion": {
+			"format": 0,
+			"mip_levels": 11,
+			"original_size": "(2048, 2048)",
+			"role": "res://textures/TEX_URB_Asphalt_Dry_001_AO.png"
+		},
+		"captured_pigment": {
+			"format": 5,
+			"mip_levels": 11,
+			"original_size": "(2048, 2048)",
+			"role": "res://textures/TEX_URB_Asphalt_Dry_001_BaseColor.png"
+		},
+		"captured_roughness": {
+			"format": 0,
+			"mip_levels": 11,
+			"original_size": "(2048, 2048)",
+			"role": "res://textures/TEX_URB_Asphalt_Dry_001_Roughness.png"
+		},
+		"rain_retention": {
+			"format": 4,
+			"mip_levels": 11,
+			"original_size": "(2048, 2048)",
+			"role": "res://Map001/Materials/K-ASPHALT-002/Serein_RainRetention.png"
+		},
+		"scanned_and_liquid_normal": {
+			"format": 4,
+			"mip_levels": 11,
+			"original_size": "(2048, 2048)",
+			"role": "res://Map001/Materials/K-ASPHALT-002/Serein_WetOpticalGL.png"
+		}
+	},
+	"stations_raised_gt_.02mm": 9807
+}

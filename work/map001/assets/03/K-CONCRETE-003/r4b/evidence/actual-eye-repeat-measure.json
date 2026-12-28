@@ -1,0 +1,51 @@
+{
+  "method": "Two real CPU frames from native data, 1152x520, exact same camera/light/orthographic 1.63m horizontal field. Registered local face coordinates width 43\u2013725mm and height 38\u2013474mm minus 25mm of intentionally continuous concrete board joints. Pixel-independent geometry verification in separate native record. Code-space luminance and image band-pass, not physical exposure or a broad quality certification.",
+  "measured_sites_per_frame": 78200,
+  "comparison": {
+    "unaltered_luma": {
+      "A+A_duplicate_original": {
+        "pearson_r": 0.9917598937165899,
+        "rms_8bit": 0.6357054428759693,
+        "mean_abs_8bit": 0.4816109356307008
+      },
+      "A+B_two_actual_faces": {
+        "pearson_r": -0.009688474955745954,
+        "rms_8bit": 6.352501206200275,
+        "mean_abs_8bit": 4.5248747668058975
+      },
+      "same_left_A_fixed_scene_control": {
+        "pearson_r": 1.0,
+        "rms_8bit": 0.0,
+        "mean_abs_8bit": 0.0
+      },
+      "right_B_vs_old_A_at_registered_sites": {
+        "pearson_r": -0.005763027983435555,
+        "rms_8bit": 6.343438526025128,
+        "mean_abs_8bit": 4.515756579543014
+      }
+    },
+    "detail_bandpass": {
+      "A+A_duplicate_original": {
+        "pearson_r": 0.9967661232378184,
+        "rms_8bit": 0.28476659970278506,
+        "mean_abs_8bit": 0.22214855895825547
+      },
+      "A+B_two_actual_faces": {
+        "pearson_r": -0.01445091884287756,
+        "rms_8bit": 4.530515525252092,
+        "mean_abs_8bit": 3.2350336475531285
+      },
+      "same_left_A_fixed_scene_control": {
+        "pearson_r": 0.9999999999918145,
+        "rms_8bit": 1.4323804546789731e-05,
+        "mean_abs_8bit": 3.1960281350499836e-07
+      },
+      "right_B_vs_old_A_at_registered_sites": {
+        "pearson_r": -0.012779079139583108,
+        "rms_8bit": 4.529049662387896,
+        "mean_abs_8bit": 3.2339116677104154
+      }
+    }
+  },
+  "limits": "Only compares the preserved original and a single genuinely new neighbor in these two views. A longer A+B+A+B fa\u00e7ade or stacked rows still repeat. GPU, actual level geometry, play distances, performance and general art remain untested."
+}

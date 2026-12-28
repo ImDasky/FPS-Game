@@ -1,0 +1,71 @@
+{
+  "scope": "Native Godot vertex/index/normal arrays from both independent imported Near/Far objects. Real interior differences persist in geometry without relying on images. This semantic difference/fit diagnostic is not a visual grade, game placement or device performance claim.",
+  "across_authored_panels": [
+    {
+      "tier": "Near",
+      "unique_physical_xy_sites": 51917,
+      "matched_native_xy_max_micrometres": 0.0,
+      "guard_sites": 3911,
+      "guard_depth_abs_max_mm": 0.0,
+      "distinct_interior_sites": 39324,
+      "actual_interior_height_rms_mm": 0.21060294749711017,
+      "actual_interior_height_abs_p50_p95_max_mm": [
+        0.12078499639756046,
+        0.4420484936417779,
+        1.225469994096784
+      ],
+      "actual_interior_normal_degree_p50_p95_max": [
+        2.33265958381791,
+        12.265056685424979,
+        52.83470921588118
+      ],
+      "duplicate_A_control_RMS_mm": 0.0
+    },
+    {
+      "tier": "Far",
+      "unique_physical_xy_sites": 3505,
+      "matched_native_xy_max_micrometres": 0.0,
+      "guard_sites": 920,
+      "guard_depth_abs_max_mm": 0.0,
+      "distinct_interior_sites": 2107,
+      "actual_interior_height_rms_mm": 0.18826496404918666,
+      "actual_interior_height_abs_p50_p95_max_mm": [
+        0.11206000635866076,
+        0.3807350047281943,
+        0.8713899842405226
+      ],
+      "actual_interior_normal_degree_p50_p95_max": [
+        0.529847233939164,
+        4.2917648037743135,
+        9.652168183236347
+      ],
+      "duplicate_A_control_RMS_mm": 0.0
+    }
+  ],
+  "within_each_LOD": [
+    {
+      "panel": "A",
+      "near_stations": 51917,
+      "actual_far_triangulation_interpolated_sites": 51917,
+      "far_vs_near_height_rms_mm": 0.18903931523653392,
+      "far_vs_near_height_abs_p95_max_mm": [
+        0.42030223058114463,
+        1.2436721317057078
+      ],
+      "declared_native_switch_m": 2.25,
+      "scope": "Measured offline at actual native near positions from actual far triangles, not an allowed silhouette or popping threshold."
+    },
+    {
+      "panel": "B",
+      "near_stations": 51917,
+      "actual_far_triangulation_interpolated_sites": 51917,
+      "far_vs_near_height_rms_mm": 0.12392332021681257,
+      "far_vs_near_height_abs_p95_max_mm": [
+        0.26527434471023004,
+        0.9117533111884201
+      ],
+      "declared_native_switch_m": 2.25,
+      "scope": "Measured offline at actual native near positions from actual far triangles, not an allowed silhouette or popping threshold."
+    }
+  ]
+}
