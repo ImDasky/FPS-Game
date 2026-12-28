@@ -1,0 +1,99 @@
+{
+  "id": "K-METAL-006 Beryl",
+  "status": "SOURCE, ungraded",
+  "input_license": "CC0 https://polyhaven.com/license",
+  "source": "https://polyhaven.com/a/brass_pot_02",
+  "attribution": "Rico Cilliers, Poly Haven. Source textures only; no supplier geometry is delivered. Supplier does not provide a calibrated Cu/Zn spectrum; new tone, metalness and brush are authored, not measured/scanned alloy claims.",
+  "source_receiver_geometry": "source/survey_uv.py reconstructs the donor glTF exterior UV coverage with outward radial side normal; every selected texel at 1K lies in outward-facing metal and fully metallic source mask. No wood, copper interior, UV filler or triangle seam included.",
+  "crop_rect_px_8k": [
+    2608,
+    240,
+    4912,
+    1120
+  ],
+  "raw_source_crop_mm_from_vendor_density": [
+    68.28924491749702,
+    178.79365942035585
+  ],
+  "output_pixels": [
+    776,
+    2048
+  ],
+  "authored_face_mm": [
+    68,
+    180
+  ],
+  "lic_source": {
+    "diff": {
+      "n": "brass_pot_02_diff_8k.jpg",
+      "bytes": 27975332,
+      "sha256": "d1976a9a90a6ce79ebfe8328ec00e3bbfa14af65a9191652a72549b1c5aa87fd"
+    },
+    "rough": {
+      "n": "brass_pot_02_rough_8k.jpg",
+      "bytes": 21902738,
+      "sha256": "a03ee290332f76c17dfc6762792bb58049422720229743f4ce9d4fbfc9e70742"
+    },
+    "nor_gl": {
+      "n": "brass_pot_02_nor_gl_8k.jpg",
+      "bytes": 14795836,
+      "sha256": "49a151eb74868c7dee6b4f7a6212d4ba6bf0a7a661065d757c4aaceaf5a19aff"
+    }
+  },
+  "registered_lossless_input": [
+    {
+      "n": "ExteriorAlloy_diff.png",
+      "bytes": 2139083,
+      "sha256": "cc912b5e7ff5c0ef313fdb312e48f1be0429dfe90a84e4517cb2530356718b12"
+    },
+    {
+      "n": "ExteriorAlloy_nor_gl.png",
+      "bytes": 1012521,
+      "sha256": "72227cd1e9db7f782c48b10834181d7761b00f2a490df7f497622a9330991c4d"
+    },
+    {
+      "n": "ExteriorAlloy_rough.png",
+      "bytes": 961194,
+      "sha256": "c522f673f3809db993061f31a4c869d3ed4afac4eaa527777e9d6e6bc25b1e75"
+    }
+  ],
+  "authored_outputs": [
+    {
+      "n": "Beryl_AbrasionHeight16.png",
+      "bytes": 1774007,
+      "sha256": "96a0663469d96b6aa1236e38878671300322ffe85b94cb85695991529de0f2a5"
+    },
+    {
+      "n": "Beryl_AlloyBase.png",
+      "bytes": 1294685,
+      "sha256": "8d657b56397965827c2a3a7a6f4f3531f7195c86ec1b6516204cbb7fdda83e30"
+    },
+    {
+      "n": "Beryl_GLMicro.png",
+      "bytes": 485060,
+      "sha256": "9b67296ad8f921c1f0b8b30ff9bdedb53654dc2728a4fc7efc520330eb72696c"
+    },
+    {
+      "n": "Beryl_HandSweep.png",
+      "bytes": 260920,
+      "sha256": "ce26b6af55d263d95244845e1bb9032f3b32670dbe87e08c2603cb53bf61d953"
+    },
+    {
+      "n": "Beryl_PackedORM.png",
+      "bytes": 766991,
+      "sha256": "b2323ef29478839713cf506584d62472fa6410744e03edb6ceab2bbd49ce971b"
+    }
+  ],
+  "statistics": {
+    "rough_median_center": 0.21455281972885132,
+    "rough_median_sheltered_edge": 0.40026193857192993,
+    "contact_mean_center": 0.7670703530311584,
+    "contact_mean_edge": 0.035428501665592194,
+    "max_groove_depth_mm": 0.019059913232922554,
+    "metal_range": [
+      0.9202318787574768,
+      0.9784377813339233
+    ],
+    "height_encoding": "0 = -0.020 mm; 65535 = 0 mm. No physical fixture/depth approval by photos alone."
+  }
+}
