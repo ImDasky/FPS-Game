@@ -1,0 +1,86 @@
+{
+  "asset": "K-STONE-003 Oriel Reach",
+  "regions": [
+    {
+      "id": "Long",
+      "x_range_mm": [
+        3,
+        511
+      ],
+      "y_range_mm": [
+        3,
+        237
+      ],
+      "split_face_z_minmax_mm": [
+        20.95,
+        27.1
+      ],
+      "drafted_face_z_minmax_mm": [
+        19.91766876430669,
+        20.180175051164657
+      ],
+      "stock_normalization_percentiles": [
+        0.6040772080421448,
+        0.7877356424927712
+      ],
+      "split_and_margin_same_photographic_source": true
+    },
+    {
+      "id": "Short",
+      "x_range_mm": [
+        517,
+        797
+      ],
+      "y_range_mm": [
+        3,
+        237
+      ],
+      "split_face_z_minmax_mm": [
+        20.932076044538352,
+        27.1
+      ],
+      "drafted_face_z_minmax_mm": [
+        19.91869684271802,
+        20.17539573114195
+      ],
+      "stock_normalization_percentiles": [
+        0.579049813747406,
+        0.8130489379167557
+      ],
+      "split_and_margin_same_photographic_source": true
+    }
+  ],
+  "canvas_px": [
+    2048,
+    614
+  ],
+  "canvas_mm": [
+    800,
+    240
+  ],
+  "metric_face_data": "Oriel_TrueFaceZ16: Z mm = 16 + 12*integer/65535. This is authored from vendor displacement at controlled relief depth, not a calibrated dimensional scan. No gameplay collision claim.",
+  "source_basis": "Two physically distinct rectangles with 16-bit source. Split vs drafted area, not uniform weathering; normalized height in each usable face. Nonmetal channel is zero, normal file carries fine residual only. Roughness/base/AO remain co-registered.",
+  "total_actual_visible_seam_width_mm": 6,
+  "output": {
+    "Oriel_CutStock.png": {
+      "bytes": 2299355,
+      "sha256": "7ef6b73b221cabea3d1761d7da0afe5185f4cb4ff67dc5d2637e3d3f36bc875b"
+    },
+    "Oriel_DraftedMargin.png": {
+      "bytes": 16506,
+      "sha256": "a723d9818b18b89dbc79e4d57741ba434ce7e3def4707f5b91f9b5411722704b"
+    },
+    "Oriel_MicroGL.png": {
+      "bytes": 981520,
+      "sha256": "619f607e200f1c89576d7713d1b2c817d37512a12abda036584b8c5054cc3166"
+    },
+    "Oriel_ORM.png": {
+      "bytes": 1205245,
+      "sha256": "5abd11fc53504c41f0f98f4d95d6dcebdf4059246b98008ae58e53667410a806"
+    },
+    "Oriel_TrueFaceZ16.png": {
+      "bytes": 1346955,
+      "sha256": "d3d0d48f29121df742d32ea707da43db82529c7aa917a2cb07bd2eab2bebddde"
+    }
+  }
+}

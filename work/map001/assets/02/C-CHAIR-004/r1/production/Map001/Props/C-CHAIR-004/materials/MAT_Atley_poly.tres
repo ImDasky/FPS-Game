@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" load_steps=4 format=3]
+[ext_resource type="Texture2D" path="res://Map001/Props/C-CHAIR-004/textures/Atley_poly_BaseColor.png" id="BaseColor"]
+[ext_resource type="Texture2D" path="res://Map001/Props/C-CHAIR-004/textures/Atley_poly_NormalGL.png" id="NormalGL"]
+[ext_resource type="Texture2D" path="res://Map001/Props/C-CHAIR-004/textures/Atley_poly_Roughness.png" id="Roughness"]
+[resource]
+resource_name = "Dark warm thermoplastic outer shells and arm pads"
+texture_filter = 5
+albedo_texture = ExtResource("BaseColor")
+normal_enabled = true
+normal_scale = 0.29
+normal_texture = ExtResource("NormalGL")
+roughness = 1.0
+roughness_texture = ExtResource("Roughness")
+metallic = 0.0
