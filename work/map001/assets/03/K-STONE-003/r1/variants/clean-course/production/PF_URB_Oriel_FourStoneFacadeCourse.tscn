@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="A/PF_URB_Oriel_DraftedPierBand.tscn" id="A"]
+[ext_resource type="PackedScene" path="B/PF_URB_Oriel_DraftedPierBand.tscn" id="B"]
+[node name="Oriel_OnePointSixMetre_FourStoneFacade" type="Node3D"]
+metadata/asset_id = "K-STONE-003"
+metadata/asset_scope = "One finite 1.6 x 0.24 m mounting assembly, 4 unique split/drafted photographed sandstone faces; 3 actual gaps. Do not tile indefinitely. Actual collision provided by original unmodified structural receiver."
+[node name="FirstSocket" parent="." instance=ExtResource("A")]
+[node name="StaggeredSocket" parent="." instance=ExtResource("B")]
+transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, 1, 1.60, 0.24, 0)

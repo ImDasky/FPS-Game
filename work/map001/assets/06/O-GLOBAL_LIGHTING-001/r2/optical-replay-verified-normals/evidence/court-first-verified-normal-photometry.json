@@ -1,0 +1,431 @@
+{
+  "source": "Actual Cycles raw radiances mapped by renderer AgX; display sample medians, not photometric field lux or native GPU. Pixel points same physical source objects.",
+  "frames": [
+    {
+      "view": "court",
+      "mode": "overcast",
+      "linear_source_sha256": "1e317dfa8799407c07adb0dbf4f6a9c79fcc8e23322210e4d8fcf76bbb9cc733",
+      "ray_probes_identical_to_unchanged_receiver": {
+        "visible_surface_near": {
+          "pixel_xy": [
+            320,
+            256
+          ],
+          "original_object": "frontage_23/SM_URB_ThroughRibbonWall_006",
+          "surface_normal_B": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "world_point_B": [
+            3.468010187149048,
+            11.749999046325684,
+            0.1473853588104248
+          ]
+        },
+        "street_ground": {
+          "pixel_xy": [
+            330,
+            348
+          ],
+          "original_object": "road_01/D-ROAD-001_0",
+          "surface_normal_B": [
+            0.002222133334726095,
+            4.960333171766251e-05,
+            0.9999975562095642
+          ],
+          "world_point_B": [
+            1.0836000442504883,
+            5.274745941162109,
+            0.00038754940032958984
+          ]
+        },
+        "left_side": {
+          "pixel_xy": [
+            70,
+            170
+          ],
+          "original_object": "frontage_21/SM_URB_ThroughRibbonWall_006",
+          "surface_normal_B": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "world_point_B": [
+            -2.2306599617004395,
+            11.750000953674316,
+            2.2459981441497803
+          ]
+        },
+        "right_wall": {
+          "pixel_xy": [
+            522,
+            220
+          ],
+          "original_object": "frontage_16/SM_URB_ThroughRibbonWall_006",
+          "surface_normal_B": [
+            -1.0,
+            4.371138828673793e-08,
+            0.0
+          ],
+          "world_point_B": [
+            5.750000476837158,
+            7.203729152679443,
+            1.2365062236785889
+          ]
+        },
+        "visible_rear": {
+          "pixel_xy": [
+            388,
+            196
+          ],
+          "original_object": "frontage_23/SM_URB_RibbonGlass_Right_006",
+          "surface_normal_B": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "world_point_B": [
+            5.549869537353516,
+            11.864999771118164,
+            1.7160040140151978
+          ]
+        }
+      },
+      "encoded_gain_data": [
+        {
+          "image": "court-overcast-gain1.png",
+          "actual_sha256": "d5206cfa36254967b4dd135140b2063e98437b433bf2aba75a226d9e240e5955",
+          "gain": 1.0,
+          "EV": 0.0,
+          "median_display_luma": 48.8504,
+          "all_channel_luma_percentiles": [
+            17.643,
+            33.0682,
+            48.8504,
+            131.004,
+            137.004
+          ],
+          "clipped_pixels_any_channel": 0,
+          "dark_lt_15": 1531,
+          "registered_receiver_probe_medians": {
+            "visible_surface_near": {
+              "actual_source_object": "frontage_23/SM_URB_ThroughRibbonWall_006",
+              "pixel_xy": [
+                320,
+                256
+              ],
+              "RGB8": [
+                45.0,
+                42.0,
+                42.0
+              ],
+              "luma_median_9x9": 42.637800000000006
+            },
+            "street_ground": {
+              "actual_source_object": "road_01/D-ROAD-001_0",
+              "pixel_xy": [
+                330,
+                348
+              ],
+              "RGB8": [
+                37.0,
+                36.0,
+                34.0
+              ],
+              "luma_median_9x9": 36.0682
+            },
+            "left_side": {
+              "actual_source_object": "frontage_21/SM_URB_ThroughRibbonWall_006",
+              "pixel_xy": [
+                70,
+                170
+              ],
+              "RGB8": [
+                52.0,
+                50.0,
+                50.0
+              ],
+              "luma_median_9x9": 50.4252
+            },
+            "right_wall": {
+              "actual_source_object": "frontage_16/SM_URB_ThroughRibbonWall_006",
+              "pixel_xy": [
+                522,
+                220
+              ],
+              "RGB8": [
+                49.0,
+                45.0,
+                45.0
+              ],
+              "luma_median_9x9": 45.8504
+            },
+            "visible_rear": {
+              "actual_source_object": "frontage_23/SM_URB_RibbonGlass_Right_006",
+              "pixel_xy": [
+                388,
+                196
+              ],
+              "RGB8": [
+                91.0,
+                93.0,
+                94.0
+              ],
+              "luma_median_9x9": 92.64699999999999
+            }
+          }
+        },
+        {
+          "image": "court-overcast-gain2.png",
+          "actual_sha256": "b21dbf7f5dfe845b84e4f6f6aaac1536e3f3d9397938202b3adc4f28a89e7706",
+          "gain": 2.0,
+          "EV": 1.0,
+          "median_display_luma": 80.2756,
+          "all_channel_luma_percentiles": [
+            34.1496,
+            56.34899999999999,
+            80.2756,
+            172.004,
+            176.2166
+          ],
+          "clipped_pixels_any_channel": 0,
+          "dark_lt_15": 50,
+          "registered_receiver_probe_medians": {
+            "visible_surface_near": {
+              "actual_source_object": "frontage_23/SM_URB_ThroughRibbonWall_006",
+              "pixel_xy": [
+                320,
+                256
+              ],
+              "RGB8": [
+                75.0,
+                70.0,
+                70.0
+              ],
+              "luma_median_9x9": 71.063
+            },
+            "street_ground": {
+              "actual_source_object": "road_01/D-ROAD-001_0",
+              "pixel_xy": [
+                330,
+                348
+              ],
+              "RGB8": [
+                64.0,
+                62.0,
+                58.0
+              ],
+              "luma_median_9x9": 61.9238
+            },
+            "left_side": {
+              "actual_source_object": "frontage_21/SM_URB_ThroughRibbonWall_006",
+              "pixel_xy": [
+                70,
+                170
+              ],
+              "RGB8": [
+                86.0,
+                82.0,
+                82.0
+              ],
+              "luma_median_9x9": 82.8504
+            },
+            "right_wall": {
+              "actual_source_object": "frontage_16/SM_URB_ThroughRibbonWall_006",
+              "pixel_xy": [
+                522,
+                220
+              ],
+              "RGB8": [
+                80.0,
+                75.0,
+                75.0
+              ],
+              "luma_median_9x9": 76.13119999999999
+            },
+            "visible_rear": {
+              "actual_source_object": "frontage_23/SM_URB_RibbonGlass_Right_006",
+              "pixel_xy": [
+                388,
+                196
+              ],
+              "RGB8": [
+                135.0,
+                138.0,
+                140.0
+              ],
+              "luma_median_9x9": 137.5066
+            }
+          }
+        },
+        {
+          "image": "court-overcast-gain3.png",
+          "actual_sha256": "a0bd69336235bba49c19a5eaf4fb52a873daeb50a1b6f5befc9fc31c63246079",
+          "gain": 3.0,
+          "EV": 1.584962500721156,
+          "median_display_luma": 105.06299999999999,
+          "all_channel_luma_percentiles": [
+            47.032222000000004,
+            75.34899999999999,
+            105.06299999999999,
+            191.1444,
+            194.9318
+          ],
+          "clipped_pixels_any_channel": 0,
+          "dark_lt_15": 0,
+          "registered_receiver_probe_medians": {
+            "visible_surface_near": {
+              "actual_source_object": "frontage_23/SM_URB_ThroughRibbonWall_006",
+              "pixel_xy": [
+                320,
+                256
+              ],
+              "RGB8": [
+                98.0,
+                92.0,
+                92.0
+              ],
+              "luma_median_9x9": 93.2756
+            },
+            "street_ground": {
+              "actual_source_object": "road_01/D-ROAD-001_0",
+              "pixel_xy": [
+                330,
+                348
+              ],
+              "RGB8": [
+                84.0,
+                82.0,
+                77.0
+              ],
+              "luma_median_9x9": 82.06419999999999
+            },
+            "left_side": {
+              "actual_source_object": "frontage_21/SM_URB_ThroughRibbonWall_006",
+              "pixel_xy": [
+                70,
+                170
+              ],
+              "RGB8": [
+                111.0,
+                106.0,
+                106.0
+              ],
+              "luma_median_9x9": 107.1352
+            },
+            "right_wall": {
+              "actual_source_object": "frontage_16/SM_URB_ThroughRibbonWall_006",
+              "pixel_xy": [
+                522,
+                220
+              ],
+              "RGB8": [
+                105.0,
+                99.0,
+                98.0
+              ],
+              "luma_median_9x9": 100.2034
+            },
+            "visible_rear": {
+              "actual_source_object": "frontage_23/SM_URB_RibbonGlass_Right_006",
+              "pixel_xy": [
+                388,
+                196
+              ],
+              "RGB8": [
+                160.0,
+                163.0,
+                164.0
+              ],
+              "luma_median_9x9": 162.43439999999998
+            }
+          }
+        },
+        {
+          "image": "court-overcast-gain4.png",
+          "actual_sha256": "f2f0a4e91ca4fc6381d695efe9c90883fb4022b201e627ba0d94c4e0139585b2",
+          "gain": 4.0,
+          "EV": 2.0,
+          "median_display_luma": 124.063,
+          "all_channel_luma_percentiles": [
+            58.40472,
+            91.4172,
+            124.063,
+            202.93179999999998,
+            205.93179999999998
+          ],
+          "clipped_pixels_any_channel": 0,
+          "dark_lt_15": 0,
+          "registered_receiver_probe_medians": {
+            "visible_surface_near": {
+              "actual_source_object": "frontage_23/SM_URB_ThroughRibbonWall_006",
+              "pixel_xy": [
+                320,
+                256
+              ],
+              "RGB8": [
+                117.0,
+                111.0,
+                111.0
+              ],
+              "luma_median_9x9": 112.20339999999999
+            },
+            "street_ground": {
+              "actual_source_object": "road_01/D-ROAD-001_0",
+              "pixel_xy": [
+                330,
+                348
+              ],
+              "RGB8": [
+                101.0,
+                99.0,
+                94.0
+              ],
+              "luma_median_9x9": 99.1364
+            },
+            "left_side": {
+              "actual_source_object": "frontage_21/SM_URB_ThroughRibbonWall_006",
+              "pixel_xy": [
+                70,
+                170
+              ],
+              "RGB8": [
+                130.0,
+                125.0,
+                125.0
+              ],
+              "luma_median_9x9": 126.1352
+            },
+            "right_wall": {
+              "actual_source_object": "frontage_16/SM_URB_ThroughRibbonWall_006",
+              "pixel_xy": [
+                522,
+                220
+              ],
+              "RGB8": [
+                124.0,
+                117.0,
+                116.0
+              ],
+              "luma_median_9x9": 118.4882
+            },
+            "visible_rear": {
+              "actual_source_object": "frontage_23/SM_URB_RibbonGlass_Right_006",
+              "pixel_xy": [
+                388,
+                196
+              ],
+              "RGB8": [
+                175.0,
+                178.0,
+                179.0
+              ],
+              "luma_median_9x9": 177.43439999999998
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

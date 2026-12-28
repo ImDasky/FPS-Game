@@ -1,0 +1,13 @@
+# Atley — compact upholstered visitor armchair / C-CHAIR-004
+New original reusable Godot 4.8 static prop. One inventory asset; R1 versus R1.1, role meshes, photographs and checks are not extra assets. Deep claret upholstery on four separate die-cast pedestal branches with four molded quiet glides. The seat pan, shaped rear shell, curved arm supports, compact palm caps, stitched seat darts, separate welt and bright collar are physical geometry, not painted impostors. The forming/UV/finish sources are editable. Feet center the floor pivot, Y up, nominal seat top ~0.45 m, badge-free occupant forward +Z. No seating action, animation, collision avoidance mechanic or gameplay network feature is added.
+
+R1 is immutable. The two rear supports were first incorrectly seated in the upholstered foam; the corrected file puts them into the hard shell. In a later R1 native test 3/4 Near stem centers did not reliably penetrate metal, and the coarse four-glide collider missed. R1.1 moves each glide 4.5% inward along its existing radial spoke, adds a supported captive stem and installs a small dedicated cylinder at the sole; unaffected chair art is byte-identical. Real source and Godot-contact controls exist for both fixes. R1.1 is a correction to the same asset, not a separate chair.
+
+## Use
+
+Run `python author/assemble_native.py /path/to/FPS-Game /empty/atley-host` with `proof/runtime-files.json` present alongside this source. Paths are collapsed into the Godot host and verified byte-for-byte. No network or external packages are needed for this assembly. Then:
+
+    godot --headless --path /empty/atley-host --editor --import --quit
+    godot --headless --path /empty/atley-host --script res://verify_atley.gd -- /path/to/native.json
+
+Instantiate `res://Map001/Props/C-CHAIR-004/PF_AtleyVisitorChair.tscn` in the supported project, not the verification-only project.godot. Original materials reuse K-FABRIC-001, K-METAL-001 and existing Silvo/Tressa atlas roles; the claret dye and plastic finishes are project-authored derivatives, not separately scanned new materials. `author/finish.py` verifies actual source donors; `author/geometry.py`, `author/meshlib.py`, `author/native.py` and `author/contact.py` regenerate closed Near/Far meshes, registered physical contact proof and collider resources. The asset is 35,536 triangles Near and 12,576 Far, six material groups. Four silent static glides are not modeled as operateable casters. Add to fully populated map, measure budgets and obtain an independent art assessment before integration. Do not report a native screenshot if only a Blender Cycles source photo is available.

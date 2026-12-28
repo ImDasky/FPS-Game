@@ -1,0 +1,148 @@
+{
+  "arm_to_top_mm": [
+    124.509948730469,
+    124.781616210937,
+    125.277038574219,
+    125.884582519531,
+    126.465087890625,
+    127.207275390625,
+    128.262145996094,
+    124.488159179687,
+    124.784362792969,
+    125.288696289062,
+    125.808227539062,
+    126.476867675781,
+    127.185974121094,
+    128.209594726562
+  ],
+  "checks": [
+    "Three actual native registered IDs in one host",
+    "Near/Near both real solids; >=18 of 19 stations on every individual sole directly supported under 0.85mm, every open joint separately witnessed",
+    "Near/Near positive violation control catches 4mm uplift",
+    "Near/Far both real solids; >=18 of 19 stations on every individual sole directly supported under 0.85mm, every open joint separately witnessed",
+    "Near/Far original missing location borders a real narrow board joint; alternate surrounding points support the same glide within 1mm horizontally",
+    "Near/Far positive violation control catches 4mm uplift",
+    "Far/Near both real solids; >=18 of 19 stations on every individual sole directly supported under 0.85mm, every open joint separately witnessed",
+    "Far/Near positive violation control catches 4mm uplift",
+    "Far/Far both real solids; >=18 of 19 stations on every individual sole directly supported under 0.85mm, every open joint separately witnessed",
+    "Far/Far original missing location borders a real narrow board joint; alternate surrounding points support the same glide within 1mm horizontally",
+    "Far/Far positive violation control catches 4mm uplift",
+    "21 actual full-chair shapes check clear from pulled back to tucked position under real Elsen desk",
+    "Lateral misplacement deliberately intersects real desk trestle",
+    "Actual tucked arm tops to actual desktop underside at 14 stations"
+  ],
+  "engine": "4.8-stable (official)",
+  "failures": [],
+  "floor_contact": {
+    "Far/Far": {
+      "direct_stations_per_glide": [
+        19,
+        19,
+        18,
+        19
+      ],
+      "interval_mm": [
+        -0.0897216796875,
+        0.34423828125
+      ],
+      "real_open_joints": [
+        {
+          "nearest_actual_board_and_sole_contact_mm": 0.25,
+          "neighbor_contacts": 21,
+          "sole": 2,
+          "station": 10,
+          "xz_m": [
+            0.789196100592637,
+            0.751076082535904
+          ]
+        }
+      ],
+      "stations": 75,
+      "unwitnessed": 0
+    },
+    "Far/Near": {
+      "direct_stations_per_glide": [
+        19,
+        19,
+        19,
+        19
+      ],
+      "interval_mm": [
+        -0.046875,
+        0.65234375
+      ],
+      "real_open_joints": [],
+      "stations": 76,
+      "unwitnessed": 0
+    },
+    "Near/Far": {
+      "direct_stations_per_glide": [
+        19,
+        19,
+        18,
+        19
+      ],
+      "interval_mm": [
+        -0.0897216796875,
+        0.34423828125
+      ],
+      "real_open_joints": [
+        {
+          "nearest_actual_board_and_sole_contact_mm": 0.25,
+          "neighbor_contacts": 21,
+          "sole": 2,
+          "station": 10,
+          "xz_m": [
+            0.789196100592637,
+            0.751076082535904
+          ]
+        }
+      ],
+      "stations": 75,
+      "unwitnessed": 0
+    },
+    "Near/Near": {
+      "direct_stations_per_glide": [
+        19,
+        19,
+        19,
+        19
+      ],
+      "interval_mm": [
+        -0.046875,
+        0.6522216796875
+      ],
+      "real_open_joints": [],
+      "stations": 76,
+      "unwitnessed": 0
+    }
+  },
+  "passage_21": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "scope": "Detached 3-asset native compatibility witness in a 2m parquet test bay; checked source floor staves not sole level-box guess. No player posture, whole room, map or target GPU claim.",
+  "wrong_shift_intersections": [
+    "PaddedSeat",
+    "Spoke0"
+  ]
+}

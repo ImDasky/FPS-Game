@@ -1,0 +1,50 @@
+{
+  "scope": "Actual Cycles source, not Godot GPU. Matched pairs with fixed scene/lens/lighting; only A source mesh changes. These pixel counts are not a whole-asset visual score.",
+  "comparisons": {
+    "eyeline": {
+      "pixels_differing_by_over15_of255_in_any_channel": 214,
+      "complete_frame_px": 303600,
+      "bounds_yx_of_over15": [
+        [
+          187,
+          303
+        ],
+        [
+          253,
+          370
+        ]
+      ],
+      "mean_abs_max_channel_delta": 0.06010540184453228
+    },
+    "clay-side": {
+      "pixels_differing_by_over15_of255_in_any_channel": 1204,
+      "complete_frame_px": 264600,
+      "bounds_yx_of_over15": [
+        [
+          140,
+          212
+        ],
+        [
+          358,
+          370
+        ]
+      ],
+      "mean_abs_max_channel_delta": 0.3743272864701436
+    },
+    "close-face": {
+      "pixels_differing_by_over15_of255_in_any_channel": 3847,
+      "complete_frame_px": 264600,
+      "bounds_yx_of_over15": [
+        [
+          140,
+          211
+        ],
+        [
+          358,
+          370
+        ]
+      ],
+      "mean_abs_max_channel_delta": 0.7230498866213152
+    }
+  }
+}

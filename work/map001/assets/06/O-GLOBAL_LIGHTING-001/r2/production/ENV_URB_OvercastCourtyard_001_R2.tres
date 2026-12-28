@@ -1,0 +1,41 @@
+[gd_resource type="Environment" load_steps=4 format=3]
+[ext_resource type="Shader" path="../../r1/production/courtyard-diffuse-sky.gdshader" id="sky_shader"]
+[sub_resource type="ShaderMaterial" id="SkyBands"]
+shader = ExtResource("sky_shader")
+shader_parameter/zenith_rgb = Vector3(0.393,0.409,0.455)
+shader_parameter/horizon_rgb = Vector3(0.411,0.410,0.421)
+shader_parameter/ground_exitant_rgb = Vector3(0.059,0.054,0.048)
+shader_parameter/ground_transition = 0.08
+[sub_resource type="Sky" id="CloudDiffuse"]
+radiance_size = 2
+process_mode = 0
+sky_material = SubResource("SkyBands")
+[resource]
+resource_name = "Overcourt R2 / +1.585 EV controlled neutral daylight"
+background_mode = 2
+background_energy_multiplier = 1.0
+sky = SubResource("CloudDiffuse")
+ambient_light_source = 3
+ambient_light_energy = 1.0
+ambient_light_sky_contribution = 1.0
+reflected_light_source = 2
+tonemap_mode = 4
+tonemap_exposure = 3.0
+tonemap_agx_white = 4.0
+tonemap_agx_contrast = 1.05
+ssao_enabled = true
+ssao_radius = 0.42
+ssao_intensity = 0.90
+ssao_power = 1.20
+ssao_detail = 0.45
+ssao_horizon = 0.12
+ssao_sharpness = 0.82
+ssao_light_affect = 0.0
+ssao_ao_channel_affect = 0.0
+ssr_enabled = false
+ssil_enabled = false
+sdfgi_enabled = false
+glow_enabled = false
+fog_enabled = false
+volumetric_fog_enabled = false
+adjustment_enabled = false

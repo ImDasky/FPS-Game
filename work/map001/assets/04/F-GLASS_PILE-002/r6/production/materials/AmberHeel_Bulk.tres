@@ -1,0 +1,23 @@
+[gd_resource type="ShaderMaterial" load_steps=6 format=3]
+
+[ext_resource type="Shader" path="Comber_MeasuredBulk.gdshader" id="s"]
+[ext_resource type="Texture2D" path="../../../r4/production/maps/Comber_Control.png" id="mask"]
+[ext_resource type="Texture2D" path="../../../r4/production/maps/Comber_MicroNormalGL.png" id="n"]
+
+[ext_resource type="Texture2D" path="../../../r4/production/maps/AmberHeel_WallCaliper.png" id="h"]
+
+[ext_resource type="Texture2D" path="../../../r5/production/maps/AmberHeel_OpticalPath.png" id="path"]
+
+[resource]
+resource_name = "Comber_AmberHeel_near_measured_bulk_absorption"
+shader = ExtResource("s")
+shader_parameter/tint_face = Color(0.5, 0.27, 0.09, 1)
+shader_parameter/tint_edge = Color(0.255, 0.115, 0.03, 1)
+shader_parameter/extinction = 0.26
+shader_parameter/surface_data = ExtResource("mask")
+shader_parameter/micro_normal = ExtResource("n")
+shader_parameter/shell_mm = 3.25
+shader_parameter/absorption_per_m = Vector3(43, 170, 430)
+shader_parameter/mesh_caliper = ExtResource("h")
+shader_parameter/escape_path_lut = ExtResource("path")
+shader_parameter/measured_bulk_absorption_per_m = Vector3(142.5, 208.05, 259.35)

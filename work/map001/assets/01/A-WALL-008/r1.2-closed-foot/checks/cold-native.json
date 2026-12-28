@@ -1,0 +1,64 @@
+{
+  "actual_slope_wedge_fails_depth_checks": 48,
+  "checks": {
+    "3 coarse gameplay wedges closely support actual stone": true,
+    "3 separate native convex seats": true,
+    "Far both actual score channels visible in cast geometry": false,
+    "Far both actual stopped ends clean": true,
+    "Far exact native closed geometry": true,
+    "Far real two 5mm joints open in artwork and native seats": true,
+    "Far true packed shading basis": true,
+    "Far water fall measured across 25 paths": true,
+    "Near both actual score channels visible in cast geometry": false,
+    "Near both actual stopped ends clean": false,
+    "Near exact native closed geometry": true,
+    "Near real two 5mm joints open in artwork and native seats": true,
+    "Near true packed shading basis": true,
+    "Near water fall measured across 25 paths": false,
+    "actual 2K albedo_texture": true,
+    "actual 2K ao_texture": true,
+    "actual 2K normal_texture": true,
+    "actual 2K roughness_texture": true,
+    "actual unscored slope wedge rejected at every scribe check": false,
+    "original nonmetal real four-PBR definition": true,
+    "the two distance tiers are exclusive at 5m": true
+  },
+  "engine": "4.8-stable (official)",
+  "failed": [
+    "Near both actual score channels visible in cast geometry",
+    "Near both actual stopped ends clean",
+    "Near water fall measured across 25 paths",
+    "Far both actual score channels visible in cast geometry",
+    "actual unscored slope wedge rejected at every scribe check"
+  ],
+  "measures": {
+    "Far": {
+      "faces": 5938,
+      "max_mm": 12.4609172344208,
+      "min_mm": 1.31598114967346,
+      "originally_unscored_stopped_end_max_mm": 0.0491440296173096,
+      "physical_gap_rays_unobstructed": 38,
+      "scores_measured": 50,
+      "street_fall_mm": [
+        5.15544414520264,
+        5.53804636001587
+      ],
+      "unique_native_seat_gap_rays": 38
+    },
+    "Near": {
+      "faces": 33836,
+      "max_mm": 12.5510394573212,
+      "min_mm": 6.09937310218811,
+      "originally_unscored_stopped_end_max_mm": 12.5517547130585,
+      "physical_gap_rays_unobstructed": 38,
+      "scores_measured": 50,
+      "street_fall_mm": [
+        -11.2596750259399,
+        5.52827119827271
+      ],
+      "unique_native_seat_gap_rays": 38
+    }
+  },
+  "near_far_contact_samples_accepted": 64,
+  "scope": "Only actual original threshold component in Godot native physics/import. No display, whole architecture, frame-time or bake/presentation claim; new lightmap work remains."
+}

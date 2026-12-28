@@ -1,0 +1,208 @@
+{
+  "asset": "D-INTERSECTION-001, Calver Yard R1 adapter, not another asset",
+  "instances_per_assembled_junction": 4,
+  "tiers": {
+    "Near": {
+      "sha256": "5e7ba9f66bb7aa34864c9bdfa11e5dcdb517e67b698c77bc881d0229d938d23c",
+      "bytes": 275636,
+      "total_triangles": 5600,
+      "roles": {
+        "CurbBody": {
+          "material": "Limestone",
+          "triangles": 1468,
+          "vertices": 1675,
+          "uv2": {
+            "axis_connected_metric_charts": 12,
+            "minimum_doubled_uv_triangle_area": 3.119935718132183e-05,
+            "chart_inset_at_1024px": 2.2434029985789175,
+            "atlas_metric_size_m": 1.3751526245111854,
+            "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+          }
+        },
+        "CurbJoint": {
+          "material": "Kerf",
+          "triangles": 72,
+          "vertices": 128,
+          "uv2": {
+            "axis_connected_metric_charts": 24,
+            "minimum_doubled_uv_triangle_area": 5.0404945795889944e-05,
+            "chart_inset_at_1024px": 2.1283713082840383,
+            "atlas_metric_size_m": 0.6454656329199661,
+            "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+          }
+        },
+        "WalkBody": {
+          "material": "Footpath",
+          "triangles": 4036,
+          "vertices": 2380,
+          "uv2": {
+            "axis_connected_metric_charts": 6,
+            "minimum_doubled_uv_triangle_area": 1.2359620882307354e-07,
+            "chart_inset_at_1024px": 1.8181818181818183,
+            "atlas_metric_size_m": 3.430761347602826,
+            "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+          }
+        },
+        "WalkJoint": {
+          "material": "FootJoint",
+          "triangles": 24,
+          "vertices": 48,
+          "uv2": {
+            "axis_connected_metric_charts": 12,
+            "minimum_doubled_uv_triangle_area": 0.00013111291627865285,
+            "chart_inset_at_1024px": 1.3180933785365796,
+            "atlas_metric_size_m": 1.8046458794108904,
+            "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+          }
+        }
+      },
+      "adaptation": {
+        "CurbBody": {
+          "old_nominal_span": 2.0,
+          "new_nominal_span": 1.5,
+          "unchanged_terminal_edge_zone_m": 0.022,
+          "only_interior_axial_scale": 0.4769874476987448,
+          "actual_span_m": [
+            0.003000000026077032,
+            1.496999979019165
+          ],
+          "source_uv_changed_vertices": 764
+        },
+        "CurbJoint": {
+          "old_nominal_span": 2.0,
+          "new_nominal_span": 1.5,
+          "unchanged_terminal_edge_zone_m": 0.022,
+          "only_interior_axial_scale": 0.4769874476987448,
+          "actual_span_m": [
+            0.0,
+            1.5
+          ],
+          "source_uv_changed_vertices": 0
+        },
+        "WalkBody": {
+          "old_nominal_span": 2.0,
+          "new_nominal_span": 1.5,
+          "unchanged_terminal_edge_zone_m": 0.022,
+          "only_interior_axial_scale": 0.7443762781186094,
+          "actual_span_m": [
+            0.0035000001080334187,
+            1.496500015258789
+          ],
+          "source_uv_changed_vertices": 0
+        },
+        "WalkJoint": {
+          "old_nominal_span": 2.0,
+          "new_nominal_span": 1.5,
+          "unchanged_terminal_edge_zone_m": 0.022,
+          "only_interior_axial_scale": 0.7443762781186094,
+          "actual_span_m": [
+            0.0,
+            1.5
+          ],
+          "source_uv_changed_vertices": 0
+        }
+      }
+    },
+    "Far": {
+      "sha256": "1de240ea65a3db2915b4138aa4b05bb4986431212cc1b7c970d1678f8633c2dd",
+      "bytes": 101008,
+      "total_triangles": 1740,
+      "roles": {
+        "CurbBody": {
+          "material": "Limestone",
+          "triangles": 388,
+          "vertices": 527,
+          "uv2": {
+            "axis_connected_metric_charts": 13,
+            "minimum_doubled_uv_triangle_area": 3.157062383252196e-05,
+            "chart_inset_at_1024px": 2.2494376376069387,
+            "atlas_metric_size_m": 1.3670359103968548,
+            "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+          }
+        },
+        "CurbJoint": {
+          "material": "Kerf",
+          "triangles": 72,
+          "vertices": 128,
+          "uv2": {
+            "axis_connected_metric_charts": 24,
+            "minimum_doubled_uv_triangle_area": 5.0404945795889944e-05,
+            "chart_inset_at_1024px": 2.1283713082840383,
+            "atlas_metric_size_m": 0.6454656329199661,
+            "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+          }
+        },
+        "WalkBody": {
+          "material": "Footpath",
+          "triangles": 1256,
+          "vertices": 824,
+          "uv2": {
+            "axis_connected_metric_charts": 6,
+            "minimum_doubled_uv_triangle_area": 1.5448577528331953e-07,
+            "chart_inset_at_1024px": 1.8181818181818181,
+            "atlas_metric_size_m": 3.430695397282154,
+            "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+          }
+        },
+        "WalkJoint": {
+          "material": "FootJoint",
+          "triangles": 24,
+          "vertices": 48,
+          "uv2": {
+            "axis_connected_metric_charts": 12,
+            "minimum_doubled_uv_triangle_area": 0.00013111291627865285,
+            "chart_inset_at_1024px": 1.3180933785365796,
+            "atlas_metric_size_m": 1.8046458794108904,
+            "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+          }
+        }
+      },
+      "adaptation": {
+        "CurbBody": {
+          "old_nominal_span": 2.0,
+          "new_nominal_span": 1.5,
+          "unchanged_terminal_edge_zone_m": 0.022,
+          "only_interior_axial_scale": 0.4769874476987448,
+          "actual_span_m": [
+            0.003000000026077032,
+            1.496999979019165
+          ],
+          "source_uv_changed_vertices": 206
+        },
+        "CurbJoint": {
+          "old_nominal_span": 2.0,
+          "new_nominal_span": 1.5,
+          "unchanged_terminal_edge_zone_m": 0.022,
+          "only_interior_axial_scale": 0.4769874476987448,
+          "actual_span_m": [
+            0.0,
+            1.5
+          ],
+          "source_uv_changed_vertices": 0
+        },
+        "WalkBody": {
+          "old_nominal_span": 2.0,
+          "new_nominal_span": 1.5,
+          "unchanged_terminal_edge_zone_m": 0.022,
+          "only_interior_axial_scale": 0.7443762781186094,
+          "actual_span_m": [
+            0.0035000001080334187,
+            1.496500015258789
+          ],
+          "source_uv_changed_vertices": 0
+        },
+        "WalkJoint": {
+          "old_nominal_span": 2.0,
+          "new_nominal_span": 1.5,
+          "unchanged_terminal_edge_zone_m": 0.022,
+          "only_interior_axial_scale": 0.7443762781186094,
+          "actual_span_m": [
+            0.0,
+            1.5
+          ],
+          "source_uv_changed_vertices": 0
+        }
+      }
+    }
+  }
+}

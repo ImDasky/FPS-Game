@@ -1,0 +1,44 @@
+{
+  "asset_id": "O-GLOBAL_LIGHTING-001",
+  "revision": "R2 (native unchanged; corrected CPU evidence)",
+  "slot_count": 1,
+  "name": "Overcourt / neutral urban overcast environment profile",
+  "category": "O / global lighting",
+  "status": "VALIDATING",
+  "native_resources": [
+    "production/ENV_URB_OvercastCourtyard_001_R2.tres",
+    "../r1/production/CAM_URB_OvercastBaseline_001.tres",
+    "../r1/production/courtyard-diffuse-sky.gdshader"
+  ],
+  "dependencies": [
+    "actual original A-WALL-006 R1 Ashcombe",
+    "D-ROAD-001 R4 original",
+    "D-CURB-001 R2 original",
+    "D-SIDEWALK-001 R4 original",
+    "original shared CC0-sourced material sets"
+  ],
+  "native_gate_counts": [
+    36,
+    36
+  ],
+  "native_changed_only_property": "tonemap_exposure",
+  "fixed_exposure_relative_gain": 3.0,
+  "fixed_EV": 1.584962500721156,
+  "native_scene_opt_in_only": true,
+  "native_original_mesh_instances_preserved": 138,
+  "native_collision_objects_preserved": 60,
+  "reference_fixture_roots": 24,
+  "original_glb_private_archive": "libfile_a74b42a8ce9c819182c1f110b5b732a4 (World owned existing byte-verified private receiver archive, not Git/LFS upload)",
+  "actual_cpu_primary": "optical-replay-verified-normals/previews/court-overcast-gain3.png",
+  "actual_full_linear_source": "optical-replay-verified-normals/previews/court-overcast.exr",
+  "prior_invalid_views": "R1 initial and R2 first incorrect split-normal reconstruction\u2014preserved historical invalid diagnostic control, do not use as proof. Correction before/after provided.",
+  "same_true_raw_gain1_to3_median": [
+    48.8504,
+    105.06299999999999
+  ],
+  "independent_fixed_exposure_scope": "prefers 3\u00d7, corrected wall/sky/frame and curb-road separation acceptable relative to controls; full score not assigned",
+  "native_GPU_frame": null,
+  "native_SSAO_cost": "not tested on target; authored bounded optional setting only",
+  "performance_budget": "static 128 sky, no direct lights, optional 0.42m contact term, no measured game frame time",
+  "provenance": "Original analytic relative CIE sky field/controls, unchanged original project mesh and material donors; no external asset copies or protected game extraction."
+}

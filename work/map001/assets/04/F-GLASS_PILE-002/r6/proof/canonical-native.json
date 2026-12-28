@@ -1,0 +1,196 @@
+{
+  "checks": [
+    {
+      "name": "same original Comber ID and ten native placed children",
+      "pass": true
+    },
+    {
+      "name": "inert art only, no collision",
+      "pass": true
+    },
+    {
+      "name": "Near_AmberHeel: native mesh, transform, existing visibility and cast unchanged",
+      "pass": true
+    },
+    {
+      "name": "Near_AmberHeel: new native executable shader resource",
+      "pass": true
+    },
+    {
+      "name": "Near_AmberHeel: original escape_path_lut preserved",
+      "pass": true
+    },
+    {
+      "name": "Near_AmberHeel: original micro_normal preserved",
+      "pass": true
+    },
+    {
+      "name": "Near_AmberHeel: original surface_data preserved",
+      "pass": true
+    },
+    {
+      "name": "Near_AmberHeel: original mesh_caliper preserved",
+      "pass": true
+    },
+    {
+      "name": "Near_AmberHeel: original absorption_per_m preserved",
+      "pass": true
+    },
+    {
+      "name": "Near_AmberHeel: original extinction preserved",
+      "pass": true
+    },
+    {
+      "name": "Near_AmberHeel: original tint_face preserved",
+      "pass": true
+    },
+    {
+      "name": "Near_AmberHeel: original tint_edge preserved",
+      "pass": true
+    },
+    {
+      "name": "Near_AmberHeel: original shell_mm preserved",
+      "pass": true
+    },
+    {
+      "name": "Near_AmberHeel: physically measured correct independent float3",
+      "pass": true
+    },
+    {
+      "name": "Near_AmberHeel: original near optics retained; only long volume paths switch",
+      "pass": true
+    },
+    {
+      "name": "Near_AmberHeel: decoded native stage controls preserve <=4mm face and use reference beyond 10mm",
+      "pass": true
+    },
+    {
+      "name": "Near_SeafoamFinish: native mesh, transform, existing visibility and cast unchanged",
+      "pass": true
+    },
+    {
+      "name": "Near_SeafoamFinish: same untouched material resource instance",
+      "pass": true
+    },
+    {
+      "name": "Near_OliveShoulder: native mesh, transform, existing visibility and cast unchanged",
+      "pass": true
+    },
+    {
+      "name": "Near_OliveShoulder: new native executable shader resource",
+      "pass": true
+    },
+    {
+      "name": "Near_OliveShoulder: original escape_path_lut preserved",
+      "pass": true
+    },
+    {
+      "name": "Near_OliveShoulder: original micro_normal preserved",
+      "pass": true
+    },
+    {
+      "name": "Near_OliveShoulder: original surface_data preserved",
+      "pass": true
+    },
+    {
+      "name": "Near_OliveShoulder: original mesh_caliper preserved",
+      "pass": true
+    },
+    {
+      "name": "Near_OliveShoulder: original absorption_per_m preserved",
+      "pass": true
+    },
+    {
+      "name": "Near_OliveShoulder: original extinction preserved",
+      "pass": true
+    },
+    {
+      "name": "Near_OliveShoulder: original tint_face preserved",
+      "pass": true
+    },
+    {
+      "name": "Near_OliveShoulder: original tint_edge preserved",
+      "pass": true
+    },
+    {
+      "name": "Near_OliveShoulder: original shell_mm preserved",
+      "pass": true
+    },
+    {
+      "name": "Near_OliveShoulder: physically measured correct independent float3",
+      "pass": true
+    },
+    {
+      "name": "Near_OliveShoulder: original near optics retained; only long volume paths switch",
+      "pass": true
+    },
+    {
+      "name": "Near_OliveShoulder: decoded native stage controls preserve <=4mm face and use reference beyond 10mm",
+      "pass": true
+    },
+    {
+      "name": "Near_FlintPanel: native mesh, transform, existing visibility and cast unchanged",
+      "pass": true
+    },
+    {
+      "name": "Near_FlintPanel: same untouched material resource instance",
+      "pass": true
+    },
+    {
+      "name": "Near_HoneyFoot: native mesh, transform, existing visibility and cast unchanged",
+      "pass": true
+    },
+    {
+      "name": "Near_HoneyFoot: same untouched material resource instance",
+      "pass": true
+    },
+    {
+      "name": "Far_AmberHeel: native mesh, transform, existing visibility and cast unchanged",
+      "pass": true
+    },
+    {
+      "name": "Far_AmberHeel: same untouched material resource instance",
+      "pass": true
+    },
+    {
+      "name": "Far_SeafoamFinish: native mesh, transform, existing visibility and cast unchanged",
+      "pass": true
+    },
+    {
+      "name": "Far_SeafoamFinish: same untouched material resource instance",
+      "pass": true
+    },
+    {
+      "name": "Far_OliveShoulder: native mesh, transform, existing visibility and cast unchanged",
+      "pass": true
+    },
+    {
+      "name": "Far_OliveShoulder: same untouched material resource instance",
+      "pass": true
+    },
+    {
+      "name": "Far_FlintPanel: native mesh, transform, existing visibility and cast unchanged",
+      "pass": true
+    },
+    {
+      "name": "Far_FlintPanel: same untouched material resource instance",
+      "pass": true
+    },
+    {
+      "name": "Far_HoneyFoot: native mesh, transform, existing visibility and cast unchanged",
+      "pass": true
+    },
+    {
+      "name": "Far_HoneyFoot: same untouched material resource instance",
+      "pass": true
+    },
+    {
+      "name": "two exclusively close changes",
+      "pass": true
+    }
+  ],
+  "count": 47,
+  "engine": "4.8-stable (official)",
+  "failed": [],
+  "scope": "Two actual independent clean native Godot resource/import and inherited production mesh checks. No GPU comparison, measured target frame time, real-world material or whole art certification."
+}

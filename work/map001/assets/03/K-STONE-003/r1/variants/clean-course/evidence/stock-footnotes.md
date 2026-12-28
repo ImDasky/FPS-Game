@@ -1,0 +1,5 @@
+# R1.1 registered stock notes
+
+Poly Haven Sandstone Cracks by Rob Tuytel (CC0; 2.000 m nominal scanned stock). Five exact 8K inputs with public provider MD5/native SHA-256/URL registered in `three-dimensional-stock.json`. Four rectangle cuts have 696, 767, 1,028 and 1,179 distinct source height codes, respectively: this is true native 16-bit data, **not** a claim that every crop contains 65,536 unique measured distances. The high-byte RGB convenience view in Pillow discards low bits. Our recorded PNG unfilter reverses all scanline predictors then takes the original grayscale word rather than the separate almost-opaque alpha (65533–65535). The vendor did not publish calibrated metric height. In-game relief is authored and documented.
+
+This asset is a dry-civic-cut revision in the *same* K-STONE-003 slot. The prior orange/black R1 remains frozen. Four non-overlapping source windows, all opaque; no histogram manipulation of the principal photographic substrate. No infinite-tiling, approval or engine-GPU claim.

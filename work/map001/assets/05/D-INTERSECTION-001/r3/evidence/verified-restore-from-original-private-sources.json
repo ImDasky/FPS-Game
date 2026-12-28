@@ -1,0 +1,23 @@
+{
+  "asset": "Calver R3 D-INTERSECTION-001",
+  "actual_R1_and_R3_private_source_custody": "R3 read back 4,568,396-byte capsule; no R2 file required",
+  "all_zip_member_CRCs": 11,
+  "all_individual_member_body_hashes_against_originals": true,
+  "actual_glb_digests_verified": {
+    "production/CalverYard-Far.glb": {
+      "bytes": 709376,
+      "sha256": "937618933130332fdc600967617413ef7d36eea8d7d6f64f5dbe209fe55e3288"
+    },
+    "production/CalverYard-Near.glb": {
+      "bytes": 2510068,
+      "sha256": "61564a36deb597e09c9bcf634261b4b05b3fff74d91d3975a4113853a1eceb95"
+    }
+  },
+  "actual_restored_full_editable": {
+    "bytes": 57581284,
+    "sha256": "2a4c78f7ab956f80038c6952d317249671cae8cb636bb27bcf876bff31195df3",
+    "recovery": "Run source/restore_complete_editable.py --r1-zip ORIGINAL_R1.zip --r3-zip THIS.zip --out CalverR3.blend. This recreates the entire 74-placement 12 original-packed-map file."
+  },
+  "same_bytes_as_original_editor_output": true,
+  "capsule_sha256": "728a3f8df6f33c4e60bcb920f4045c42d42148300c4ebb625692facb011285fb"
+}

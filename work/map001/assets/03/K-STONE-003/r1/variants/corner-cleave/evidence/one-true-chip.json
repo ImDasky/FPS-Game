@@ -1,0 +1,198 @@
+{
+  "asset": "K-STONE-003 Oriel, same-slot R1.2 A-only local physical corner",
+  "basis": "Two intersecting subtractive real fracture planes, positive +Z cap normals, .8m A remains two disjoint solids. B and finished PBR are referenced without duplication. No black artificial crack pigment. Existing joint dimensions/structural receiver preserved.",
+  "planes": [
+    {
+      "name": "substantial split face",
+      "constant": 15.0,
+      "x": 0.145,
+      "y": 0.206
+    },
+    {
+      "name": "turning lower facet",
+      "constant": 16.0,
+      "x": 0.208,
+      "y": 0.111
+    }
+  ],
+  "outputs": {
+    "Near": {
+      "tier": "Near",
+      "input": "SM_URB_Oriel_DraftedStone_Near.obj",
+      "input_sha": "1b4e210b85f764367f845358b880e6c3a0f0327842e06d646bc39b75c4ae3c5e",
+      "output": "SM_URB_Oriel_DraftedStone_Near.obj",
+      "output_sha": "1409837c6c60ec97cf2a4f70c6210e21519bc3f465dc76182548b0e1ca64a59b",
+      "triangles_before_after": [
+        13694,
+        13732
+      ],
+      "volume_removed_mm3": 1552.1855781711638,
+      "minimum_triangle_area_mm2": 8.242456577561025e-05,
+      "all_edges_paired_directed": true,
+      "original_triangles_untouched": 13492,
+      "total_original_triangles": 13694,
+      "touched_original_triangle_bounds_mm": [
+        [
+          461.491538,
+          190.998889,
+          0.7
+        ],
+        [
+          511.0,
+          237.0,
+          24.424348
+        ]
+      ],
+      "all_mounting_back_faces_unchanged_count": 276,
+      "facets": [
+        {
+          "source_touched_triangles": 174,
+          "completely_removed_triangles": 102,
+          "source_unchanged_triangles": 13520,
+          "cap_boundary_loops": [
+            72
+          ],
+          "cap_triangles": 70,
+          "actual_outward_cap_normal": [
+            0.14060708940439587,
+            0.19975903736072795,
+            0.9697040648579027
+          ]
+        },
+        {
+          "source_touched_triangles": 85,
+          "completely_removed_triangles": 36,
+          "source_unchanged_triangles": 13613,
+          "cap_boundary_loops": [
+            33,
+            16
+          ],
+          "cap_triangles": 45,
+          "actual_outward_cap_normal": [
+            0.20244950995298053,
+            0.10803795963836943,
+            0.9733149516970219
+          ]
+        }
+      ]
+    },
+    "Far": {
+      "tier": "Far",
+      "input": "SM_URB_Oriel_DraftedStone_Far.obj",
+      "input_sha": "7fce0110ddafc190e14677c74728bcb97a3b48422521cc49c212b9723fa3d54c",
+      "output": "SM_URB_Oriel_DraftedStone_Far.obj",
+      "output_sha": "1ce99257553d2403016775a878de12d6c4095d69a688a80f01dff9f295683ec4",
+      "triangles_before_after": [
+        3984,
+        4070
+      ],
+      "volume_removed_mm3": 1518.9866905994713,
+      "minimum_triangle_area_mm2": 0.008305318605695854,
+      "all_edges_paired_directed": true,
+      "original_triangles_untouched": 3888,
+      "total_original_triangles": 3984,
+      "touched_original_triangle_bounds_mm": [
+        [
+          458.05470599999995,
+          191.207097,
+          0.7
+        ],
+        [
+          511.0,
+          237.0,
+          24.32124
+        ]
+      ],
+      "all_mounting_back_faces_unchanged_count": 138,
+      "facets": [
+        {
+          "source_touched_triangles": 96,
+          "completely_removed_triangles": 47,
+          "source_unchanged_triangles": 3888,
+          "cap_boundary_loops": [
+            49
+          ],
+          "cap_triangles": 47,
+          "actual_outward_cap_normal": [
+            0.14060708940439587,
+            0.19975903736072795,
+            0.9697040648579027
+          ]
+        },
+        {
+          "source_touched_triangles": 54,
+          "completely_removed_triangles": 8,
+          "source_unchanged_triangles": 3958,
+          "cap_boundary_loops": [
+            46
+          ],
+          "cap_triangles": 44,
+          "actual_outward_cap_normal": [
+            0.20244950995298053,
+            0.10803795963836943,
+            0.9733149516970219
+          ]
+        }
+      ]
+    },
+    "Distant": {
+      "tier": "Distant",
+      "input": "SM_URB_Oriel_DraftedStone_Distant.obj",
+      "input_sha": "db418e5af893242b9f56bf299f9044fdf07482d6a6e98f017795533973d7ba70",
+      "output": "SM_URB_Oriel_DraftedStone_Distant.obj",
+      "output_sha": "6947b7dcaa0a476a6bd0322f4b791e5f0fe19f1b1b21c15f5a3accb78b157d8f",
+      "triangles_before_after": [
+        1372,
+        1440
+      ],
+      "volume_removed_mm3": 1484.4391937069595,
+      "minimum_triangle_area_mm2": 0.00012965676971809123,
+      "all_edges_paired_directed": true,
+      "original_triangles_untouched": 1309,
+      "total_original_triangles": 1372,
+      "touched_original_triangle_bounds_mm": [
+        [
+          451.753846,
+          178.09,
+          0.7
+        ],
+        [
+          511.0,
+          237.0,
+          24.429064
+        ]
+      ],
+      "all_mounting_back_faces_unchanged_count": 72,
+      "facets": [
+        {
+          "source_touched_triangles": 60,
+          "completely_removed_triangles": 26,
+          "source_unchanged_triangles": 1312,
+          "cap_boundary_loops": [
+            34
+          ],
+          "cap_triangles": 32,
+          "actual_outward_cap_normal": [
+            0.14060708940439587,
+            0.19975903736072795,
+            0.9697040648579027
+          ]
+        },
+        {
+          "source_touched_triangles": 43,
+          "completely_removed_triangles": 8,
+          "source_unchanged_triangles": 1355,
+          "cap_boundary_loops": [
+            35
+          ],
+          "cap_triangles": 33,
+          "actual_outward_cap_normal": [
+            0.20244950995298053,
+            0.10803795963836943,
+            0.9733149516970219
+          ]
+        }
+      ]
+    }
+  }
+}

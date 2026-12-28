@@ -1,0 +1,79 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-WALL-006/PF_URB_WorkshopRibbonFrontage_006.tscn" id="frontage"]
+[ext_resource type="PackedScene" path="res://D-ROAD-001.tscn" id="road"]
+[ext_resource type="PackedScene" path="res://D-CURB-001.tscn" id="curb"]
+[ext_resource type="PackedScene" path="res://D-SIDEWALK-001.tscn" id="walk"]
+[node name="Overcourt" type="Node3D"]
+metadata/role = "Isolated actual geometry receiving fixture; no active environment or main override."
+[node name="road_00" parent="." instance=ExtResource("road")]
+position = Vector3(-4.0,0.0,0.0)
+rotation = Vector3(0.0,0.000000000000,0.0)
+[node name="road_01" parent="." instance=ExtResource("road")]
+position = Vector3(-4.0,0.0,-4.0)
+rotation = Vector3(0.0,0.000000000000,0.0)
+[node name="road_02" parent="." instance=ExtResource("road")]
+position = Vector3(-4.0,0.0,-8.0)
+rotation = Vector3(0.0,0.000000000000,0.0)
+[node name="curb_03" parent="." instance=ExtResource("curb")]
+position = Vector3(4.0,0.0,0.0)
+rotation = Vector3(0.0,0.000000000000,0.0)
+[node name="curb_04" parent="." instance=ExtResource("curb")]
+position = Vector3(4.0,0.0,-4.0)
+rotation = Vector3(0.0,0.000000000000,0.0)
+[node name="curb_05" parent="." instance=ExtResource("curb")]
+position = Vector3(4.0,0.0,-8.0)
+rotation = Vector3(0.0,0.000000000000,0.0)
+[node name="walk_06" parent="." instance=ExtResource("walk")]
+position = Vector3(4.0,0.0,0.0)
+rotation = Vector3(0.0,0.000000000000,0.0)
+[node name="walk_07" parent="." instance=ExtResource("walk")]
+position = Vector3(4.0,0.0,-4.0)
+rotation = Vector3(0.0,0.000000000000,0.0)
+[node name="walk_08" parent="." instance=ExtResource("walk")]
+position = Vector3(4.0,0.0,-8.0)
+rotation = Vector3(0.0,0.000000000000,0.0)
+[node name="curb_09" parent="." instance=ExtResource("curb")]
+position = Vector3(-4.0,0.0,-4.0)
+rotation = Vector3(0.0,3.141592653590,0.0)
+[node name="curb_10" parent="." instance=ExtResource("curb")]
+position = Vector3(-4.0,0.0,-8.0)
+rotation = Vector3(0.0,3.141592653590,0.0)
+[node name="curb_11" parent="." instance=ExtResource("curb")]
+position = Vector3(-4.0,0.0,-12.0)
+rotation = Vector3(0.0,3.141592653590,0.0)
+[node name="walk_12" parent="." instance=ExtResource("walk")]
+position = Vector3(-4.0,0.0,-4.0)
+rotation = Vector3(0.0,3.141592653590,0.0)
+[node name="walk_13" parent="." instance=ExtResource("walk")]
+position = Vector3(-4.0,0.0,-8.0)
+rotation = Vector3(0.0,3.141592653590,0.0)
+[node name="walk_14" parent="." instance=ExtResource("walk")]
+position = Vector3(-4.0,0.0,-12.0)
+rotation = Vector3(0.0,3.141592653590,0.0)
+[node name="frontage_15" parent="." instance=ExtResource("frontage")]
+position = Vector3(6.0,0.1,-12.0)
+rotation = Vector3(0.0,-1.570796326795,0.0)
+[node name="frontage_16" parent="." instance=ExtResource("frontage")]
+position = Vector3(6.0,0.1,-8.0)
+rotation = Vector3(0.0,-1.570796326795,0.0)
+[node name="frontage_17" parent="." instance=ExtResource("frontage")]
+position = Vector3(6.0,0.1,-4.0)
+rotation = Vector3(0.0,-1.570796326795,0.0)
+[node name="frontage_18" parent="." instance=ExtResource("frontage")]
+position = Vector3(-6.0,0.1,0.0)
+rotation = Vector3(0.0,1.570796326795,0.0)
+[node name="frontage_19" parent="." instance=ExtResource("frontage")]
+position = Vector3(-6.0,0.1,-4.0)
+rotation = Vector3(0.0,1.570796326795,0.0)
+[node name="frontage_20" parent="." instance=ExtResource("frontage")]
+position = Vector3(-6.0,0.1,-8.0)
+rotation = Vector3(0.0,1.570796326795,0.0)
+[node name="frontage_21" parent="." instance=ExtResource("frontage")]
+position = Vector3(-6.0,0.0,-12.0)
+rotation = Vector3(0.0,0.000000000000,0.0)
+[node name="frontage_22" parent="." instance=ExtResource("frontage")]
+position = Vector3(-2.0,0.0,-12.0)
+rotation = Vector3(0.0,0.000000000000,0.0)
+[node name="frontage_23" parent="." instance=ExtResource("frontage")]
+position = Vector3(2.0,0.0,-12.0)
+rotation = Vector3(0.0,0.000000000000,0.0)

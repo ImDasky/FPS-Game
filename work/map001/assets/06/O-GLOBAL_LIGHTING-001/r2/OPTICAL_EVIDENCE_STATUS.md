@@ -1,0 +1,5 @@
+# Optical evidence status — follow this first
+
+The native R2 environment resource is unchanged and passed both recorded original-receiver headless validation runs. The original offline R1/R2 first court views are **invalid renderer-reconstruction controls**, because the Blender custom-normal transfer had been encoded before the required smooth flags. They are preserved for audit, and an earlier scoped brightness preference based on those incorrect pixels is withdrawn.
+
+Use the later `optical-replay-verified-normals/` evidence. That source replay verifies all actual receiving normals with disclosed measured tolerances and retains independent before/after corner-normal diagnostics. It does not modify any real Godot donor or scene. Even correctly reconstructed offline ray traces do not establish Godot framebuffer rendering, optional contact-occlusion quality/cost, target GPU performance, or map-quality acceptance. Only the integration owner may change the actual project status or branch publication.
