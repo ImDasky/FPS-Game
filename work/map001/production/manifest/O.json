@@ -1658,21 +1658,20 @@
   },
   {
     "id": "O-GLOBAL_LIGHTING-001",
-    "asset_name": "global lighting — distinct production slot 1",
+    "asset_name": "Neutral overcast courtyard daylight profile",
     "category": "O",
     "subcategory": "global-lighting",
     "map": "Map_001",
     "baseline": true,
-    "description": "Reserve a distinct global lighting configuration with a different physical function, construction or setting. Specify the exact non-duplicate design and reference before assignment.",
+    "description": "Godot Environment resource using existing pipeline, original representative receiving scenes and contrast/exposure comparisons; actual GPU/GI not implied, no global replacement without fit.",
     "assigned_agent": "06",
     "priority": 2,
     "dependencies": [
-      "MAP001-FOUNDATION-PROVISIONAL",
-      "NON_DUPLICATE_VARIANT_BRIEF"
+      "MAP001-FOUNDATION-PROVISIONAL"
     ],
-    "technical_specifications": "Godot native light, controlled exposure and contrast; renderer-specific capability; in-engine visual review required.",
+    "technical_specifications": "Godot native light, controlled exposure and contrast; renderer-specific capability; in-engine visual review required. Source production brief only: Godot Environment resource using existing pipeline, original representative receiving scenes and contrast/exposure comparisons; actual GPU/GI not implied, no global replacement without fit.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "READY",
     "expected_deliverables": [
       "editable source and engine-compatible output where applicable",
       "real preview evidence",
@@ -1688,7 +1687,13 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
+    "review_history": [
+      {
+        "at": "2026-12-28T15:51Z",
+        "event": "READY",
+        "note": "Distinct independent scope defined; foundation convention available; no claim source acquired or asset produced."
+      }
+    ],
     "source_paths": [],
     "production_paths": [],
     "texture_dependencies": [],
