@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" load_steps=6 format=3]
+[ext_resource type="Texture2D" path="res://Map001/Shared/RegisteredFinishes/K-METAL-001/TEX_URB_Zinc_Weathered_001_BaseColor.png" id="BaseColor"]
+[ext_resource type="Texture2D" path="res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png" id="NormalGL"]
+[ext_resource type="Texture2D" path="res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_Roughness.png" id="Roughness"]
+[ext_resource type="Texture2D" path="res://Map001/Shared/RegisteredFinishes/K-METAL-001/TEX_URB_Zinc_Weathered_001_Metallic.png" id="Metallic"]
+[ext_resource type="Texture2D" path="res://Map001/Shared/RegisteredFinishes/K-METAL-001/TEX_URB_Zinc_Weathered_001_AO.png" id="AO"]
+[resource]
+resource_name = "Project zinc: rolled edges and underside; actual spun cap geometry"
+albedo_color = Color(1,1,1,1)
+roughness = 1.0
+metallic = 1.0
+texture_filter = 5
+albedo_texture = ExtResource("BaseColor")
+roughness_texture = ExtResource("Roughness")
+normal_enabled = true
+normal_scale = 0.69
+normal_texture = ExtResource("NormalGL")
+ao_enabled = true
+ao_light_affect = 0.0
+ao_texture = ExtResource("AO")
+metallic_texture = ExtResource("Metallic")
