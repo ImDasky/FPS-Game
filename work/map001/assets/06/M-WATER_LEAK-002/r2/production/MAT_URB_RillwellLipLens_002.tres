@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3]
+[ext_resource type="Shader" path="rillwell-lens.gdshader" id="shader"]
+[ext_resource type="Texture2D" path="../../../../03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_BaseColor.png" id="stock"]
+[resource]
+resource_local_to_scene = true
+resource_name = "Rillwell / attached water meniscus"
+render_priority = 2
+shader = ExtResource("shader")
+shader_parameter/mineral_color = ExtResource("stock")

@@ -1,0 +1,28 @@
+[gd_scene load_steps=6 format=3]
+[ext_resource type="Script" path="RillwellLens.gd" id="behavior"]
+[ext_resource type="Material" path="../../r1/production/MAT_URB_RillwellSillWater_002.tres" id="water"]
+[ext_resource type="ArrayMesh" path="../../r1/production/SM_URB_RillwellContactSheet_002.res" id="surface"]
+[ext_resource type="Material" path="MAT_URB_RillwellLipLens_002.tres" id="lip"]
+[ext_resource type="ArrayMesh" path="SM_URB_RillwellLipLens_002.res" id="lens"]
+[node name="RillwellPinnedSillTrickle" type="Node3D"]
+script = ExtResource("behavior")
+metadata/asset_id = "M-WATER_LEAK-002"
+metadata/role = "R2: the intact R1 trail with a real, joined, optically modeled lens temporarily pinned to the original Ashcombe chip."
+[node name="SillContact" type="MeshInstance3D" parent="."]
+position = Vector3(1.6,1.35,0.25)
+mesh = ExtResource("surface")
+material_override = ExtResource("water")
+cast_shadow = 0
+gi_mode = 0
+visibility_range_end = 5.6
+extra_cull_margin = 0.002
+[node name="PinLens" type="MeshInstance3D" parent="."]
+position = Vector3(1.6,1.35,0.25)
+mesh = ExtResource("lens")
+material_override = ExtResource("lip")
+cast_shadow = 0
+gi_mode = 0
+visibility_range_end = 4.05
+extra_cull_margin = 0.003
+[node name="Lifetime" type="Timer" parent="."]
+one_shot = true

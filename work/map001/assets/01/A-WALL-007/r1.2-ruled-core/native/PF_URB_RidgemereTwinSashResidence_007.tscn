@@ -1,0 +1,265 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="res://MAT_URB_Plaster_Painted_001.tres" id="paint"]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="cast"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Powder.tres" id="powder"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Buffer.tres" id="seal"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-WALL-006/MAT_URB_SeatedCommercialGlass_006.tres" id="glas"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-007/SM_URB_RidgemerePiercedRenderedShell_007.obj" id="NearPiercedRenderedShell"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-007/SM_URB_RidgemereThroatedSillsCharted_007.res" id="NearTwinWeatherSills"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-007/SM_URB_RidgemereOffsetWeatherHeads_007.obj" id="NearOffsetWeatherHeads"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-007/SM_URB_RidgemereTwinRebatedLiners_007.obj" id="NearTwinRebatedLiners"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-007/SM_URB_RidgemereSetbackSashLeaves_007.obj" id="NearSetbackSashLeaves"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-007/SM_URB_RidgemereFourRebatedWeathergaskets_007.obj" id="NearFourRebatedWeathergaskets"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-007/SM_URB_RidgemereFourRealPaneLights_007.obj" id="NearFourRealPaneLights"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-007/SM_URB_RidgemerePiercedRenderedShell_LOD1_007.obj" id="FarPiercedRenderedShell"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-007/SM_URB_RidgemereTwinWeatherSills_LOD1_007.obj" id="FarTwinWeatherSills"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-007/SM_URB_RidgemereOffsetWeatherHeads_LOD1_007.obj" id="FarOffsetWeatherHeads"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-007/SM_URB_RidgemereTwinRebatedLiners_LOD1_007.obj" id="FarTwinRebatedLiners"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-007/SM_URB_RidgemereSetbackSashLeaves_LOD1_007.obj" id="FarSetbackSashLeaves"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-007/SM_URB_RidgemereFourRebatedWeathergaskets_LOD1_007.obj" id="FarFourRebatedWeathergaskets"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-007/SM_URB_RidgemereFourRealPaneLights_LOD1_007.obj" id="FarFourRealPaneLights"]
+[sub_resource type="BoxShape3D" id="Base"]
+size = Vector3(4,0.914,0.25)
+[sub_resource type="BoxShape3D" id="Head"]
+size = Vector3(4,0.55,0.25)
+[sub_resource type="BoxShape3D" id="Pier0"]
+size = Vector3(1.02,1.536,0.25)
+[sub_resource type="BoxShape3D" id="Pier1"]
+size = Vector3(0.35,1.536,0.25)
+[sub_resource type="BoxShape3D" id="Pier2"]
+size = Vector3(1.11,1.536,0.25)
+[sub_resource type="BoxShape3D" id="West0Left"]
+size = Vector3(0.045,0.7465,0.024)
+[sub_resource type="BoxShape3D" id="West0Right"]
+size = Vector3(0.045,0.7465,0.024)
+[sub_resource type="BoxShape3D" id="West0Sill"]
+size = Vector3(0.532,0.045,0.024)
+[sub_resource type="BoxShape3D" id="West0Head"]
+size = Vector3(0.532,0.045,0.024)
+[sub_resource type="BoxShape3D" id="West0Glass"]
+size = Vector3(0.535,0.6595,0.0058)
+[sub_resource type="BoxShape3D" id="West1Left"]
+size = Vector3(0.045,0.707,0.024)
+[sub_resource type="BoxShape3D" id="West1Right"]
+size = Vector3(0.045,0.707,0.024)
+[sub_resource type="BoxShape3D" id="West1Sill"]
+size = Vector3(0.532,0.045,0.024)
+[sub_resource type="BoxShape3D" id="West1Head"]
+size = Vector3(0.532,0.045,0.024)
+[sub_resource type="BoxShape3D" id="West1Glass"]
+size = Vector3(0.535,0.62,0.0058)
+[sub_resource type="BoxShape3D" id="WestBackLeft"]
+size = Vector3(0.043,1.488,0.045)
+[sub_resource type="BoxShape3D" id="WestBackRight"]
+size = Vector3(0.043,1.488,0.045)
+[sub_resource type="BoxShape3D" id="WestBackSill"]
+size = Vector3(0.62,0.043,0.045)
+[sub_resource type="BoxShape3D" id="WestBackHead"]
+size = Vector3(0.62,0.043,0.045)
+[sub_resource type="BoxShape3D" id="WestCastSeat"]
+size = Vector3(0.898,0.049,0.177)
+[sub_resource type="BoxShape3D" id="East0Left"]
+size = Vector3(0.045,0.7465,0.024)
+[sub_resource type="BoxShape3D" id="East0Right"]
+size = Vector3(0.045,0.7465,0.024)
+[sub_resource type="BoxShape3D" id="East0Sill"]
+size = Vector3(0.532,0.045,0.024)
+[sub_resource type="BoxShape3D" id="East0Head"]
+size = Vector3(0.532,0.045,0.024)
+[sub_resource type="BoxShape3D" id="East0Glass"]
+size = Vector3(0.535,0.6595,0.0058)
+[sub_resource type="BoxShape3D" id="East1Left"]
+size = Vector3(0.045,0.707,0.024)
+[sub_resource type="BoxShape3D" id="East1Right"]
+size = Vector3(0.045,0.707,0.024)
+[sub_resource type="BoxShape3D" id="East1Sill"]
+size = Vector3(0.532,0.045,0.024)
+[sub_resource type="BoxShape3D" id="East1Head"]
+size = Vector3(0.532,0.045,0.024)
+[sub_resource type="BoxShape3D" id="East1Glass"]
+size = Vector3(0.535,0.62,0.0058)
+[sub_resource type="BoxShape3D" id="EastBackLeft"]
+size = Vector3(0.043,1.488,0.045)
+[sub_resource type="BoxShape3D" id="EastBackRight"]
+size = Vector3(0.043,1.488,0.045)
+[sub_resource type="BoxShape3D" id="EastBackSill"]
+size = Vector3(0.62,0.043,0.045)
+[sub_resource type="BoxShape3D" id="EastBackHead"]
+size = Vector3(0.62,0.043,0.045)
+[sub_resource type="BoxShape3D" id="EastCastSeat"]
+size = Vector3(0.898,0.049,0.177)
+[node name="RidgemereTwoSashWall" type="Node3D"]
+metadata/asset_id = "A-WALL-007"
+metadata/usage = "Static two-sash residential facade; four independent pane proxies. No break replication or opening animation is implied."
+[node name="Near" type="Node3D" parent="."]
+[node name="PiercedRenderedShell" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("NearPiercedRenderedShell")
+material_override = ExtResource("paint")
+visibility_range_end = 12.0
+[node name="TwinWeatherSills" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("NearTwinWeatherSills")
+material_override = ExtResource("cast")
+visibility_range_end = 12.0
+[node name="OffsetWeatherHeads" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("NearOffsetWeatherHeads")
+material_override = ExtResource("paint")
+visibility_range_end = 12.0
+[node name="TwinRebatedLiners" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("NearTwinRebatedLiners")
+material_override = ExtResource("powder")
+visibility_range_end = 12.0
+[node name="SetbackSashLeaves" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("NearSetbackSashLeaves")
+material_override = ExtResource("powder")
+visibility_range_end = 12.0
+[node name="FourRebatedWeathergaskets" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("NearFourRebatedWeathergaskets")
+material_override = ExtResource("seal")
+visibility_range_end = 12.0
+[node name="FourRealPaneLights" type="MeshInstance3D" parent="Near"]
+mesh = ExtResource("NearFourRealPaneLights")
+material_override = ExtResource("glas")
+visibility_range_end = 12.0
+[node name="Far" type="Node3D" parent="."]
+[node name="PiercedRenderedShell" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("FarPiercedRenderedShell")
+material_override = ExtResource("paint")
+visibility_range_begin = 12.0
+[node name="TwinWeatherSills" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("FarTwinWeatherSills")
+material_override = ExtResource("cast")
+visibility_range_begin = 12.0
+[node name="OffsetWeatherHeads" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("FarOffsetWeatherHeads")
+material_override = ExtResource("paint")
+visibility_range_begin = 12.0
+[node name="TwinRebatedLiners" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("FarTwinRebatedLiners")
+material_override = ExtResource("powder")
+visibility_range_begin = 12.0
+[node name="SetbackSashLeaves" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("FarSetbackSashLeaves")
+material_override = ExtResource("powder")
+visibility_range_begin = 12.0
+[node name="FourRebatedWeathergaskets" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("FarFourRebatedWeathergaskets")
+material_override = ExtResource("seal")
+visibility_range_begin = 12.0
+[node name="FourRealPaneLights" type="MeshInstance3D" parent="Far"]
+mesh = ExtResource("FarFourRealPaneLights")
+material_override = ExtResource("glas")
+visibility_range_begin = 12.0
+[node name="Masonry" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="Base" type="CollisionShape3D" parent="Masonry"]
+position = Vector3(2,0.457,0.125)
+shape = SubResource("Base")
+[node name="Head" type="CollisionShape3D" parent="Masonry"]
+position = Vector3(2,2.725,0.125)
+shape = SubResource("Head")
+[node name="Pier0" type="CollisionShape3D" parent="Masonry"]
+position = Vector3(0.51,1.682,0.125)
+shape = SubResource("Pier0")
+[node name="Pier1" type="CollisionShape3D" parent="Masonry"]
+position = Vector3(1.955,1.682,0.125)
+shape = SubResource("Pier1")
+[node name="Pier2" type="CollisionShape3D" parent="Masonry"]
+position = Vector3(3.445,1.682,0.125)
+shape = SubResource("Pier2")
+[node name="WestCastSeat" type="CollisionShape3D" parent="Masonry"]
+position = Vector3(1.404,0.9025,0.2405)
+shape = SubResource("WestCastSeat")
+[node name="EastCastSeat" type="CollisionShape3D" parent="Masonry"]
+position = Vector3(2.508,0.9025,0.2405)
+shape = SubResource("EastCastSeat")
+[node name="SashHardware" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="West0Left" type="CollisionShape3D" parent="SashHardware"]
+position = Vector3(1.1115,1.34575,0.148)
+shape = SubResource("West0Left")
+[node name="West0Right" type="CollisionShape3D" parent="SashHardware"]
+position = Vector3(1.6885,1.34575,0.148)
+shape = SubResource("West0Right")
+[node name="West0Sill" type="CollisionShape3D" parent="SashHardware"]
+position = Vector3(1.4,0.995,0.148)
+shape = SubResource("West0Sill")
+[node name="West0Head" type="CollisionShape3D" parent="SashHardware"]
+position = Vector3(1.4,1.6965,0.148)
+shape = SubResource("West0Head")
+[node name="West1Left" type="CollisionShape3D" parent="SashHardware"]
+position = Vector3(1.1115,2.0365,0.111)
+shape = SubResource("West1Left")
+[node name="West1Right" type="CollisionShape3D" parent="SashHardware"]
+position = Vector3(1.6885,2.0365,0.111)
+shape = SubResource("West1Right")
+[node name="West1Sill" type="CollisionShape3D" parent="SashHardware"]
+position = Vector3(1.4,1.7055,0.111)
+shape = SubResource("West1Sill")
+[node name="West1Head" type="CollisionShape3D" parent="SashHardware"]
+position = Vector3(1.4,2.3675,0.111)
+shape = SubResource("West1Head")
+[node name="WestBackLeft" type="CollisionShape3D" parent="SashHardware"]
+position = Vector3(1.0685,1.682,0.1265)
+shape = SubResource("WestBackLeft")
+[node name="WestBackRight" type="CollisionShape3D" parent="SashHardware"]
+position = Vector3(1.7315,1.682,0.1265)
+shape = SubResource("WestBackRight")
+[node name="WestBackSill" type="CollisionShape3D" parent="SashHardware"]
+position = Vector3(1.4,0.9595,0.1265)
+shape = SubResource("WestBackSill")
+[node name="WestBackHead" type="CollisionShape3D" parent="SashHardware"]
+position = Vector3(1.4,2.4045,0.1265)
+shape = SubResource("WestBackHead")
+[node name="East0Left" type="CollisionShape3D" parent="SashHardware"]
+position = Vector3(2.2215,1.34575,0.148)
+shape = SubResource("East0Left")
+[node name="East0Right" type="CollisionShape3D" parent="SashHardware"]
+position = Vector3(2.7985,1.34575,0.148)
+shape = SubResource("East0Right")
+[node name="East0Sill" type="CollisionShape3D" parent="SashHardware"]
+position = Vector3(2.51,0.995,0.148)
+shape = SubResource("East0Sill")
+[node name="East0Head" type="CollisionShape3D" parent="SashHardware"]
+position = Vector3(2.51,1.6965,0.148)
+shape = SubResource("East0Head")
+[node name="East1Left" type="CollisionShape3D" parent="SashHardware"]
+position = Vector3(2.2215,2.0365,0.111)
+shape = SubResource("East1Left")
+[node name="East1Right" type="CollisionShape3D" parent="SashHardware"]
+position = Vector3(2.7985,2.0365,0.111)
+shape = SubResource("East1Right")
+[node name="East1Sill" type="CollisionShape3D" parent="SashHardware"]
+position = Vector3(2.51,1.7055,0.111)
+shape = SubResource("East1Sill")
+[node name="East1Head" type="CollisionShape3D" parent="SashHardware"]
+position = Vector3(2.51,2.3675,0.111)
+shape = SubResource("East1Head")
+[node name="EastBackLeft" type="CollisionShape3D" parent="SashHardware"]
+position = Vector3(2.1785,1.682,0.1265)
+shape = SubResource("EastBackLeft")
+[node name="EastBackRight" type="CollisionShape3D" parent="SashHardware"]
+position = Vector3(2.8415,1.682,0.1265)
+shape = SubResource("EastBackRight")
+[node name="EastBackSill" type="CollisionShape3D" parent="SashHardware"]
+position = Vector3(2.51,0.9595,0.1265)
+shape = SubResource("EastBackSill")
+[node name="EastBackHead" type="CollisionShape3D" parent="SashHardware"]
+position = Vector3(2.51,2.4045,0.1265)
+shape = SubResource("EastBackHead")
+[node name="Glazing" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="West0Glass" type="CollisionShape3D" parent="Glazing"]
+position = Vector3(1.4,1.34575,0.1469)
+shape = SubResource("West0Glass")
+[node name="West1Glass" type="CollisionShape3D" parent="Glazing"]
+position = Vector3(1.4,2.0365,0.1099)
+shape = SubResource("West1Glass")
+[node name="East0Glass" type="CollisionShape3D" parent="Glazing"]
+position = Vector3(2.51,1.34575,0.1469)
+shape = SubResource("East0Glass")
+[node name="East1Glass" type="CollisionShape3D" parent="Glazing"]
+position = Vector3(2.51,2.0365,0.1099)
+shape = SubResource("East1Glass")

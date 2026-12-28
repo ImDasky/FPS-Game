@@ -1,0 +1,65 @@
+{
+  "renderer": "Blender Cycles CPU; neutral original sky and sun, original parent source, actual new closed cap geometry, no photoshopped glint. Renderer source approximation, not Godot viewport. Region path-traced at same native project coordinates as authentic earlier R1 frame.",
+  "shots": [
+    {
+      "name": "eye",
+      "phase": 0.68,
+      "fill_fraction": 1.0,
+      "source_camera": [
+        [
+          1.82,
+          1.62,
+          0.93
+        ],
+        [
+          1.59,
+          1.37,
+          0.24
+        ],
+        31.5
+      ],
+      "full_camera_px": [
+        816,
+        480
+      ],
+      "crop_xyxy_bottom_origin": [
+        372,
+        200,
+        409,
+        239
+      ],
+      "physical_new_patch": "eye-registered-lens.png",
+      "spp": 96
+    },
+    {
+      "name": "grazing",
+      "phase": 0.68,
+      "fill_fraction": 1.0,
+      "source_camera": [
+        [
+          1.88,
+          1.455,
+          0.555
+        ],
+        [
+          1.604,
+          1.363,
+          0.265
+        ],
+        46.0
+      ],
+      "full_camera_px": [
+        816,
+        480
+      ],
+      "crop_xyxy_bottom_origin": [
+        274,
+        224,
+        329,
+        275
+      ],
+      "physical_new_patch": "grazing-registered-lens.png",
+      "spp": 96
+    }
+  ]
+}
