@@ -1,0 +1,70 @@
+{
+  "summary": "All eight retained native Godot OBJ imports use U,1-V relative to the original Wavefront. The renderer's shared native\u2192Blender conversion flips V back. Passing U,V directly to it was a diagnostic-only material mirror. All source meshes and game materials remain byte-for-byte unchanged.",
+  "scope": "No GPU raster result or historical screenshot identity implied.",
+  "tier_checks": {
+    "IndependentPost-Far": {
+      "native_vertices": 274,
+      "matched": 274,
+      "max_registered_uv_error": 4.3396949767959825e-05,
+      "median_registered_uv_error": 3.3366680145086036e-05,
+      "wrong_original_V_residual_above_0_02": 274,
+      "wrong_original_V_median_error": 0.787466633319855
+    },
+    "IndependentPost-Near": {
+      "native_vertices": 1098,
+      "matched": 1098,
+      "max_registered_uv_error": 4.5599937438967064e-05,
+      "median_registered_uv_error": 2.827798767102152e-05,
+      "wrong_original_V_residual_above_0_02": 1088,
+      "wrong_original_V_median_error": 0.6141523035820009
+    },
+    "Pickets-Far": {
+      "native_vertices": 1550,
+      "matched": 1550,
+      "max_registered_uv_error": 0.00015763016357039916,
+      "median_registered_uv_error": 7.838746643007433e-05,
+      "wrong_original_V_residual_above_0_02": 1550,
+      "wrong_original_V_median_error": 3.44799728106537
+    },
+    "Pickets-Near": {
+      "native_vertices": 7272,
+      "matched": 7272,
+      "max_registered_uv_error": 0.0001580129222870097,
+      "median_registered_uv_error": 8.099425392199544e-05,
+      "wrong_original_V_residual_above_0_02": 7272,
+      "wrong_original_V_median_error": 3.4326640209549
+    },
+    "PiercedRails-Far": {
+      "native_vertices": 1120,
+      "matched": 1120,
+      "max_registered_uv_error": 0.00016257131653008017,
+      "median_registered_uv_error": 7.716711730987313e-05,
+      "wrong_original_V_residual_above_0_02": 1060,
+      "wrong_original_V_median_error": 0.30125094413757303
+    },
+    "PiercedRails-Near": {
+      "native_vertices": 2416,
+      "matched": 2416,
+      "max_registered_uv_error": 0.00016257131653008017,
+      "median_registered_uv_error": 0.0001016319519000497,
+      "wrong_original_V_residual_above_0_02": 2382,
+      "wrong_original_V_median_error": 0.2504365559871671
+    },
+    "ShoePins-Far": {
+      "native_vertices": 248,
+      "matched": 248,
+      "max_registered_uv_error": 4.259024848901616e-05,
+      "median_registered_uv_error": 2.295809783853242e-05,
+      "wrong_original_V_residual_above_0_02": 248,
+      "wrong_original_V_median_error": 0.3794617268650055
+    },
+    "ShoePins-Near": {
+      "native_vertices": 872,
+      "matched": 872,
+      "max_registered_uv_error": 4.204860381995523e-05,
+      "median_registered_uv_error": 2.569498615101473e-05,
+      "wrong_original_V_residual_above_0_02": 872,
+      "wrong_original_V_median_error": 0.579568680876923
+    }
+  }
+}
