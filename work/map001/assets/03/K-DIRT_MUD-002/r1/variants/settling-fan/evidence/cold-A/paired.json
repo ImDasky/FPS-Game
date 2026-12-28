@@ -1,0 +1,50 @@
+{
+  "asset": "Ashdown original versus R2 sediment fan, genuine native fields not flat photos",
+  "checks": {
+    "Distant deep fissures actually filled, not solely recolored": true,
+    "Distant unused original fringe geometrically unchanged to that tier's working tolerance": true,
+    "Far deep fissures actually filled, not solely recolored": true,
+    "Far unused original fringe geometrically unchanged to that tier's working tolerance": true,
+    "Near deep fissures actually filled, not solely recolored": true,
+    "Near unused original fringe geometrically unchanged to that tier's working tolerance": true,
+    "exposed real base remains byte-equivalent at almost all outside source UV samples": true,
+    "genuinely buried material at actual high deposited native photo sites": true,
+    "same asset slot & two distinct actual native materials": true
+  },
+  "failed": [],
+  "measurements": {
+    "Distant": {
+      "deep_fill_probes": 215,
+      "mean_absolute_delta_error_mm": 1.49827056424387,
+      "median_true_deposited_mm": 3.36049767129295,
+      "outside_p95_difference_mm": 0.454059967025728,
+      "wrong_texture_only_error_mm_per_point": 4.84847803073123
+    },
+    "Far": {
+      "deep_fill_probes": 215,
+      "mean_absolute_delta_error_mm": 0.634075747476531,
+      "median_true_deposited_mm": 3.94191007557718,
+      "outside_p95_difference_mm": 0.483442553877822,
+      "wrong_texture_only_error_mm_per_point": 4.84847803073123
+    },
+    "Near": {
+      "deep_fill_probes": 215,
+      "mean_absolute_delta_error_mm": 0.226284878406373,
+      "median_true_deposited_mm": 4.06482541106316,
+      "outside_p95_difference_mm": 0.155128833112897,
+      "wrong_texture_only_error_mm_per_point": 4.84847803073123
+    },
+    "actual_texture_coverage_probes": {
+      "by_group": {
+        "filling": 215,
+        "untouched": 215
+      },
+      "observed_as_expected": {
+        "filling": 215,
+        "untouched": 215
+      }
+    }
+  },
+  "passed": 9,
+  "total": 9
+}

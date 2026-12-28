@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="Script" path="Ternwell.gd" id="behavior"]
+[ext_resource type="Material" path="MAT_URB_TernwellFloorDust_003.tres" id="dust"]
+[ext_resource type="Mesh" path="SM_URB_TernwellDustQuads_003.res" id="positions"]
+[node name="TernwellSettledFloorDust" type="Node3D"]
+script = ExtResource("behavior")
+metadata/asset_id = "M-FLOATING_DUST-003"
+metadata/role = "54 real low-level dust-scatter origins registered against original Rowan A-FLOOR-001 near parquet. No global particle system."
+[node name="SettledPatch" type="MeshInstance3D" parent="."]
+mesh = ExtResource("positions")
+material_override = ExtResource("dust")
+cast_shadow = 0
+gi_mode = 0
+extra_cull_margin = 0.01
+visibility_range_end = 3.15
+[node name="Lifetime" type="Timer" parent="."]
+one_shot = true

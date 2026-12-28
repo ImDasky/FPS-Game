@@ -1,0 +1,362 @@
+{
+  "source": "Actual Cycles raw radiances mapped by renderer AgX; display sample medians, not photometric field lux or native GPU. Pixel points same physical source objects.",
+  "frames": [
+    {
+      "view": "sill",
+      "mode": "overcast",
+      "linear_source_sha256": "937b576fee9cc4f6d7517f98d69b892909eaf09cac135718eaba98fc12c39e5e",
+      "ray_probes_identical_to_unchanged_receiver": {
+        "near_cast": {
+          "pixel_xy": [
+            338,
+            255
+          ],
+          "original_object": "frontage_16/SM_URB_ThreeCastWeatherSills_006",
+          "surface_normal_B": [
+            -0.7999972105026245,
+            3.4968987705497057e-08,
+            -0.6000038385391235
+          ],
+          "world_point_B": [
+            5.678502559661865,
+            6.321681022644043,
+            1.405329942703247
+          ]
+        },
+        "paint_below": {
+          "pixel_xy": [
+            300,
+            360
+          ],
+          "original_object": "frontage_16/SM_URB_ThroughRibbonWall_006",
+          "surface_normal_B": [
+            -1.0,
+            4.371138828673793e-08,
+            0.0
+          ],
+          "world_point_B": [
+            5.75,
+            6.324201583862305,
+            1.2317453622817993
+          ]
+        },
+        "sill_top": {
+          "pixel_xy": [
+            380,
+            188
+          ],
+          "original_object": "frontage_16/SM_URB_ThreeCastWeatherSills_006",
+          "surface_normal_B": [
+            -1.0,
+            4.371138828673793e-08,
+            0.0
+          ],
+          "world_point_B": [
+            5.677999973297119,
+            6.301185607910156,
+            1.4449238777160645
+          ]
+        },
+        "frame_enamel": {
+          "pixel_xy": [
+            277,
+            112
+          ],
+          "original_object": "frontage_16/SM_URB_ThreeCastWeatherSills_006",
+          "surface_normal_B": [
+            -0.03256929665803909,
+            0.02446001023054123,
+            0.999170184135437
+          ],
+          "world_point_B": [
+            5.706895351409912,
+            6.342461585998535,
+            1.478549599647522
+          ]
+        }
+      },
+      "encoded_gain_data": [
+        {
+          "image": "sill-overcast-gain1.png",
+          "actual_sha256": "8e760685424dbab055ae5dceca8054861d75adb8f1f6334a3d04a40f00095f56",
+          "gain": 1.0,
+          "EV": 0.0,
+          "median_display_luma": 43.778200000000005,
+          "all_channel_luma_percentiles": [
+            16.851599999999998,
+            29.2728,
+            43.778200000000005,
+            58.2688,
+            68.337
+          ],
+          "clipped_pixels_any_channel": 0,
+          "dark_lt_15": 1928,
+          "registered_receiver_probe_medians": {
+            "near_cast": {
+              "actual_source_object": "frontage_16/SM_URB_ThreeCastWeatherSills_006",
+              "pixel_xy": [
+                338,
+                255
+              ],
+              "RGB8": [
+                37.0,
+                34.0,
+                28.0
+              ],
+              "luma_median_9x9": 34.34499999999999
+            },
+            "paint_below": {
+              "actual_source_object": "frontage_16/SM_URB_ThroughRibbonWall_006",
+              "pixel_xy": [
+                300,
+                360
+              ],
+              "RGB8": [
+                48.0,
+                45.0,
+                45.0
+              ],
+              "luma_median_9x9": 45.6378
+            },
+            "sill_top": {
+              "actual_source_object": "frontage_16/SM_URB_ThreeCastWeatherSills_006",
+              "pixel_xy": [
+                380,
+                188
+              ],
+              "RGB8": [
+                35.0,
+                31.0,
+                23.0
+              ],
+              "luma_median_9x9": 31.0602
+            },
+            "frame_enamel": {
+              "actual_source_object": "frontage_16/SM_URB_ThreeCastWeatherSills_006",
+              "pixel_xy": [
+                277,
+                112
+              ],
+              "RGB8": [
+                60.0,
+                55.0,
+                46.0
+              ],
+              "luma_median_9x9": 55.4854
+            }
+          }
+        },
+        {
+          "image": "sill-overcast-gain2.png",
+          "actual_sha256": "b55dc6f6dde1c240c99cedde4350b71c6eb1748a79efef9695c2187f367df375",
+          "gain": 2.0,
+          "EV": 1.0,
+          "median_display_luma": 72.9908,
+          "all_channel_luma_percentiles": [
+            32.629799999999996,
+            51.26879999999999,
+            72.9908,
+            94.05619999999999,
+            108.1926
+          ],
+          "clipped_pixels_any_channel": 0,
+          "dark_lt_15": 82,
+          "registered_receiver_probe_medians": {
+            "near_cast": {
+              "actual_source_object": "frontage_16/SM_URB_ThreeCastWeatherSills_006",
+              "pixel_xy": [
+                338,
+                255
+              ],
+              "RGB8": [
+                63.0,
+                58.0,
+                49.0
+              ],
+              "luma_median_9x9": 58.549600000000005
+            },
+            "paint_below": {
+              "actual_source_object": "frontage_16/SM_URB_ThroughRibbonWall_006",
+              "pixel_xy": [
+                300,
+                360
+              ],
+              "RGB8": [
+                79.0,
+                74.0,
+                74.0
+              ],
+              "luma_median_9x9": 75.063
+            },
+            "sill_top": {
+              "actual_source_object": "frontage_16/SM_URB_ThreeCastWeatherSills_006",
+              "pixel_xy": [
+                380,
+                188
+              ],
+              "RGB8": [
+                59.0,
+                53.0,
+                42.0
+              ],
+              "luma_median_9x9": 53.4092
+            },
+            "frame_enamel": {
+              "actual_source_object": "frontage_16/SM_URB_ThreeCastWeatherSills_006",
+              "pixel_xy": [
+                277,
+                112
+              ],
+              "RGB8": [
+                96.0,
+                90.0,
+                76.0
+              ],
+              "luma_median_9x9": 90.4774
+            }
+          }
+        },
+        {
+          "image": "sill-overcast-gain3.png",
+          "actual_sha256": "6d7c7b5966ebba20a2efa2304d3e3864f39edb5aff27a7059149de67b1c234d5",
+          "gain": 3.0,
+          "EV": 1.584962500721156,
+          "median_display_luma": 95.5456,
+          "all_channel_luma_percentiles": [
+            45.11919999999999,
+            68.68999999999998,
+            95.5456,
+            120.2648,
+            135.0522
+          ],
+          "clipped_pixels_any_channel": 0,
+          "dark_lt_15": 3,
+          "registered_receiver_probe_medians": {
+            "near_cast": {
+              "actual_source_object": "frontage_16/SM_URB_ThreeCastWeatherSills_006",
+              "pixel_xy": [
+                338,
+                255
+              ],
+              "RGB8": [
+                83.0,
+                77.0,
+                66.0
+              ],
+              "luma_median_9x9": 77.91860000000001
+            },
+            "paint_below": {
+              "actual_source_object": "frontage_16/SM_URB_ThroughRibbonWall_006",
+              "pixel_xy": [
+                300,
+                360
+              ],
+              "RGB8": [
+                104.0,
+                97.0,
+                97.0
+              ],
+              "luma_median_9x9": 98.48819999999999
+            },
+            "sill_top": {
+              "actual_source_object": "frontage_16/SM_URB_ThreeCastWeatherSills_006",
+              "pixel_xy": [
+                380,
+                188
+              ],
+              "RGB8": [
+                79.0,
+                71.0,
+                57.0
+              ],
+              "luma_median_9x9": 71.69
+            },
+            "frame_enamel": {
+              "actual_source_object": "frontage_16/SM_URB_ThreeCastWeatherSills_006",
+              "pixel_xy": [
+                277,
+                112
+              ],
+              "RGB8": [
+                122.0,
+                116.0,
+                100.0
+              ],
+              "luma_median_9x9": 116.333
+            }
+          }
+        },
+        {
+          "image": "sill-overcast-gain4.png",
+          "actual_sha256": "35e12b7cc23c8e54ed2bd961fe27177727c8c3b33937ad56a9928e4d3bb2006b",
+          "gain": 4.0,
+          "EV": 2.0,
+          "median_display_luma": 114.33299999999998,
+          "all_channel_luma_percentiles": [
+            56.047,
+            83.824,
+            114.33299999999998,
+            139.1926,
+            152.84359999999998
+          ],
+          "clipped_pixels_any_channel": 0,
+          "dark_lt_15": 0,
+          "registered_receiver_probe_medians": {
+            "near_cast": {
+              "actual_source_object": "frontage_16/SM_URB_ThreeCastWeatherSills_006",
+              "pixel_xy": [
+                338,
+                255
+              ],
+              "RGB8": [
+                101.0,
+                93.0,
+                81.0
+              ],
+              "luma_median_9x9": 94.3438
+            },
+            "paint_below": {
+              "actual_source_object": "frontage_16/SM_URB_ThroughRibbonWall_006",
+              "pixel_xy": [
+                300,
+                360
+              ],
+              "RGB8": [
+                123.0,
+                116.0,
+                116.0
+              ],
+              "luma_median_9x9": 117.4882
+            },
+            "sill_top": {
+              "actual_source_object": "frontage_16/SM_URB_ThreeCastWeatherSills_006",
+              "pixel_xy": [
+                380,
+                188
+              ],
+              "RGB8": [
+                95.0,
+                87.0,
+                71.0
+              ],
+              "luma_median_9x9": 87.4012
+            },
+            "frame_enamel": {
+              "actual_source_object": "frontage_16/SM_URB_ThreeCastWeatherSills_006",
+              "pixel_xy": [
+                277,
+                112
+              ],
+              "RGB8": [
+                141.0,
+                135.0,
+                120.0
+              ],
+              "luma_median_9x9": 135.40519999999998
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

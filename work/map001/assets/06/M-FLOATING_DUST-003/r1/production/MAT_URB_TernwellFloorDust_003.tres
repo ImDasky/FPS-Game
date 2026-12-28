@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+[ext_resource type="Shader" path="ternwell.gdshader" id="dust"]
+[resource]
+resource_name = "Ternwell / actual floor boundary-layer dust scattering approximate"
+resource_local_to_scene = true
+shader = ExtResource("dust")
+shader_parameter/intensity = 0.64
+shader_parameter/cycle_s = 8.7
+shader_parameter/phase_bias = 0.0
+shader_parameter/hold_phase = -1.0
+shader_parameter/motion_scale = 1.0
