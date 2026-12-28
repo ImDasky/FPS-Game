@@ -1,0 +1,384 @@
+{
+  "checks": [
+    {
+      "check": "original Godot prefab",
+      "pass": true
+    },
+    {
+      "check": "exact asset ID + two tiers",
+      "pass": true
+    },
+    {
+      "check": "static inert decoration not gameplay obstacle",
+      "pass": true
+    },
+    {
+      "check": "Near finite positions normals UV and tangents",
+      "pass": true
+    },
+    {
+      "check": "Near source triangle count",
+      "pass": true
+    },
+    {
+      "check": "Near geometry scale",
+      "pass": true
+    },
+    {
+      "check": "Near true range",
+      "pass": true
+    },
+    {
+      "check": "Near shared genuine scan-sampled PBR",
+      "pass": true
+    },
+    {
+      "check": "Near physically separate lower/upper source surfaces at stations",
+      "pass": true
+    },
+    {
+      "check": "Near flattened wrong negative control cannot pass gauge",
+      "pass": true
+    },
+    {
+      "check": "Near actual original visible and physical continuous sidewalk seat",
+      "pass": true
+    },
+    {
+      "check": "Near 4mm floating negative rejected",
+      "pass": true
+    },
+    {
+      "check": "Near longitudinal UV assigned only to actual selected upper-shear triangles",
+      "pass": true
+    },
+    {
+      "check": "Near old upper break has zero transverse faces using long-fibre UV (negative control)",
+      "pass": true
+    },
+    {
+      "check": "Near upper_ribbon material/void measured on imported mesh",
+      "pass": true
+    },
+    {
+      "check": "Near upper_ribbon the OTHER unmodified/revised mesh has the opposite occupancy",
+      "pass": true
+    },
+    {
+      "check": "Near upper_loss material/void measured on imported mesh",
+      "pass": true
+    },
+    {
+      "check": "Near upper_loss the OTHER unmodified/revised mesh has the opposite occupancy",
+      "pass": true
+    },
+    {
+      "check": "Near lower_ribbon material/void measured on imported mesh",
+      "pass": true
+    },
+    {
+      "check": "Near lower_ribbon the OTHER unmodified/revised mesh has the opposite occupancy",
+      "pass": true
+    },
+    {
+      "check": "Near lower_loss material/void measured on imported mesh",
+      "pass": true
+    },
+    {
+      "check": "Near lower_loss the OTHER unmodified/revised mesh has the opposite occupancy",
+      "pass": true
+    },
+    {
+      "check": "Near unchanged exact R4 material object",
+      "pass": true
+    },
+    {
+      "check": "Near candidate changed real geometry, not just color or node name",
+      "pass": true
+    },
+    {
+      "check": "Far finite positions normals UV and tangents",
+      "pass": true
+    },
+    {
+      "check": "Far source triangle count",
+      "pass": true
+    },
+    {
+      "check": "Far geometry scale",
+      "pass": true
+    },
+    {
+      "check": "Far true range",
+      "pass": true
+    },
+    {
+      "check": "Far shared genuine scan-sampled PBR",
+      "pass": true
+    },
+    {
+      "check": "Far physically separate lower/upper source surfaces at stations",
+      "pass": true
+    },
+    {
+      "check": "Far flattened wrong negative control cannot pass gauge",
+      "pass": true
+    },
+    {
+      "check": "Far actual original visible and physical continuous sidewalk seat",
+      "pass": true
+    },
+    {
+      "check": "Far 4mm floating negative rejected",
+      "pass": true
+    },
+    {
+      "check": "Far longitudinal UV assigned only to actual selected upper-shear triangles",
+      "pass": true
+    },
+    {
+      "check": "Far old upper break has zero transverse faces using long-fibre UV (negative control)",
+      "pass": true
+    },
+    {
+      "check": "Far upper_ribbon material/void measured on imported mesh",
+      "pass": true
+    },
+    {
+      "check": "Far upper_ribbon the OTHER unmodified/revised mesh has the opposite occupancy",
+      "pass": true
+    },
+    {
+      "check": "Far upper_loss material/void measured on imported mesh",
+      "pass": true
+    },
+    {
+      "check": "Far upper_loss the OTHER unmodified/revised mesh has the opposite occupancy",
+      "pass": true
+    },
+    {
+      "check": "Far lower_ribbon material/void measured on imported mesh",
+      "pass": true
+    },
+    {
+      "check": "Far lower_ribbon the OTHER unmodified/revised mesh has the opposite occupancy",
+      "pass": true
+    },
+    {
+      "check": "Far lower_loss material/void measured on imported mesh",
+      "pass": true
+    },
+    {
+      "check": "Far lower_loss the OTHER unmodified/revised mesh has the opposite occupancy",
+      "pass": true
+    },
+    {
+      "check": "Far unchanged exact R4 material object",
+      "pass": true
+    },
+    {
+      "check": "Far candidate changed real geometry, not just color or node name",
+      "pass": true
+    }
+  ],
+  "count": 45,
+  "engine": "4.8-stable (official)",
+  "failed": [],
+  "measured": {
+    "Far": {
+      "actual_arrays_bytes": 214296,
+      "long_fiber_upper_shear_triangles": 35,
+      "receiver": [
+        -0.0299999993294477,
+        0.100000001490116
+      ],
+      "runout_contrasts": [
+        {
+          "largest_height_error_um": 5.68043265898599,
+          "passing": 7,
+          "probes": 7,
+          "region": "upper_ribbon"
+        },
+        {
+          "largest_height_error_um": 6.05211016375257,
+          "passing": 7,
+          "probes": 7,
+          "region": "upper_loss"
+        },
+        {
+          "largest_height_error_um": 3.17815112543113,
+          "passing": 7,
+          "probes": 7,
+          "region": "lower_ribbon"
+        },
+        {
+          "largest_height_error_um": 2.21360872441206,
+          "passing": 7,
+          "probes": 7,
+          "region": "lower_loss"
+        }
+      ],
+      "sections": [
+        {
+          "error_um": 0.596229214586824,
+          "lower_mm": 4.6679512384741,
+          "upper_mm": 12.1837334295191
+        },
+        {
+          "error_um": 0.465954769309461,
+          "lower_mm": 3.68725426234706,
+          "upper_mm": 11.4369464114066
+        },
+        {
+          "error_um": 0.748087359028066,
+          "lower_mm": 4.10706614806431,
+          "upper_mm": 11.9018066788941
+        },
+        {
+          "error_um": 0.467327010028953,
+          "lower_mm": 0.989869043406984,
+          "upper_mm": 8.58035247428633
+        },
+        {
+          "error_um": 0.377044123605133,
+          "lower_mm": 0.306617836979524,
+          "upper_mm": 8.09650905999023
+        },
+        {
+          "error_um": 0.359022364081196,
+          "lower_mm": 0.710481371860601,
+          "upper_mm": 8.61411207875523
+        },
+        {
+          "error_um": 0.402161501386958,
+          "lower_mm": 1.00130871777189,
+          "upper_mm": 9.0452969284539
+        },
+        {
+          "error_um": 0.361011945129936,
+          "lower_mm": 0.60362655188175,
+          "upper_mm": 8.26850661642831
+        },
+        {
+          "error_um": 0.0499427736267571,
+          "lower_mm": 1.07116107230138,
+          "upper_mm": 8.83467493252115
+        },
+        {
+          "error_um": 0.65736682057331,
+          "lower_mm": 9.58494596421248,
+          "upper_mm": 16.2787432206165
+        },
+        {
+          "error_um": 0.811123276385495,
+          "lower_mm": 9.09233809311104,
+          "upper_mm": 15.6939770992911
+        },
+        {
+          "error_um": 0.253691405115858,
+          "lower_mm": 9.76971647651262,
+          "upper_mm": 16.4747748700269
+        }
+      ],
+      "triangles": 5486
+    },
+    "Near": {
+      "actual_arrays_bytes": 395136,
+      "long_fiber_upper_shear_triangles": 56,
+      "receiver": [
+        -0.0299999993294477,
+        0.100000001490116
+      ],
+      "runout_contrasts": [
+        {
+          "largest_height_error_um": 19.4459316072843,
+          "passing": 7,
+          "probes": 7,
+          "region": "upper_ribbon"
+        },
+        {
+          "largest_height_error_um": 4.61484081012986,
+          "passing": 7,
+          "probes": 7,
+          "region": "upper_loss"
+        },
+        {
+          "largest_height_error_um": 26.6308391459191,
+          "passing": 7,
+          "probes": 7,
+          "region": "lower_ribbon"
+        },
+        {
+          "largest_height_error_um": 4.60171930530967,
+          "passing": 7,
+          "probes": 7,
+          "region": "lower_loss"
+        }
+      ],
+      "sections": [
+        {
+          "error_um": 0.662663242632922,
+          "lower_mm": 4.66645532473125,
+          "upper_mm": 12.1743663233963
+        },
+        {
+          "error_um": 0.55565015257171,
+          "lower_mm": 3.68319394579795,
+          "upper_mm": 11.5063096033231
+        },
+        {
+          "error_um": 0.638380013302797,
+          "lower_mm": 4.10266582417878,
+          "upper_mm": 11.9752464087583
+        },
+        {
+          "error_um": 0.510493676155735,
+          "lower_mm": 0.982070194406714,
+          "upper_mm": 8.59222047824489
+        },
+        {
+          "error_um": 0.553053807552523,
+          "lower_mm": 0.299951365400254,
+          "upper_mm": 8.07302980509839
+        },
+        {
+          "error_um": 0.0713653001639582,
+          "lower_mm": 0.706048642294196,
+          "upper_mm": 8.59577880803359
+        },
+        {
+          "error_um": 0.39027411088792,
+          "lower_mm": 0.985418230950983,
+          "upper_mm": 9.02231007824648
+        },
+        {
+          "error_um": 0.23529463724116,
+          "lower_mm": 0.585623047070165,
+          "upper_mm": 8.32624105402769
+        },
+        {
+          "error_um": 0.31344315275586,
+          "lower_mm": 1.06405386925732,
+          "upper_mm": 8.83883822555602
+        },
+        {
+          "error_um": 0.126156891485513,
+          "lower_mm": 9.58831309260962,
+          "upper_mm": 16.3104633800449
+        },
+        {
+          "error_um": 0.703101301249842,
+          "lower_mm": 9.07779879595287,
+          "upper_mm": 15.7085356728378
+        },
+        {
+          "error_um": 0.464313418912718,
+          "lower_mm": 9.74785305941224,
+          "upper_mm": 16.4567182800133
+        }
+      ],
+      "triangles": 10344
+    }
+  },
+  "scope": "Actual native Godot Compatibility source import and detached receiver; no GPU/render/performance/map claims."
+}
