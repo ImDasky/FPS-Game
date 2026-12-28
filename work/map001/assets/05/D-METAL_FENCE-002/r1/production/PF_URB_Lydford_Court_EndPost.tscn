@@ -1,0 +1,41 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="PackedScene" path="res://lydford/LydfordCourt-Near.glb" id="near"]
+[ext_resource type="PackedScene" path="res://lydford/LydfordCourt-Far.glb" id="far"]
+[ext_resource type="Script" path="res://lydford/lydford_material_lod.gd" id="script"]
+
+[sub_resource type="BoxShape3D" id="PostShell"]
+size = Vector3(0.072, 1.376, 0.066)
+
+[sub_resource type="BoxShape3D" id="RainCap"]
+size = Vector3(0.0771, 0.0112, 0.0711)
+
+[sub_resource type="BoxShape3D" id="Foot"]
+size = Vector3(0.162, 0.01, 0.124)
+
+[node name="LydfordDetachableEndPost" type="Node3D"]
+script = ExtResource("script")
+terminal_only = true
+
+[node name="Near" parent="." instance=ExtResource("near")]
+
+[node name="Far" parent="." instance=ExtResource("far")]
+
+[node name="PostCollision" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="PostShell" type="CollisionShape3D" parent="PostCollision"]
+position = Vector3(0, 0.698, -0.023)
+shape = SubResource("PostShell")
+
+[node name="RainCap" type="CollisionShape3D" parent="PostCollision"]
+position = Vector3(0, 1.3826, -0.023)
+shape = SubResource("RainCap")
+
+[node name="Foot" type="CollisionShape3D" parent="PostCollision"]
+position = Vector3(0, 0.005, -0.023)
+shape = SubResource("Foot")
+
+[node name="OwnedPostSnap" type="Marker3D" parent="."]
+position = Vector3(0,0,0)
