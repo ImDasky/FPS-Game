@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" load_steps=6 format=3]
+[ext_resource type="Shader" path="rillwell.gdshader" id="shader"]
+[ext_resource type="Texture2D" path="../../../../03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_BaseColor.png" id="mineral_color"]
+[ext_resource type="Texture2D" path="../../../../03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_NormalGL.png" id="mineral_normal"]
+[ext_resource type="Texture2D" path="../../../../03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_Roughness.png" id="mineral_roughness"]
+[ext_resource type="Texture2D" path="../../../../03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_AO.png" id="mineral_ao"]
+[resource]
+resource_name = "Rillwell / original registered damp cast sill"
+resource_local_to_scene = true
+render_priority = 1
+shader = ExtResource("shader")
+shader_parameter/mineral_color = ExtResource("mineral_color")
+shader_parameter/mineral_normal = ExtResource("mineral_normal")
+shader_parameter/mineral_roughness = ExtResource("mineral_roughness")
+shader_parameter/mineral_ao = ExtResource("mineral_ao")
