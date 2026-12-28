@@ -1,0 +1,1552 @@
+{
+  "asset": "A-WALL-008",
+  "scope": "Geometric occupancy/profile measurement from actual native handles. No renderer image or material/motion/GPU/FPS claim. Separately compares non-occluded new primary roles to disallow a broad shell hiding a bad narrow highlight. Excludes prior steel door, generic glass, hidden backs and unchanged game objects.",
+  "nominal_frame_px": [
+    960,
+    606
+  ],
+  "area_subsamples": 4,
+  "camera_physical_lens_mm_at_36mm_width": 32,
+  "native_geometry_manifest": "277cc17ba8d9946cef2143d89b6c94953154b57a2ec6f75d2239f6812aa52c7c",
+  "paired_actual_poses": 75,
+  "unresolved_pose_pairs": 0,
+  "groups": {
+    "SplayedOpeningShell": {
+      "pairs": 15,
+      "minimum_iou": 0.9977382,
+      "largest_edge_95px": 0.5,
+      "largest_edge_px": 0.5,
+      "smallest_deliberate_maximum_edge_px": 4.0
+    },
+    "FixedPressedSides": {
+      "pairs": 15,
+      "minimum_iou": 0.9998359,
+      "largest_edge_95px": 0.0,
+      "largest_edge_px": 0.5,
+      "smallest_deliberate_maximum_edge_px": 3.5
+    },
+    "RakedHeadstoneCourse": {
+      "pairs": 15,
+      "minimum_iou": 0.9858442,
+      "largest_edge_95px": 0.5,
+      "largest_edge_px": 0.5,
+      "smallest_deliberate_maximum_edge_px": 3.5
+    },
+    "SegmentedStoneDoorReveals": {
+      "pairs": 15,
+      "minimum_iou": 0.9975338,
+      "largest_edge_95px": 0.0,
+      "largest_edge_px": 0.5,
+      "smallest_deliberate_maximum_edge_px": 4.0
+    },
+    "Threshold": {
+      "pairs": 15,
+      "minimum_iou": 0.997159,
+      "largest_edge_95px": 0.5,
+      "largest_edge_px": 3.16228,
+      "smallest_deliberate_maximum_edge_px": 8.0
+    }
+  },
+  "actual_pairs": [
+    {
+      "role": "SplayedOpeningShell",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 0.83,
+      "azimuth_degrees": -38.0,
+      "native_pair": {
+        "iou": 0.9996712,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 15.0,
+        "near_native_px_area": 45623.5
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9360243,
+        "edge_max_native_px": 4.03113,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 3003.5,
+        "near_native_px_area": 45623.5
+      }
+    },
+    {
+      "role": "SplayedOpeningShell",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 0.83,
+      "azimuth_degrees": -18.0,
+      "native_pair": {
+        "iou": 0.99955,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 22.25,
+        "near_native_px_area": 49444.0
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9327661,
+        "edge_max_native_px": 4.5,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 3433.25,
+        "near_native_px_area": 49444.0
+      }
+    },
+    {
+      "role": "SplayedOpeningShell",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 0.83,
+      "azimuth_degrees": 0.0,
+      "native_pair": {
+        "iou": 0.9987612,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.5,
+        "xor_native_px_area": 63.0,
+        "near_native_px_area": 50855.25
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9322619,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 3563.5,
+        "near_native_px_area": 50855.25
+      }
+    },
+    {
+      "role": "SplayedOpeningShell",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 0.83,
+      "azimuth_degrees": 18.0,
+      "native_pair": {
+        "iou": 0.9995502,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 22.25,
+        "near_native_px_area": 49465.5
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9327202,
+        "edge_max_native_px": 4.5,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 3449.25,
+        "near_native_px_area": 49465.5
+      }
+    },
+    {
+      "role": "SplayedOpeningShell",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 0.83,
+      "azimuth_degrees": 38.0,
+      "native_pair": {
+        "iou": 0.9996769,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 14.75,
+        "near_native_px_area": 45651.0
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9361345,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 3022.5,
+        "near_native_px_area": 45651.0
+      }
+    },
+    {
+      "role": "SplayedOpeningShell",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 1.6,
+      "azimuth_degrees": -38.0,
+      "native_pair": {
+        "iou": 0.9995174,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 22.0,
+        "near_native_px_area": 45588.75
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9363393,
+        "edge_max_native_px": 4.03113,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 2985.75,
+        "near_native_px_area": 45588.75
+      }
+    },
+    {
+      "role": "SplayedOpeningShell",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 1.6,
+      "azimuth_degrees": -18.0,
+      "native_pair": {
+        "iou": 0.999435,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 28.0,
+        "near_native_px_area": 49557.25
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9325692,
+        "edge_max_native_px": 4.5,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 3450.5,
+        "near_native_px_area": 49557.25
+      }
+    },
+    {
+      "role": "SplayedOpeningShell",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 1.6,
+      "azimuth_degrees": 0.0,
+      "native_pair": {
+        "iou": 0.9977382,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.5,
+        "xor_native_px_area": 115.25,
+        "near_native_px_area": 50956.0
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9326424,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 3548.75,
+        "near_native_px_area": 50956.0
+      }
+    },
+    {
+      "role": "SplayedOpeningShell",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 1.6,
+      "azimuth_degrees": 18.0,
+      "native_pair": {
+        "iou": 0.999435,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 28.0,
+        "near_native_px_area": 49555.75
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9325392,
+        "edge_max_native_px": 4.5,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 3465.75,
+        "near_native_px_area": 49555.75
+      }
+    },
+    {
+      "role": "SplayedOpeningShell",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 1.6,
+      "azimuth_degrees": 38.0,
+      "native_pair": {
+        "iou": 0.9995185,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 22.0,
+        "near_native_px_area": 45692.0
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9367278,
+        "edge_max_native_px": 4.03113,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 2995.75,
+        "near_native_px_area": 45692.0
+      }
+    },
+    {
+      "role": "SplayedOpeningShell",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 2.13,
+      "azimuth_degrees": -38.0,
+      "native_pair": {
+        "iou": 0.9995327,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 21.25,
+        "near_native_px_area": 45476.75
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9356782,
+        "edge_max_native_px": 4.03113,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 3010.5,
+        "near_native_px_area": 45476.75
+      }
+    },
+    {
+      "role": "SplayedOpeningShell",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 2.13,
+      "azimuth_degrees": -18.0,
+      "native_pair": {
+        "iou": 0.9995039,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 24.5,
+        "near_native_px_area": 49388.25
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9322807,
+        "edge_max_native_px": 4.5,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 3454.75,
+        "near_native_px_area": 49388.25
+      }
+    },
+    {
+      "role": "SplayedOpeningShell",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 2.13,
+      "azimuth_degrees": 0.0,
+      "native_pair": {
+        "iou": 0.9988601,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.5,
+        "xor_native_px_area": 58.0,
+        "near_native_px_area": 50883.0
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9320463,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 3577.0,
+        "near_native_px_area": 50883.0
+      }
+    },
+    {
+      "role": "SplayedOpeningShell",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 2.13,
+      "azimuth_degrees": 18.0,
+      "native_pair": {
+        "iou": 0.9995091,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 24.25,
+        "near_native_px_area": 49402.0
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9324387,
+        "edge_max_native_px": 4.5,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 3460.0,
+        "near_native_px_area": 49402.0
+      }
+    },
+    {
+      "role": "SplayedOpeningShell",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 2.13,
+      "azimuth_degrees": 38.0,
+      "native_pair": {
+        "iou": 0.999533,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 21.25,
+        "near_native_px_area": 45504.0
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9355081,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 3043.5,
+        "near_native_px_area": 45504.0
+      }
+    },
+    {
+      "role": "FixedPressedSides",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 0.83,
+      "azimuth_degrees": -38.0,
+      "native_pair": {
+        "iou": 0.9999002,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.5,
+        "near_native_px_area": 5008.25
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.3887981,
+        "edge_max_native_px": 3.53553,
+        "edge95_native_px": 3.5,
+        "xor_native_px_area": 4395.0,
+        "near_native_px_area": 5008.25
+      }
+    },
+    {
+      "role": "FixedPressedSides",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 0.83,
+      "azimuth_degrees": -18.0,
+      "native_pair": {
+        "iou": 0.9998911,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.5,
+        "near_native_px_area": 4590.0
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.2668466,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 5295.75,
+        "near_native_px_area": 4590.0
+      }
+    },
+    {
+      "role": "FixedPressedSides",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 0.83,
+      "azimuth_degrees": 0.0,
+      "native_pair": {
+        "iou": 1.0,
+        "edge_max_native_px": 0.0,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.0,
+        "near_native_px_area": 4153.0
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.1961961,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 5557.5,
+        "near_native_px_area": 4153.0
+      }
+    },
+    {
+      "role": "FixedPressedSides",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 0.83,
+      "azimuth_degrees": 18.0,
+      "native_pair": {
+        "iou": 0.9998359,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.75,
+        "near_native_px_area": 4571.0
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.2638343,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 5341.25,
+        "near_native_px_area": 4571.0
+      }
+    },
+    {
+      "role": "FixedPressedSides",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 0.83,
+      "azimuth_degrees": 38.0,
+      "native_pair": {
+        "iou": 0.9999007,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.5,
+        "near_native_px_area": 5036.75
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.3801178,
+        "edge_max_native_px": 3.53553,
+        "edge95_native_px": 3.5,
+        "xor_native_px_area": 4527.0,
+        "near_native_px_area": 5036.75
+      }
+    },
+    {
+      "role": "FixedPressedSides",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 1.6,
+      "azimuth_degrees": -38.0,
+      "native_pair": {
+        "iou": 0.9999501,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.25,
+        "near_native_px_area": 5007.5
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.3831355,
+        "edge_max_native_px": 3.5,
+        "edge95_native_px": 3.5,
+        "xor_native_px_area": 4457.0,
+        "near_native_px_area": 5007.5
+      }
+    },
+    {
+      "role": "FixedPressedSides",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 1.6,
+      "azimuth_degrees": -18.0,
+      "native_pair": {
+        "iou": 1.0,
+        "edge_max_native_px": 0.0,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.0,
+        "near_native_px_area": 4577.75
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.2657007,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 5308.25,
+        "near_native_px_area": 4577.75
+      }
+    },
+    {
+      "role": "FixedPressedSides",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 1.6,
+      "azimuth_degrees": 0.0,
+      "native_pair": {
+        "iou": 0.9998794,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.5,
+        "near_native_px_area": 4145.5
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.1948094,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 5576.75,
+        "near_native_px_area": 4145.5
+      }
+    },
+    {
+      "role": "FixedPressedSides",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 1.6,
+      "azimuth_degrees": 18.0,
+      "native_pair": {
+        "iou": 0.9999454,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.25,
+        "near_native_px_area": 4580.0
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.2638784,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 5337.25,
+        "near_native_px_area": 4580.0
+      }
+    },
+    {
+      "role": "FixedPressedSides",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 1.6,
+      "azimuth_degrees": 38.0,
+      "native_pair": {
+        "iou": 0.9999502,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.25,
+        "near_native_px_area": 5021.75
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.3837209,
+        "edge_max_native_px": 3.64005,
+        "edge95_native_px": 3.5,
+        "xor_native_px_area": 4478.5,
+        "near_native_px_area": 5021.75
+      }
+    },
+    {
+      "role": "FixedPressedSides",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 2.13,
+      "azimuth_degrees": -38.0,
+      "native_pair": {
+        "iou": 1.0,
+        "edge_max_native_px": 0.0,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.0,
+        "near_native_px_area": 4994.5
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.3857723,
+        "edge_max_native_px": 3.64005,
+        "edge95_native_px": 3.5,
+        "xor_native_px_area": 4420.75,
+        "near_native_px_area": 4994.5
+      }
+    },
+    {
+      "role": "FixedPressedSides",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 2.13,
+      "azimuth_degrees": -18.0,
+      "native_pair": {
+        "iou": 1.0,
+        "edge_max_native_px": 0.0,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.0,
+        "near_native_px_area": 4591.0
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.2685329,
+        "edge_max_native_px": 4.03113,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 5291.25,
+        "near_native_px_area": 4591.0
+      }
+    },
+    {
+      "role": "FixedPressedSides",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 2.13,
+      "azimuth_degrees": 0.0,
+      "native_pair": {
+        "iou": 1.0,
+        "edge_max_native_px": 0.0,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.0,
+        "near_native_px_area": 4114.0
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.1945463,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 5545.75,
+        "near_native_px_area": 4114.0
+      }
+    },
+    {
+      "role": "FixedPressedSides",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 2.13,
+      "azimuth_degrees": 18.0,
+      "native_pair": {
+        "iou": 0.9999453,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.25,
+        "near_native_px_area": 4571.25
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.2660082,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 5313.0,
+        "near_native_px_area": 4571.25
+      }
+    },
+    {
+      "role": "FixedPressedSides",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 2.13,
+      "azimuth_degrees": 38.0,
+      "native_pair": {
+        "iou": 1.0,
+        "edge_max_native_px": 0.0,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.0,
+        "near_native_px_area": 4985.5
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.3797843,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 3.5,
+        "xor_native_px_area": 4500.75,
+        "near_native_px_area": 4985.5
+      }
+    },
+    {
+      "role": "RakedHeadstoneCourse",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 0.83,
+      "azimuth_degrees": -38.0,
+      "native_pair": {
+        "iou": 1.0,
+        "edge_max_native_px": 0.0,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.0,
+        "near_native_px_area": 3837.5
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9644028,
+        "edge_max_native_px": 3.53553,
+        "edge95_native_px": 2.5,
+        "xor_native_px_area": 138.5,
+        "near_native_px_area": 3837.5
+      }
+    },
+    {
+      "role": "RakedHeadstoneCourse",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 0.83,
+      "azimuth_degrees": -18.0,
+      "native_pair": {
+        "iou": 1.0,
+        "edge_max_native_px": 0.0,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.0,
+        "near_native_px_area": 4269.0
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.963093,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 3.5,
+        "xor_native_px_area": 160.25,
+        "near_native_px_area": 4269.0
+      }
+    },
+    {
+      "role": "RakedHeadstoneCourse",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 0.83,
+      "azimuth_degrees": 0.0,
+      "native_pair": {
+        "iou": 1.0,
+        "edge_max_native_px": 0.0,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.0,
+        "near_native_px_area": 4362.5
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9590417,
+        "edge_max_native_px": 5.14782,
+        "edge95_native_px": 3.64005,
+        "xor_native_px_area": 182.5,
+        "near_native_px_area": 4362.5
+      }
+    },
+    {
+      "role": "RakedHeadstoneCourse",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 0.83,
+      "azimuth_degrees": 18.0,
+      "native_pair": {
+        "iou": 0.9999414,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.25,
+        "near_native_px_area": 4269.25
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9628716,
+        "edge_max_native_px": 4.03113,
+        "edge95_native_px": 3.5,
+        "xor_native_px_area": 161.75,
+        "near_native_px_area": 4269.25
+      }
+    },
+    {
+      "role": "RakedHeadstoneCourse",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 0.83,
+      "azimuth_degrees": 38.0,
+      "native_pair": {
+        "iou": 1.0,
+        "edge_max_native_px": 0.0,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.0,
+        "near_native_px_area": 3838.0
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9640059,
+        "edge_max_native_px": 3.64005,
+        "edge95_native_px": 2.5,
+        "xor_native_px_area": 141.25,
+        "near_native_px_area": 3838.0
+      }
+    },
+    {
+      "role": "RakedHeadstoneCourse",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 1.6,
+      "azimuth_degrees": -38.0,
+      "native_pair": {
+        "iou": 0.999859,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.5,
+        "near_native_px_area": 3545.75
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9642683,
+        "edge_max_native_px": 3.5,
+        "edge95_native_px": 2.5,
+        "xor_native_px_area": 128.5,
+        "near_native_px_area": 3545.75
+      }
+    },
+    {
+      "role": "RakedHeadstoneCourse",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 1.6,
+      "azimuth_degrees": -18.0,
+      "native_pair": {
+        "iou": 0.9998753,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.5,
+        "near_native_px_area": 4010.25
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.963115,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 3.5,
+        "xor_native_px_area": 150.5,
+        "near_native_px_area": 4010.25
+      }
+    },
+    {
+      "role": "RakedHeadstoneCourse",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 1.6,
+      "azimuth_degrees": 0.0,
+      "native_pair": {
+        "iou": 0.9998787,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.5,
+        "near_native_px_area": 4123.0
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9625862,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 3.5,
+        "xor_native_px_area": 157.25,
+        "near_native_px_area": 4123.0
+      }
+    },
+    {
+      "role": "RakedHeadstoneCourse",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 1.6,
+      "azimuth_degrees": 18.0,
+      "native_pair": {
+        "iou": 0.9998753,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.5,
+        "near_native_px_area": 4010.5
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.962626,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 3.5,
+        "xor_native_px_area": 153.0,
+        "near_native_px_area": 4010.5
+      }
+    },
+    {
+      "role": "RakedHeadstoneCourse",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 1.6,
+      "azimuth_degrees": 38.0,
+      "native_pair": {
+        "iou": 0.999859,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.5,
+        "near_native_px_area": 3546.25
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9642168,
+        "edge_max_native_px": 3.53553,
+        "edge95_native_px": 2.5,
+        "xor_native_px_area": 129.75,
+        "near_native_px_area": 3546.25
+      }
+    },
+    {
+      "role": "RakedHeadstoneCourse",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 2.13,
+      "azimuth_degrees": -38.0,
+      "native_pair": {
+        "iou": 0.9997818,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.75,
+        "near_native_px_area": 3437.75
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9622466,
+        "edge_max_native_px": 3.5,
+        "edge95_native_px": 2.5,
+        "xor_native_px_area": 131.75,
+        "near_native_px_area": 3437.75
+      }
+    },
+    {
+      "role": "RakedHeadstoneCourse",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 2.13,
+      "azimuth_degrees": -18.0,
+      "native_pair": {
+        "iou": 0.999681,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 1.25,
+        "near_native_px_area": 3919.0
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9613166,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 3.5,
+        "xor_native_px_area": 154.25,
+        "near_native_px_area": 3919.0
+      }
+    },
+    {
+      "role": "RakedHeadstoneCourse",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 2.13,
+      "azimuth_degrees": 0.0,
+      "native_pair": {
+        "iou": 0.9858442,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.5,
+        "xor_native_px_area": 58.0,
+        "near_native_px_area": 4097.25
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9493595,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 3.5,
+        "xor_native_px_area": 211.5,
+        "near_native_px_area": 4097.25
+      }
+    },
+    {
+      "role": "RakedHeadstoneCourse",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 2.13,
+      "azimuth_degrees": 18.0,
+      "native_pair": {
+        "iou": 0.9996811,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 1.25,
+        "near_native_px_area": 3919.75
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9625602,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 3.5,
+        "xor_native_px_area": 149.75,
+        "near_native_px_area": 3919.75
+      }
+    },
+    {
+      "role": "RakedHeadstoneCourse",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 2.13,
+      "azimuth_degrees": 38.0,
+      "native_pair": {
+        "iou": 0.9997091,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 1.0,
+        "near_native_px_area": 3438.0
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9632342,
+        "edge_max_native_px": 3.5,
+        "edge95_native_px": 2.5,
+        "xor_native_px_area": 129.25,
+        "near_native_px_area": 3438.0
+      }
+    },
+    {
+      "role": "SegmentedStoneDoorReveals",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 0.83,
+      "azimuth_degrees": -38.0,
+      "native_pair": {
+        "iou": 0.9980203,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 13.25,
+        "near_native_px_area": 6693.0
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.695125,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 3.5,
+        "xor_native_px_area": 2401.5,
+        "near_native_px_area": 6693.0
+      }
+    },
+    {
+      "role": "SegmentedStoneDoorReveals",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 0.83,
+      "azimuth_degrees": -18.0,
+      "native_pair": {
+        "iou": 0.9980719,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 10.0,
+        "near_native_px_area": 5186.5
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.566107,
+        "edge_max_native_px": 5.0,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 2868.25,
+        "near_native_px_area": 5186.5
+      }
+    },
+    {
+      "role": "SegmentedStoneDoorReveals",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 0.83,
+      "azimuth_degrees": 0.0,
+      "native_pair": {
+        "iou": 1.0,
+        "edge_max_native_px": 0.0,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.0,
+        "near_native_px_area": 4827.5
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.5249398,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 3007.25,
+        "near_native_px_area": 4827.5
+      }
+    },
+    {
+      "role": "SegmentedStoneDoorReveals",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 0.83,
+      "azimuth_degrees": 18.0,
+      "native_pair": {
+        "iou": 0.9979727,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 10.5,
+        "near_native_px_area": 5179.25
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.5649807,
+        "edge_max_native_px": 4.03113,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 2877.0,
+        "near_native_px_area": 5179.25
+      }
+    },
+    {
+      "role": "SegmentedStoneDoorReveals",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 0.83,
+      "azimuth_degrees": 38.0,
+      "native_pair": {
+        "iou": 0.997913,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 14.0,
+        "near_native_px_area": 6708.25
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.6941147,
+        "edge_max_native_px": 5.0,
+        "edge95_native_px": 3.5,
+        "xor_native_px_area": 2422.0,
+        "near_native_px_area": 6708.25
+      }
+    },
+    {
+      "role": "SegmentedStoneDoorReveals",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 1.6,
+      "azimuth_degrees": -38.0,
+      "native_pair": {
+        "iou": 0.9975338,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 16.5,
+        "near_native_px_area": 6690.5
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.6937312,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 3.5,
+        "xor_native_px_area": 2412.25,
+        "near_native_px_area": 6690.5
+      }
+    },
+    {
+      "role": "SegmentedStoneDoorReveals",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 1.6,
+      "azimuth_degrees": -18.0,
+      "native_pair": {
+        "iou": 0.9977253,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 11.75,
+        "near_native_px_area": 5165.25
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.5671364,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 2849.0,
+        "near_native_px_area": 5165.25
+      }
+    },
+    {
+      "role": "SegmentedStoneDoorReveals",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 1.6,
+      "azimuth_degrees": 0.0,
+      "native_pair": {
+        "iou": 1.0,
+        "edge_max_native_px": 0.0,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.0,
+        "near_native_px_area": 4836.75
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.5261475,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 3001.5,
+        "near_native_px_area": 4836.75
+      }
+    },
+    {
+      "role": "SegmentedStoneDoorReveals",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 1.6,
+      "azimuth_degrees": 18.0,
+      "native_pair": {
+        "iou": 0.9977245,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 11.75,
+        "near_native_px_area": 5163.5
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.5634341,
+        "edge_max_native_px": 4.5,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 2884.5,
+        "near_native_px_area": 5163.5
+      }
+    },
+    {
+      "role": "SegmentedStoneDoorReveals",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 1.6,
+      "azimuth_degrees": 38.0,
+      "native_pair": {
+        "iou": 0.9975723,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 16.25,
+        "near_native_px_area": 6693.5
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.6946174,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 3.5,
+        "xor_native_px_area": 2415.5,
+        "near_native_px_area": 6693.5
+      }
+    },
+    {
+      "role": "SegmentedStoneDoorReveals",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 2.13,
+      "azimuth_degrees": -38.0,
+      "native_pair": {
+        "iou": 0.997905,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 14.0,
+        "near_native_px_area": 6682.5
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.6949045,
+        "edge_max_native_px": 4.5,
+        "edge95_native_px": 3.5,
+        "xor_native_px_area": 2399.5,
+        "near_native_px_area": 6682.5
+      }
+    },
+    {
+      "role": "SegmentedStoneDoorReveals",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 2.13,
+      "azimuth_degrees": -18.0,
+      "native_pair": {
+        "iou": 0.9978638,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 11.0,
+        "near_native_px_area": 5149.25
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.5661347,
+        "edge_max_native_px": 4.5,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 2848.0,
+        "near_native_px_area": 5149.25
+      }
+    },
+    {
+      "role": "SegmentedStoneDoorReveals",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 2.13,
+      "azimuth_degrees": 0.0,
+      "native_pair": {
+        "iou": 1.0,
+        "edge_max_native_px": 0.0,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 0.0,
+        "near_native_px_area": 4811.0
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.5259694,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 2989.0,
+        "near_native_px_area": 4811.0
+      }
+    },
+    {
+      "role": "SegmentedStoneDoorReveals",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 2.13,
+      "azimuth_degrees": 18.0,
+      "native_pair": {
+        "iou": 0.9978636,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 11.0,
+        "near_native_px_area": 5148.75
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.5642564,
+        "edge_max_native_px": 4.5,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 2868.5,
+        "near_native_px_area": 5148.75
+      }
+    },
+    {
+      "role": "SegmentedStoneDoorReveals",
+      "actual_switch_distance_m": 10.0,
+      "player_eye_y_m": 2.13,
+      "azimuth_degrees": 38.0,
+      "native_pair": {
+        "iou": 0.9979047,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 14.0,
+        "near_native_px_area": 6681.75
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.6948256,
+        "edge_max_native_px": 4.0,
+        "edge95_native_px": 3.5,
+        "xor_native_px_area": 2407.75,
+        "near_native_px_area": 6681.75
+      }
+    },
+    {
+      "role": "Threshold",
+      "actual_switch_distance_m": 5.0,
+      "player_eye_y_m": 0.83,
+      "azimuth_degrees": -38.0,
+      "native_pair": {
+        "iou": 0.9988541,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 6.5,
+        "near_native_px_area": 5672.25
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9330785,
+        "edge_max_native_px": 8.01561,
+        "edge95_native_px": 3.3541,
+        "xor_native_px_area": 389.5,
+        "near_native_px_area": 5672.25
+      }
+    },
+    {
+      "role": "Threshold",
+      "actual_switch_distance_m": 5.0,
+      "player_eye_y_m": 0.83,
+      "azimuth_degrees": -18.0,
+      "native_pair": {
+        "iou": 0.9994764,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 3.0,
+        "near_native_px_area": 5729.5
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9294287,
+        "edge_max_native_px": 8.5,
+        "edge95_native_px": 4.0,
+        "xor_native_px_area": 417.5,
+        "near_native_px_area": 5729.5
+      }
+    },
+    {
+      "role": "Threshold",
+      "actual_switch_distance_m": 5.0,
+      "player_eye_y_m": 0.83,
+      "azimuth_degrees": 0.0,
+      "native_pair": {
+        "iou": 0.9996928,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 1.75,
+        "near_native_px_area": 5696.25
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9274142,
+        "edge_max_native_px": 8.0,
+        "edge95_native_px": 4.66874,
+        "xor_native_px_area": 429.0,
+        "near_native_px_area": 5696.25
+      }
+    },
+    {
+      "role": "Threshold",
+      "actual_switch_distance_m": 5.0,
+      "player_eye_y_m": 0.83,
+      "azimuth_degrees": 18.0,
+      "native_pair": {
+        "iou": 0.999432,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 3.25,
+        "near_native_px_area": 5721.25
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9280138,
+        "edge_max_native_px": 8.5,
+        "edge95_native_px": 4.02646,
+        "xor_native_px_area": 428.75,
+        "near_native_px_area": 5721.25
+      }
+    },
+    {
+      "role": "Threshold",
+      "actual_switch_distance_m": 5.0,
+      "player_eye_y_m": 0.83,
+      "azimuth_degrees": 38.0,
+      "native_pair": {
+        "iou": 0.9990773,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 5.25,
+        "near_native_px_area": 5690.0
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9299811,
+        "edge_max_native_px": 8.13941,
+        "edge95_native_px": 3.53553,
+        "xor_native_px_area": 416.0,
+        "near_native_px_area": 5690.0
+      }
+    },
+    {
+      "role": "Threshold",
+      "actual_switch_distance_m": 5.0,
+      "player_eye_y_m": 1.6,
+      "azimuth_degrees": -38.0,
+      "native_pair": {
+        "iou": 0.9976361,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.5,
+        "xor_native_px_area": 20.75,
+        "near_native_px_area": 8777.75
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9399861,
+        "edge_max_native_px": 8.24621,
+        "edge95_native_px": 4.92443,
+        "xor_native_px_area": 538.25,
+        "near_native_px_area": 8777.75
+      }
+    },
+    {
+      "role": "Threshold",
+      "actual_switch_distance_m": 5.0,
+      "player_eye_y_m": 1.6,
+      "azimuth_degrees": -18.0,
+      "native_pair": {
+        "iou": 0.9979212,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 18.25,
+        "near_native_px_area": 8779.0
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9383058,
+        "edge_max_native_px": 8.24621,
+        "edge95_native_px": 4.92443,
+        "xor_native_px_area": 556.25,
+        "near_native_px_area": 8779.0
+      }
+    },
+    {
+      "role": "Threshold",
+      "actual_switch_distance_m": 5.0,
+      "player_eye_y_m": 1.6,
+      "azimuth_degrees": 0.0,
+      "native_pair": {
+        "iou": 0.9995728,
+        "edge_max_native_px": 3.16228,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 3.75,
+        "near_native_px_area": 8777.75
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9374414,
+        "edge_max_native_px": 8.06226,
+        "edge95_native_px": 6.40312,
+        "xor_native_px_area": 566.75,
+        "near_native_px_area": 8777.75
+      }
+    },
+    {
+      "role": "Threshold",
+      "actual_switch_distance_m": 5.0,
+      "player_eye_y_m": 1.6,
+      "azimuth_degrees": 18.0,
+      "native_pair": {
+        "iou": 0.9976647,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.5,
+        "xor_native_px_area": 20.5,
+        "near_native_px_area": 8778.5
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9370581,
+        "edge_max_native_px": 8.544,
+        "edge95_native_px": 5.0,
+        "xor_native_px_area": 572.0,
+        "near_native_px_area": 8778.5
+      }
+    },
+    {
+      "role": "Threshold",
+      "actual_switch_distance_m": 5.0,
+      "player_eye_y_m": 1.6,
+      "azimuth_degrees": 38.0,
+      "native_pair": {
+        "iou": 0.997159,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.5,
+        "xor_native_px_area": 25.0,
+        "near_native_px_area": 8799.75
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9380129,
+        "edge_max_native_px": 8.13941,
+        "edge95_native_px": 5.0,
+        "xor_native_px_area": 566.5,
+        "near_native_px_area": 8799.75
+      }
+    },
+    {
+      "role": "Threshold",
+      "actual_switch_distance_m": 5.0,
+      "player_eye_y_m": 2.13,
+      "azimuth_degrees": -38.0,
+      "native_pair": {
+        "iou": 0.9987347,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 13.75,
+        "near_native_px_area": 10867.0
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9439235,
+        "edge_max_native_px": 8.13941,
+        "edge95_native_px": 5.22015,
+        "xor_native_px_area": 622.0,
+        "near_native_px_area": 10867.0
+      }
+    },
+    {
+      "role": "Threshold",
+      "actual_switch_distance_m": 5.0,
+      "player_eye_y_m": 2.13,
+      "azimuth_degrees": -18.0,
+      "native_pair": {
+        "iou": 0.9981785,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 19.75,
+        "near_native_px_area": 10842.75
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.942174,
+        "edge_max_native_px": 8.544,
+        "edge95_native_px": 5.5,
+        "xor_native_px_area": 642.75,
+        "near_native_px_area": 10842.75
+      }
+    },
+    {
+      "role": "Threshold",
+      "actual_switch_distance_m": 5.0,
+      "player_eye_y_m": 2.13,
+      "azimuth_degrees": 0.0,
+      "native_pair": {
+        "iou": 0.9996754,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 3.5,
+        "near_native_px_area": 10784.0
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9405638,
+        "edge_max_native_px": 8.0,
+        "edge95_native_px": 6.94622,
+        "xor_native_px_area": 660.5,
+        "near_native_px_area": 10784.0
+      }
+    },
+    {
+      "role": "Threshold",
+      "actual_switch_distance_m": 5.0,
+      "player_eye_y_m": 2.13,
+      "azimuth_degrees": 18.0,
+      "native_pair": {
+        "iou": 0.998248,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 19.0,
+        "near_native_px_area": 10845.0
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.941527,
+        "edge_max_native_px": 8.544,
+        "edge95_native_px": 5.51588,
+        "xor_native_px_area": 655.0,
+        "near_native_px_area": 10845.0
+      }
+    },
+    {
+      "role": "Threshold",
+      "actual_switch_distance_m": 5.0,
+      "player_eye_y_m": 2.13,
+      "azimuth_degrees": 38.0,
+      "native_pair": {
+        "iou": 0.9987835,
+        "edge_max_native_px": 0.5,
+        "edge95_native_px": 0.0,
+        "xor_native_px_area": 13.25,
+        "near_native_px_area": 10891.75
+      },
+      "deliberate_far_offset_45mm": {
+        "iou": 0.9429989,
+        "edge_max_native_px": 8.07775,
+        "edge95_native_px": 5.66566,
+        "xor_native_px_area": 643.5,
+        "near_native_px_area": 10891.75
+      }
+    }
+  ]
+}
