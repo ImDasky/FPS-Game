@@ -346,7 +346,7 @@
     ],
     "technical_specifications": "12m street cross-section (8m carriageway + two 2m sidewalks), 4m longitudinal grid; exact joins and level walkable proxy only where applicable.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "READY",
+    "current_status": "REVISION_REQUIRED",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -370,6 +370,11 @@
         "at": "2026-12-26T16:30Z",
         "event": "READY",
         "note": "Independently scoped distinct original game asset; verify precise compatible source before implementation. Preserve existing project."
+      },
+      {
+        "at": "2026-12-29T16:55Z",
+        "event": "REVISION_REQUIRED",
+        "note": "Wickmarsh 1059/1059×2, actual game controller 460 grounded ticks; wet film appears damp stripe."
       }
     ],
     "source_paths": [],
@@ -384,7 +389,7 @@
     "destruction_compatibility": null,
     "producing_agent": "05",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "Wickmarsh 1059/1059×2, actual game controller 460 grounded ticks; wet film appears damp stripe.",
     "visual_quality_score": null,
     "preview_paths": [],
     "git_commit": null,
@@ -521,7 +526,7 @@
     ],
     "technical_specifications": "12m street cross-section (8m carriageway + two 2m sidewalks), 4m longitudinal grid; exact joins and level walkable proxy only where applicable. Independent modular four-arm crossing using verified same-width road and sidewalk conventions, real continuous curb returns, native join/grade checks. Distinct from Calver T.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "READY",
+    "current_status": "REVISION_REQUIRED",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -545,6 +550,11 @@
         "at": "2026-12-28T16:32Z",
         "event": "READY",
         "note": "Independent original scope, no produced asset claim."
+      },
+      {
+        "at": "2026-12-29T16:55Z",
+        "event": "REVISION_REQUIRED",
+        "note": "Henshaw R3 1244/1244×2, real 1536 movement ticks/host, actual tactile kerb insert; broad flat concrete and toe art held."
       }
     ],
     "source_paths": [],
@@ -559,7 +569,7 @@
     "destruction_compatibility": null,
     "producing_agent": "05",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "Henshaw R3 1244/1244×2, real 1536 movement ticks/host, actual tactile kerb insert; broad flat concrete and toe art held.",
     "visual_quality_score": null,
     "preview_paths": [],
     "git_commit": null,
@@ -569,21 +579,20 @@
   },
   {
     "id": "D-INTERSECTION-003",
-    "asset_name": "intersection — distinct production slot 3",
+    "asset_name": "Separate compact alley junction",
     "category": "D",
     "subcategory": "intersection",
     "map": "Map_001",
     "baseline": true,
-    "description": "Reserve a distinct intersection configuration with a different physical function, construction or setting. Specify the exact non-duplicate design and reference before assignment.",
+    "description": "Distinct narrower urban alley-to-street assembly with clear ground grades and physical curb transitions.",
     "assigned_agent": "05",
     "priority": 2,
     "dependencies": [
-      "MAP001-FOUNDATION-PROVISIONAL",
-      "NON_DUPLICATE_VARIANT_BRIEF"
+      "MAP001-FOUNDATION-PROVISIONAL"
     ],
-    "technical_specifications": "12m street cross-section (8m carriageway + two 2m sidewalks), 4m longitudinal grid; exact joins and level walkable proxy only where applicable.",
+    "technical_specifications": "12m street cross-section (8m carriageway + two 2m sidewalks), 4m longitudinal grid; exact joins and level walkable proxy only where applicable. Distinct narrower urban alley-to-street assembly with clear ground grades and physical curb transitions.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "READY",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -602,7 +611,13 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
+    "review_history": [
+      {
+        "at": "2026-12-29T16:55Z",
+        "event": "READY",
+        "note": "Distinct source brief; no asset produced or approved."
+      }
+    ],
     "source_paths": [],
     "production_paths": [],
     "texture_dependencies": [],
@@ -889,21 +904,20 @@
   },
   {
     "id": "D-ROAD_CURVE-004",
-    "asset_name": "road curve — distinct production slot 4",
+    "asset_name": "Distinct broad reversed-bend road module",
     "category": "D",
     "subcategory": "road-curve",
     "map": "Map_001",
     "baseline": true,
-    "description": "Reserve a distinct road curve configuration with a different physical function, construction or setting. Specify the exact non-duplicate design and reference before assignment.",
+    "description": "Original level corner connector, exact compatible terminal grid and native grade, not reused Palmer or Darrow.",
     "assigned_agent": "05",
     "priority": 2,
     "dependencies": [
-      "MAP001-FOUNDATION-PROVISIONAL",
-      "NON_DUPLICATE_VARIANT_BRIEF"
+      "MAP001-FOUNDATION-PROVISIONAL"
     ],
-    "technical_specifications": "12m street cross-section (8m carriageway + two 2m sidewalks), 4m longitudinal grid; exact joins and level walkable proxy only where applicable.",
+    "technical_specifications": "12m street cross-section (8m carriageway + two 2m sidewalks), 4m longitudinal grid; exact joins and level walkable proxy only where applicable. Original level corner connector, exact compatible terminal grid and native grade, not reused Palmer or Darrow.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "READY",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -922,7 +936,13 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
+    "review_history": [
+      {
+        "at": "2026-12-29T16:55Z",
+        "event": "READY",
+        "note": "Distinct source brief; no asset produced or approved."
+      }
+    ],
     "source_paths": [],
     "production_paths": [],
     "texture_dependencies": [],
