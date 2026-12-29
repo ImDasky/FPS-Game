@@ -1,0 +1,563 @@
+{
+  "ID": "D-ROAD_CURVE-002",
+  "name": "Darrow Crescent",
+  "ports_m_xz": [
+    [
+      4,
+      0
+    ],
+    [
+      8,
+      -20
+    ]
+  ],
+  "both_cardinal_heading_deg": [
+    0,
+    0
+  ],
+  "centerline_m": 20.529138224387598,
+  "max_signed_turn_magnitude_deg": 22.619864948040426,
+  "splined_compound": "two original 26 meter arcs joined at the actual centered inflection; 10m forward/2m side per arc, 4m complete grid offsets at both Cardinal terminals. Five 4m workstation slots; not a rotated Palmer.",
+  "staged_unique_bay_types": 3,
+  "five_instance_sequence": [
+    [
+      "Positive",
+      0.0,
+      [
+        4.0,
+        -0.0,
+        0.0
+      ]
+    ],
+    [
+      "Positive",
+      4.0,
+      [
+        4.323515710620412,
+        -4.088783992490087,
+        0.1579164478799046
+      ]
+    ],
+    [
+      "Inflect",
+      8.0,
+      [
+        5.286011887480245,
+        -8.075815226602959,
+        0.3158328957598092
+      ]
+    ],
+    [
+      "Negative",
+      12.0,
+      [
+        6.713988112519755,
+        -11.924184773397041,
+        0.3158328957598092
+      ]
+    ],
+    [
+      "Negative",
+      16.0,
+      [
+        7.676484289379588,
+        -15.911216007509914,
+        0.1579164478799046
+      ]
+    ]
+  ],
+  "source_pins": {
+    "D-ROAD-001-Near.glb": "a4320230e323d5580c97fc4167abca3a55bd941282fc0f79c97b864aa2b2e98c",
+    "D-ROAD-001-Far.glb": "7532b0021cd550c4bd0a33b5c48a186ce62def0fc7c45edf245a9330195ffcf6",
+    "D-CURB-001-Near.glb": "90b63bee409d679dc0d2730d2d004ef04f9820d6a22785b297a5ec9495a3c23d",
+    "D-CURB-001-Far.glb": "6e24ed9f51ead7c26187c18f67013d031be60261a2c8a11cd4d1d2b490f0cd4a",
+    "D-SIDEWALK-001-Near.glb": "412bb670a4c22031628e0ada59b80142c8d0cfca89e2319d23be06cf88eb6e66",
+    "D-SIDEWALK-001-Far.glb": "b910a0ce5a396cbe7cde9d10caa74a661e115c63825852fb8f23ca10a838ab75"
+  },
+  "tiers": {
+    "Far": {
+      "Positive": {
+        "bytes": 457976,
+        "sha256": "fe35616ac8b73d49da1cf4d1b7b49c1baa045aa404e988e575182aacd5b87ae1",
+        "actual_registered_material_roles": [
+          "Asphalt",
+          "AsphaltDetail",
+          "Limestone",
+          "CurbJoint",
+          "CastSlab",
+          "WalkJoint"
+        ],
+        "external_original_image_pins": {
+          "Asphalt033_2K-PNG_Color.png": "4d7a3c3b07e55cff9c781ea3b14a8990483d71377a7eb83ed4bb1ad837e3e34c",
+          "Asphalt033_2K-PNG_NormalGL.png": "5b506a72ea48367339b124b374293942d8b2b86e88ff63c5ddcb38c15a8d8280",
+          "Asphalt033_2K-PNG_Roughness.png": "a0a68a23e5c3fd86d608ccb710bdd7ca6c1054c6f10290168d1e704fde45b618",
+          "Asphalt033_2K-PNG_AmbientOcclusion.png": "d8acd79ba0620dc0f74e13c0078a33b470778a67239b760fcebb4074dcd59f67",
+          "TEX_URB_Curb_Limestone_001_Base.png": "91d71147d14beb6b22f33ce7f65ed8c99edc5fdb8711f1ca262c827e2441802c",
+          "TEX_URB_Curb_Limestone_001_NormalGL.png": "319d738681a03daa2f0202decd999946f4248ed8eaf5261173367beec5ac233e",
+          "TEX_URB_Curb_Limestone_001_Roughness.png": "4f105e8253502925ff3cea1e7a778734c2e3126b58f4f6ccae49433ba759dcb5",
+          "TEX_URB_Curb_Limestone_001_AO.png": "4089e5d21d6f1f821f8cb283ee5dd20608c9524d865e20c1333201a2d367dc3e",
+          "TEX_URB_Concrete_Cast_001_BaseColor.png": "36a1a1ae05b7f6f7021b89a6a5f89d990e6eb395e922ce9d076397b55e15e142",
+          "TEX_URB_Concrete_Cast_001_NormalGL.png": "9248761505af800b948f4c654246a432711903379d24e096d244ce3a4b791bab",
+          "TEX_URB_Concrete_Cast_001_Roughness.png": "997f26f4e6ac9ae580ba6e517f9dd4989f1fc52d955fd48b5b2f910f9b6f36a5",
+          "TEX_URB_Concrete_Cast_001_AO.png": "ef97602421c7ab47d15be5c9e80586b927c69b8800ff098e42aea3da88885b25"
+        },
+        "name": "DarrowPositive-Far.glb",
+        "roles": {
+          "Road": {
+            "triangles": 1600,
+            "real_atlas": {
+              "axis_connected_metric_charts": 1,
+              "minimum_doubled_uv_triangle_area": 0.0006207038532011211,
+              "chart_inset_at_1024px": 1.7616844382563988,
+              "atlas_metric_size_m": 8.027621358640099,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          },
+          "InnerCurb": {
+            "triangles": 896,
+            "real_atlas": {
+              "axis_connected_metric_charts": 67,
+              "minimum_doubled_uv_triangle_area": 3.6555807128024753e-06,
+              "chart_inset_at_1024px": 2.191780821917808,
+              "atlas_metric_size_m": 2.3968235009536976,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          },
+          "InnerWalk": {
+            "triangles": 2688,
+            "real_atlas": {
+              "axis_connected_metric_charts": 30,
+              "minimum_doubled_uv_triangle_area": 8.08116169537243e-08,
+              "chart_inset_at_1024px": 2.2162284270863535,
+              "atlas_metric_size_m": 4.743472846372906,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          },
+          "OuterCurb": {
+            "triangles": 896,
+            "real_atlas": {
+              "axis_connected_metric_charts": 67,
+              "minimum_doubled_uv_triangle_area": 3.6555807128024753e-06,
+              "chart_inset_at_1024px": 2.1917808219178077,
+              "atlas_metric_size_m": 2.3968235009537002,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          },
+          "OuterWalk": {
+            "triangles": 2688,
+            "real_atlas": {
+              "axis_connected_metric_charts": 30,
+              "minimum_doubled_uv_triangle_area": 8.08116169537243e-08,
+              "chart_inset_at_1024px": 2.216228427086354,
+              "atlas_metric_size_m": 4.743472846372904,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          }
+        },
+        "actual_triangles": 8768
+      },
+      "Inflect": {
+        "bytes": 458064,
+        "sha256": "2d6944fa8935d9e823b7bacd35d7330174ee1cb01ba648f86633b73e722e1b08",
+        "actual_registered_material_roles": [
+          "Asphalt",
+          "AsphaltDetail",
+          "Limestone",
+          "CurbJoint",
+          "CastSlab",
+          "WalkJoint"
+        ],
+        "external_original_image_pins": {
+          "Asphalt033_2K-PNG_Color.png": "4d7a3c3b07e55cff9c781ea3b14a8990483d71377a7eb83ed4bb1ad837e3e34c",
+          "Asphalt033_2K-PNG_NormalGL.png": "5b506a72ea48367339b124b374293942d8b2b86e88ff63c5ddcb38c15a8d8280",
+          "Asphalt033_2K-PNG_Roughness.png": "a0a68a23e5c3fd86d608ccb710bdd7ca6c1054c6f10290168d1e704fde45b618",
+          "Asphalt033_2K-PNG_AmbientOcclusion.png": "d8acd79ba0620dc0f74e13c0078a33b470778a67239b760fcebb4074dcd59f67",
+          "TEX_URB_Curb_Limestone_001_Base.png": "91d71147d14beb6b22f33ce7f65ed8c99edc5fdb8711f1ca262c827e2441802c",
+          "TEX_URB_Curb_Limestone_001_NormalGL.png": "319d738681a03daa2f0202decd999946f4248ed8eaf5261173367beec5ac233e",
+          "TEX_URB_Curb_Limestone_001_Roughness.png": "4f105e8253502925ff3cea1e7a778734c2e3126b58f4f6ccae49433ba759dcb5",
+          "TEX_URB_Curb_Limestone_001_AO.png": "4089e5d21d6f1f821f8cb283ee5dd20608c9524d865e20c1333201a2d367dc3e",
+          "TEX_URB_Concrete_Cast_001_BaseColor.png": "36a1a1ae05b7f6f7021b89a6a5f89d990e6eb395e922ce9d076397b55e15e142",
+          "TEX_URB_Concrete_Cast_001_NormalGL.png": "9248761505af800b948f4c654246a432711903379d24e096d244ce3a4b791bab",
+          "TEX_URB_Concrete_Cast_001_Roughness.png": "997f26f4e6ac9ae580ba6e517f9dd4989f1fc52d955fd48b5b2f910f9b6f36a5",
+          "TEX_URB_Concrete_Cast_001_AO.png": "ef97602421c7ab47d15be5c9e80586b927c69b8800ff098e42aea3da88885b25"
+        },
+        "name": "DarrowInflect-Far.glb",
+        "roles": {
+          "Road": {
+            "triangles": 1600,
+            "real_atlas": {
+              "axis_connected_metric_charts": 1,
+              "minimum_doubled_uv_triangle_area": 0.0006207038532011211,
+              "chart_inset_at_1024px": 1.7616844382563988,
+              "atlas_metric_size_m": 8.027621358640099,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          },
+          "InnerCurb": {
+            "triangles": 896,
+            "real_atlas": {
+              "axis_connected_metric_charts": 67,
+              "minimum_doubled_uv_triangle_area": 3.6555807128024753e-06,
+              "chart_inset_at_1024px": 2.191780821917808,
+              "atlas_metric_size_m": 2.3968235009536976,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          },
+          "InnerWalk": {
+            "triangles": 2688,
+            "real_atlas": {
+              "axis_connected_metric_charts": 30,
+              "minimum_doubled_uv_triangle_area": 8.08116169537243e-08,
+              "chart_inset_at_1024px": 2.2162284270863535,
+              "atlas_metric_size_m": 4.743472846372906,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          },
+          "OuterCurb": {
+            "triangles": 896,
+            "real_atlas": {
+              "axis_connected_metric_charts": 67,
+              "minimum_doubled_uv_triangle_area": 3.6555807128024753e-06,
+              "chart_inset_at_1024px": 2.1917808219178077,
+              "atlas_metric_size_m": 2.3968235009537002,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          },
+          "OuterWalk": {
+            "triangles": 2688,
+            "real_atlas": {
+              "axis_connected_metric_charts": 30,
+              "minimum_doubled_uv_triangle_area": 8.08116169537243e-08,
+              "chart_inset_at_1024px": 2.216228427086354,
+              "atlas_metric_size_m": 4.743472846372904,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          }
+        },
+        "actual_triangles": 8768
+      },
+      "Negative": {
+        "bytes": 458068,
+        "sha256": "a73e235b730f39d9151c3481d58fd7bf2c74f0e720fd32cc50c902abba6bc8d3",
+        "actual_registered_material_roles": [
+          "Asphalt",
+          "AsphaltDetail",
+          "Limestone",
+          "CurbJoint",
+          "CastSlab",
+          "WalkJoint"
+        ],
+        "external_original_image_pins": {
+          "Asphalt033_2K-PNG_Color.png": "4d7a3c3b07e55cff9c781ea3b14a8990483d71377a7eb83ed4bb1ad837e3e34c",
+          "Asphalt033_2K-PNG_NormalGL.png": "5b506a72ea48367339b124b374293942d8b2b86e88ff63c5ddcb38c15a8d8280",
+          "Asphalt033_2K-PNG_Roughness.png": "a0a68a23e5c3fd86d608ccb710bdd7ca6c1054c6f10290168d1e704fde45b618",
+          "Asphalt033_2K-PNG_AmbientOcclusion.png": "d8acd79ba0620dc0f74e13c0078a33b470778a67239b760fcebb4074dcd59f67",
+          "TEX_URB_Curb_Limestone_001_Base.png": "91d71147d14beb6b22f33ce7f65ed8c99edc5fdb8711f1ca262c827e2441802c",
+          "TEX_URB_Curb_Limestone_001_NormalGL.png": "319d738681a03daa2f0202decd999946f4248ed8eaf5261173367beec5ac233e",
+          "TEX_URB_Curb_Limestone_001_Roughness.png": "4f105e8253502925ff3cea1e7a778734c2e3126b58f4f6ccae49433ba759dcb5",
+          "TEX_URB_Curb_Limestone_001_AO.png": "4089e5d21d6f1f821f8cb283ee5dd20608c9524d865e20c1333201a2d367dc3e",
+          "TEX_URB_Concrete_Cast_001_BaseColor.png": "36a1a1ae05b7f6f7021b89a6a5f89d990e6eb395e922ce9d076397b55e15e142",
+          "TEX_URB_Concrete_Cast_001_NormalGL.png": "9248761505af800b948f4c654246a432711903379d24e096d244ce3a4b791bab",
+          "TEX_URB_Concrete_Cast_001_Roughness.png": "997f26f4e6ac9ae580ba6e517f9dd4989f1fc52d955fd48b5b2f910f9b6f36a5",
+          "TEX_URB_Concrete_Cast_001_AO.png": "ef97602421c7ab47d15be5c9e80586b927c69b8800ff098e42aea3da88885b25"
+        },
+        "name": "DarrowNegative-Far.glb",
+        "roles": {
+          "Road": {
+            "triangles": 1600,
+            "real_atlas": {
+              "axis_connected_metric_charts": 1,
+              "minimum_doubled_uv_triangle_area": 0.0006207038532011211,
+              "chart_inset_at_1024px": 1.7616844382563988,
+              "atlas_metric_size_m": 8.027621358640099,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          },
+          "InnerCurb": {
+            "triangles": 896,
+            "real_atlas": {
+              "axis_connected_metric_charts": 67,
+              "minimum_doubled_uv_triangle_area": 3.6555807128024753e-06,
+              "chart_inset_at_1024px": 2.191780821917808,
+              "atlas_metric_size_m": 2.3968235009536976,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          },
+          "InnerWalk": {
+            "triangles": 2688,
+            "real_atlas": {
+              "axis_connected_metric_charts": 30,
+              "minimum_doubled_uv_triangle_area": 8.08116169537243e-08,
+              "chart_inset_at_1024px": 2.2162284270863535,
+              "atlas_metric_size_m": 4.743472846372906,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          },
+          "OuterCurb": {
+            "triangles": 896,
+            "real_atlas": {
+              "axis_connected_metric_charts": 67,
+              "minimum_doubled_uv_triangle_area": 3.6555807128024753e-06,
+              "chart_inset_at_1024px": 2.1917808219178077,
+              "atlas_metric_size_m": 2.3968235009537002,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          },
+          "OuterWalk": {
+            "triangles": 2688,
+            "real_atlas": {
+              "axis_connected_metric_charts": 30,
+              "minimum_doubled_uv_triangle_area": 8.08116169537243e-08,
+              "chart_inset_at_1024px": 2.216228427086354,
+              "atlas_metric_size_m": 4.743472846372904,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          }
+        },
+        "actual_triangles": 8768
+      }
+    },
+    "Near": {
+      "Positive": {
+        "bytes": 1539308,
+        "sha256": "01174f58949a900385926f4292ff7510c0dc1c273c27af8fc7af34f596f50c9a",
+        "actual_registered_material_roles": [
+          "Asphalt",
+          "AsphaltDetail",
+          "Limestone",
+          "CurbJoint",
+          "CastSlab",
+          "WalkJoint"
+        ],
+        "external_original_image_pins": {
+          "Asphalt033_2K-PNG_Color.png": "4d7a3c3b07e55cff9c781ea3b14a8990483d71377a7eb83ed4bb1ad837e3e34c",
+          "Asphalt033_2K-PNG_NormalGL.png": "5b506a72ea48367339b124b374293942d8b2b86e88ff63c5ddcb38c15a8d8280",
+          "Asphalt033_2K-PNG_Roughness.png": "a0a68a23e5c3fd86d608ccb710bdd7ca6c1054c6f10290168d1e704fde45b618",
+          "Asphalt033_2K-PNG_AmbientOcclusion.png": "d8acd79ba0620dc0f74e13c0078a33b470778a67239b760fcebb4074dcd59f67",
+          "TEX_URB_Curb_Limestone_001_Base.png": "91d71147d14beb6b22f33ce7f65ed8c99edc5fdb8711f1ca262c827e2441802c",
+          "TEX_URB_Curb_Limestone_001_NormalGL.png": "319d738681a03daa2f0202decd999946f4248ed8eaf5261173367beec5ac233e",
+          "TEX_URB_Curb_Limestone_001_Roughness.png": "4f105e8253502925ff3cea1e7a778734c2e3126b58f4f6ccae49433ba759dcb5",
+          "TEX_URB_Curb_Limestone_001_AO.png": "4089e5d21d6f1f821f8cb283ee5dd20608c9524d865e20c1333201a2d367dc3e",
+          "TEX_URB_Concrete_Cast_001_BaseColor.png": "36a1a1ae05b7f6f7021b89a6a5f89d990e6eb395e922ce9d076397b55e15e142",
+          "TEX_URB_Concrete_Cast_001_NormalGL.png": "9248761505af800b948f4c654246a432711903379d24e096d244ce3a4b791bab",
+          "TEX_URB_Concrete_Cast_001_Roughness.png": "997f26f4e6ac9ae580ba6e517f9dd4989f1fc52d955fd48b5b2f910f9b6f36a5",
+          "TEX_URB_Concrete_Cast_001_AO.png": "ef97602421c7ab47d15be5c9e80586b927c69b8800ff098e42aea3da88885b25"
+        },
+        "name": "DarrowPositive-Near.glb",
+        "roles": {
+          "Road": {
+            "triangles": 11200,
+            "real_atlas": {
+              "axis_connected_metric_charts": 2,
+              "minimum_doubled_uv_triangle_area": 9.696694291960739e-08,
+              "chart_inset_at_1024px": 1.762781356019522,
+              "atlas_metric_size_m": 8.027638616574531,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          },
+          "InnerCurb": {
+            "triangles": 3056,
+            "real_atlas": {
+              "axis_connected_metric_charts": 64,
+              "minimum_doubled_uv_triangle_area": 3.6343988085718593e-06,
+              "chart_inset_at_1024px": 2.1917808219178085,
+              "atlas_metric_size_m": 2.4037672485980677,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          },
+          "InnerWalk": {
+            "triangles": 8942,
+            "real_atlas": {
+              "axis_connected_metric_charts": 30,
+              "minimum_doubled_uv_triangle_area": 6.060328416879202e-08,
+              "chart_inset_at_1024px": 2.2162426471562315,
+              "atlas_metric_size_m": 4.74347451390834,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          },
+          "OuterCurb": {
+            "triangles": 3056,
+            "real_atlas": {
+              "axis_connected_metric_charts": 64,
+              "minimum_doubled_uv_triangle_area": 3.6343988085718593e-06,
+              "chart_inset_at_1024px": 2.1917808219178085,
+              "atlas_metric_size_m": 2.4037672485980703,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          },
+          "OuterWalk": {
+            "triangles": 8942,
+            "real_atlas": {
+              "axis_connected_metric_charts": 30,
+              "minimum_doubled_uv_triangle_area": 6.060756874148865e-08,
+              "chart_inset_at_1024px": 2.2162426471562324,
+              "atlas_metric_size_m": 4.743474513908338,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          }
+        },
+        "actual_triangles": 35196
+      },
+      "Inflect": {
+        "bytes": 1539396,
+        "sha256": "f54779e60a9433980c6f1ad04c753e5b58fbb008e335b7f89b70a951c0daea84",
+        "actual_registered_material_roles": [
+          "Asphalt",
+          "AsphaltDetail",
+          "Limestone",
+          "CurbJoint",
+          "CastSlab",
+          "WalkJoint"
+        ],
+        "external_original_image_pins": {
+          "Asphalt033_2K-PNG_Color.png": "4d7a3c3b07e55cff9c781ea3b14a8990483d71377a7eb83ed4bb1ad837e3e34c",
+          "Asphalt033_2K-PNG_NormalGL.png": "5b506a72ea48367339b124b374293942d8b2b86e88ff63c5ddcb38c15a8d8280",
+          "Asphalt033_2K-PNG_Roughness.png": "a0a68a23e5c3fd86d608ccb710bdd7ca6c1054c6f10290168d1e704fde45b618",
+          "Asphalt033_2K-PNG_AmbientOcclusion.png": "d8acd79ba0620dc0f74e13c0078a33b470778a67239b760fcebb4074dcd59f67",
+          "TEX_URB_Curb_Limestone_001_Base.png": "91d71147d14beb6b22f33ce7f65ed8c99edc5fdb8711f1ca262c827e2441802c",
+          "TEX_URB_Curb_Limestone_001_NormalGL.png": "319d738681a03daa2f0202decd999946f4248ed8eaf5261173367beec5ac233e",
+          "TEX_URB_Curb_Limestone_001_Roughness.png": "4f105e8253502925ff3cea1e7a778734c2e3126b58f4f6ccae49433ba759dcb5",
+          "TEX_URB_Curb_Limestone_001_AO.png": "4089e5d21d6f1f821f8cb283ee5dd20608c9524d865e20c1333201a2d367dc3e",
+          "TEX_URB_Concrete_Cast_001_BaseColor.png": "36a1a1ae05b7f6f7021b89a6a5f89d990e6eb395e922ce9d076397b55e15e142",
+          "TEX_URB_Concrete_Cast_001_NormalGL.png": "9248761505af800b948f4c654246a432711903379d24e096d244ce3a4b791bab",
+          "TEX_URB_Concrete_Cast_001_Roughness.png": "997f26f4e6ac9ae580ba6e517f9dd4989f1fc52d955fd48b5b2f910f9b6f36a5",
+          "TEX_URB_Concrete_Cast_001_AO.png": "ef97602421c7ab47d15be5c9e80586b927c69b8800ff098e42aea3da88885b25"
+        },
+        "name": "DarrowInflect-Near.glb",
+        "roles": {
+          "Road": {
+            "triangles": 11200,
+            "real_atlas": {
+              "axis_connected_metric_charts": 2,
+              "minimum_doubled_uv_triangle_area": 9.696694291960739e-08,
+              "chart_inset_at_1024px": 1.762781356019522,
+              "atlas_metric_size_m": 8.027638616574531,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          },
+          "InnerCurb": {
+            "triangles": 3056,
+            "real_atlas": {
+              "axis_connected_metric_charts": 64,
+              "minimum_doubled_uv_triangle_area": 3.6343988085718593e-06,
+              "chart_inset_at_1024px": 2.1917808219178085,
+              "atlas_metric_size_m": 2.4037672485980677,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          },
+          "InnerWalk": {
+            "triangles": 8942,
+            "real_atlas": {
+              "axis_connected_metric_charts": 30,
+              "minimum_doubled_uv_triangle_area": 6.060328416879202e-08,
+              "chart_inset_at_1024px": 2.2162426471562315,
+              "atlas_metric_size_m": 4.74347451390834,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          },
+          "OuterCurb": {
+            "triangles": 3056,
+            "real_atlas": {
+              "axis_connected_metric_charts": 64,
+              "minimum_doubled_uv_triangle_area": 3.6343988085718593e-06,
+              "chart_inset_at_1024px": 2.1917808219178085,
+              "atlas_metric_size_m": 2.4037672485980703,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          },
+          "OuterWalk": {
+            "triangles": 8942,
+            "real_atlas": {
+              "axis_connected_metric_charts": 30,
+              "minimum_doubled_uv_triangle_area": 6.060756874148865e-08,
+              "chart_inset_at_1024px": 2.2162426471562324,
+              "atlas_metric_size_m": 4.743474513908338,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          }
+        },
+        "actual_triangles": 35196
+      },
+      "Negative": {
+        "bytes": 1539400,
+        "sha256": "08a54843022eb0fc69ef07a6d9b91021d0f27bc931d727fee5c406a80a6fb6fb",
+        "actual_registered_material_roles": [
+          "Asphalt",
+          "AsphaltDetail",
+          "Limestone",
+          "CurbJoint",
+          "CastSlab",
+          "WalkJoint"
+        ],
+        "external_original_image_pins": {
+          "Asphalt033_2K-PNG_Color.png": "4d7a3c3b07e55cff9c781ea3b14a8990483d71377a7eb83ed4bb1ad837e3e34c",
+          "Asphalt033_2K-PNG_NormalGL.png": "5b506a72ea48367339b124b374293942d8b2b86e88ff63c5ddcb38c15a8d8280",
+          "Asphalt033_2K-PNG_Roughness.png": "a0a68a23e5c3fd86d608ccb710bdd7ca6c1054c6f10290168d1e704fde45b618",
+          "Asphalt033_2K-PNG_AmbientOcclusion.png": "d8acd79ba0620dc0f74e13c0078a33b470778a67239b760fcebb4074dcd59f67",
+          "TEX_URB_Curb_Limestone_001_Base.png": "91d71147d14beb6b22f33ce7f65ed8c99edc5fdb8711f1ca262c827e2441802c",
+          "TEX_URB_Curb_Limestone_001_NormalGL.png": "319d738681a03daa2f0202decd999946f4248ed8eaf5261173367beec5ac233e",
+          "TEX_URB_Curb_Limestone_001_Roughness.png": "4f105e8253502925ff3cea1e7a778734c2e3126b58f4f6ccae49433ba759dcb5",
+          "TEX_URB_Curb_Limestone_001_AO.png": "4089e5d21d6f1f821f8cb283ee5dd20608c9524d865e20c1333201a2d367dc3e",
+          "TEX_URB_Concrete_Cast_001_BaseColor.png": "36a1a1ae05b7f6f7021b89a6a5f89d990e6eb395e922ce9d076397b55e15e142",
+          "TEX_URB_Concrete_Cast_001_NormalGL.png": "9248761505af800b948f4c654246a432711903379d24e096d244ce3a4b791bab",
+          "TEX_URB_Concrete_Cast_001_Roughness.png": "997f26f4e6ac9ae580ba6e517f9dd4989f1fc52d955fd48b5b2f910f9b6f36a5",
+          "TEX_URB_Concrete_Cast_001_AO.png": "ef97602421c7ab47d15be5c9e80586b927c69b8800ff098e42aea3da88885b25"
+        },
+        "name": "DarrowNegative-Near.glb",
+        "roles": {
+          "Road": {
+            "triangles": 11200,
+            "real_atlas": {
+              "axis_connected_metric_charts": 2,
+              "minimum_doubled_uv_triangle_area": 9.696694291960739e-08,
+              "chart_inset_at_1024px": 1.762781356019522,
+              "atlas_metric_size_m": 8.027638616574531,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          },
+          "InnerCurb": {
+            "triangles": 3056,
+            "real_atlas": {
+              "axis_connected_metric_charts": 64,
+              "minimum_doubled_uv_triangle_area": 3.6343988085718593e-06,
+              "chart_inset_at_1024px": 2.1917808219178085,
+              "atlas_metric_size_m": 2.4037672485980677,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          },
+          "InnerWalk": {
+            "triangles": 8942,
+            "real_atlas": {
+              "axis_connected_metric_charts": 30,
+              "minimum_doubled_uv_triangle_area": 6.060328416879202e-08,
+              "chart_inset_at_1024px": 2.2162426471562315,
+              "atlas_metric_size_m": 4.74347451390834,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          },
+          "OuterCurb": {
+            "triangles": 3056,
+            "real_atlas": {
+              "axis_connected_metric_charts": 64,
+              "minimum_doubled_uv_triangle_area": 3.6343988085718593e-06,
+              "chart_inset_at_1024px": 2.1917808219178085,
+              "atlas_metric_size_m": 2.4037672485980703,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          },
+          "OuterWalk": {
+            "triangles": 8942,
+            "real_atlas": {
+              "axis_connected_metric_charts": 30,
+              "minimum_doubled_uv_triangle_area": 6.060756874148865e-08,
+              "chart_inset_at_1024px": 2.2162426471562324,
+              "atlas_metric_size_m": 4.743474513908338,
+              "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+            }
+          }
+        },
+        "actual_triangles": 35196
+      }
+    }
+  }
+}
