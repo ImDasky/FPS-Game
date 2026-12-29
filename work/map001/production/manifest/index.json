@@ -39,56 +39,41 @@
   "additional_assemblies": 87,
   "demo_scenes": 7,
   "baseline_status": {
-    "REVIEW_PENDING": 40,
-    "VALIDATING": 84,
-    "READY": 30,
-    "BACKLOG": 757,
-    "BLOCKED": 9,
-    "REVISION_REQUIRED": 101,
-    "IN_PROGRESS": 4,
+    "REVIEW_PENDING": 46,
+    "VALIDATING": 85,
+    "READY": 15,
+    "BACKLOG": 756,
+    "BLOCKED": 10,
+    "REVISION_REQUIRED": 107,
+    "IN_PROGRESS": 6,
     "INTEGRATED": 42
   },
   "ready_queues": {
     "01": [
       "A-WALL-011",
-      "A-CORNER-004",
-      "A-WINDOW_FRAME-003",
       "A-WINDOW_FRAME-004",
       "R-LIGHT-002"
     ],
     "02": [
-      "B-STREETLIGHT-002",
-      "B-AWNING-002",
       "B-TRASH_CAN_DUMPSTER-005",
       "B-STREETLIGHT-003",
       "C-TABLE-006"
     ],
     "03": [
-      "K-CONCRETE-006",
       "K-CONCRETE-007",
       "K-CONCRETE-008",
-      "K-STONE-004",
       "K-STONE-005"
     ],
     "04": [
-      "F-CONCRETE-005",
-      "F-BRICK-006",
       "F-TWISTED_METAL-003",
-      "F-CONCRETE-006",
       "F-TWISTED_METAL-004"
     ],
     "05": [
-      "D-INTERSECTION-003",
       "D-ROAD_CURVE-002",
-      "D-ROAD_CURVE-003",
       "D-ROAD_CURVE-004",
       "D-RAIL-004"
     ],
     "06": [
-      "M-SMOKE-004",
-      "M-FLOATING_DUST-004",
-      "M-EMBER-001",
-      "M-SMOKE-005",
       "M-FLOATING_DUST-005"
     ]
   },
@@ -100,5 +85,27 @@
     "5": "World infrastructure vegetation",
     "6": "VFX lighting audio integration"
   },
-  "source": "Ben autonomous directive; 2026-12-28 actual checkpoint states reconciled. 1067 baseline retained, no new integrated credits from custody or local source gates. LFS only after confirmed included capacity and zero-overage stop budget."
+  "source": "Ben autonomous directive, 2026-12-29 17:32 UTC actual observed status and no new integration; LFS held pending no-charge capacity.",
+  "actual_in_flight": {
+    "01": [
+      "A-STAIR_LANDING-001",
+      "A-CORNER-004"
+    ],
+    "02": [
+      "B-AWNING-002"
+    ],
+    "03": [
+      "K-STONE-004"
+    ],
+    "04": [
+      "F-CONCRETE-006"
+    ],
+    "05": [
+      "D-INTERSECTION-003"
+    ],
+    "06": [
+      "M-SMOKE-005"
+    ]
+  },
+  "queue_note": "Ready counts are actual verified manifest states, not manufactured. Replenishment ongoing; no slot counted complete from a source archive or local technical pass."
 }
