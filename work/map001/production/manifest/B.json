@@ -317,7 +317,7 @@
   },
   {
     "id": "B-TRASH_CAN_DUMPSTER-005",
-    "asset_name": "Low covered outdoor litter bin",
+    "asset_name": "Branwick Square street receptacle",
     "category": "B",
     "subcategory": "trash-can-dumpster",
     "map": "Map_001",
@@ -330,7 +330,7 @@
     ],
     "technical_specifications": "Real metric prop; stable source/pivot; physical support and believable construction. Distinct small outdoor lidded static receptacle with cast cover and separate base; true aperture/seat, no Quenby/Wexford reuse.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "READY",
+    "current_status": "REVISION_REQUIRED",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -354,10 +354,48 @@
         "at": "2026-12-29T16:56Z",
         "event": "READY",
         "note": "Independent original brief defined; no asset produced."
+      },
+      {
+        "at": "2026-12-29T19:58Z",
+        "previous": "READY",
+        "event": "REVISION_REQUIRED",
+        "note": "R1/R1.1 121/121 native, actual rim normal continuity corrected, 46.75% descriptive reflection profile roughness reduction; crown/ridge and pristine finish whole art held."
       }
     ],
-    "source_paths": [],
-    "production_paths": [],
+    "source_paths": [
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/author/closed_mesh.py",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/author/geometry.py",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/author/master.py",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/author/native.py",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/author/physical_fits.py",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/author/projected_lod.py",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/author/render_inspection.py",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/author/reopen.py",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/author/source_delta.py",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1-1-rim-continuity/author/geometry.py",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1-1-rim-continuity/author/check_rim_continuity.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/production/Map001/Props/B-TRASH_CAN_DUMPSTER-005/PF_BranwickSquare.tscn",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/production/Map001/Props/B-TRASH_CAN_DUMPSTER-005/materials/MAT_Branwick_cast.tres",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/production/Map001/Props/B-TRASH_CAN_DUMPSTER-005/materials/MAT_Branwick_label.tres",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/production/Map001/Props/B-TRASH_CAN_DUMPSTER-005/materials/MAT_Branwick_liner.tres",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/production/Map001/Props/B-TRASH_CAN_DUMPSTER-005/materials/MAT_Branwick_shell.tres",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/production/Map001/Props/B-TRASH_CAN_DUMPSTER-005/materials/MAT_Branwick_zinc.tres",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/production/Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_cast_Far.obj",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/production/Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_cast_Near.obj",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/production/Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_label_Far.obj",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/production/Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_label_Near.obj",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/production/Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_liner_Far.obj",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/production/Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_liner_Near.obj",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/production/Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_shell_Far.obj",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/production/Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_shell_Near.obj",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/production/Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_zinc_Far.obj",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/production/Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_zinc_Near.obj",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/production/verify_branwick.gd",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1-1-rim-continuity/production/Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_zinc_Near.obj",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1-1-rim-continuity/production/Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_zinc_Far.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -368,10 +406,13 @@
     "destruction_compatibility": null,
     "producing_agent": "02",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "R1/R1.1 121/121 native, actual rim normal continuity corrected, 46.75% descriptive reflection profile roughness reduction; crown/ridge and pristine finish whole art held.",
     "visual_quality_score": null,
-    "preview_paths": [],
-    "git_commit": null,
+    "preview_paths": [
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/previews/beauty.png",
+      "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-005/r1/previews/mouth.png"
+    ],
+    "git_commit": "ef508edd5b06779d981d005db3ab9ef019a03603",
     "licensing_provenance": null,
     "usage_instructions": null,
     "revision_history": []
@@ -909,7 +950,7 @@
     ],
     "technical_specifications": "Real metric prop; stable source/pivot; physical support and believable construction. Distinct nonfunctional civic wall fixture, real dimensional bracket and hood with fixed optical insert. Verify seating on original wall.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "READY",
+    "current_status": "IN_PROGRESS",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
