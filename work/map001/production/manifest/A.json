@@ -1552,7 +1552,7 @@
   },
   {
     "id": "A-INT-008",
-    "asset_name": "Apartment interior partition 2m×3m, exposed older plaster above a distinct wood wainscot with a real capped dado and service-wall return",
+    "asset_name": "Briarwell dado interior partition",
     "category": "A",
     "subcategory": "interior-wall",
     "map": "Map_001",
@@ -1565,7 +1565,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "READY",
+    "current_status": "REVISION_REQUIRED",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -1590,10 +1590,31 @@
         "previous": "BACKLOG",
         "event": "READY",
         "note": "Coordinator resolved unique production brief on verified shared foundation. Exact original-source licensing/native receiver must be checked by producer before creation; no asset exists yet."
+      },
+      {
+        "at": "2026-12-29T19:58Z",
+        "previous": "READY",
+        "event": "REVISION_REQUIRED",
+        "note": "R1 39/39 twice, R2 source and 49/49 twice with optional terminal return; R1 visual held wrapped cap/clean panel rhythm; R2 matched review underway."
       }
     ],
-    "source_paths": [],
-    "production_paths": [],
+    "source_paths": [
+      "work/map001/assets/01/A-INT-008/r1-briarwell/source/assemble_briarwell.py",
+      "work/map001/assets/01/A-INT-008/r1-briarwell/source/form_briarwell.py",
+      "work/map001/assets/01/A-INT-008/r1-briarwell/source/photograph_briarwell.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-INT-008/r1-briarwell/native/MAT_URB_BriarwellWood092Varnish_008.tres",
+      "work/map001/assets/01/A-INT-008/r1-briarwell/native/PF_URB_BriarwellOptionalTerminal_008.tscn",
+      "work/map001/assets/01/A-INT-008/r1-briarwell/native/PF_URB_BriarwellWainscotPartition_008.tscn",
+      "work/map001/assets/01/A-INT-008/r1-briarwell/native/SM_URB_BriarwellClosedBacking_008.obj",
+      "work/map001/assets/01/A-INT-008/r1-briarwell/native/SM_URB_BriarwellOptionalReturnPlaster_008.obj",
+      "work/map001/assets/01/A-INT-008/r1-briarwell/native/SM_URB_BriarwellOptionalReturnWood_008.obj",
+      "work/map001/assets/01/A-INT-008/r1-briarwell/native/SM_URB_BriarwellPlasterFar_008.obj",
+      "work/map001/assets/01/A-INT-008/r1-briarwell/native/SM_URB_BriarwellPlasterNear_008.obj",
+      "work/map001/assets/01/A-INT-008/r1-briarwell/native/SM_URB_BriarwellWoodFar_008.obj",
+      "work/map001/assets/01/A-INT-008/r1-briarwell/native/SM_URB_BriarwellWoodNear_008.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -1604,10 +1625,17 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "R1 39/39 twice, R2 source and 49/49 twice with optional terminal return; R1 visual held wrapped cap/clean panel rhythm; R2 matched review underway.",
     "visual_quality_score": null,
-    "preview_paths": [],
-    "git_commit": null,
+    "preview_paths": [
+      "work/map001/assets/01/A-INT-008/r1-briarwell/previews/DadoEye-beauty.png",
+      "work/map001/assets/01/A-INT-008/r1-briarwell/previews/DadoEye-neutral.png",
+      "work/map001/assets/01/A-INT-008/r1-briarwell/previews/DadoGrazingEye-clay.png",
+      "work/map001/assets/01/A-INT-008/r1-briarwell/previews/RoomEye-beauty.png",
+      "work/map001/assets/01/A-INT-008/r1-briarwell/previews/SeamEye-topology.png",
+      "work/map001/assets/01/A-INT-008/r1-briarwell/previews/TerminalEye-beauty.png"
+    ],
+    "git_commit": "ef508edd5b06779d981d005db3ab9ef019a03603",
     "licensing_provenance": null,
     "usage_instructions": null,
     "revision_history": []
