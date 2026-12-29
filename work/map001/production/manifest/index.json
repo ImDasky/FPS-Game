@@ -39,13 +39,13 @@
   "additional_assemblies": 87,
   "demo_scenes": 7,
   "baseline_status": {
-    "REVISION_REQUIRED": 126,
+    "REVISION_REQUIRED": 133,
+    "BACKLOG": 738,
     "BLOCKED": 12,
-    "VALIDATING": 81,
-    "BACKLOG": 741,
-    "IN_PROGRESS": 6,
+    "VALIDATING": 84,
+    "IN_PROGRESS": 4,
     "REVIEW_PENDING": 51,
-    "READY": 8,
+    "READY": 3,
     "INTEGRATED": 42
   },
   "ready_queues": {
@@ -53,18 +53,11 @@
       "R-LIGHT-002"
     ],
     "02": [
-      "B-TRASH_CAN_DUMPSTER-006",
       "B-STREET_SIGN-001"
     ],
-    "03": [
-      "K-ASPHALT-003"
-    ],
-    "04": [
-      "F-CAN_BOTTLE-005"
-    ],
+    "03": [],
+    "04": [],
     "05": [
-      "D-ROAD_CURVE-004",
-      "D-RAIL-004",
       "D-INTERSECTION-004"
     ],
     "06": []
@@ -80,54 +73,54 @@
   "source": "Ben autonomous directive, 2026-12-29 17:32 UTC actual observed status and no new integration; LFS held pending no-charge capacity.",
   "actual_in_flight": {
     "01": {
-      "asset_id": "A-CORNER-005",
+      "asset_id": "A-CORNER-005 R2",
       "execution_state": "ACTUALLY_WORKING",
-      "observed": "2026-12-29T20:00Z",
-      "source_capacity_limit_bytes": 8000000,
+      "observed": "2026-12-29T20:32Z",
+      "source_capacity_limit_bytes": 6000000,
       "preview_limit_bytes": 1000000
     },
     "02": {
-      "asset_id": "B-STREETLIGHT-003",
+      "asset_id": "B-TRASH_CAN_DUMPSTER-006 R1.1",
       "execution_state": "ACTUALLY_WORKING",
-      "observed": "2026-12-29T20:00Z",
-      "source_capacity_limit_bytes": 10000000,
+      "observed": "2026-12-29T20:32Z",
+      "source_capacity_limit_bytes": 6000000,
       "preview_limit_bytes": 1000000
     },
     "03": {
-      "asset_id": "K-BRICK-002 R2",
+      "asset_id": "K-ASPHALT-004",
       "execution_state": "ACTUALLY_WORKING",
-      "observed": "2026-12-29T20:00Z",
+      "observed": "2026-12-29T20:32Z",
       "source_capacity_limit_bytes": 7000000,
       "preview_limit_bytes": 1000000
     },
     "04": {
-      "asset_id": "F-TRASH_BAG-004",
+      "asset_id": "F-CAN_BOTTLE-005 R1.1",
       "execution_state": "ACTUALLY_WORKING",
-      "observed": "2026-12-29T20:00Z",
-      "source_capacity_limit_bytes": 8000000,
+      "observed": "2026-12-29T20:32Z",
+      "source_capacity_limit_bytes": 6000000,
       "preview_limit_bytes": 1000000
     },
     "05": {
-      "asset_id": "D-ROAD_CURVE-002 R2.1",
+      "asset_id": "D-ROAD_CURVE-004",
       "execution_state": "ACTUALLY_WORKING",
-      "observed": "2026-12-29T20:00Z",
-      "source_capacity_limit_bytes": 10000000,
+      "observed": "2026-12-29T20:32Z",
+      "source_capacity_limit_bytes": 8000000,
       "preview_limit_bytes": 1000000
     },
     "06": {
-      "asset_id": "M-DESTRUCTION_DUST-001 R2",
+      "asset_id": "M-WINDBLOWN_LITTER-001 R2",
       "execution_state": "ACTUALLY_WORKING",
-      "observed": "2026-12-29T20:00Z",
-      "source_capacity_limit_bytes": 7000000,
+      "observed": "2026-12-29T20:32Z",
+      "source_capacity_limit_bytes": 4000000,
       "preview_limit_bytes": 1000000
     }
   },
-  "queue_note": "Six live workers as observed; exact held/review revisions preserved, no integration claim; future assignments require bounded storage and explicit dependency readiness. Refill after source custody check.",
+  "queue_note": "Six active observed. New tasks assigned from baseline scope and verified dependencies; many READY queues exhausted. Exact native miss and held art explicitly tracked. No new integration.",
   "execution_hold": {
-    "as_of": "2026-12-29T20:00Z",
+    "as_of": "2026-12-29T20:32Z",
     "reason": "Bounded production continues; first wave actual unique source archives/evidence verified, no high-volume duplicate back-ups. Full continuous production storage still limited until Debian connected.",
     "state": "BOUNDED_RESUME",
-    "estimated_available_bytes": 400612168,
+    "estimated_available_bytes": 260000000,
     "per_agent_new_private_delta_cap_bytes": 20000000,
     "per_agent_preview_cap_bytes": 2000000,
     "requirement": "Reuse verified shared assets, exact ordinary Git handoff and independent verified unique delta; no paid LFS, deletion, main or unsupported claims. Stop if quota/cap fails. Next wave requires measured/estimated remaining margin and source custody review.",
