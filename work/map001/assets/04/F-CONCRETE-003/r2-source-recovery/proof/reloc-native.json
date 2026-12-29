@@ -1,0 +1,150 @@
+{
+  "checks": [
+    {
+      "name": "native packed asset id",
+      "pass": true
+    },
+    {
+      "name": "passive 126mm ground debris no gameplay collision",
+      "pass": true
+    },
+    {
+      "name": "Near: actual finite imported mesh and native vertex channels",
+      "pass": true
+    },
+    {
+      "name": "Near: native mesh is metric proper width height",
+      "pass": true
+    },
+    {
+      "name": "Near: source bed anchor not a floating centroid",
+      "pass": true
+    },
+    {
+      "name": "Near: correct ranges",
+      "pass": true
+    },
+    {
+      "name": "Near: uses exact resource shared concrete material, no fake metal",
+      "pass": true
+    },
+    {
+      "name": "Near: authentic host bed ray 0.73000001907349",
+      "pass": true
+    },
+    {
+      "name": "Near: deliberately +4mm float does not pass same contact tolerance 0.73000001907349",
+      "pass": true
+    },
+    {
+      "name": "Near: authentic host bed ray 1.23000001907349",
+      "pass": true
+    },
+    {
+      "name": "Near: deliberately +4mm float does not pass same contact tolerance 1.23000001907349",
+      "pass": true
+    },
+    {
+      "name": "Near: authentic host bed ray 0.43999999761581",
+      "pass": true
+    },
+    {
+      "name": "Near: deliberately +4mm float does not pass same contact tolerance 0.43999999761581",
+      "pass": true
+    },
+    {
+      "name": "Far: actual finite imported mesh and native vertex channels",
+      "pass": true
+    },
+    {
+      "name": "Far: native mesh is metric proper width height",
+      "pass": true
+    },
+    {
+      "name": "Far: source bed anchor not a floating centroid",
+      "pass": true
+    },
+    {
+      "name": "Far: correct ranges",
+      "pass": true
+    },
+    {
+      "name": "Far: uses exact resource shared concrete material, no fake metal",
+      "pass": true
+    },
+    {
+      "name": "Far: authentic host bed ray 0.73000001907349",
+      "pass": true
+    },
+    {
+      "name": "Far: deliberately +4mm float does not pass same contact tolerance 0.73000001907349",
+      "pass": true
+    },
+    {
+      "name": "Far: authentic host bed ray 1.23000001907349",
+      "pass": true
+    },
+    {
+      "name": "Far: deliberately +4mm float does not pass same contact tolerance 1.23000001907349",
+      "pass": true
+    },
+    {
+      "name": "Far: authentic host bed ray 0.43999999761581",
+      "pass": true
+    },
+    {
+      "name": "Far: deliberately +4mm float does not pass same contact tolerance 0.43999999761581",
+      "pass": true
+    },
+    {
+      "name": "BaseColor: exact actual imported mip0 and declared 1024 source",
+      "pass": true
+    },
+    {
+      "name": "BaseColor: engine mips available",
+      "pass": true
+    },
+    {
+      "name": "NormalGL: exact actual imported mip0 and declared 1024 source",
+      "pass": true
+    },
+    {
+      "name": "NormalGL: engine mips available",
+      "pass": true
+    },
+    {
+      "name": "Roughness: exact actual imported mip0 and declared 1024 source",
+      "pass": true
+    },
+    {
+      "name": "Roughness: engine mips available",
+      "pass": true
+    },
+    {
+      "name": "AO: exact actual imported mip0 and declared 1024 source",
+      "pass": true
+    },
+    {
+      "name": "AO: engine mips available",
+      "pass": true
+    }
+  ],
+  "count": 32,
+  "engine": "4.8-stable (official)",
+  "failed": [],
+  "native": {
+    "Far": {
+      "faces": 4416,
+      "geometry_bounds": "[P: (-0.062712, 0.000354, -0.031722), S: (0.126302, 0.054667, 0.059635)]",
+      "low_y_mm": 0.354426854755729,
+      "unique_renderer_vertices": 2426
+    },
+    "Near": {
+      "faces": 21424,
+      "geometry_bounds": "[P: (-0.062774, 0.0, -0.031681), S: (0.12643, 0.055213, 0.059538)]",
+      "low_y_mm": 9.74609212778255e-08,
+      "unique_renderer_vertices": 11207
+    }
+  },
+  "scope": "Actual cold Godot geometry/resource/pivot, original D-SIDEWALK-003 support and raised negative; no native GPU images, frame rate or real-world design."
+}

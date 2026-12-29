@@ -1,0 +1,96 @@
+{
+  "asset": "M-HAZE-002 R1",
+  "basis": "Existing, SHA-verified corrected Cycles CPU photographic linear radiance; authored native physical scatter independently replayed in linear light; exact original opaque ray depth from three street GLB and eight frontage OBJ Near bodies. Not an actual Godot appearance or frame-rate measurement.",
+  "inputs": {
+    "linear_sha256": "1e317dfa8799407c07adb0dbf4f6a9c79fcc8e23322210e4d8fcf76bbb9cc733",
+    "physical_bodies_sha256": {
+      "SM_URB_HollowRibbonFrames_006.obj": "3481b3b2212b78acb9f21f2d3603cb44c4d92d847d5c255efb8f0ba68908071d",
+      "SM_URB_InsetSillJointBeds_006.obj": "2ef9c7f6cbdadf7b34488f1777924ad99d881de4fa6aa1caf49ec387d6b65f57",
+      "SM_URB_RecessedGlazingSeals_006.obj": "bfc537fd082b1bab402d173e9d1d2dda4de34cf33eb79d0fa17a0e027b93b4e9",
+      "SM_URB_RibbonGlass_Left_006.obj": "8051530b30cd33efd89ed2264aa4e50235acc9b4f8379e73808dd08095b9fb92",
+      "SM_URB_RibbonGlass_Right_006.obj": "b06622d259c8aacb80c764be2258e64d046556a0bc16dccd4a87df55c90ba879",
+      "SM_URB_RibbonGlass_Wide_006.obj": "92f396746777640fefca02f171c9a723af34f0b06478d874557616c8eff2656f",
+      "SM_URB_ThreeCastWeatherSills_006.obj": "1fa166b0211c1be06e2059cd4a157339367a27f804380267852cbfeaa65b6607",
+      "SM_URB_ThroughRibbonWall_006.obj": "c3441da61ac7da2bab4d4cee08eb4737ffa904d11309e70651cb57945bda881e",
+      "D-ROAD-001-Near.glb": "a4320230e323d5580c97fc4167abca3a55bd941282fc0f79c97b864aa2b2e98c",
+      "D-CURB-001-Near.glb": "90b63bee409d679dc0d2730d2d004ef04f9820d6a22785b297a5ec9495a3c23d",
+      "D-SIDEWALK-001-Near.glb": "412bb670a4c22031628e0ada59b80142c8d0cfca89e2319d23be06cf88eb6e66"
+    },
+    "registered_receiver_roots": 24,
+    "render_mesh_groups": 102,
+    "translucent_glass_triangles_excluded_from_opaque_cutoff": 756,
+    "true_opaque_registered_triangles": 191916
+  },
+  "camera": {
+    "key": "court",
+    "eye": [
+      -0.8,
+      1.62,
+      -0.7
+    ],
+    "target": [
+      2.9,
+      1.5,
+      -9.8
+    ],
+    "lens_mm": 25
+  },
+  "raster": [
+    656,
+    410
+  ],
+  "physical_original_camera_ray_check": {
+    "visible_surface_near": {
+      "source_pixel_xy": [
+        320,
+        256
+      ],
+      "point_difference_mm": 0.0041586788994103455
+    },
+    "street_ground": {
+      "source_pixel_xy": [
+        330,
+        348
+      ],
+      "point_difference_mm": 0.006112310287139067
+    },
+    "left_side": {
+      "source_pixel_xy": [
+        70,
+        170
+      ],
+      "point_difference_mm": 0.0035842171617443343
+    },
+    "right_wall": {
+      "source_pixel_xy": [
+        522,
+        220
+      ],
+      "point_difference_mm": 0.0027418136596679688
+    },
+    "visible_rear": {
+      "source_pixel_xy": [
+        388,
+        196
+      ],
+      "point_difference_mm": 0.004612336664713169
+    }
+  },
+  "raster_counts": {
+    "total": 268960,
+    "weight_above_0.4_percent": 70916,
+    "pixels_in_clear_sky": 80579,
+    "sky_pixels_changed": 0,
+    "nearer_than_field_unchanged": 0,
+    "incorrect_no_depth_alpha_excess_above_1_point": 0
+  },
+  "peak_alpha": 0.14751852243644226,
+  "max_no_depth_excess": 0.0078096503441120735,
+  "P50_active_alpha": 0.0505345932948113,
+  "max_compare_against_768_steps_subsample": 0.0018536233629071752,
+  "output_sha256": {
+    "court-clear.png": "f63be3a0059bdd84b293e3ff0020eefd91c19932ec60e77014877e26083340e4",
+    "court-marshbank.png": "5002c033a93215302eb6bb5b904d5351e12a9dd5fc772e66443837ab8e32f897",
+    "court-wrong-no-depth.png": "0c4f6366d35ea1b648369f972edca5021d9f0c75242b8aa5fa9bdcbf96d8ff2e"
+  }
+}
