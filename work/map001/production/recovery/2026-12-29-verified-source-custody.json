@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-29T17:49Z",
+  "as_of_utc": "2026-12-29T18:04Z",
   "scope": "Private complete source custody and exact original recovery, not GitHub LFS publication or art integration. No paid LFS; exact ordinary files separately published through connector. Some very large ordinary sources remain queued; two Heathwyn donor uploads failed and are recoverable from verified archive. No main changes.",
   "archives": [
     {
@@ -737,8 +737,108 @@
       "verification": "112 actual body SHA/CRC, 114 entries",
       "storage": "OWNER_PRIVATE_LIBRARY",
       "git_lfs_verified": false
+    },
+    {
+      "archive_name": "Westmere compact actual source recovery ONLY",
+      "archive_bytes": 2172677,
+      "sha256": "56649aa282a69e22b9c4d5709587898953d96d2d4506341f3edc2510ef8552a2",
+      "verification": "48 actual member CRC/SHA; 17/17 native bodies 61,250,561B cold regenerated exact; full .blend remains local",
+      "storage": "OWNER_PRIVATE_LIBRARY",
+      "git_lfs_verified": false
+    },
+    {
+      "archive_name": "Larkspur true original master and native meshes",
+      "archive_bytes": 7901240,
+      "sha256": "be775bb0523b162e96e88020359324e61963b8a29ed3c051bc2033bc064e5794",
+      "verification": "28 members exact independent, actual complete 10,847,764B master and four GLBs",
+      "storage": "OWNER_PRIVATE_LIBRARY",
+      "git_lfs_verified": false
+    },
+    {
+      "archive_name": "Rindle R1 original editable and native",
+      "archive_bytes": 10669102,
+      "sha256": "4e00ebf2b682428effcfd5b0f719f54319a3715ac465d04c75d978c1a0720ac0",
+      "verification": "62 CRC/member SHA verified; R2 exact binaries LOCAL ONLY",
+      "storage": "OWNER_PRIVATE_LIBRARY",
+      "git_lfs_verified": false
+    },
+    {
+      "archive_name": "Fensholm full source original native",
+      "archive_bytes": 83475629,
+      "sha256": "16206820fdb1a5888a26217d85b83a0eecc1d0e1f23456c06e8190d13447b5a2",
+      "verification": "267 source bodies fresh byte/SHA/CRC; raw optics later local only",
+      "storage": "OWNER_PRIVATE_LIBRARY",
+      "git_lfs_verified": false
+    },
+    {
+      "archive_name": "Northwick R2 true source",
+      "archive_bytes": 1721970,
+      "sha256": "b1966bea3fb996391ba1e0232ab9945dd75ca78666cf112bc3a92d41bd15a43e",
+      "verification": "30 members exact",
+      "storage": "OWNER_PRIVATE_LIBRARY",
+      "git_lfs_verified": false
+    },
+    {
+      "archive_name": "Amberley R2 true source",
+      "archive_bytes": 720724,
+      "sha256": "368afa25f02c510b2b5ee1aa698cc3a609a71d572bf038c310c71ed3e313d98c",
+      "verification": "29 members exact",
+      "storage": "OWNER_PRIVATE_LIBRARY",
+      "git_lfs_verified": false
+    },
+    {
+      "archive_name": "Ashford native supplement",
+      "archive_bytes": 36314,
+      "sha256": "b9aaad4b9f7dbd7868871f201ea12f05140462acb9d38f4439421888a2ca6632",
+      "verification": "23 indexed body hashes",
+      "storage": "OWNER_PRIVATE_LIBRARY",
+      "git_lfs_verified": false
+    },
+    {
+      "archive_name": "Linton R1 key exact native/optical evidence",
+      "archive_bytes": 1210351,
+      "sha256": "f631d91197c6838493bd4b8a48a7849ba8082af7f6b77ffbba9ef6dd819219a8",
+      "verification": "9 CRC/8 exact member hashes",
+      "storage": "OWNER_PRIVATE_LIBRARY",
+      "git_lfs_verified": false
+    },
+    {
+      "archive_name": "Tavernell corrected true actual view evidence",
+      "archive_bytes": 2843597,
+      "sha256": "24e98536d284ba4341453cd7465293de5d7be734c8b9ae03483e141338f20eae",
+      "verification": "19 member CRC/SHA readback",
+      "storage": "OWNER_PRIVATE_LIBRARY",
+      "git_lfs_verified": false
     }
   ],
-  "ordinary_source_verified_today": 2478,
-  "ordinary_source_snapshot": "1500587da52aa6e6733eed5bef833cff8a5ae5f9"
+  "ordinary_source_verified_today": 2846,
+  "ordinary_source_snapshot": "cc8b9e5887ee16afd03b1f7d57646cd10cd16395",
+  "storage_hold": {
+    "actual_reason": "library_storage_limit_exceeded, full Westmere save rejected by 146,353,269 bytes; no deletion or paid storage; new high-volume work paused",
+    "remaining_at_failed_call": 24097629,
+    "unverified_exact_binaries": [
+      {
+        "asset": "Westmere K-CONCRETE-008 R1",
+        "archive_bytes": 170450898,
+        "sha256": "dcac2cc9130953fcc257a03dd04dada38902a7893bb22c3711b762411c330d07",
+        "status": "LOCAL_ONLY_FULL; compact verified; 17/17 reproducible runtime; regular Git incomplete"
+      },
+      {
+        "asset": "Rindle F-TWISTED_METAL-004 R2",
+        "exact_native_bytes": 9726372,
+        "status": "LOCAL_ONLY exact 3 binaries; R1 exact original private verified, R2 ordinary staging; no LFS"
+      },
+      {
+        "asset": "Linton C-TABLE-006 R1.1",
+        "exact_native_bytes": 6114834,
+        "sha256": "274c8e685dbd400e06a7e315e53a424543ede5bd63e6cc0d047f87330fadb226",
+        "status": "LOCAL_ONLY latest .blend; R1 exact original private verified, R1+ordinary changed delta reconstructed 41 runtime bodies and native 86/86"
+      },
+      {
+        "asset": "Haverleigh and Fensholm optical raw evidence",
+        "bytes": 20007824,
+        "status": "LOCAL_ONLY nine raw optical bodies; full original source assets safe separately"
+      }
+    ]
+  }
 }
