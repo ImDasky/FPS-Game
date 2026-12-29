@@ -1,0 +1,23 @@
+{
+ "model": "CIE standard overcast relative angular distribution; original continuous linear-RGB lighting profile",
+ "upper": {
+  "zenith_radiance_rgb": [0.393, 0.409, 0.455],
+  "horizon_radiance_rgb": [0.411, 0.410, 0.421],
+  "neutral_horizontal_irradiance_radiance_units": 1.0,
+  "law": "L(elevation) = mix(horizon_chroma, zenith_chroma, sin(elevation)) * (1 + 2*sin(elevation))/3"
+ },
+ "lower": {
+  "physical_mean_ground_exitant_radiance_rgb": [0.059, 0.054, 0.048],
+  "horizon_blend_cos_elevation": 0.08,
+  "law": "Blend continuous full horizon into observed-ground average within 4.6 degrees beneath horizon; not an AO substitute"
+ },
+ "tonemap": {
+  "Godot": "AgX, exposure 1.0, white 4.0, contrast 1.05; no adjustment LUT, glow, SSR, or haze",
+  "CPU": "Blender AgX medium-neutral studio output for matched compares; same exposure across cases, not Godot pixel equivalence"
+ },
+ "scene_contact": {
+  "ForwardPlus": "Optional scene-local SSAO only, 0.42m, 0.90 intensity; not baked and not measured on GPU",
+  "Compatibility": "Native environment resource loads, optional SSAO unsupported; no rebranding of CPU path tracing as this pipeline. Screen exposure shadows remain a graphics check.",
+  "direct_lights": 0
+ }
+}

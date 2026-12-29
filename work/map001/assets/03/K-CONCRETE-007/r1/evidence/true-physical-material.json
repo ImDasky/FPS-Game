@@ -1,0 +1,733 @@
+{
+  "asset": "K-CONCRETE-007 Tavernell R1 initial original material candidate, actual licensed Concrete Slab Wall 02",
+  "dimensions_m": [
+    2.1023159,
+    2.1023159
+  ],
+  "geometry_calibration_mm_per_unit": 54.68646717071533,
+  "zero_source_quantile": 0.2140478938817978,
+  "signed_height_mm_range": [
+    -10.959396362304688,
+    42.853797912597656
+  ],
+  "calibration": [
+    {
+      "sigma_px": 1.0,
+      "scope": "panel away from raised rib",
+      "x_scale_mm": 45.41949462890625,
+      "x_r": 0.8650958646541727,
+      "x_samples": 4987,
+      "z_scale_mm": 60.3692741394043,
+      "z_r": 0.9730365062818619,
+      "z_samples": 14975
+    },
+    {
+      "sigma_px": 2.0,
+      "scope": "panel away from raised rib",
+      "x_scale_mm": 47.552581787109375,
+      "x_r": 0.901596199932765,
+      "x_samples": 3117,
+      "z_scale_mm": 61.92056655883789,
+      "z_r": 0.9808042644971982,
+      "z_samples": 14233
+    },
+    {
+      "sigma_px": 4.0,
+      "scope": "panel away from raised rib",
+      "x_scale_mm": 46.84727478027344,
+      "x_r": 0.9042269660493542,
+      "x_samples": 1274,
+      "z_scale_mm": 62.425445556640625,
+      "z_r": 0.983456179694224,
+      "z_samples": 15145
+    }
+  ],
+  "whole_field_diagnostic_not_used_for_scale": [
+    {
+      "sigma_px": 1.0,
+      "scope": "whole including raised rib",
+      "x_scale_mm": 10.67555046081543,
+      "x_r": 0.6838999214439146,
+      "x_samples": 10788,
+      "z_scale_mm": 54.27108383178711,
+      "z_r": 0.9262241022907263,
+      "z_samples": 18105
+    },
+    {
+      "sigma_px": 2.0,
+      "scope": "whole including raised rib",
+      "x_scale_mm": 14.42874526977539,
+      "x_r": 0.7878946979352527,
+      "x_samples": 8828,
+      "z_scale_mm": 58.51111602783203,
+      "z_r": 0.9563229441598481,
+      "z_samples": 17012
+    },
+    {
+      "sigma_px": 4.0,
+      "scope": "whole including raised rib",
+      "x_scale_mm": 19.01280975341797,
+      "x_r": 0.8927008914140544,
+      "x_samples": 7999,
+      "z_scale_mm": 60.721771240234375,
+      "z_r": 0.971997446537579,
+      "z_samples": 17664
+    }
+  ],
+  "calibration_scope": "Panel x>=340/2048, ribs inferred proportional; high-rib optical residual only high-pass source tangent slopes. Source joint shape preserved; physical scale not surveyed.",
+  "diagnostic_surface": {
+    "diagnostic_only": "The source uses original registered 16-bit shape. Horizontal joints in panel ground are calibrated; macro vertical raised strip projection is uncertain.",
+    "signed_height_percentiles_mm": [
+      -5.819211897850036,
+      -3.068892979621887,
+      -1.1518343091011047,
+      -0.2628515064716339,
+      0.902075469493866,
+      38.18857841491699,
+      39.88216701507568
+    ],
+    "central_gradient_abs_percentiles": [
+      0.010654104873538017,
+      0.017772885039448738,
+      0.10794705003499998,
+      1.1034569704532622
+    ],
+    "actual_source_roughness_percentiles": [
+      0.807843137254902,
+      0.8666666666666667,
+      0.9058823529411765
+    ]
+  },
+  "resolution_px": [
+    2048,
+    2048
+  ],
+  "triangles_period_near": 85394,
+  "triangles_period_far": 19434,
+  "visible_surface_limit": 4,
+  "physical_material_draws": "Never overlay flat fallback on coplanar real skin; use flat fallback at long range or where relief is impractical, not both. Source material uses same exact scale.",
+  "patches": [
+    {
+      "cell": [
+        0,
+        0
+      ],
+      "tier": "Near",
+      "mesh": "SM_Tavernell_CastPanel_0_0_Near.obj",
+      "triangles": 23398,
+      "vertices": 12000,
+      "y_mm": [
+        -10.897258758544922,
+        42.824066162109375
+      ],
+      "independent_checks": 2400,
+      "rms_mm": 0.3057661990462578,
+      "p95_mm": 0.17715983374695715,
+      "max_mm": 6.916620310577116,
+      "min_projected_face_area_mm2": 6.138516865823258,
+      "bytes": 2286085,
+      "sha256": "84f34b1cadbdbb8b009e4e1f33e259e56921473274fe7f7867e544e6442f775a"
+    },
+    {
+      "cell": [
+        0,
+        0
+      ],
+      "tier": "Far",
+      "mesh": "SM_Tavernell_CastPanel_0_0_Far.obj",
+      "triangles": 5328,
+      "vertices": 2965,
+      "y_mm": [
+        -9.860365867614746,
+        42.74482727050781
+      ],
+      "independent_checks": 2400,
+      "rms_mm": 0.6761173868383195,
+      "p95_mm": 0.5549575239681629,
+      "max_mm": 8.559795522441597,
+      "min_projected_face_area_mm2": 24.55406746329304,
+      "bytes": 522938,
+      "sha256": "b000ebfd1f411f68d43b2344cf653369d2feae459204434eb9c6a7af2f96a9da"
+    },
+    {
+      "cell": [
+        1,
+        0
+      ],
+      "tier": "Near",
+      "mesh": "SM_Tavernell_CastPanel_1_0_Near.obj",
+      "triangles": 15200,
+      "vertices": 7901,
+      "y_mm": [
+        -10.046490669250488,
+        6.6271185874938965
+      ],
+      "independent_checks": 2400,
+      "rms_mm": 0.07479645830459013,
+      "p95_mm": 0.11151226589520807,
+      "max_mm": 1.7279486707406209,
+      "min_projected_face_area_mm2": 6.1385168658228615,
+      "bytes": 1469719,
+      "sha256": "1aadb68b7bc869bda543bc25ecb4bcc127edf0f44f6bf3191e7ed26b6f0cbd53"
+    },
+    {
+      "cell": [
+        1,
+        0
+      ],
+      "tier": "Far",
+      "mesh": "SM_Tavernell_CastPanel_1_0_Far.obj",
+      "triangles": 3386,
+      "vertices": 1994,
+      "y_mm": [
+        -10.012918472290039,
+        6.6271185874938965
+      ],
+      "independent_checks": 2400,
+      "rms_mm": 0.20034337255752824,
+      "p95_mm": 0.33493498418045403,
+      "max_mm": 3.3823773154901855,
+      "min_projected_face_area_mm2": 24.554067463291446,
+      "bytes": 338105,
+      "sha256": "a6571f0adee11a6a0af859eb60b0fe92c0e0208b9883ee1e076322c35739b110"
+    },
+    {
+      "cell": [
+        0,
+        1
+      ],
+      "tier": "Near",
+      "mesh": "SM_Tavernell_CastPanel_0_1_Near.obj",
+      "triangles": 23398,
+      "vertices": 12000,
+      "y_mm": [
+        -10.529685974121094,
+        40.444061279296875
+      ],
+      "independent_checks": 2400,
+      "rms_mm": 0.32533731267535376,
+      "p95_mm": 0.23257345771613916,
+      "max_mm": 4.393544323681379,
+      "min_projected_face_area_mm2": 6.13851686582286,
+      "bytes": 2286451,
+      "sha256": "dc7e4793024c358760fba927103fadf0b7df5b2ba5f53a84f32f6309d740242f"
+    },
+    {
+      "cell": [
+        0,
+        1
+      ],
+      "tier": "Far",
+      "mesh": "SM_Tavernell_CastPanel_0_1_Far.obj",
+      "triangles": 5398,
+      "vertices": 3000,
+      "y_mm": [
+        -10.451849937438965,
+        40.432334899902344
+      ],
+      "independent_checks": 2400,
+      "rms_mm": 1.1366939051180218,
+      "p95_mm": 0.8086295675273989,
+      "max_mm": 24.54669902267334,
+      "min_projected_face_area_mm2": 24.554067463291446,
+      "bytes": 529663,
+      "sha256": "fa04e2192b1ea95975a2048b77b050c1f7c4f70573305a765f84d820ff64f8e0"
+    },
+    {
+      "cell": [
+        1,
+        1
+      ],
+      "tier": "Near",
+      "mesh": "SM_Tavernell_CastPanel_1_1_Near.obj",
+      "triangles": 23398,
+      "vertices": 12000,
+      "y_mm": [
+        -8.850617408752441,
+        5.660415172576904
+      ],
+      "independent_checks": 2400,
+      "rms_mm": 0.08452895746321355,
+      "p95_mm": 0.15383143664661836,
+      "max_mm": 0.9719001883066074,
+      "min_projected_face_area_mm2": 6.138516865822463,
+      "bytes": 2289468,
+      "sha256": "f5d03f77501fa576300f9e9bfbac0b1c9bd6babafaa8c291c164a8419fb2466f"
+    },
+    {
+      "cell": [
+        1,
+        1
+      ],
+      "tier": "Far",
+      "mesh": "SM_Tavernell_CastPanel_1_1_Far.obj",
+      "triangles": 5322,
+      "vertices": 2962,
+      "y_mm": [
+        -8.850617408752441,
+        4.591054439544678
+      ],
+      "independent_checks": 2400,
+      "rms_mm": 0.23842005229035507,
+      "p95_mm": 0.5088725739680204,
+      "max_mm": 2.127516823537217,
+      "min_projected_face_area_mm2": 24.554067463291446,
+      "bytes": 523095,
+      "sha256": "61a79bf376f9a9914ec255c23a8d23fc91e7d0051d4808c779dbdc9d6f929560"
+    }
+  ],
+  "seam_pairs": [
+    {
+      "interface": [
+        0,
+        0,
+        "Near",
+        "Near",
+        "east",
+        "west"
+      ],
+      "periodic_wrap": false,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        0,
+        0,
+        "Near",
+        "Near",
+        "south",
+        "north"
+      ],
+      "periodic_wrap": false,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        0,
+        0,
+        "Near",
+        "Far",
+        "east",
+        "west"
+      ],
+      "periodic_wrap": false,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        0,
+        0,
+        "Near",
+        "Far",
+        "south",
+        "north"
+      ],
+      "periodic_wrap": false,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        0,
+        0,
+        "Far",
+        "Near",
+        "east",
+        "west"
+      ],
+      "periodic_wrap": false,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        0,
+        0,
+        "Far",
+        "Near",
+        "south",
+        "north"
+      ],
+      "periodic_wrap": false,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        0,
+        0,
+        "Far",
+        "Far",
+        "east",
+        "west"
+      ],
+      "periodic_wrap": false,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        0,
+        0,
+        "Far",
+        "Far",
+        "south",
+        "north"
+      ],
+      "periodic_wrap": false,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        1,
+        0,
+        "Near",
+        "Near",
+        "east",
+        "west"
+      ],
+      "periodic_wrap": true,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        1,
+        0,
+        "Near",
+        "Near",
+        "south",
+        "north"
+      ],
+      "periodic_wrap": false,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        1,
+        0,
+        "Near",
+        "Far",
+        "east",
+        "west"
+      ],
+      "periodic_wrap": true,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        1,
+        0,
+        "Near",
+        "Far",
+        "south",
+        "north"
+      ],
+      "periodic_wrap": false,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        1,
+        0,
+        "Far",
+        "Near",
+        "east",
+        "west"
+      ],
+      "periodic_wrap": true,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        1,
+        0,
+        "Far",
+        "Near",
+        "south",
+        "north"
+      ],
+      "periodic_wrap": false,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        1,
+        0,
+        "Far",
+        "Far",
+        "east",
+        "west"
+      ],
+      "periodic_wrap": true,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        1,
+        0,
+        "Far",
+        "Far",
+        "south",
+        "north"
+      ],
+      "periodic_wrap": false,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        0,
+        1,
+        "Near",
+        "Near",
+        "east",
+        "west"
+      ],
+      "periodic_wrap": false,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        0,
+        1,
+        "Near",
+        "Near",
+        "south",
+        "north"
+      ],
+      "periodic_wrap": true,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        0,
+        1,
+        "Near",
+        "Far",
+        "east",
+        "west"
+      ],
+      "periodic_wrap": false,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        0,
+        1,
+        "Near",
+        "Far",
+        "south",
+        "north"
+      ],
+      "periodic_wrap": true,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        0,
+        1,
+        "Far",
+        "Near",
+        "east",
+        "west"
+      ],
+      "periodic_wrap": false,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        0,
+        1,
+        "Far",
+        "Near",
+        "south",
+        "north"
+      ],
+      "periodic_wrap": true,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        0,
+        1,
+        "Far",
+        "Far",
+        "east",
+        "west"
+      ],
+      "periodic_wrap": false,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        0,
+        1,
+        "Far",
+        "Far",
+        "south",
+        "north"
+      ],
+      "periodic_wrap": true,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        1,
+        1,
+        "Near",
+        "Near",
+        "east",
+        "west"
+      ],
+      "periodic_wrap": true,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        1,
+        1,
+        "Near",
+        "Near",
+        "south",
+        "north"
+      ],
+      "periodic_wrap": true,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        1,
+        1,
+        "Near",
+        "Far",
+        "east",
+        "west"
+      ],
+      "periodic_wrap": true,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        1,
+        1,
+        "Near",
+        "Far",
+        "south",
+        "north"
+      ],
+      "periodic_wrap": true,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        1,
+        1,
+        "Far",
+        "Near",
+        "east",
+        "west"
+      ],
+      "periodic_wrap": true,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        1,
+        1,
+        "Far",
+        "Near",
+        "south",
+        "north"
+      ],
+      "periodic_wrap": true,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        1,
+        1,
+        "Far",
+        "Far",
+        "east",
+        "west"
+      ],
+      "periodic_wrap": true,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    },
+    {
+      "interface": [
+        1,
+        1,
+        "Far",
+        "Far",
+        "south",
+        "north"
+      ],
+      "periodic_wrap": true,
+      "stations": 151,
+      "native_position_normal_uv_max": 0.0,
+      "deliberate_0p5mm_raise_rejected": true
+    }
+  ],
+  "seam_station_comparisons": 4832,
+  "physical_source": "Height sampled from authenticated scan, no arbitrary noise, diffuse not used as height. The color and each physical height point share the same pixel registration; finite tile, periodic 2.1023159m.",
+  "collision": "Material only, zero new colliders, scene root rotates into vertical +Z-facing wall retaining original host structural wall plane. Signed relief may be recessed; hide/remesh carrier face rather than overdraw embedded negative geometry.",
+  "performance": "Triangle budget measured only, not target device GPU FPS."
+}
