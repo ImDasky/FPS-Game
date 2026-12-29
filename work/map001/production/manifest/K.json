@@ -628,7 +628,7 @@
   },
   {
     "id": "K-BRICK-002",
-    "asset_name": "Distinct weathered yellow-buff fired brick with shallow mortar and authentic scanned relief, material master plus physically captured surface patch, tiled test and neutral/direct inspection",
+    "asset_name": "Tallowick buff fired-clay physical brick",
     "category": "K",
     "subcategory": "brick",
     "map": "Map_001",
@@ -641,7 +641,7 @@
     ],
     "technical_specifications": "2K target standard shared materials; separate applicable physical channels and right/provenance; neutral/bright/low, flat sphere close and tiling.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "READY",
+    "current_status": "REVISION_REQUIRED",
     "expected_deliverables": [
       "editable source and engine-compatible output where applicable",
       "real preview evidence",
@@ -663,10 +663,40 @@
         "previous": "BACKLOG",
         "event": "READY",
         "note": "Coordinator resolved unique production brief on verified shared foundation. Exact original-source licensing/native receiver must be checked by producer before creation; no asset exists yet."
+      },
+      {
+        "at": "2026-12-29T19:58Z",
+        "previous": "READY",
+        "event": "REVISION_REQUIRED",
+        "note": "R1 76/76 twice and 16 exact recovered native/stock bodies; authentic CC0 buff photography, R1 clay angular faceting/repetition held; localized same-ID R2 92/92 twice, optical review pending."
       }
     ],
-    "source_paths": [],
-    "production_paths": [],
+    "source_paths": [
+      "work/map001/assets/03/K-BRICK-002/r1/source/audit_native_texture_orientation.gd",
+      "work/map001/assets/03/K-BRICK-002/r1/source/build_tallowick.py",
+      "work/map001/assets/03/K-BRICK-002/r1/source/cold_replay.py",
+      "work/map001/assets/03/K-BRICK-002/r1/source/fetch_stock.py",
+      "work/map001/assets/03/K-BRICK-002/r1/source/native_texture_replay.py",
+      "work/map001/assets/03/K-BRICK-002/r1/source/pack_editable.py",
+      "work/map001/assets/03/K-BRICK-002/r1/source/probe_actual_brick_joints.py",
+      "work/map001/assets/03/K-BRICK-002/r1/source/read_editable.py",
+      "work/map001/assets/03/K-BRICK-002/r1/source/verify_material.gd",
+      "work/map001/assets/03/K-BRICK-002/r1/source/rebuild_from_fresh_archive.py",
+      "work/map001/assets/03/K-BRICK-002/r1/source/render_tallowick.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/03/K-BRICK-002/r1/production/MAT_Tallowick_FlatFallback.tres",
+      "work/map001/assets/03/K-BRICK-002/r1/production/MAT_Tallowick_Physical.tres",
+      "work/map001/assets/03/K-BRICK-002/r1/production/PF_Tallowick_PhysicalSurfacePeriod.tscn",
+      "work/map001/assets/03/K-BRICK-002/r1/production/SM_Tallowick_BuffBrick_0_0_Far.obj",
+      "work/map001/assets/03/K-BRICK-002/r1/production/SM_Tallowick_BuffBrick_0_0_Near.obj",
+      "work/map001/assets/03/K-BRICK-002/r1/production/SM_Tallowick_BuffBrick_0_1_Far.obj",
+      "work/map001/assets/03/K-BRICK-002/r1/production/SM_Tallowick_BuffBrick_0_1_Near.obj",
+      "work/map001/assets/03/K-BRICK-002/r1/production/SM_Tallowick_BuffBrick_1_0_Far.obj",
+      "work/map001/assets/03/K-BRICK-002/r1/production/SM_Tallowick_BuffBrick_1_0_Near.obj",
+      "work/map001/assets/03/K-BRICK-002/r1/production/SM_Tallowick_BuffBrick_1_1_Far.obj",
+      "work/map001/assets/03/K-BRICK-002/r1/production/SM_Tallowick_BuffBrick_1_1_Near.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -677,10 +707,18 @@
     "destruction_compatibility": null,
     "producing_agent": "03",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "R1 76/76 twice and 16 exact recovered native/stock bodies; authentic CC0 buff photography, R1 clay angular faceting/repetition held; localized same-ID R2 92/92 twice, optical review pending.",
     "visual_quality_score": null,
-    "preview_paths": [],
-    "git_commit": null,
+    "preview_paths": [
+      "work/map001/assets/03/K-BRICK-002/r1/previews/Tallowick-R1-actual-buff-brick-physical-vs-flat.jpg",
+      "work/map001/assets/03/K-BRICK-002/r1/previews/registered-source/01-actual-player-eye.jpg",
+      "work/map001/assets/03/K-BRICK-002/r1/previews/registered-source/02-actual-close-mortar.jpg",
+      "work/map001/assets/03/K-BRICK-002/r1/previews/registered-source/03-matched-true-gray-no-maps.jpg",
+      "work/map001/assets/03/K-BRICK-002/r1/previews/registered-source/04-matched-flat-negative.jpg",
+      "work/map001/assets/03/K-BRICK-002/r1/previews/registered-source/05-actual-2x2-tiled-indirect.jpg",
+      "work/map001/assets/03/K-BRICK-002/r1/previews/registered-source/06-material-sphere.jpg"
+    ],
+    "git_commit": "ef508edd5b06779d981d005db3ab9ef019a03603",
     "licensing_provenance": null,
     "usage_instructions": null,
     "revision_history": []
