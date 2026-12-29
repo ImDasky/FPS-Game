@@ -806,7 +806,7 @@
   },
   {
     "id": "D-ROAD_CURVE-002",
-    "asset_name": "Briarmere 90-degree level municipal curve",
+    "asset_name": "Briarmere 90-degree curve",
     "category": "D",
     "subcategory": "road-curve",
     "map": "Map_001",
@@ -849,6 +849,12 @@
         "previous": "READY",
         "event": "REVISION_REQUIRED",
         "note": "2972/2972 twice, 2790 grounded ticks, 196 seam pairs; R1 warm limestone/flat slabs held. R2 material-only native 3125/3125 twice, original geometry unchanged; matched optics under review."
+      },
+      {
+        "at": "2026-12-29T20:30Z",
+        "previous": "REVISION_REQUIRED",
+        "event": "REVISION_REQUIRED",
+        "note": "R2.1 3125 twice, exact geometry preserved and neutral curb color scope pass; broad physical depth still held."
       }
     ],
     "source_paths": [
@@ -874,7 +880,7 @@
     "destruction_compatibility": null,
     "producing_agent": "05",
     "reviewing_agent": null,
-    "validation_status": "2972/2972 twice, 2790 grounded ticks, 196 seam pairs; R1 warm limestone/flat slabs held. R2 material-only native 3125/3125 twice, original geometry unchanged; matched optics under review.",
+    "validation_status": "R2.1 3125 twice, exact geometry preserved and neutral curb color scope pass; broad physical depth still held.",
     "visual_quality_score": null,
     "preview_paths": [
       "work/map001/assets/05/D-ROAD_CURVE-002/r1/previews/01-actual-connected-overhead.jpg",
@@ -888,7 +894,7 @@
       "work/map001/assets/05/D-ROAD_CURVE-002/r1/previews/initial-framing/01-actual-connected-overhead.jpg",
       "work/map001/assets/05/D-ROAD_CURVE-002/r1/previews/initial-framing/07-straight-only-negative.jpg"
     ],
-    "git_commit": "ef508edd5b06779d981d005db3ab9ef019a03603",
+    "git_commit": "e07eb279fa006bbdb32a24f81826d339d09847f5",
     "licensing_provenance": null,
     "usage_instructions": null,
     "revision_history": []
@@ -962,7 +968,7 @@
   },
   {
     "id": "D-ROAD_CURVE-004",
-    "asset_name": "Distinct broad reversed-bend road module",
+    "asset_name": "Fenbarrow diagonal road transition",
     "category": "D",
     "subcategory": "road-curve",
     "map": "Map_001",
@@ -975,7 +981,7 @@
     ],
     "technical_specifications": "12m street cross-section (8m carriageway + two 2m sidewalks), 4m longitudinal grid; exact joins and level walkable proxy only where applicable. Original level corner connector, exact compatible terminal grid and native grade, not reused Palmer or Darrow.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "READY",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -999,6 +1005,12 @@
         "at": "2026-12-29T16:55Z",
         "event": "READY",
         "note": "Distinct source brief; no asset produced or approved."
+      },
+      {
+        "at": "2026-12-29T20:30Z",
+        "previous": "READY",
+        "event": "VALIDATING",
+        "note": "1810 passing per host but one exact native grade criterion failure each; 1224/1225 exact raw rays, 24 surrounding bracket, 1522 grounded. Must stay held pending native exact edge/visual scope."
       }
     ],
     "source_paths": [],
@@ -1013,7 +1025,7 @@
     "destruction_compatibility": null,
     "producing_agent": "05",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "1810 passing per host but one exact native grade criterion failure each; 1224/1225 exact raw rays, 24 surrounding bracket, 1522 grounded. Must stay held pending native exact edge/visual scope.",
     "visual_quality_score": null,
     "preview_paths": [],
     "git_commit": null,
@@ -3178,7 +3190,7 @@
   },
   {
     "id": "D-RAIL-004",
-    "asset_name": "rail — distinct production slot 4",
+    "asset_name": "Hollinwick tubular guide rail",
     "category": "D",
     "subcategory": "rail",
     "map": "Map_001",
@@ -3191,7 +3203,7 @@
     ],
     "technical_specifications": "12m street cross-section (8m carriageway + two 2m sidewalks), 4m longitudinal grid; exact joins and level walkable proxy only where applicable.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "READY",
+    "current_status": "REVISION_REQUIRED",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -3215,6 +3227,12 @@
         "at": "2026-12-26T16:30Z",
         "event": "READY",
         "note": "Independently scoped distinct original game asset; verify precise compatible source before implementation. Preserve existing project."
+      },
+      {
+        "at": "2026-12-29T20:30Z",
+        "previous": "READY",
+        "event": "REVISION_REQUIRED",
+        "note": "204/204 twice, 384 mixed-tier exact contacts and negative controls; actual pale new zinc/context held."
       }
     ],
     "source_paths": [],
@@ -3229,10 +3247,10 @@
     "destruction_compatibility": null,
     "producing_agent": "05",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "204/204 twice, 384 mixed-tier exact contacts and negative controls; actual pale new zinc/context held.",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
+    "git_commit": "e07eb279fa006bbdb32a24f81826d339d09847f5",
     "licensing_provenance": null,
     "usage_instructions": null,
     "revision_history": []
