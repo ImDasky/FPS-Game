@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="ArrayMesh" path="meshes/SM_URB_Veynor_Near.obj" id="near"]
+[ext_resource type="ArrayMesh" path="meshes/SM_URB_Veynor_Far.obj" id="far"]
+[ext_resource type="Material" path="materials/MAT_URB_Veynor_Precast.tres" id="m"]
+
+[node name="Veynor_NarrowPrecastFragment" type="Node3D"]
+metadata/revision = "R3 genuine localized chipped arris; preserved authentic R2 formed paste"
+metadata/asset_id = "F-CONCRETE-004"
+metadata/use = "Passive dropped 178mm precast corner fragment with local true recessed mold seam; no production collision."
+
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("near")
+material_override = ExtResource("m")
+visibility_range_end = 2.2
+visibility_range_end_margin = 0.0
+
+[node name="Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("far")
+material_override = ExtResource("m")
+visibility_range_begin = 2.2
+visibility_range_end = 13.0
+visibility_range_begin_margin = 0.0
