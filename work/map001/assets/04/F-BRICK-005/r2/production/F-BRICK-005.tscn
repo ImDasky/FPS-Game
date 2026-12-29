@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="ArrayMesh" path="meshes/SM_URB_Kilnmere_Near.obj" id="near"]
+[ext_resource type="ArrayMesh" path="meshes/SM_URB_Kilnmere_Far.obj" id="far"]
+[ext_resource type="Material" path="materials/MAT_URB_Kilnmere_Clay.tres" id="m"]
+
+[node name="Kilnmere_ThinCornerClayFragment" type="Node3D"]
+metadata/revision = "R2 original thin clay corner, mortar-free chip and granularity"
+metadata/asset_id = "F-BRICK-005"
+metadata/use = "Passive original fired-clay corner chip; inert dressing no gameplay collision."
+
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("near")
+material_override = ExtResource("m")
+visibility_range_end = 2.2
+visibility_range_end_margin = 0.0
+
+[node name="Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("far")
+material_override = ExtResource("m")
+visibility_range_begin = 2.2
+visibility_range_end = 13.0
+visibility_range_begin_margin = 0.0
