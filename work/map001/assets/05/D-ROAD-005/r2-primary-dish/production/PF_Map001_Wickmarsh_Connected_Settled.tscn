@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://wickmarsh-settled/PF_URB_Wickmarsh_Settled_Gutter.tscn" id="W"]
+[ext_resource type="PackedScene" path="res://D-ROAD-001.tscn" id="D"]
+
+[node name="WickmarshRealPortTest" type="Node3D"]
+
+[node name="NorthStock" parent="." instance=ExtResource("D")]
+position = Vector3(0, 0, 4)
+
+[node name="Gutter" parent="." instance=ExtResource("W")]
+
+[node name="SouthStock" parent="." instance=ExtResource("D")]
+position = Vector3(0, 0, -4)
