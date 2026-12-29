@@ -4,7 +4,7 @@
   "delta_bytes": 4647358,
   "estimated_net_bytes": 375296990,
   "delta_sha256": "f6b6073349339ec0cae0076ff28d7312bbbe59bbe4b8bf0d8b4fd0281ce42162",
-  "status": "prepared locally; no upload, no deletion, approval required; fresh 20 archive readbacks required before any removal",
+  "status": "Approved by owner. 20/20 exact archives freshly read back; 1134/1134 original member bytes matched: 673 pinned exact Git blobs, 387 exact member references to ten retained archives, 74 exact original members in new delta. Delta saved and freshly read back SHA/CRC. Awaiting ten original trash operations.",
   "git_commit": "1551595ad7629078ee3c42bbc574ace4ad5b8cd2",
   "archives": [
     {
@@ -109,5 +109,69 @@
         "Map001-M-EMBER-001-Elmwick-R1-complete-review.zip"
       ]
     }
-  ]
+  ],
+  "retained_dependencies": [
+    {
+      "name": "Map001-M-FIRE-001-Fensholm-R1-source-first.zip",
+      "sha256": "16206820fdb1a5888a26217d85b83a0eecc1d0e1f23456c06e8190d13447b5a2",
+      "bytes": 83475629,
+      "verified_prior": true
+    },
+    {
+      "name": "Map001-M-FLOATING_DUST-005-Quaymere-R1-complete-review.zip",
+      "sha256": "410b60dfd8008a534f9f4aba9bbb8850463ae21d658e1d5ac408c92d81637ce7",
+      "bytes": 73184489,
+      "verified_prior": true
+    },
+    {
+      "name": "Map001-Marwick-A-STAIR_LANDING-001-R2-Seated-Rails-Source-Native-20261229.zip",
+      "sha256": "1f56dea133b2f1ef0ce7956e759cf092bdc2bac36e44d7eb3fa585046c63171c",
+      "bytes": 707530,
+      "verified_prior": true
+    },
+    {
+      "name": "Map001-M-SMOKE-004-Woldmere-R2-complete-held.zip",
+      "sha256": "c1abbeead0cf8bafbb9ae4e8a030529693b7fcd5a24fef0c44f84777a6571dee",
+      "bytes": 10051072,
+      "verified_prior": true
+    },
+    {
+      "name": "Map001-M-STEAM-003-Larkmere-R2-complete-held.zip",
+      "sha256": "4a07d29887674d14be8e3f8a5f2a4907cb7aa3db6e15bcbe483f91c5dd5b6778",
+      "bytes": 20576993,
+      "verified_prior": true
+    },
+    {
+      "name": "Map001-M-SMOKE-002-Rookwell-R3-recovery-source-and-evidence.zip",
+      "sha256": "fee082022cfcd99192536038284d126770eda8d877550a4dd690d726d4e58d37",
+      "bytes": 19168486,
+      "verified_prior": true
+    },
+    {
+      "name": "Map001-Fenwick-A-WALL-010-R2-SourceFirst-20261229.zip",
+      "sha256": "f7badf64845a5c57846b9234a583f8cac41cc0bc71e239321cb86f74ff7417a7",
+      "bytes": 1683192,
+      "verified_prior": true
+    },
+    {
+      "name": "Map001-M-SMOKE-005-Marnell-R1-complete-review.zip",
+      "sha256": "e7e741fd31407f193068e6a00c1635f246fb01bbd17c6a112abb35aa875140bc",
+      "bytes": 11929661,
+      "verified_prior": true
+    },
+    {
+      "name": "Map001-M-WATER_LEAK-003-Calder-R1-complete-held.zip",
+      "sha256": "e628c9a6e0332b6a02570c85e9fbb9d2326e048518f721f60bf23b555bd16121",
+      "bytes": 13705658,
+      "verified_prior": true
+    },
+    {
+      "name": "Map001-M-EMBER-001-Elmwick-R1-complete-review.zip",
+      "sha256": "ee2fb61813726928ed6be9981aded3869acee719541770c1d3fd57504d48d4e3",
+      "bytes": 20345780,
+      "verified_prior": true
+    }
+  ],
+  "delta_name": "Map001-Backup-Consolidation-Batch-02-Exact-Unique-Source.zip",
+  "restoration_rule": "Use RESTORE-MANIFEST.json in the exact delta archive; do not delete retained dependencies without a new proven mapping. Git at the original pinned commit; all asset trees unchanged. Original ZIP container bytes are not preserved by consolidation, but every member is."
 }
