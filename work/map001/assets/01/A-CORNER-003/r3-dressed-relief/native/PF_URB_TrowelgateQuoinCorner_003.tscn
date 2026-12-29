@@ -1,0 +1,50 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="core"]
+[ext_resource type="Material" path="res://MAT_URB_Stone_Plinth_001.tres" id="stone"]
+[ext_resource type="Material" path="res://MAT_URB_Plaster_Painted_001.tres" id="plaster"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-CORNER-003/TrowelgateR3/SM_URB_TrowelgateCore_003.obj" id="Core"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-CORNER-003/TrowelgateR3/SM_URB_TrowelgateQuoinsNear_003.obj" id="QuoinsNear"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-CORNER-003/TrowelgateR3/SM_URB_TrowelgatePlasterNear_003.obj" id="PlasterNear"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-CORNER-003/TrowelgateR3/SM_URB_TrowelgateQuoinsFar_003.obj" id="QuoinsFar"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-CORNER-003/TrowelgateR3/SM_URB_TrowelgatePlasterFar_003.obj" id="PlasterFar"]
+[sub_resource type="BoxShape3D" id="COLFront"]
+size = Vector3(0.5,3,0.25)
+[sub_resource type="BoxShape3D" id="COLReturn"]
+size = Vector3(0.25,3,0.25)
+
+[node name="TrowelgateExteriorQuoinCorner" type="Node3D"]
+[node name="Visual" type="Node3D" parent="."]
+
+[node name="Core" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("Core")
+material_override = ExtResource("core")
+
+[node name="QuoinsNear" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("QuoinsNear")
+material_override = ExtResource("stone")
+visibility_range_end = 6.0
+
+[node name="PlasterNear" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("PlasterNear")
+material_override = ExtResource("plaster")
+visibility_range_end = 6.0
+
+[node name="QuoinsFar" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("QuoinsFar")
+material_override = ExtResource("stone")
+visibility_range_begin = 6.0
+
+[node name="PlasterFar" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("PlasterFar")
+material_override = ExtResource("plaster")
+visibility_range_begin = 6.0
+
+[node name="CornerCollision" type="StaticBody3D" parent="."]
+
+[node name="Front" type="CollisionShape3D" parent="CornerCollision"]
+shape = SubResource("COLFront")
+position = Vector3(0.25,1.5,-0.125)
+
+[node name="Return" type="CollisionShape3D" parent="CornerCollision"]
+shape = SubResource("COLReturn")
+position = Vector3(0.375,1.5,-0.375)

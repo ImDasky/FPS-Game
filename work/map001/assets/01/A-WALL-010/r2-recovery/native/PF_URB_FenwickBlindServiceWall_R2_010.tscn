@@ -1,0 +1,180 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://MAT_URB_Brick_Aged_001.tres" id="brick"]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="cast"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Powder.tres" id="powder"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Buffer.tres" id="seal"]
+[ext_resource type="Material" path="res://Map001/Props/C-TABLE-004/MAT_Tressa_R2_zinc.tres" id="zinc"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-010/RecoveryR2/SM_URB_FenwickR2MasonryNear_010.obj" id="MasonryNear"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-010/RecoveryR2/SM_URB_FenwickR2MasonryFar_010.obj" id="MasonryFar"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-010/RecoveryR2/SM_URB_FenwickR2LeftBearing_010.obj" id="LeftBearing"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-010/RecoveryR2/SM_URB_FenwickR2RightBearing_010.obj" id="RightBearing"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-010/RecoveryR2/SM_URB_FenwickR2Sill_010.obj" id="Sill"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-010/RecoveryR2/SM_URB_FenwickR2Head_010.obj" id="Head"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-010/RecoveryR2/SM_URB_FenwickR2HeadBedding_010.obj" id="HeadBedding"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-010/RecoveryR2/SM_URB_FenwickR2BlindBacking_010.obj" id="BlindBacking"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-010/RecoveryR2/SM_URB_FenwickBentRevealSleeve_010.obj" id="BentRevealSleeve"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-010/RecoveryR2/SM_URB_FenwickTurnedLeafEdge_010.obj" id="TurnedLeafEdge"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-010/RecoveryR2/SM_URB_FenwickCompressedStopSeal_010.obj" id="CompressedStopSeal"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-010/RecoveryR2/SM_URB_FenwickTwinFormedLeaf_010.obj" id="StampedNear"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-010/RecoveryR2/SM_URB_FenwickTwinFormedLeaf_LOD1_010.obj" id="StampedFar"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WALL-010/RecoveryR2/SM_URB_FenwickR2InertDisc_010.obj" id="Disc"]
+
+[sub_resource type="BoxShape3D" id="COL_Left"]
+size = Vector3(1.394,3,0.25)
+
+[sub_resource type="BoxShape3D" id="COL_Right"]
+size = Vector3(1.046,3,0.25)
+
+[sub_resource type="BoxShape3D" id="COL_Low"]
+size = Vector3(1.56,0.495,0.25)
+
+[sub_resource type="BoxShape3D" id="COL_Upper"]
+size = Vector3(1.56,0.615,0.25)
+
+[sub_resource type="BoxShape3D" id="COL_Back"]
+size = Vector3(1.56,1.89,0.062)
+
+[sub_resource type="BoxShape3D" id="COL_LeftJamb"]
+size = Vector3(0.194,1.569,0.273)
+
+[sub_resource type="BoxShape3D" id="COL_RightJamb"]
+size = Vector3(0.194,1.569,0.273)
+
+[sub_resource type="BoxShape3D" id="COL_Sill"]
+size = Vector3(1.598,0.162,0.28)
+
+[sub_resource type="BoxShape3D" id="COL_Head"]
+size = Vector3(1.598,0.248,0.283)
+
+[sub_resource type="BoxShape3D" id="COL_Leaf"]
+size = Vector3(1.036,1.388,0.006)
+
+[node name="FenwickR2PhysicalRecovery" type="Node3D"]
+[node name="Visual" type="Node3D" parent="."]
+
+[node name="MasonryNear" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("MasonryNear")
+material_override = ExtResource("brick")
+visibility_range_end = 7.0
+
+[node name="MasonryFar" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("MasonryFar")
+material_override = ExtResource("brick")
+visibility_range_begin = 7.0
+
+[node name="LeftBearing" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("LeftBearing")
+material_override = ExtResource("cast")
+
+[node name="RightBearing" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("RightBearing")
+material_override = ExtResource("cast")
+
+[node name="Sill" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("Sill")
+material_override = ExtResource("cast")
+
+[node name="Head" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("Head")
+material_override = ExtResource("cast")
+
+[node name="HeadBedding" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("HeadBedding")
+material_override = ExtResource("cast")
+
+[node name="BlindBacking" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("BlindBacking")
+material_override = ExtResource("cast")
+
+[node name="BentRevealSleeve" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("BentRevealSleeve")
+material_override = ExtResource("powder")
+
+[node name="TurnedLeafEdge" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("TurnedLeafEdge")
+material_override = ExtResource("powder")
+
+[node name="CompressedStopSeal" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("CompressedStopSeal")
+material_override = ExtResource("seal")
+
+[node name="StampedNear" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("StampedNear")
+material_override = ExtResource("powder")
+visibility_range_end = 7.0
+
+[node name="StampedFar" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("StampedFar")
+material_override = ExtResource("powder")
+visibility_range_begin = 7.0
+
+[node name="Disc0" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("Disc")
+material_override = ExtResource("zinc")
+position = Vector3(1.718,0.832,-0.09414911)
+rotation = Vector3(0,0,-0.1065)
+visibility_range_end = 9.0
+
+[node name="Disc1" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("Disc")
+material_override = ExtResource("zinc")
+position = Vector3(2.63,0.832,-0.09414911)
+rotation = Vector3(0,0,-0.0355)
+visibility_range_end = 9.0
+
+[node name="Disc2" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("Disc")
+material_override = ExtResource("zinc")
+position = Vector3(1.718,1.958,-0.09414911)
+rotation = Vector3(0,0,0.0355)
+visibility_range_end = 9.0
+
+[node name="Disc3" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("Disc")
+material_override = ExtResource("zinc")
+position = Vector3(2.63,1.958,-0.09414911)
+rotation = Vector3(0,0,0.1065)
+visibility_range_end = 9.0
+
+[node name="Structure" type="StaticBody3D" parent="."]
+
+[node name="Left" type="CollisionShape3D" parent="Structure"]
+shape = SubResource("COL_Left")
+position = Vector3(0.697,1.5,-0.125)
+
+[node name="Right" type="CollisionShape3D" parent="Structure"]
+shape = SubResource("COL_Right")
+position = Vector3(3.477,1.5,-0.125)
+
+[node name="Low" type="CollisionShape3D" parent="Structure"]
+shape = SubResource("COL_Low")
+position = Vector3(2.174,0.2475,-0.125)
+
+[node name="Upper" type="CollisionShape3D" parent="Structure"]
+shape = SubResource("COL_Upper")
+position = Vector3(2.174,2.6925,-0.125)
+
+[node name="Back" type="CollisionShape3D" parent="Structure"]
+shape = SubResource("COL_Back")
+position = Vector3(2.174,1.44,-0.219)
+
+[node name="LeftJamb" type="CollisionShape3D" parent="Structure"]
+shape = SubResource("COL_LeftJamb")
+position = Vector3(1.4775,1.3935,-0.1115)
+
+[node name="RightJamb" type="CollisionShape3D" parent="Structure"]
+shape = SubResource("COL_RightJamb")
+position = Vector3(2.8705,1.3935,-0.1115)
+
+[node name="Sill" type="CollisionShape3D" parent="Structure"]
+shape = SubResource("COL_Sill")
+position = Vector3(2.174,0.561,-0.105)
+
+[node name="Head" type="CollisionShape3D" parent="Structure"]
+shape = SubResource("COL_Head")
+position = Vector3(2.174,2.286,-0.1065)
+
+[node name="Leaf" type="CollisionShape3D" parent="Structure"]
+shape = SubResource("COL_Leaf")
+position = Vector3(2.174,1.395,-0.095)
