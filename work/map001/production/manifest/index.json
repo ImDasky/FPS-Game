@@ -89,20 +89,66 @@
     "6": "VFX lighting audio integration"
   },
   "source": "Ben autonomous directive, 2026-12-29 17:32 UTC actual observed status and no new integration; LFS held pending no-charge capacity.",
-  "actual_in_flight": {},
-  "queue_note": "Global storage hold; unstarted dependency-ready work is queued but not running. New large assets prohibited until durable source destination verified. No false agent activity.",
-  "execution_hold": {
-    "as_of": "2026-12-29T18:05Z",
-    "reason": "Owner Library storage limit exceeded; no new large unbacked binary production. No paid storage/LFS, no deletion. Ordinary preservation and existing native verification only.",
-    "required_resolution": "Verified owner-authorized included LFS capacity and persistent secure authorized environment, or available private source storage. Do not auto-evade quota.",
-    "agents": {
-      "01": "PAUSED_STORAGE",
-      "02": "PAUSED_STORAGE",
-      "03": "PAUSED_STORAGE",
-      "04": "PAUSED_STORAGE",
-      "05": "PAUSED_STORAGE",
-      "06": "PAUSED_STORAGE"
+  "actual_in_flight": {
+    "01": {
+      "asset_id": "A-INT-008",
+      "execution_state": "ACTUALLY_WORKING",
+      "observed": "2026-12-29T19:39Z",
+      "source_capacity_limit_bytes": 20000000,
+      "preview_limit_bytes": 2000000
     },
-    "maintenance": "Coordinator continuing authorized ordinary Git source preservation only. No new large assets."
+    "02": {
+      "asset_id": "B-TRASH_CAN_DUMPSTER-005",
+      "execution_state": "ACTUALLY_WORKING",
+      "observed": "2026-12-29T19:39Z",
+      "source_capacity_limit_bytes": 20000000,
+      "preview_limit_bytes": 2000000
+    },
+    "03": {
+      "asset_id": "K-BRICK-002",
+      "execution_state": "ACTUALLY_WORKING",
+      "observed": "2026-12-29T19:39Z",
+      "source_capacity_limit_bytes": 20000000,
+      "preview_limit_bytes": 2000000
+    },
+    "04": {
+      "asset_id": "F-GLASS_PILE-003",
+      "execution_state": "ACTUALLY_WORKING",
+      "observed": "2026-12-29T19:39Z",
+      "source_capacity_limit_bytes": 20000000,
+      "preview_limit_bytes": 2000000
+    },
+    "05": {
+      "asset_id": "D-ROAD_CURVE-002",
+      "execution_state": "ACTUALLY_WORKING",
+      "observed": "2026-12-29T19:39Z",
+      "source_capacity_limit_bytes": 20000000,
+      "preview_limit_bytes": 2000000
+    },
+    "06": {
+      "asset_id": "M-FIRE-002",
+      "execution_state": "ACTUALLY_WORKING",
+      "observed": "2026-12-29T19:39Z",
+      "source_capacity_limit_bytes": 20000000,
+      "preview_limit_bytes": 2000000
+    }
+  },
+  "queue_note": "Six running observed; one bounded task each, no duplicate full packages, all previous asset acceptance counts unchanged until actual review.",
+  "execution_hold": {
+    "as_of": "2026-12-29T19:39Z",
+    "reason": "Unrestricted high-volume production remains held. Owner-approved consolidation restored estimated 400 MB, all explicitly tracked at-risk sources backed up. Six actual workers restarted for one bounded task each.",
+    "state": "BOUNDED_RESUME",
+    "estimated_available_bytes": 400612168,
+    "per_agent_new_private_delta_cap_bytes": 20000000,
+    "per_agent_preview_cap_bytes": 2000000,
+    "requirement": "Reuse verified shared assets, exact ordinary Git handoff and independent verified unique delta; no paid LFS, deletion, main or unsupported claims. Stop if quota/cap fails. Next wave requires measured/estimated remaining margin and source custody review.",
+    "agents": {
+      "01": "RUNNING_BOUNDED_TASK",
+      "02": "RUNNING_BOUNDED_TASK",
+      "03": "RUNNING_BOUNDED_TASK",
+      "04": "RUNNING_BOUNDED_TASK",
+      "05": "RUNNING_BOUNDED_TASK",
+      "06": "RUNNING_BOUNDED_TASK"
+    }
   }
 }
