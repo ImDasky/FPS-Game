@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://Map001/Props/B-STREETLIGHT-003/PF_BrookmereLaneWallFixture.tscn" id="base"]
+[ext_resource type="StandardMaterial3D" path="res://Map001/Props/B-STREETLIGHT-003/revisions/r1_1/materials/MAT_Brookmere_cast_R1_1.tres" id="paint"]
+
+[node name="BrookmereLaneWallFixtureR11" instance=ExtResource("base")]
+
+[node name="Near_cast" parent="." index="0"]
+material_override = ExtResource("paint")
+
+[node name="Far_cast" parent="." index="4"]
+material_override = ExtResource("paint")
+

@@ -1,0 +1,70 @@
+{
+  "renderer": "Blender 4.3 Cycles CPU. Same geometry, source photos, world material projections, lighting, camera, seed and sampling for both original native parameter state and native local R2 material parameter state. Shader parameter replay in Blender is approximate native optical adapter, not actual Godot GPU parity.",
+  "native_srgb_tints_linearized_consistently_for_both": true,
+  "all_frames": [
+    {
+      "name": "01-entry-player-eye-R2.jpg",
+      "position": [
+        -1.1,
+        -1.4,
+        1.7
+      ],
+      "aim": [
+        5.5,
+        13.0,
+        0.1
+      ],
+      "lens": 32,
+      "state": "R2",
+      "kind": "matched actual emitted R1 meshes, same original stock receiver geometry and photographic materials; optional matching local profile on both receiver instances R2"
+    },
+    {
+      "name": "02-exit-player-eye-R2.jpg",
+      "position": [
+        21.6,
+        10.9,
+        1.7
+      ],
+      "aim": [
+        7.0,
+        7.0,
+        0.08
+      ],
+      "lens": 32,
+      "state": "R2",
+      "kind": "matched actual emitted R1 meshes, same original stock receiver geometry and photographic materials; optional matching local profile on both receiver instances R2"
+    },
+    {
+      "name": "03-curb-grazing-R2.jpg",
+      "position": [
+        3.7,
+        12.5,
+        0.39
+      ],
+      "aim": [
+        7.5,
+        16.7,
+        0.08
+      ],
+      "lens": 36,
+      "state": "R2",
+      "kind": "matched actual emitted R1 meshes, same original stock receiver geometry and photographic materials; optional matching local profile on both receiver instances R2"
+    },
+    {
+      "name": "04-slab-close-grazing-R2.jpg",
+      "position": [
+        -1.05,
+        2.3,
+        0.48
+      ],
+      "aim": [
+        -0.7,
+        4.8,
+        0.1
+      ],
+      "lens": 38,
+      "state": "R2",
+      "kind": "matched actual emitted R1 meshes, same original stock receiver geometry and photographic materials; optional matching local profile on both receiver instances R2"
+    }
+  ]
+}

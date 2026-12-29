@@ -1,0 +1,44 @@
+{
+  "scope": "Actual native Godot geometry/material/camera buffer readback compared independently by scene path. All non-target placements and four buffer types byte-identical, same transforms and original actual camera/light scene placement. R2 only Terminal/ReturnWood changed. AABB center distance naturally changes for target geometry; placement itself exact.",
+  "unchanged_placements": [
+    "MainPartition/Visual/Core",
+    "MainPartition/Visual/PlasterNear",
+    "MainPartition/Visual/WoodNear",
+    "AdjacentPartition/Visual/Core",
+    "AdjacentPartition/Visual/PlasterNear",
+    "AdjacentPartition/Visual/WoodNear",
+    "Terminal/ReturnPlaster",
+    "ExistingServiceReturn/Near/FrontBoard",
+    "ExistingServiceReturn/Near/RearBoard",
+    "ExistingServiceReturn/Near/NicheLiner",
+    "ExistingServiceReturn/Near/ClosedBack",
+    "ExistingServiceReturn/Near/CastSill",
+    "ExistingServiceReturn/Near/EndChannels",
+    "OriginalRowanA/NearParquet",
+    "OriginalRowanA/ReceivingBond",
+    "OriginalRowanA/ExistingConcreteSubfloor",
+    "OriginalRowanB/NearParquet",
+    "OriginalRowanB/ReceivingBond",
+    "OriginalRowanB/ExistingConcreteSubfloor",
+    "OriginalElsenDesk/Near_wood",
+    "OriginalElsenDesk/Near_edge",
+    "OriginalElsenDesk/Near_top",
+    "OriginalElsenDesk/Near_paint",
+    "OriginalElsenDesk/Near_polymer",
+    "OriginalElsenDesk/Near_zinc",
+    "OriginalIdraChair/Nearwood",
+    "OriginalIdraChair/Nearcloth"
+  ],
+  "changed_placements": [
+    "Terminal/ReturnWood"
+  ],
+  "target_aabb_range_change_m": {
+    "Terminal/ReturnWood": [
+      3.5849232673645,
+      3.59518027305603
+    ]
+  },
+  "actual_camera_count": 6,
+  "actual_material_instances": 12,
+  "equal_buffer_comparisons": 108
+}

@@ -1,0 +1,41 @@
+{
+  "source_files": [
+    {
+      "path": "proof/visual/refined/optical-check.png",
+      "sha256": "2b5bce0716be23e8c3bc97613fd385b96febe7001f7becfa1f1d4c6c02f24daa"
+    },
+    {
+      "path": "proof/visual/refined/optical-floor-only.png",
+      "sha256": "fe9ee347cc12002d7fe65eaefd99a3f07492b9b090370e9853c29597d790f88c"
+    }
+  ],
+  "rows": [
+    {
+      "actual_source_shard": "BroadClear",
+      "interior_projected_roi_pixels": 91783,
+      "actual_through_glass_quantile_10_90_luma_contrast": 0.3092172549019608,
+      "floor_only_quantile_10_90_luma_contrast": 0.40951058823529396,
+      "raw_same_pixel_luma_correlation": 0.8882416631722081,
+      "best_bounded_shift_correlation": 0.8991636375445258,
+      "best_shift_px": [
+        0,
+        -3
+      ],
+      "scope": "CPU actual shaded source; glare, thickness/light-path approximation and true refraction can shift pixels. Do not use as native GPU proof or optical calibration."
+    },
+    {
+      "actual_source_shard": "GreenCorner",
+      "interior_projected_roi_pixels": 8696,
+      "actual_through_glass_quantile_10_90_luma_contrast": 0.21524901960784326,
+      "floor_only_quantile_10_90_luma_contrast": 0.3621686274509804,
+      "raw_same_pixel_luma_correlation": 0.7024341081375335,
+      "best_bounded_shift_correlation": 0.8672032478710358,
+      "best_shift_px": [
+        -7,
+        -3
+      ],
+      "scope": "CPU actual shaded source; glare, thickness/light-path approximation and true refraction can shift pixels. Do not use as native GPU proof or optical calibration."
+    }
+  ],
+  "camera": "actual matched CPU source same view and light, glass rendered vs all true glass hidden only, calibration floor strips test-only; actual closed source glass geometry projected to eroded mask. Render uses disclosed thin shadow ray-only throughput approximation."
+}

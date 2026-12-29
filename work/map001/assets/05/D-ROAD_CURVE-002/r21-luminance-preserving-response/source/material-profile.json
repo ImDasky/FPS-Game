@@ -1,0 +1,93 @@
+{
+  "asset_id": "D-ROAD_CURVE-002",
+  "revision": "R2.1 measured luminance-preserving local material response, exact R1 geometry",
+  "scope": "Local parameter-only native StandardMaterial3D instances. No new texture or geometry, no world shader, no global resource changes.",
+  "native_srgb_tint": true,
+  "states": {
+    "R1": {
+      "Limestone": {
+        "albedo_color": [
+          1,
+          1,
+          1
+        ],
+        "normal_scale": 0.65,
+        "roughness": 1,
+        "metallic_specular": 0.5
+      },
+      "CastSlab": {
+        "albedo_color": [
+          1,
+          1,
+          1
+        ],
+        "normal_scale": 0.65,
+        "roughness": 1,
+        "metallic_specular": 0.5
+      },
+      "CurbJoint": {
+        "albedo_color": [
+          0.76,
+          0.7,
+          0.64
+        ],
+        "normal_scale": 0.65,
+        "roughness": 1,
+        "metallic_specular": 0.5
+      },
+      "WalkJoint": {
+        "albedo_color": [
+          0.76,
+          0.7,
+          0.64
+        ],
+        "normal_scale": 0.65,
+        "roughness": 1,
+        "metallic_specular": 0.5
+      }
+    },
+    "R2": {
+      "Limestone": {
+        "albedo_color": [
+          0.8935156228189808,
+          1.025705339907812,
+          1.2812618006430339
+        ],
+        "normal_scale": 0.82,
+        "roughness": 1,
+        "metallic_specular": 0.42
+      },
+      "CastSlab": {
+        "albedo_color": [
+          0.9573226685490804,
+          1.003346098599871,
+          1.1515723057308416
+        ],
+        "normal_scale": 1.05,
+        "roughness": 1,
+        "metallic_specular": 0.38
+      },
+      "CurbJoint": {
+        "albedo_color": [
+          0.7065743342600498,
+          0.7098037035666122,
+          0.7849872634904449
+        ],
+        "normal_scale": 0.76,
+        "roughness": 1,
+        "metallic_specular": 0.38
+      },
+      "WalkJoint": {
+        "albedo_color": [
+          0.7065743342600498,
+          0.7098037035666122,
+          0.7849872634904449
+        ],
+        "normal_scale": 0.76,
+        "roughness": 1,
+        "metallic_specular": 0.38
+      }
+    }
+  },
+  "note": "Using measured existing photographic mean linear luminosity balance rather than rejected darkening R2. Each original photo mean linear luminosity conserved numerically; original images untouched; no corrected albedo channel clipping. Same higher original normal-scale and controlled dielectric response only. Optional receiver profile remains fixture-local."
+}

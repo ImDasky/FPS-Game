@@ -1,0 +1,19 @@
+{
+  "scope": "Initial actual native probe failed because test erroneously required collider name to contain Static; actual original D-SIDEWALK-001.tscn name is WalkGrade with type StaticBody3D. This was a test oracle identity mismatch, not receiver geometry modified; corrected oracle explicitly checks WalkGrade and repeats all native source probes. Full initial local log remains during this turn, repetitive diagnostics summarized to avoid duplicating excess evidence.",
+  "initial_log_local_sha256": "5ffbde4d12b4f7c7a2a8b53220cbcd52f763ca9aa6e9def4470bd00eedb0088d",
+  "initial_log_bytes": 2804246,
+  "initial_matching_failure_messages": 10890,
+  "first_diagnostics": [
+    "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org",
+    "",
+    "ERROR: Actual original physical sidewalk hit",
+    "   at: push_error (core/variant/variant_utility.cpp:1024)",
+    "   GDScript backtrace (most recent call first):",
+    "       [0] require (res://verify_mellor.gd:4)",
+    "       [1] go (res://verify_mellor.gd:76)",
+    "SCRIPT ERROR: Assertion failed: Actual original physical sidewalk hit",
+    "          at: require (res://verify_mellor.gd:4)",
+    "          GDScript backtrace (most recent call first):",
+    "              [0] require (res://verify_mellor.gd:4)"
+  ]
+}

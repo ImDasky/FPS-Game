@@ -1,0 +1,1646 @@
+{
+  "cameras": {
+    "DadoEye": {
+      "far": 50.0,
+      "near": 0.025000000372529,
+      "transform": [
+        [
+          0.995175004005432,
+          0.0,
+          0.0981158465147018
+        ],
+        [
+          0.0618922151625156,
+          0.775939345359802,
+          -0.627763867378235
+        ],
+        [
+          -0.0761319473385811,
+          0.630807518959045,
+          0.77219545841217
+        ],
+        [
+          0.569999992847443,
+          1.37000000476837,
+          0.860000014305115
+        ]
+      ],
+      "vertical_fov": 54.0
+    },
+    "DadoGrazingEye": {
+      "far": 50.0,
+      "near": 0.025000000372529,
+      "transform": [
+        [
+          0.467887699604034,
+          0.0,
+          0.883787930011749
+        ],
+        [
+          -0.0762907415628433,
+          0.996267259120941,
+          0.0403892137110233
+        ],
+        [
+          -0.880488991737366,
+          -0.0863224565982819,
+          0.466141194105148
+        ],
+        [
+          0.159999996423721,
+          0.889999985694885,
+          0.419999986886978
+        ]
+      ],
+      "vertical_fov": 53.0
+    },
+    "NeutralEye": {
+      "far": 50.0,
+      "near": 0.025000000372529,
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.997142672538757,
+          -0.0755411088466644
+        ],
+        [
+          0.0,
+          0.0755411088466644,
+          0.997142672538757
+        ],
+        [
+          1.03999996185303,
+          1.54999995231628,
+          2.13000011444092
+        ]
+      ],
+      "vertical_fov": 63.0
+    },
+    "RoomEye": {
+      "far": 50.0,
+      "near": 0.025000000372529,
+      "transform": [
+        [
+          0.986814022064209,
+          0.0,
+          0.161858379840851
+        ],
+        [
+          0.0408848002552986,
+          0.967571794986725,
+          -0.249265417456627
+        ],
+        [
+          -0.15660959482193,
+          0.252596169710159,
+          0.954813420772552
+        ],
+        [
+          1.17999994754791,
+          1.54999995231628,
+          2.03999996185303
+        ]
+      ],
+      "vertical_fov": 61.0
+    },
+    "SeamEye": {
+      "far": 50.0,
+      "near": 0.025000000372529,
+      "transform": [
+        [
+          0.966837823390961,
+          0.0,
+          -0.255391150712967
+        ],
+        [
+          -0.148051619529724,
+          0.814826130867004,
+          -0.560481071472168
+        ],
+        [
+          0.208099395036697,
+          0.579705417156219,
+          0.787804782390594
+        ],
+        [
+          2.14000010490417,
+          1.12000000476837,
+          0.680000007152557
+        ]
+      ],
+      "vertical_fov": 62.0
+    },
+    "TerminalEye": {
+      "far": 50.0,
+      "near": 0.025000000372529,
+      "transform": [
+        [
+          0.679408073425293,
+          0.0,
+          -0.7337606549263
+        ],
+        [
+          -0.434083759784698,
+          0.806240677833557,
+          -0.401929438114166
+        ],
+        [
+          0.591587662696838,
+          0.591587662696838,
+          0.547766447067261
+        ],
+        [
+          4.48000001907349,
+          1.54999995231628,
+          0.639999985694885
+        ]
+      ],
+      "vertical_fov": 52.0
+    }
+  },
+  "engine": "4.8-stable (official)",
+  "eye_at_m": [
+    1.17999994754791,
+    1.54999995231628,
+    2.03999996185303
+  ],
+  "materials": {
+    "1501fa5566b7fea0": {
+      "kind": "shader",
+      "resource": "res://Map001/Props/C-TABLE-004/MAT_Tressa_R2_frame.tres",
+      "shader": "res://Map001/Props/C-TABLE-004/MAT_Tressa_R2_Finishes.gdshader",
+      "uniforms": {
+        "base": "res://Map001/Props/C-TABLE-004/textures/Tressa_FinishRoles_BaseColor.png",
+        "metal_fraction": 0,
+        "micro_strength": 0.82,
+        "nrm": "res://Map001/Props/C-TABLE-004/textures/Tressa_FinishRoles_NormalGL.png",
+        "rgh": "res://Map001/Props/C-TABLE-004/textures/Tressa_FinishRoles_Roughness.png",
+        "role_row": 1
+      }
+    },
+    "50370cc76104ca42": {
+      "albedo": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "albedo_map": "res://Map001/Props/C-TABLE-005/textures/Elsen_PressedSheet_BaseColor.png",
+      "ao_channel": 0,
+      "ao_map": "res://Map001/Props/C-TABLE-005/textures/Elsen_PressedSheet_ARH.png",
+      "kind": "standard",
+      "metal_map": "",
+      "metallic": 0.0,
+      "normal_map": "res://Map001/Props/C-TABLE-005/textures/Elsen_PressedSheet_NormalGL.png",
+      "normal_scale": 0.850000023841858,
+      "resource": "res://Map001/Props/C-TABLE-005/MAT_Elsen_WritingSurface.tres",
+      "rough_channel": 1,
+      "rough_map": "res://Map001/Props/C-TABLE-005/textures/Elsen_PressedSheet_ARH.png",
+      "roughness": 1.0,
+      "transparent": 0,
+      "two_sided": false,
+      "uv_offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uv_scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "50391cf59937211f": {
+      "albedo": [
+        0.159999996423721,
+        0.115000002086163,
+        0.0759999975562096,
+        1.0
+      ],
+      "albedo_map": "",
+      "ao_channel": 0,
+      "ao_map": "",
+      "kind": "standard",
+      "metal_map": "",
+      "metallic": 0.0,
+      "normal_map": "",
+      "normal_scale": 1.0,
+      "resource": "res://assets/map001/shared/materials/RowanParquet/MAT_URB_RowanBondLine.tres",
+      "rough_channel": 0,
+      "rough_map": "",
+      "roughness": 0.910000026226044,
+      "transparent": 0,
+      "two_sided": false,
+      "uv_offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uv_scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "61e4e8ef48f132b4": {
+      "albedo": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "albedo_map": "res://textures/TEX_URB_Concrete_Cast_001_BaseColor.png",
+      "ao_channel": 0,
+      "ao_map": "res://textures/TEX_URB_Concrete_Cast_001_AO.png",
+      "kind": "standard",
+      "metal_map": "",
+      "metallic": 0.0,
+      "normal_map": "res://textures/TEX_URB_Concrete_Cast_001_NormalGL.png",
+      "normal_scale": 1.0,
+      "resource": "res://MAT_URB_Concrete_Cast_001.tres",
+      "rough_channel": 0,
+      "rough_map": "res://textures/TEX_URB_Concrete_Cast_001_Roughness.png",
+      "roughness": 1.0,
+      "transparent": 0,
+      "two_sided": false,
+      "uv_offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uv_scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "70aaa28f7d0e27d8": {
+      "kind": "shader",
+      "resource": "res://Map001/Props/C-TABLE-003/MAT_SellaWood.tres",
+      "shader": "res://Map001/Props/C-TABLE-003/MAT_SellaWood.gdshader",
+      "uniforms": {
+        "end_color": "res://Map001/Props/C-TABLE-003/textures/Sella_original_endcut.png",
+        "face_color": "res://Map001/Props/C-TABLE-003/textures/Wood092_Color.png",
+        "face_normal": "res://Map001/Props/C-TABLE-003/textures/Wood092_NormalGL.png",
+        "face_rough": "res://Map001/Props/C-TABLE-003/textures/Wood092_Roughness.png"
+      }
+    },
+    "99e6b0dd50c9709c": {
+      "albedo": [
+        0.280000001192093,
+        0.300000011920929,
+        0.300000011920929,
+        1.0
+      ],
+      "albedo_map": "",
+      "ao_channel": 0,
+      "ao_map": "",
+      "kind": "standard",
+      "metal_map": "",
+      "metallic": 0.0700000002980232,
+      "normal_map": "",
+      "normal_scale": 1.0,
+      "resource": "res://assets/map001/architecture/A-INT-003/MAT_URB_Hidden_Primed_Channel_003.tres",
+      "rough_channel": 0,
+      "rough_map": "",
+      "roughness": 0.649999976158142,
+      "transparent": 0,
+      "two_sided": false,
+      "uv_offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uv_scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "9f220f706f75b9c7": {
+      "albedo": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "albedo_map": "res://assets/map001/shared/materials/RowanParquet/rectangular_parquet_diff_2k.jpg",
+      "ao_channel": 0,
+      "ao_map": "res://assets/map001/shared/materials/RowanParquet/rectangular_parquet_arm_2k.jpg",
+      "kind": "standard",
+      "metal_map": "",
+      "metallic": 0.0,
+      "normal_map": "res://assets/map001/shared/materials/RowanParquet/rectangular_parquet_nor_gl_2k.png",
+      "normal_scale": 0.620000004768372,
+      "resource": "res://assets/map001/shared/materials/RowanParquet/MAT_URB_RowanOriginalVarnishedParquet.tres",
+      "rough_channel": 1,
+      "rough_map": "res://assets/map001/shared/materials/RowanParquet/rectangular_parquet_arm_2k.jpg",
+      "roughness": 1.0,
+      "transparent": 0,
+      "two_sided": false,
+      "uv_offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uv_scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "a5167beefc4fee1d": {
+      "albedo": [
+        0.879999995231628,
+        0.810000002384186,
+        0.720000028610229,
+        1.0
+      ],
+      "albedo_map": "res://Map001/Props/C-TABLE-003/textures/Wood092_Color.png",
+      "ao_channel": 0,
+      "ao_map": "",
+      "kind": "standard",
+      "metal_map": "",
+      "metallic": 0.0,
+      "normal_map": "res://Map001/Props/C-TABLE-003/textures/Wood092_NormalGL.png",
+      "normal_scale": 0.720000028610229,
+      "resource": "res://assets/map001/architecture/A-INT-008/Briarwell/MAT_URB_BriarwellWood092Varnish_008.tres",
+      "rough_channel": 0,
+      "rough_map": "res://Map001/Props/C-TABLE-003/textures/Wood092_Roughness.png",
+      "roughness": 1.0,
+      "transparent": 0,
+      "two_sided": false,
+      "uv_offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uv_scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "a6d3988c0b06c094": {
+      "kind": "shader",
+      "resource": "res://Map001/Props/C-TABLE-004/MAT_Tressa_R2_rubber.tres",
+      "shader": "res://Map001/Props/C-TABLE-004/MAT_Tressa_R2_Finishes.gdshader",
+      "uniforms": {
+        "base": "res://Map001/Props/C-TABLE-004/textures/Tressa_FinishRoles_BaseColor.png",
+        "metal_fraction": 0,
+        "micro_strength": 0.78,
+        "nrm": "res://Map001/Props/C-TABLE-004/textures/Tressa_FinishRoles_NormalGL.png",
+        "rgh": "res://Map001/Props/C-TABLE-004/textures/Tressa_FinishRoles_Roughness.png",
+        "role_row": 3
+      }
+    },
+    "b2ffdb72240ca76d": {
+      "kind": "shader",
+      "resource": "res://Map001/Props/C-TABLE-004/MAT_Tressa_R2_zinc.tres",
+      "shader": "res://Map001/Props/C-TABLE-004/MAT_Tressa_R2_Finishes.gdshader",
+      "uniforms": {
+        "base": "res://Map001/Props/C-TABLE-004/textures/Tressa_FinishRoles_BaseColor.png",
+        "metal_fraction": 0.83,
+        "micro_strength": 0.65,
+        "nrm": "res://Map001/Props/C-TABLE-004/textures/Tressa_FinishRoles_NormalGL.png",
+        "rgh": "res://Map001/Props/C-TABLE-004/textures/Tressa_FinishRoles_Roughness.png",
+        "role_row": 2
+      }
+    },
+    "cb9be36febc210dc": {
+      "albedo": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "albedo_map": "res://textures/TEX_URB_Plaster_Painted_001_BaseColor.png",
+      "ao_channel": 0,
+      "ao_map": "res://textures/TEX_URB_Plaster_Painted_001_AO.png",
+      "kind": "standard",
+      "metal_map": "",
+      "metallic": 0.0,
+      "normal_map": "res://textures/TEX_URB_Plaster_Painted_001_NormalGL.png",
+      "normal_scale": 1.0,
+      "resource": "res://MAT_URB_Plaster_Painted_001.tres",
+      "rough_channel": 0,
+      "rough_map": "res://textures/TEX_URB_Plaster_Painted_001_Roughness.png",
+      "roughness": 1.0,
+      "transparent": 0,
+      "two_sided": false,
+      "uv_offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uv_scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "de489a8fdd3c132a": {
+      "kind": "shader",
+      "resource": "res://Map001/Props/C-CHAIR-003/MAT_IdraUpholstery.tres",
+      "shader": "res://Map001/Props/C-CHAIR-003/MAT_IdraUpholstery.gdshader",
+      "uniforms": {
+        "weave_color": "res://Map001/Props/C-CHAIR-003/textures/Idra_Hopsack_BaseColor.png",
+        "weave_normal": "res://Map001/Props/C-CHAIR-003/textures/Idra_Hopsack_NormalGL.png",
+        "weave_rough": "res://Map001/Props/C-CHAIR-003/textures/Idra_Hopsack_Roughness.png"
+      }
+    }
+  },
+  "meshes": {
+    "native_000": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-INT-008/Briarwell/SM_URB_BriarwellClosedBacking_008.obj",
+      "surface": 0,
+      "tris": 24,
+      "vertices": 56
+    },
+    "native_001": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-INT-008/Briarwell/SM_URB_BriarwellPlasterNear_008.obj",
+      "surface": 0,
+      "tris": 21480,
+      "vertices": 12509
+    },
+    "native_002": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-INT-008/Briarwell/SM_URB_BriarwellWoodNear_008.obj",
+      "surface": 0,
+      "tris": 444,
+      "vertices": 1091
+    },
+    "native_003": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-INT-008/BriarwellR2Terminal/SM_URB_BriarwellOptionalReturnWood_R2_008.obj",
+      "surface": 0,
+      "tris": 124,
+      "vertices": 288
+    },
+    "native_004": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-INT-008/Briarwell/SM_URB_BriarwellOptionalReturnPlaster_008.obj",
+      "surface": 0,
+      "tris": 12,
+      "vertices": 30
+    },
+    "native_005": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "Utility recess FrontBoard near",
+      "resource": "res://assets/map001/architecture/A-INT-003/SM_URB_Utility_FrontBoard_003.tres",
+      "surface": 0,
+      "tris": 704,
+      "vertices": 541
+    },
+    "native_006": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "Utility recess RearBoard near",
+      "resource": "res://assets/map001/architecture/A-INT-003/SM_URB_Utility_RearBoard_003.tres",
+      "surface": 0,
+      "tris": 16,
+      "vertices": 26
+    },
+    "native_007": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "Utility recess NicheLiner near",
+      "resource": "res://assets/map001/architecture/A-INT-003/SM_URB_Utility_NicheLiner_003.tres",
+      "surface": 0,
+      "tris": 792,
+      "vertices": 581
+    },
+    "native_008": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "Utility recess ClosedBack near",
+      "resource": "res://assets/map001/architecture/A-INT-003/SM_URB_Utility_ClosedBack_003.tres",
+      "surface": 0,
+      "tris": 176,
+      "vertices": 180
+    },
+    "native_009": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "Utility recess CastSill near",
+      "resource": "res://assets/map001/architecture/A-INT-003/SM_URB_Utility_CastSill_003.tres",
+      "surface": 0,
+      "tris": 252,
+      "vertices": 252
+    },
+    "native_010": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "Utility recess EndChannels near",
+      "resource": "res://assets/map001/architecture/A-INT-003/SM_URB_Utility_EndChannels_003.tres",
+      "surface": 0,
+      "tris": 88,
+      "vertices": 144
+    },
+    "native_011": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "Rowan | authored 391 closed parquet staves | Near",
+      "resource": "res://assets/map001/architecture/A-FLOOR-001/SM_URB_RowanBakedFingers_Near_001.res",
+      "surface": 0,
+      "tris": 73508,
+      "vertices": 54740
+    },
+    "native_012": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-FLOOR-001/PF_URB_Rowan_Parquet_Baked_2m_001.tscn::bed",
+      "surface": 0,
+      "tris": 12,
+      "vertices": 24
+    },
+    "native_013": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-FLOOR-001/PF_URB_Rowan_Parquet_Baked_2m_001.tscn::slab",
+      "surface": 0,
+      "tris": 12,
+      "vertices": 24
+    },
+    "native_014": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://Map001/Props/C-TABLE-005/meshes/SM_Elsen_wood_Near.obj",
+      "surface": 0,
+      "tris": 1180,
+      "vertices": 1096
+    },
+    "native_015": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://Map001/Props/C-TABLE-005/meshes/SM_Elsen_edge_Near.obj",
+      "surface": 0,
+      "tris": 864,
+      "vertices": 650
+    },
+    "native_016": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://Map001/Props/C-TABLE-005/meshes/SM_Elsen_top_Near.obj",
+      "surface": 0,
+      "tris": 1680,
+      "vertices": 1882
+    },
+    "native_017": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://Map001/Props/C-TABLE-005/meshes/SM_Elsen_paint_Near.obj",
+      "surface": 0,
+      "tris": 18816,
+      "vertices": 15384
+    },
+    "native_018": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://Map001/Props/C-TABLE-005/meshes/SM_Elsen_polymer_Near.obj",
+      "surface": 0,
+      "tris": 3680,
+      "vertices": 3218
+    },
+    "native_019": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://Map001/Props/C-TABLE-005/meshes/SM_Elsen_zinc_Near.obj",
+      "surface": 0,
+      "tris": 3360,
+      "vertices": 3360
+    },
+    "native_020": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://Map001/Props/C-CHAIR-003/meshes/SM_Idra_wood_Near.obj",
+      "surface": 0,
+      "tris": 7440,
+      "vertices": 5846
+    },
+    "native_021": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://Map001/Props/C-CHAIR-003/meshes/SM_Idra_cloth_Near.obj",
+      "surface": 0,
+      "tris": 6400,
+      "vertices": 5191
+    }
+  },
+  "objects": [
+    {
+      "parts": [
+        [
+          "native_000",
+          "cb9be36febc210dc"
+        ]
+      ],
+      "path": "MainPartition/Visual/Core",
+      "range_m_from_actual_street_eye": 1.98481130599976,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_001",
+          "cb9be36febc210dc"
+        ]
+      ],
+      "path": "MainPartition/Visual/PlasterNear",
+      "range_m_from_actual_street_eye": 1.97389268875122,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_002",
+          "a5167beefc4fee1d"
+        ]
+      ],
+      "path": "MainPartition/Visual/WoodNear",
+      "range_m_from_actual_street_eye": 2.16926217079163,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_000",
+          "cb9be36febc210dc"
+        ]
+      ],
+      "path": "AdjacentPartition/Visual/Core",
+      "range_m_from_actual_street_eye": 2.68690824508667,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          2.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_001",
+          "cb9be36febc210dc"
+        ]
+      ],
+      "path": "AdjacentPartition/Visual/PlasterNear",
+      "range_m_from_actual_street_eye": 2.67885279655457,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          2.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_002",
+          "a5167beefc4fee1d"
+        ]
+      ],
+      "path": "AdjacentPartition/Visual/WoodNear",
+      "range_m_from_actual_street_eye": 2.82589769363403,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          2.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_003",
+          "a5167beefc4fee1d"
+        ]
+      ],
+      "path": "Terminal/ReturnWood",
+      "range_m_from_actual_street_eye": 3.59518027305603,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          2.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_004",
+          "cb9be36febc210dc"
+        ]
+      ],
+      "path": "Terminal/ReturnPlaster",
+      "range_m_from_actual_street_eye": 3.47119331359863,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          2.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_005",
+          "cb9be36febc210dc"
+        ]
+      ],
+      "path": "ExistingServiceReturn/Near/FrontBoard",
+      "range_m_from_actual_street_eye": 1.48604190349579,
+      "world": [
+        [
+          -0.0000000437113882867379,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          -0.0000000437113882867379
+        ],
+        [
+          -0.150000005960464,
+          0.0,
+          2.15000009536743
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_006",
+          "cb9be36febc210dc"
+        ]
+      ],
+      "path": "ExistingServiceReturn/Near/RearBoard",
+      "range_m_from_actual_street_eye": 1.59569799900055,
+      "world": [
+        [
+          -0.0000000437113882867379,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          -0.0000000437113882867379
+        ],
+        [
+          -0.150000005960464,
+          0.0,
+          2.15000009536743
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_007",
+          "cb9be36febc210dc"
+        ]
+      ],
+      "path": "ExistingServiceReturn/Near/NicheLiner",
+      "range_m_from_actual_street_eye": 1.55434083938599,
+      "world": [
+        [
+          -0.0000000437113882867379,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          -0.0000000437113882867379
+        ],
+        [
+          -0.150000005960464,
+          0.0,
+          2.15000009536743
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_008",
+          "cb9be36febc210dc"
+        ]
+      ],
+      "path": "ExistingServiceReturn/Near/ClosedBack",
+      "range_m_from_actual_street_eye": 1.594198346138,
+      "world": [
+        [
+          -0.0000000437113882867379,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          -0.0000000437113882867379
+        ],
+        [
+          -0.150000005960464,
+          0.0,
+          2.15000009536743
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_009",
+          "61e4e8ef48f132b4"
+        ]
+      ],
+      "path": "ExistingServiceReturn/Near/CastSill",
+      "range_m_from_actual_street_eye": 1.59545922279358,
+      "world": [
+        [
+          -0.0000000437113882867379,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          -0.0000000437113882867379
+        ],
+        [
+          -0.150000005960464,
+          0.0,
+          2.15000009536743
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_010",
+          "99e6b0dd50c9709c"
+        ]
+      ],
+      "path": "ExistingServiceReturn/Near/EndChannels",
+      "range_m_from_actual_street_eye": 1.54135656356812,
+      "world": [
+        [
+          -0.0000000437113882867379,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          -0.0000000437113882867379
+        ],
+        [
+          -0.150000005960464,
+          0.0,
+          2.15000009536743
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_011",
+          "9f220f706f75b9c7"
+        ]
+      ],
+      "path": "OriginalRowanA/NearParquet",
+      "range_m_from_actual_street_eye": 1.80208742618561,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.150000005960464
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_012",
+          "50391cf59937211f"
+        ]
+      ],
+      "path": "OriginalRowanA/ReceivingBond",
+      "range_m_from_actual_street_eye": 1.80977618694305,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          -0.0154999997466803,
+          1.14999997615814
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_013",
+          "61e4e8ef48f132b4"
+        ]
+      ],
+      "path": "OriginalRowanA/ExistingConcreteSubfloor",
+      "range_m_from_actual_street_eye": 1.86890923976898,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          -0.0834999978542328,
+          1.14999997615814
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_011",
+          "9f220f706f75b9c7"
+        ]
+      ],
+      "path": "OriginalRowanB/NearParquet",
+      "range_m_from_actual_street_eye": 2.55490112304688,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          2.0,
+          0.0,
+          0.150000005960464
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_012",
+          "50391cf59937211f"
+        ]
+      ],
+      "path": "OriginalRowanB/ReceivingBond",
+      "range_m_from_actual_street_eye": 2.5603301525116,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          3.0,
+          -0.0154999997466803,
+          1.14999997615814
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_013",
+          "61e4e8ef48f132b4"
+        ]
+      ],
+      "path": "OriginalRowanB/ExistingConcreteSubfloor",
+      "range_m_from_actual_street_eye": 2.60246467590332,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          3.0,
+          -0.0834999978542328,
+          1.14999997615814
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_014",
+          "70aaa28f7d0e27d8"
+        ]
+      ],
+      "path": "OriginalElsenDesk/Near_wood",
+      "range_m_from_actual_street_eye": 2.08803296089172,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          2.65000009536743,
+          0.0,
+          0.810000002384186
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_015",
+          "70aaa28f7d0e27d8"
+        ]
+      ],
+      "path": "OriginalElsenDesk/Near_edge",
+      "range_m_from_actual_street_eye": 2.08803296089172,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          2.65000009536743,
+          0.0,
+          0.810000002384186
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_016",
+          "50370cc76104ca42"
+        ]
+      ],
+      "path": "OriginalElsenDesk/Near_top",
+      "range_m_from_actual_street_eye": 2.08310580253601,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          2.65000009536743,
+          0.0,
+          0.810000002384186
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_017",
+          "1501fa5566b7fea0"
+        ]
+      ],
+      "path": "OriginalElsenDesk/Near_paint",
+      "range_m_from_actual_street_eye": 2.25708389282227,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          2.65000009536743,
+          0.0,
+          0.810000002384186
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_018",
+          "a6d3988c0b06c094"
+        ]
+      ],
+      "path": "OriginalElsenDesk/Near_polymer",
+      "range_m_from_actual_street_eye": 2.25162982940674,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          2.65000009536743,
+          0.0,
+          0.810000002384186
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_019",
+          "b2ffdb72240ca76d"
+        ]
+      ],
+      "path": "OriginalElsenDesk/Near_zinc",
+      "range_m_from_actual_street_eye": 2.09350919723511,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          2.65000009536743,
+          0.0,
+          0.810000002384186
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_020",
+          "70aaa28f7d0e27d8"
+        ]
+      ],
+      "path": "OriginalIdraChair/Nearwood",
+      "range_m_from_actual_street_eye": 2.02522706985474,
+      "world": [
+        [
+          -1.0,
+          0.0,
+          0.0000000874227765734759
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.0000000874227765734759,
+          0.0,
+          -1.0
+        ],
+        [
+          2.61999988555908,
+          0.0,
+          1.25
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_021",
+          "de489a8fdd3c132a"
+        ]
+      ],
+      "path": "OriginalIdraChair/Nearcloth",
+      "range_m_from_actual_street_eye": 2.11242079734802,
+      "world": [
+        [
+          -1.0,
+          0.0,
+          0.0000000874227765734759
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.0000000874227765734759,
+          0.0,
+          -1.0
+        ],
+        [
+          2.61999988555908,
+          0.0,
+          1.25
+        ]
+      ]
+    }
+  ],
+  "reference_LOD_camera": "RoomEye",
+  "scope": "Godot 4.8 direct headless geometry/material/camera readback, genuine scene. Not game pixels. LOD selection uses actual geometry center and the named eye; fixed selected LOD for all comparison photos."
+}

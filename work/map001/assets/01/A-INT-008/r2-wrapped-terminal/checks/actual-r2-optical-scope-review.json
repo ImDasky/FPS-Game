@@ -1,0 +1,56 @@
+{
+  "asset": "A-INT-008 Briarwell R2",
+  "scope": "Producer review of matched terminal correction. Local physical/optical correction passes scoped producer review; independent review pending. Whole asset still held, not integrated or AAA certified.",
+  "status": "REVIEW_PENDING_SCOPED_CORRECTION; WHOLE_ASSET_HELD",
+  "verdict": "The new cap visibly continues perpendicular over the end board to the rear, rather than ending as exposed tab; the textureless pair independently shows real relief and wrapped silhouette with same camera and lighting. Source/native proof 49/49 twice, exact original R1 materials/collision/27 unrelated placements unchanged. The change is narrowly confined to terminal only. Existing panel repeat/clean appearance and noise from CPU render remain; actual Godot GPU/native performance and independent full art grade remain open. Distant threshold R1 Far source cap profile differs up to 2.6mm from exact Near matched end; not independently rendered at distance.",
+  "matching": {
+    "camera_transform_and_FOV": true,
+    "raster": [
+      720,
+      455
+    ],
+    "samples": 96,
+    "same_light": true,
+    "clay_maps_disabled": true,
+    "source_renderer": "Blender 4.3.2 CPU Cycles of actual Godot native readback; not game pixels"
+  },
+  "images": [
+    {
+      "path": "work/map001/assets/01/A-INT-008/r1-briarwell/previews/TerminalEye-beauty.png",
+      "bytes": 524609,
+      "sha256": "3fe37c859c3bb3bee88ba1318824263ed39c001694961858ca44089602000b3c",
+      "scope": "beauty"
+    },
+    {
+      "path": "work/map001/assets/01/A-INT-008/r2-wrapped-terminal/previews/TerminalEye-beauty.png",
+      "bytes": 525160,
+      "sha256": "9c491d04bc1c6d195035d61d95af01cbe4446ade2685ae2f96c16228538c63b1",
+      "scope": "beauty"
+    },
+    {
+      "path": "work/map001/assets/01/A-INT-008/r2-wrapped-terminal/previews/control-r1/TerminalEye-clay.png",
+      "bytes": 439500,
+      "sha256": "e383d13de6679867ebc1f334d6bd90f0716183619c1acf5a830d19236a2fc6c4",
+      "scope": "clay"
+    },
+    {
+      "path": "work/map001/assets/01/A-INT-008/r2-wrapped-terminal/previews/TerminalEye-clay.png",
+      "bytes": 439817,
+      "sha256": "80c285bc2b25338aed98de31cf0645343576b6eb9dd37c2e48bf9eb4970ea3b8",
+      "scope": "clay"
+    }
+  ],
+  "actual_image_delta_mean_abs_rgb": {
+    "beauty": 0.15651709401709402,
+    "clay": 0.10004985754985755,
+    "not_a_quality_score": true
+  },
+  "primary_comparison": {
+    "path": "work/map001/assets/01/A-INT-008/r2-wrapped-terminal/previews/BRIARWELL-A-INT-008-R2-matched-terminal-evidence.jpg",
+    "bytes": 269821,
+    "sha256": "e96f627acec897bc48698ab8fc4b1b75ad0c60924a8f5f47978b94a29efc8bc1",
+    "scope": "Actual matched complete original source pixels composed into 2x2 labeled JPEG comparison; no fabricated scene."
+  },
+  "private_source": "libfile_a5688a0c30908191bc95bdd119382932",
+  "private_native": "libfile_f3ecb5eb387881919d5c543841431106"
+}

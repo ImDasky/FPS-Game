@@ -1,0 +1,108 @@
+{
+  "asset": "K-BRICK-002 Tallowick R2 localized cell 1,1 correction",
+  "scope": "0.5m square only; other three Near cells and all four Far cells remain exact R1. Source registered height magnitude/filter and all authentic maps unchanged, no new actual depth. Near geometry tracks actual contours at three physical source levels plus structured regular interior/error refinement; interior actual angle-weighted normals with 5mm boundary transition and exact R1 border normals.",
+  "original_r1_near_sha256": "001b834b0e73125bc94f9103202183f614f73665dfdb9f2156821202355974fb",
+  "new_actual_near_sha256": "b1b9fe67106f5729955af642242b1915ea24cd38d751b26cc6f39dbc5ca71bf8",
+  "source_calibration_mm_per_unit": 2.666666567325592,
+  "source_height_range_mm": [
+    -2.068262815475464,
+    0.41757628321647644
+  ],
+  "source_original_height_sha256": "42ad06210720643af9dd2fe85b3a49dadceb5ab047d91da4f5c5419b3867e2f9",
+  "all_shared_runtime_material_maps_unchanged": {
+    "TEX_Tallowick_ResidualNormalGL.png": "509c08b2694a360e5547691b48c694ba8de2040526effc014485ff8c25ac54cf",
+    "brown_brick_02_diff_2k.jpg": "3571224a3600ae2b22d32d091ca002f6074c11206b803caa9f532a3f9d943c3d",
+    "brown_brick_02_nor_gl_2k.jpg": "5c8a91f2b086c67f83b6149977d6e0e0aa3d4a8c3bafd4c6109ec48094528772",
+    "brown_brick_02_disp_2k.png": "42ad06210720643af9dd2fe85b3a49dadceb5ab047d91da4f5c5419b3867e2f9",
+    "brown_brick_02_arm_2k.jpg": "00ff00aba0c5e179556d0f940e4f4b490f1f9a0efdca6e01d5de1986496d1ca0"
+  },
+  "actual_source_contour_tracks": [
+    {
+      "raw_source_depth_level": 0.34,
+      "requested_spacing_mm": 2.7,
+      "actual_paths_kept": 13,
+      "candidate_sample_count": 1754,
+      "actual_curve_length_with_halo_mm": 4799.679250022985
+    },
+    {
+      "raw_source_depth_level": 0.48,
+      "requested_spacing_mm": 2.4,
+      "actual_paths_kept": 13,
+      "candidate_sample_count": 1916,
+      "actual_curve_length_with_halo_mm": 4676.650366871032
+    },
+    {
+      "raw_source_depth_level": 0.62,
+      "requested_spacing_mm": 2.7,
+      "actual_paths_kept": 15,
+      "candidate_sample_count": 1768,
+      "actual_curve_length_with_halo_mm": 4819.91490916929
+    }
+  ],
+  "vertex_roles": {
+    "R1-exact-border": 480,
+    "actual-isohypse-0.34": 1750,
+    "actual-isohypse-0.48": 1912,
+    "actual-isohypse-0.62": 1750,
+    "edge-support": 347,
+    "source-error-refinement": 2775,
+    "structured-interior": 12986
+  },
+  "actual_near_vertices": [
+    4500,
+    22000
+  ],
+  "actual_near_triangles": [
+    8518,
+    43518
+  ],
+  "r2_actual_tile_near_triangles": 69072,
+  "all_far_triangles_unchanged": 8072,
+  "copied_actual_R1_boundary_positions_UV_normals_exact": 480,
+  "actual_mesh_shape_quality": {
+    "R1": {
+      "p50_longest_edge_over_min_altitude": 2.312501429689134,
+      "p95": 5.285718159998141,
+      "max": 11.12501477502564,
+      "max_edge_mm": 25.08665758703033,
+      "min_projected_area_mm2": 2.1701319444498592
+    },
+    "R2": {
+      "p50_longest_edge_over_min_altitude": 2.0,
+      "p95": 2.9645518121872914,
+      "max": 6.148148148148529,
+      "max_edge_mm": 6.21498463686768,
+      "min_projected_area_mm2": 0.2881745632000138
+    }
+  },
+  "independent_offgrid_2400_actual_triangle_errors": {
+    "R1": {
+      "rms_mm": 0.10139696904749912,
+      "p50_mm": 0.04811509004520953,
+      "p95_mm": 0.2122534793867701,
+      "max_mm": 0.6545447774408983
+    },
+    "R2": {
+      "rms_mm": 0.042827490959447934,
+      "p50_mm": 0.0249256914768115,
+      "p95_mm": 0.08968266954287765,
+      "max_mm": 0.19725591281456814
+    }
+  },
+  "withheld_source_lip_offset_actual_triangle_errors": {
+    "pairs": 2176,
+    "R1": {
+      "rms_mm": 0.1614096642534919,
+      "p50_mm": 0.08673898384179923,
+      "p95_mm": 0.33923054939196495,
+      "max_mm": 0.8582328135784261
+    },
+    "R2": {
+      "rms_mm": 0.04219610020643997,
+      "p50_mm": 0.024422722652461926,
+      "p95_mm": 0.08434936067211002,
+      "max_mm": 0.2181356743151261
+    }
+  },
+  "scope_limit": "Source normal remains unchanged in PBR; inner geometric normals now from actual shape. Source full photo and residual PBR paths preserved. This is one localized hero cell only, no whole material grade/performance/FPS claim."
+}

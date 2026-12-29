@@ -1,0 +1,21 @@
+{
+  "asset_id":"D-ROAD_CURVE-002",
+  "revision":"R2 material response, exact R1 geometry",
+  "scope":"Local parameter-only native StandardMaterial3D instances. No new texture or geometry, no world shader, no global resource changes.",
+  "native_srgb_tint":true,
+  "states":{
+    "R1":{
+      "Limestone":{"albedo_color":[1,1,1],"normal_scale":0.65,"roughness":1,"metallic_specular":0.5},
+      "CastSlab":{"albedo_color":[1,1,1],"normal_scale":0.65,"roughness":1,"metallic_specular":0.5},
+      "CurbJoint":{"albedo_color":[0.76,0.70,0.64],"normal_scale":0.65,"roughness":1,"metallic_specular":0.5},
+      "WalkJoint":{"albedo_color":[0.76,0.70,0.64],"normal_scale":0.65,"roughness":1,"metallic_specular":0.5}
+    },
+    "R2":{
+      "Limestone":{"albedo_color":[0.70,0.83,1.0],"normal_scale":0.82,"roughness":1,"metallic_specular":0.42},
+      "CastSlab":{"albedo_color":[0.84,0.92,1.0],"normal_scale":1.05,"roughness":1,"metallic_specular":0.38},
+      "CurbJoint":{"albedo_color":[0.71,0.79,0.86],"normal_scale":0.76,"roughness":1,"metallic_specular":0.38},
+      "WalkJoint":{"albedo_color":[0.71,0.79,0.86],"normal_scale":0.76,"roughness":1,"metallic_specular":0.38}
+    }
+  },
+  "note":"Muted warm-gray municipal stone and cast concrete via restrained linear color balance derived from existing source photos; stronger original normal response only, same original roughness pattern, scale, triplanar/repeat and AO settings. Native as StandardMaterial3D; no new microgeometry, invented noise, baked fake relief, or changed albedo source bytes. Existing R1 original data immutable. Optional same local profile adapter may be applied only to both stock terminal instances in this review fixture; never global."
+}
