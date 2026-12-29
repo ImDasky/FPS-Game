@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-29T19:19Z",
+  "as_of_utc": "2026-12-29T19:38Z",
   "scope": "Private complete source custody and exact original recovery, not GitHub LFS publication or art integration. No paid LFS; exact ordinary files separately published through connector. Some very large ordinary sources remain queued; two Heathwyn donor uploads failed and are recoverable from verified archive. No main changes.",
   "archives": [
     {
@@ -94,8 +94,8 @@
       "archive_name": "Cresset/Fenwick exact original regeneration",
       "archive_bytes": 16641624,
       "sha256": "ec0f232e5b550519cb79390b2d73b161645ea4ea68f4949f0c657f147fae2e78",
-      "verification": "73 indexed source/evidence bodies; original 10 Cresset + 5 early Fenwick meshes exact",
-      "storage": "OWNER_PRIVATE_LIBRARY",
+      "verification": "73 indexed source/evidence bodies; original 10 Cresset + 5 early Fenwick meshes exact; original ZIP trashed with owner approval, 1134-member batch 02 reconstruction manifest identifies every exact Git, retained archive and delta member. No original-container claim.",
+      "storage": "CONSOLIDATED_ORIGINAL_MEMBERS",
       "git_lfs_verified": false
     },
     {
@@ -254,8 +254,8 @@
       "archive_name": "Marshbank R1/R2 full original optical/native source",
       "archive_bytes": 17072241,
       "sha256": "cd7b4e19375221ea7a70587f1522d6628ccb995f3b08861ca876d7de12eafeec",
-      "verification": "98 archive members SHA/CRC",
-      "storage": "OWNER_PRIVATE_LIBRARY",
+      "verification": "98 archive members SHA/CRC; original ZIP trashed with owner approval, 1134-member batch 02 reconstruction manifest identifies every exact Git, retained archive and delta member. No original-container claim.",
+      "storage": "CONSOLIDATED_ORIGINAL_MEMBERS",
       "git_lfs_verified": false
     },
     {
@@ -286,8 +286,8 @@
       "archive_name": "Calder wet trail R2",
       "archive_bytes": 14642730,
       "sha256": "46f37fa47d6490c840839edec74cf4e74adaf525857b21ad427d38475ceb2e55",
-      "verification": "69 ZIP entries, 68 verified bodies",
-      "storage": "OWNER_PRIVATE_LIBRARY",
+      "verification": "69 ZIP entries, 68 verified bodies; original ZIP trashed with owner approval, 1134-member batch 02 reconstruction manifest identifies every exact Git, retained archive and delta member. No original-container claim.",
+      "storage": "CONSOLIDATED_ORIGINAL_MEMBERS",
       "git_lfs_verified": false
     },
     {
@@ -414,8 +414,8 @@
       "archive_name": "Woldmere R1 full native original diagnostic source",
       "archive_bytes": 54585134,
       "sha256": "55907b07c2d0de5de124750a0dd7302242b684dc0ee2b6974d03fc611991e918",
-      "verification": "135 body SHA/CRC, 136 entries; historical J absent",
-      "storage": "OWNER_PRIVATE_LIBRARY",
+      "verification": "135 body SHA/CRC, 136 entries; historical J absent; original ZIP trashed with owner approval, 1134-member batch 02 reconstruction manifest identifies every exact Git, retained archive and delta member. No original-container claim.",
+      "storage": "CONSOLIDATED_ORIGINAL_MEMBERS",
       "git_lfs_verified": false
     },
     {
@@ -694,8 +694,8 @@
       "archive_name": "Haverleigh R1 actual native full source",
       "archive_bytes": 72648400,
       "sha256": "add0088259cfb9f327f9bc1771a8abc0bb44f9e830728484d845cbbcefcad409",
-      "verification": "142 actual source sha CRC verified",
-      "storage": "OWNER_PRIVATE_LIBRARY",
+      "verification": "142 actual source sha CRC verified; original ZIP trashed with owner approval, 1134-member batch 02 reconstruction manifest identifies every exact Git, retained archive and delta member. No original-container claim.",
+      "storage": "CONSOLIDATED_ORIGINAL_MEMBERS",
       "git_lfs_verified": false
     },
     {
@@ -825,14 +825,23 @@
       "verification": "Fresh exact readback; 7 CRC/SHA verified members totaling 18,489,640 original bytes. Linton R1.1 editable, Rindle R2 true Blender and two GLBs, three exact ray arrays.",
       "storage": "OWNER_PRIVATE_LIBRARY",
       "git_lfs_verified": false
+    },
+    {
+      "archive_name": "Backup Consolidation Batch 02 exact unique source delta",
+      "archive_bytes": 4647358,
+      "sha256": "f6b6073349339ec0cae0076ff28d7312bbbe59bbe4b8bf0d8b4fd0281ce42162",
+      "verification": "Fresh SHA/CRC readback. 1134/1134 original members verified: 673 Git at pinned commit, 387 exact members in 10 retained archives, 74 actual unique originals in delta. 20 original/retained archive readbacks verified. Ten explicit owner-approved originals moved to trash. Full reconstruction manifest inside delta; no original ZIP byte identity.",
+      "storage": "OWNER_PRIVATE_LIBRARY",
+      "git_lfs_verified": false
     }
   ],
   "ordinary_source_verified_today": 2936,
   "ordinary_source_snapshot": "ce02168613b1ec6037c3345ff879c5c422cf6a46",
   "storage_hold": {
-    "actual_reason": "Owner authorized ten exact redundant archive removals: 159,274,401 logical bytes moved to Trash. Subsequent full Westmere archive rejected by 8,398,950 B; all 61 actual member bodies preserved by exact Git + verified 120,751,475 B delta, and seven other local-only originals preserved in verified 15,985,295 B delta. Estimated remaining 25,315,178 B before other storage changes; no paid LFS. New large production remains paused.",
+    "actual_reason": "Two user-approved cleanups: first 159,274,401 B removed, then 379,944,348 B original containers replaced with verified 4,647,358 B delta, net 375,296,990 B. Estimated capacity ~400,612,168 B based on previous observed quota error; no paid LFS. Durable source for specifically tracked risks verified, reduced-archive production possible with strict space limits once capacity confirmed.",
     "remaining_at_failed_call": 24097629,
     "unverified_exact_binaries": [],
-    "note": "All four specifically tracked storage-hold risks resolved at original member-body level via verified private custody, not Git LFS. Other historical missing source remains distinct. Full Westmere original ZIP container still local; exact original asset bodies verified across Git plus delta."
+    "note": "All four specifically tracked storage-hold risks resolved at original member-body level via verified private custody, not Git LFS. Other historical missing source remains distinct. Full Westmere original ZIP container still local; exact original asset bodies verified across Git plus delta.",
+    "consolidation_batch_02": "work/map001/production/recovery/2026-12-29-consolidation-batch-02-proposal.json"
   }
 }
