@@ -1,0 +1,14 @@
+[gd_scene load_steps=6 format=3]
+[ext_resource type="Script" path="RavensillGlints.gd" id="1"]
+[ext_resource type="ArrayMesh" path="SM_URB_RavensillCoreChip_002.obj" id="2"]
+[ext_resource type="Shader" path="ravensill_glint.gdshader" id="3"]
+[ext_resource type="ArrayMesh" path="SM_URB_RavensillShoulderedChip_002.obj" id="4"]
+[sub_resource type="ShaderMaterial" id="art"]
+shader=ExtResource("3")
+[node name="RavensillOrnamentalGlint001" type="Node3D"]
+script=ExtResource("1")
+glint_mesh=ExtResource("2")
+accent_mesh=ExtResource("4")
+material_template=SubResource("art")
+[node name="Glints" type="Node3D" parent="."]
+visible=false

@@ -1,0 +1,7 @@
+# Alderkin F-CAN_BOTTLE-006 R1.1 — rejected optical-only experimental candidate
+
+R1 original actual thin metal geometry, clean/same-crush seamless negatives, Blender/GLBs, material donor identity and LOD source remain unchanged in sibling r1. This separate optical study imports exact original R1 native mesh references and original unique deformation map. No geometry, GLB, shared donor, texture copies, gameplay or physics changes.
+
+The bounded material-only experiment sought more convincing discarded material by lowering broad metal pigment and increasing dull roughness, preserving actual edge/rim sheen, and adding restrained interior floor residue tied to physical low cavity elevation and existing authentic Concrete040 source. Actual native shader uses same exact existing licensed source stock. Actual source CPU reference opens exact same original R1 editable Blender mesh and uses identical source camera/light/samples. R1.1 first comparison revealed a broad diffuse white interior with weaker metal character and a small conspicuous dark ring on base. The candidate is not preferred, not approved, and no further revision is attempted in this bounded pass. Retained as actual rejected study and learning evidence; R1 remains original source-of-record candidate, itself whole art held. No whole score or native GPU claim.
+
+Headless four actual native 714/714 each with original mesh path references. Actual visual evidence and independent scope review separate; test source/companion proof included.

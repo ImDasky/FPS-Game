@@ -1,0 +1,141 @@
+{
+  "actual_absent_parcel_negative_controls": 4,
+  "actual_broad_main_grade_hits": 369,
+  "actual_compatible_surface_identity_count": 96,
+  "actual_ground_profile_stations": 605,
+  "actual_grounded_ticks": 2262,
+  "actual_native_triangle_counts": {
+    "Far": 22758,
+    "Near": 97676
+  },
+  "actual_original_controller_walks": [
+    {
+      "actual_advance_m": 19.8999999761581,
+      "direction": 1.0,
+      "grounded": 308,
+      "max_lateral_tracking_error_m": 0.23335075378418,
+      "max_player_sole_m": 0.00000747083686292171,
+      "min_player_sole_m": 0.00000747083686292171,
+      "path": "MainRoad",
+      "ticks": 308,
+      "walls": 0
+    },
+    {
+      "actual_advance_m": 19.8999996185303,
+      "direction": -1.0,
+      "grounded": 308,
+      "max_lateral_tracking_error_m": 0.233341932296753,
+      "max_player_sole_m": 0.000827831565402448,
+      "min_player_sole_m": 0.00000747083686292171,
+      "path": "MainRoad",
+      "ticks": 308,
+      "walls": 0
+    },
+    {
+      "actual_advance_m": 19.8999999761581,
+      "direction": 1.0,
+      "grounded": 308,
+      "max_lateral_tracking_error_m": 0.233348846435547,
+      "max_player_sole_m": 0.100277759134769,
+      "min_player_sole_m": 0.100277759134769,
+      "path": "WestWalk",
+      "ticks": 308,
+      "walls": 0
+    },
+    {
+      "actual_advance_m": 19.8999996185303,
+      "direction": -1.0,
+      "grounded": 308,
+      "max_lateral_tracking_error_m": 0.233343362808228,
+      "max_player_sole_m": 0.100277759134769,
+      "min_player_sole_m": 0.100277759134769,
+      "path": "WestWalk",
+      "ticks": 308,
+      "walls": 0
+    },
+    {
+      "actual_advance_m": 12.5417769253254,
+      "direction": 1.0,
+      "grounded": 193,
+      "max_lateral_tracking_error_m": 0.0378190241754055,
+      "max_player_sole_m": 0.000943848222959787,
+      "min_player_sole_m": -0.000550797441974282,
+      "path": "ObliqueRoad",
+      "ticks": 193,
+      "walls": 0
+    },
+    {
+      "actual_advance_m": 12.5417776107788,
+      "direction": -1.0,
+      "grounded": 193,
+      "max_lateral_tracking_error_m": 0.0158181805163622,
+      "max_player_sole_m": 0.000943040242418647,
+      "min_player_sole_m": 0.00000747083686292171,
+      "path": "ObliqueRoad",
+      "ticks": 193,
+      "walls": 0
+    },
+    {
+      "actual_advance_m": 12.3489459753036,
+      "direction": 1.0,
+      "grounded": 190,
+      "max_lateral_tracking_error_m": 0.0322186425328255,
+      "max_player_sole_m": 0.100277759134769,
+      "min_player_sole_m": 0.100277759134769,
+      "path": "NorthWalk",
+      "ticks": 190,
+      "walls": 0
+    },
+    {
+      "actual_advance_m": 12.3489456176758,
+      "direction": -1.0,
+      "grounded": 190,
+      "max_lateral_tracking_error_m": 0.0321938991546631,
+      "max_player_sole_m": 0.100916862487793,
+      "min_player_sole_m": 0.100277759134769,
+      "path": "NorthWalk",
+      "ticks": 190,
+      "walls": 0
+    },
+    {
+      "actual_advance_m": 8.52582931518555,
+      "direction": 1.0,
+      "grounded": 132,
+      "max_lateral_tracking_error_m": 0.0142079656943679,
+      "max_player_sole_m": 0.100862853229046,
+      "min_player_sole_m": 0.100277759134769,
+      "path": "SouthWalk",
+      "ticks": 132,
+      "walls": 0
+    },
+    {
+      "actual_advance_m": 8.52565383911133,
+      "direction": -1.0,
+      "grounded": 132,
+      "max_lateral_tracking_error_m": 0.0142107950523496,
+      "max_player_sole_m": 0.100862853229046,
+      "min_player_sole_m": 0.100277759134769,
+      "path": "SouthWalk",
+      "ticks": 132,
+      "walls": 0
+    }
+  ],
+  "actual_original_surface_identity_with_optional_adapter_disabled": 96,
+  "actual_surrounding_submillimetre_native_bracket_hits": 0,
+  "actual_three_original_stock_external_seam_pairs": 33,
+  "actual_unique_original_PBR_maps": 12,
+  "engine": "4.8-stable (official)",
+  "failures": [
+    "real original controller on complete original scenery path [\"MainRoad\", 1.0, 19.8999999761581, 308, 308, 0, 0.23335075378418]",
+    "real original controller on complete original scenery path [\"MainRoad\", -1.0, 19.8999996185303, 308, 308, 0, 0.23334193229675]",
+    "real original controller on complete original scenery path [\"WestWalk\", 1.0, 19.8999999761581, 308, 308, 0, 0.23334884643555]",
+    "real original controller on complete original scenery path [\"WestWalk\", -1.0, 19.8999996185303, 308, 308, 0, 0.23334336280823]"
+  ],
+  "max_physics_grade_error_m": 0.00000485777854919434,
+  "passed": 1546,
+  "physical_controller_ticks": 2262,
+  "raw_exact_station_hits": 605,
+  "raw_native_grade_rejections": [],
+  "scope": "Actual imported native Godot source and physical receiver only, no GPU, no whole art or FPS performance claim. Visual-source mortar contact criterion independently held in source geometry report.",
+  "status": "FAIL_OR_SCOPED_HOLD"
+}

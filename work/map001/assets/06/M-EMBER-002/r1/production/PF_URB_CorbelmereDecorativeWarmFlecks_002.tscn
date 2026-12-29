@@ -1,0 +1,14 @@
+[gd_scene load_steps=6 format=3]
+[ext_resource type="Script" path="CorbelmereFlecks.gd" id="1"]
+[ext_resource type="ArrayMesh" path="SM_URB_CorbelmereCurvedFleck_002.obj" id="2"]
+[ext_resource type="ArrayMesh" path="SM_URB_CorbelmereWarmLentil_002.obj" id="3"]
+[ext_resource type="Shader" path="corbelmere_flecks.gdshader" id="4"]
+[sub_resource type="ShaderMaterial" id="art"]
+shader=ExtResource("4")
+[node name="CorbelmereDecorativeWarmFlecks002" type="Node3D"]
+script=ExtResource("1")
+curved_mesh=ExtResource("2")
+lentil_mesh=ExtResource("3")
+art_template=SubResource("art")
+[node name="Flecks" type="Node3D" parent="."]
+visible=false

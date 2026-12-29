@@ -1,0 +1,12 @@
+Near curb source
+Near curved road footprint boundary 515 area 184.9079851336848
+Traceback (most recent call last):
+  File "/workspace/scratch/2843040516df/world-recovery-3/source/D-INTERSECTION-004/r1-physical-fit/source/author_redmarsh.py", line 140, in <module>
+    roadparts,proof=road(v,ear,T);objs=[('StreetAsphalt',roadparts),('NorthCurb',north[0][1]),('NorthWalk',north[1][1]),('SouthCurb',south[0][1]),('SouthWalk',south[1][1])]
+                    ^^^^^^^^^^^^^
+  File "/workspace/scratch/2843040516df/world-recovery-3/source/D-INTERSECTION-004/r1-physical-fit/source/author_redmarsh.py", line 107, in road
+    assert actual==expected,('actual Delaunay boundary not constrained',len(actual-expected),len(expected-actual),list(actual-expected)[:8],list(expected-actual)[:8])
+           ^^^^^^^^^^^^^^^^
+AssertionError: ('actual Delaunay boundary not constrained', 8, 1, [(np.int32(213), np.int32(15008)), (np.int32(13947), np.int32(14076)), (np.int32(14901), np.int32(15008)), (np.int32(14679), np.int32(14901)), (np.int32(14446), np.int32(14564)), (np.int32(14564), np.int32(14679)), (np.int32(214), np.int32(13947)), (np.int32(14076), np.int32(14446))], [(213, 214)])
+
+Initial Delaunay failed a real long skew port boundary constraint (one missing expected segment / eight alternate interior edges). Corrected exact collinear boundary subdivisions without changing boundary shape; final actual triangulation must prove all constrained edges exactly, no missing triangles.
