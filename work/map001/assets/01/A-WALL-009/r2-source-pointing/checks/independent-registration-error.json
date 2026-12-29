@@ -1,0 +1,44 @@
+{
+  "asset": "A-WALL-009",
+  "test": "Independent offset position samples directly interpolated on written OBJ source indices. Two reference columns deliberately distinguish actual supplier scan heights from additional 2.8mm authored mortar seat.",
+  "stations": 71240,
+  "joint_stations": 33657,
+  "comparisons": {
+    "R1Near": {
+      "mesh_sha256": "6e1a021e6a65884669677de682f8aaefcf158c87b4f06abebd7887016cde4f5e",
+      "evaluated_actual_triangles": 21011,
+      "mean_vs_R2_authored_joint_surface_mm": 2.20633,
+      "p95_vs_R2_authored_joint_surface_mm": 5.14748,
+      "mean_vs_unmodified_donor_height_mm": 0.99895,
+      "p95_vs_unmodified_donor_height_mm": 2.9052,
+      "mean_vs_R2_surface_entire_face_mm": 1.67165
+    },
+    "R2Hero": {
+      "mesh_sha256": "5ccb1734132ae72d34e2446c8facb262f894bc15f08eeab6d726578a7f296a95",
+      "evaluated_actual_triangles": 78779,
+      "mean_vs_R2_authored_joint_surface_mm": 0.77526,
+      "p95_vs_R2_authored_joint_surface_mm": 2.27513,
+      "mean_vs_unmodified_donor_height_mm": 1.12399,
+      "p95_vs_unmodified_donor_height_mm": 2.96501,
+      "mean_vs_R2_surface_entire_face_mm": 0.68532
+    },
+    "R2Mid": {
+      "mesh_sha256": "a5e30d9c03099f6f89c4a57bdc6aa09741f6bfb0f8e00e73510e1ba6c479e76e",
+      "evaluated_actual_triangles": 19267,
+      "mean_vs_R2_authored_joint_surface_mm": 1.74933,
+      "p95_vs_R2_authored_joint_surface_mm": 5.02162,
+      "mean_vs_unmodified_donor_height_mm": 1.54954,
+      "p95_vs_unmodified_donor_height_mm": 4.36374,
+      "mean_vs_R2_surface_entire_face_mm": 1.53132
+    },
+    "both_distant_original_Lod1": {
+      "mesh_sha256": "d17947be192696f34e6d056b2d725123e8c0acae5806d8223295a85298a315f9",
+      "evaluated_actual_triangles": 3543,
+      "mean_vs_R2_authored_joint_surface_mm": 3.49229,
+      "p95_vs_R2_authored_joint_surface_mm": 8.52919,
+      "mean_vs_unmodified_donor_height_mm": 2.60517,
+      "p95_vs_unmodified_donor_height_mm": 6.8153,
+      "mean_vs_R2_surface_entire_face_mm": 3.13704
+    }
+  }
+}

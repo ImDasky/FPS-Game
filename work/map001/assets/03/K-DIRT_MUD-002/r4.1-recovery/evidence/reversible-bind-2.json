@@ -1,0 +1,41 @@
+{
+  "asset": "K-DIRT_MUD-002 bounded optional native visual receiving fixture",
+  "basis": "Entirely local instance; a second live shared donor is identical through the bind/unbind; original resources and all physics preserved.",
+  "checks": {
+    "Far every structural array bit-equivalent after reimport of original data": true,
+    "Far removes only old optical soil from renamed receiving mesh (four to three)": true,
+    "Near every structural array bit-equivalent after reimport of original data": true,
+    "Near removes only old optical soil from renamed receiving mesh (four to three)": true,
+    "all 48 transformed boundary/soil physics rays hit the untouched original body": true,
+    "an unbound control safely refuses second removal": true,
+    "explicit local replacement returns OK": true,
+    "explicit unbind restores both original shared RIDs": true,
+    "preserves original physics resource/object and masks": true,
+    "second overlapping request correctly rejected": true,
+    "single fitted material only, global transformed anchor correct": true,
+    "two original instances actually share cached donor arrays": true,
+    "wrong host rejected before any write": true,
+    "wrong unrelated packed scene rejected, originals unchanged": true
+  },
+  "engine": "4.8-stable (official)",
+  "failed": [],
+  "measurements": {
+    "Far": {
+      "active_structural_surfaces": 3,
+      "different_streams": 0,
+      "exact_original_material_slots": 3,
+      "original_surfaces": 4,
+      "retained_source_attribute_streams": 15
+    },
+    "Near": {
+      "active_structural_surfaces": 3,
+      "different_streams": 0,
+      "exact_original_material_slots": 3,
+      "original_surfaces": 4,
+      "retained_source_attribute_streams": 15
+    },
+    "unchanged_actual_physics_rays": 48
+  },
+  "passed": 14,
+  "total": 14
+}

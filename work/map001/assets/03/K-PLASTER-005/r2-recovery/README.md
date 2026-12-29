@@ -1,0 +1,9 @@
+# Heathwyn: hand-combed earthen upper finish (K-PLASTER-005, R2 new recovery)
+
+Not the vanished R1. This version uses Amal Kumar's CC0 Patterned Clay Plaster (Poly Haven), four genuine 4096² source images including 16-bit displacement, registered once to the actual upper part of A-INT-007 Alderwick. Do not flatten the comb tracks or repeat this source as wallpaper. No game collision or modification to source architecture.
+
+Import `production/PF_Heathwyn_UpperFinish.tscn` without changing project-native scale; instance at the same transform as an existing A-INT-007. The visible coating spans x=0..2m, y=1.251..3m and sits proud of the structural z=.134m plane. Its 5.2mm lower return meets the actual glazed cap. It does not cross the service hatch. Supporting structure and tile objects in the isolated view are true donor geometry in neutral study gray, not finished donor lighting/materials.
+
+Nine distance-selected cells use real physical thickness. Each mixed near/far contact reuses identical native positions/normals/UVs. One physically closed outside perimeter and seated rear avoids nine overlapping internal sidewalls. The ordinary native OBJ sources are also editable. The separate 16-bit depth uses a 0..16mm physical range. Normals complete sub-pixel detail, not the silhouette.
+
+To rebuild: obtain `official/supplier.json` and `official/catalog.json` (archived, source public), execute `python source/fetch_stock.py` then `python source/make_combed_skin.py`; numpy, scipy and Pillow. Source and input identities are in `evidence/`. For a fresh Godot replay give `source/cold_replay.py` the pinned A-INT-007 `r2-recovery/native` folder. Actual studio renderer and native resource proofs are distinguished. No target-hardware framerate, full production score, or final map acceptance is claimed.

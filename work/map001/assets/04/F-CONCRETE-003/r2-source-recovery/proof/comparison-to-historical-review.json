@@ -1,0 +1,59 @@
+{
+  "scope": "Fresh Blender Cycles CPU renders of exact archive meshes compared against the genuine earlier jpeg contact sheet (not camera parity certification in Godot). Comparison includes JPG resampling, different sample counts and slight historical crop differences. No GPU or target performance claim.",
+  "historical_contact_sheet_sha256": "1bb2e5eac1ddaeee901a3a242a30a4c7b4178a452a8d1422652fc06c3f7bfd20",
+  "views": [
+    {
+      "revision": "r1",
+      "name": "beauty",
+      "source_sha256": "9421b8288d488eec7fe704f297e4d5c12d358c88bd5dc0c79be7651a117716ae",
+      "historical_sheet_crop_xyxy": [
+        42,
+        116,
+        535,
+        466
+      ],
+      "mean_abs_sRGB_error_blur_sigma1p3": 0.006291018580440671,
+      "correlation_blurred_RGB": 0.9838965487982803
+    },
+    {
+      "revision": "r1",
+      "name": "fracture",
+      "source_sha256": "b866d8fb975fa93ce170c9ac82a045bb0d16e873b880d8e2166389459bff4eec",
+      "historical_sheet_crop_xyxy": [
+        107,
+        508,
+        470,
+        765
+      ],
+      "mean_abs_sRGB_error_blur_sigma1p3": 0.0030394355495819963,
+      "correlation_blurred_RGB": 0.998319420089871
+    },
+    {
+      "revision": "r2-source-recovery",
+      "name": "beauty",
+      "source_sha256": "1095e0c3425b62aa99886245ea95f329f5b6864cb61d7c2e24225acb17040b52",
+      "historical_sheet_crop_xyxy": [
+        593,
+        116,
+        1086,
+        466
+      ],
+      "mean_abs_sRGB_error_blur_sigma1p3": 0.006013344663451463,
+      "correlation_blurred_RGB": 0.9831732442212107
+    },
+    {
+      "revision": "r2-source-recovery",
+      "name": "fracture",
+      "source_sha256": "40e94b9a9a789c6a055c330b6941d1d24d63f8f78842782c83ea9e76efef3671",
+      "historical_sheet_crop_xyxy": [
+        658,
+        508,
+        1021,
+        765
+      ],
+      "mean_abs_sRGB_error_blur_sigma1p3": 0.0030546615926218394,
+      "correlation_blurred_RGB": 0.998296544752386
+    }
+  ],
+  "manual_art_review": "R2 removes R1 triple transverse folds in the fracture shot; cast shoulder is preserved. The larger smooth cleavage and angular bright clasts remain held. Correct original source geometry and closed imports do not certify a 90 grade."
+}

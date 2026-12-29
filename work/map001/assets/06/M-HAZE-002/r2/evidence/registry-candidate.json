@@ -1,0 +1,51 @@
+{
+  "id": "M-HAZE-002",
+  "name": "Marshbank morning cold pool",
+  "category": "M",
+  "subcategory": "environmental haze",
+  "revision": "R2",
+  "map": "Map_001",
+  "reusability": "original detached courtyard effect; remeasure light for another receiver",
+  "producing_agent": "06",
+  "reviewing_agent": null,
+  "canonical_status_mutation": false,
+  "suggested_task_status": "VALIDATING",
+  "art_score": null,
+  "integrated": false,
+  "source_files": [
+    "source/bake_native.py",
+    "source/cold_r2.py",
+    "source/comparison.py",
+    "source/measure_court_airlight.py",
+    "source/measured-overcourt-airlight.json",
+    "source/render_held_out_receiver.py",
+    "source/replay_source_transport.py",
+    "source/review_film.py",
+    "source/verify_in_original_prefabs.py"
+  ],
+  "production_files": [
+    "production/MAT_URB_MarshbankCourtRadiance_002_R2.tres",
+    "production/PF_URB_MarshbankCourtInversion_002.tscn",
+    "production/marshbank_source_transport.gdshader"
+  ],
+  "required_parent_prefab": "../r1/production/PF_URB_MarshbankCourtInversion_002.tscn",
+  "dimensions_m": [
+    10.66,
+    1.1,
+    6.9
+  ],
+  "faces": 12,
+  "collision": "none; visual only; original collision unchanged",
+  "distance": "20–32 m soft range, native drop 33 m",
+  "materials": "R2 site-calibrated shader material; 9 scene-linear RGB knots, no new texture or atlas",
+  "licensing": "Original project scene/shader/source. Underlying existing project materials retain their own original provenance. No commercial game extractions or external audio.",
+  "preview": "previews/Marshbank-R2-before-and-after.jpg",
+  "independent_camera": "previews/Marshbank-R2-opposite-first-person.jpg",
+  "video": "previews/Marshbank-R2-fixed-camera-states.mp4",
+  "handoff": "VERIFIED-AND-OPEN.md",
+  "required_followup": [
+    "independent art review",
+    "actual target native shaded pixels and overdraw",
+    "verify non-overlap/dynamic-light context before use"
+  ]
+}
