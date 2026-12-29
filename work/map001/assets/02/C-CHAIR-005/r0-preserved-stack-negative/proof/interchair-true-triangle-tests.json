@@ -1,0 +1,417 @@
+{
+  "asset": "C-CHAIR-005",
+  "scope": "Actual native mesh data, distinct translation for four physically nested chairs; two deliberately incorrect rotations/offsets controls. No externally applied forces/game networking or furniture design verification.",
+  "tests": {
+    "Near": {
+      "correct_first": {
+        "unintended_pairs": [
+          {
+            "bottom": "Left_continuous_bent_oval_leg_runner",
+            "upper": "Left_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 80
+          },
+          {
+            "bottom": "Right_continuous_bent_oval_leg_runner",
+            "upper": "Right_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 82
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Left_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 110
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Right_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 110
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Transverse_captive_saddle_1",
+            "triangle_intersection_pairs": 102
+          }
+        ],
+        "purposeful_contact_pairs": [
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Left_stacking_button_1",
+            "triangle_intersection_pairs": 38
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Right_stacking_button_1",
+            "triangle_intersection_pairs": 38
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Left_stacking_button_2",
+            "triangle_intersection_pairs": 28
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Right_stacking_button_2",
+            "triangle_intersection_pairs": 30
+          }
+        ]
+      },
+      "correct_second": {
+        "unintended_pairs": [
+          {
+            "bottom": "Left_continuous_bent_oval_leg_runner",
+            "upper": "Left_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 28
+          },
+          {
+            "bottom": "Right_continuous_bent_oval_leg_runner",
+            "upper": "Right_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 26
+          }
+        ],
+        "purposeful_contact_pairs": []
+      },
+      "correct_third": {
+        "unintended_pairs": [],
+        "purposeful_contact_pairs": []
+      },
+      "incorrect_no_forward_offset": {
+        "unintended_pairs": [
+          {
+            "bottom": "Left_continuous_bent_oval_leg_runner",
+            "upper": "Left_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 229
+          },
+          {
+            "bottom": "Left_continuous_bent_oval_leg_runner",
+            "upper": "Left_fore_pressed_in_soft_glide",
+            "triangle_intersection_pairs": 87
+          },
+          {
+            "bottom": "Left_continuous_bent_oval_leg_runner",
+            "upper": "Left_rear_pressed_in_soft_glide",
+            "triangle_intersection_pairs": 62
+          },
+          {
+            "bottom": "Right_continuous_bent_oval_leg_runner",
+            "upper": "Right_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 235
+          },
+          {
+            "bottom": "Right_continuous_bent_oval_leg_runner",
+            "upper": "Right_fore_pressed_in_soft_glide",
+            "triangle_intersection_pairs": 85
+          },
+          {
+            "bottom": "Right_continuous_bent_oval_leg_runner",
+            "upper": "Right_rear_pressed_in_soft_glide",
+            "triangle_intersection_pairs": 64
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Left_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 210
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Right_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 196
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Transverse_captive_saddle_1",
+            "triangle_intersection_pairs": 122
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "triangle_intersection_pairs": 576
+          }
+        ],
+        "purposeful_contact_pairs": [
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Left_stacking_button_1",
+            "triangle_intersection_pairs": 63
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Right_stacking_button_1",
+            "triangle_intersection_pairs": 65
+          }
+        ]
+      },
+      "incorrect_no_rise": {
+        "unintended_pairs": [
+          {
+            "bottom": "Left_continuous_bent_oval_leg_runner",
+            "upper": "Left_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 390
+          },
+          {
+            "bottom": "Left_continuous_bent_oval_leg_runner",
+            "upper": "Transverse_captive_saddle_2",
+            "triangle_intersection_pairs": 52
+          },
+          {
+            "bottom": "Right_continuous_bent_oval_leg_runner",
+            "upper": "Right_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 394
+          },
+          {
+            "bottom": "Right_continuous_bent_oval_leg_runner",
+            "upper": "Transverse_captive_saddle_2",
+            "triangle_intersection_pairs": 50
+          },
+          {
+            "bottom": "Transverse_captive_saddle_1",
+            "upper": "Left_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 50
+          },
+          {
+            "bottom": "Transverse_captive_saddle_1",
+            "upper": "Right_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 52
+          },
+          {
+            "bottom": "Transverse_captive_saddle_2",
+            "upper": "Left_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 69
+          },
+          {
+            "bottom": "Transverse_captive_saddle_2",
+            "upper": "Right_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 75
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "triangle_intersection_pairs": 1530
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Left_isolating_shell_seat_1",
+            "triangle_intersection_pairs": 80
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Right_isolating_shell_seat_1",
+            "triangle_intersection_pairs": 82
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Right_isolating_shell_seat_2",
+            "triangle_intersection_pairs": 14
+          },
+          {
+            "bottom": "Left_isolating_shell_seat_1",
+            "upper": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "triangle_intersection_pairs": 72
+          },
+          {
+            "bottom": "Right_isolating_shell_seat_1",
+            "upper": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "triangle_intersection_pairs": 72
+          }
+        ],
+        "purposeful_contact_pairs": []
+      }
+    },
+    "Far": {
+      "correct_first": {
+        "unintended_pairs": [
+          {
+            "bottom": "Left_continuous_bent_oval_leg_runner",
+            "upper": "Left_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 26
+          },
+          {
+            "bottom": "Right_continuous_bent_oval_leg_runner",
+            "upper": "Right_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 26
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Left_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 54
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Right_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 52
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Transverse_captive_saddle_1",
+            "triangle_intersection_pairs": 50
+          }
+        ],
+        "purposeful_contact_pairs": [
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Left_stacking_button_2",
+            "triangle_intersection_pairs": 14
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Right_stacking_button_2",
+            "triangle_intersection_pairs": 14
+          }
+        ]
+      },
+      "correct_second": {
+        "unintended_pairs": [
+          {
+            "bottom": "Left_continuous_bent_oval_leg_runner",
+            "upper": "Left_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 12
+          },
+          {
+            "bottom": "Right_continuous_bent_oval_leg_runner",
+            "upper": "Right_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 14
+          }
+        ],
+        "purposeful_contact_pairs": []
+      },
+      "correct_third": {
+        "unintended_pairs": [],
+        "purposeful_contact_pairs": []
+      },
+      "incorrect_no_forward_offset": {
+        "unintended_pairs": [
+          {
+            "bottom": "Left_continuous_bent_oval_leg_runner",
+            "upper": "Left_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 86
+          },
+          {
+            "bottom": "Left_continuous_bent_oval_leg_runner",
+            "upper": "Left_fore_pressed_in_soft_glide",
+            "triangle_intersection_pairs": 51
+          },
+          {
+            "bottom": "Left_continuous_bent_oval_leg_runner",
+            "upper": "Left_rear_pressed_in_soft_glide",
+            "triangle_intersection_pairs": 45
+          },
+          {
+            "bottom": "Right_continuous_bent_oval_leg_runner",
+            "upper": "Right_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 88
+          },
+          {
+            "bottom": "Right_continuous_bent_oval_leg_runner",
+            "upper": "Right_fore_pressed_in_soft_glide",
+            "triangle_intersection_pairs": 53
+          },
+          {
+            "bottom": "Right_continuous_bent_oval_leg_runner",
+            "upper": "Right_rear_pressed_in_soft_glide",
+            "triangle_intersection_pairs": 43
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Left_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 62
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Right_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 56
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Transverse_captive_saddle_1",
+            "triangle_intersection_pairs": 60
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "triangle_intersection_pairs": 310
+          }
+        ],
+        "purposeful_contact_pairs": [
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Left_stacking_button_1",
+            "triangle_intersection_pairs": 33
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Right_stacking_button_1",
+            "triangle_intersection_pairs": 33
+          }
+        ]
+      },
+      "incorrect_no_rise": {
+        "unintended_pairs": [
+          {
+            "bottom": "Left_continuous_bent_oval_leg_runner",
+            "upper": "Left_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 120
+          },
+          {
+            "bottom": "Left_continuous_bent_oval_leg_runner",
+            "upper": "Transverse_captive_saddle_2",
+            "triangle_intersection_pairs": 22
+          },
+          {
+            "bottom": "Right_continuous_bent_oval_leg_runner",
+            "upper": "Right_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 114
+          },
+          {
+            "bottom": "Right_continuous_bent_oval_leg_runner",
+            "upper": "Transverse_captive_saddle_2",
+            "triangle_intersection_pairs": 22
+          },
+          {
+            "bottom": "Transverse_captive_saddle_1",
+            "upper": "Left_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 22
+          },
+          {
+            "bottom": "Transverse_captive_saddle_1",
+            "upper": "Right_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 22
+          },
+          {
+            "bottom": "Transverse_captive_saddle_2",
+            "upper": "Left_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 36
+          },
+          {
+            "bottom": "Transverse_captive_saddle_2",
+            "upper": "Right_continuous_bent_oval_leg_runner",
+            "triangle_intersection_pairs": 36
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "triangle_intersection_pairs": 844
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Left_isolating_shell_seat_1",
+            "triangle_intersection_pairs": 39
+          },
+          {
+            "bottom": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "upper": "Right_isolating_shell_seat_1",
+            "triangle_intersection_pairs": 39
+          },
+          {
+            "bottom": "Left_isolating_shell_seat_1",
+            "upper": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "triangle_intersection_pairs": 38
+          },
+          {
+            "bottom": "Right_isolating_shell_seat_1",
+            "upper": "One_pressed_seven_ply_wrap_with_true_grip_port",
+            "triangle_intersection_pairs": 38
+          }
+        ],
+        "purposeful_contact_pairs": []
+      }
+    }
+  }
+}

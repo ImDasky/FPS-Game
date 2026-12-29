@@ -1,0 +1,130 @@
+{
+  "asset": "C-CHAIR-005",
+  "checks": [
+    "Inert one-body prefab; fitted main skin and four shared native foot shapes plus original editable stack marker",
+    "One optimized, double-sided native static collision skin, no blocking bounding box",
+    "Actual stack scene instantiates four complete native chairs",
+    "Native fitted marker registration 0",
+    "Native fitted marker registration 1",
+    "Native fitted marker registration 2",
+    "Native fitted marker registration 3",
+    "Near/ply native OBJ, complete channel 0 UVs and valid imported vertex normals",
+    "Near/ply genuine compressed native diffuse, normals and material-specific roughness bound",
+    "Near/ply has shared functional near/far threshold",
+    "Near/frame native OBJ, complete channel 0 UVs and valid imported vertex normals",
+    "Near/frame genuine compressed native diffuse, normals and material-specific roughness bound",
+    "Near/frame has shared functional near/far threshold",
+    "Near/rubber native OBJ, complete channel 0 UVs and valid imported vertex normals",
+    "Near/rubber genuine compressed native diffuse, normals and material-specific roughness bound",
+    "Near/rubber has shared functional near/far threshold",
+    "Near/iron native OBJ, complete channel 0 UVs and valid imported vertex normals",
+    "Near/iron genuine compressed native diffuse, normals and material-specific roughness bound",
+    "Near/iron has shared functional near/far threshold",
+    "Near exported source triangle count reproduced natively",
+    "Near grounded pivot and real breakroom chair bounds",
+    "Near all four real sole centers sit on grade; all four outside points stay free",
+    "Near true through-handle and native collision open at three width stations; real wood and collider above/below at six",
+    "Near nine seat tops align to passive physical skin within 3.2mm",
+    "Near all four genuine upper stacking pads meet lower chair, and a deliberately raised 4mm stack no longer meets",
+    "Near open beneath the chair and ahead of the back, no false gameplay blockage",
+    "Far/ply native OBJ, complete channel 0 UVs and valid imported vertex normals",
+    "Far/ply genuine compressed native diffuse, normals and material-specific roughness bound",
+    "Far/ply has shared functional near/far threshold",
+    "Far/frame native OBJ, complete channel 0 UVs and valid imported vertex normals",
+    "Far/frame genuine compressed native diffuse, normals and material-specific roughness bound",
+    "Far/frame has shared functional near/far threshold",
+    "Far/rubber native OBJ, complete channel 0 UVs and valid imported vertex normals",
+    "Far/rubber genuine compressed native diffuse, normals and material-specific roughness bound",
+    "Far/rubber has shared functional near/far threshold",
+    "Far/iron native OBJ, complete channel 0 UVs and valid imported vertex normals",
+    "Far/iron genuine compressed native diffuse, normals and material-specific roughness bound",
+    "Far/iron has shared functional near/far threshold",
+    "Far exported source triangle count reproduced natively",
+    "Far grounded pivot and real breakroom chair bounds",
+    "Far all four real sole centers sit on grade; all four outside points stay free",
+    "Far true through-handle and native collision open at three width stations; real wood and collider above/below at six",
+    "Far nine seat tops align to passive physical skin within 3.2mm",
+    "Far all four genuine upper stacking pads meet lower chair, and a deliberately raised 4mm stack no longer meets",
+    "Far open beneath the chair and ahead of the back, no false gameplay blockage"
+  ],
+  "engine": "4.8-stable (official)",
+  "failures": [],
+  "measurements": {
+    "Far": {
+      "deliberate_4mm_failures": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "feet_visual_physics_outside": [
+        4,
+        4,
+        4
+      ],
+      "native_seat_fit_errors_mm": [
+        1.11776638031006,
+        0.43528413772583,
+        0.421121120452881,
+        1.16321015357971,
+        0.395856380462646,
+        0.362832069396973,
+        1.1821346282959,
+        0.468775510787964,
+        0.39207935333252
+      ],
+      "stack_stop_signed_mm": [
+        0.194461047649384,
+        -0.0748870968818665,
+        0.185427844524384,
+        -0.0155914425849915
+      ],
+      "triangles": 10552,
+      "true_handle_import_contacts": [
+        3,
+        3,
+        6,
+        6
+      ]
+    },
+    "Near": {
+      "deliberate_4mm_failures": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "feet_visual_physics_outside": [
+        4,
+        4,
+        4
+      ],
+      "native_seat_fit_errors_mm": [
+        1.11697292327881,
+        0.42899751663208,
+        0.430551052093506,
+        1.16321015357971,
+        0.387647151947021,
+        0.373452186584473,
+        1.1742000579834,
+        0.397608518600464,
+        0.40330982208252
+      ],
+      "stack_stop_signed_mm": [
+        -0.0725067257881165,
+        -0.0527313351631165,
+        0.0108672976493835,
+        0.00809019804000854
+      ],
+      "triangles": 33808,
+      "true_handle_import_contacts": [
+        3,
+        3,
+        6,
+        6
+      ]
+    }
+  },
+  "native_collision_triangles": 1104,
+  "scope": "Real independently read imported native mesh/collider/contact data on a passive game prop. No real-world furniture load/structural or GPU performance claim."
+}

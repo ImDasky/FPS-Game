@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="PackedScene" path="res://Map001/Props/C-CHAIR-005/PF_ValwenWorksChair.tscn" id="V"]
+[node name="ValwenFourChairStack" type="Node3D"]
+[node name="Chair1" parent="." instance=ExtResource("V")]
+position = Vector3(0,0.000000,-0.000000)
+[node name="Chair2" parent="." instance=ExtResource("V")]
+position = Vector3(0,0.064000,-0.044000)
+[node name="Chair3" parent="." instance=ExtResource("V")]
+position = Vector3(0,0.128000,-0.088000)
+[node name="Chair4" parent="." instance=ExtResource("V")]
+position = Vector3(0,0.192000,-0.132000)

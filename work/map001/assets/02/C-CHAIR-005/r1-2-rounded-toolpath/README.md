@@ -1,0 +1,9 @@
+# C-CHAIR-005 · Valwen Works R1.2 | rounded cut path
+
+The earlier stackable chair is preserved. In a real close-up its two upper shoulders formed small horns, and the ends of the through-grip looked cut off rather than rounded. This revision changes the molded plywood shell, not its PBR sources, frame, feet, mounting hardware, joint/stack placement or game behavior.
+
+The revised circular shoulder has a smoothly meeting side/top tangent. Inspection of the exported triangle/UV rim (not a curve-control screenshot) finds the older first-person side profile bent backwards 4.11/4.19 mm; the new profile never does. The left/right lip turns fall from 28.01/28.13° to about 5.2°. A new actual continuous grip loop has 74 measured upper face stations at Near and 34 at Far. Largest physical end chords Near fell from 9.47 mm to 1.93 mm, equivalent to about 0.038 mm versus 0.94 mm chord sag on the nominal 12.4 mm radius. This is a specific physical correction rather than painted rounding.
+
+Two native render meshes and the native fitted static collision skin reflect the change. All other production meshes, maps and materials remain byte-identical to the corrected predecessor. The same 21 closed components are present; 35,588/11,128 visible triangles Near/Far. The four-chair test still has zero unintended intersections across adjacent, second and third placements at both tiers. Both wrong stack transforms still cause many collisions. All native fit/feet/slot/PBR checks continue to pass. Native GPU appearance, broad playtesting and an overall 90/100 rating are not claimed.
+
+The finished shelf-height and four-chair staging photographs remain a separate, genuine CPU rendering route. The close comparison is generated from the actual two unaltered source renders, same view and real materials. Private backup is not proof of Git LFS upload. See the machine-readable file map for exact same-body dependencies strongly referenced to the retained versions.
