@@ -1,0 +1,21 @@
+{
+  "scope": "Production candidate actual source quality limit, not overall AAA grade or FPS.",
+  "source_calibration_mm_per_unit": 4.608839273452759,
+  "near_off_grid_source_error_p95_per_cell_mm": [
+    0.17788917239252508,
+    0.19129037953103634,
+    0.17177438331399092,
+    0.20779875153509067
+  ],
+  "intended_adaptive_target_near_mm": 0.045,
+  "note": "Adaptive 10k vertices per cell budget reached before target. Do not claim 0.045mm geometric tolerance; actual p95 shown. Near triangle paired source difference p95 error .271mm, measured. Fine true relief survives but nearest micro-scratches partly source optical approximation and not all physically represented. 4K actual original retained for future local high-density witness if visual review requires. No arbitrary depth exaggeration.",
+  "actual_triangle_probe_abs_mm": [
+    0.03438657993861606,
+    0.08313665381237884,
+    0.21068167427201706,
+    0.3436390255859374,
+    0.4381463366008254
+  ],
+  "runtime_maps": "2K original color, corrected source tangent X, actual roughness, zero metallic; 4K 16-bit authored source mesh field independent.",
+  "source_decoder": "True RGB16 PNG channels identical, strict PNG chunk CRC exact decoder matched ImageMagick Q16 output pixel-for-pixel. Original 2K and 4K PHOTO sources preserved unchanged."
+}

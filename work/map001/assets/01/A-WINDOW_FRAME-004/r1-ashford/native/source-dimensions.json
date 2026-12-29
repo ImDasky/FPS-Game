@@ -1,0 +1,516 @@
+{
+  "asset": "A-WINDOW_FRAME-004",
+  "name": "Ashford high fixed three-pane architectural transom",
+  "socket_m": [
+    2,
+    0.5
+  ],
+  "wall_fixture_transom_height_m": 2.2,
+  "real_glass_thickness_m": 0.006,
+  "pane_bounds_m": [
+    [
+      0.043,
+      0.557
+    ],
+    [
+      0.617,
+      1.383
+    ],
+    [
+      1.443,
+      1.957
+    ]
+  ],
+  "actual_glass_gap_offset_m": 0.013,
+  "mullion_centers_m": [
+    0.587,
+    1.413
+  ],
+  "scope": "Original fixed decorative clerestory, no game opening, no door/casement or mechanism. Actual independent compression seals and separate fixed panes. Shared original frame powder/seal and A-WALL-006 static slightly iron-tinted glass. Separate test receiver not production wall or map change.",
+  "roles": {
+    "Outer": {
+      "file": "SM_URB_AshfordOuterSteppedFrame_004.obj",
+      "sha256": "0d8db4426b742f1a68c6e5d4d210ebe3339257f48b2e96b3002ea6cc70069094",
+      "triangles": 368,
+      "vertices": 184,
+      "parts": [
+        {
+          "name": "continuous formed high transom jamb",
+          "volume_m3": 0.0033953853333333617,
+          "vertices": 184,
+          "triangles": 368,
+          "bounds_m": [
+            [
+              0.0010000000000000009,
+              0.0010000000000000009,
+              -0.176
+            ],
+            [
+              1.999,
+              0.499,
+              -0.044
+            ]
+          ]
+        }
+      ]
+    },
+    "OuterSeal": {
+      "file": "SM_URB_AshfordOuterMountingSeal_004.obj",
+      "sha256": "30e5a9bfc6b63a562672d8728d5a0a73765f4a5b29cd26702e20761ab8e3c183",
+      "triangles": 128,
+      "vertices": 64,
+      "parts": [
+        {
+          "name": "actual elastomer outer mount seal",
+          "volume_m3": 0.0010030162933333485,
+          "vertices": 64,
+          "triangles": 128,
+          "bounds_m": [
+            [
+              0.00029999999999996696,
+              0.0002999999999999947,
+              -0.114
+            ],
+            [
+              1.9997,
+              0.49970000000000003,
+              -0.09
+            ]
+          ]
+        }
+      ]
+    },
+    "Mullions": {
+      "file": "SM_URB_AshfordTwinFixedMullions_004.obj",
+      "sha256": "0bf096029be4be0e5367306bd41e70f3a535ceba6eb76e0201bdf08a5b9e3a28",
+      "triangles": 120,
+      "vertices": 64,
+      "parts": [
+        {
+          "name": "fixed T-rebate mullion 1",
+          "volume_m3": 0.0027143220000000073,
+          "vertices": 32,
+          "triangles": 60,
+          "bounds_m": [
+            [
+              0.5569999999999999,
+              0.029,
+              -0.171
+            ],
+            [
+              0.617,
+              0.471,
+              -0.046
+            ]
+          ]
+        },
+        {
+          "name": "fixed T-rebate mullion 2",
+          "volume_m3": 0.002714322000000002,
+          "vertices": 32,
+          "triangles": 60,
+          "bounds_m": [
+            [
+              1.383,
+              0.029,
+              -0.171
+            ],
+            [
+              1.443,
+              0.471,
+              -0.046
+            ]
+          ]
+        }
+      ]
+    },
+    "Glass1": {
+      "file": "SM_URB_AshfordGlassPane1_004.obj",
+      "sha256": "33bf534c3a9cdf9d01a8a57cc9e78ddc644dad3db7885c830134b499fc9474c7",
+      "triangles": 28,
+      "vertices": 16,
+      "parts": [
+        {
+          "name": "separate fixed replacement display pane 1",
+          "volume_m3": 0.0011360370000000027,
+          "vertices": 16,
+          "triangles": 28,
+          "bounds_m": [
+            [
+              0.055999999999999994,
+              0.055999999999999994,
+              -0.109
+            ],
+            [
+              0.544,
+              0.444,
+              -0.103
+            ]
+          ]
+        }
+      ]
+    },
+    "Glass2": {
+      "file": "SM_URB_AshfordGlassPane2_004.obj",
+      "sha256": "0a77399a184950ee3d31800c2dfc216f8368f3e80f122407ddc91aa87911eb38",
+      "triangles": 28,
+      "vertices": 16,
+      "parts": [
+        {
+          "name": "separate fixed replacement display pane 2",
+          "volume_m3": 0.001722693000000004,
+          "vertices": 16,
+          "triangles": 28,
+          "bounds_m": [
+            [
+              0.63,
+              0.055999999999999994,
+              -0.109
+            ],
+            [
+              1.37,
+              0.444,
+              -0.103
+            ]
+          ]
+        }
+      ]
+    },
+    "Glass3": {
+      "file": "SM_URB_AshfordGlassPane3_004.obj",
+      "sha256": "016a7d2df44983700ba56a3c13005683442b164912a0f215be036e2b30379fe5",
+      "triangles": 28,
+      "vertices": 16,
+      "parts": [
+        {
+          "name": "separate fixed replacement display pane 3",
+          "volume_m3": 0.001136037000000007,
+          "vertices": 16,
+          "triangles": 28,
+          "bounds_m": [
+            [
+              1.456,
+              0.055999999999999994,
+              -0.109
+            ],
+            [
+              1.9440000000000002,
+              0.444,
+              -0.103
+            ]
+          ]
+        }
+      ]
+    },
+    "Stops": {
+      "file": "SM_URB_AshfordFixedGlazingStops_004.obj",
+      "sha256": "7e9c8f1ef364b7ea2fc35848fb8ff0e9ccc72f66e9516de5cf09fb1bf8041920",
+      "triangles": 768,
+      "vertices": 384,
+      "parts": [
+        {
+          "name": "inner pressure stop 1",
+          "volume_m3": 0.00043090266666666555,
+          "vertices": 128,
+          "triangles": 256,
+          "bounds_m": [
+            [
+              0.04500000000000004,
+              0.04500000000000001,
+              -0.132
+            ],
+            [
+              0.555,
+              0.45499999999999996,
+              -0.092
+            ]
+          ]
+        },
+        {
+          "name": "inner pressure stop 2",
+          "volume_m3": 0.0005538786666666647,
+          "vertices": 128,
+          "triangles": 256,
+          "bounds_m": [
+            [
+              0.619,
+              0.04500000000000001,
+              -0.132
+            ],
+            [
+              1.381,
+              0.45499999999999996,
+              -0.092
+            ]
+          ]
+        },
+        {
+          "name": "inner pressure stop 3",
+          "volume_m3": 0.0004309026666666586,
+          "vertices": 128,
+          "triangles": 256,
+          "bounds_m": [
+            [
+              1.4450000000000003,
+              0.04500000000000001,
+              -0.132
+            ],
+            [
+              1.955,
+              0.45499999999999996,
+              -0.092
+            ]
+          ]
+        }
+      ]
+    },
+    "GlassSeals": {
+      "file": "SM_URB_AshfordGlazingCompressionRings_004.obj",
+      "sha256": "776b38a95b2546ea712559a023cb0ed00e24598b86e29aa428f75ea9fa8d0020",
+      "triangles": 288,
+      "vertices": 144,
+      "parts": [
+        {
+          "name": "sealed actual glass pocket 1",
+          "volume_m3": 0.00018799199999999872,
+          "vertices": 48,
+          "triangles": 96,
+          "bounds_m": [
+            [
+              0.05300000000000005,
+              0.05300000000000002,
+              -0.112
+            ],
+            [
+              0.547,
+              0.44699999999999995,
+              -0.098
+            ]
+          ]
+        },
+        {
+          "name": "sealed actual glass pocket 2",
+          "volume_m3": 0.00024242399999998835,
+          "vertices": 48,
+          "triangles": 96,
+          "bounds_m": [
+            [
+              0.627,
+              0.05300000000000002,
+              -0.112
+            ],
+            [
+              1.373,
+              0.44699999999999995,
+              -0.098
+            ]
+          ]
+        },
+        {
+          "name": "sealed actual glass pocket 3",
+          "volume_m3": 0.0001879919999999959,
+          "vertices": 48,
+          "triangles": 96,
+          "bounds_m": [
+            [
+              1.4530000000000003,
+              0.05300000000000002,
+              -0.112
+            ],
+            [
+              1.947,
+              0.44699999999999995,
+              -0.098
+            ]
+          ]
+        }
+      ]
+    },
+    "WeatherCap": {
+      "file": "SM_URB_AshfordFormedWeatherCap_004.obj",
+      "sha256": "24d7da6097e7ad5a923e252dc9af891c3b797e5b46e7bdbab9cdc989be9f7e39",
+      "triangles": 68,
+      "vertices": 38,
+      "parts": [
+        {
+          "name": "top continuous hood with formed lower lip",
+          "volume_m3": 0.004175820000000008,
+          "vertices": 22,
+          "triangles": 40,
+          "bounds_m": [
+            [
+              0.001,
+              0.471,
+              -0.11
+            ],
+            [
+              1.999,
+              0.499,
+              0.013
+            ]
+          ]
+        },
+        {
+          "name": "lower sloping weather bar",
+          "volume_m3": 0.0048826799999999995,
+          "vertices": 16,
+          "triangles": 28,
+          "bounds_m": [
+            [
+              0.01,
+              0.003,
+              -0.12
+            ],
+            [
+              1.99,
+              0.025,
+              0.013
+            ]
+          ]
+        }
+      ]
+    },
+    "LowerCovers": {
+      "file": "SM_URB_AshfordBottomCovers_004.obj",
+      "sha256": "300e45ef0f9c8132e3c4ba2ef6fc99f18772531712dfe5636f05cd254b287be6",
+      "triangles": 84,
+      "vertices": 48,
+      "parts": [
+        {
+          "name": "tiny formed bottom lip cover 0",
+          "volume_m3": 4.8989999999999975e-06,
+          "vertices": 16,
+          "triangles": 28,
+          "bounds_m": [
+            [
+              0.2,
+              0.012,
+              -0.033
+            ],
+            [
+              0.246,
+              0.033,
+              -0.014
+            ]
+          ]
+        },
+        {
+          "name": "tiny formed bottom lip cover 1",
+          "volume_m3": 4.898999999999938e-06,
+          "vertices": 16,
+          "triangles": 28,
+          "bounds_m": [
+            [
+              0.977,
+              0.012,
+              -0.033
+            ],
+            [
+              1.023,
+              0.033,
+              -0.014
+            ]
+          ]
+        },
+        {
+          "name": "tiny formed bottom lip cover 2",
+          "volume_m3": 4.898999999999893e-06,
+          "vertices": 16,
+          "triangles": 28,
+          "bounds_m": [
+            [
+              1.754,
+              0.012,
+              -0.033
+            ],
+            [
+              1.7999999999999998,
+              0.033,
+              -0.014
+            ]
+          ]
+        }
+      ]
+    },
+    "Receiver": {
+      "file": "SM_URB_AshfordDiagnosticUpperWall_004.obj",
+      "sha256": "c1d2ec19c5eee48342ba131ba538180194180e61baee82905f43d71badb7fcf6",
+      "triangles": 112,
+      "vertices": 64,
+      "parts": [
+        {
+          "name": "west solid socket surround",
+          "volume_m3": 0.337499955,
+          "vertices": 16,
+          "triangles": 28,
+          "bounds_m": [
+            [
+              -0.45,
+              -2.2,
+              -0.25
+            ],
+            [
+              0.0,
+              0.8,
+              0.0
+            ]
+          ]
+        },
+        {
+          "name": "east solid socket surround",
+          "volume_m3": 0.3374999550000002,
+          "vertices": 16,
+          "triangles": 28,
+          "bounds_m": [
+            [
+              2.0,
+              -2.2,
+              -0.25
+            ],
+            [
+              2.45,
+              0.8,
+              0.0
+            ]
+          ]
+        },
+        {
+          "name": "lower solid wall",
+          "volume_m3": 1.0999999550000001,
+          "vertices": 16,
+          "triangles": 28,
+          "bounds_m": [
+            [
+              0.0,
+              -2.2,
+              -0.25
+            ],
+            [
+              2.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "name": "upper solid bridge",
+          "volume_m3": 0.149999955,
+          "vertices": 16,
+          "triangles": 28,
+          "bounds_m": [
+            [
+              0.0,
+              0.5,
+              -0.25
+            ],
+            [
+              2.0,
+              0.8,
+              0.0
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

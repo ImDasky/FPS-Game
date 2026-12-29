@@ -1,0 +1,22 @@
+[gd_resource type="StandardMaterial3D" load_steps=6 format=3]
+[ext_resource type="Texture2D" path="../maps/Rindle_BaseColor.png" id="b"]
+[ext_resource type="Texture2D" path="../maps/Rindle_NormalGL.png" id="n"]
+[ext_resource type="Texture2D" path="../maps/Rindle_Roughness.png" id="r"]
+[ext_resource type="Texture2D" path="../maps/Rindle_AO.png" id="a"]
+[ext_resource type="Texture2D" path="../maps/Rindle_Metallic.png" id="m"]
+[resource]
+resource_name = "Rindle genuine faded yellow painted flat steel substrate"
+albedo_texture = ExtResource("b")
+metallic = 1.0
+metallic_texture = ExtResource("m")
+metallic_texture_channel = 0
+roughness_texture = ExtResource("r")
+roughness_texture_channel = 0
+normal_enabled = true
+normal_scale = 0.82
+normal_texture = ExtResource("n")
+ao_enabled = true
+ao_texture = ExtResource("a")
+ao_texture_channel = 0
+texture_filter = 3
+texture_repeat = false
