@@ -1,0 +1,64 @@
+{
+  "scope": "Actual original R2 and optimized R2.1 same camera/light/exact material and same other source cell bodies; no fake preview. Primary composite uses the four actual focused views.",
+  "primary": {
+    "path": "previews/Tallowick-R2-R21-actual-local-optimized-lip-matched-review.jpg",
+    "sha256": "ba5f410fff3aa8f461b634ea5b7732301f449d1e354884d89dd49202b0c37da5",
+    "bytes": 195012
+  },
+  "actual_input_views": [
+    {
+      "path": "previews/actual-matched/03-focused-gray-r2.jpg",
+      "sha256": "ae5d1b4312ec5649fdbd9959a71ead70f28281fe7398c8f2fee3f43f761bd6dc"
+    },
+    {
+      "path": "previews/actual-matched/04-focused-gray-r21.jpg",
+      "sha256": "91d80facdaa9101de16ef24ca9ae42ea99cf3ddd8e86f40c7b7bc8fa3434b1d8"
+    },
+    {
+      "path": "previews/actual-matched/05-focused-pbr-r2.jpg",
+      "sha256": "1d25259f58cabcfb2a10a1db064f5474509cd4768b7575a298600a5ea3747999"
+    },
+    {
+      "path": "previews/actual-matched/06-focused-pbr-r21.jpg",
+      "sha256": "d523c4bebc64bd70aa4d4ec68f4c4e39297072458a91e310ffae5c0c81ffd7b1"
+    }
+  ],
+  "paired_decoded_jpeg_metrics": [
+    {
+      "actual_views": [
+        "01-original-broad-pbr-r2.jpg",
+        "02-optimized-broad-pbr-r21.jpg"
+      ],
+      "pixels": 360000,
+      "median_max_channel_abs_diff": 1.0,
+      "p95_max_channel_abs_diff": 5.0,
+      "pixels_any_channel_gt_12": 74,
+      "max_channel_abs_diff": 25,
+      "scope": "Decoded actual JPEG render pixel difference (sampling/noise and geometry both contribute); not a source depth or texture fidelity metric."
+    },
+    {
+      "actual_views": [
+        "03-focused-gray-r2.jpg",
+        "04-focused-gray-r21.jpg"
+      ],
+      "pixels": 360000,
+      "median_max_channel_abs_diff": 1.0,
+      "p95_max_channel_abs_diff": 4.0,
+      "pixels_any_channel_gt_12": 205,
+      "max_channel_abs_diff": 29,
+      "scope": "Decoded actual JPEG render pixel difference (sampling/noise and geometry both contribute); not a source depth or texture fidelity metric."
+    },
+    {
+      "actual_views": [
+        "05-focused-pbr-r2.jpg",
+        "06-focused-pbr-r21.jpg"
+      ],
+      "pixels": 360000,
+      "median_max_channel_abs_diff": 2.0,
+      "p95_max_channel_abs_diff": 5.0,
+      "pixels_any_channel_gt_12": 361,
+      "max_channel_abs_diff": 30,
+      "scope": "Decoded actual JPEG render pixel difference (sampling/noise and geometry both contribute); not a source depth or texture fidelity metric."
+    }
+  ]
+}

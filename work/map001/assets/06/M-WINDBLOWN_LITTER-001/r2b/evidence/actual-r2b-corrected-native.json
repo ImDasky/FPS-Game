@@ -1,0 +1,51 @@
+{
+  "scope": "Corrected R2b artwork orientation and vein texture registration only. Actual all 216 native world transform/tint/alpha states exactly match R1 and R2, all actual positions/normals/colors exactly match R2. UV orientation front/back corrected. Four native imported exact map hashes. Initial actual R2 paper closeup exhibited wrong vertical print orientation.",
+  "motion_frames": 36,
+  "piece_states": 216,
+  "same_actual_native_motion_R1_R2": true,
+  "mesh_role_comparison": [
+    {
+      "role": 0,
+      "positions_normals_colors_exact_R2": true,
+      "actual_native_uv_changes": 660,
+      "corrected_V_inverse_max_error": 2.980232305382913e-08
+    },
+    {
+      "role": 1,
+      "positions_normals_colors_exact_R2": true,
+      "actual_native_uv_changes": 862,
+      "corrected_V_inverse_max_error": 2.9802321943606103e-08
+    }
+  ],
+  "actual_native_maps": [
+    {
+      "albedo_map": {
+        "actual_source_file_sha256": "fc5ed642c0f763f70e95b0513cf632e1b9a04a1496dccbbb997fc32a994471c4",
+        "height": 256,
+        "resource_path": "res://harrowby/paper_albedo.png",
+        "width": 256
+      },
+      "roughness_map": {
+        "actual_source_file_sha256": "dd350413d3a241c350ed4ad9b89bee0f2a60a7207431d1b29d886bc20049adb3",
+        "height": 256,
+        "resource_path": "res://harrowby/paper_roughness.png",
+        "width": 256
+      }
+    },
+    {
+      "albedo_map": {
+        "actual_source_file_sha256": "736315adeed0c63b352fb02da10efcdd8ed13c26dc6929d41f2c1aa46f07eeea",
+        "height": 256,
+        "resource_path": "res://harrowby/leaf_albedo.png",
+        "width": 256
+      },
+      "roughness_map": {
+        "actual_source_file_sha256": "24aa9dffaed6abcaeeec015430632071e7f0ceaaf246d74f17d47ec6c7e621e6",
+        "height": 256,
+        "resource_path": "res://harrowby/leaf_roughness.png",
+        "width": 256
+      }
+    }
+  ],
+  "prior_R2_initial_actual_closeup_sha256": "6bf47cc04a4800ecf6e124738cc13de4c8a93bbe7a3e73858610cf515c6d73ce"
+}

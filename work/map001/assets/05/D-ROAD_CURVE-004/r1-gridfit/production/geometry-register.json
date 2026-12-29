@@ -1,0 +1,547 @@
+{
+  "asset_id": "D-ROAD_CURVE-004",
+  "name": "Fenbarrow Diagonal",
+  "manifest_semantics": "One original moderate 45 degree left diagonal transition with exactly half-metre-grid endpoint centers and eased end curvature, unlike Palmer right shallow yaw, Wiltrow parallel left-right offset or Briarmere 90-degree right corner.",
+  "source_three_bay_m": 12.0,
+  "true_center_arc_length_m": 12.272545990796365,
+  "asymmetry_heading_bias_rad": 0.010095554207531124,
+  "grid_end_centers_xz": [
+    [
+      4,
+      0
+    ],
+    [
+      -0.5,
+      -11.0
+    ]
+  ],
+  "terminal_heading_degrees": [
+    0.0,
+    -45.0
+  ],
+  "terminal_curvature": [
+    0.0,
+    -1.1891639909194958e-34
+  ],
+  "peak_signed_curvature_minmax_per_m": [
+    -0.07612279646947091,
+    0.0
+  ],
+  "minimum_frame_jacobian": 0.5556019055898906,
+  "maximum_frame_jacobian": 1.4898224262095037,
+  "expected_road_width_m": 8,
+  "expected_joint_width_m": 12,
+  "original_donor_sha256": {
+    "D-ROAD-001-Near.glb": "a4320230e323d5580c97fc4167abca3a55bd941282fc0f79c97b864aa2b2e98c",
+    "D-ROAD-001-Far.glb": "7532b0021cd550c4bd0a33b5c48a186ce62def0fc7c45edf245a9330195ffcf6",
+    "D-CURB-001-Near.glb": "90b63bee409d679dc0d2730d2d004ef04f9820d6a22785b297a5ec9495a3c23d",
+    "D-CURB-001-Far.glb": "6e24ed9f51ead7c26187c18f67013d031be60261a2c8a11cd4d1d2b490f0cd4a",
+    "D-SIDEWALK-001-Near.glb": "412bb670a4c22031628e0ada59b80142c8d0cfca89e2319d23be06cf88eb6e66",
+    "D-SIDEWALK-001-Far.glb": "b910a0ce5a396cbe7cde9d10caa74a661e115c63825852fb8f23ca10a838ab75"
+  },
+  "shared_helper_root": "D-ROAD_CURVE-003/r1/source (existing exact ordinary source dependencies, no duplicate donors)",
+  "tiers": {
+    "Near": {
+      "Road": {
+        "surfaces": [
+          {
+            "exact_donor_input_triangles_per_bay": 6392,
+            "actual_three_bays_triangles": 19176,
+            "actual_shared_source_positions": 9960,
+            "zero_cut_caps_per_bay": 0,
+            "bounds_m": [
+              [
+                -3.3284270763397217,
+                -0.0013969499850645661,
+                -13.8284273147583
+              ],
+              [
+                8.0,
+                0.001136359991505742,
+                0.0
+              ]
+            ],
+            "max_unit_normal_error": 5.960464477539063e-08,
+            "max_tangent_normal_dot": 4.656612873077393e-10
+          },
+          {
+            "exact_donor_input_triangles_per_bay": 4808,
+            "actual_three_bays_triangles": 14424,
+            "actual_shared_source_positions": 7227,
+            "zero_cut_caps_per_bay": 0,
+            "bounds_m": [
+              [
+                -1.5774024724960327,
+                -0.0032760000322014093,
+                -8.816987037658691
+              ],
+              [
+                1.6494202613830566,
+                -0.0008222300093621016,
+                -2.5801689624786377
+              ]
+            ],
+            "max_unit_normal_error": 5.960464477539063e-08,
+            "max_tangent_normal_dot": 2.6542693376541138e-08
+          }
+        ],
+        "uv2": {
+          "axis_connected_metric_charts": 4,
+          "minimum_doubled_uv_triangle_area": 4.305260503656427e-08,
+          "chart_inset_at_1024px": 2.0344010110822475,
+          "atlas_metric_size_m": 12.047871488158004,
+          "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+        }
+      },
+      "RightCurb": {
+        "surfaces": [
+          {
+            "exact_donor_input_triangles_per_bay": 2936,
+            "actual_three_bays_triangles": 8808,
+            "actual_shared_source_positions": 10161,
+            "zero_cut_caps_per_bay": 0,
+            "bounds_m": [
+              [
+                2.330596685409546,
+                -0.15000000596046448,
+                -13.967679023742676
+              ],
+              [
+                8.199999809265137,
+                0.10000000149011612,
+                -0.0030681395437568426
+              ]
+            ],
+            "max_unit_normal_error": 5.960464477539063e-08,
+            "max_tangent_normal_dot": 5.960464477539063e-08
+          },
+          {
+            "exact_donor_input_triangles_per_bay": 120,
+            "actual_three_bays_triangles": 360,
+            "actual_shared_source_positions": 636,
+            "zero_cut_caps_per_bay": 0,
+            "bounds_m": [
+              [
+                2.3284270763397217,
+                -0.15000000596046448,
+                -13.9698486328125
+              ],
+              [
+                8.199999809265137,
+                0.09300000220537186,
+                0.0
+              ]
+            ],
+            "max_unit_normal_error": 5.960464477539063e-08,
+            "max_tangent_normal_dot": 4.6566128730773926e-08
+          }
+        ],
+        "uv2": {
+          "axis_connected_metric_charts": 180,
+          "minimum_doubled_uv_triangle_area": 1.2114555829612073e-06,
+          "chart_inset_at_1024px": 2.1917808219178085,
+          "atlas_metric_size_m": 4.163447004141908,
+          "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+        }
+      },
+      "RightWalk": {
+        "surfaces": [
+          {
+            "exact_donor_input_triangles_per_bay": 8072,
+            "actual_three_bays_triangles": 28368,
+            "actual_shared_source_positions": 16470,
+            "zero_cut_caps_per_bay": 0,
+            "bounds_m": [
+              [
+                2.472379446029663,
+                -0.029999999329447746,
+                -15.24010944366455
+              ],
+              [
+                10.0,
+                0.10066424310207367,
+                -0.0035794975701719522
+              ]
+            ],
+            "max_unit_normal_error": 5.960464477539063e-08,
+            "max_tangent_normal_dot": 2.9802322387695312e-08
+          },
+          {
+            "exact_donor_input_triangles_per_bay": 36,
+            "actual_three_bays_triangles": 108,
+            "actual_shared_source_positions": 216,
+            "zero_cut_caps_per_bay": 0,
+            "bounds_m": [
+              [
+                2.469848394393921,
+                -0.029999999329447746,
+                -15.242640495300293
+              ],
+              [
+                10.0,
+                0.09200000017881393,
+                0.0
+              ]
+            ],
+            "max_unit_normal_error": 5.960464477539063e-08,
+            "max_tangent_normal_dot": 0.0
+          }
+        ],
+        "uv2": {
+          "axis_connected_metric_charts": 82,
+          "minimum_doubled_uv_triangle_area": 1.2931332449284128e-08,
+          "chart_inset_at_1024px": 1.773293625427233,
+          "atlas_metric_size_m": 10.268188997244003,
+          "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+        }
+      },
+      "LeftCurb": {
+        "surfaces": [
+          {
+            "exact_donor_input_triangles_per_bay": 2936,
+            "actual_three_bays_triangles": 8808,
+            "actual_shared_source_positions": 10161,
+            "zero_cut_caps_per_bay": 0,
+            "bounds_m": [
+              [
+                -3.467679023742676,
+                -0.15000000596046448,
+                -8.169403076171875
+              ],
+              [
+                -5.790923296444817e-13,
+                0.10000000149011612,
+                -0.003068153979256749
+              ]
+            ],
+            "max_unit_normal_error": 5.960464477539063e-08,
+            "max_tangent_normal_dot": 8.940696716308594e-08
+          },
+          {
+            "exact_donor_input_triangles_per_bay": 120,
+            "actual_three_bays_triangles": 360,
+            "actual_shared_source_positions": 636,
+            "zero_cut_caps_per_bay": 0,
+            "bounds_m": [
+              [
+                -3.469848394393921,
+                -0.15000000596046448,
+                -8.1715726852417
+              ],
+              [
+                0.0,
+                0.09300000220537186,
+                0.0
+              ]
+            ],
+            "max_unit_normal_error": 5.960464477539063e-08,
+            "max_tangent_normal_dot": 4.6566128730773926e-08
+          }
+        ],
+        "uv2": {
+          "axis_connected_metric_charts": 180,
+          "minimum_doubled_uv_triangle_area": 1.2114555829612073e-06,
+          "chart_inset_at_1024px": 2.191780821917808,
+          "atlas_metric_size_m": 4.163447004141911,
+          "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+        }
+      },
+      "LeftWalk": {
+        "surfaces": [
+          {
+            "exact_donor_input_triangles_per_bay": 8072,
+            "actual_three_bays_triangles": 28368,
+            "actual_shared_source_positions": 16470,
+            "zero_cut_caps_per_bay": 0,
+            "bounds_m": [
+              [
+                -4.740109443664551,
+                -0.029999999329447746,
+                -8.027620315551758
+              ],
+              [
+                -0.20000000298023224,
+                0.10066424310207367,
+                -0.0035794652067124844
+              ]
+            ],
+            "max_unit_normal_error": 5.960464477539063e-08,
+            "max_tangent_normal_dot": 2.9802322387695312e-08
+          },
+          {
+            "exact_donor_input_triangles_per_bay": 36,
+            "actual_three_bays_triangles": 108,
+            "actual_shared_source_positions": 216,
+            "zero_cut_caps_per_bay": 0,
+            "bounds_m": [
+              [
+                -4.742640495300293,
+                -0.029999999329447746,
+                -8.0301513671875
+              ],
+              [
+                -0.20000000298023224,
+                0.09200000017881393,
+                0.0
+              ]
+            ],
+            "max_unit_normal_error": 5.960464477539063e-08,
+            "max_tangent_normal_dot": 0.0
+          }
+        ],
+        "uv2": {
+          "axis_connected_metric_charts": 82,
+          "minimum_doubled_uv_triangle_area": 1.6546486847346387e-08,
+          "chart_inset_at_1024px": 2.0058445445822963,
+          "atlas_metric_size_m": 9.077729449510574,
+          "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+        }
+      },
+      "glb_bytes_and_sha256": [
+        4705140,
+        "7c2f17a69b1d83d287f7ea4b110d7db47c374e8816cc0b6b9d20e67e6215cb15"
+      ]
+    },
+    "Far": {
+      "Road": {
+        "surfaces": [
+          {
+            "exact_donor_input_triangles_per_bay": 1600,
+            "actual_three_bays_triangles": 4800,
+            "actual_shared_source_positions": 2583,
+            "zero_cut_caps_per_bay": 0,
+            "bounds_m": [
+              [
+                -3.3284270763397217,
+                -0.0013969499850645661,
+                -13.8284273147583
+              ],
+              [
+                8.0,
+                0.001136359991505742,
+                0.0
+              ]
+            ],
+            "max_unit_normal_error": 5.960464477539063e-08,
+            "max_tangent_normal_dot": 3.4924596548080444e-10
+          }
+        ],
+        "uv2": {
+          "axis_connected_metric_charts": 1,
+          "minimum_doubled_uv_triangle_area": 0.00027557427529245615,
+          "chart_inset_at_1024px": 2.0331357473083815,
+          "atlas_metric_size_m": 12.047841596538733,
+          "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+        }
+      },
+      "RightCurb": {
+        "surfaces": [
+          {
+            "exact_donor_input_triangles_per_bay": 776,
+            "actual_three_bays_triangles": 2328,
+            "actual_shared_source_positions": 3219,
+            "zero_cut_caps_per_bay": 0,
+            "bounds_m": [
+              [
+                2.330596685409546,
+                -0.15000000596046448,
+                -13.967679023742676
+              ],
+              [
+                8.199999809265137,
+                0.10000000149011612,
+                -0.0030681395437568426
+              ]
+            ],
+            "max_unit_normal_error": 5.960464477539063e-08,
+            "max_tangent_normal_dot": 5.960464477539063e-08
+          },
+          {
+            "exact_donor_input_triangles_per_bay": 120,
+            "actual_three_bays_triangles": 360,
+            "actual_shared_source_positions": 636,
+            "zero_cut_caps_per_bay": 0,
+            "bounds_m": [
+              [
+                2.3284270763397217,
+                -0.15000000596046448,
+                -13.9698486328125
+              ],
+              [
+                8.199999809265137,
+                0.09300000220537186,
+                0.0
+              ]
+            ],
+            "max_unit_normal_error": 5.960464477539063e-08,
+            "max_tangent_normal_dot": 4.6566128730773926e-08
+          }
+        ],
+        "uv2": {
+          "axis_connected_metric_charts": 189,
+          "minimum_doubled_uv_triangle_area": 1.2184698334749555e-06,
+          "chart_inset_at_1024px": 2.1917808219178085,
+          "atlas_metric_size_m": 4.15142008042692,
+          "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+        }
+      },
+      "RightWalk": {
+        "surfaces": [
+          {
+            "exact_donor_input_triangles_per_bay": 2512,
+            "actual_three_bays_triangles": 7956,
+            "actual_shared_source_positions": 5154,
+            "zero_cut_caps_per_bay": 0,
+            "bounds_m": [
+              [
+                2.472379446029663,
+                -0.029999999329447746,
+                -15.24010944366455
+              ],
+              [
+                10.0,
+                0.100672148168087,
+                -0.0035794975701719522
+              ]
+            ],
+            "max_unit_normal_error": 5.960464477539063e-08,
+            "max_tangent_normal_dot": 1.4901161193847656e-08
+          },
+          {
+            "exact_donor_input_triangles_per_bay": 36,
+            "actual_three_bays_triangles": 108,
+            "actual_shared_source_positions": 216,
+            "zero_cut_caps_per_bay": 0,
+            "bounds_m": [
+              [
+                2.469848394393921,
+                -0.029999999329447746,
+                -15.242640495300293
+              ],
+              [
+                10.0,
+                0.09200000017881393,
+                0.0
+              ]
+            ],
+            "max_unit_normal_error": 5.960464477539063e-08,
+            "max_tangent_normal_dot": 0.0
+          }
+        ],
+        "uv2": {
+          "axis_connected_metric_charts": 82,
+          "minimum_doubled_uv_triangle_area": 1.7247053563096415e-08,
+          "chart_inset_at_1024px": 1.773282205988871,
+          "atlas_metric_size_m": 10.268185627611892,
+          "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+        }
+      },
+      "LeftCurb": {
+        "surfaces": [
+          {
+            "exact_donor_input_triangles_per_bay": 776,
+            "actual_three_bays_triangles": 2328,
+            "actual_shared_source_positions": 3219,
+            "zero_cut_caps_per_bay": 0,
+            "bounds_m": [
+              [
+                -3.467679023742676,
+                -0.15000000596046448,
+                -8.169403076171875
+              ],
+              [
+                -5.790923296444817e-13,
+                0.10000000149011612,
+                -0.003068153979256749
+              ]
+            ],
+            "max_unit_normal_error": 5.960464477539063e-08,
+            "max_tangent_normal_dot": 5.960464477539063e-08
+          },
+          {
+            "exact_donor_input_triangles_per_bay": 120,
+            "actual_three_bays_triangles": 360,
+            "actual_shared_source_positions": 636,
+            "zero_cut_caps_per_bay": 0,
+            "bounds_m": [
+              [
+                -3.469848394393921,
+                -0.15000000596046448,
+                -8.1715726852417
+              ],
+              [
+                0.0,
+                0.09300000220537186,
+                0.0
+              ]
+            ],
+            "max_unit_normal_error": 5.960464477539063e-08,
+            "max_tangent_normal_dot": 4.6566128730773926e-08
+          }
+        ],
+        "uv2": {
+          "axis_connected_metric_charts": 189,
+          "minimum_doubled_uv_triangle_area": 1.218494958266092e-06,
+          "chart_inset_at_1024px": 2.191780821917808,
+          "atlas_metric_size_m": 4.1514200804269255,
+          "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+        }
+      },
+      "LeftWalk": {
+        "surfaces": [
+          {
+            "exact_donor_input_triangles_per_bay": 2512,
+            "actual_three_bays_triangles": 7956,
+            "actual_shared_source_positions": 5154,
+            "zero_cut_caps_per_bay": 0,
+            "bounds_m": [
+              [
+                -4.740109443664551,
+                -0.029999999329447746,
+                -8.027620315551758
+              ],
+              [
+                -0.20000000298023224,
+                0.100672148168087,
+                -0.0035794652067124844
+              ]
+            ],
+            "max_unit_normal_error": 5.960464477539063e-08,
+            "max_tangent_normal_dot": 4.470348358154297e-08
+          },
+          {
+            "exact_donor_input_triangles_per_bay": 36,
+            "actual_three_bays_triangles": 108,
+            "actual_shared_source_positions": 216,
+            "zero_cut_caps_per_bay": 0,
+            "bounds_m": [
+              [
+                -4.742640495300293,
+                -0.029999999329447746,
+                -8.0301513671875
+              ],
+              [
+                -0.20000000298023224,
+                0.09200000017881393,
+                0.0
+              ]
+            ],
+            "max_unit_normal_error": 5.960464477539063e-08,
+            "max_tangent_normal_dot": 0.0
+          }
+        ],
+        "uv2": {
+          "axis_connected_metric_charts": 82,
+          "minimum_doubled_uv_triangle_area": 2.2066359406380798e-08,
+          "chart_inset_at_1024px": 2.005861255202137,
+          "atlas_metric_size_m": 9.077592387814436,
+          "nonoverlap_scope": "Charts packed into separate rectangles across both material surfaces; all triangle UV areas nonzero."
+        }
+      },
+      "glb_bytes_and_sha256": [
+        1345760,
+        "500ca3572c6b1a8f679a3bb82ca619ebecd1a7d0f9cc613d9fd40060659cc81e"
+      ]
+    }
+  }
+}

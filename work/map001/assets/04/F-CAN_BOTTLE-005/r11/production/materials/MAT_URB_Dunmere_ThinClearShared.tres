@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" load_steps=6 format=3]
+[ext_resource type="Shader" path="Dunmere_ThinClearShared.gdshader" id="1"]
+[ext_resource type="Texture2D" path="../../../../../03/K-PLASTIC-004/r3/production/TEX_URB_RibbedGraphite_004_NormalGL_Micro.png" id="2"]
+[ext_resource type="Texture2D" path="../../../../../03/K-PLASTIC-003/production/TEX_URB_MouldLay_003_Roughness.png" id="3"]
+[ext_resource type="Texture2D" path="../../../../../03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_BaseColor.png" id="4"]
+[ext_resource type="Texture2D" path="../../../r1/production/maps/Dunmere_ActualDentContact.png" id="5"]
+[resource]
+shader=ExtResource("1")
+shader_parameter/skin_micro=ExtResource("2")
+shader_parameter/mould_lay=ExtResource("3")
+shader_parameter/floor_dust=ExtResource("4")
+shader_parameter/actual_dent_contact=ExtResource("5")

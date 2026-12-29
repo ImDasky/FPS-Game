@@ -1,0 +1,160 @@
+{
+  "renderer": "Actual Cycles CPU source 112 samples, no denoiser installed. Native mesh source OBJ imported and world span checked. No Godot GPU claim.",
+  "diagnostic_support": "Four exact 1.25m registered source periods on diagnostic 2.5m stage, repetition intentional. Gray/flat pair same camera and sunlight, both map-free. Source sphere uses flat fallback original tangent (not proof of relief). Source PBR maps unchanged; AO connected in Godot native material, CPU direct geometric shadows/indirect transport, no arbitrary albedo AO multiplication.",
+  "views": [
+    {
+      "path": "previews/registered-source/01-actual-player-eye.jpg",
+      "bytes": 91678,
+      "sha256": "6df44fe56428960ced2678e5291a16e950361833552f2f8b43845a0fc5e7dbf0",
+      "camera_m": [
+        1.38,
+        0.04,
+        1.65
+      ],
+      "target_m": [
+        1.2,
+        -1.52,
+        0
+      ],
+      "lens_mm": 35,
+      "pixels": [
+        760,
+        530
+      ],
+      "style": "pbr",
+      "lighting": "sun"
+    },
+    {
+      "path": "previews/registered-source/02-authentic-medium-contact.jpg",
+      "bytes": 113056,
+      "sha256": "4e577da58aa575efd96c88f7d298e6fb1319fa15e070dcc0bec383605c10b5b9",
+      "camera_m": [
+        0.24,
+        -0.29,
+        0.34
+      ],
+      "target_m": [
+        0.42,
+        -0.87,
+        0
+      ],
+      "lens_mm": 43,
+      "pixels": [
+        760,
+        530
+      ],
+      "style": "pbr",
+      "lighting": "sun"
+    },
+    {
+      "path": "previews/registered-source/03-measured-pit-real-pbr.jpg",
+      "bytes": 74202,
+      "sha256": "8ec11df787ce28ab1d5b560dddce3e0ae756fbf15165d2310eb47afff6ed6ba0",
+      "camera_m": [
+        0.16,
+        -0.46,
+        0.095
+      ],
+      "target_m": [
+        0.3253,
+        -0.6598,
+        0
+      ],
+      "lens_mm": 54,
+      "pixels": [
+        700,
+        490
+      ],
+      "style": "pbr",
+      "lighting": "sun"
+    },
+    {
+      "path": "previews/registered-source/04-measured-pit-clay.jpg",
+      "bytes": 9459,
+      "sha256": "f7724ce5db8291aacc56ea4e65a188d9e6089170e615de840f12428aa876c272",
+      "camera_m": [
+        0.16,
+        -0.46,
+        0.095
+      ],
+      "target_m": [
+        0.3253,
+        -0.6598,
+        0
+      ],
+      "lens_mm": 54,
+      "pixels": [
+        700,
+        490
+      ],
+      "style": "gray",
+      "lighting": "sun"
+    },
+    {
+      "path": "previews/registered-source/05-matched-pit-flat-gray-control.jpg",
+      "bytes": 7726,
+      "sha256": "c6bf0da68d25c5db42e35d467120540655a8709c023b5a5f083af035d4377238",
+      "camera_m": [
+        0.16,
+        -0.46,
+        0.095
+      ],
+      "target_m": [
+        0.3253,
+        -0.6598,
+        0
+      ],
+      "lens_mm": 54,
+      "pixels": [
+        700,
+        490
+      ],
+      "style": "flat",
+      "lighting": "sun"
+    },
+    {
+      "path": "previews/registered-source/06-actual-2x2-tiling-neutral.jpg",
+      "bytes": 69717,
+      "sha256": "20d042d5ea557ddf1d798ac2d024ca88dd3c052a531a750716032331b6c1d351",
+      "camera_m": [
+        1.25,
+        -1.25,
+        3.45
+      ],
+      "target_m": [
+        1.25,
+        -1.25,
+        0
+      ],
+      "lens_mm": 39,
+      "pixels": [
+        650,
+        610
+      ],
+      "style": "pbr",
+      "lighting": "overcast"
+    },
+    {
+      "path": "previews/registered-source/07-material-sphere.jpg",
+      "bytes": 52657,
+      "sha256": "1dd1fae423ca7f92a859f635def6ef349b1bf736eb2d84762d49e579dc056fc2",
+      "camera_m": [
+        1.0,
+        -0.6,
+        0.62
+      ],
+      "target_m": [
+        1.25,
+        -1.25,
+        0.3
+      ],
+      "lens_mm": 55,
+      "pixels": [
+        460,
+        460
+      ],
+      "style": "sphere",
+      "lighting": "overcast"
+    }
+  ]
+}

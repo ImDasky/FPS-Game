@@ -1,0 +1,91 @@
+{
+  "actual_compatible_surface_identity_count": 48,
+  "actual_ground_profile_stations": 1225,
+  "actual_grounded_ticks": 1522,
+  "actual_internal_and_stock_external_seam_pairs": 112,
+  "actual_native_triangle_counts": {
+    "Far": 26304,
+    "Near": 108888
+  },
+  "actual_original_controller_walks": [
+    {
+      "actual_advance_m": 16.3625106811523,
+      "direction": 1.0,
+      "grounded": 254,
+      "local_lane_x": 4.0,
+      "max_lateral_tracking_error_m": 0.00239324569702148,
+      "max_player_sole_m": 0.000913884257897735,
+      "min_player_sole_m": 0.000101318582892418,
+      "ticks": 254,
+      "walls": 0
+    },
+    {
+      "actual_advance_m": 16.3625583648682,
+      "direction": -1.0,
+      "grounded": 254,
+      "local_lane_x": 4.0,
+      "max_lateral_tracking_error_m": 0.00239300727844238,
+      "max_player_sole_m": 0.00089156033936888,
+      "min_player_sole_m": 0.000101318582892418,
+      "ticks": 254,
+      "walls": 0
+    },
+    {
+      "actual_advance_m": 16.1672277450562,
+      "direction": 1.0,
+      "grounded": 191,
+      "local_lane_x": -1.1,
+      "max_lateral_tracking_error_m": 0.00118961334228507,
+      "max_player_sole_m": 0.100878179073334,
+      "min_player_sole_m": 0.100079193711281,
+      "ticks": 191,
+      "walls": 0
+    },
+    {
+      "actual_advance_m": 16.1672792434692,
+      "direction": -1.0,
+      "grounded": 191,
+      "local_lane_x": -1.1,
+      "max_lateral_tracking_error_m": 0.00118579864501944,
+      "max_player_sole_m": 0.100934728980064,
+      "min_player_sole_m": 0.100079193711281,
+      "ticks": 191,
+      "walls": 0
+    },
+    {
+      "actual_advance_m": 16.491039276123,
+      "direction": 1.0,
+      "grounded": 316,
+      "local_lane_x": 9.1,
+      "max_lateral_tracking_error_m": 0.0036035537719723,
+      "max_player_sole_m": 0.100190848112106,
+      "min_player_sole_m": 0.100190848112106,
+      "ticks": 316,
+      "walls": 0
+    },
+    {
+      "actual_advance_m": 16.4911963939667,
+      "direction": -1.0,
+      "grounded": 316,
+      "local_lane_x": 9.1,
+      "max_lateral_tracking_error_m": 0.00360450744628871,
+      "max_player_sole_m": 0.10084492713213,
+      "min_player_sole_m": 0.100079193711281,
+      "ticks": 316,
+      "walls": 0
+    }
+  ],
+  "actual_original_surface_identity_with_optional_adapter_disabled": 48,
+  "actual_outside_collision_misses": 98,
+  "actual_unique_original_PBR_maps": 12,
+  "engine": "4.8-stable (official)",
+  "failures": [
+    "native missing actual profile [4.0, 6.0]"
+  ],
+  "max_physics_grade_error_m": 0.00000140070915222168,
+  "passed": 1785,
+  "physical_controller_ticks": 1522,
+  "plain_wrong_straight_rejected": 3,
+  "scope": "Real native Godot geometry/physics only; no native graphical GPU, networking, other map, hardware timings, or overall art approval.",
+  "status": "FAIL"
+}

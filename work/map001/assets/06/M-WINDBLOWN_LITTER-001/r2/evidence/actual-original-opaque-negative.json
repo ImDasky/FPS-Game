@@ -1,0 +1,92 @@
+{
+  "scope": "Actual original floor and facade meshes intersect before actual native transformed paper/leaf triangles, not synthetic planes. Exact source only; not GPU.",
+  "actual_cases": [
+    {
+      "mode": "below-original-pavement",
+      "actual_eligible": 5810,
+      "actual_rejected": 5810,
+      "cases": [
+        {
+          "piece": 0,
+          "actual_geometry_intersection_rays": 865,
+          "actual_original_surface_before_art": 865,
+          "rejected": 865
+        },
+        {
+          "piece": 1,
+          "actual_geometry_intersection_rays": 858,
+          "actual_original_surface_before_art": 858,
+          "rejected": 858
+        },
+        {
+          "piece": 2,
+          "actual_geometry_intersection_rays": 860,
+          "actual_original_surface_before_art": 860,
+          "rejected": 860
+        },
+        {
+          "piece": 3,
+          "actual_geometry_intersection_rays": 836,
+          "actual_original_surface_before_art": 836,
+          "rejected": 836
+        },
+        {
+          "piece": 4,
+          "actual_geometry_intersection_rays": 1202,
+          "actual_original_surface_before_art": 1202,
+          "rejected": 1202
+        },
+        {
+          "piece": 5,
+          "actual_geometry_intersection_rays": 1189,
+          "actual_original_surface_before_art": 1189,
+          "rejected": 1189
+        }
+      ]
+    },
+    {
+      "mode": "behind-original-facade",
+      "actual_eligible": 3564,
+      "actual_rejected": 3564,
+      "cases": [
+        {
+          "piece": 0,
+          "actual_geometry_intersection_rays": 858,
+          "actual_original_surface_before_art": 858,
+          "rejected": 858
+        },
+        {
+          "piece": 1,
+          "actual_geometry_intersection_rays": 854,
+          "actual_original_surface_before_art": 630,
+          "rejected": 630
+        },
+        {
+          "piece": 2,
+          "actual_geometry_intersection_rays": 880,
+          "actual_original_surface_before_art": 880,
+          "rejected": 880
+        },
+        {
+          "piece": 3,
+          "actual_geometry_intersection_rays": 830,
+          "actual_original_surface_before_art": 0,
+          "rejected": 0
+        },
+        {
+          "piece": 4,
+          "actual_geometry_intersection_rays": 1196,
+          "actual_original_surface_before_art": 1196,
+          "rejected": 1196
+        },
+        {
+          "piece": 5,
+          "actual_geometry_intersection_rays": 1206,
+          "actual_original_surface_before_art": 0,
+          "rejected": 0
+        }
+      ]
+    }
+  ],
+  "total_eligible_rejected": 9374
+}

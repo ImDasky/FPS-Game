@@ -1,0 +1,50 @@
+{
+  "renderer": "Actual Cycles CPU source 112 samples, no denoiser installed. Native mesh source OBJ imported and world span checked. No Godot GPU claim.",
+  "diagnostic_support": "Four exact 1.25m registered source periods on diagnostic 2.5m stage, repetition intentional. Gray/flat pair same camera and sunlight, both map-free. Source sphere uses flat fallback original tangent (not proof of relief). Source PBR maps unchanged; AO connected in Godot native material, CPU direct geometric shadows/indirect transport, no arbitrary albedo AO multiplication.",
+  "views": [
+    {
+      "path": "previews/registered-source/09-diagnostic-grazing-real-gray.jpg",
+      "bytes": 12729,
+      "sha256": "28f45506e92773c17479aa9a4a1c25e44e1d69539066152fa322cbf240a6315a",
+      "camera_m": [
+        0.16,
+        -0.46,
+        0.095
+      ],
+      "target_m": [
+        0.3253,
+        -0.6598,
+        0
+      ],
+      "lens_mm": 54,
+      "pixels": [
+        680,
+        470
+      ],
+      "style": "gray",
+      "lighting": "sun"
+    },
+    {
+      "path": "previews/registered-source/10-diagnostic-grazing-flat-gray.jpg",
+      "bytes": 7044,
+      "sha256": "ab5ce5f6610b65f97270088f8194cc18a3c6ab8da8ca726ec78728354fff9644",
+      "camera_m": [
+        0.16,
+        -0.46,
+        0.095
+      ],
+      "target_m": [
+        0.3253,
+        -0.6598,
+        0
+      ],
+      "lens_mm": 54,
+      "pixels": [
+        680,
+        470
+      ],
+      "style": "flat",
+      "lighting": "sun"
+    }
+  ]
+}

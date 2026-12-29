@@ -1,0 +1,74 @@
+{
+  "asset_id": "D-ROAD_CURVE-004",
+  "name": "Fenbarrow Diagonal",
+  "category": "D roads and infrastructure; road curve modules",
+  "map": "Map001 Urban Conflict 001",
+  "classification": "Reusable modular road diagonal connector",
+  "description": "Original level 45-degree left-oblique grid-fitting road transition with true physical curb and sidewalk flanks, two genuine straight stock receiver joints. Not prior shallow right, S-offset or 90-degree corner.",
+  "dimensions": {
+    "road_width_m": 8,
+    "two_flanks_m_each": 2,
+    "actual_true_center_arc_length_m": 12.272545990796365,
+    "exact_native_entry_center": [
+      4,
+      0,
+      0
+    ],
+    "exact_native_exit_center": [
+      -0.5,
+      0,
+      -11
+    ],
+    "native_yaw_degrees": 45
+  },
+  "source_paths": [
+    "source/Fenbarrow-Editable.blend",
+    "source/build_fenbarrow_diagonal.py",
+    "source/shared-dependency-register.json"
+  ],
+  "actual_source_sha256": "f6c27f5ed531ee8080acf9b1a996b4d8fec9df086d52140264d3e691f2cce4eb",
+  "production_paths": [
+    "production/FenbarrowDiagonal-Near.glb",
+    "production/FenbarrowDiagonal-Far.glb",
+    "production/PF_URB_Fenbarrow_LeftDiagonal45.tscn",
+    "production/PF_Map001_Fenbarrow_Matched_Terminals.tscn"
+  ],
+  "actual_geometry_triangles": {
+    "Far": 26304,
+    "Near": 108888
+  },
+  "collision": "5 actual static swept concave physical stock datum shapes; original exact native raw edge-ray criterion HELD (1 miss), all surrounding bracket/controller behavior separately validated",
+  "LOD": "Actual 108888\u219226304 triangles and 168 direct mixed-tier original stock source grade comparisons; no hardware performance test",
+  "material_dependencies": "Exact 13 existing shared licensed photographs; optional prior independently scoped neutral R2.1 local material resource profile; no replacement source maps",
+  "native_validation_status": "SCOPED_HOLD_RAW_EXACT_BOUNDARY_RAY in both clean hosts",
+  "actual_other_native_checks_each": 1810,
+  "actual_failed_original_raw_ray_each": 1,
+  "visual_quality_score": null,
+  "asset_state": "REVISION_REQUIRED / original real candidate, no integrated count",
+  "preview_paths": [
+    "previews/Fenbarrow-actual-diagonal-source-review.jpg",
+    "previews/01-actual-connected-overhead.jpg"
+  ],
+  "licensing": "Original authored derivative physical source geometry from project original stock licensed/reusable meshes, exact existing registered CC0 photographed stock materials and unchanged material authoring. No commercial game asset extraction. See original shared dependency paths and exact hashes.",
+  "producing_agent": "World/infrastructure specialist",
+  "reviewing_agent": "Independent whole art review pending; scoped native exact failure explicitly held",
+  "revision_history": [
+    "Initial tiny positive derivative around left turn terminal rejected",
+    "R1 smooth monotonic exact-grid 45\u00b0 left diagonal generated and actual source LOD proof passes",
+    "Original native exact boundary center ray failure preserved; 24 bracket hits and closed physics shell independently diagnosed, actual controller fully grounded; raw requirement remains held"
+  ],
+  "source_private_custody": {
+    "library_id": "libfile_cf4b0b605990819191766a923e8055a1",
+    "actual_archive_bytes": 7754944,
+    "actual_archive_sha256": "f216f3eb4ede5df86b358c2fd06c06dd8097875bb7c311727c29faeef45cc8d4",
+    "fresh_all_54_actual_member_bodies_verified": true,
+    "whole_original_actual_editable_and_two_native_models_cold_recovered": true,
+    "not_git_lfs": true
+  },
+  "primary_review": {
+    "library_id": "libfile_a16e76367a208191b57560d0e4e36d70",
+    "actual_bytes": 208616,
+    "actual_sha256": "3a7ddda2e09ea4935c11c8ef93b329c55980483cf71c9b52159bc1e853b93913",
+    "fresh_actual_preview_exact": true
+  }
+}
