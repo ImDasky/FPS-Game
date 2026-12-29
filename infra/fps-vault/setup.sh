@@ -6,8 +6,17 @@ cd -- "$(dirname -- "$0")"
 for tool in docker openssl curl realpath; do command -v "$tool" >/dev/null; done
 docker compose version
 docker info >/dev/null
+[[ $(docker context inspect --format '{{.Endpoints.docker.Host}}') == unix:///var/run/docker.sock && -z ${DOCKER_HOST:-} ]] || { echo "Local default Docker socket required"; exit 1; }
+[[ $(docker version --format '{{.Server.Version}}' | cut -d. -f1) -ge 28 ]] || { echo "Docker 28+ required"; exit 1; }
+python3 - <<'PYPORT'
+import socket
+with socket.socket() as s:
+    s.bind(('127.0.0.1',3310))
+PYPORT
 parent=$(realpath -e -- "$1")
 df -h "$parent"
+available=$(df -B1 --output=avail "$parent" | tail -1)
+(( available >= 80*1024**3 )) || { echo "This pilot requires 80 GiB free on the selected drive at installation."; exit 1; }
 target="$parent/fps-vault"
 [[ ! -e "$target" ]] || { echo "Existing installation or partial setup at $target. Inspect before continuing."; exit 1; }
 [[ $(stat -c %u "$parent") == 0 && $(stat -c %a "$parent") =~ [0-7][0145][0145]$ ]] || { echo "Choose a root-owned parent without group or other write permission."; exit 1; }
@@ -43,6 +52,6 @@ SQL
 docker compose exec -T database psql -U postgres -d fps_queue -v ON_ERROR_STOP=1 < queue.sql
 docker compose up -d vault
 curl -fsS --retry 45 --retry-delay 2 --retry-all-errors http://127.0.0.1:3310/api/healthz
-echo "Save the generated admin password privately. Never share it with agents."
-docker compose exec -T vault gitea --config /etc/gitea/app.ini admin user create --username fpsowner --email fpsowner@localhost.invalid --admin --random-password --must-change-password=true
+echo "Creating local admin. Password output will be in $target/first-login.txt (root only)."
+docker compose exec -T vault gitea --config /etc/gitea/app.ini admin user create --username fpsowner --email fpsowner@localhost.invalid --admin --random-password --random-password-length 24 --must-change-password=true > first-login.txt
 echo "Vault ready on loopback. No assets migrated. Queue on HOLD."

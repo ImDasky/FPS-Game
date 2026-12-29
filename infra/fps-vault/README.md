@@ -2,6 +2,10 @@
 
 This creates a separate private Gitea LFS service and a paused PostgreSQL staging queue. GitHub remains authoritative for code and production approvals. No history rewrite, GitHub LFS download, paid service, external listener, migration, or automatic assignment. The queue is a snapshot, not a second live planner.
 
+## Debian 13 single-file pilot
+
+The generated release in infra/releases includes a copy of the scripts plus a task snapshot from this branch. Rebuild with python3 infra/fps-vault/bundle.py from a clean checkout. Verify its digest against the maintainer-provided value before execution. It installs into /srv/fps-vault and runs the disposable test and paused snapshot import. It will not replace an existing vault. A startup check requires at least 80 GiB available, not a continuous quota. Watch df -h /srv and stop ingestion well before disk exhaustion. The password stays in the root-only installation directory. Follow Verify storage below after installation. Do not repeat the manual installation.
+
 ## Before installation
 
 Use a trusted single-admin Debian host with local rootful Docker Engine 28 or newer, Compose v2 with --wait, OpenSSL, curl, Python 3, Git and git-lfs. Check Docker context is local, TCP 3310 unused, and that the storage disk is mounted and persistent across reboot. Use a root-owned local Linux filesystem directory outside any checkout. Do not use a public proxy, shared host or port forwarding to the internet. The entire install lives under the chosen parent in fps-vault. Restrict Docker access as root-equivalent. Review scripts before running with sudo.
@@ -28,7 +32,7 @@ Use an SSH tunnel on your own computer (substitute your login and host).
 ssh -N -L 127.0.0.1:3310:127.0.0.1:3310 user@server
 ```
 
-Open http://127.0.0.1:3310/ locally. Change the one-time fpsowner password. Create an empty private fps-lfs-probe repository owned by fpsowner with no initial files. Run the following from infra/fps-vault on Debian as a normal user. Use a short-lived repository token at the password prompts and revoke it after verification. The synthetic probe remains in the test repository.
+Open http://127.0.0.1:3310/ locally. Read the initial password locally with `sudo cat /srv/fps-vault/first-login.txt`. Change the one-time fpsowner password, then remove that temporary credential file. Create an empty private fps-lfs-probe repository owned by fpsowner with no initial files. Run the following from infra/fps-vault on Debian as a normal user. Use a short-lived repository token at the password prompts and revoke it after verification. The synthetic probe remains in the test repository.
 
 ```bash
 bash roundtrip.sh

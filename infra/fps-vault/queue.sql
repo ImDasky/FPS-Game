@@ -1,5 +1,7 @@
 BEGIN;
-REVOKE ALL ON DATABASE fps_queue FROM PUBLIC;
+DO $$ BEGIN
+  EXECUTE format('REVOKE ALL ON DATABASE %I FROM PUBLIC', current_database());
+END $$;
 CREATE TABLE control (id boolean PRIMARY KEY CHECK (id), paused boolean NOT NULL);
 INSERT INTO control VALUES (true,true);
 CREATE TABLE tasks (
