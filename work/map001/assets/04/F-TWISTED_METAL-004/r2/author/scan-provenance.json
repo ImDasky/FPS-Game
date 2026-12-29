@@ -1,0 +1,337 @@
+{
+  "source": {
+    "source": "https://polyhaven.com/a/rusty_metal_03",
+    "author": "Amal Kumar",
+    "license": "CC0",
+    "actual_provider_dimensions_m": 1.4,
+    "channels": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/8k/rusty_metal_03/rusty_metal_03_diff_8k.png",
+        "file": "diff.png",
+        "bytes": 332302813,
+        "sha256": "8bda1711fb5133a9d94de1561ec7b5a88d826e29973405cb9f399a4a74ccfaf9",
+        "size": [
+          8192,
+          8192
+        ]
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/8k/rusty_metal_03/rusty_metal_03_rough_8k.png",
+        "file": "rough.png",
+        "bytes": 105299787,
+        "sha256": "671c120add5ec69d508eebf3c5a1523d04394eafd61a1f2165d9c5177524c831",
+        "size": [
+          8192,
+          8192
+        ]
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/8k/rusty_metal_03/rusty_metal_03_nor_gl_8k.png",
+        "file": "nor_gl.png",
+        "bytes": 333354226,
+        "sha256": "713e907fd2c499171a082bd24ed0afab3ef03cb9ab152f78b179422944361c6d",
+        "size": [
+          8192,
+          8192
+        ]
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/8k/rusty_metal_03/rusty_metal_03_ao_8k.png",
+        "file": "ao.png",
+        "bytes": 48716006,
+        "sha256": "9c679006c997844390a440585659a172be468b156d0f8bfd3a1e2564e60e537a",
+        "size": [
+          8192,
+          8192
+        ]
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/8k/rusty_metal_03/rusty_metal_03_disp_8k.png",
+        "file": "disp.png",
+        "bytes": 93539411,
+        "sha256": "9b2216bd7fd9478e7d9ee33df15cf0bba1ba090bab7f81079acf87db4d8acb26",
+        "size": [
+          8192,
+          8192
+        ]
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/8k/rusty_metal_03/rusty_metal_03_arm_8k.png",
+        "file": "arm.png",
+        "bytes": 181909796,
+        "sha256": "8fcb163ceedb3147d5fd6d5651eb913ae7121006986d2e3287801d81d0504f43",
+        "size": [
+          8192,
+          8192
+        ]
+      }
+    ]
+  },
+  "rows": [
+    {
+      "side": 0,
+      "channel": "diff",
+      "source_name": "diff.png",
+      "source_sha256": "8bda1711fb5133a9d94de1561ec7b5a88d826e29973405cb9f399a4a74ccfaf9",
+      "source_size": [
+        8192,
+        8192
+      ],
+      "physical_source_width_m": 1.4,
+      "source_pixel_crop_bbox": [
+        5500,
+        700,
+        6290,
+        1220
+      ],
+      "source_crop_exact_pixels": true,
+      "retained_source": "author/stock/face0_diff.png",
+      "crop_mode": "RGB",
+      "crop_sha256": "c1e29c0f26fe2080ae4d07cb674af1bcdb83a356b10fa1e720fd3cbaaeb922cf",
+      "bytes": 572867
+    },
+    {
+      "side": 0,
+      "channel": "rough",
+      "source_name": "rough.png",
+      "source_sha256": "671c120add5ec69d508eebf3c5a1523d04394eafd61a1f2165d9c5177524c831",
+      "source_size": [
+        8192,
+        8192
+      ],
+      "physical_source_width_m": 1.4,
+      "source_pixel_crop_bbox": [
+        5500,
+        700,
+        6290,
+        1220
+      ],
+      "source_crop_exact_pixels": true,
+      "retained_source": "author/stock/face0_rough.png",
+      "crop_mode": "I;16",
+      "crop_sha256": "09364ee87a3b4eaa2e36989127d101bd8fed16b4b224dabed9acc845f44d454c",
+      "bytes": 641589
+    },
+    {
+      "side": 0,
+      "channel": "disp",
+      "source_name": "disp.png",
+      "source_sha256": "9b2216bd7fd9478e7d9ee33df15cf0bba1ba090bab7f81079acf87db4d8acb26",
+      "source_size": [
+        8192,
+        8192
+      ],
+      "physical_source_width_m": 1.4,
+      "source_pixel_crop_bbox": [
+        5500,
+        700,
+        6290,
+        1220
+      ],
+      "source_crop_exact_pixels": true,
+      "retained_source": "author/stock/face0_disp.png",
+      "crop_mode": "I;16",
+      "crop_sha256": "482ccbc41c6cb58f8407d59e73d2fb33d51a9329e5f87b9dec0e969614c23781",
+      "bytes": 525723
+    },
+    {
+      "side": 0,
+      "channel": "ao",
+      "source_name": "ao.png",
+      "source_sha256": "9c679006c997844390a440585659a172be468b156d0f8bfd3a1e2564e60e537a",
+      "source_size": [
+        8192,
+        8192
+      ],
+      "physical_source_width_m": 1.4,
+      "source_pixel_crop_bbox": [
+        5500,
+        700,
+        6290,
+        1220
+      ],
+      "source_crop_exact_pixels": true,
+      "retained_source": "author/stock/face0_ao.png",
+      "crop_mode": "I;16",
+      "crop_sha256": "f9b56d840dd66c67825f3306068446a2bf66240fabefd6ed09e1b11965002b17",
+      "bytes": 269153
+    },
+    {
+      "side": 0,
+      "channel": "nor_gl",
+      "source_name": "nor_gl.png",
+      "source_sha256": "713e907fd2c499171a082bd24ed0afab3ef03cb9ab152f78b179422944361c6d",
+      "source_size": [
+        8192,
+        8192
+      ],
+      "physical_source_width_m": 1.4,
+      "source_pixel_crop_bbox": [
+        5500,
+        700,
+        6290,
+        1220
+      ],
+      "source_crop_exact_pixels": true,
+      "retained_source": "author/stock/face0_nor_gl.png",
+      "crop_mode": "RGB",
+      "crop_sha256": "bfa4c4af439fb5da7f4461a2e67169f415a5e0666a16cd96239470a16917df10",
+      "bytes": 458437
+    },
+    {
+      "side": 0,
+      "channel": "arm",
+      "source_name": "arm.png",
+      "source_sha256": "8fcb163ceedb3147d5fd6d5651eb913ae7121006986d2e3287801d81d0504f43",
+      "source_size": [
+        8192,
+        8192
+      ],
+      "physical_source_width_m": 1.4,
+      "source_pixel_crop_bbox": [
+        5500,
+        700,
+        6290,
+        1220
+      ],
+      "source_crop_exact_pixels": true,
+      "retained_source": "author/stock/face0_arm.png",
+      "crop_mode": "RGB",
+      "crop_sha256": "27697679fc7049cc36b51e421e439cede12ab3db5b6aede8b28a51560394176f",
+      "bytes": 442761
+    },
+    {
+      "side": 1,
+      "channel": "diff",
+      "source_name": "diff.png",
+      "source_sha256": "8bda1711fb5133a9d94de1561ec7b5a88d826e29973405cb9f399a4a74ccfaf9",
+      "source_size": [
+        8192,
+        8192
+      ],
+      "physical_source_width_m": 1.4,
+      "source_pixel_crop_bbox": [
+        3940,
+        1820,
+        4730,
+        2340
+      ],
+      "source_crop_exact_pixels": true,
+      "retained_source": "author/stock/face1_diff.png",
+      "crop_mode": "RGB",
+      "crop_sha256": "2b29afb19c6e6b90d87bb428cfff9aedcca6d4bbfccdfe3803e4f3fb06c06106",
+      "bytes": 541488
+    },
+    {
+      "side": 1,
+      "channel": "rough",
+      "source_name": "rough.png",
+      "source_sha256": "671c120add5ec69d508eebf3c5a1523d04394eafd61a1f2165d9c5177524c831",
+      "source_size": [
+        8192,
+        8192
+      ],
+      "physical_source_width_m": 1.4,
+      "source_pixel_crop_bbox": [
+        3940,
+        1820,
+        4730,
+        2340
+      ],
+      "source_crop_exact_pixels": true,
+      "retained_source": "author/stock/face1_rough.png",
+      "crop_mode": "I;16",
+      "crop_sha256": "d27de7e035096f304b69cf1ea913d75d1473b6d5a22154d9239a69aff7e46418",
+      "bytes": 627599
+    },
+    {
+      "side": 1,
+      "channel": "disp",
+      "source_name": "disp.png",
+      "source_sha256": "9b2216bd7fd9478e7d9ee33df15cf0bba1ba090bab7f81079acf87db4d8acb26",
+      "source_size": [
+        8192,
+        8192
+      ],
+      "physical_source_width_m": 1.4,
+      "source_pixel_crop_bbox": [
+        3940,
+        1820,
+        4730,
+        2340
+      ],
+      "source_crop_exact_pixels": true,
+      "retained_source": "author/stock/face1_disp.png",
+      "crop_mode": "I;16",
+      "crop_sha256": "8ffa5dafd40e156b5be2f566ba46390b01ff54a3b1f2dbcdc2b7ee24d9a15259",
+      "bytes": 506340
+    },
+    {
+      "side": 1,
+      "channel": "ao",
+      "source_name": "ao.png",
+      "source_sha256": "9c679006c997844390a440585659a172be468b156d0f8bfd3a1e2564e60e537a",
+      "source_size": [
+        8192,
+        8192
+      ],
+      "physical_source_width_m": 1.4,
+      "source_pixel_crop_bbox": [
+        3940,
+        1820,
+        4730,
+        2340
+      ],
+      "source_crop_exact_pixels": true,
+      "retained_source": "author/stock/face1_ao.png",
+      "crop_mode": "I;16",
+      "crop_sha256": "7f50bcee552155633a03d9a5f9ae0ec8c9b697c3967d67fb740672f0ce50f3ad",
+      "bytes": 265599
+    },
+    {
+      "side": 1,
+      "channel": "nor_gl",
+      "source_name": "nor_gl.png",
+      "source_sha256": "713e907fd2c499171a082bd24ed0afab3ef03cb9ab152f78b179422944361c6d",
+      "source_size": [
+        8192,
+        8192
+      ],
+      "physical_source_width_m": 1.4,
+      "source_pixel_crop_bbox": [
+        3940,
+        1820,
+        4730,
+        2340
+      ],
+      "source_crop_exact_pixels": true,
+      "retained_source": "author/stock/face1_nor_gl.png",
+      "crop_mode": "RGB",
+      "crop_sha256": "d2a89b97300a0bfbdf1a68789e15709459bef50eb7570e72df6e772c1848b5cd",
+      "bytes": 455058
+    },
+    {
+      "side": 1,
+      "channel": "arm",
+      "source_name": "arm.png",
+      "source_sha256": "8fcb163ceedb3147d5fd6d5651eb913ae7121006986d2e3287801d81d0504f43",
+      "source_size": [
+        8192,
+        8192
+      ],
+      "physical_source_width_m": 1.4,
+      "source_pixel_crop_bbox": [
+        3940,
+        1820,
+        4730,
+        2340
+      ],
+      "source_crop_exact_pixels": true,
+      "retained_source": "author/stock/face1_arm.png",
+      "crop_mode": "RGB",
+      "crop_sha256": "13d8eea668f0cabcde263b04871a673b04491ab361c105c7eb5f3fdbf2419390",
+      "bytes": 420503
+    }
+  ],
+  "role": "Genuine actual CC0 licensed Amal Kumar flat painted metal texture with weathering and source relief reference; provider reference image available. New fictional debris geometry, not a reproduction of a scanned object or identified alloy."
+}

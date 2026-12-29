@@ -1,0 +1,42 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-CORNER-004/AmberleyPointedR2/PF_URB_AmberleyChamferedInsetCorner_004.tscn" id="corner"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-WALL-007/PF_URB_RidgemereTwinSashResidence_007.tscn" id="wall"]
+[node name="AmberleyActualReceivingAssembly" type="Node3D"]
+[node name="Corner" parent="." instance=ExtResource("corner")]
+[node name="Incoming" parent="." instance=ExtResource("wall")]
+position = Vector3(-4,0,-0.25)
+[node name="Outgoing" parent="." instance=ExtResource("wall")]
+position = Vector3(0.75,0,-1.0)
+rotation = Vector3(0,1.57079632679,0)
+
+[node name="CornerEye" type="Camera3D" parent="."]
+position = Vector3(2.25,1.57,1.52)
+rotation = Vector3(0.017848134,0.709594326,0)
+fov = 52
+near = 0.025
+far = 50.0
+
+[node name="ReturnEye" type="Camera3D" parent="."]
+position = Vector3(1.65,1.57,-0.52)
+rotation = Vector3(-0.042517924,1.986860833,0)
+fov = 51
+near = 0.025
+far = 50.0
+
+[node name="InsetEye" type="Camera3D" parent="."]
+position = Vector3(1.09,1.55,0.39)
+rotation = Vector3(-0.064662118,0.507098504,0)
+fov = 40
+near = 0.025
+far = 50.0
+
+[node name="WholeEye" type="Camera3D" parent="."]
+position = Vector3(3.65,1.55,3.25)
+rotation = Vector3(0.010739592,0.700238771,0)
+fov = 48
+near = 0.025
+far = 50.0
+
+[node name="StreetSun" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.32,0.80,0)
+shadow_enabled = true

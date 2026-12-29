@@ -1,0 +1,68 @@
+{
+  "asset": "A-WALL-011",
+  "scope": "Actual written indexed source geometry compared at independent offset station points to unchanged original photographic height + 2.8mm pointing seat. All mesh edge orientation/manifold checks, no GPU or art certification.",
+  "rows": [
+    {
+      "tier": "Near",
+      "old": {
+        "file": "SM_URB_NorthwickReliefBrickNear_011.obj",
+        "sha256": "474d48c8ad443cb8382ae355bd4d051eb598f12148a663b21ac417466ebcb228",
+        "actual_front_triangles": 25056,
+        "station_count": 44693,
+        "mean_mm": 1.1072320693919204,
+        "p95_mm": 3.865747176051862,
+        "max_mm": 26.418358877241296,
+        "joint_mean_mm": 1.6848671997465166,
+        "joint_p95_mm": 4.652155636611496,
+        "min_actual_front_q_mm": -117.74052999999999,
+        "max_actual_front_q_mm": -72.63527,
+        "closed_manifold_edges": 39798
+      },
+      "corrected": {
+        "file": "SM_URB_NorthwickReliefBrickNear_011.obj",
+        "sha256": "fbc59a443e75cd3bb68b9f3154ef5c8e9e3a977d7f308fd907366fda6ab44fc8",
+        "actual_front_triangles": 44790,
+        "station_count": 44693,
+        "mean_mm": 0.6467668026922423,
+        "p95_mm": 1.9473495032666552,
+        "max_mm": 15.206055105151037,
+        "joint_mean_mm": 0.7132195750130036,
+        "joint_p95_mm": 2.074984597547861,
+        "min_actual_front_q_mm": -126.89412,
+        "max_actual_front_q_mm": -72.21800999999999,
+        "closed_manifold_edges": 69471
+      }
+    },
+    {
+      "tier": "Far",
+      "old": {
+        "file": "SM_URB_NorthwickReliefBrickFar_011.obj",
+        "sha256": "bcae90bebc8f22686aad2a5c9814730920824e693a23f69eb32be27fcfd24b4f",
+        "actual_front_triangles": 3050,
+        "station_count": 44693,
+        "mean_mm": 2.7385880621532914,
+        "p95_mm": 7.719814426074634,
+        "max_mm": 17.872096110072288,
+        "joint_mean_mm": 3.182685112968104,
+        "joint_p95_mm": 8.224331796644089,
+        "min_actual_front_q_mm": -109.34016000000001,
+        "max_actual_front_q_mm": -72.23346,
+        "closed_manifold_edges": 5349
+      },
+      "corrected": {
+        "file": "SM_URB_NorthwickReliefBrickFar_011.obj",
+        "sha256": "c2dea9565be9c2e3a7d62c955b406ea9b9edc505b3d42036d9e045d418feca54",
+        "actual_front_triangles": 10657,
+        "station_count": 44693,
+        "mean_mm": 1.449959024504551,
+        "p95_mm": 4.354962410125066,
+        "max_mm": 16.037214532086104,
+        "joint_mean_mm": 1.671910446850939,
+        "joint_p95_mm": 4.718890546035091,
+        "min_actual_front_q_mm": -126.89412,
+        "max_actual_front_q_mm": -72.30484,
+        "closed_manifold_edges": 17295
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "scope": "Actual OBJ geometry-only analysis, no pseudo screenshot or artifact localization.",
+  "asset": "amberley",
+  "original": {
+    "sha256": "d6ecade4040155832dd55b7535e68d34958f6f7cb21134dcfb3e4a91f9d7067a",
+    "file": "SM_URB_AmberleyInsetBrickNear_004.obj",
+    "smoothed_front_triangles": 9072,
+    "projected_min_angle_deg_percentiles_0_1_5_50": [
+      44.9106,
+      44.9106,
+      44.9106,
+      44.9106
+    ],
+    "projected_slivers_below_10deg": 0,
+    "surface_slope_deg_percentiles_50_95_99_100": [
+      9.0251,
+      36.594,
+      45.0727,
+      56.6588
+    ],
+    "surface_slope_over_60deg_faces": 0,
+    "both_sliver_and_steep_faces": 0,
+    "interior_adjacent_face_pairs": 13418,
+    "adjacency_dihedral_deg_percentiles_50_95_99_100": [
+      4.6948,
+      34.6985,
+      50.5923,
+      78.1604
+    ],
+    "interior_pair_dihedral_over_75deg": 3
+  },
+  "revised": {
+    "sha256": "24a54c2028ddfe929cf96e00c725d579c9269dde00dccca0ecf0b481f1b932bc",
+    "file": "SM_URB_AmberleyInsetBrickNear_004.obj",
+    "smoothed_front_triangles": 10456,
+    "projected_min_angle_deg_percentiles_0_1_5_50": [
+      0.1146,
+      3.8377,
+      7.5838,
+      28.9097
+    ],
+    "projected_slivers_below_10deg": 866,
+    "surface_slope_deg_percentiles_50_95_99_100": [
+      22.6627,
+      55.5498,
+      66.2437,
+      82.802
+    ],
+    "surface_slope_over_60deg_faces": 311,
+    "both_sliver_and_steep_faces": 44,
+    "interior_adjacent_face_pairs": 15508,
+    "adjacency_dihedral_deg_percentiles_50_95_99_100": [
+      14.6171,
+      52.6803,
+      72.8044,
+      127.5361
+    ],
+    "interior_pair_dihedral_over_75deg": 138
+  },
+  "interpretation": "Unconstrained contour Delaunay introduces narrow projected triangles and steeper slopes; strong failure candidate, not proven per-image-pixel causation. Keep real depth and same source. Next controlled geometry revision should deduplicate close contour sites and constrain refinement with a minimum-angle or local shape criterion. Preserve reference and true positive physical mortar relief rather than blanket smoothing. No new geometry generated under current verified storage constraint."
+}

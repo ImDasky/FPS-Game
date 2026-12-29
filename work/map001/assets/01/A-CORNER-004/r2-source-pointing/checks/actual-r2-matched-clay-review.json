@@ -1,0 +1,31 @@
+{
+  "asset": "A-CORNER-004",
+  "revision": "R2",
+  "status": "REVISION_REQUIRED",
+  "review": "Producer-scoped comparison; independent acceptance pending. No whole score, no integration claim.",
+  "verdict": "Scope correction: deeper connected joints are clearer physically, but several sharp triangular internal facets now catch dark shadows and softened brick crowns lack gritty edges. The change does not pass whole visual review; retain R1.1 unchanged and inspect contour triangulation next.",
+  "paired_original": {
+    "path": "work/map001/assets/01/A-CORNER-004/r1.1-clear-backing/previews/InsetEye-clay.png",
+    "sha256": "10b28e5ffdda41edd8789ed808fc836e7aa318a6fd709a237a4703f526e44e23",
+    "triangles": 105396
+  },
+  "corrected": {
+    "path": "work/map001/assets/01/A-CORNER-004/r2-source-pointing/previews/InsetEye-clay.png",
+    "sha256": "bda8b1cc0ae7d44dfd186f5e9990e5e1e9dd0cf8b7e4ba05d3c722d1a8cb957d",
+    "triangles": 106696
+  },
+  "match": {
+    "native_camera_exact": true,
+    "lighting_exact": true,
+    "raster_exact": true,
+    "samples_exact": true,
+    "inspection": "clay, no normal/albedo maps",
+    "lod": "R1 close hero versus R2 close hero selected physically by actual RecessEye for Northwick; Amberley both same native CornerEye hero."
+  },
+  "image_delta_diagnostic": {
+    "whole_frame_rgb_mean_abs_delta_0_to_255": 1.4048927392739274,
+    "not_a_quality_score": true
+  },
+  "source_native_archive": "libfile_652eddc9a1388191852110426443029c",
+  "next": "Diagnose narrow steep joint strips and source scan discontinuities with actual written triangle adjacency, not another full binary asset while storage constrained. Re-tessellate contour by bounded triangle aspect and gradient only where demonstrated without erasing mortar depth. Verify same physics and exact old plaster texture."
+}

@@ -1,0 +1,515 @@
+{
+  "asset": "A-WALL-011",
+  "name": "Northwick upper masonry spandrel",
+  "nominal_grid_m": [
+    4,
+    3,
+    0.25
+  ],
+  "true_structural_back_z_m": -0.13,
+  "nominal_visual_brick_z_m": -0.083,
+  "recess_bounds_x_y_m": [
+    0.38,
+    3.62,
+    1.36,
+    2.65
+  ],
+  "actual_visible_scan_clearance": [
+    {
+      "role": "BrickNear",
+      "visible_vertices": 12775,
+      "minimum_real_source_clearance_mm": 12.25947000000001,
+      "depth_range_mm": [
+        72.63527,
+        117.74052999999999
+      ]
+    },
+    {
+      "role": "BrickFar",
+      "visible_vertices": 1612,
+      "minimum_real_source_clearance_mm": 20.65984,
+      "depth_range_mm": [
+        72.23346,
+        109.34016000000001
+      ]
+    }
+  ],
+  "scope": "Upper-storey distinct architectural broad blind spandrel, true shaped belt stringcourse and stepped side returns. No new window/door or gameplay opening. Native real actual concave structural shell, decorative source relief not gameplay collision. +Y metre, +Z outside; exact 250mm mating convention, original Ridgemere phase data. Shared previously verified raw 16-bit brick and plaster source capture and cast concrete PBR.",
+  "roles": {
+    "Core": {
+      "file": "SM_URB_NorthwickPhysicalStructuralShell_011.obj",
+      "sha256": "416346f85373367c6e4ee05097ce81e7260342ce18373d2a8484a8af297ea3ad",
+      "triangles": 60,
+      "vertices": 40,
+      "parts": [
+        {
+          "name": "LeftMasonryPier",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 0.26562,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              -0.25
+            ],
+            [
+              0.38,
+              3.0,
+              -0.017
+            ]
+          ]
+        },
+        {
+          "name": "RightMasonryPier",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 0.26561999999999997,
+          "bounds_m": [
+            [
+              3.62,
+              0.0,
+              -0.25
+            ],
+            [
+              4.0,
+              3.0,
+              -0.017
+            ]
+          ]
+        },
+        {
+          "name": "LowerWideBand",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 1.0266912000000001,
+          "bounds_m": [
+            [
+              0.38,
+              0.0,
+              -0.25
+            ],
+            [
+              3.62,
+              1.36,
+              -0.017
+            ]
+          ]
+        },
+        {
+          "name": "UpperWideBand",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 0.26422199999999973,
+          "bounds_m": [
+            [
+              0.38,
+              2.65,
+              -0.25
+            ],
+            [
+              3.62,
+              3.0,
+              -0.017
+            ]
+          ]
+        },
+        {
+          "name": "WideRecessBacking",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 0.5015520000000001,
+          "bounds_m": [
+            [
+              0.38,
+              1.36,
+              -0.25
+            ],
+            [
+              3.62,
+              2.65,
+              -0.13
+            ]
+          ]
+        }
+      ]
+    },
+    "Trim": {
+      "file": "SM_URB_NorthwickWeatheredBeltAndReveal_011.obj",
+      "sha256": "c1ef44be9eef541583f5d54b9aae6f4b1178dc068f71620e32d32b25eb9a69ad",
+      "triangles": 148,
+      "vertices": 82,
+      "parts": [
+        {
+          "name": "true tapered lower stringcourse sill with physical 9mm drip underside",
+          "triangles": 52,
+          "vertices": 28,
+          "volume_m3": 0.16424496000000002,
+          "bounds_m": [
+            [
+              0.24,
+              1.162,
+              -0.154
+            ],
+            [
+              3.76,
+              1.382,
+              0.105
+            ]
+          ]
+        },
+        {
+          "name": "upper formed head return with authentic shallow projecting overhang",
+          "triangles": 40,
+          "vertices": 22,
+          "volume_m3": 0.08654651999999981,
+          "bounds_m": [
+            [
+              0.29,
+              2.586,
+              -0.148
+            ],
+            [
+              3.71,
+              2.734,
+              0.044
+            ]
+          ]
+        },
+        {
+          "name": "physical west jamb rebate",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.022614648,
+          "bounds_m": [
+            [
+              0.346,
+              1.327,
+              -0.143
+            ],
+            [
+              0.469,
+              2.689,
+              0.021
+            ]
+          ]
+        },
+        {
+          "name": "physical east jamb rebate",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.022614647999999977,
+          "bounds_m": [
+            [
+              3.531,
+              1.327,
+              -0.143
+            ],
+            [
+              3.654,
+              2.689,
+              0.021
+            ]
+          ]
+        }
+      ]
+    },
+    "PlasterNear": {
+      "file": "SM_URB_NorthwickPlasterNear_011.obj",
+      "sha256": "534ea8bb9c78231c1bca6197795c0a12f71b768718b5b82c70a935881298e727",
+      "triangles": 36650,
+      "vertices": 18335,
+      "parts": [
+        {
+          "name": "West",
+          "triangles": 2474,
+          "vertices": 1239,
+          "volume_m3": 0.02138288660540767,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              -0.019
+            ],
+            [
+              0.38,
+              3.0,
+              1.1608357363085409e-06
+            ]
+          ]
+        },
+        {
+          "name": "East",
+          "triangles": 2474,
+          "vertices": 1239,
+          "volume_m3": 0.021375275870511187,
+          "bounds_m": [
+            [
+              3.62,
+              0.0,
+              -0.019
+            ],
+            [
+              4.0,
+              3.0,
+              0.0002711951040153976
+            ]
+          ]
+        },
+        {
+          "name": "Lower",
+          "triangles": 8046,
+          "vertices": 4025,
+          "volume_m3": 0.08255997086404378,
+          "bounds_m": [
+            [
+              0.38,
+              0.0,
+              -0.019
+            ],
+            [
+              3.62,
+              1.36,
+              0.0001282368674250406
+            ]
+          ]
+        },
+        {
+          "name": "Upper",
+          "triangles": 2670,
+          "vertices": 1337,
+          "volume_m3": 0.021264374408544857,
+          "bounds_m": [
+            [
+              0.38,
+              2.65,
+              -0.019
+            ],
+            [
+              3.62,
+              3.0,
+              4.756890757261989e-05
+            ]
+          ]
+        },
+        {
+          "name": "Inner",
+          "triangles": 20986,
+          "vertices": 10495,
+          "volume_m3": 0.15409338867296216,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              -0.250155300671775
+            ],
+            [
+              4.0,
+              3.0,
+              -0.237
+            ]
+          ]
+        }
+      ]
+    },
+    "BrickNear": {
+      "file": "SM_URB_NorthwickReliefBrickNear_011.obj",
+      "sha256": "fbc59a443e75cd3bb68b9f3154ef5c8e9e3a977d7f308fd907366fda6ab44fc8",
+      "vertices": 23159,
+      "triangles": 46314,
+      "front_faces": 44790,
+      "scan_front_points": 22650,
+      "minimum_m": [
+        0.435,
+        1.356,
+        -0.14
+      ],
+      "maximum_m": [
+        3.565,
+        2.65,
+        -0.07222
+      ],
+      "source_mortar_gate_sdf_px": [
+        -4.0,
+        0.3,
+        4.8
+      ],
+      "candidate_contour_stations": [
+        5544,
+        6151,
+        6170
+      ],
+      "unchanged_independent_raster_stations": 87607,
+      "actual_joint_station_subset": 41433,
+      "mean_fidelity_to_authored_physical_surface_mm": 0.5874,
+      "p95_fidelity_to_authored_physical_surface_mm": 1.739,
+      "mean_error_along_photographed_pointing_mm": 0.6068,
+      "p95_error_along_photographed_pointing_mm": 1.7564,
+      "mean_difference_from_unmodified_vendor_height_mm": 1.1188,
+      "source_height_gain_m": 0.06,
+      "intentional_extra_shallow_mortar_seat_m": 0.0028,
+      "max_permission": "Original collision, trim and material unchanged; actual physical contour topology only."
+    },
+    "PlasterFar": {
+      "file": "SM_URB_NorthwickPlasterFar_011.obj",
+      "sha256": "b8409e19c04739ef67717947ac906ce59efb91657d443990130f27242a44fea1",
+      "triangles": 6396,
+      "vertices": 3208,
+      "parts": [
+        {
+          "name": "West",
+          "triangles": 558,
+          "vertices": 281,
+          "volume_m3": 0.021417108567388432,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              -0.019
+            ],
+            [
+              0.38,
+              3.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "name": "East",
+          "triangles": 558,
+          "vertices": 281,
+          "volume_m3": 0.021416452772620966,
+          "bounds_m": [
+            [
+              3.62,
+              0.0,
+              -0.019
+            ],
+            [
+              4.0,
+              3.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "name": "Lower",
+          "triangles": 1386,
+          "vertices": 695,
+          "volume_m3": 0.08259463083588066,
+          "bounds_m": [
+            [
+              0.38,
+              0.0,
+              -0.019
+            ],
+            [
+              3.62,
+              1.36,
+              0.00018427192594290542
+            ]
+          ]
+        },
+        {
+          "name": "Upper",
+          "triangles": 528,
+          "vertices": 266,
+          "volume_m3": 0.02128197545719838,
+          "bounds_m": [
+            [
+              0.38,
+              2.65,
+              -0.019
+            ],
+            [
+              3.62,
+              3.0,
+              0.0002996205081254355
+            ]
+          ]
+        },
+        {
+          "name": "Inner",
+          "triangles": 3366,
+          "vertices": 1685,
+          "volume_m3": 0.1541165727081276,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              -0.2500637502577325
+            ],
+            [
+              4.0,
+              3.0,
+              -0.237
+            ]
+          ]
+        }
+      ]
+    },
+    "BrickFar": {
+      "file": "SM_URB_NorthwickReliefBrickFar_011.obj",
+      "sha256": "c2dea9565be9c2e3a7d62c955b406ea9b9edc505b3d42036d9e045d418feca54",
+      "vertices": 5767,
+      "triangles": 11530,
+      "front_faces": 10657,
+      "scan_front_points": 5475,
+      "minimum_m": [
+        0.435,
+        1.356,
+        -0.14
+      ],
+      "maximum_m": [
+        3.565,
+        2.65,
+        -0.0723
+      ],
+      "source_mortar_gate_sdf_px": [
+        -3.5,
+        4.5
+      ],
+      "candidate_contour_stations": [
+        2282,
+        2517
+      ],
+      "unchanged_independent_raster_stations": 87607,
+      "actual_joint_station_subset": 41433,
+      "mean_fidelity_to_authored_physical_surface_mm": 1.4396,
+      "p95_fidelity_to_authored_physical_surface_mm": 4.3607,
+      "mean_error_along_photographed_pointing_mm": 1.6556,
+      "p95_error_along_photographed_pointing_mm": 4.7133,
+      "mean_difference_from_unmodified_vendor_height_mm": 1.5096,
+      "source_height_gain_m": 0.06,
+      "intentional_extra_shallow_mortar_seat_m": 0.0028,
+      "max_permission": "Original collision, trim and material unchanged; actual physical contour topology only."
+    },
+    "BrickDistant": {
+      "file": "SM_URB_NorthwickReliefBrickDistant_011.obj",
+      "sha256": "bcae90bebc8f22686aad2a5c9814730920824e693a23f69eb32be27fcfd24b4f",
+      "triangles": 3566,
+      "vertices": 1785,
+      "parts": [
+        {
+          "name": "actual wide recessed photographed brick strip",
+          "triangles": 3566,
+          "vertices": 1785,
+          "volume_m3": 0.22877195647930618,
+          "bounds_m": [
+            [
+              0.435,
+              1.356,
+              -0.14
+            ],
+            [
+              3.565,
+              2.65,
+              -0.07223346415907604
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "revision": "R2 source-contour physical pointing; three brick display tiers at 4 and 12m; untouched structural, plaster, trim, texture inputs."
+}

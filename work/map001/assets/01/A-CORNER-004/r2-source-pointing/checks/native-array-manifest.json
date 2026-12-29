@@ -1,0 +1,1037 @@
+{
+  "cameras": {
+    "CornerEye": {
+      "far": 50.0,
+      "near": 0.025000000372529,
+      "transform": [
+        [
+          0.758626282215118,
+          0.0,
+          -0.651526033878326
+        ],
+        [
+          0.0116279069334269,
+          0.999840795993805,
+          0.0135393450036645
+        ],
+        [
+          0.651422262191772,
+          -0.0178471859544516,
+          0.758505463600159
+        ],
+        [
+          2.25,
+          1.57000005245209,
+          1.51999998092651
+        ]
+      ],
+      "vertical_fov": 52.0
+    },
+    "InsetEye": {
+      "far": 50.0,
+      "near": 0.025000000372529,
+      "transform": [
+        [
+          0.874157309532166,
+          0.0,
+          -0.485642910003662
+        ],
+        [
+          -0.0313808210194111,
+          0.997910141944885,
+          -0.0564854815602303
+        ],
+        [
+          0.484627962112427,
+          0.0646170675754547,
+          0.8723304271698
+        ],
+        [
+          1.0900000333786,
+          1.54999995231628,
+          0.389999985694885
+        ]
+      ],
+      "vertical_fov": 40.0
+    },
+    "ReturnEye": {
+      "far": 50.0,
+      "near": 0.025000000372529,
+      "transform": [
+        [
+          -0.404163926839828,
+          0.0,
+          -0.914686620235443
+        ],
+        [
+          -0.038878858089447,
+          0.999096274375916,
+          0.0171790346503258
+        ],
+        [
+          0.913859963417053,
+          0.0425051152706146,
+          -0.403798669576645
+        ],
+        [
+          1.64999997615814,
+          1.57000005245209,
+          -0.519999980926514
+        ]
+      ],
+      "vertical_fov": 51.0
+    },
+    "WholeEye": {
+      "far": 50.0,
+      "near": 0.025000000372529,
+      "transform": [
+        [
+          0.764688372612,
+          0.0,
+          -0.644400298595428
+        ],
+        [
+          0.00692046387121081,
+          0.999942362308502,
+          0.00821228418499231
+        ],
+        [
+          0.644363105297089,
+          -0.0107393870130181,
+          0.764644265174866
+        ],
+        [
+          3.65000009536743,
+          1.54999995231628,
+          3.25
+        ]
+      ],
+      "vertical_fov": 48.0
+    }
+  },
+  "engine": "4.8-stable (official)",
+  "eye_at_m": [
+    2.25,
+    1.57000005245209,
+    1.51999998092651
+  ],
+  "materials": {
+    "119fa84518e91817": {
+      "albedo": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "albedo_map": "res://textures/TEX_URB_Brick_Aged_001_BaseColor.png",
+      "ao_channel": 0,
+      "ao_map": "res://textures/TEX_URB_Brick_Aged_001_AO.png",
+      "kind": "standard",
+      "metal_map": "",
+      "metallic": 0.0,
+      "normal_map": "res://textures/TEX_URB_Brick_Aged_001_NormalGL.png",
+      "normal_scale": 1.0,
+      "resource": "res://MAT_URB_Brick_Aged_001.tres",
+      "rough_channel": 0,
+      "rough_map": "res://textures/TEX_URB_Brick_Aged_001_Roughness.png",
+      "roughness": 1.0,
+      "transparent": 0,
+      "two_sided": false,
+      "uv_offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uv_scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "3deab277937c1e91": {
+      "albedo": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "albedo_map": "res://assets/map001/architecture/A-DOOR_FRAME-002/material/TEX_Frame_Powder_BaseColor.png",
+      "ao_channel": 0,
+      "ao_map": "",
+      "kind": "standard",
+      "metal_map": "",
+      "metallic": 0.0,
+      "normal_map": "res://assets/map001/architecture/A-DOOR_FRAME-002/material/TEX_Frame_Powder_NormalGL.png",
+      "normal_scale": 0.125,
+      "resource": "res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Powder.tres",
+      "rough_channel": 0,
+      "rough_map": "res://assets/map001/architecture/A-DOOR_FRAME-002/material/TEX_Frame_Powder_Roughness.png",
+      "roughness": 1.0,
+      "transparent": 0,
+      "two_sided": false,
+      "uv_offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uv_scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "5539add5107c1eee": {
+      "albedo": [
+        0.0230000000447035,
+        0.025000000372529,
+        0.0240000002086163,
+        1.0
+      ],
+      "albedo_map": "",
+      "ao_channel": 0,
+      "ao_map": "",
+      "kind": "standard",
+      "metal_map": "",
+      "metallic": 0.0,
+      "normal_map": "",
+      "normal_scale": 1.0,
+      "resource": "res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Buffer.tres",
+      "rough_channel": 0,
+      "rough_map": "",
+      "roughness": 0.720000028610229,
+      "transparent": 0,
+      "two_sided": false,
+      "uv_offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uv_scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "61e4e8ef48f132b4": {
+      "albedo": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "albedo_map": "res://textures/TEX_URB_Concrete_Cast_001_BaseColor.png",
+      "ao_channel": 0,
+      "ao_map": "res://textures/TEX_URB_Concrete_Cast_001_AO.png",
+      "kind": "standard",
+      "metal_map": "",
+      "metallic": 0.0,
+      "normal_map": "res://textures/TEX_URB_Concrete_Cast_001_NormalGL.png",
+      "normal_scale": 1.0,
+      "resource": "res://MAT_URB_Concrete_Cast_001.tres",
+      "rough_channel": 0,
+      "rough_map": "res://textures/TEX_URB_Concrete_Cast_001_Roughness.png",
+      "roughness": 1.0,
+      "transparent": 0,
+      "two_sided": false,
+      "uv_offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uv_scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "818cc26362a516b3": {
+      "albedo": [
+        0.699999988079071,
+        0.839999973773956,
+        0.805000007152557,
+        0.159999996423721
+      ],
+      "albedo_map": "",
+      "ao_channel": 0,
+      "ao_map": "",
+      "kind": "standard",
+      "metal_map": "",
+      "metallic": 0.0,
+      "normal_map": "",
+      "normal_scale": 1.0,
+      "resource": "res://assets/map001/architecture/A-WALL-006/MAT_URB_SeatedCommercialGlass_006.tres",
+      "rough_channel": 0,
+      "rough_map": "",
+      "roughness": 0.0949999988079071,
+      "transparent": 1,
+      "two_sided": false,
+      "uv_offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uv_scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "cb9be36febc210dc": {
+      "albedo": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "albedo_map": "res://textures/TEX_URB_Plaster_Painted_001_BaseColor.png",
+      "ao_channel": 0,
+      "ao_map": "res://textures/TEX_URB_Plaster_Painted_001_AO.png",
+      "kind": "standard",
+      "metal_map": "",
+      "metallic": 0.0,
+      "normal_map": "res://textures/TEX_URB_Plaster_Painted_001_NormalGL.png",
+      "normal_scale": 1.0,
+      "resource": "res://MAT_URB_Plaster_Painted_001.tres",
+      "rough_channel": 0,
+      "rough_map": "res://textures/TEX_URB_Plaster_Painted_001_Roughness.png",
+      "roughness": 1.0,
+      "transparent": 0,
+      "two_sided": false,
+      "uv_offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uv_scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "meshes": {
+    "native_000": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-CORNER-004/AmberleyPointedR2/SM_URB_AmberleyChamferedStructuralCore_004.obj",
+      "surface": 0,
+      "tris": 112,
+      "vertices": 221
+    },
+    "native_001": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-CORNER-004/AmberleyPointedR2/SM_URB_AmberleyRealCastInsetSills_004.obj",
+      "surface": 0,
+      "tris": 72,
+      "vertices": 210
+    },
+    "native_002": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-CORNER-004/AmberleyPointedR2/SM_URB_AmberleyPlasterNear_004.obj",
+      "surface": 0,
+      "tris": 29440,
+      "vertices": 20744
+    },
+    "native_003": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-CORNER-004/AmberleyPointedR2/SM_URB_AmberleyInsetBrickNear_004.obj",
+      "surface": 0,
+      "tris": 11512,
+      "vertices": 8284
+    },
+    "native_004": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-WALL-007/SM_URB_RidgemerePiercedRenderedShell_007.obj",
+      "surface": 0,
+      "tris": 19556,
+      "vertices": 49828
+    },
+    "native_005": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "Ridgemere weather sills | closed capillary throats",
+      "resource": "res://assets/map001/architecture/A-WALL-007/SM_URB_RidgemereThroatedSillsCharted_007.res",
+      "surface": 0,
+      "tris": 3952,
+      "vertices": 7744
+    },
+    "native_006": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-WALL-007/SM_URB_RidgemereOffsetWeatherHeads_007.obj",
+      "surface": 0,
+      "tris": 2168,
+      "vertices": 2992
+    },
+    "native_007": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-WALL-007/SM_URB_RidgemereTwinRebatedLiners_007.obj",
+      "surface": 0,
+      "tris": 1792,
+      "vertices": 2828
+    },
+    "native_008": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-WALL-007/SM_URB_RidgemereSetbackSashLeaves_007.obj",
+      "surface": 0,
+      "tris": 3360,
+      "vertices": 5856
+    },
+    "native_009": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-WALL-007/SM_URB_RidgemereFourRebatedWeathergaskets_007.obj",
+      "surface": 0,
+      "tris": 1568,
+      "vertices": 2488
+    },
+    "native_010": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-WALL-007/SM_URB_RidgemereFourRealPaneLights_007.obj",
+      "surface": 0,
+      "tris": 384,
+      "vertices": 584
+    }
+  },
+  "objects": [
+    {
+      "parts": [
+        [
+          "native_000",
+          "61e4e8ef48f132b4"
+        ]
+      ],
+      "path": "Corner/Visual/Core",
+      "range_m_from_actual_street_eye": 2.6820125579834,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_001",
+          "61e4e8ef48f132b4"
+        ]
+      ],
+      "path": "Corner/Visual/Trim",
+      "range_m_from_actual_street_eye": 2.2203323841095,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_002",
+          "cb9be36febc210dc"
+        ]
+      ],
+      "path": "Corner/Visual/PlasterNear",
+      "range_m_from_actual_street_eye": 2.67343926429749,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_003",
+          "119fa84518e91817"
+        ]
+      ],
+      "path": "Corner/Visual/BrickNear",
+      "range_m_from_actual_street_eye": 2.26576232910156,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_004",
+          "cb9be36febc210dc"
+        ]
+      ],
+      "path": "Incoming/Near/PiercedRenderedShell",
+      "range_m_from_actual_street_eye": 4.55768871307373,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          -4.0,
+          0.0,
+          -0.25
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_005",
+          "61e4e8ef48f132b4"
+        ]
+      ],
+      "path": "Incoming/Near/TwinWeatherSills",
+      "range_m_from_actual_street_eye": 4.608642578125,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          -4.0,
+          0.0,
+          -0.25
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_006",
+          "cb9be36febc210dc"
+        ]
+      ],
+      "path": "Incoming/Near/OffsetWeatherHeads",
+      "range_m_from_actual_street_eye": 4.64504528045654,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          -4.0,
+          0.0,
+          -0.25
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_007",
+          "3deab277937c1e91"
+        ]
+      ],
+      "path": "Incoming/Near/TwinRebatedLiners",
+      "range_m_from_actual_street_eye": 4.59971475601196,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          -4.0,
+          0.0,
+          -0.25
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_008",
+          "3deab277937c1e91"
+        ]
+      ],
+      "path": "Incoming/Near/SetbackSashLeaves",
+      "range_m_from_actual_street_eye": 4.59933948516846,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          -4.0,
+          0.0,
+          -0.25
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_009",
+          "5539add5107c1eee"
+        ]
+      ],
+      "path": "Incoming/Near/FourRebatedWeathergaskets",
+      "range_m_from_actual_street_eye": 4.59802007675171,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          -4.0,
+          0.0,
+          -0.25
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_010",
+          "818cc26362a516b3"
+        ]
+      ],
+      "path": "Incoming/Near/FourRealPaneLights",
+      "range_m_from_actual_street_eye": 4.59937524795532,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          -4.0,
+          0.0,
+          -0.25
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_004",
+          "cb9be36febc210dc"
+        ]
+      ],
+      "path": "Outgoing/Near/PiercedRenderedShell",
+      "range_m_from_actual_street_eye": 4.72495222091675,
+      "world": [
+        [
+          -0.0000000437113882867379,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          -0.0000000437113882867379
+        ],
+        [
+          0.75,
+          0.0,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_005",
+          "61e4e8ef48f132b4"
+        ]
+      ],
+      "path": "Outgoing/Near/TwinWeatherSills",
+      "range_m_from_actual_street_eye": 4.69867753982544,
+      "world": [
+        [
+          -0.0000000437113882867379,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          -0.0000000437113882867379
+        ],
+        [
+          0.75,
+          0.0,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_006",
+          "cb9be36febc210dc"
+        ]
+      ],
+      "path": "Outgoing/Near/OffsetWeatherHeads",
+      "range_m_from_actual_street_eye": 4.73756647109985,
+      "world": [
+        [
+          -0.0000000437113882867379,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          -0.0000000437113882867379
+        ],
+        [
+          0.75,
+          0.0,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_007",
+          "3deab277937c1e91"
+        ]
+      ],
+      "path": "Outgoing/Near/TwinRebatedLiners",
+      "range_m_from_actual_street_eye": 4.6820855140686,
+      "world": [
+        [
+          -0.0000000437113882867379,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          -0.0000000437113882867379
+        ],
+        [
+          0.75,
+          0.0,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_008",
+          "3deab277937c1e91"
+        ]
+      ],
+      "path": "Outgoing/Near/SetbackSashLeaves",
+      "range_m_from_actual_street_eye": 4.68177461624146,
+      "world": [
+        [
+          -0.0000000437113882867379,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          -0.0000000437113882867379
+        ],
+        [
+          0.75,
+          0.0,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_009",
+          "5539add5107c1eee"
+        ]
+      ],
+      "path": "Outgoing/Near/FourRebatedWeathergaskets",
+      "range_m_from_actual_street_eye": 4.68069171905518,
+      "world": [
+        [
+          -0.0000000437113882867379,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          -0.0000000437113882867379
+        ],
+        [
+          0.75,
+          0.0,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_010",
+          "818cc26362a516b3"
+        ]
+      ],
+      "path": "Outgoing/Near/FourRealPaneLights",
+      "range_m_from_actual_street_eye": 4.68180370330811,
+      "world": [
+        [
+          -0.0000000437113882867379,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          -0.0000000437113882867379
+        ],
+        [
+          0.75,
+          0.0,
+          -1.0
+        ]
+      ]
+    }
+  ],
+  "reference_LOD_camera": "CornerEye",
+  "scope": "Godot 4.8 direct headless geometry/material/camera readback, genuine scene. Not game pixels. LOD selection uses actual geometry center and the named eye; fixed selected LOD for all comparison photos."
+}

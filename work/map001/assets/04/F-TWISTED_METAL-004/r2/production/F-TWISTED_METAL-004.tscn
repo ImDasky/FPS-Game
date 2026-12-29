@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="ArrayMesh" path="meshes/SM_URB_Rindle_Near.obj" id="near"]
+[ext_resource type="ArrayMesh" path="meshes/SM_URB_Rindle_Far.obj" id="far"]
+[ext_resource type="Material" path="materials/MAT_URB_Rindle_BowedPainted.tres" id="m"]
+
+[node name="Rindle_BowedPaintedFasciaOffcut" type="Node3D"]
+metadata/revision = "R2 scoped same physical higher-resolution aged enamel and rust contrast, original bowed broad weathered painted architectural fascia offcut"
+metadata/asset_id = "F-TWISTED_METAL-004"
+metadata/use = "Original fictional inert broad bowed painted fascia scrap with actual open curled edge and subtle physical press ripple. No collider or gameplay function."
+
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("near")
+material_override = ExtResource("m")
+visibility_range_end = 2.2
+visibility_range_end_margin = 0.0
+
+[node name="Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("far")
+material_override = ExtResource("m")
+visibility_range_begin = 2.2
+visibility_range_end = 13.0
+visibility_range_begin_margin = 0.0
