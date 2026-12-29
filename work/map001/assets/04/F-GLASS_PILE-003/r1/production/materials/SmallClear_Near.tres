@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" load_steps=5 format=3]
+
+[ext_resource type="Shader" path="../../../../F-GLASS_PILE-002/r4/production/materials/Comber_CloseOptical.gdshader" id="s"]
+[ext_resource type="Texture2D" path="../../../../F-GLASS_PILE-002/r4/production/maps/Comber_Control.png" id="mask"]
+[ext_resource type="Texture2D" path="../../../../F-GLASS_PILE-002/r4/production/maps/Comber_MicroNormalGL.png" id="n"]
+[ext_resource type="Texture2D" path="../maps/SmallClear_actual_caliper.png" id="h"]
+
+[resource]
+resource_name = "Harthfen_SmallClear_Near_shared_project_glazing"
+shader = ExtResource("s")
+shader_parameter/tint_face = Color(0.9, 0.945, 0.928, 1)
+shader_parameter/tint_edge = Color(0.7, 0.84, 0.805, 1)
+shader_parameter/extinction = 0.052
+shader_parameter/surface_data = ExtResource("mask")
+shader_parameter/micro_normal = ExtResource("n")
+shader_parameter/shell_mm = 3.2
+shader_parameter/absorption_per_m = Vector3(14, 5, 10)
+shader_parameter/mesh_caliper = ExtResource("h")
