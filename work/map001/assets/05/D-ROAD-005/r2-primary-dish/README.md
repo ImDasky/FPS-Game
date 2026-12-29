@@ -1,0 +1,7 @@
+# Wickmarsh Lane: limited standing rain · corrected R2
+
+This revision changes **one existing 1 m curb-side casting**, not another asset, not the whole roadway. Small, bounded settlement reaches 7.1 mm. A thin real water mesh is clipped against the registered displaced stone and kept only in the hydraulically connected primary basin. The other five mesh roles per LOD, road/curb envelope, existing grid, stock neighbours, full source images and controller stay unchanged. Water is not a collider. Native contacts follow the underlying real settled stone.
+
+Install on top of the exact R1 prefab: place its production folder at `res://wickmarsh-settled/`. Instance `PF_URB_Wickmarsh_Settled_Gutter.tscn` or the included three-module test assembly, which uses the original stock road at both ends. Do not combine the already instanced R1 assembly with this one at the same position.
+
+The deliberately held first draft contained isolated films in end chamfers; the native bounds gate caught this. The corrected primary has 448/76 wet triangles, 5.12 mm maximum depth, a genuinely horizontal surface, and one physically supported domain per LOD. Two source checks compare each wet triangle with the original dry stone and corrected surface. Included reports show isolated native structural/physics validation, not a GPU, network or complete visual pass. Source Cycles models a slim Fresnel/clear reflection; native Godot uses a simpler transparent PBR surface, so graphical parity is not certified by headless imports.
