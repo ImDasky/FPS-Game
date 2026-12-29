@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-29T18:54Z",
+  "as_of_utc": "2026-12-29T19:19Z",
   "scope": "Private complete source custody and exact original recovery, not GitHub LFS publication or art integration. No paid LFS; exact ordinary files separately published through connector. Some very large ordinary sources remain queued; two Heathwyn donor uploads failed and are recoverable from verified archive. No main changes.",
   "archives": [
     {
@@ -809,36 +809,30 @@
       "verification": "19 member CRC/SHA readback",
       "storage": "OWNER_PRIVATE_LIBRARY",
       "git_lfs_verified": false
+    },
+    {
+      "archive_name": "Westmere R1 exact non-Git source delta",
+      "archive_bytes": 120751475,
+      "sha256": "3e7a403a0e827cf47a4e07d1be15673e39bc641606795034af427105623aafce",
+      "verification": "Fresh exact readback CRC/SHA. All 61 original full archive members accounted: 57 exact Git blobs at b52c6afa2a31f9f226acb02e14df08228188ea7d, 4 exact missing members in verified delta (including editable Blender master, two large height sources, source index). Original ZIP container bytes not durably archived.",
+      "storage": "OWNER_PRIVATE_LIBRARY",
+      "git_lfs_verified": false
+    },
+    {
+      "archive_name": "Exact remaining LFS-held source delta Linton/Rindle/Haverleigh/Fensholm",
+      "archive_bytes": 15985295,
+      "sha256": "49e8d223a208f0e076fb85b859701ad5d2ccf5005713f52d92db2a8a8d5b073a",
+      "verification": "Fresh exact readback; 7 CRC/SHA verified members totaling 18,489,640 original bytes. Linton R1.1 editable, Rindle R2 true Blender and two GLBs, three exact ray arrays.",
+      "storage": "OWNER_PRIVATE_LIBRARY",
+      "git_lfs_verified": false
     }
   ],
   "ordinary_source_verified_today": 2936,
   "ordinary_source_snapshot": "ce02168613b1ec6037c3345ff879c5c422cf6a46",
   "storage_hold": {
-    "actual_reason": "library_storage_limit_exceeded, full Westmere save rejected by 146,353,269 bytes; no deletion or paid storage; new high-volume work paused",
+    "actual_reason": "Owner authorized ten exact redundant archive removals: 159,274,401 logical bytes moved to Trash. Subsequent full Westmere archive rejected by 8,398,950 B; all 61 actual member bodies preserved by exact Git + verified 120,751,475 B delta, and seven other local-only originals preserved in verified 15,985,295 B delta. Estimated remaining 25,315,178 B before other storage changes; no paid LFS. New large production remains paused.",
     "remaining_at_failed_call": 24097629,
-    "unverified_exact_binaries": [
-      {
-        "asset": "Westmere K-CONCRETE-008 R1",
-        "archive_bytes": 170450898,
-        "sha256": "dcac2cc9130953fcc257a03dd04dada38902a7893bb22c3711b762411c330d07",
-        "status": "LOCAL_ONLY exact full original .blend/source archive; compact original source and true 17/17 native reconstruction verified. Prior 8 actual source OBJ tiers, native scenes, runtime maps, source height PNG, plus 13 additional exact original donor maps and matched visual evidence (22,707,040 B) now verified ordinary Git; exact signed height PNG (25,723,141 B) and original 4K donor displacement (39,250,266 B) still local. No exact .blend custody claim."
-      },
-      {
-        "asset": "Rindle F-TWISTED_METAL-004 R2",
-        "exact_native_bytes": 9726372,
-        "status": "LOCAL_ONLY exact R2 .blend and GLBs; 61/61 original R2 ordinary source/native bodies verified Git (incl exact authored maps/near/far/controls); R1 full exact private archive safe."
-      },
-      {
-        "asset": "Linton C-TABLE-006 R1.1",
-        "exact_native_bytes": 6114834,
-        "sha256": "274c8e685dbd400e06a7e315e53a424543ede5bd63e6cc0d047f87330fadb226",
-        "status": "LOCAL_ONLY latest .blend. R1 exact private and all 18/18 ordinary R1.1 delta plus 2/2 cold witness verified Git, proving actual runtime reconstruction."
-      },
-      {
-        "asset": "Haverleigh and Fensholm LFS-tracked native ray arrays",
-        "bytes": 2648434,
-        "status": "LOCAL_ONLY three exact .npz arrays; four original EXRs and two JSON references totaling 17,359,390 B now verified ordinary Git. Full original native sources separately verified private."
-      }
-    ]
+    "unverified_exact_binaries": [],
+    "note": "All four specifically tracked storage-hold risks resolved at original member-body level via verified private custody, not Git LFS. Other historical missing source remains distinct. Full Westmere original ZIP container still local; exact original asset bodies verified across Git plus delta."
   }
 }
