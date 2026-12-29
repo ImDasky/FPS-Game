@@ -40,11 +40,11 @@
   "demo_scenes": 7,
   "baseline_status": {
     "REVIEW_PENDING": 50,
-    "VALIDATING": 82,
+    "VALIDATING": 81,
     "READY": 18,
     "BACKLOG": 741,
     "BLOCKED": 12,
-    "REVISION_REQUIRED": 119,
+    "REVISION_REQUIRED": 120,
     "IN_PROGRESS": 3,
     "INTEGRATED": 42
   },
@@ -89,29 +89,20 @@
     "6": "VFX lighting audio integration"
   },
   "source": "Ben autonomous directive, 2026-12-29 17:32 UTC actual observed status and no new integration; LFS held pending no-charge capacity.",
-  "actual_in_flight": {
-    "02": [
-      "C-TABLE-006 source preservation only"
-    ],
-    "03": [
-      "K-CONCRETE-008 recovery only"
-    ],
-    "05": [
-      "D-METAL_FENCE-003 existing validation only"
-    ]
-  },
+  "actual_in_flight": {},
   "queue_note": "Global storage hold; unstarted dependency-ready work is queued but not running. New large assets prohibited until durable source destination verified. No false agent activity.",
   "execution_hold": {
-    "as_of": "2026-12-29T17:54:44Z",
+    "as_of": "2026-12-29T18:05Z",
     "reason": "Owner Library storage limit exceeded; no new large unbacked binary production. No paid storage/LFS, no deletion. Ordinary preservation and existing native verification only.",
     "required_resolution": "Verified owner-authorized included LFS capacity and persistent secure authorized environment, or available private source storage. Do not auto-evade quota.",
     "agents": {
       "01": "PAUSED_STORAGE",
-      "02": "VALIDATING_RECOVERY_ONLY",
-      "03": "REVIEWING_RECOVERY_ONLY",
+      "02": "PAUSED_STORAGE",
+      "03": "PAUSED_STORAGE",
       "04": "PAUSED_STORAGE",
-      "05": "VALIDATING_EXISTING_ONLY",
+      "05": "PAUSED_STORAGE",
       "06": "PAUSED_STORAGE"
-    }
+    },
+    "maintenance": "Coordinator continuing authorized ordinary Git source preservation only. No new large assets."
   }
 }
