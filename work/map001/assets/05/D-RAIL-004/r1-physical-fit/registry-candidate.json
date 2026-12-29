@@ -1,0 +1,90 @@
+{
+  "asset_id": "D-RAIL-004",
+  "name": "Hollinwick Guide Rail",
+  "category": "D roads and infrastructure; railing modules",
+  "map": "Map001 Urban Conflict 001",
+  "classification": "shared reusable fictional decorative environmental prop modular kit",
+  "description": "Two actual round hollow horizontally spanning tubes, fitted saddle collars, round flange, real standalone start plugs/matching closing post. One original baseline asset with end supporting components.",
+  "source_file_paths": [
+    "source/Hollinwick-Editable.blend",
+    "source/author_hollinwick.py",
+    "source/author_native_prefabs.py",
+    "source/shared-dependencies.json"
+  ],
+  "actual_production_meshes": {
+    "HollinwickPanel-Far.glb": {
+      "bytes": 252372,
+      "sha256": "b1e6df37ab36fba8b9270449e092345864043b9f8cb2af6c726fd192145c41c0"
+    },
+    "HollinwickPanel-Near.glb": {
+      "bytes": 484620,
+      "sha256": "0eaf8ffe3fcbbecbe8b04eef7c01f186ff055c800bbb67b3bf8877bc1612be7c"
+    },
+    "HollinwickStartCaps-Far.glb": {
+      "bytes": 17172,
+      "sha256": "4388ded89306d4db5596ea2f0f13b5a3cce10a42bf44ef88dd957e9718cf4bc1"
+    },
+    "HollinwickStartCaps-Near.glb": {
+      "bytes": 43552,
+      "sha256": "075535b28f4ad4999c1cdcd8da461573b642aeecbd52b07facf89e7ac7b0a2f9"
+    },
+    "HollinwickTerminal-Far.glb": {
+      "bytes": 227744,
+      "sha256": "a721d21192ed4bf41cff6e26fb072f8d29929390ec9aa6984f3d5bc61391c563"
+    },
+    "HollinwickTerminal-Near.glb": {
+      "bytes": 473332,
+      "sha256": "8844bd1cb060fc5d958f5abec7c4d9f1c176d25a5704f49f45cc697613c1790f"
+    }
+  },
+  "prefabs": [
+    "production/PF_URB_HollinwickDoubleTube2m.tscn",
+    "production/PF_URB_HollinwickClosingPost.tscn",
+    "production/PF_URB_HollinwickStartCaps.tscn",
+    "production/PF_Map001_Hollinwick_Original_Sidewalk_Terminals.tscn"
+  ],
+  "actual_native_triangles": {
+    "PanelFar": 3350,
+    "PanelNear": 7068,
+    "StartCapsFar": 232,
+    "StartCapsNear": 568,
+    "TerminalFar": 3006,
+    "TerminalNear": 6676
+  },
+  "native_assembly_units": "Godot Y-up metres; module repeat +2m X; decorative native art top ~0.951m, physical post socket closures authored",
+  "collision": "simplified static inert art proxy only; starter caps no separate collider, two actual stock path walks verified",
+  "LOD": "Near/Far true meshes, 16m exclusive cutoff; actual projection checks 36 sample pairs, no measured GPU performance",
+  "destruction_compatibility": "Not implemented; inert static decorative art only",
+  "shared_original_source_dependencies": "source/shared-dependencies.json",
+  "validation": "204/204 in 2 Godot hosts; actual direct GLB tests and separate source cold reopen pass",
+  "internal_review_state": "REVISION_REQUIRED, no scored independent overall art review",
+  "preview_paths": [
+    "previews/corrected-stock/01-actual-assembled-double-tube.jpg",
+    "previews/Hollinwick-actual-native-source-review.jpg"
+  ],
+  "licensing_provenance": "Original project-authored visual geometry and existing original registered authored K-METAL-001 zinc texture resource (not scanned metal). Existing authentic Concrete040 stock receiver visual photos reused, exact paths pinned.",
+  "source_registry_and_usage": "README.md",
+  "producing_specialist": "World/infrastructure agent",
+  "review_status": "Scoped self inspection, independent whole visual pending; parent production branch publication only, no main",
+  "revision_history": [
+    "R1 initial Far too heavy",
+    "R1 optimized initial flange four zero-area native triangles found by independent proof",
+    "R1 physical fit actual bore cutter rotated and coincident vertices merged; native and source proofs passed",
+    "Optical original stock bare material slot issue identified; corrected actual original GLB primitive PBR renderer"
+  ],
+  "source_private_custody": {
+    "library_id": "libfile_9ed7c132d1f081918839bd74ec5f9bfa",
+    "actual_archive_bytes": 2222300,
+    "actual_archive_sha256": "932263655636338d63484bd4b108a6a5637ca131e3001d055673c1364d739d0b",
+    "fresh_all_58_actual_member_bodies_verified": true,
+    "whole_original_actual_editable_and_six_native_models_cold_recovered": true,
+    "not_git_lfs": true
+  },
+  "primary_review": {
+    "library_id": "libfile_918916549440819194bb55cf784d2d74",
+    "actual_bytes": 262870,
+    "actual_sha256": "931058ba34fe7820729c224f6b97c13dd21ca6c7a1392aa85505b621a42076b9",
+    "fresh_exact_preview_readback": true
+  },
+  "remaining_blocker": "Whole environment art independent grade, native GPU/performance/material context; actual source and native validation complete scoped candidate. No integrated count."
+}

@@ -1,0 +1,50 @@
+{
+  "scope": "Actual source CPU matched clay and true planar negative. Gray both with all PBR maps disabled. Source relief visually subtle but actual triangle depth independently measured. Not whole AAA pass.",
+  "primary_visual": {
+    "path": "previews/Fenbridge-R1-actual-physical-scar-and-material-held-review.jpg",
+    "sha256": "68d843d3202ca759660dcd3ad85c8537477c933aeb98b1bce9a7c72a468c7e97",
+    "bytes": 119955
+  },
+  "matched_luma_diagnostics": [
+    {
+      "view_pair": [
+        "03-matched-real-clay-no-maps.jpg",
+        "04-matched-flat-negative.jpg"
+      ],
+      "pixels": 402800,
+      "abs_luma_gt_1": 128185,
+      "max_abs_luma": 37,
+      "mean_abs_luma": 1.4089175769612712,
+      "scope": "Decoded JPEG luma only; not geometric metrology or renderer performance."
+    },
+    {
+      "view_pair": [
+        "08-measured-scar-real-gray.jpg",
+        "09-measured-scar-flat-gray-control.jpg"
+      ],
+      "pixels": 288000,
+      "abs_luma_gt_1": 177000,
+      "max_abs_luma": 49,
+      "mean_abs_luma": 3.0607847222222224,
+      "scope": "Decoded JPEG luma only; not geometric metrology or renderer performance."
+    }
+  ],
+  "source_preview_inputs": [
+    {
+      "file": "01-actual-player-eye.jpg",
+      "sha256": "0bd70c7195d0b7346ffd3aec003dcb3adf7e4b9f7eb07018ddb987b98e42d1ec"
+    },
+    {
+      "file": "07-measured-scar-pbr.jpg",
+      "sha256": "a72e30a7bae96a2c35da45322f3f408ece737a2491595757a634f8300492fc40"
+    },
+    {
+      "file": "08-measured-scar-real-gray.jpg",
+      "sha256": "14195c207628b9dfa409b4ecb649261c4eb1b25d8e1ad5fc019ef7cdea027655"
+    },
+    {
+      "file": "09-measured-scar-flat-gray-control.jpg",
+      "sha256": "f3058c12de3a322a5e9b3a4a6626b88c43a3dcd1d5998e5100d9e6b49923b03f"
+    }
+  ]
+}

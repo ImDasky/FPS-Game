@@ -1,0 +1,16 @@
+[gd_scene load_steps=5 format=3]
+[ext_resource type="PackedScene" path="res://hollinwick/HollinwickTerminal-Near.glb" id="near"]
+[ext_resource type="PackedScene" path="res://hollinwick/HollinwickTerminal-Far.glb" id="far"]
+[ext_resource type="Script" path="res://hollinwick/hollinwick_lod.gd" id="script"]
+[sub_resource type="BoxShape3D" id="art_proxy"]
+size = Vector3(0.068, 0.951, 0.068)
+[node name="HollinwickTerminal" type="Node3D"]
+script = ExtResource("script")
+[node name="Near" parent="." instance=ExtResource("near")]
+[node name="Far" parent="." instance=ExtResource("far")]
+[node name="SimplifiedStaticArtCollider" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="Shape" type="CollisionShape3D" parent="SimplifiedStaticArtCollider"]
+position = Vector3(0, 0.4755, 0)
+shape = SubResource("art_proxy")

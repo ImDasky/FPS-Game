@@ -1,0 +1,8 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="PackedScene" path="res://hollinwick/HollinwickStartCaps-Near.glb" id="near"]
+[ext_resource type="PackedScene" path="res://hollinwick/HollinwickStartCaps-Far.glb" id="far"]
+[ext_resource type="Script" path="res://hollinwick/hollinwick_lod.gd" id="script"]
+[node name="HollinwickStartCaps" type="Node3D"]
+script = ExtResource("script")
+[node name="Near" parent="." instance=ExtResource("near")]
+[node name="Far" parent="." instance=ExtResource("far")]

@@ -1,0 +1,74 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="cast"]
+[ext_resource type="Material" path="res://MAT_URB_Brick_Aged_001.tres" id="brick"]
+[ext_resource type="Material" path="res://MAT_URB_Plaster_Painted_001.tres" id="plaster"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-CORNER-005/Kingswell/SM_URB_KingswellStructuralCore_005.obj" id="Core"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-CORNER-005/Kingswell/SM_URB_KingswellPlasterNear_005.obj" id="PlasterNear"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-CORNER-005/Kingswell/SM_URB_KingswellPlasterFar_005.obj" id="PlasterFar"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-CORNER-005/Kingswell/SM_URB_KingswellCastTopTermination_005.obj" id="TopTrim"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-CORNER-005/Kingswell/SM_URB_KingswellRealMortarJoints_005.obj" id="Mortar"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-CORNER-005/Kingswell/SM_URB_KingswellIndividualBrickNear_005.obj" id="BrickNear"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-CORNER-005/Kingswell/SM_URB_KingswellIndividualBrickFar_005.obj" id="BrickFar"]
+[sub_resource type="BoxShape3D" id="ColFrontWing"]
+size = Vector3(0.535,3,0.25)
+[sub_resource type="BoxShape3D" id="ColFrontPier"]
+size = Vector3(0.483,3,0.268)
+[sub_resource type="BoxShape3D" id="ColSidePier"]
+size = Vector3(0.268,3,0.215)
+[sub_resource type="BoxShape3D" id="ColSideWing"]
+size = Vector3(0.25,3,0.535)
+
+[node name="KingswellConvexBondCorner005" type="Node3D"]
+metadata/asset_id = "A-CORNER-005"
+metadata/scope = "1m orthogonal corner, actual physical convex masonry setback and soldier course; 250mm full-depth sockets; static installed envelope; brick seams decorative."
+[node name="Visual" type="Node3D" parent="."]
+
+[node name="Core" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("Core")
+material_override = ExtResource("cast")
+
+[node name="PlasterNear" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("PlasterNear")
+material_override = ExtResource("plaster")
+visibility_range_end = 7.0
+
+[node name="PlasterFar" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("PlasterFar")
+material_override = ExtResource("plaster")
+visibility_range_begin = 7.0
+
+[node name="TopTrim" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("TopTrim")
+material_override = ExtResource("cast")
+
+[node name="Mortar" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("Mortar")
+material_override = ExtResource("brick")
+
+[node name="BrickNear" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("BrickNear")
+material_override = ExtResource("brick")
+visibility_range_end = 4.0
+
+[node name="BrickFar" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("BrickFar")
+material_override = ExtResource("brick")
+visibility_range_begin = 4.0
+
+[node name="InstalledEnvelope" type="StaticBody3D" parent="."]
+
+[node name="FrontWing" type="CollisionShape3D" parent="InstalledEnvelope"]
+shape = SubResource("ColFrontWing")
+position = Vector3(0.2675,1.5,-0.125)
+
+[node name="FrontPier" type="CollisionShape3D" parent="InstalledEnvelope"]
+shape = SubResource("ColFrontPier")
+position = Vector3(0.7765,1.5,-0.116)
+
+[node name="SidePier" type="CollisionShape3D" parent="InstalledEnvelope"]
+shape = SubResource("ColSidePier")
+position = Vector3(0.884,1.5,-0.3575)
+
+[node name="SideWing" type="CollisionShape3D" parent="InstalledEnvelope"]
+shape = SubResource("ColSideWing")
+position = Vector3(0.875,1.5,-0.7325)

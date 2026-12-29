@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" load_steps=7 format=3]
+[ext_resource type="Shader" path="Brindle_FilmShared.gdshader" id="s"]
+[ext_resource type="Texture2D" path="../../../../../03/K-PLASTIC-004/r3/production/TEX_URB_RibbedGraphite_004_BaseColor.png" id="pig"]
+[ext_resource type="Texture2D" path="../../../../../03/K-PLASTIC-004/r3/production/TEX_URB_RibbedGraphite_004_NormalGL_Micro.png" id="skin"]
+[ext_resource type="Texture2D" path="../../../../../03/K-PLASTIC-003/production/TEX_URB_MouldLay_003_Roughness.png" id="lay"]
+[ext_resource type="Texture2D" path="../../../../../03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_BaseColor.png" id="dust"]
+[ext_resource type="Texture2D" path="../maps/Brindle_ActualFoldContact.png" id="shape"]
+[resource]
+resource_name = "Brindle shared graphite folded film actual contact wear"
+shader = ExtResource("s")
+shader_parameter/pigment = ExtResource("pig")
+shader_parameter/skin_micro = ExtResource("skin")
+shader_parameter/laid_roughness = ExtResource("lay")
+shader_parameter/floor_dust = ExtResource("dust")
+shader_parameter/actual_fold_contact = ExtResource("shape")

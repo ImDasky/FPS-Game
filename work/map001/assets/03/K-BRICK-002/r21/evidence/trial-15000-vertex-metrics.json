@@ -1,0 +1,186 @@
+{
+  "asset": "K-BRICK-002 Tallowick R2.1 optimized localized cell 1,1",
+  "scope": "One existing 0.5m hero cell, same absolute physical depth/registered photo maps and actual R2 contour samples, same exact 480 perimeter position/UV/normal; only interior topology revised. All other R1 meshes/materials/LOD ranges exact. Adaptive shifted source grid residual, active physical LOD not screen performance claim.",
+  "original_r1_near_sha256": "001b834b0e73125bc94f9103202183f614f73665dfdb9f2156821202355974fb",
+  "exact_r2_prior_near_sha256": "b1b9fe67106f5729955af642242b1915ea24cd38d751b26cc6f39dbc5ca71bf8",
+  "new_actual_near_sha256": "431d00a6b31b135b1a6dadf70d42efed4ad5f6ce84f630ac94194dbfa763bdc3",
+  "source_calibration_mm_per_unit": 2.666666567325592,
+  "source_height_range_mm": [
+    -2.068262815475464,
+    0.41757628321647644
+  ],
+  "source_original_height_sha256": "42ad06210720643af9dd2fe85b3a49dadceb5ab047d91da4f5c5419b3867e2f9",
+  "all_shared_runtime_material_maps_unchanged": {
+    "TEX_Tallowick_ResidualNormalGL.png": "509c08b2694a360e5547691b48c694ba8de2040526effc014485ff8c25ac54cf",
+    "brown_brick_02_diff_2k.jpg": "3571224a3600ae2b22d32d091ca002f6074c11206b803caa9f532a3f9d943c3d",
+    "brown_brick_02_nor_gl_2k.jpg": "5c8a91f2b086c67f83b6149977d6e0e0aa3d4a8c3bafd4c6109ec48094528772",
+    "brown_brick_02_disp_2k.png": "42ad06210720643af9dd2fe85b3a49dadceb5ab047d91da4f5c5419b3867e2f9",
+    "brown_brick_02_arm_2k.jpg": "00ff00aba0c5e179556d0f940e4f4b490f1f9a0efdca6e01d5de1986496d1ca0"
+  },
+  "actual_source_contour_tracks": [
+    {
+      "raw_source_depth_level": 0.34,
+      "requested_spacing_mm": 2.7,
+      "actual_paths_kept": 13,
+      "candidate_sample_count": 1754,
+      "actual_curve_length_with_halo_mm": 4799.679250022985
+    },
+    {
+      "raw_source_depth_level": 0.48,
+      "requested_spacing_mm": 2.4,
+      "actual_paths_kept": 13,
+      "candidate_sample_count": 1916,
+      "actual_curve_length_with_halo_mm": 4676.650366871032
+    },
+    {
+      "raw_source_depth_level": 0.62,
+      "requested_spacing_mm": 2.7,
+      "actual_paths_kept": 15,
+      "candidate_sample_count": 1768,
+      "actual_curve_length_with_halo_mm": 4819.91490916929
+    }
+  ],
+  "vertex_roles": {
+    "R1-exact-border": 480,
+    "actual-isohypse-0.34": 1750,
+    "actual-isohypse-0.48": 1912,
+    "actual-isohypse-0.62": 1750,
+    "edge-support": 454,
+    "source-aware-residual-adaptive": 4249,
+    "structured-interior": 4405
+  },
+  "actual_near_vertices": [
+    22000,
+    15000
+  ],
+  "actual_near_triangles": [
+    43518,
+    29518
+  ],
+  "triangle_reduction_fraction": 0.32170596075187274,
+  "r21_actual_tile_near_triangles": 55072,
+  "all_far_triangles_unchanged": 8072,
+  "copied_actual_R1_R2_boundary_positions_UV_normals_exact": 480,
+  "actual_mesh_shape_quality": {
+    "R1": {
+      "p50_longest_edge_over_min_altitude": 2.312501429689134,
+      "p95": 5.285718159998141,
+      "max": 11.12501477502564,
+      "max_edge_mm": 25.08665758703033,
+      "min_projected_area_mm2": 2.1701319444498592
+    },
+    "R2": {
+      "p50_longest_edge_over_min_altitude": 2.0,
+      "p95": 2.9645518121872914,
+      "max": 6.148148148148529,
+      "max_edge_mm": 6.21498463686768,
+      "min_projected_area_mm2": 0.2881745632000138
+    },
+    "R21": {
+      "p50_longest_edge_over_min_altitude": 2.0,
+      "p95": 3.746119018885651,
+      "max": 8.627548209367976,
+      "max_edge_mm": 10.040916292849168,
+      "min_projected_area_mm2": 0.2881745632000137
+    }
+  },
+  "independent_offgrid_2400_actual_triangle_errors": {
+    "R1": {
+      "rms_mm": 0.10139696904749912,
+      "p50_mm": 0.04811509004520953,
+      "p95_mm": 0.2122534793867701,
+      "max_mm": 0.6545447774408983
+    },
+    "R2": {
+      "rms_mm": 0.042827490959447934,
+      "p50_mm": 0.0249256914768115,
+      "p95_mm": 0.08968266954287765,
+      "max_mm": 0.19725591281456814
+    },
+    "R21": {
+      "rms_mm": 0.04872941871843466,
+      "p50_mm": 0.028271492353937347,
+      "p95_mm": 0.09820203393840235,
+      "max_mm": 0.25247608304043256
+    }
+  },
+  "withheld_source_lip_offset_actual_triangle_errors": {
+    "pairs": 2176,
+    "R1": {
+      "rms_mm": 0.1614096642534919,
+      "p50_mm": 0.08673898384179923,
+      "p95_mm": 0.33923054939196495,
+      "max_mm": 0.8582328135784261
+    },
+    "R2": {
+      "rms_mm": 0.04219610020643997,
+      "p50_mm": 0.024422722652461926,
+      "p95_mm": 0.08434936067211002,
+      "max_mm": 0.2181356743151261
+    },
+    "R21": {
+      "rms_mm": 0.04236545553168083,
+      "p50_mm": 0.02482189756690084,
+      "p95_mm": 0.08712735471286058,
+      "max_mm": 0.17533515732356814
+    }
+  },
+  "new_4800_scrambled_offgrid_actual_triangle_errors": {
+    "R2": {
+      "rms_mm": 0.04173785260828527,
+      "p50_mm": 0.023126000500593435,
+      "p95_mm": 0.0865227381881876,
+      "max_mm": 0.2018265024927497
+    },
+    "R21": {
+      "rms_mm": 0.048342659355774927,
+      "p50_mm": 0.028146876102201457,
+      "p95_mm": 0.10215776730506676,
+      "max_mm": 0.22615023605959772
+    }
+  },
+  "new_independent_0p53mm_lip_offset_actual_triangle_errors": {
+    "pairs": 1554,
+    "R2": {
+      "rms_mm": 0.03486590750053411,
+      "p50_mm": 0.02041499418611553,
+      "p95_mm": 0.06820139529391957,
+      "max_mm": 0.165959878149966
+    },
+    "R21": {
+      "rms_mm": 0.03459027139780312,
+      "p50_mm": 0.020984274484810578,
+      "p95_mm": 0.06825836829127407,
+      "max_mm": 0.12875263573276008
+    }
+  },
+  "training_history": [
+    {
+      "vertices": 10751,
+      "training_abs_error_p95_mm": 0.19024611968689883,
+      "training_lip_p95_mm": 0.10822304949787998
+    },
+    {
+      "vertices": 12001,
+      "training_abs_error_p95_mm": 0.1418127817455922,
+      "training_lip_p95_mm": 0.0872963166555284
+    },
+    {
+      "vertices": 13251,
+      "training_abs_error_p95_mm": 0.11707117792596425,
+      "training_lip_p95_mm": 0.0820062504997902
+    },
+    {
+      "vertices": 14501,
+      "training_abs_error_p95_mm": 0.10373898131597104,
+      "training_lip_p95_mm": 0.07561995239189018
+    },
+    {
+      "vertices": 15000,
+      "training_abs_error_p95_mm": 0.09905602747282827,
+      "training_lip_p95_mm": 0.07392154950039866
+    }
+  ],
+  "training_source_only": "Shifted 1.65 mm grid and source gradient weighting; held evaluation probes never inserted deliberately. Final check includes same R2 historic probes plus fresh independent scrambled/arc probes.",
+  "scope_limit": "Exact maps and actual R2 physical contour samples unchanged, only adaptive triangle topology/actual geometric normals. One localized 0.25m\u00b2 patch. Whole visual/performance remains held until independent evaluation."
+}
