@@ -1,0 +1,88 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-WINDOW_FRAME-003/Holbeck/PF_URB_HolbeckTwinCasementFrame_003.tscn" id="frame"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-WINDOW_FRAME-003/Holbeck/SM_URB_HolbeckFixtureReceiverMasonry_003.obj" id="masonry"]
+[ext_resource type="Material" path="res://MAT_URB_Plaster_Painted_001.tres" id="plaster"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-INT-003/PF_URB_ServiceRoom_Logbook_Alcove_003.tscn" id="wall"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-FLOOR-001/PF_URB_Rowan_Parquet_Baked_2m_001.tscn" id="floor"]
+[ext_resource type="PackedScene" path="res://Map001/Props/C-TABLE-005/PF_ElsenWritingTable.tscn" id="desk"]
+[ext_resource type="PackedScene" path="res://Map001/Props/C-CHAIR-003/PF_IdraOccasionalChair.tscn" id="chair"]
+[node name="HolbeckActualOpeningFixture" type="Node3D"]
+[node name="Frame" parent="." instance=ExtResource("frame")]
+[node name="DiagnosticMasonry" type="MeshInstance3D" parent="."]
+mesh = ExtResource("masonry")
+material_override = ExtResource("plaster")
+
+[node name="WindowEye" type="Camera3D" parent="."]
+position = Vector3(0.99,0.73,1.65)
+rotation = Vector3(-0.022802236,0.224234751,0)
+fov = 44
+near = 0.025
+far = 50.0
+
+[node name="RebateEye" type="Camera3D" parent="."]
+position = Vector3(0.14,0.72,0.24)
+rotation = Vector3(0.205157926,0.249304519,0)
+fov = 48
+near = 0.025
+far = 50.0
+
+[node name="InnerEye" type="Camera3D" parent="."]
+position = Vector3(0.95,0.7,-1.04)
+rotation = Vector3(0.068674824,2.748313249,0)
+fov = 56
+near = 0.025
+far = 50.0
+
+[node name="MullionEye" type="Camera3D" parent="."]
+position = Vector3(0.78,0.71,0.31)
+rotation = Vector3(0.024035985,0.447519975,0)
+fov = 44
+near = 0.025
+far = 50.0
+
+[node name="WholeEye" type="Camera3D" parent="."]
+position = Vector3(0.72,0.72,2.4)
+rotation = Vector3(-0.044578517,0.048682576,0)
+fov = 44
+near = 0.025
+far = 50.0
+
+[node name="StreetSun" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.32,0.80,0)
+shadow_enabled = true
+
+[node name="ExistingRearPartition" parent="." instance=ExtResource("wall")]
+position = Vector3(-0.4, -0.86, -2.2)
+rotation = Vector3(0, 0, 0)
+
+[node name="ExistingRearPartitionLeft" parent="." instance=ExtResource("wall")]
+position = Vector3(-2.4, -0.86, -2.2)
+rotation = Vector3(0, 0, 0)
+
+[node name="ExistingRearPartitionRight" parent="." instance=ExtResource("wall")]
+position = Vector3(1.6, -0.86, -2.2)
+rotation = Vector3(0, 0, 0)
+
+[node name="ExistingLeftReturn" parent="." instance=ExtResource("wall")]
+position = Vector3(-0.7, -0.86, -0.25)
+rotation = Vector3(0, 1.57079632679, 0)
+
+[node name="ExistingRightReturn" parent="." instance=ExtResource("wall")]
+position = Vector3(1.78, -0.86, -2.25)
+rotation = Vector3(0, -1.57079632679, 0)
+
+[node name="ExistingRowanFloor" parent="." instance=ExtResource("floor")]
+position = Vector3(-0.4, -0.86, -2.2)
+rotation = Vector3(0, 0, 0)
+
+[node name="ExistingRowanFloorLeft" parent="." instance=ExtResource("floor")]
+position = Vector3(-2.4, -0.86, -2.2)
+rotation = Vector3(0, 0, 0)
+
+[node name="ExistingElsenDesk" parent="." instance=ExtResource("desk")]
+position = Vector3(0.34, -0.86, -1.58)
+rotation = Vector3(0, 0, 0)
+
+[node name="ExistingIdraChair" parent="." instance=ExtResource("chair")]
+position = Vector3(0.9, -0.86, -1.0)
+rotation = Vector3(0, 3.141592653, 0)
