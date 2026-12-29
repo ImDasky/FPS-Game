@@ -1,0 +1,16 @@
+[gd_scene load_steps=5 format=3]
+[ext_resource type="PackedScene" path="res://larkspur/LarkspurTerminalPost-Near.glb" id="near"]
+[ext_resource type="PackedScene" path="res://larkspur/LarkspurTerminalPost-Far.glb" id="far"]
+[ext_resource type="Script" path="res://larkspur/larkspur_lod.gd" id="s"]
+[sub_resource type="BoxShape3D" id="player_fixture"]
+size = Vector3(0.048, 0.966, 0.048)
+[node name="LarkspurTerminalPost" type="Node3D"]
+script = ExtResource("s")
+[node name="Near" parent="." instance=ExtResource("near")]
+[node name="Far" parent="." instance=ExtResource("far")]
+[node name="SimplifiedStaticPlayerBarrier" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="Shape" type="CollisionShape3D" parent="SimplifiedStaticPlayerBarrier"]
+position = Vector3(0, 0.483, 0)
+shape = SubResource("player_fixture")
