@@ -1,0 +1,43 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "pass": true,
+      "test": "standalone authentic tile dielectric"
+    },
+    {
+      "detail": "11",
+      "pass": true,
+      "test": "runtime actual 2K mip chain res://deep/cold/renamed/art/TEX_Bramwell_R21_Albedo.png"
+    },
+    {
+      "detail": "16777216",
+      "pass": true,
+      "test": "native runtime level-zero exact revised photo res://deep/cold/renamed/art/TEX_Bramwell_R21_Albedo.png"
+    },
+    {
+      "detail": "11",
+      "pass": true,
+      "test": "runtime actual 2K mip chain res://deep/cold/renamed/art/TEX_Bramwell_R21_NormalGL.png"
+    },
+    {
+      "detail": "16777216",
+      "pass": true,
+      "test": "native runtime level-zero exact revised photo res://deep/cold/renamed/art/TEX_Bramwell_R21_NormalGL.png"
+    },
+    {
+      "detail": "11",
+      "pass": true,
+      "test": "runtime actual 2K mip chain res://deep/cold/renamed/art/TEX_Bramwell_R21_ORM.png"
+    },
+    {
+      "detail": "16777216",
+      "pass": true,
+      "test": "native runtime level-zero exact revised photo res://deep/cold/renamed/art/TEX_Bramwell_R21_ORM.png"
+    }
+  ],
+  "engine": "4.8-stable (official)",
+  "passed": 7,
+  "scope": "Actual imported native material textures/mips/level-zero; not GPU render",
+  "total": 7
+}
