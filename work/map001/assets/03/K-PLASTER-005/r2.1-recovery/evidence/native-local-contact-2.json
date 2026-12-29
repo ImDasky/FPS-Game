@@ -1,0 +1,26 @@
+{
+  "actual_new_close_vertices": 11783,
+  "bad_outside": 0,
+  "checks": {
+    "all 19 original geometry and material resources untouched and shared": true,
+    "close skin has actual subcentimetre samples, no new vertices leaked outside footprint": true,
+    "gap-free 0.85 to 2.8m range progression on same authored camera-distance box": true,
+    "new core indexed mesh is present and all nine original farther LODs remain in scene": true,
+    "new sibling optional scene and one extra optical local tier, no collider or change globally": true,
+    "no changed color, roughness, micro normal or material between arms": true,
+    "original contacts match at all 300 true perimeter vertices": true,
+    "unit moved only inside declared close ellipse; geometry actually changes in both directions": true
+  },
+  "engine": "4.8-stable (official)",
+  "failed": [],
+  "native_peak_moved_old_vertex_mm": 0.333875417709351,
+  "old_vertices_moved_over_0p04mm": [
+    245,
+    239
+  ],
+  "original_mesh_material_pairs": 19,
+  "outside_old_vertices_unchanged": 4322,
+  "passed": 8,
+  "registered_edges_unchanged": 300,
+  "total": 8
+}
