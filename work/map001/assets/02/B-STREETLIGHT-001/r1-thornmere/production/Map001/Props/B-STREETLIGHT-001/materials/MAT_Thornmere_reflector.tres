@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" load_steps=4 format=3]
+[ext_resource type="Texture2D" path="res://Map001/Props/B-STREETLIGHT-001/textures/Thornmere_OffwhitePressedReflector_BaseColor.png" id="BaseColor"]
+[ext_resource type="Texture2D" path="res://Map001/Props/B-STREETLIGHT-001/textures/Thornmere_OffwhitePressedReflector_Roughness.png" id="Roughness"]
+[ext_resource type="Texture2D" path="res://Map001/Shared/RegisteredFinishes/CivicStreetFinishes/Fenwick_enamel_NormalGL.png" id="NormalGL"]
+[resource]
+resource_name = "Warm off-white pressed hood interior"
+albedo_color = Color(1, 1, 1, 1)
+albedo_texture = ExtResource("BaseColor")
+metallic = 0
+metallic_specular = 0.41
+roughness = 1
+normal_enabled = true
+normal_texture = ExtResource("NormalGL")
+normal_scale = 0.24
+roughness_texture = ExtResource("Roughness")
+roughness_texture_channel = 0
+texture_filter = 5
