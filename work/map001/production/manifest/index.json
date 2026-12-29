@@ -39,46 +39,35 @@
   "additional_assemblies": 87,
   "demo_scenes": 7,
   "baseline_status": {
-    "REVIEW_PENDING": 50,
-    "VALIDATING": 81,
-    "READY": 18,
-    "BACKLOG": 741,
+    "REVISION_REQUIRED": 126,
     "BLOCKED": 12,
-    "REVISION_REQUIRED": 120,
-    "IN_PROGRESS": 3,
+    "VALIDATING": 81,
+    "BACKLOG": 741,
+    "IN_PROGRESS": 6,
+    "REVIEW_PENDING": 51,
+    "READY": 8,
     "INTEGRATED": 42
   },
   "ready_queues": {
     "01": [
-      "R-LIGHT-002",
-      "A-INT-008",
-      "A-CORNER-005"
+      "R-LIGHT-002"
     ],
     "02": [
-      "B-TRASH_CAN_DUMPSTER-005",
-      "B-STREETLIGHT-003",
       "B-TRASH_CAN_DUMPSTER-006",
       "B-STREET_SIGN-001"
     ],
     "03": [
-      "K-BRICK-002",
       "K-ASPHALT-003"
     ],
     "04": [
-      "F-GLASS_PILE-003",
-      "F-TRASH_BAG-004",
       "F-CAN_BOTTLE-005"
     ],
     "05": [
-      "D-ROAD_CURVE-002",
       "D-ROAD_CURVE-004",
       "D-RAIL-004",
       "D-INTERSECTION-004"
     ],
-    "06": [
-      "M-FIRE-002",
-      "M-DESTRUCTION_DUST-001"
-    ]
+    "06": []
   },
   "roles": {
     "1": "Architecture",
@@ -91,52 +80,52 @@
   "source": "Ben autonomous directive, 2026-12-29 17:32 UTC actual observed status and no new integration; LFS held pending no-charge capacity.",
   "actual_in_flight": {
     "01": {
-      "asset_id": "A-INT-008",
+      "asset_id": "A-CORNER-005",
       "execution_state": "ACTUALLY_WORKING",
-      "observed": "2026-12-29T19:39Z",
-      "source_capacity_limit_bytes": 20000000,
-      "preview_limit_bytes": 2000000
+      "observed": "2026-12-29T20:00Z",
+      "source_capacity_limit_bytes": 8000000,
+      "preview_limit_bytes": 1000000
     },
     "02": {
-      "asset_id": "B-TRASH_CAN_DUMPSTER-005",
+      "asset_id": "B-STREETLIGHT-003",
       "execution_state": "ACTUALLY_WORKING",
-      "observed": "2026-12-29T19:39Z",
-      "source_capacity_limit_bytes": 20000000,
-      "preview_limit_bytes": 2000000
+      "observed": "2026-12-29T20:00Z",
+      "source_capacity_limit_bytes": 10000000,
+      "preview_limit_bytes": 1000000
     },
     "03": {
-      "asset_id": "K-BRICK-002",
+      "asset_id": "K-BRICK-002 R2",
       "execution_state": "ACTUALLY_WORKING",
-      "observed": "2026-12-29T19:39Z",
-      "source_capacity_limit_bytes": 20000000,
-      "preview_limit_bytes": 2000000
+      "observed": "2026-12-29T20:00Z",
+      "source_capacity_limit_bytes": 7000000,
+      "preview_limit_bytes": 1000000
     },
     "04": {
-      "asset_id": "F-GLASS_PILE-003",
+      "asset_id": "F-TRASH_BAG-004",
       "execution_state": "ACTUALLY_WORKING",
-      "observed": "2026-12-29T19:39Z",
-      "source_capacity_limit_bytes": 20000000,
-      "preview_limit_bytes": 2000000
+      "observed": "2026-12-29T20:00Z",
+      "source_capacity_limit_bytes": 8000000,
+      "preview_limit_bytes": 1000000
     },
     "05": {
-      "asset_id": "D-ROAD_CURVE-002",
+      "asset_id": "D-ROAD_CURVE-002 R2.1",
       "execution_state": "ACTUALLY_WORKING",
-      "observed": "2026-12-29T19:39Z",
-      "source_capacity_limit_bytes": 20000000,
-      "preview_limit_bytes": 2000000
+      "observed": "2026-12-29T20:00Z",
+      "source_capacity_limit_bytes": 10000000,
+      "preview_limit_bytes": 1000000
     },
     "06": {
-      "asset_id": "M-FIRE-002",
+      "asset_id": "M-DESTRUCTION_DUST-001 R2",
       "execution_state": "ACTUALLY_WORKING",
-      "observed": "2026-12-29T19:39Z",
-      "source_capacity_limit_bytes": 20000000,
-      "preview_limit_bytes": 2000000
+      "observed": "2026-12-29T20:00Z",
+      "source_capacity_limit_bytes": 7000000,
+      "preview_limit_bytes": 1000000
     }
   },
-  "queue_note": "Six running observed; one bounded task each, no duplicate full packages, all previous asset acceptance counts unchanged until actual review.",
+  "queue_note": "Six live workers as observed; exact held/review revisions preserved, no integration claim; future assignments require bounded storage and explicit dependency readiness. Refill after source custody check.",
   "execution_hold": {
-    "as_of": "2026-12-29T19:39Z",
-    "reason": "Unrestricted high-volume production remains held. Owner-approved consolidation restored estimated 400 MB, all explicitly tracked at-risk sources backed up. Six actual workers restarted for one bounded task each.",
+    "as_of": "2026-12-29T20:00Z",
+    "reason": "Bounded production continues; first wave actual unique source archives/evidence verified, no high-volume duplicate back-ups. Full continuous production storage still limited until Debian connected.",
     "state": "BOUNDED_RESUME",
     "estimated_available_bytes": 400612168,
     "per_agent_new_private_delta_cap_bytes": 20000000,
