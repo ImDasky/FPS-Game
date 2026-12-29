@@ -41,8 +41,8 @@
   "baseline_status": {
     "REVIEW_PENDING": 46,
     "VALIDATING": 85,
-    "READY": 15,
-    "BACKLOG": 756,
+    "READY": 30,
+    "BACKLOG": 741,
     "BLOCKED": 10,
     "REVISION_REQUIRED": 107,
     "IN_PROGRESS": 6,
@@ -52,29 +52,44 @@
     "01": [
       "A-WALL-011",
       "A-WINDOW_FRAME-004",
-      "R-LIGHT-002"
+      "R-LIGHT-002",
+      "A-INT-008",
+      "A-CORNER-005"
     ],
     "02": [
       "B-TRASH_CAN_DUMPSTER-005",
       "B-STREETLIGHT-003",
-      "C-TABLE-006"
+      "C-TABLE-006",
+      "B-TRASH_CAN_DUMPSTER-006",
+      "B-STREET_SIGN-001"
     ],
     "03": [
       "K-CONCRETE-007",
       "K-CONCRETE-008",
-      "K-STONE-005"
+      "K-STONE-005",
+      "K-BRICK-002",
+      "K-ASPHALT-003"
     ],
     "04": [
       "F-TWISTED_METAL-003",
-      "F-TWISTED_METAL-004"
+      "F-TWISTED_METAL-004",
+      "F-GLASS_PILE-003",
+      "F-TRASH_BAG-004",
+      "F-CAN_BOTTLE-005"
     ],
     "05": [
       "D-ROAD_CURVE-002",
       "D-ROAD_CURVE-004",
-      "D-RAIL-004"
+      "D-RAIL-004",
+      "D-INTERSECTION-004",
+      "D-METAL_FENCE-003"
     ],
     "06": [
-      "M-FLOATING_DUST-005"
+      "M-FLOATING_DUST-005",
+      "M-SMOKE-006",
+      "M-FIRE-001",
+      "M-FIRE-002",
+      "M-DESTRUCTION_DUST-001"
     ]
   },
   "roles": {
@@ -107,5 +122,5 @@
       "M-SMOKE-005"
     ]
   },
-  "queue_note": "Ready counts are actual verified manifest states, not manufactured. Replenishment ongoing; no slot counted complete from a source archive or local technical pass."
+  "queue_note": "Five scoped candidate tasks queued for each lane; source license and actual receiver dependencies must be confirmed before production; blocked tasks replaced by alternative ready work. No asset count credit."
 }
