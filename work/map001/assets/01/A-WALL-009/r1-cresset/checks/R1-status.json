@@ -1,0 +1,29 @@
+{
+  "id": "A-WALL-009",
+  "revision": "R1",
+  "asset_name": "Cresset Yard loading alcove",
+  "state": "REVISION_REQUIRED",
+  "map": "Map001",
+  "producer": "Agent01 architecture",
+  "headless_validate": {
+    "35_gate_runs": 2,
+    "all_matched": true,
+    "optical_gate": "not passed",
+    "frame_time_gpu": null,
+    "triangle_total_near": 22032,
+    "triangle_total_far": 4060,
+    "material_slots": 2,
+    "physics_back": "Simplified static back plane, six cast-profile static shapes; no destruction/traversal added."
+  },
+  "source": "source/cut_cresset.py",
+  "runtime": "native/PF_URB_CressetYardLoadingAlcove_009.tscn",
+  "dependencies": [
+    "K-BRICK-001",
+    "K-CONCRETE-001"
+  ],
+  "usage": "RECEIVING-CRESSET.md",
+  "review": {
+    "evidence": "First-person YardEye and matched MortarEye clay / flat negative",
+    "limitation": "Original interior daylight produces only faint morphology in textureless gray. Actual first-pass mean absolute difference vs matched flat negative 1.926 of 255. Needs independently lit grazing test and materially better representation of source pointing. No score or approval."
+  }
+}

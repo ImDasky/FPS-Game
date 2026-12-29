@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="ArrayMesh" path="meshes/SM_URB_Wyndley_Near.obj" id="near"]
+[ext_resource type="ArrayMesh" path="meshes/SM_URB_Wyndley_Far.obj" id="far"]
+[ext_resource type="Material" path="materials/MAT_URB_Wyndley_Masonry.tres" id="m"]
+
+[node name="Wyndley_FineMasonryOnBed" type="Node3D"]
+metadata/asset_id = "F-BRICK-004"
+metadata/use = "Original passive 134mm pale masonry fragment with genuine adhered mortar; no gameplay collision. Place among loose debris on existing verified walking surfaces."
+
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("near")
+material_override = ExtResource("m")
+visibility_range_end = 2.2
+visibility_range_end_margin = 0.0
+
+[node name="Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("far")
+material_override = ExtResource("m")
+visibility_range_begin = 2.2
+visibility_range_end = 13.0
+visibility_range_begin_margin = 0.0
