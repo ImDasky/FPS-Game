@@ -1,0 +1,203 @@
+{
+  "asset": "A-WALL-009",
+  "name": "Cresset Yard infilled loading alcove",
+  "engine_space": "m; +Y up, +Z street; lower-left joint at origin, nominal 4m x 4m service section",
+  "source_height": "K-BRICK-001 exact 16-bit source beaa3e41feeaafbf7e0b9fc757a0ad56f0ff550c9beddab3448f5f4ce12779cf",
+  "scope": "Geometry and UVs, not native test or art approval. Frame true solid drip profile, back wall source-registered relief and less dense alternate, no door or new gameplay.",
+  "roles": {
+    "CastCheeks": {
+      "file": "SM_URB_CressetCastCheeks_009.obj",
+      "sha256": "381e594967d9da2a5e1ddb588d5c70524247e55ffab70d0bd9061252d3dbb944",
+      "vertices": 40,
+      "triangles": 72,
+      "minimum_m": [
+        0.0,
+        0.0,
+        -1.017
+      ],
+      "maximum_m": [
+        4.0,
+        3.093,
+        0.018
+      ]
+    },
+    "DrippedPortalHead": {
+      "file": "SM_URB_CressetDrippedPortalHead_009.obj",
+      "sha256": "b5098f8b268378175aab15cf2b878847b8027328116e4bb0fe4de135328907e7",
+      "vertices": 32,
+      "triangles": 60,
+      "minimum_m": [
+        0.0,
+        3.028,
+        -1.017
+      ],
+      "maximum_m": [
+        4.0,
+        3.362,
+        0.106
+      ]
+    },
+    "WeatheredUpperBand": {
+      "file": "SM_URB_CressetWeatheredUpperBand_009.obj",
+      "sha256": "e68589f42f1e87b9eedf9f0d3cd2769ffe6a74712cc58de64996904bd19c61e9",
+      "vertices": 12,
+      "triangles": 20,
+      "minimum_m": [
+        0.0,
+        3.334,
+        -1.017
+      ],
+      "maximum_m": [
+        4.0,
+        3.795,
+        0.011
+      ]
+    },
+    "WatershedCoping": {
+      "file": "SM_URB_CressetWatershedCoping_009.obj",
+      "sha256": "8d18fccfdde2845be23321fce88a394506243d58272e09cf6945c0af2796e960",
+      "vertices": 16,
+      "triangles": 28,
+      "minimum_m": [
+        0.0,
+        3.749,
+        -1.017
+      ],
+      "maximum_m": [
+        4.0,
+        4.0,
+        0.08
+      ]
+    },
+    "RecessedApron": {
+      "file": "SM_URB_CressetRecessedApron_009.obj",
+      "sha256": "c7f1fcb6621f32eb408e5759ac215f97a5e0e347b7634a79808e81cf0fc5bdf4",
+      "vertices": 12,
+      "triangles": 20,
+      "minimum_m": [
+        0.624,
+        -0.12,
+        -0.932
+      ],
+      "maximum_m": [
+        3.425,
+        0.011,
+        0.018
+      ]
+    },
+    "RearKicker": {
+      "file": "SM_URB_CressetRearKicker_009.obj",
+      "sha256": "712028e10ef82d45848c59a1fad554ae70f8cdad999afcd555f16e090efec300",
+      "vertices": 12,
+      "triangles": 20,
+      "minimum_m": [
+        0.628,
+        0.01,
+        -0.957
+      ],
+      "maximum_m": [
+        3.421,
+        0.275,
+        -0.71
+      ]
+    },
+    "InfillNear": {
+      "file": "SM_URB_CressetSourcePointedInfill_009.obj",
+      "sha256": "5ccb1734132ae72d34e2446c8facb262f894bc15f08eeab6d726578a7f296a95",
+      "vertices": 40506,
+      "triangles": 81008,
+      "front_faces": 78779,
+      "scan_front_points": 39762,
+      "minimum_m": [
+        0.621,
+        0.252,
+        -1.017
+      ],
+      "maximum_m": [
+        3.433,
+        3.084,
+        -0.81862
+      ],
+      "source_mortar_gate_sdf_px": [
+        -4.0,
+        0.3,
+        4.8
+      ],
+      "candidate_contour_stations": [
+        10846,
+        12019,
+        11807
+      ],
+      "unchanged_independent_raster_stations": 87607,
+      "actual_joint_station_subset": 41540,
+      "mean_fidelity_to_authored_physical_surface_mm": 0.6001,
+      "p95_fidelity_to_authored_physical_surface_mm": 1.8083,
+      "mean_error_along_photographed_pointing_mm": 0.625,
+      "p95_error_along_photographed_pointing_mm": 1.8498,
+      "mean_difference_from_unmodified_vendor_height_mm": 1.1056,
+      "source_height_gain_m": 0.06,
+      "intentional_extra_shallow_mortar_seat_m": 0.0028,
+      "max_permission": "Interior visually author-adjusted only; identical rear collision and portal boundary."
+    },
+    "InfillFar": {
+      "file": "SM_URB_CressetSourcePointedInfill_LOD1_009.obj",
+      "sha256": "a5e30d9c03099f6f89c4a57bdc6aa09741f6bfb0f8e00e73510e1ba6c479e76e",
+      "vertices": 10204,
+      "triangles": 20404,
+      "front_faces": 19267,
+      "scan_front_points": 9824,
+      "minimum_m": [
+        0.621,
+        0.252,
+        -1.017
+      ],
+      "maximum_m": [
+        3.433,
+        3.084,
+        -0.81874
+      ],
+      "source_mortar_gate_sdf_px": [
+        -3.5,
+        4.5
+      ],
+      "candidate_contour_stations": [
+        4455,
+        4780
+      ],
+      "unchanged_independent_raster_stations": 87607,
+      "actual_joint_station_subset": 41540,
+      "mean_fidelity_to_authored_physical_surface_mm": 1.5219,
+      "p95_fidelity_to_authored_physical_surface_mm": 4.6853,
+      "mean_error_along_photographed_pointing_mm": 1.7334,
+      "p95_error_along_photographed_pointing_mm": 5.0128,
+      "mean_difference_from_unmodified_vendor_height_mm": 1.5514,
+      "source_height_gain_m": 0.06,
+      "intentional_extra_shallow_mortar_seat_m": 0.0028,
+      "max_permission": "Interior visually author-adjusted only; identical rear collision and portal boundary."
+    },
+    "InfillDistant": {
+      "file": "SM_URB_CressetResealedInfill_LOD1_009.obj",
+      "sha256": "d17947be192696f34e6d056b2d725123e8c0acae5806d8223295a85298a315f9",
+      "vertices": 1922,
+      "triangles": 3840,
+      "minimum_m": [
+        0.621,
+        0.252,
+        -1.017
+      ],
+      "maximum_m": [
+        3.433,
+        3.084,
+        -0.81533
+      ],
+      "front_faces": 3543,
+      "scan_front_points": 1822,
+      "scan_profile_span_mm": 53.478,
+      "source_error_mean_mm": 2.577,
+      "source_error_p95_mm": 6.808,
+      "tested_height_stations": 58077,
+      "height_gain_m_per_normalized_unit": 0.06
+    }
+  },
+  "revision": "R2; picture-registered service infill and 3 distance tiers."
+}

@@ -1,0 +1,741 @@
+{
+  "source": "ambientCG Bricks093, Surface Photogrammetry. Original game geometry; not a scan of a loose brick; no actual chemical composition inferred from donor.",
+  "source_url": "https://ambientcg.com/view?id=Bricks093",
+  "license": "CC0 1.0; https://docs.ambientcg.com/license/",
+  "download_url": "https://ambientcg.com/get?file=Bricks093_4K-PNG.zip",
+  "archive_sha256": "4a1f4745cd4af368a6dc45f405d139c58ff79f5953803fc5d4a6f12a4bcbab06",
+  "exact_source_extent_m": [
+    2.1,
+    1.05
+  ],
+  "source_pixel_mm": 0.5126953125,
+  "brick_source_xywh": {
+    "stocklight": [
+      830,
+      788,
+      530,
+      52
+    ],
+    "stockwarm": [
+      900,
+      703,
+      450,
+      48
+    ],
+    "stockbed": [
+      420,
+      961,
+      370,
+      43
+    ],
+    "stockend": [
+      1000,
+      874,
+      316,
+      44
+    ],
+    "stocksand": [
+      565,
+      1039,
+      380,
+      50
+    ]
+  },
+  "mortar_bands_source_xywh": [
+    [
+      854,
+      680,
+      350,
+      10
+    ],
+    [
+      685,
+      769,
+      350,
+      10
+    ],
+    [
+      886,
+      852,
+      350,
+      10
+    ],
+    [
+      640,
+      939,
+      350,
+      9
+    ],
+    [
+      802,
+      1020,
+      350,
+      9
+    ],
+    [
+      1080,
+      1104,
+      350,
+      9
+    ]
+  ],
+  "source_channels": {
+    "c": {
+      "name": "Bricks093_4K-PNG_Color.png",
+      "bytes": 10410630,
+      "sha256": "48d348e73794523f90661f52f2f90f3651b16e17593ce0babace23418fbcd257",
+      "source_dimensions": [
+        4096,
+        2048
+      ],
+      "note": "decoded selected region retained at deliverable channel depth"
+    },
+    "n": {
+      "name": "Bricks093_4K-PNG_NormalGL.png",
+      "bytes": 41962159,
+      "sha256": "7f78d6ae8c8b50f7787f37af955c82c97c9d266af4c21a0e651a9e88f66dd513",
+      "source_dimensions": [
+        4096,
+        2048
+      ],
+      "note": "Tangent OpenGL input; PIL high byte of source RGB used for native RGB8 normal, original file SHA preserved."
+    },
+    "r": {
+      "name": "Bricks093_4K-PNG_Roughness.png",
+      "bytes": 5280238,
+      "sha256": "31815ac3969af61dc8709026208f1a8d380aae7d28d5a79faa44bbcffd3678a0",
+      "source_dimensions": [
+        4096,
+        2048
+      ],
+      "note": "decoded selected region retained at deliverable channel depth"
+    },
+    "a": {
+      "name": "Bricks093_4K-PNG_AmbientOcclusion.png",
+      "bytes": 4888664,
+      "sha256": "6a4eee5183a4ed449852eb6359565df7d677fa0403c2394fe8cade619dcde195",
+      "source_dimensions": [
+        4096,
+        2048
+      ],
+      "note": "decoded selected region retained at deliverable channel depth"
+    },
+    "h": {
+      "name": "Bricks093_4K-PNG_Displacement.png",
+      "bytes": 12831157,
+      "sha256": "3f1474b480022df0fa368e88fc88167bb23ad06eee836a8895db0ea10712c27d",
+      "source_dimensions": [
+        4096,
+        2048
+      ],
+      "note": "decoded selected region retained at deliverable channel depth"
+    }
+  },
+  "crops": {
+    "stocklight_c.png": {
+      "bytes": 31649,
+      "sha256": "1dd1500a980a8959a1fa4da796093d223b698f61bde6a9c3a24d5a7d5634859b",
+      "mode": "RGB",
+      "source_xywh": [
+        830,
+        788,
+        530,
+        52
+      ]
+    },
+    "stockwarm_c.png": {
+      "bytes": 23424,
+      "sha256": "04e62b5fc8cd3259aa30f5ae3cae65f3476c86827eb5206582149b6567079e8a",
+      "mode": "RGB",
+      "source_xywh": [
+        900,
+        703,
+        450,
+        48
+      ]
+    },
+    "stockbed_c.png": {
+      "bytes": 19155,
+      "sha256": "cc2973932034a1dbfbb6f958397e65f922f3d65974ad0b1e6782a521d4ae116a",
+      "mode": "RGB",
+      "source_xywh": [
+        420,
+        961,
+        370,
+        43
+      ]
+    },
+    "stockend_c.png": {
+      "bytes": 16437,
+      "sha256": "70d309016717e2d584adf33886e32d813190c81d650ef9835158838a582e45dc",
+      "mode": "RGB",
+      "source_xywh": [
+        1000,
+        874,
+        316,
+        44
+      ]
+    },
+    "stocksand_c.png": {
+      "bytes": 21506,
+      "sha256": "4a1cd37bea03ba0cd9c9e7051576db66e3223d7c28e4bde5fc3fcbc378e615ba",
+      "mode": "RGB",
+      "source_xywh": [
+        565,
+        1039,
+        380,
+        50
+      ]
+    },
+    "mortar0_c.png": {
+      "bytes": 5708,
+      "sha256": "25dac58e129fd49f71a075dc111f53055b3d1ef1dd97870e2f5d43f3ebcf08c0",
+      "mode": "RGB",
+      "source_xywh": [
+        854,
+        680,
+        350,
+        10
+      ]
+    },
+    "mortar1_c.png": {
+      "bytes": 5479,
+      "sha256": "44436da6c5269417a48c2a6f95ea44c7996310de28784d003ba785ab495c5dac",
+      "mode": "RGB",
+      "source_xywh": [
+        685,
+        769,
+        350,
+        10
+      ]
+    },
+    "mortar2_c.png": {
+      "bytes": 5644,
+      "sha256": "7aaaea357a3932529f7917640985fc25a09329eeb50d34a74e4aec3fc366f2cd",
+      "mode": "RGB",
+      "source_xywh": [
+        886,
+        852,
+        350,
+        10
+      ]
+    },
+    "mortar3_c.png": {
+      "bytes": 5129,
+      "sha256": "64648fa91c2b260991a5abfd3cf76eaadafdab25ad14d32b302585150e15e28a",
+      "mode": "RGB",
+      "source_xywh": [
+        640,
+        939,
+        350,
+        9
+      ]
+    },
+    "mortar4_c.png": {
+      "bytes": 5061,
+      "sha256": "4defd19bf18045b370c737be7a031cd2dd871ce5ccb062c3e3b6eb10b9264412",
+      "mode": "RGB",
+      "source_xywh": [
+        802,
+        1020,
+        350,
+        9
+      ]
+    },
+    "mortar5_c.png": {
+      "bytes": 5222,
+      "sha256": "aa4a02d181c14c8e43e00453f3f45744715b119ca99cd19880e3cba72e128e37",
+      "mode": "RGB",
+      "source_xywh": [
+        1080,
+        1104,
+        350,
+        9
+      ]
+    },
+    "stocklight_n.png": {
+      "bytes": 36345,
+      "sha256": "de54e5cbcc536688a924acab594bff6bf422710e2e05d69252574caa721cdbdc",
+      "mode": "RGB",
+      "source_xywh": [
+        830,
+        788,
+        530,
+        52
+      ]
+    },
+    "stockwarm_n.png": {
+      "bytes": 29087,
+      "sha256": "d949a8c40c4271166cf2d6fe7c0f063f3e89f54e3ec248a8d11a84542787c85f",
+      "mode": "RGB",
+      "source_xywh": [
+        900,
+        703,
+        450,
+        48
+      ]
+    },
+    "stockbed_n.png": {
+      "bytes": 22980,
+      "sha256": "04917a1c0588052af0a734d2aa701e7b203981118978fedcf499e367a7df3839",
+      "mode": "RGB",
+      "source_xywh": [
+        420,
+        961,
+        370,
+        43
+      ]
+    },
+    "stockend_n.png": {
+      "bytes": 19554,
+      "sha256": "63db9ab3f910c60bf4ac4e73bdd2f9c510af96e1b5960a693e5d031a99e85835",
+      "mode": "RGB",
+      "source_xywh": [
+        1000,
+        874,
+        316,
+        44
+      ]
+    },
+    "stocksand_n.png": {
+      "bytes": 26993,
+      "sha256": "690f562d619f9d5398207a6391d2cc7b1d301663d4d3fa11528cbb90a9c1b4f7",
+      "mode": "RGB",
+      "source_xywh": [
+        565,
+        1039,
+        380,
+        50
+      ]
+    },
+    "mortar0_n.png": {
+      "bytes": 5812,
+      "sha256": "bbe9fdd1b84986fbf647379fbdf3eb30ca649f75db6681cef4ced3cefcfbf0aa",
+      "mode": "RGB",
+      "source_xywh": [
+        854,
+        680,
+        350,
+        10
+      ]
+    },
+    "mortar1_n.png": {
+      "bytes": 5847,
+      "sha256": "2cc37bfb25ec19a9974318e88439374ab5a60f14fe7320f5b2a7acbd8be368dd",
+      "mode": "RGB",
+      "source_xywh": [
+        685,
+        769,
+        350,
+        10
+      ]
+    },
+    "mortar2_n.png": {
+      "bytes": 5417,
+      "sha256": "05e0b6e09604ccbf17a7157535a31f8923c7a9ab48b306510389641159c7df45",
+      "mode": "RGB",
+      "source_xywh": [
+        886,
+        852,
+        350,
+        10
+      ]
+    },
+    "mortar3_n.png": {
+      "bytes": 4588,
+      "sha256": "fdfa2fdc1be683af2dd385a3c1fce61e8df2a237418c3b34314eef1726d872ef",
+      "mode": "RGB",
+      "source_xywh": [
+        640,
+        939,
+        350,
+        9
+      ]
+    },
+    "mortar4_n.png": {
+      "bytes": 4486,
+      "sha256": "84cc80fd20e46d87be78bec318a934708c1dbbe5068c9d98da8d13bc68aaa5e9",
+      "mode": "RGB",
+      "source_xywh": [
+        802,
+        1020,
+        350,
+        9
+      ]
+    },
+    "mortar5_n.png": {
+      "bytes": 5011,
+      "sha256": "9e8228258316e0940cc1384a58d53878775e4fa32a5296cf1f865987035051cd",
+      "mode": "RGB",
+      "source_xywh": [
+        1080,
+        1104,
+        350,
+        9
+      ]
+    },
+    "stocklight_r.png": {
+      "bytes": 17982,
+      "sha256": "c0d052fa8418aff107350e546b6e35040b4b2264cc6ae11616f0eca4b1a7b524",
+      "mode": "L",
+      "source_xywh": [
+        830,
+        788,
+        530,
+        52
+      ]
+    },
+    "stockwarm_r.png": {
+      "bytes": 11666,
+      "sha256": "ab7b97463207728730c51b2288c9443e35b0c84ff67d4e87f6a4b0bfe3254b29",
+      "mode": "L",
+      "source_xywh": [
+        900,
+        703,
+        450,
+        48
+      ]
+    },
+    "stockbed_r.png": {
+      "bytes": 10130,
+      "sha256": "dc25eb1bcce0402988b6913cd2d315d95d3e2d508751385c20ff8f179b1bbc61",
+      "mode": "L",
+      "source_xywh": [
+        420,
+        961,
+        370,
+        43
+      ]
+    },
+    "stockend_r.png": {
+      "bytes": 8010,
+      "sha256": "4b1e6de5c2bd8de28e7a48e33200d435473e12c5aa1b3d9d334f811c35a664be",
+      "mode": "L",
+      "source_xywh": [
+        1000,
+        874,
+        316,
+        44
+      ]
+    },
+    "stocksand_r.png": {
+      "bytes": 11724,
+      "sha256": "bfe82a601fc552fbe7744a6736ac841d11e19020d77cbf35c706074987f477ea",
+      "mode": "L",
+      "source_xywh": [
+        565,
+        1039,
+        380,
+        50
+      ]
+    },
+    "mortar0_r.png": {
+      "bytes": 2605,
+      "sha256": "2812b77e90ce5cf1c380a2686fa2ae36fa1d9a3f896bb44c57f4e4e7d000b9c9",
+      "mode": "L",
+      "source_xywh": [
+        854,
+        680,
+        350,
+        10
+      ]
+    },
+    "mortar1_r.png": {
+      "bytes": 2510,
+      "sha256": "40aff973fc6fb25bcd4ff698dba1d902db32df4345337ebaae03368282334005",
+      "mode": "L",
+      "source_xywh": [
+        685,
+        769,
+        350,
+        10
+      ]
+    },
+    "mortar2_r.png": {
+      "bytes": 2633,
+      "sha256": "2efa0b9359b0c591aa2bde20bebf200e968005c6e05f7e43ac4e65be598ecfd4",
+      "mode": "L",
+      "source_xywh": [
+        886,
+        852,
+        350,
+        10
+      ]
+    },
+    "mortar3_r.png": {
+      "bytes": 2221,
+      "sha256": "301cf28637bbb5b14699ab188cf2807329086a07520063ab8007cb311e1b7f24",
+      "mode": "L",
+      "source_xywh": [
+        640,
+        939,
+        350,
+        9
+      ]
+    },
+    "mortar4_r.png": {
+      "bytes": 2258,
+      "sha256": "e287e78fbe4b5da61e059b0a794543a8b5c9e54607a14dce504038c66786c80a",
+      "mode": "L",
+      "source_xywh": [
+        802,
+        1020,
+        350,
+        9
+      ]
+    },
+    "mortar5_r.png": {
+      "bytes": 2211,
+      "sha256": "1086af88a8f4d9977ecbd58d124a70b990b891a99507333b7dc672114e3e258d",
+      "mode": "L",
+      "source_xywh": [
+        1080,
+        1104,
+        350,
+        9
+      ]
+    },
+    "stocklight_a.png": {
+      "bytes": 15070,
+      "sha256": "32abed5e0527b5142595f92ac2f0c5469b7d521602ebfddc79ab573ea54f7d04",
+      "mode": "L",
+      "source_xywh": [
+        830,
+        788,
+        530,
+        52
+      ]
+    },
+    "stockwarm_a.png": {
+      "bytes": 12210,
+      "sha256": "d4399969376d70fa1dbb331ee165dc98c2a7fadd2ac537814dec30eb3524640e",
+      "mode": "L",
+      "source_xywh": [
+        900,
+        703,
+        450,
+        48
+      ]
+    },
+    "stockbed_a.png": {
+      "bytes": 9638,
+      "sha256": "14ac5a8709421f93d85e1e583efe63f3f02576991f4231b5c9b1c03ca5252e9d",
+      "mode": "L",
+      "source_xywh": [
+        420,
+        961,
+        370,
+        43
+      ]
+    },
+    "stockend_a.png": {
+      "bytes": 8088,
+      "sha256": "43128ffb7eb3631bc0b8b3cde69de6592bf196091614ab0d6ca37666381d586e",
+      "mode": "L",
+      "source_xywh": [
+        1000,
+        874,
+        316,
+        44
+      ]
+    },
+    "stocksand_a.png": {
+      "bytes": 11483,
+      "sha256": "58cae1cf7b0dabcf3f0a09e7cee2f974c2faa861b64c50f2933e77fc3333ab72",
+      "mode": "L",
+      "source_xywh": [
+        565,
+        1039,
+        380,
+        50
+      ]
+    },
+    "mortar0_a.png": {
+      "bytes": 2144,
+      "sha256": "62c63030a931e8f70e40d929129acb04aa845fa059cb7a4af7949eb03f8b6d38",
+      "mode": "L",
+      "source_xywh": [
+        854,
+        680,
+        350,
+        10
+      ]
+    },
+    "mortar1_a.png": {
+      "bytes": 2057,
+      "sha256": "b893a3f6a7b3e1e8ca7659064664ca6251137c99a3e39e2debc0910258aa6daa",
+      "mode": "L",
+      "source_xywh": [
+        685,
+        769,
+        350,
+        10
+      ]
+    },
+    "mortar2_a.png": {
+      "bytes": 2222,
+      "sha256": "c33fe1ecbf50a14d76c27c706532a13ba2183c0fbbe4c76e0dfe19b17dbf90fb",
+      "mode": "L",
+      "source_xywh": [
+        886,
+        852,
+        350,
+        10
+      ]
+    },
+    "mortar3_a.png": {
+      "bytes": 1697,
+      "sha256": "ceb825207e0b86631877e01cc3489ccadc1df732f7805feed0cc42c9e15263b0",
+      "mode": "L",
+      "source_xywh": [
+        640,
+        939,
+        350,
+        9
+      ]
+    },
+    "mortar4_a.png": {
+      "bytes": 1557,
+      "sha256": "93d4e80c0f92d2b50c16a5c00b29dc7ab0c2f20ff9aa86eed0703884d0ff12cd",
+      "mode": "L",
+      "source_xywh": [
+        802,
+        1020,
+        350,
+        9
+      ]
+    },
+    "mortar5_a.png": {
+      "bytes": 1942,
+      "sha256": "2034804da7685b82782b9e4c5723e9e75019f495997bc4d0953fea42708d0796",
+      "mode": "L",
+      "source_xywh": [
+        1080,
+        1104,
+        350,
+        9
+      ]
+    },
+    "stocklight_h.png": {
+      "bytes": 41327,
+      "sha256": "70a6621ac990834740b3b58fad57e926d82da79080b587243745206f67b1cdcb",
+      "mode": "I;16",
+      "source_xywh": [
+        830,
+        788,
+        530,
+        52
+      ]
+    },
+    "stockwarm_h.png": {
+      "bytes": 32619,
+      "sha256": "a37f107d8e020a9d229f09a427285395ecbe09209b04a7b5e8370daeee793cb1",
+      "mode": "I;16",
+      "source_xywh": [
+        900,
+        703,
+        450,
+        48
+      ]
+    },
+    "stockbed_h.png": {
+      "bytes": 24277,
+      "sha256": "11fd62f685a06f241f71c32d93362af4d54676cbd12464d5318280d2db861d57",
+      "mode": "I;16",
+      "source_xywh": [
+        420,
+        961,
+        370,
+        43
+      ]
+    },
+    "stockend_h.png": {
+      "bytes": 21231,
+      "sha256": "fbff268808b3931fe1db38a5dfbe549a872eb64a78de812db66fb354ce566ae7",
+      "mode": "I;16",
+      "source_xywh": [
+        1000,
+        874,
+        316,
+        44
+      ]
+    },
+    "stocksand_h.png": {
+      "bytes": 28980,
+      "sha256": "e12c14c001a95ad6c1aa8d2a445ee8e8e84e70dccb2974a52d9d3fa86c8d3bbe",
+      "mode": "I;16",
+      "source_xywh": [
+        565,
+        1039,
+        380,
+        50
+      ]
+    },
+    "mortar0_h.png": {
+      "bytes": 5607,
+      "sha256": "46b23e467b9064fe8c739df73b6a2a987f014c0759613f94af8f73dab0f62be8",
+      "mode": "I;16",
+      "source_xywh": [
+        854,
+        680,
+        350,
+        10
+      ]
+    },
+    "mortar1_h.png": {
+      "bytes": 5591,
+      "sha256": "fa9374a6f7a7d773a755cc9d2b692d0fcd1904f52086102bbd8e98ff988d3ac9",
+      "mode": "I;16",
+      "source_xywh": [
+        685,
+        769,
+        350,
+        10
+      ]
+    },
+    "mortar2_h.png": {
+      "bytes": 5586,
+      "sha256": "34f1e9e432143dc3218121c5e5914936d1b7d08ad1d7a33d53549b9216bb531b",
+      "mode": "I;16",
+      "source_xywh": [
+        886,
+        852,
+        350,
+        10
+      ]
+    },
+    "mortar3_h.png": {
+      "bytes": 4910,
+      "sha256": "7f5dcd8819fcdd919856a23e8782ab3ba726b4b7e229e58d3aab03684f2f186b",
+      "mode": "I;16",
+      "source_xywh": [
+        640,
+        939,
+        350,
+        9
+      ]
+    },
+    "mortar4_h.png": {
+      "bytes": 4867,
+      "sha256": "ed199b9a5dfe0dd65093038100a7b10299fd3d175756414e684d4713f1950764",
+      "mode": "I;16",
+      "source_xywh": [
+        802,
+        1020,
+        350,
+        9
+      ]
+    },
+    "mortar5_h.png": {
+      "bytes": 4972,
+      "sha256": "a7dc3575c9c2d17a679c1aff08b9cb763abaacda646116c5ededd246076abe2d",
+      "mode": "I;16",
+      "source_xywh": [
+        1080,
+        1104,
+        350,
+        9
+      ]
+    }
+  }
+}

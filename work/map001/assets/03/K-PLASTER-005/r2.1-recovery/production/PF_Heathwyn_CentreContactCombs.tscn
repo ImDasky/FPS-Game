@@ -1,0 +1,117 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="../../r2-recovery/production/MAT_Heathwyn_CombedClay.tres" id="m"]
+[ext_resource type="Mesh" path="../../r2-recovery/production/SM_Heathwyn_BrokenOutPerimeter.obj" id="p"]
+[ext_resource type="Mesh" path="../../r2-recovery/production/SM_Heathwyn_0_0_Near.obj" id="s0"]
+[ext_resource type="Mesh" path="../../r2-recovery/production/SM_Heathwyn_0_0_Far.obj" id="s1"]
+[ext_resource type="Mesh" path="../../r2-recovery/production/SM_Heathwyn_1_0_Near.obj" id="s2"]
+[ext_resource type="Mesh" path="../../r2-recovery/production/SM_Heathwyn_1_0_Far.obj" id="s3"]
+[ext_resource type="Mesh" path="../../r2-recovery/production/SM_Heathwyn_2_0_Near.obj" id="s4"]
+[ext_resource type="Mesh" path="../../r2-recovery/production/SM_Heathwyn_2_0_Far.obj" id="s5"]
+[ext_resource type="Mesh" path="../../r2-recovery/production/SM_Heathwyn_0_1_Near.obj" id="s6"]
+[ext_resource type="Mesh" path="../../r2-recovery/production/SM_Heathwyn_0_1_Far.obj" id="s7"]
+[ext_resource type="Mesh" path="../../r2-recovery/production/SM_Heathwyn_1_1_Near.obj" id="s8"]
+[ext_resource type="Mesh" path="../../r2-recovery/production/SM_Heathwyn_1_1_Far.obj" id="s9"]
+[ext_resource type="Mesh" path="../../r2-recovery/production/SM_Heathwyn_2_1_Near.obj" id="s10"]
+[ext_resource type="Mesh" path="../../r2-recovery/production/SM_Heathwyn_2_1_Far.obj" id="s11"]
+[ext_resource type="Mesh" path="../../r2-recovery/production/SM_Heathwyn_0_2_Near.obj" id="s12"]
+[ext_resource type="Mesh" path="../../r2-recovery/production/SM_Heathwyn_0_2_Far.obj" id="s13"]
+[ext_resource type="Mesh" path="../../r2-recovery/production/SM_Heathwyn_1_2_Near.obj" id="s14"]
+[ext_resource type="Mesh" path="../../r2-recovery/production/SM_Heathwyn_1_2_Far.obj" id="s15"]
+[ext_resource type="Mesh" path="../../r2-recovery/production/SM_Heathwyn_2_2_Near.obj" id="s16"]
+[ext_resource type="Mesh" path="../../r2-recovery/production/SM_Heathwyn_2_2_Far.obj" id="s17"]
+[ext_resource type="Mesh" path="SM_Heathwyn_1_1_CloseCombs.obj" id="contact"]
+[node name="HeathwynBoundedUpperFinish" type="Node3D"]
+metadata/asset_id = "K-PLASTER-005"
+metadata/revision = "Heathwyn R2.1 optional centered physical contact inspection only, shared original R2 outside"
+[node name="BeddedReturns" type="MeshInstance3D" parent="."]
+mesh = ExtResource("p")
+material_override = ExtResource("m")
+[node name="Panel00Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("s0")
+material_override = ExtResource("m")
+visibility_range_end = 2.8
+[node name="Panel00Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("s1")
+material_override = ExtResource("m")
+visibility_range_begin = 2.8
+visibility_range_end = 34.0
+[node name="Panel10Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("s2")
+material_override = ExtResource("m")
+visibility_range_end = 2.8
+[node name="Panel10Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("s3")
+material_override = ExtResource("m")
+visibility_range_begin = 2.8
+visibility_range_end = 34.0
+[node name="Panel20Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("s4")
+material_override = ExtResource("m")
+visibility_range_end = 2.8
+[node name="Panel20Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("s5")
+material_override = ExtResource("m")
+visibility_range_begin = 2.8
+visibility_range_end = 34.0
+[node name="Panel01Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("s6")
+material_override = ExtResource("m")
+visibility_range_end = 2.8
+[node name="Panel01Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("s7")
+material_override = ExtResource("m")
+visibility_range_begin = 2.8
+visibility_range_end = 34.0
+[node name="Panel11Near" type="MeshInstance3D" parent="."]
+custom_aabb = AABB(0.6666667,1.834,0.1338,0.6666667,0.583,0.015)
+visibility_range_begin = 0.85
+mesh = ExtResource("s8")
+material_override = ExtResource("m")
+visibility_range_end = 2.8
+[node name="Panel11Far" type="MeshInstance3D" parent="."]
+custom_aabb = AABB(0.6666667,1.834,0.1338,0.6666667,0.583,0.015)
+mesh = ExtResource("s9")
+material_override = ExtResource("m")
+visibility_range_begin = 2.8
+visibility_range_end = 34.0
+[node name="Panel21Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("s10")
+material_override = ExtResource("m")
+visibility_range_end = 2.8
+[node name="Panel21Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("s11")
+material_override = ExtResource("m")
+visibility_range_begin = 2.8
+visibility_range_end = 34.0
+[node name="Panel02Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("s12")
+material_override = ExtResource("m")
+visibility_range_end = 2.8
+[node name="Panel02Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("s13")
+material_override = ExtResource("m")
+visibility_range_begin = 2.8
+visibility_range_end = 34.0
+[node name="Panel12Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("s14")
+material_override = ExtResource("m")
+visibility_range_end = 2.8
+[node name="Panel12Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("s15")
+material_override = ExtResource("m")
+visibility_range_begin = 2.8
+visibility_range_end = 34.0
+[node name="Panel22Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("s16")
+material_override = ExtResource("m")
+visibility_range_end = 2.8
+[node name="Panel22Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("s17")
+material_override = ExtResource("m")
+visibility_range_begin = 2.8
+visibility_range_end = 34.0
+[node name="Panel11CombsContact" type="MeshInstance3D" parent="."]
+mesh = ExtResource("contact")
+material_override = ExtResource("m")
+custom_aabb = AABB(0.6666667,1.834,0.1338,0.6666667,0.583,0.015)
+visibility_range_end = 0.85
