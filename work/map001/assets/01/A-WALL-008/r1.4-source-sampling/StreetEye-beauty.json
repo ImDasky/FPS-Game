@@ -1,0 +1,57 @@
+{
+  "map": "Map001 / A-WALL-008 Wicklow",
+  "scope": "Actual native-geometry readback, professionally framed but fixed native camera and CPU Cycles evidence; no GPU/frame-rate claim.",
+  "native_geometry_lock_sha256": "ba003790757fed4eacba04aed9b3316e41247b2cfcdb1b3aca890d19d8f0e705",
+  "source_material_count": 17,
+  "source_placements": 77,
+  "actual_drawn_surface_placements": 79,
+  "distinct_actual_meshes": 44,
+  "world_space_visible_triangles_at_street_lod": 298640,
+  "camera": {
+    "far": 80.0,
+    "near": 0.0179999992251396,
+    "transform": [
+      [
+        0.877336859703064,
+        0.0,
+        0.479875057935715
+      ],
+      [
+        0.0283183958381414,
+        0.998257279396057,
+        -0.0517734214663506
+      ],
+      [
+        -0.479038774967194,
+        0.059012021869421,
+        0.875807881355286
+      ],
+      [
+        0.610000014305115,
+        1.60000002384186,
+        2.60999989509583
+      ]
+    ],
+    "vertical_fov": 39.0976753234863
+  },
+  "view": "StreetEye",
+  "inspection": "beauty",
+  "raster": [
+    640,
+    404
+  ],
+  "blender": "4.3.2",
+  "samples_max": 208,
+  "rendered_png_sha256": "1ea162143e8dbac096684aff81c32db13b0ed301fa84bad86e0ce669f800c5af",
+  "lighting": "Gradient sky (no studio cards), native sun direction and native practical lamp location; CPU exposure and clear glass Fresnel translated, not native renderer equivalence. Real imported normal/roughness/albedo maps; indirect contact from path tracing, not multiplied AO; derivative-capped Godot atlas footprint does not transfer exactly to Cycles. No new set dressing.",
+  "source_convergence_settings": {
+    "original_seed": 20261228,
+    "same_geometry_camera_appearance": true,
+    "changed_sampling_only": {
+      "scene.cycles.seed=20261228": "scene.cycles.seed=92411",
+      "adaptive_threshold=.014": "adaptive_threshold=.009",
+      "adaptive_min_samples=12": "adaptive_min_samples=48"
+    },
+    "method": "Independent CPU raw path samples; no denoiser or smoothing. The full original frame is preserved separately."
+  }
+}

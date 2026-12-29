@@ -1,0 +1,88 @@
+{
+  "scope": "Same source scene/camera/lighting/materials and tone mapping, different genuine CPU path samples. No image smoothing, compositor denoise or texture replacement. Robust residual includes real material detail and image quantization. These regional comparisons are not a GPU frame or map quality rating.",
+  "original_sha256": "28c0707b2cb1da247af7760a90a1e0b7dabf0d997c89707c8a3c33458f570e39",
+  "higher_samples_sha256": "1ea162143e8dbac096684aff81c32db13b0ed301fa84bad86e0ce669f800c5af",
+  "original_max_spp": 52,
+  "new_max_spp": 208,
+  "verified_invariant_registers": [
+    "native_geometry_lock_sha256",
+    "camera",
+    "blender",
+    "world_space_visible_triangles_at_street_lod",
+    "source_material_count",
+    "raster",
+    "lighting"
+  ],
+  "regional_observations": {
+    "interior_plaster": {
+      "ROI_xyxy": [
+        284,
+        87,
+        326,
+        127
+      ],
+      "measurement_pixels": 1680,
+      "median_SDR_luminance_52": 115.526,
+      "median_SDR_luminance_208": 115.526,
+      "robust_highpass_52": 3.084,
+      "robust_highpass_208": 1.639,
+      "ratio_208_to_52": 0.532
+    },
+    "left_glazing": {
+      "ROI_xyxy": [
+        114,
+        49,
+        163,
+        115
+      ],
+      "measurement_pixels": 3234,
+      "median_SDR_luminance_52": 92.974,
+      "median_SDR_luminance_208": 92.901,
+      "robust_highpass_52": 4.163,
+      "robust_highpass_208": 1.961,
+      "ratio_208_to_52": 0.471
+    },
+    "right_glazing": {
+      "ROI_xyxy": [
+        443,
+        153,
+        467,
+        211
+      ],
+      "measurement_pixels": 1392,
+      "median_SDR_luminance_52": 60.647,
+      "median_SDR_luminance_208": 60.647,
+      "robust_highpass_52": 7.985,
+      "robust_highpass_208": 4.053,
+      "ratio_208_to_52": 0.508
+    },
+    "exterior_plaster": {
+      "ROI_xyxy": [
+        542,
+        63,
+        586,
+        122
+      ],
+      "measurement_pixels": 2596,
+      "median_SDR_luminance_52": 132.919,
+      "median_SDR_luminance_208": 132.919,
+      "robust_highpass_52": 1.744,
+      "robust_highpass_208": 1.139,
+      "ratio_208_to_52": 0.653
+    },
+    "textured_header_untouched": {
+      "ROI_xyxy": [
+        286,
+        6,
+        342,
+        21
+      ],
+      "measurement_pixels": 840,
+      "median_SDR_luminance_52": 117.551,
+      "median_SDR_luminance_208": 117.301,
+      "robust_highpass_52": 2.502,
+      "robust_highpass_208": 2.625,
+      "ratio_208_to_52": 1.049
+    }
+  }
+}
