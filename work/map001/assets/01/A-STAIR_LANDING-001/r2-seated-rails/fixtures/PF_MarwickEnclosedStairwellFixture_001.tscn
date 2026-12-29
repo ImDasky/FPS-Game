@@ -1,0 +1,108 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-STAIR_LANDING-001/MarwickR2/PF_URB_MarwickTwoFlightReturnStair_001.tscn" id="stair"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-FLOOR-001/PF_URB_Rowan_Parquet_Baked_2m_001.tscn" id="floor"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-INT-003/PF_URB_ServiceRoom_Logbook_Alcove_003.tscn" id="actualwall"]
+[node name="MarwickOriginalFloorFixture" type="Node3D"]
+[node name="Stair" parent="." instance=ExtResource("stair")]
+
+[node name="ExistingLowerFloor" parent="." instance=ExtResource("floor")]
+position = Vector3(0,0,0.5)
+
+[node name="ExistingUpperFloor" parent="." instance=ExtResource("floor")]
+position = Vector3(1.25,3,0.5)
+
+[node name="LowerEye" type="Camera3D" parent="."]
+position = Vector3(0.66,1.55,1.12)
+rotation = Vector3(-0.02733673,0.00390623,0)
+fov = 62
+near = 0.025
+far = 50.0
+
+[node name="LandingEye" type="Camera3D" parent="."]
+position = Vector3(1.21,3.05,-3.07)
+rotation = Vector3(-0.228680609,-2.841311193,0)
+fov = 60
+near = 0.025
+far = 50.0
+
+[node name="UpperEye" type="Camera3D" parent="."]
+position = Vector3(1.85,4.55,0.81)
+rotation = Vector3(-0.683479796,-0.0,0)
+fov = 62
+near = 0.025
+far = 50.0
+
+[node name="TreadEye" type="Camera3D" parent="."]
+position = Vector3(0.84,1.57,-0.37)
+rotation = Vector3(-1.260607774,0.613207349,0)
+fov = 56
+near = 0.025
+far = 50.0
+
+[node name="WholeEye" type="Camera3D" parent="."]
+position = Vector3(4.6,4.25,3.65)
+rotation = Vector3(-0.418152081,0.576716401,0)
+fov = 58
+near = 0.025
+far = 50.0
+
+[node name="StreetSun" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.32,0.80,0)
+shadow_enabled = true
+
+[node name="ExistingLeftWall0_0" parent="." instance=ExtResource("actualwall")]
+position = Vector3(-0.15,0,0.5)
+rotation = Vector3(0,1.570796327,0)
+
+[node name="ExistingLeftWall0_1" parent="." instance=ExtResource("actualwall")]
+position = Vector3(-0.15,0,-1.5)
+rotation = Vector3(0,1.570796327,0)
+
+[node name="ExistingRightWall0_0" parent="." instance=ExtResource("actualwall")]
+position = Vector3(2.65,0,-3.5)
+rotation = Vector3(0,-1.570796327,0)
+
+[node name="ExistingRightWall0_1" parent="." instance=ExtResource("actualwall")]
+position = Vector3(2.65,0,-1.5)
+rotation = Vector3(0,-1.570796327,0)
+
+[node name="ExistingRearWall0_0" parent="." instance=ExtResource("actualwall")]
+position = Vector3(-0.15,0,-3.65)
+
+[node name="ExistingRearWall0_1" parent="." instance=ExtResource("actualwall")]
+position = Vector3(1.85,0,-3.65)
+
+[node name="ExistingLeftWall1_0" parent="." instance=ExtResource("actualwall")]
+position = Vector3(-0.15,3,0.5)
+rotation = Vector3(0,1.570796327,0)
+
+[node name="ExistingLeftWall1_1" parent="." instance=ExtResource("actualwall")]
+position = Vector3(-0.15,3,-1.5)
+rotation = Vector3(0,1.570796327,0)
+
+[node name="ExistingRightWall1_0" parent="." instance=ExtResource("actualwall")]
+position = Vector3(2.65,3,-3.5)
+rotation = Vector3(0,-1.570796327,0)
+
+[node name="ExistingRightWall1_1" parent="." instance=ExtResource("actualwall")]
+position = Vector3(2.65,3,-1.5)
+rotation = Vector3(0,-1.570796327,0)
+
+[node name="ExistingRearWall1_0" parent="." instance=ExtResource("actualwall")]
+position = Vector3(-0.15,3,-3.65)
+
+[node name="ExistingRearWall1_1" parent="." instance=ExtResource("actualwall")]
+position = Vector3(1.85,3,-3.65)
+
+[node name="DiagnosticPractical" type="OmniLight3D" parent="."]
+position = Vector3(0.72,4.65,0.65)
+light_energy = 1.8
+omni_range = 8.0
+shadow_enabled = true
+
+[node name="RailBaseEye" type="Camera3D" parent="."]
+position = Vector3(0.53, 0.84, -0.62)
+rotation = Vector3(-0.6540111998276232, 1.3838787433850679, 0)
+fov = 48
+near = 0.025
+far = 50.0

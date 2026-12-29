@@ -1,0 +1,750 @@
+{
+  "cameras": {
+    "LandingEye": {
+      "far": 50.0,
+      "near": 0.025000000372529,
+      "transform": [
+        [
+          -0.955253303050995,
+          0.0,
+          0.295789062976837
+        ],
+        [
+          0.0670532137155533,
+          0.973966360092163,
+          0.216548934578896
+        ],
+        [
+          -0.288088619709015,
+          0.226692691445351,
+          -0.930384576320648
+        ],
+        [
+          1.21000003814697,
+          3.04999995231628,
+          -3.0699999332428
+        ]
+      ],
+      "vertical_fov": 60.0
+    },
+    "LowerEye": {
+      "far": 50.0,
+      "near": 0.025000000372529,
+      "transform": [
+        [
+          0.999992370605469,
+          0.0,
+          -0.00390621996484697
+        ],
+        [
+          -0.000106769977719523,
+          0.999626398086548,
+          -0.027333116158843
+        ],
+        [
+          0.00390476058237255,
+          0.0273333247750998,
+          0.999618768692017
+        ],
+        [
+          0.660000026226044,
+          1.54999995231628,
+          1.12000000476837
+        ]
+      ],
+      "vertical_fov": 62.0
+    },
+    "TreadEye": {
+      "far": 50.0,
+      "near": 0.025000000372529,
+      "transform": [
+        [
+          0.817806422710419,
+          0.0,
+          -0.575493395328522
+        ],
+        [
+          -0.548028588294983,
+          0.305238276720047,
+          -0.778777480125427
+        ],
+        [
+          0.175662621855736,
+          0.952276051044464,
+          0.249625831842422
+        ],
+        [
+          0.839999973773956,
+          1.57000005245209,
+          -0.370000004768372
+        ]
+      ],
+      "vertical_fov": 56.0
+    },
+    "UpperEye": {
+      "far": 50.0,
+      "near": 0.025000000372529,
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.775379955768585,
+          -0.631494998931885
+        ],
+        [
+          0.0,
+          0.631494998931885,
+          0.775379955768585
+        ],
+        [
+          1.85000002384186,
+          4.55000019073486,
+          0.810000002384186
+        ]
+      ],
+      "vertical_fov": 62.0
+    },
+    "WholeEye": {
+      "far": 50.0,
+      "near": 0.025000000372529,
+      "transform": [
+        [
+          0.838257610797882,
+          0.0,
+          -0.545274376869202
+        ],
+        [
+          -0.221420913934708,
+          0.913840889930725,
+          -0.340393334627151
+        ],
+        [
+          0.498294025659561,
+          0.406072497367859,
+          0.766034126281738
+        ],
+        [
+          4.59999990463257,
+          4.25,
+          3.65000009536743
+        ]
+      ],
+      "vertical_fov": 58.0
+    }
+  },
+  "engine": "4.8-stable (official)",
+  "eye_at_m": [
+    0.660000026226044,
+    1.54999995231628,
+    1.12000000476837
+  ],
+  "materials": {
+    "3deab277937c1e91": {
+      "albedo": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "albedo_map": "res://assets/map001/architecture/A-DOOR_FRAME-002/material/TEX_Frame_Powder_BaseColor.png",
+      "ao_channel": 0,
+      "ao_map": "",
+      "kind": "standard",
+      "metal_map": "",
+      "metallic": 0.0,
+      "normal_map": "res://assets/map001/architecture/A-DOOR_FRAME-002/material/TEX_Frame_Powder_NormalGL.png",
+      "normal_scale": 0.125,
+      "resource": "res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Powder.tres",
+      "rough_channel": 0,
+      "rough_map": "res://assets/map001/architecture/A-DOOR_FRAME-002/material/TEX_Frame_Powder_Roughness.png",
+      "roughness": 1.0,
+      "transparent": 0,
+      "two_sided": false,
+      "uv_offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uv_scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "50391cf59937211f": {
+      "albedo": [
+        0.159999996423721,
+        0.115000002086163,
+        0.0759999975562096,
+        1.0
+      ],
+      "albedo_map": "",
+      "ao_channel": 0,
+      "ao_map": "",
+      "kind": "standard",
+      "metal_map": "",
+      "metallic": 0.0,
+      "normal_map": "",
+      "normal_scale": 1.0,
+      "resource": "res://assets/map001/shared/materials/RowanParquet/MAT_URB_RowanBondLine.tres",
+      "rough_channel": 0,
+      "rough_map": "",
+      "roughness": 0.910000026226044,
+      "transparent": 0,
+      "two_sided": false,
+      "uv_offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uv_scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "61e4e8ef48f132b4": {
+      "albedo": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "albedo_map": "res://textures/TEX_URB_Concrete_Cast_001_BaseColor.png",
+      "ao_channel": 0,
+      "ao_map": "res://textures/TEX_URB_Concrete_Cast_001_AO.png",
+      "kind": "standard",
+      "metal_map": "",
+      "metallic": 0.0,
+      "normal_map": "res://textures/TEX_URB_Concrete_Cast_001_NormalGL.png",
+      "normal_scale": 1.0,
+      "resource": "res://MAT_URB_Concrete_Cast_001.tres",
+      "rough_channel": 0,
+      "rough_map": "res://textures/TEX_URB_Concrete_Cast_001_Roughness.png",
+      "roughness": 1.0,
+      "transparent": 0,
+      "two_sided": false,
+      "uv_offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uv_scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "9f220f706f75b9c7": {
+      "albedo": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "albedo_map": "res://assets/map001/shared/materials/RowanParquet/rectangular_parquet_diff_2k.jpg",
+      "ao_channel": 0,
+      "ao_map": "res://assets/map001/shared/materials/RowanParquet/rectangular_parquet_arm_2k.jpg",
+      "kind": "standard",
+      "metal_map": "",
+      "metallic": 0.0,
+      "normal_map": "res://assets/map001/shared/materials/RowanParquet/rectangular_parquet_nor_gl_2k.png",
+      "normal_scale": 0.620000004768372,
+      "resource": "res://assets/map001/shared/materials/RowanParquet/MAT_URB_RowanOriginalVarnishedParquet.tres",
+      "rough_channel": 1,
+      "rough_map": "res://assets/map001/shared/materials/RowanParquet/rectangular_parquet_arm_2k.jpg",
+      "roughness": 1.0,
+      "transparent": 0,
+      "two_sided": false,
+      "uv_offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uv_scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "b2ffdb72240ca76d": {
+      "kind": "shader",
+      "resource": "res://Map001/Props/C-TABLE-004/MAT_Tressa_R2_zinc.tres",
+      "shader": "res://Map001/Props/C-TABLE-004/MAT_Tressa_R2_Finishes.gdshader",
+      "uniforms": {
+        "base": "res://Map001/Props/C-TABLE-004/textures/Tressa_FinishRoles_BaseColor.png",
+        "metal_fraction": 0.83,
+        "micro_strength": 0.65,
+        "nrm": "res://Map001/Props/C-TABLE-004/textures/Tressa_FinishRoles_NormalGL.png",
+        "rgh": "res://Map001/Props/C-TABLE-004/textures/Tressa_FinishRoles_Roughness.png",
+        "role_row": 2
+      }
+    }
+  },
+  "meshes": {
+    "native_000": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-STAIR_LANDING-001/MarwickR2/SM_URB_MarwickMonolithicFlights_001.obj",
+      "surface": 0,
+      "tris": 188,
+      "vertices": 382
+    },
+    "native_001": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-STAIR_LANDING-001/MarwickR2/SM_URB_MarwickTreadCapsNear_001.obj",
+      "surface": 0,
+      "tris": 46176,
+      "vertices": 38197
+    },
+    "native_002": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-STAIR_LANDING-001/MarwickR2/SM_URB_MarwickSeatedFootPlates_001.obj",
+      "surface": 0,
+      "tris": 840,
+      "vertices": 1950
+    },
+    "native_003": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-STAIR_LANDING-001/MarwickR2/SM_URB_MarwickCosmeticCaptiveHeads_001.obj",
+      "surface": 0,
+      "tris": 2400,
+      "vertices": 4380
+    },
+    "native_004": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-STAIR_LANDING-001/MarwickR2/SM_URB_MarwickRailAndPosts_001.obj",
+      "surface": 0,
+      "tris": 2080,
+      "vertices": 3872
+    },
+    "native_005": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "Rowan | authored 391 closed parquet staves | Near",
+      "resource": "res://assets/map001/architecture/A-FLOOR-001/SM_URB_RowanBakedFingers_Near_001.res",
+      "surface": 0,
+      "tris": 73508,
+      "vertices": 54740
+    },
+    "native_006": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-FLOOR-001/PF_URB_Rowan_Parquet_Baked_2m_001.tscn::bed",
+      "surface": 0,
+      "tris": 12,
+      "vertices": 24
+    },
+    "native_007": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-FLOOR-001/PF_URB_Rowan_Parquet_Baked_2m_001.tscn::slab",
+      "surface": 0,
+      "tris": 12,
+      "vertices": 24
+    }
+  },
+  "objects": [
+    {
+      "parts": [
+        [
+          "native_000",
+          "61e4e8ef48f132b4"
+        ]
+      ],
+      "path": "Stair/Visual/Core",
+      "range_m_from_actual_street_eye": 2.69022417068481,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_001",
+          "61e4e8ef48f132b4"
+        ]
+      ],
+      "path": "Stair/Visual/TreadsNear",
+      "range_m_from_actual_street_eye": 2.68649506568909,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_002",
+          "3deab277937c1e91"
+        ]
+      ],
+      "path": "Stair/Visual/FootPlates",
+      "range_m_from_actual_street_eye": 2.68583559989929,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_003",
+          "b2ffdb72240ca76d"
+        ]
+      ],
+      "path": "Stair/Visual/CosmeticHeads",
+      "range_m_from_actual_street_eye": 2.68595123291016,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_004",
+          "3deab277937c1e91"
+        ]
+      ],
+      "path": "Stair/Visual/Rail",
+      "range_m_from_actual_street_eye": 2.72959041595459,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_005",
+          "9f220f706f75b9c7"
+        ]
+      ],
+      "path": "ExistingLowerFloor/NearParquet",
+      "range_m_from_actual_street_eye": 1.63799238204956,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.5
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_006",
+          "50391cf59937211f"
+        ]
+      ],
+      "path": "ExistingLowerFloor/ReceivingBond",
+      "range_m_from_actual_street_eye": 1.64644753932953,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          -0.0154999997466803,
+          1.5
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_007",
+          "61e4e8ef48f132b4"
+        ]
+      ],
+      "path": "ExistingLowerFloor/ExistingConcreteSubfloor",
+      "range_m_from_actual_street_eye": 1.71123397350311,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          -0.0834999978542328,
+          1.5
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_005",
+          "9f220f706f75b9c7"
+        ]
+      ],
+      "path": "ExistingUpperFloor/NearParquet",
+      "range_m_from_actual_street_eye": 2.18080019950867,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.25,
+          3.0,
+          0.5
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_006",
+          "50391cf59937211f"
+        ]
+      ],
+      "path": "ExistingUpperFloor/ReceivingBond",
+      "range_m_from_actual_street_eye": 2.17492294311523,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          2.25,
+          2.98449993133545,
+          1.5
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_007",
+          "61e4e8ef48f132b4"
+        ]
+      ],
+      "path": "ExistingUpperFloor/ExistingConcreteSubfloor",
+      "range_m_from_actual_street_eye": 2.13068604469299,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          2.25,
+          2.91650009155273,
+          1.5
+        ]
+      ]
+    }
+  ],
+  "reference_LOD_camera": "LowerEye",
+  "scope": "Godot 4.8 direct headless geometry/material/camera readback, genuine scene. Not game pixels. LOD selection uses actual geometry center and the named eye; fixed selected LOD for all comparison photos."
+}

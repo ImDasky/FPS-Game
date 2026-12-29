@@ -1,0 +1,602 @@
+{
+  "actual_floor_visual_triangle_count": 73508,
+  "actual_table_bounds": "[P: (-0.481, 0.0, -0.321), S: (0.962, 0.7425, 0.642)]",
+  "engine": {
+    "build": "official",
+    "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+    "hex": 264192,
+    "major": 4,
+    "minor": 8,
+    "patch": 0,
+    "status": "stable",
+    "string": "4.8-stable (official)",
+    "timestamp": 0
+  },
+  "failed": 3,
+  "gates": [
+    {
+      "name": "actual native original table prefab",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "exact prior native floor resource fixture",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "retained actual baked floor has real geometry",
+      "observed": 73508,
+      "pass": true
+    },
+    {
+      "name": "Nearboard actual imported mesh",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearboard intended actual material textures",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearboard LOD transition",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearlaminate actual imported mesh",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearlaminate intended actual material textures",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearlaminate LOD transition",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearedge actual imported mesh",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearedge intended actual material textures",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearedge LOD transition",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearframe actual imported mesh",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearframe intended actual material textures",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearframe LOD transition",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearzinc actual imported mesh",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearzinc intended actual material textures",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearzinc LOD transition",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farboard actual imported mesh",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farboard intended actual material textures",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farboard LOD transition",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farlaminate actual imported mesh",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farlaminate intended actual material textures",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farlaminate LOD transition",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Faredge actual imported mesh",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Faredge intended actual material textures",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Faredge LOD transition",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farframe actual imported mesh",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farframe intended actual material textures",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farframe LOD transition",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farzinc actual imported mesh",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farzinc intended actual material textures",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farzinc LOD transition",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "expected actual triangles",
+      "observed": {
+        "Far": 3360,
+        "Near": 7760
+      },
+      "pass": true
+    },
+    {
+      "name": "Far triangle reduction over 50 percent",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "board true native source triangle collision",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "laminate true native source triangle collision",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "edge true native source triangle collision",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "frame true native source triangle collision",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "zinc true native source triangle collision",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "actual metric breakroom bounds and grade pivot",
+      "observed": "[P: (-0.481, 0.0, -0.321), S: (0.962, 0.7425, 0.642)]",
+      "pass": true
+    },
+    {
+      "name": "actual shoe and original floor proxy grade -0.34/-0.155/(0.0, 0.0)",
+      "observed": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "real baked wood surface near actual shoe -0.34/-0.155/(0.0, 0.0)",
+      "observed": -0.0000497587025165558,
+      "pass": true
+    },
+    {
+      "name": "actual shoe and original floor proxy grade -0.34/-0.155/(0.011, 0.0)",
+      "observed": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "real baked wood surface near actual shoe -0.34/-0.155/(0.011, 0.0)",
+      "observed": -0.0000999979674816132,
+      "pass": true
+    },
+    {
+      "name": "actual shoe and original floor proxy grade -0.34/-0.155/(-0.011, 0.0)",
+      "observed": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "real baked wood surface near actual shoe -0.34/-0.155/(-0.011, 0.0)",
+      "observed": -0.0000640861690044403,
+      "pass": true
+    },
+    {
+      "name": "actual shoe and original floor proxy grade -0.34/-0.155/(0.0, 0.017)",
+      "observed": [
+        0.00000000186264514923096,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "real baked wood surface near actual shoe -0.34/-0.155/(0.0, 0.017)",
+      "observed": -0.0000222064554691315,
+      "pass": true
+    },
+    {
+      "name": "actual shoe and original floor proxy grade -0.34/-0.155/(0.0, -0.017)",
+      "observed": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "real baked wood surface near actual shoe -0.34/-0.155/(0.0, -0.017)",
+      "observed": -0.0000773109495639801,
+      "pass": true
+    },
+    {
+      "name": "actual shoe and original floor proxy grade -0.34/0.155/(0.0, 0.0)",
+      "observed": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "real baked wood surface near actual shoe -0.34/0.155/(0.0, 0.0)",
+      "observed": 0.0000137388706207275,
+      "pass": true
+    },
+    {
+      "name": "actual shoe and original floor proxy grade -0.34/0.155/(0.011, 0.0)",
+      "observed": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "real baked wood surface near actual shoe -0.34/0.155/(0.011, 0.0)",
+      "observed": 0.0000344440340995789,
+      "pass": true
+    },
+    {
+      "name": "actual shoe and original floor proxy grade -0.34/0.155/(-0.011, 0.0)",
+      "observed": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "real baked wood surface near actual shoe -0.34/0.155/(-0.011, 0.0)",
+      "observed": -0.0000218041241168976,
+      "pass": true
+    },
+    {
+      "name": "actual shoe and original floor proxy grade -0.34/0.155/(0.0, 0.017)",
+      "observed": [
+        0.00000000186264514923096,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "real baked wood surface near actual shoe -0.34/0.155/(0.0, 0.017)",
+      "observed": -0.0000646710395812988,
+      "pass": true
+    },
+    {
+      "name": "actual shoe and original floor proxy grade -0.34/0.155/(0.0, -0.017)",
+      "observed": [
+        -0.00000000186264514923096,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "real baked wood surface near actual shoe -0.34/0.155/(0.0, -0.017)",
+      "observed": -0.000043138861656189,
+      "pass": true
+    },
+    {
+      "name": "actual shoe and original floor proxy grade 0.34/-0.155/(0.0, 0.0)",
+      "observed": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "real baked wood surface near actual shoe 0.34/-0.155/(0.0, 0.0)",
+      "observed": 0.0000844560563564301,
+      "pass": true
+    },
+    {
+      "name": "actual shoe and original floor proxy grade 0.34/-0.155/(0.011, 0.0)",
+      "observed": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "real baked wood surface near actual shoe 0.34/-0.155/(0.011, 0.0)",
+      "observed": 0.000119652599096298,
+      "pass": true
+    },
+    {
+      "name": "actual shoe and original floor proxy grade 0.34/-0.155/(-0.011, 0.0)",
+      "observed": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "real baked wood surface near actual shoe 0.34/-0.155/(-0.011, 0.0)",
+      "observed": 0.000049252063035965,
+      "pass": true
+    },
+    {
+      "name": "actual shoe and original floor proxy grade 0.34/-0.155/(0.0, 0.017)",
+      "observed": [
+        -0.00000000186264514923096,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "real baked wood surface near actual shoe 0.34/-0.155/(0.0, 0.017)",
+      "observed": 0.0000510029494762421,
+      "pass": true
+    },
+    {
+      "name": "actual shoe and original floor proxy grade 0.34/-0.155/(0.0, -0.017)",
+      "observed": [
+        0.00000000186264514923096,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "real baked wood surface near actual shoe 0.34/-0.155/(0.0, -0.017)",
+      "observed": 0.0000451244413852692,
+      "pass": true
+    },
+    {
+      "name": "actual shoe and original floor proxy grade 0.34/0.155/(0.0, 0.0)",
+      "observed": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "real baked wood surface near actual shoe 0.34/0.155/(0.0, 0.0)",
+      "observed": -0.0140000097453594,
+      "pass": false
+    },
+    {
+      "name": "actual shoe and original floor proxy grade 0.34/0.155/(0.011, 0.0)",
+      "observed": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "real baked wood surface near actual shoe 0.34/0.155/(0.011, 0.0)",
+      "observed": -0.0000372752547264099,
+      "pass": true
+    },
+    {
+      "name": "actual shoe and original floor proxy grade 0.34/0.155/(-0.011, 0.0)",
+      "observed": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "real baked wood surface near actual shoe 0.34/0.155/(-0.011, 0.0)",
+      "observed": 0.0000434964895248413,
+      "pass": true
+    },
+    {
+      "name": "actual shoe and original floor proxy grade 0.34/0.155/(0.0, 0.017)",
+      "observed": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "real baked wood surface near actual shoe 0.34/0.155/(0.0, 0.017)",
+      "observed": -0.0140000097453594,
+      "pass": false
+    },
+    {
+      "name": "actual shoe and original floor proxy grade 0.34/0.155/(0.0, -0.017)",
+      "observed": [
+        0.00000000186264514923096,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "real baked wood surface near actual shoe 0.34/0.155/(0.0, -0.017)",
+      "observed": -0.0140000097453594,
+      "pass": false
+    },
+    {
+      "name": "actual tabletop face and true board underside -0.2/-0.067",
+      "observed": [
+        0.741599977016449,
+        0.712999999523163
+      ],
+      "pass": true
+    },
+    {
+      "name": "actual tabletop face and true board underside -0.2/0.054",
+      "observed": [
+        0.741599977016449,
+        0.712999939918518
+      ],
+      "pass": true
+    },
+    {
+      "name": "actual tabletop face and true board underside -0.08/-0.067",
+      "observed": [
+        0.741599977016449,
+        0.712999999523163
+      ],
+      "pass": true
+    },
+    {
+      "name": "actual tabletop face and true board underside -0.08/0.054",
+      "observed": [
+        0.741599977016449,
+        0.712999880313873
+      ],
+      "pass": true
+    },
+    {
+      "name": "actual tabletop face and true board underside 0.14/-0.067",
+      "observed": [
+        0.741599977016449,
+        0.712999939918518
+      ],
+      "pass": true
+    },
+    {
+      "name": "actual tabletop face and true board underside 0.14/0.054",
+      "observed": [
+        0.741599977016449,
+        0.712999999523163
+      ],
+      "pass": true
+    },
+    {
+      "name": "actual tabletop face and true board underside 0.22/-0.067",
+      "observed": [
+        0.741599977016449,
+        0.712999939918518
+      ],
+      "pass": true
+    },
+    {
+      "name": "actual tabletop face and true board underside 0.22/0.054",
+      "observed": [
+        0.741599977016449,
+        0.712999999523163
+      ],
+      "pass": true
+    },
+    {
+      "name": "genuine open knee space left-right",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "genuine open knee space front-back",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "real continuous side loop body -0.34",
+      "observed": "(0.66, 0.36, 1.2752)",
+      "pass": true
+    },
+    {
+      "name": "real continuous side loop body 0.34",
+      "observed": "(1.34, 0.36, 1.2752)",
+      "pass": true
+    },
+    {
+      "name": "expected standing actor collision at table center",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "no phantom standing actor collision beyond table width",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "deliberate +25mm table lift wrong grade detected -0.34",
+      "observed": "(0.66, 0.025, 1.155)",
+      "pass": true
+    },
+    {
+      "name": "deliberate +25mm table lift wrong grade detected 0.34",
+      "observed": "(1.34, 0.025, 1.155)",
+      "pass": true
+    },
+    {
+      "name": "restore actual seated grade",
+      "observed": null,
+      "pass": true
+    }
+  ],
+  "passed": 95,
+  "scope": "Actual passive native original breakroom table; exact prior Rowan baked visual resource and grade proxy test; no structural engineering, gameplay or full map claims.",
+  "total": 98,
+  "triangle_counts": {
+    "Far": 3360,
+    "Near": 7760
+  }
+}

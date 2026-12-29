@@ -1,0 +1,181 @@
+{
+  "asset_id": "B-AWNING-002",
+  "asset_name": "Alden Shop compact formed-metal canopy",
+  "revision": "R1",
+  "category": "B",
+  "subcategory": "awning",
+  "map": "Map_001",
+  "reusability": "Shared passive modular exterior architectural dressing",
+  "description": "Original compact 2m nominal bay formed slate-green metal shop canopy with actual thin raised ribbed deck, physically modeled rolled front and side edges, open folded underside support rails, separate wall mounting plates and curved decorative soffit braces. Distinct from earlier 2.4m fabric awning. No real-world structure/load design or gameplay systems.",
+  "current_status": "REVIEW_PENDING",
+  "scope_note": "Technical author candidate only; art review/score and integration outstanding. Actual Godot native static placement and original prior architectural receiving collision tested; selected existing original visual mesh source rendered separately, not full native GPU scene or gameplay claim.",
+  "source_paths": [
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/author/geometry.py",
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/author/master.py",
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/author/physical_fits.py",
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/author/render_actual_wicklow_receiver.py"
+  ],
+  "private_editable_backup": {
+    "library_file_id": "libfile_3c4c8be0deb881919cde14e4164c4819",
+    "sha256": "bc61e8722c373c19c8008475bc3b40a8be0ee09020ec36c4c10a0e97f1d22ef8",
+    "revision": "R1"
+  },
+  "production_paths": [
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/production/Map001/Props/B-AWNING-002/PF_AldenShopFormedCanopy.tscn",
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/production/Map001/Props/B-AWNING-002/materials/MAT_Alden_paint.tres",
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/production/Map001/Props/B-AWNING-002/materials/MAT_Alden_trim.tres",
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/production/Map001/Props/B-AWNING-002/materials/MAT_Alden_under.tres",
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/production/Map001/Props/B-AWNING-002/meshes/SM_Alden_paint_Far.obj",
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/production/Map001/Props/B-AWNING-002/meshes/SM_Alden_paint_Near.obj",
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/production/Map001/Props/B-AWNING-002/meshes/SM_Alden_trim_Far.obj",
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/production/Map001/Props/B-AWNING-002/meshes/SM_Alden_trim_Near.obj",
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/production/Map001/Props/B-AWNING-002/meshes/SM_Alden_under_Far.obj",
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/production/Map001/Props/B-AWNING-002/meshes/SM_Alden_under_Near.obj",
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/production/Map001/Props/B-AWNING-002/textures/Alden_DarkGraphite_Frame_BaseColor.png",
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/production/Map001/Props/B-AWNING-002/textures/Alden_MutedGalvanized_Return_BaseColor.png",
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/production/Map001/Props/B-AWNING-002/textures/Alden_SatinPaint_RegisteredRoughness.png",
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/production/Map001/Props/B-AWNING-002/textures/Alden_SlateGreen_RegisteredMetalPaint_BaseColor.png",
+    "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-002/r1/production/Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png",
+    "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-002/r1/production/Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_Roughness.png",
+    "work/map001/assets/03/K-METAL-001/revision-r2/production/textures/TEX_URB_Zinc_Weathered_001_BaseColor.png",
+    "work/map001/assets/03/K-METAL-001/revision-r2/production/textures/TEX_URB_Zinc_Weathered_001_Metallic.png",
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/production/PF_ExactWicklowCollisionReceiver.tscn",
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/production/project.godot",
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/production/verify_alden.gd"
+  ],
+  "prefab_references": [
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/production/Map001/Props/B-AWNING-002/PF_AldenShopFormedCanopy.tscn"
+  ],
+  "dimensions_m": [
+    1.858,
+    0.441,
+    0.782
+  ],
+  "bounds_m": [
+    -0.929,
+    -0.383,
+    0.0,
+    0.929,
+    0.058,
+    0.782
+  ],
+  "mount_interface": "X-centered nominal 2m bay, local back plane z=0, +Z outward, Godot +Y up; exact Wicklow diagnostic mount x2 y2.90 z.25 (no capacity claim)",
+  "mesh_components": 18,
+  "triangle_count": {
+    "Near": 3244,
+    "Far": 1704
+  },
+  "LOD": {
+    "transition_m": 8,
+    "min_24_camera_IoU": 0.97573857,
+    "max_raw_image_boundary_px": 1.11803399,
+    "max_outer_or_occupancy_px": 1.0
+  },
+  "texture_dependencies": [
+    {
+      "path": "work/map001/assets/02/B-AWNING-002/r1-alden-shop/production/Map001/Props/B-AWNING-002/textures/Alden_DarkGraphite_Frame_BaseColor.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "dc283b3bfcc0f07db4a5a307f1de78b31a1131061a8343070926872c6b9e40b9"
+    },
+    {
+      "path": "work/map001/assets/02/B-AWNING-002/r1-alden-shop/production/Map001/Props/B-AWNING-002/textures/Alden_MutedGalvanized_Return_BaseColor.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "a19444c6f9bde0d15ecef68bc3f01baccc5e11dadb506fd74ac8d0e4c36bc010"
+    },
+    {
+      "path": "work/map001/assets/02/B-AWNING-002/r1-alden-shop/production/Map001/Props/B-AWNING-002/textures/Alden_SatinPaint_RegisteredRoughness.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "41e96f1d5bbbdb07530f9d4d9603259d5b4f4568b7c5299819a6aa69fb408ce3"
+    },
+    {
+      "path": "work/map001/assets/02/B-AWNING-002/r1-alden-shop/production/Map001/Props/B-AWNING-002/textures/Alden_SlateGreen_RegisteredMetalPaint_BaseColor.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "fdee12125769b2202f90712810a9fa79510cf33f1741bd11e959aee2ffced04d"
+    },
+    {
+      "path": "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-002/r1/production/Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "3ac83f34a8ed3c12614ce06fd4b4f15e2686f256c377478a208565cf275db3ac"
+    },
+    {
+      "path": "work/map001/assets/02/B-TRASH_CAN_DUMPSTER-002/r1/production/Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_Roughness.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "ecfec70c4c40d0531d2404a6538663068a409d9e0e6289f2697982774f000577"
+    },
+    {
+      "path": "work/map001/assets/03/K-METAL-001/revision-r2/production/textures/TEX_URB_Zinc_Weathered_001_BaseColor.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "1f4f245104a92f60714652eafdcc1287fe85859e6c6cee49e8955367896eba82"
+    },
+    {
+      "path": "work/map001/assets/03/K-METAL-001/revision-r2/production/textures/TEX_URB_Zinc_Weathered_001_Metallic.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "bf6e8e136545c8d85d661fa11989a21a4b17fcbf7093d8fd31453295e02afecf"
+    }
+  ],
+  "collision": "Three actual Far role concave static collision meshes; native 70/70 including actual prior receiver, wrong mount/height controls, geometry rib/sheet rays and 21 walking capsule clearance samples",
+  "destruction_compatibility": "Passive nondynamic, no destruction system added",
+  "producing_agent": "02",
+  "reviewing_agent": null,
+  "validation_status": {
+    "native_pass": 70,
+    "native_total": 70,
+    "actual_structure_contact_pairs_each_tier": 23,
+    "actual_rolled_join_top_coverage_count_each_tier": 1132,
+    "uncovered_join_samples": 0,
+    "near_coincident_join_pairs": 0,
+    "actual_registered_visual_back_plane_samples": 8,
+    "max_abs_real_visual_mount_delta_m": 0.000730008,
+    "cold_archive_runtime_files": 21,
+    "cold_archive_runtime_bytes": 5649451,
+    "cold_native_receipt_identical": true,
+    "whole_visual_review": "PENDING"
+  },
+  "visual_quality_score": null,
+  "preview_paths": [
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/previews/beauty.png",
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/previews/soffit.png",
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/previews/deck.png",
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/previews/wicklow-actual-upper-fit.png",
+    "work/map001/assets/02/B-AWNING-002/r1-alden-shop/previews/wicklow-actual-player-eye.png"
+  ],
+  "review_attachment_ids": [
+    "libfile_d4e39997af4081919a59ac995e723a6a",
+    "libfile_f23283dfc6a48191aa0b2caafa524fe4",
+    "libfile_389522b41c0081919ada2e2f15cc9af0"
+  ],
+  "git_commit": null,
+  "licensing_provenance": "Original procedural editable geometry and small controlled measured paint/galvanized derivatives using exact registered existing shared metal material sources. Actual selected source Wicklow shell/stone geometry and original registered plaster/stone material inputs separately verified from authorized project path by SHA; no new independent photogrammetry or commercial asset extraction.",
+  "usage_instructions": "Native passive static decorative prefab at metric wall datum; use only as game art. Exact existing Wicklow upper source collision fixture is a diagnostic, not a gameplay or engineering system. Native project can fully restore from private actual archive.",
+  "revision_history": [
+    {
+      "revision": "R1",
+      "event": "ORIGINAL_TECHNICAL_CANDIDATE",
+      "note": "Real authored compact metal canopy, actual 18 closed pieces, exact native/visual old architecture receiver proofs; actual clay/neutral and selected source assembly evidence. Independent whole art acceptance pending."
+    }
+  ]
+}

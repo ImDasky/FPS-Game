@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-FLOOR-001/SM_URB_RowanBakedFingers_Near_001.res" id="actual"]
+[sub_resource type="BoxShape3D" id="proxy"]
+size = Vector3(2, 0.15, 2)
+[node name="ExactOriginalRowanFloorReceiver" type="StaticBody3D"]
+collision_layer = 2
+collision_mask = 0
+metadata/scope = "Exact original Rowan baked near mesh and original grade proxy, diagnostic receiver not new floor."
+[node name="ActualNearFloorVisual" type="MeshInstance3D" parent="."]
+mesh = ExtResource("actual")
+[node name="NominalWalkingSurface" type="CollisionShape3D" parent="."]
+position = Vector3(1, -0.075, 1)
+shape = SubResource("proxy")
