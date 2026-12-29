@@ -1,0 +1,729 @@
+{
+  "asset": "A-INT-008",
+  "name": "Briarwell Apartment Wainscot Partition",
+  "grid_m": [
+    2,
+    3,
+    0.15
+  ],
+  "front_socket_z_m": 0.15,
+  "rear_socket_z_m": 0,
+  "cap_max_z_m": 0.176,
+  "base_max_z_m": 0.166,
+  "wood_height_m": 1.023,
+  "field_steps_m": [
+    0.12,
+    0.136,
+    0.145,
+    0.151
+  ],
+  "source_height_png_sha256": "a0d14e98958dd64b0432478dc36f8c65f1f8687b68734cfc6ddcd03615ad692e",
+  "materials": "Original CC0 Wood092 color normal roughness and original K-PLASTER-001. No source duplication or invented photogrammetry.",
+  "optional_end_wrap_extra_x_m": 0.012,
+  "roles": {
+    "Core": {
+      "file": "SM_URB_BriarwellClosedBacking_008.obj",
+      "sha256": "2f5d427896139aa1d328a3e42d08948059c68ace7adadd778cfe983f36f86d96",
+      "triangles": 24,
+      "vertices": 16,
+      "parts": [
+        {
+          "name": "StructuralPartition",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 0.63,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              0.006
+            ],
+            [
+              2.0,
+              3.0,
+              0.111
+            ]
+          ]
+        },
+        {
+          "name": "WoodReceiverClosedBoard",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 0.022439999999999988,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              0.111
+            ],
+            [
+              2.0,
+              1.02,
+              0.122
+            ]
+          ]
+        }
+      ]
+    },
+    "PlasterNear": {
+      "file": "SM_URB_BriarwellPlasterNear_008.obj",
+      "sha256": "a78ab2ec4f1f1405c8f2edbac55b1be9eaa469a74d76f7163c335181f7af6c24",
+      "triangles": 21480,
+      "vertices": 10744,
+      "parts": [
+        {
+          "name": "OlderUpperScan",
+          "triangles": 8694,
+          "vertices": 4349,
+          "volume_m3": 0.17116152539778837,
+          "bounds_m": [
+            [
+              0.0,
+              1.012,
+              0.108
+            ],
+            [
+              2.0,
+              3.0,
+              0.15132169596616857
+            ]
+          ]
+        },
+        {
+          "name": "RearClosedScan",
+          "triangles": 12786,
+          "vertices": 6395,
+          "volume_m3": 0.054302686589472425,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              -0.001386685222791631
+            ],
+            [
+              2.0,
+              3.0,
+              0.008
+            ]
+          ]
+        }
+      ]
+    },
+    "WoodNear": {
+      "file": "SM_URB_BriarwellWoodNear_008.obj",
+      "sha256": "d90de18fd7909dc0e32464fce6c7794a39de03bf3d6cd727cdf39c1c52297cf5",
+      "triangles": 444,
+      "vertices": 248,
+      "parts": [
+        {
+          "name": "RaisedMoldedField1",
+          "triangles": 60,
+          "vertices": 32,
+          "volume_m3": 0.007899857333333338,
+          "bounds_m": [
+            [
+              0.038,
+              0.145,
+              0.12
+            ],
+            [
+              0.462,
+              0.905,
+              0.151
+            ]
+          ]
+        },
+        {
+          "name": "RaisedMoldedField2",
+          "triangles": 60,
+          "vertices": 32,
+          "volume_m3": 0.007899857333333326,
+          "bounds_m": [
+            [
+              0.538,
+              0.145,
+              0.12
+            ],
+            [
+              0.962,
+              0.905,
+              0.151
+            ]
+          ]
+        },
+        {
+          "name": "RaisedMoldedField3",
+          "triangles": 60,
+          "vertices": 32,
+          "volume_m3": 0.007899857333333336,
+          "bounds_m": [
+            [
+              1.038,
+              0.145,
+              0.12
+            ],
+            [
+              1.462,
+              0.905,
+              0.151
+            ]
+          ]
+        },
+        {
+          "name": "RaisedMoldedField4",
+          "triangles": 60,
+          "vertices": 32,
+          "volume_m3": 0.007899857333333317,
+          "bounds_m": [
+            [
+              1.538,
+              0.145,
+              0.12
+            ],
+            [
+              1.962,
+              0.905,
+              0.151
+            ]
+          ]
+        },
+        {
+          "name": "DadoStile0",
+          "triangles": 16,
+          "vertices": 10,
+          "volume_m3": 0.00088958,
+          "bounds_m": [
+            [
+              0.0,
+              0.145,
+              0.12
+            ],
+            [
+              0.038,
+              0.905,
+              0.151
+            ]
+          ]
+        },
+        {
+          "name": "DadoStile1",
+          "triangles": 20,
+          "vertices": 12,
+          "volume_m3": 0.0017791600000000034,
+          "bounds_m": [
+            [
+              0.462,
+              0.145,
+              0.12
+            ],
+            [
+              0.538,
+              0.905,
+              0.151
+            ]
+          ]
+        },
+        {
+          "name": "DadoStile2",
+          "triangles": 20,
+          "vertices": 12,
+          "volume_m3": 0.0017791599999999977,
+          "bounds_m": [
+            [
+              0.962,
+              0.145,
+              0.12
+            ],
+            [
+              1.038,
+              0.905,
+              0.151
+            ]
+          ]
+        },
+        {
+          "name": "DadoStile3",
+          "triangles": 20,
+          "vertices": 12,
+          "volume_m3": 0.0017791599999999943,
+          "bounds_m": [
+            [
+              1.462,
+              0.145,
+              0.12
+            ],
+            [
+              1.538,
+              0.905,
+              0.151
+            ]
+          ]
+        },
+        {
+          "name": "DadoStile4",
+          "triangles": 16,
+          "vertices": 10,
+          "volume_m3": 0.0008895799999999963,
+          "bounds_m": [
+            [
+              1.962,
+              0.145,
+              0.12
+            ],
+            [
+              2.0,
+              0.905,
+              0.151
+            ]
+          ]
+        },
+        {
+          "name": "BottomRail",
+          "triangles": 20,
+          "vertices": 12,
+          "volume_m3": 0.0033699999999999984,
+          "bounds_m": [
+            [
+              0.0,
+              0.09,
+              0.12
+            ],
+            [
+              2.0,
+              0.145,
+              0.151
+            ]
+          ]
+        },
+        {
+          "name": "TopRail",
+          "triangles": 20,
+          "vertices": 12,
+          "volume_m3": 0.004113000000000001,
+          "bounds_m": [
+            [
+              0.0,
+              0.905,
+              0.12
+            ],
+            [
+              2.0,
+              0.972,
+              0.151
+            ]
+          ]
+        },
+        {
+          "name": "RealCappedDado",
+          "triangles": 40,
+          "vertices": 22,
+          "volume_m3": 0.005353000000000051,
+          "bounds_m": [
+            [
+              0.0,
+              0.972,
+              0.112
+            ],
+            [
+              2.0,
+              1.023,
+              0.176
+            ]
+          ]
+        },
+        {
+          "name": "RealProfiledSkirting",
+          "triangles": 32,
+          "vertices": 18,
+          "volume_m3": 0.006560000000000001,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              0.12
+            ],
+            [
+              2.0,
+              0.09,
+              0.166
+            ]
+          ]
+        }
+      ]
+    },
+    "PlasterFar": {
+      "file": "SM_URB_BriarwellPlasterFar_008.obj",
+      "sha256": "e78b2f87b941d1748b49fd319097b1bcf5cfbab99d16c40effef72702922cc34",
+      "triangles": 3240,
+      "vertices": 1624,
+      "parts": [
+        {
+          "name": "OlderUpperScan",
+          "triangles": 1334,
+          "vertices": 669,
+          "volume_m3": 0.1710485144700539,
+          "bounds_m": [
+            [
+              0.0,
+              1.012,
+              0.108
+            ],
+            [
+              2.0,
+              3.0,
+              0.15143845147522866
+            ]
+          ]
+        },
+        {
+          "name": "RearClosedScan",
+          "triangles": 1906,
+          "vertices": 955,
+          "volume_m3": 0.05412036828890632,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              -0.001838494141374636
+            ],
+            [
+              2.0,
+              3.0,
+              0.008
+            ]
+          ]
+        }
+      ]
+    },
+    "WoodFar": {
+      "file": "SM_URB_BriarwellWoodFar_008.obj",
+      "sha256": "ba5679ba86a788c389956b25b206b3ae7d464acac5555a08467ee19456e5b69b",
+      "triangles": 336,
+      "vertices": 194,
+      "parts": [
+        {
+          "name": "RaisedMoldedField1",
+          "triangles": 36,
+          "vertices": 20,
+          "volume_m3": 0.007898143999999998,
+          "bounds_m": [
+            [
+              0.038,
+              0.145,
+              0.12
+            ],
+            [
+              0.462,
+              0.905,
+              0.151
+            ]
+          ]
+        },
+        {
+          "name": "RaisedMoldedField2",
+          "triangles": 36,
+          "vertices": 20,
+          "volume_m3": 0.007898144000000001,
+          "bounds_m": [
+            [
+              0.538,
+              0.145,
+              0.12
+            ],
+            [
+              0.962,
+              0.905,
+              0.151
+            ]
+          ]
+        },
+        {
+          "name": "RaisedMoldedField3",
+          "triangles": 36,
+          "vertices": 20,
+          "volume_m3": 0.007898144000000003,
+          "bounds_m": [
+            [
+              1.038,
+              0.145,
+              0.12
+            ],
+            [
+              1.462,
+              0.905,
+              0.151
+            ]
+          ]
+        },
+        {
+          "name": "RaisedMoldedField4",
+          "triangles": 36,
+          "vertices": 20,
+          "volume_m3": 0.007898144000000011,
+          "bounds_m": [
+            [
+              1.538,
+              0.145,
+              0.12
+            ],
+            [
+              1.962,
+              0.905,
+              0.151
+            ]
+          ]
+        },
+        {
+          "name": "DadoStile0",
+          "triangles": 16,
+          "vertices": 10,
+          "volume_m3": 0.00088958,
+          "bounds_m": [
+            [
+              0.0,
+              0.145,
+              0.12
+            ],
+            [
+              0.038,
+              0.905,
+              0.151
+            ]
+          ]
+        },
+        {
+          "name": "DadoStile1",
+          "triangles": 20,
+          "vertices": 12,
+          "volume_m3": 0.0017791600000000034,
+          "bounds_m": [
+            [
+              0.462,
+              0.145,
+              0.12
+            ],
+            [
+              0.538,
+              0.905,
+              0.151
+            ]
+          ]
+        },
+        {
+          "name": "DadoStile2",
+          "triangles": 20,
+          "vertices": 12,
+          "volume_m3": 0.0017791599999999977,
+          "bounds_m": [
+            [
+              0.962,
+              0.145,
+              0.12
+            ],
+            [
+              1.038,
+              0.905,
+              0.151
+            ]
+          ]
+        },
+        {
+          "name": "DadoStile3",
+          "triangles": 20,
+          "vertices": 12,
+          "volume_m3": 0.0017791599999999943,
+          "bounds_m": [
+            [
+              1.462,
+              0.145,
+              0.12
+            ],
+            [
+              1.538,
+              0.905,
+              0.151
+            ]
+          ]
+        },
+        {
+          "name": "DadoStile4",
+          "triangles": 16,
+          "vertices": 10,
+          "volume_m3": 0.0008895799999999963,
+          "bounds_m": [
+            [
+              1.962,
+              0.145,
+              0.12
+            ],
+            [
+              2.0,
+              0.905,
+              0.151
+            ]
+          ]
+        },
+        {
+          "name": "BottomRail",
+          "triangles": 20,
+          "vertices": 12,
+          "volume_m3": 0.0033699999999999984,
+          "bounds_m": [
+            [
+              0.0,
+              0.09,
+              0.12
+            ],
+            [
+              2.0,
+              0.145,
+              0.151
+            ]
+          ]
+        },
+        {
+          "name": "TopRail",
+          "triangles": 20,
+          "vertices": 12,
+          "volume_m3": 0.004113000000000001,
+          "bounds_m": [
+            [
+              0.0,
+              0.905,
+              0.12
+            ],
+            [
+              2.0,
+              0.972,
+              0.151
+            ]
+          ]
+        },
+        {
+          "name": "RealCappedDado",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.005266999999999987,
+          "bounds_m": [
+            [
+              0.0,
+              0.972,
+              0.112
+            ],
+            [
+              2.0,
+              1.023,
+              0.176
+            ]
+          ]
+        },
+        {
+          "name": "RealProfiledSkirting",
+          "triangles": 32,
+          "vertices": 18,
+          "volume_m3": 0.006560000000000001,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              0.12
+            ],
+            [
+              2.0,
+              0.09,
+              0.166
+            ]
+          ]
+        }
+      ]
+    },
+    "ReturnWood": {
+      "file": "SM_URB_BriarwellOptionalReturnWood_008.obj",
+      "sha256": "757d453652cb12b30c42f32b4ae8e5e32cc9b5e368639dbcdcb14fe08b4f5d53",
+      "triangles": 84,
+      "vertices": 48,
+      "parts": [
+        {
+          "name": "ReturnDadoClosedEnd",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 0.0014500080000000217,
+          "bounds_m": [
+            [
+              2.0,
+              0.09,
+              0.012
+            ],
+            [
+              2.012,
+              0.972,
+              0.149
+            ]
+          ]
+        },
+        {
+          "name": "ActualReturnedDadoCap",
+          "triangles": 40,
+          "vertices": 22,
+          "volume_m3": 3.2118000000000826e-05,
+          "bounds_m": [
+            [
+              2.0,
+              0.972,
+              0.112
+            ],
+            [
+              2.012,
+              1.023,
+              0.176
+            ]
+          ]
+        },
+        {
+          "name": "ActualReturnedSkirting",
+          "triangles": 32,
+          "vertices": 18,
+          "volume_m3": 3.936000000000141e-05,
+          "bounds_m": [
+            [
+              2.0,
+              0.0,
+              0.12
+            ],
+            [
+              2.012,
+              0.09,
+              0.166
+            ]
+          ]
+        }
+      ]
+    },
+    "ReturnPlaster": {
+      "file": "SM_URB_BriarwellOptionalReturnPlaster_008.obj",
+      "sha256": "810fa98d443ca0a1fa3ac4876e6fb802a5b95c44ca2648fe6f49ae219babcfda",
+      "triangles": 12,
+      "vertices": 8,
+      "parts": [
+        {
+          "name": "ClosedDressedPlasterEnd",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 0.0023724000000000154,
+          "bounds_m": [
+            [
+              2.0,
+              1.023,
+              0.0
+            ],
+            [
+              2.008,
+              3.0,
+              0.15
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

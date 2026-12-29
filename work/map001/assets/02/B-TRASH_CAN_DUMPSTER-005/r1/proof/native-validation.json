@@ -1,0 +1,627 @@
+{
+  "engine": {
+    "build": "official",
+    "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+    "hex": 264192,
+    "major": 4,
+    "minor": 8,
+    "patch": 0,
+    "status": "stable",
+    "string": "4.8-stable (official)",
+    "timestamp": 0
+  },
+  "failed": 0,
+  "gates": [
+    {
+      "name": "Actual native packed scene loaded",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearshell native mesh body",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearshell actual PBR source dependencies",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearshell exact LOD range",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearshell unchanged metric transforms",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearcast native mesh body",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearcast actual PBR source dependencies",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearcast exact LOD range",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearcast unchanged metric transforms",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearzinc native mesh body",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearzinc actual PBR source dependencies",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearzinc exact LOD range",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearzinc unchanged metric transforms",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearliner native mesh body",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearliner actual PBR source dependencies",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearliner exact LOD range",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearliner unchanged metric transforms",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearlabel native mesh body",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearlabel actual PBR source dependencies",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearlabel exact LOD range",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearlabel unchanged metric transforms",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farshell native mesh body",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farshell actual PBR source dependencies",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farshell exact LOD range",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farshell unchanged metric transforms",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farcast native mesh body",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farcast actual PBR source dependencies",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farcast exact LOD range",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farcast unchanged metric transforms",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farzinc native mesh body",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farzinc actual PBR source dependencies",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farzinc exact LOD range",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farzinc unchanged metric transforms",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farliner native mesh body",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farliner actual PBR source dependencies",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farliner exact LOD range",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farliner unchanged metric transforms",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farlabel native mesh body",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farlabel actual PBR source dependencies",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farlabel exact LOD range",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farlabel unchanged metric transforms",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual imported triangles",
+      "observed": {
+        "Far": 4200,
+        "Near": 8208
+      },
+      "pass": true
+    },
+    {
+      "name": "Far triangle reduction at least 45%",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Exactly 8 static collision shape components",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Grade pivot",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "No dynamic control or rigid bodies",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Grade seated cast plinth -0.151/-0.121",
+      "observed": "(-0.151, 0.0, -0.121)",
+      "pass": true
+    },
+    {
+      "name": "Grade seated cast plinth -0.151/0.102",
+      "observed": "(-0.151, 0.0, 0.102)",
+      "pass": true
+    },
+    {
+      "name": "Grade seated cast plinth -0.067/-0.121",
+      "observed": "(-0.067, 0.0, -0.121)",
+      "pass": true
+    },
+    {
+      "name": "Grade seated cast plinth -0.067/0.102",
+      "observed": "(-0.067, 0.0, 0.102)",
+      "pass": true
+    },
+    {
+      "name": "Grade seated cast plinth 0.097/-0.121",
+      "observed": "(0.097, 0.0, -0.121)",
+      "pass": true
+    },
+    {
+      "name": "Grade seated cast plinth 0.097/0.102",
+      "observed": "(0.097, 0.0, 0.102)",
+      "pass": true
+    },
+    {
+      "name": "Grade seated cast plinth 0.149/-0.121",
+      "observed": "(0.149, 0.0, -0.121)",
+      "pass": true
+    },
+    {
+      "name": "Grade seated cast plinth 0.149/0.102",
+      "observed": "(0.149, 0.0, 0.102)",
+      "pass": true
+    },
+    {
+      "name": "Outside plinth empty -0.28",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Outside plinth empty 0.28",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual front/back unobstructed canopy mouth -0.118/0.713",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual front/back unobstructed canopy mouth -0.118/0.747",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual front/back unobstructed canopy mouth -0.118/0.782",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual front/back unobstructed canopy mouth -0.063/0.713",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual front/back unobstructed canopy mouth -0.063/0.747",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual front/back unobstructed canopy mouth -0.063/0.782",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual front/back unobstructed canopy mouth 0.017/0.713",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual front/back unobstructed canopy mouth 0.017/0.747",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual front/back unobstructed canopy mouth 0.017/0.782",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual front/back unobstructed canopy mouth 0.093/0.713",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual front/back unobstructed canopy mouth 0.093/0.747",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual front/back unobstructed canopy mouth 0.093/0.782",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual front/back unobstructed canopy mouth 0.124/0.713",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual front/back unobstructed canopy mouth 0.124/0.747",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual front/back unobstructed canopy mouth 0.124/0.782",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual solid side cheek -0.191/0.714",
+      "observed": "(-0.191, 0.714, 0.16704)",
+      "pass": true
+    },
+    {
+      "name": "Actual solid side cheek -0.191/0.751",
+      "observed": "(-0.191, 0.751, 0.16112)",
+      "pass": true
+    },
+    {
+      "name": "Actual solid side cheek -0.191/0.784",
+      "observed": "(-0.191, 0.784, 0.156045)",
+      "pass": true
+    },
+    {
+      "name": "Actual solid side cheek 0.191/0.714",
+      "observed": "(0.191, 0.714, 0.16704)",
+      "pass": true
+    },
+    {
+      "name": "Actual solid side cheek 0.191/0.751",
+      "observed": "(0.191, 0.751, 0.16112)",
+      "pass": true
+    },
+    {
+      "name": "Actual solid side cheek 0.191/0.784",
+      "observed": "(0.191, 0.784, 0.156045)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed liner floor -0.132/-0.113",
+      "observed": "(-0.132, 0.1, -0.113)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed liner floor -0.132/-0.046",
+      "observed": "(-0.132, 0.1, -0.046)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed liner floor -0.132/0.032",
+      "observed": "(-0.132, 0.1, 0.032)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed liner floor -0.132/0.106",
+      "observed": "(-0.132, 0.1, 0.106)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed liner floor -0.071/-0.113",
+      "observed": "(-0.071, 0.1, -0.113)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed liner floor -0.071/-0.046",
+      "observed": "(-0.071, 0.1, -0.046)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed liner floor -0.071/0.032",
+      "observed": "(-0.071, 0.1, 0.032)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed liner floor -0.071/0.106",
+      "observed": "(-0.071, 0.1, 0.106)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed liner floor 0.013/-0.113",
+      "observed": "(0.013, 0.1, -0.113)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed liner floor 0.013/-0.046",
+      "observed": "(0.013, 0.1, -0.046)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed liner floor 0.013/0.032",
+      "observed": "(0.013, 0.1, 0.032)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed liner floor 0.013/0.106",
+      "observed": "(0.013, 0.1, 0.106)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed liner floor 0.073/-0.113",
+      "observed": "(0.073, 0.1, -0.113)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed liner floor 0.073/-0.046",
+      "observed": "(0.073, 0.1, -0.046)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed liner floor 0.073/0.032",
+      "observed": "(0.073, 0.1, 0.032)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed liner floor 0.073/0.106",
+      "observed": "(0.073, 0.1, 0.106)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed liner floor 0.131/-0.113",
+      "observed": "(0.131, 0.1, -0.113)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed liner floor 0.131/-0.046",
+      "observed": "(0.131, 0.1, -0.046)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed liner floor 0.131/0.032",
+      "observed": "(0.131, 0.1, 0.032)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed liner floor 0.131/0.106",
+      "observed": "(0.131, 0.1, 0.106)",
+      "pass": true
+    },
+    {
+      "name": "Actual cap roofs over aperture -0.171/-0.142",
+      "observed": "(-0.171, 0.877333, -0.142)",
+      "pass": true
+    },
+    {
+      "name": "Actual cap roofs over aperture -0.171/-0.061",
+      "observed": "(-0.171, 0.878217, -0.061)",
+      "pass": true
+    },
+    {
+      "name": "Actual cap roofs over aperture -0.171/0.083",
+      "observed": "(-0.171, 0.878217, 0.083)",
+      "pass": true
+    },
+    {
+      "name": "Actual cap roofs over aperture -0.171/0.139",
+      "observed": "(-0.171, 0.877525, 0.139)",
+      "pass": true
+    },
+    {
+      "name": "Actual cap roofs over aperture -0.097/-0.142",
+      "observed": "(-0.097, 0.885318, -0.142)",
+      "pass": true
+    },
+    {
+      "name": "Actual cap roofs over aperture -0.097/-0.061",
+      "observed": "(-0.097, 0.899196, -0.061)",
+      "pass": true
+    },
+    {
+      "name": "Actual cap roofs over aperture -0.097/0.083",
+      "observed": "(-0.097, 0.898711, 0.083)",
+      "pass": true
+    },
+    {
+      "name": "Actual cap roofs over aperture -0.097/0.139",
+      "observed": "(-0.097, 0.886273, 0.139)",
+      "pass": true
+    },
+    {
+      "name": "Actual cap roofs over aperture 0.037/-0.142",
+      "observed": "(0.037, 0.885318, -0.142)",
+      "pass": true
+    },
+    {
+      "name": "Actual cap roofs over aperture 0.037/-0.061",
+      "observed": "(0.037, 0.902725, -0.061)",
+      "pass": true
+    },
+    {
+      "name": "Actual cap roofs over aperture 0.037/0.083",
+      "observed": "(0.037, 0.900569, 0.083)",
+      "pass": true
+    },
+    {
+      "name": "Actual cap roofs over aperture 0.037/0.139",
+      "observed": "(0.037, 0.886273, 0.139)",
+      "pass": true
+    },
+    {
+      "name": "Actual cap roofs over aperture 0.112/-0.142",
+      "observed": "(0.112, 0.885318, -0.142)",
+      "pass": true
+    },
+    {
+      "name": "Actual cap roofs over aperture 0.112/-0.061",
+      "observed": "(0.112, 0.895247, -0.061)",
+      "pass": true
+    },
+    {
+      "name": "Actual cap roofs over aperture 0.112/0.083",
+      "observed": "(0.112, 0.89514, 0.083)",
+      "pass": true
+    },
+    {
+      "name": "Actual cap roofs over aperture 0.112/0.139",
+      "observed": "(0.112, 0.886144, 0.139)",
+      "pass": true
+    },
+    {
+      "name": "Actual cap roofs over aperture 0.176/-0.142",
+      "observed": "(0.176, 0.876143, -0.142)",
+      "pass": true
+    },
+    {
+      "name": "Actual cap roofs over aperture 0.176/-0.061",
+      "observed": "(0.176, 0.876773, -0.061)",
+      "pass": true
+    },
+    {
+      "name": "Actual cap roofs over aperture 0.176/0.083",
+      "observed": "(0.176, 0.876773, 0.083)",
+      "pass": true
+    },
+    {
+      "name": "Actual cap roofs over aperture 0.176/0.139",
+      "observed": "(0.176, 0.876335, 0.139)",
+      "pass": true
+    },
+    {
+      "name": "Actual outside tapered shell side -1.0",
+      "observed": "(-0.206698, 0.42, 0.05)",
+      "pass": true
+    },
+    {
+      "name": "Actual outside tapered shell side 1.0",
+      "observed": "(0.206698, 0.42, 0.05)",
+      "pass": true
+    },
+    {
+      "name": "Wrong filled mouth negative detected",
+      "observed": "(0.017, 0.747, 0.0175)",
+      "pass": true
+    },
+    {
+      "name": "Same real opening clear after control removed",
+      "observed": null,
+      "pass": true
+    }
+  ],
+  "passed": 121,
+  "scope": "Actual static native decoration; real grade support, cast cheeks/cover, apertures and inner floor; no interaction, destruction, multiplayer, GPU or performance claims.",
+  "total": 121
+}

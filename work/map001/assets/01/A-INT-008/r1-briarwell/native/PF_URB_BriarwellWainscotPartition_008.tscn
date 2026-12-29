@@ -1,0 +1,57 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-INT-008/Briarwell/MAT_URB_BriarwellWood092Varnish_008.tres" id="wood"]
+[ext_resource type="Material" path="res://MAT_URB_Plaster_Painted_001.tres" id="plaster"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-008/Briarwell/SM_URB_BriarwellClosedBacking_008.obj" id="Core"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-008/Briarwell/SM_URB_BriarwellPlasterNear_008.obj" id="PlasterNear"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-008/Briarwell/SM_URB_BriarwellPlasterFar_008.obj" id="PlasterFar"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-008/Briarwell/SM_URB_BriarwellWoodNear_008.obj" id="WoodNear"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-INT-008/Briarwell/SM_URB_BriarwellWoodFar_008.obj" id="WoodFar"]
+[sub_resource type="BoxShape3D" id="COLCore"]
+size = Vector3(2,3,0.15)
+[sub_resource type="BoxShape3D" id="COLLowerSkirting"]
+size = Vector3(2,0.09,0.018)
+[sub_resource type="BoxShape3D" id="COLDadoCap"]
+size = Vector3(2,0.051,0.028)
+
+[node name="BriarwellWainscotPartition008" type="Node3D"]
+metadata/asset_id = "A-INT-008"
+metadata/nominal_socket = "2m wide, +Y up, 150mm partition, +Z inside. Separate optional end wrap only for exposed terminal."
+[node name="Visual" type="Node3D" parent="."]
+
+[node name="Core" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("Core")
+material_override = ExtResource("plaster")
+
+[node name="PlasterNear" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("PlasterNear")
+material_override = ExtResource("plaster")
+visibility_range_end = 5.0
+
+[node name="WoodNear" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("WoodNear")
+material_override = ExtResource("wood")
+visibility_range_end = 5.0
+
+[node name="PlasterFar" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("PlasterFar")
+material_override = ExtResource("plaster")
+visibility_range_begin = 5.0
+
+[node name="WoodFar" type="MeshInstance3D" parent="Visual"]
+mesh = ExtResource("WoodFar")
+material_override = ExtResource("wood")
+visibility_range_begin = 5.0
+
+[node name="Collision" type="StaticBody3D" parent="."]
+
+[node name="Core" type="CollisionShape3D" parent="Collision"]
+position = Vector3(1,1.5,0.075)
+shape = SubResource("COLCore")
+
+[node name="LowerSkirting" type="CollisionShape3D" parent="Collision"]
+position = Vector3(1,0.045,0.157)
+shape = SubResource("COLLowerSkirting")
+
+[node name="DadoCap" type="CollisionShape3D" parent="Collision"]
+position = Vector3(1,0.999,0.162)
+shape = SubResource("COLDadoCap")
