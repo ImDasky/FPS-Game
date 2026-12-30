@@ -1,0 +1,870 @@
+{
+  "id": "A-STAIR_LANDING-005",
+  "active_revision": "r1-first-pass-brackenfordopenmetalservicestair",
+  "actual_runtime_source": "assets/map001/architecture/A-STAIR_LANDING-005/BrackenfordOpenMetalServiceStair",
+  "status": "VALIDATING_ACTUAL_SCOPED_NATIVE_PASS_FINAL_VISUAL_HOLD",
+  "source_geometry": {
+    "recipe": {
+      "id": "A-STAIR_LANDING-005",
+      "name": "BrackenfordOpenMetalServiceStair",
+      "kind": "metal",
+      "width": 1.5,
+      "rise": 1.0,
+      "count": 6,
+      "run": 0.29,
+      "length": 1.74,
+      "upper_end_z": -2.65,
+      "description": "Distinct open-riser static service stair, separate actual formed metal tread plates with genuine 130mm-scale visible riser voids, physically modeled side strings and individual seating pieces, two real end platforms and decorative rails. Independent nominal original-player incline collision approximation."
+    },
+    "roles": {
+      "Treads": {
+        "file": "SM_URB_BrackenfordOpenMetalServiceStairTreads_005.obj",
+        "sha256": "8dca1cac9c46a8cec62b2eb760609ac192d04d162f9405f2f661c9e36d41985b",
+        "triangles": 144,
+        "vertices": 84,
+        "components": [
+          {
+            "name": "actual_open_separate_formed_tread_1",
+            "triangles": 24,
+            "vertices": 14,
+            "volume_m3": 0.015566250000000005,
+            "bounds_m": [
+              [
+                0.0,
+                0.13166666666666665,
+                -0.29
+              ],
+              [
+                1.5,
+                0.16666666666666666,
+                0.008
+              ]
+            ]
+          },
+          {
+            "name": "actual_open_separate_formed_tread_2",
+            "triangles": 24,
+            "vertices": 14,
+            "volume_m3": 0.015566250000000018,
+            "bounds_m": [
+              [
+                0.0,
+                0.29833333333333334,
+                -0.58
+              ],
+              [
+                1.5,
+                0.3333333333333333,
+                -0.282
+              ]
+            ]
+          },
+          {
+            "name": "actual_open_separate_formed_tread_3",
+            "triangles": 24,
+            "vertices": 14,
+            "volume_m3": 0.015566250000000054,
+            "bounds_m": [
+              [
+                0.0,
+                0.46499999999999997,
+                -0.8699999999999999
+              ],
+              [
+                1.5,
+                0.5,
+                -0.572
+              ]
+            ]
+          },
+          {
+            "name": "actual_open_separate_formed_tread_4",
+            "triangles": 24,
+            "vertices": 14,
+            "volume_m3": 0.015566250000000136,
+            "bounds_m": [
+              [
+                0.0,
+                0.6316666666666666,
+                -1.16
+              ],
+              [
+                1.5,
+                0.6666666666666666,
+                -0.8619999999999999
+              ]
+            ]
+          },
+          {
+            "name": "actual_open_separate_formed_tread_5",
+            "triangles": 24,
+            "vertices": 14,
+            "volume_m3": 0.01556625000000011,
+            "bounds_m": [
+              [
+                0.0,
+                0.7983333333333332,
+                -1.45
+              ],
+              [
+                1.5,
+                0.8333333333333333,
+                -1.152
+              ]
+            ]
+          },
+          {
+            "name": "actual_open_separate_formed_tread_6",
+            "triangles": 24,
+            "vertices": 14,
+            "volume_m3": 0.015566250000000304,
+            "bounds_m": [
+              [
+                0.0,
+                0.965,
+                -1.74
+              ],
+              [
+                1.5,
+                1.0,
+                -1.442
+              ]
+            ]
+          }
+        ],
+        "material": "metal"
+      },
+      "Landings": {
+        "file": "SM_URB_BrackenfordOpenMetalServiceStairLandings_005.obj",
+        "sha256": "6aa328a3c0fd898367c19617b8c9b019eb3ef1a39504719c3456c918d0380449",
+        "triangles": 532,
+        "vertices": 270,
+        "components": [
+          {
+            "name": "real_lower_landing",
+            "triangles": 248,
+            "vertices": 126,
+            "volume_m3": 0.11240862189999996,
+            "bounds_m": [
+              [
+                0.0,
+                -0.15,
+                0.0
+              ],
+              [
+                1.5,
+                0.0,
+                0.5
+              ]
+            ]
+          },
+          {
+            "name": "real_upper_landing",
+            "triangles": 284,
+            "vertices": 144,
+            "volume_m3": 0.20463607189999963,
+            "bounds_m": [
+              [
+                0.0,
+                0.85,
+                -2.65
+              ],
+              [
+                1.5,
+                1.0,
+                -1.74
+              ]
+            ]
+          }
+        ],
+        "material": "metal"
+      },
+      "Strings": {
+        "file": "SM_URB_BrackenfordOpenMetalServiceStairStrings_005.obj",
+        "sha256": "c1309d26262c10e14e8e067d10a89c1fbe47b3a62af642165432bf6eb149a8cd",
+        "triangles": 360,
+        "vertices": 208,
+        "components": [
+          {
+            "name": "actual_separate_side_stringer_0.025",
+            "triangles": 12,
+            "vertices": 8,
+            "volume_m3": 0.01914,
+            "bounds_m": [
+              [
+                0.025,
+                -0.18,
+                -1.74
+              ],
+              [
+                0.075,
+                1.04,
+                -0.0
+              ]
+            ]
+          },
+          {
+            "name": "actual_individual_tread_seat_[0, 0.025]",
+            "triangles": 28,
+            "vertices": 16,
+            "volume_m3": 0.0003752100000000001,
+            "bounds_m": [
+              [
+                0.019000000000000003,
+                0.07666666666666666,
+                -0.19
+              ],
+              [
+                0.095,
+                0.13166666666666665,
+                -0.09999999999999999
+              ]
+            ]
+          },
+          {
+            "name": "actual_individual_tread_seat_[1, 0.025]",
+            "triangles": 28,
+            "vertices": 16,
+            "volume_m3": 0.00037521000000000066,
+            "bounds_m": [
+              [
+                0.019000000000000003,
+                0.24333333333333332,
+                -0.4799999999999999
+              ],
+              [
+                0.095,
+                0.29833333333333334,
+                -0.38999999999999996
+              ]
+            ]
+          },
+          {
+            "name": "actual_individual_tread_seat_[2, 0.025]",
+            "triangles": 28,
+            "vertices": 16,
+            "volume_m3": 0.0003752100000000004,
+            "bounds_m": [
+              [
+                0.019000000000000003,
+                0.41000000000000003,
+                -0.77
+              ],
+              [
+                0.095,
+                0.46499999999999997,
+                -0.6799999999999999
+              ]
+            ]
+          },
+          {
+            "name": "actual_individual_tread_seat_[3, 0.025]",
+            "triangles": 28,
+            "vertices": 16,
+            "volume_m3": 0.0003752100000000032,
+            "bounds_m": [
+              [
+                0.019000000000000003,
+                0.5766666666666667,
+                -1.0599999999999998
+              ],
+              [
+                0.095,
+                0.6316666666666666,
+                -0.9699999999999999
+              ]
+            ]
+          },
+          {
+            "name": "actual_individual_tread_seat_[4, 0.025]",
+            "triangles": 28,
+            "vertices": 16,
+            "volume_m3": 0.0003752100000000054,
+            "bounds_m": [
+              [
+                0.019000000000000003,
+                0.7433333333333333,
+                -1.3499999999999999
+              ],
+              [
+                0.095,
+                0.7983333333333332,
+                -1.26
+              ]
+            ]
+          },
+          {
+            "name": "actual_individual_tread_seat_[5, 0.025]",
+            "triangles": 28,
+            "vertices": 16,
+            "volume_m3": 0.000375210000000008,
+            "bounds_m": [
+              [
+                0.019000000000000003,
+                0.91,
+                -1.64
+              ],
+              [
+                0.095,
+                0.965,
+                -1.55
+              ]
+            ]
+          },
+          {
+            "name": "actual_separate_side_stringer_1.425",
+            "triangles": 12,
+            "vertices": 8,
+            "volume_m3": 0.01914000000000007,
+            "bounds_m": [
+              [
+                1.425,
+                -0.18,
+                -1.74
+              ],
+              [
+                1.475,
+                1.04,
+                -0.0
+              ]
+            ]
+          },
+          {
+            "name": "actual_individual_tread_seat_[0, 1.425]",
+            "triangles": 28,
+            "vertices": 16,
+            "volume_m3": 0.0003752100000000013,
+            "bounds_m": [
+              [
+                1.419,
+                0.07666666666666666,
+                -0.19
+              ],
+              [
+                1.495,
+                0.13166666666666665,
+                -0.09999999999999999
+              ]
+            ]
+          },
+          {
+            "name": "actual_individual_tread_seat_[1, 1.425]",
+            "triangles": 28,
+            "vertices": 16,
+            "volume_m3": 0.00037521000000001014,
+            "bounds_m": [
+              [
+                1.419,
+                0.24333333333333332,
+                -0.4799999999999999
+              ],
+              [
+                1.495,
+                0.29833333333333334,
+                -0.38999999999999996
+              ]
+            ]
+          },
+          {
+            "name": "actual_individual_tread_seat_[2, 1.425]",
+            "triangles": 28,
+            "vertices": 16,
+            "volume_m3": 0.0003752100000000153,
+            "bounds_m": [
+              [
+                1.419,
+                0.41000000000000003,
+                -0.77
+              ],
+              [
+                1.495,
+                0.46499999999999997,
+                -0.6799999999999999
+              ]
+            ]
+          },
+          {
+            "name": "actual_individual_tread_seat_[3, 1.425]",
+            "triangles": 28,
+            "vertices": 16,
+            "volume_m3": 0.00037520999999993983,
+            "bounds_m": [
+              [
+                1.419,
+                0.5766666666666667,
+                -1.0599999999999998
+              ],
+              [
+                1.495,
+                0.6316666666666666,
+                -0.9699999999999999
+              ]
+            ]
+          },
+          {
+            "name": "actual_individual_tread_seat_[4, 1.425]",
+            "triangles": 28,
+            "vertices": 16,
+            "volume_m3": 0.00037520999999997323,
+            "bounds_m": [
+              [
+                1.419,
+                0.7433333333333333,
+                -1.3499999999999999
+              ],
+              [
+                1.495,
+                0.7983333333333332,
+                -1.26
+              ]
+            ]
+          },
+          {
+            "name": "actual_individual_tread_seat_[5, 1.425]",
+            "triangles": 28,
+            "vertices": 16,
+            "volume_m3": 0.0003752100000003157,
+            "bounds_m": [
+              [
+                1.419,
+                0.91,
+                -1.64
+              ],
+              [
+                1.495,
+                0.965,
+                -1.55
+              ]
+            ]
+          }
+        ],
+        "material": "metal"
+      },
+      "Rail": {
+        "file": "SM_URB_BrackenfordOpenMetalServiceStairRail_005.obj",
+        "sha256": "d21534b4191ceaa3ee0a51428d41422256316facb30a387d594d945250d2f0a2",
+        "triangles": 768,
+        "vertices": 416,
+        "components": [
+          {
+            "name": "actual_tread_post_[0.045, 0]",
+            "triangles": 44,
+            "vertices": 24,
+            "volume_m3": 0.0008687340000000007,
+            "bounds_m": [
+              [
+                0.027999999999999997,
+                0.16466666666666666,
+                -0.16199999999999998
+              ],
+              [
+                0.062,
+                1.1666666666666667,
+                -0.128
+              ]
+            ]
+          },
+          {
+            "name": "actual_tread_post_[0.045, 2]",
+            "triangles": 44,
+            "vertices": 24,
+            "volume_m3": 0.0008687340000000015,
+            "bounds_m": [
+              [
+                0.027999999999999997,
+                0.498,
+                -0.742
+              ],
+              [
+                0.062,
+                1.5,
+                -0.708
+              ]
+            ]
+          },
+          {
+            "name": "actual_tread_post_[0.045, 4]",
+            "triangles": 44,
+            "vertices": 24,
+            "volume_m3": 0.0008687339999999905,
+            "bounds_m": [
+              [
+                0.027999999999999997,
+                0.8313333333333333,
+                -1.3219999999999998
+              ],
+              [
+                0.062,
+                1.8333333333333333,
+                -1.288
+              ]
+            ]
+          },
+          {
+            "name": "actual_tread_post_[0.045, 5]",
+            "triangles": 44,
+            "vertices": 24,
+            "volume_m3": 0.0008687339999999865,
+            "bounds_m": [
+              [
+                0.027999999999999997,
+                0.998,
+                -1.6119999999999999
+              ],
+              [
+                0.062,
+                2.0,
+                -1.578
+              ]
+            ]
+          },
+          {
+            "name": "actual_stair_sloped_handrail_0.045",
+            "triangles": 60,
+            "vertices": 32,
+            "volume_m3": 0.002048007576455652,
+            "bounds_m": [
+              [
+                0.024999999999999998,
+                1.1493263877869664,
+                -1.604965677517069
+              ],
+              [
+                0.065,
+                2.0173402788797,
+                -0.13503432248293082
+              ]
+            ]
+          },
+          {
+            "name": "actual_upper_landing_post_[0.045, -2.17]",
+            "triangles": 44,
+            "vertices": 24,
+            "volume_m3": 0.0008687339999999896,
+            "bounds_m": [
+              [
+                0.027999999999999997,
+                0.998,
+                -2.187
+              ],
+              [
+                0.062,
+                2.0,
+                -2.153
+              ]
+            ]
+          },
+          {
+            "name": "actual_upper_landing_post_[0.045, -2.6]",
+            "triangles": 44,
+            "vertices": 24,
+            "volume_m3": 0.000868734000000003,
+            "bounds_m": [
+              [
+                0.027999999999999997,
+                0.998,
+                -2.617
+              ],
+              [
+                0.062,
+                2.0,
+                -2.583
+              ]
+            ]
+          },
+          {
+            "name": "actual_landing_return_hand_rail_0.045",
+            "triangles": 60,
+            "vertices": 32,
+            "volume_m3": 0.0012307099184861875,
+            "bounds_m": [
+              [
+                0.024999999999999998,
+                1.98,
+                -2.6
+              ],
+              [
+                0.065,
+                2.02,
+                -1.595
+              ]
+            ]
+          },
+          {
+            "name": "actual_tread_post_[1.455, 0]",
+            "triangles": 44,
+            "vertices": 24,
+            "volume_m3": 0.0008687339999999969,
+            "bounds_m": [
+              [
+                1.4380000000000002,
+                0.16466666666666666,
+                -0.16199999999999998
+              ],
+              [
+                1.472,
+                1.1666666666666667,
+                -0.128
+              ]
+            ]
+          },
+          {
+            "name": "actual_tread_post_[1.455, 2]",
+            "triangles": 44,
+            "vertices": 24,
+            "volume_m3": 0.0008687340000001457,
+            "bounds_m": [
+              [
+                1.4380000000000002,
+                0.498,
+                -0.742
+              ],
+              [
+                1.472,
+                1.5,
+                -0.708
+              ]
+            ]
+          },
+          {
+            "name": "actual_tread_post_[1.455, 4]",
+            "triangles": 44,
+            "vertices": 24,
+            "volume_m3": 0.0008687340000001221,
+            "bounds_m": [
+              [
+                1.4380000000000002,
+                0.8313333333333333,
+                -1.3219999999999998
+              ],
+              [
+                1.472,
+                1.8333333333333333,
+                -1.288
+              ]
+            ]
+          },
+          {
+            "name": "actual_tread_post_[1.455, 5]",
+            "triangles": 44,
+            "vertices": 24,
+            "volume_m3": 0.0008687339999997301,
+            "bounds_m": [
+              [
+                1.4380000000000002,
+                0.998,
+                -1.6119999999999999
+              ],
+              [
+                1.472,
+                2.0,
+                -1.578
+              ]
+            ]
+          },
+          {
+            "name": "actual_stair_sloped_handrail_1.455",
+            "triangles": 60,
+            "vertices": 32,
+            "volume_m3": 0.00204800757645548,
+            "bounds_m": [
+              [
+                1.435,
+                1.1493263877869664,
+                -1.604965677517069
+              ],
+              [
+                1.475,
+                2.0173402788797,
+                -0.13503432248293082
+              ]
+            ]
+          },
+          {
+            "name": "actual_upper_landing_post_[1.455, -2.17]",
+            "triangles": 44,
+            "vertices": 24,
+            "volume_m3": 0.0008687339999999549,
+            "bounds_m": [
+              [
+                1.4380000000000002,
+                0.998,
+                -2.187
+              ],
+              [
+                1.472,
+                2.0,
+                -2.153
+              ]
+            ]
+          },
+          {
+            "name": "actual_upper_landing_post_[1.455, -2.6]",
+            "triangles": 44,
+            "vertices": 24,
+            "volume_m3": 0.0008687340000005673,
+            "bounds_m": [
+              [
+                1.4380000000000002,
+                0.998,
+                -2.617
+              ],
+              [
+                1.472,
+                2.0,
+                -2.583
+              ]
+            ]
+          },
+          {
+            "name": "actual_landing_return_hand_rail_1.455",
+            "triangles": 60,
+            "vertices": 32,
+            "volume_m3": 0.0012307099184871648,
+            "bounds_m": [
+              [
+                1.435,
+                1.98,
+                -2.6
+              ],
+              [
+                1.475,
+                2.02,
+                -1.595
+              ]
+            ]
+          }
+        ],
+        "material": "coat"
+      }
+    },
+    "colliders": [
+      {
+        "name": "ContinuousRun0",
+        "kind": "convex",
+        "points": [
+          [
+            0,
+            -0.18,
+            0.145
+          ],
+          [
+            0,
+            0,
+            0.145
+          ],
+          [
+            1.5,
+            -0.18,
+            0.145
+          ],
+          [
+            1.5,
+            0,
+            0.145
+          ],
+          [
+            0,
+            0.8200000000000001,
+            -1.595
+          ],
+          [
+            0,
+            1.0,
+            -1.595
+          ],
+          [
+            1.5,
+            0.8200000000000001,
+            -1.595
+          ],
+          [
+            1.5,
+            1.0,
+            -1.595
+          ]
+        ]
+      },
+      {
+        "name": "ContinuousRun1",
+        "kind": "convex",
+        "points": [
+          [
+            0,
+            0.8200000000000001,
+            -1.595
+          ],
+          [
+            0,
+            1.0,
+            -1.595
+          ],
+          [
+            1.5,
+            0.8200000000000001,
+            -1.595
+          ],
+          [
+            1.5,
+            1.0,
+            -1.595
+          ],
+          [
+            0,
+            0.8200000000000001,
+            -1.74
+          ],
+          [
+            0,
+            1.0,
+            -1.74
+          ],
+          [
+            1.5,
+            0.8200000000000001,
+            -1.74
+          ],
+          [
+            1.5,
+            1.0,
+            -1.74
+          ]
+        ]
+      },
+      {
+        "name": "LowerLanding",
+        "kind": "box",
+        "size": [
+          1.5,
+          0.18,
+          0.5
+        ],
+        "center": [
+          0.75,
+          -0.09,
+          0.25
+        ]
+      },
+      {
+        "name": "UpperLanding",
+        "kind": "box",
+        "size": [
+          1.5,
+          0.18,
+          0.9099999999999999
+        ],
+        "center": [
+          0.75,
+          0.91,
+          -2.195
+        ]
+      }
+    ],
+    "rail_collision": "COL_URB_BrackenfordOpenMetalServiceStairActualRail_005.tres",
+    "prefab": "PF_URB_BrackenfordOpenMetalServiceStair_005.tscn",
+    "prefab_sha256": "02dbf825723db42245aaf0eef6218a79dc1eaaa09e0d243157ae9241bfad1015",
+    "generation_seconds": 0.04928196201217361
+  },
+  "actual_native_receipt": "work/map001/supplemental/architecture/stair-completion-pilot-001/checks/native-family-a.json",
+  "limitations": "Original native controller verified in detached fixture only; actual nominal stair proxy vs source profile measured, original existing near/far stair edge mismatch retained. No final optical/AAA/live game or real stair guard engineering."
+}

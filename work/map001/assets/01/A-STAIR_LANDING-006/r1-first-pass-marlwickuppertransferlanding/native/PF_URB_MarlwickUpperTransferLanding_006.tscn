@@ -1,0 +1,40 @@
+[gd_scene format=3]
+[ext_resource type="Mesh" path="SM_URB_MarlwickUpperTransferLandingNear_006.obj" id="Near"]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="MNear"]
+[ext_resource type="Mesh" path="SM_URB_MarlwickUpperTransferLandingFar_006.obj" id="Far"]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="MFar"]
+[ext_resource type="Mesh" path="SM_URB_MarlwickUpperTransferLandingUnderside_006.obj" id="Underside"]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="MUnderside"]
+[ext_resource type="Mesh" path="SM_URB_MarlwickUpperTransferLandingRail_006.obj" id="Rail"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Powder.tres" id="MRail"]
+[ext_resource type="Shape3D" path="COL_URB_MarlwickUpperTransferLandingActualRail_006.tres" id="RailCol"]
+[sub_resource type="BoxShape3D" id="C0"]
+size = Vector3(2,0.18,2)
+[node name="MarlwickUpperTransferLanding" type="Node3D"]
+metadata/id = "A-STAIR_LANDING-006"
+metadata/role = "Distinct upper transfer landing platform with actual narrowed 1.5m stair socket, real side and short corner guard return meshes, shaped underside. Exact existing full-height Bramwell upper end at z−6, old upper floor at z−8. Shared geometric profile matches measured source mixed edge within frozen0.35mm."
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near")
+material_override = ExtResource("MNear")
+visibility_range_end = 7.0
+[node name="Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far")
+material_override = ExtResource("MFar")
+visibility_range_begin = 7.0
+[node name="Underside" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Underside")
+material_override = ExtResource("MUnderside")
+[node name="Rail" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Rail")
+material_override = ExtResource("MRail")
+[node name="WalkProxy" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="Landing" type="CollisionShape3D" parent="WalkProxy"]
+shape = SubResource("C0")
+position = Vector3(1,-0.09,1)
+[node name="ActualRailCollision" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="Rail" type="CollisionShape3D" parent="ActualRailCollision"]
+shape = ExtResource("RailCol")
