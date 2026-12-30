@@ -5986,7 +5986,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -6005,9 +6005,29 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:17Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "455/455 actual native checks twice; measured actual floor/ceiling seating, independent footprint limit and lowered 20mm negative; inert decorative pillars/posts, not real structural design. Exact source checkpoint bb232bddfc421e47f0ec1432ecdb9f2c35841240"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-COLUMN_BEAM-001/r1-first-pass-ravenfordchamferedpier/native/PF_URB_RavenfordChamferedPier_001.tscn",
+      "work/map001/assets/01/A-COLUMN_BEAM-001/r1-first-pass-ravenfordchamferedpier/native/SM_URB_RavenfordChamferedPierFar_001.obj",
+      "work/map001/assets/01/A-COLUMN_BEAM-001/r1-first-pass-ravenfordchamferedpier/native/SM_URB_RavenfordChamferedPierNear_001.obj",
+      "work/map001/assets/01/A-COLUMN_BEAM-001/r1-first-pass-ravenfordchamferedpier/native/geometry.json",
+      "work/map001/supplemental/architecture/column-family-pilot-001/source/build_column_family.py",
+      "work/map001/supplemental/architecture/column-family-pilot-001/source/column-family-recipe.json",
+      "work/map001/supplemental/architecture/column-family-pilot-001/source/exact-existing-receiver-lock.json",
+      "work/map001/supplemental/architecture/column-family-pilot-001/source/stage_column_family.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-COLUMN_BEAM-001/r1-first-pass-ravenfordchamferedpier/native/PF_URB_RavenfordChamferedPier_001.tscn",
+      "work/map001/assets/01/A-COLUMN_BEAM-001/r1-first-pass-ravenfordchamferedpier/native/SM_URB_RavenfordChamferedPierFar_001.obj",
+      "work/map001/assets/01/A-COLUMN_BEAM-001/r1-first-pass-ravenfordchamferedpier/native/SM_URB_RavenfordChamferedPierNear_001.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -6018,13 +6038,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "bb232bddfc421e47f0ec1432ecdb9f2c35841240",
+    "licensing_provenance": "Exact original native Cairnwell R1.1 and Harecroft receivers; exact registered concrete/coated source.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-family-a.json",
+      "source_commit": "bb232bddfc421e47f0ec1432ecdb9f2c35841240",
+      "final_gate_status": "HELD: full visual/GPU/independent art, performance/functional requirements pending.",
+      "integrated": false
+    }
   },
   {
     "id": "A-COLUMN_BEAM-002",
@@ -6042,7 +6069,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -6061,9 +6088,29 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:17Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "455/455 actual native checks twice; measured actual floor/ceiling seating, independent footprint limit and lowered 20mm negative; inert decorative pillars/posts, not real structural design. Exact source checkpoint bb232bddfc421e47f0ec1432ecdb9f2c35841240"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-COLUMN_BEAM-002/r1-first-pass-orsmereroundconcretepier/native/PF_URB_OrsmereRoundConcretePier_002.tscn",
+      "work/map001/assets/01/A-COLUMN_BEAM-002/r1-first-pass-orsmereroundconcretepier/native/SM_URB_OrsmereRoundConcretePierFar_002.obj",
+      "work/map001/assets/01/A-COLUMN_BEAM-002/r1-first-pass-orsmereroundconcretepier/native/SM_URB_OrsmereRoundConcretePierNear_002.obj",
+      "work/map001/assets/01/A-COLUMN_BEAM-002/r1-first-pass-orsmereroundconcretepier/native/geometry.json",
+      "work/map001/supplemental/architecture/column-family-pilot-001/source/build_column_family.py",
+      "work/map001/supplemental/architecture/column-family-pilot-001/source/column-family-recipe.json",
+      "work/map001/supplemental/architecture/column-family-pilot-001/source/exact-existing-receiver-lock.json",
+      "work/map001/supplemental/architecture/column-family-pilot-001/source/stage_column_family.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-COLUMN_BEAM-002/r1-first-pass-orsmereroundconcretepier/native/PF_URB_OrsmereRoundConcretePier_002.tscn",
+      "work/map001/assets/01/A-COLUMN_BEAM-002/r1-first-pass-orsmereroundconcretepier/native/SM_URB_OrsmereRoundConcretePierFar_002.obj",
+      "work/map001/assets/01/A-COLUMN_BEAM-002/r1-first-pass-orsmereroundconcretepier/native/SM_URB_OrsmereRoundConcretePierNear_002.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -6074,13 +6121,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "bb232bddfc421e47f0ec1432ecdb9f2c35841240",
+    "licensing_provenance": "Exact original native Cairnwell R1.1 and Harecroft receivers; exact registered concrete/coated source.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-family-a.json",
+      "source_commit": "bb232bddfc421e47f0ec1432ecdb9f2c35841240",
+      "final_gate_status": "HELD: full visual/GPU/independent art, performance/functional requirements pending.",
+      "integrated": false
+    }
   },
   {
     "id": "A-COLUMN_BEAM-003",
@@ -6098,7 +6152,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -6117,9 +6171,29 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:17Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "455/455 actual native checks twice; measured actual floor/ceiling seating, independent footprint limit and lowered 20mm negative; inert decorative pillars/posts, not real structural design. Exact source checkpoint bb232bddfc421e47f0ec1432ecdb9f2c35841240"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-COLUMN_BEAM-003/r1-first-pass-kestermereopensteelpost/native/PF_URB_KestermereOpenSteelPost_003.tscn",
+      "work/map001/assets/01/A-COLUMN_BEAM-003/r1-first-pass-kestermereopensteelpost/native/SM_URB_KestermereOpenSteelPostFar_003.obj",
+      "work/map001/assets/01/A-COLUMN_BEAM-003/r1-first-pass-kestermereopensteelpost/native/SM_URB_KestermereOpenSteelPostNear_003.obj",
+      "work/map001/assets/01/A-COLUMN_BEAM-003/r1-first-pass-kestermereopensteelpost/native/geometry.json",
+      "work/map001/supplemental/architecture/column-family-pilot-001/source/build_column_family.py",
+      "work/map001/supplemental/architecture/column-family-pilot-001/source/column-family-recipe.json",
+      "work/map001/supplemental/architecture/column-family-pilot-001/source/exact-existing-receiver-lock.json",
+      "work/map001/supplemental/architecture/column-family-pilot-001/source/stage_column_family.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-COLUMN_BEAM-003/r1-first-pass-kestermereopensteelpost/native/PF_URB_KestermereOpenSteelPost_003.tscn",
+      "work/map001/assets/01/A-COLUMN_BEAM-003/r1-first-pass-kestermereopensteelpost/native/SM_URB_KestermereOpenSteelPostFar_003.obj",
+      "work/map001/assets/01/A-COLUMN_BEAM-003/r1-first-pass-kestermereopensteelpost/native/SM_URB_KestermereOpenSteelPostNear_003.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -6130,13 +6204,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "bb232bddfc421e47f0ec1432ecdb9f2c35841240",
+    "licensing_provenance": "Exact original native Cairnwell R1.1 and Harecroft receivers; exact registered concrete/coated source.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-family-a.json",
+      "source_commit": "bb232bddfc421e47f0ec1432ecdb9f2c35841240",
+      "final_gate_status": "HELD: full visual/GPU/independent art, performance/functional requirements pending.",
+      "integrated": false
+    }
   },
   {
     "id": "A-COLUMN_BEAM-004",

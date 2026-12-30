@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "scope": "Verified new candidate coverage only; no final acceptance",
-  "as_of": "2026-12-30T19:14Z",
-  "actual_distinct_new_drafts": 54,
+  "as_of": "2026-12-30T19:17Z",
+  "actual_distinct_new_drafts": 57,
   "actual_drafts_with_revision_required": 4,
   "additional_fully_accepted": 0,
   "additional_integrated": 0,
@@ -8052,6 +8052,447 @@
       "actual_scope": "135/135 native twice, 228/228 source joins, 108 source components, four exact original texture level0/11 mip checks twice; actual initial Far self intersections corrected and old failure retained.",
       "source_provenance": "Existing exact CC0 linen and Sella original Wood092/fittings; no stock copies.",
       "final_gate_status": "HELD: final actual visual, independent rubric, performance and applicable full gates pending.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "A-COLUMN_BEAM-001",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "bb232bddfc421e47f0ec1432ecdb9f2c35841240",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/01/A-COLUMN_BEAM-001/r1-first-pass-ravenfordchamferedpier/native/PF_URB_RavenfordChamferedPier_001.tscn",
+          "sha": "deed8b11a1176503206656144a3dc72b72babfa4",
+          "bytes": 7522
+        },
+        {
+          "path": "work/map001/assets/01/A-COLUMN_BEAM-001/r1-first-pass-ravenfordchamferedpier/native/SM_URB_RavenfordChamferedPierFar_001.obj",
+          "sha": "84f7272df10aaa7a06f5a42d20a9637929357e8e",
+          "bytes": 12635
+        },
+        {
+          "path": "work/map001/assets/01/A-COLUMN_BEAM-001/r1-first-pass-ravenfordchamferedpier/native/SM_URB_RavenfordChamferedPierNear_001.obj",
+          "sha": "8781af3cc47a85a85d4ef7c8ae7048ee24bcac62",
+          "bytes": 63355
+        },
+        {
+          "path": "work/map001/assets/01/A-COLUMN_BEAM-001/r1-first-pass-ravenfordchamferedpier/native/geometry.json",
+          "sha": "4579236a52dbb574b3968f44694a691d22dbe0a9",
+          "bytes": 14788
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/README.md",
+          "sha": "00d2dcaa069799533584be7d07df35d6bf6e3678",
+          "bytes": 2121
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/actual-original-column-seat.json",
+          "sha": "c1ad21cdb21b2d9dd17edfc5fd469fbd36150b20",
+          "bytes": 20751
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/family-draft-disposition.json",
+          "sha": "6a8d7beaae90268726682b4457eb338902e98268",
+          "bytes": 4749
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/generation.log",
+          "sha": "997db491ef1b5c83e8758a10b6323cc98c05d6b7",
+          "bytes": 458
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-family-a-timing.json",
+          "sha": "9c79a4463f179a69b5745fa811de4f8fd392a75f",
+          "bytes": 43
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-family-a.json",
+          "sha": "903cd72073c6ab35bfd3fdc29505e0351d0293cc",
+          "bytes": 74513
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-family-a.log",
+          "sha": "b2cd9949df4b2c5e60419aa37a5bf7cfb4b5bca9",
+          "bytes": 102
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-family-b.log",
+          "sha": "b2cd9949df4b2c5e60419aa37a5bf7cfb4b5bca9",
+          "bytes": 102
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-family-import-timing.json",
+          "sha": "41463b839c2f42b60272733848e198609b44be07",
+          "bytes": 42
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-family-import.log",
+          "sha": "b24db74369cf8381bc05e32530e5498e0bc7c367",
+          "bytes": 3183
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-repeat-timing.json",
+          "sha": "b9cdd92b932d7f8f06f69084f6b4d3f59d0e1b25",
+          "bytes": 283
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/receiver-cold-import.log",
+          "sha": "79e7ed7d8bc3a2e151cb853914d40a5db4aaf538",
+          "bytes": 5282
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/fixtures/PF_ColumnFamilyActualSeatReceiver.tscn",
+          "sha": "bfa69f022e069dbfc69abceb6e17f5112b75cd6f",
+          "bytes": 2144
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/fixtures/preflight_original_column_receivers.gd",
+          "sha": "b7f3b4d00d578fb28ed0d31a0ba833497db2dc9e",
+          "bytes": 2285
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/fixtures/verify_column_family.gd",
+          "sha": "5b44e79da1f2eb18a2ff5d9479dd86ea83ce0287",
+          "bytes": 9779
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/source/build_column_family.py",
+          "sha": "56ef8046c61fec8dec0e20ac3a34ec9ac5ebbcca",
+          "bytes": 8768
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/source/column-family-recipe.json",
+          "sha": "97b311cf49be35d1870d1c2d73de357ab273e2e1",
+          "bytes": 2394
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/source/exact-existing-receiver-lock.json",
+          "sha": "002f4a9fab264d1de5e9c890bb465243222e85b1",
+          "bytes": 4119
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/source/stage_column_family.py",
+          "sha": "3ca01ffe84b62cce4f8460b61575681bb03ff304",
+          "bytes": 2753
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/01/A-COLUMN_BEAM-001/r1-first-pass-ravenfordchamferedpier/native/PF_URB_RavenfordChamferedPier_001.tscn",
+        "work/map001/assets/01/A-COLUMN_BEAM-001/r1-first-pass-ravenfordchamferedpier/native/SM_URB_RavenfordChamferedPierFar_001.obj",
+        "work/map001/assets/01/A-COLUMN_BEAM-001/r1-first-pass-ravenfordchamferedpier/native/SM_URB_RavenfordChamferedPierNear_001.obj",
+        "work/map001/assets/01/A-COLUMN_BEAM-001/r1-first-pass-ravenfordchamferedpier/native/geometry.json",
+        "work/map001/supplemental/architecture/column-family-pilot-001/source/build_column_family.py",
+        "work/map001/supplemental/architecture/column-family-pilot-001/source/column-family-recipe.json",
+        "work/map001/supplemental/architecture/column-family-pilot-001/source/exact-existing-receiver-lock.json",
+        "work/map001/supplemental/architecture/column-family-pilot-001/source/stage_column_family.py"
+      ],
+      "production_paths": [
+        "work/map001/assets/01/A-COLUMN_BEAM-001/r1-first-pass-ravenfordchamferedpier/native/PF_URB_RavenfordChamferedPier_001.tscn",
+        "work/map001/assets/01/A-COLUMN_BEAM-001/r1-first-pass-ravenfordchamferedpier/native/SM_URB_RavenfordChamferedPierFar_001.obj",
+        "work/map001/assets/01/A-COLUMN_BEAM-001/r1-first-pass-ravenfordchamferedpier/native/SM_URB_RavenfordChamferedPierNear_001.obj"
+      ],
+      "validation_proof": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-family-a.json",
+      "actual_scope": "455/455 actual native checks twice; measured actual floor/ceiling seating, independent footprint limit and lowered 20mm negative; inert decorative pillars/posts, not real structural design.",
+      "source_provenance": "Exact original native Cairnwell R1.1 and Harecroft receivers; exact registered concrete/coated source.",
+      "final_gate_status": "HELD: full visual/GPU/independent art, performance/functional requirements pending.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "A-COLUMN_BEAM-002",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "bb232bddfc421e47f0ec1432ecdb9f2c35841240",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/01/A-COLUMN_BEAM-002/r1-first-pass-orsmereroundconcretepier/native/PF_URB_OrsmereRoundConcretePier_002.tscn",
+          "sha": "df8d0fda2d3b12366174a03a38ba49a380a0f4c9",
+          "bytes": 16255
+        },
+        {
+          "path": "work/map001/assets/01/A-COLUMN_BEAM-002/r1-first-pass-orsmereroundconcretepier/native/SM_URB_OrsmereRoundConcretePierFar_002.obj",
+          "sha": "5a10fae69472125ed0eabc6162991fac0f5dbb1d",
+          "bytes": 30605
+        },
+        {
+          "path": "work/map001/assets/01/A-COLUMN_BEAM-002/r1-first-pass-orsmereroundconcretepier/native/SM_URB_OrsmereRoundConcretePierNear_002.obj",
+          "sha": "93b0fa8696f352c1c624b6bceb46a0b31cc45622",
+          "bytes": 98199
+        },
+        {
+          "path": "work/map001/assets/01/A-COLUMN_BEAM-002/r1-first-pass-orsmereroundconcretepier/native/geometry.json",
+          "sha": "5dae68f3dc39e591114b71e7ac146b0cf842f127",
+          "bytes": 40347
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/README.md",
+          "sha": "00d2dcaa069799533584be7d07df35d6bf6e3678",
+          "bytes": 2121
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/actual-original-column-seat.json",
+          "sha": "c1ad21cdb21b2d9dd17edfc5fd469fbd36150b20",
+          "bytes": 20751
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/family-draft-disposition.json",
+          "sha": "6a8d7beaae90268726682b4457eb338902e98268",
+          "bytes": 4749
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/generation.log",
+          "sha": "997db491ef1b5c83e8758a10b6323cc98c05d6b7",
+          "bytes": 458
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-family-a-timing.json",
+          "sha": "9c79a4463f179a69b5745fa811de4f8fd392a75f",
+          "bytes": 43
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-family-a.json",
+          "sha": "903cd72073c6ab35bfd3fdc29505e0351d0293cc",
+          "bytes": 74513
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-family-a.log",
+          "sha": "b2cd9949df4b2c5e60419aa37a5bf7cfb4b5bca9",
+          "bytes": 102
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-family-b.log",
+          "sha": "b2cd9949df4b2c5e60419aa37a5bf7cfb4b5bca9",
+          "bytes": 102
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-family-import-timing.json",
+          "sha": "41463b839c2f42b60272733848e198609b44be07",
+          "bytes": 42
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-family-import.log",
+          "sha": "b24db74369cf8381bc05e32530e5498e0bc7c367",
+          "bytes": 3183
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-repeat-timing.json",
+          "sha": "b9cdd92b932d7f8f06f69084f6b4d3f59d0e1b25",
+          "bytes": 283
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/receiver-cold-import.log",
+          "sha": "79e7ed7d8bc3a2e151cb853914d40a5db4aaf538",
+          "bytes": 5282
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/fixtures/PF_ColumnFamilyActualSeatReceiver.tscn",
+          "sha": "bfa69f022e069dbfc69abceb6e17f5112b75cd6f",
+          "bytes": 2144
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/fixtures/preflight_original_column_receivers.gd",
+          "sha": "b7f3b4d00d578fb28ed0d31a0ba833497db2dc9e",
+          "bytes": 2285
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/fixtures/verify_column_family.gd",
+          "sha": "5b44e79da1f2eb18a2ff5d9479dd86ea83ce0287",
+          "bytes": 9779
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/source/build_column_family.py",
+          "sha": "56ef8046c61fec8dec0e20ac3a34ec9ac5ebbcca",
+          "bytes": 8768
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/source/column-family-recipe.json",
+          "sha": "97b311cf49be35d1870d1c2d73de357ab273e2e1",
+          "bytes": 2394
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/source/exact-existing-receiver-lock.json",
+          "sha": "002f4a9fab264d1de5e9c890bb465243222e85b1",
+          "bytes": 4119
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/source/stage_column_family.py",
+          "sha": "3ca01ffe84b62cce4f8460b61575681bb03ff304",
+          "bytes": 2753
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/01/A-COLUMN_BEAM-002/r1-first-pass-orsmereroundconcretepier/native/PF_URB_OrsmereRoundConcretePier_002.tscn",
+        "work/map001/assets/01/A-COLUMN_BEAM-002/r1-first-pass-orsmereroundconcretepier/native/SM_URB_OrsmereRoundConcretePierFar_002.obj",
+        "work/map001/assets/01/A-COLUMN_BEAM-002/r1-first-pass-orsmereroundconcretepier/native/SM_URB_OrsmereRoundConcretePierNear_002.obj",
+        "work/map001/assets/01/A-COLUMN_BEAM-002/r1-first-pass-orsmereroundconcretepier/native/geometry.json",
+        "work/map001/supplemental/architecture/column-family-pilot-001/source/build_column_family.py",
+        "work/map001/supplemental/architecture/column-family-pilot-001/source/column-family-recipe.json",
+        "work/map001/supplemental/architecture/column-family-pilot-001/source/exact-existing-receiver-lock.json",
+        "work/map001/supplemental/architecture/column-family-pilot-001/source/stage_column_family.py"
+      ],
+      "production_paths": [
+        "work/map001/assets/01/A-COLUMN_BEAM-002/r1-first-pass-orsmereroundconcretepier/native/PF_URB_OrsmereRoundConcretePier_002.tscn",
+        "work/map001/assets/01/A-COLUMN_BEAM-002/r1-first-pass-orsmereroundconcretepier/native/SM_URB_OrsmereRoundConcretePierFar_002.obj",
+        "work/map001/assets/01/A-COLUMN_BEAM-002/r1-first-pass-orsmereroundconcretepier/native/SM_URB_OrsmereRoundConcretePierNear_002.obj"
+      ],
+      "validation_proof": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-family-a.json",
+      "actual_scope": "455/455 actual native checks twice; measured actual floor/ceiling seating, independent footprint limit and lowered 20mm negative; inert decorative pillars/posts, not real structural design.",
+      "source_provenance": "Exact original native Cairnwell R1.1 and Harecroft receivers; exact registered concrete/coated source.",
+      "final_gate_status": "HELD: full visual/GPU/independent art, performance/functional requirements pending.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "A-COLUMN_BEAM-003",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "bb232bddfc421e47f0ec1432ecdb9f2c35841240",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/01/A-COLUMN_BEAM-003/r1-first-pass-kestermereopensteelpost/native/PF_URB_KestermereOpenSteelPost_003.tscn",
+          "sha": "2f135ddd997a8fd21ec834e35f07fdb8025c59c6",
+          "bytes": 1916
+        },
+        {
+          "path": "work/map001/assets/01/A-COLUMN_BEAM-003/r1-first-pass-kestermereopensteelpost/native/SM_URB_KestermereOpenSteelPostFar_003.obj",
+          "sha": "cf1495ff43af1483eb4dcb9259fa0688b4b8e6ad",
+          "bytes": 15659
+        },
+        {
+          "path": "work/map001/assets/01/A-COLUMN_BEAM-003/r1-first-pass-kestermereopensteelpost/native/SM_URB_KestermereOpenSteelPostNear_003.obj",
+          "sha": "32975623ae9fcacb552eb2616932c32c5b727bed",
+          "bytes": 34528
+        },
+        {
+          "path": "work/map001/assets/01/A-COLUMN_BEAM-003/r1-first-pass-kestermereopensteelpost/native/geometry.json",
+          "sha": "0e09ab7040e617d7558473bdcda14928f524ac80",
+          "bytes": 8224
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/README.md",
+          "sha": "00d2dcaa069799533584be7d07df35d6bf6e3678",
+          "bytes": 2121
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/actual-original-column-seat.json",
+          "sha": "c1ad21cdb21b2d9dd17edfc5fd469fbd36150b20",
+          "bytes": 20751
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/family-draft-disposition.json",
+          "sha": "6a8d7beaae90268726682b4457eb338902e98268",
+          "bytes": 4749
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/generation.log",
+          "sha": "997db491ef1b5c83e8758a10b6323cc98c05d6b7",
+          "bytes": 458
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-family-a-timing.json",
+          "sha": "9c79a4463f179a69b5745fa811de4f8fd392a75f",
+          "bytes": 43
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-family-a.json",
+          "sha": "903cd72073c6ab35bfd3fdc29505e0351d0293cc",
+          "bytes": 74513
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-family-a.log",
+          "sha": "b2cd9949df4b2c5e60419aa37a5bf7cfb4b5bca9",
+          "bytes": 102
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-family-b.log",
+          "sha": "b2cd9949df4b2c5e60419aa37a5bf7cfb4b5bca9",
+          "bytes": 102
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-family-import-timing.json",
+          "sha": "41463b839c2f42b60272733848e198609b44be07",
+          "bytes": 42
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-family-import.log",
+          "sha": "b24db74369cf8381bc05e32530e5498e0bc7c367",
+          "bytes": 3183
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-repeat-timing.json",
+          "sha": "b9cdd92b932d7f8f06f69084f6b4d3f59d0e1b25",
+          "bytes": 283
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/checks/receiver-cold-import.log",
+          "sha": "79e7ed7d8bc3a2e151cb853914d40a5db4aaf538",
+          "bytes": 5282
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/fixtures/PF_ColumnFamilyActualSeatReceiver.tscn",
+          "sha": "bfa69f022e069dbfc69abceb6e17f5112b75cd6f",
+          "bytes": 2144
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/fixtures/preflight_original_column_receivers.gd",
+          "sha": "b7f3b4d00d578fb28ed0d31a0ba833497db2dc9e",
+          "bytes": 2285
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/fixtures/verify_column_family.gd",
+          "sha": "5b44e79da1f2eb18a2ff5d9479dd86ea83ce0287",
+          "bytes": 9779
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/source/build_column_family.py",
+          "sha": "56ef8046c61fec8dec0e20ac3a34ec9ac5ebbcca",
+          "bytes": 8768
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/source/column-family-recipe.json",
+          "sha": "97b311cf49be35d1870d1c2d73de357ab273e2e1",
+          "bytes": 2394
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/source/exact-existing-receiver-lock.json",
+          "sha": "002f4a9fab264d1de5e9c890bb465243222e85b1",
+          "bytes": 4119
+        },
+        {
+          "path": "work/map001/supplemental/architecture/column-family-pilot-001/source/stage_column_family.py",
+          "sha": "3ca01ffe84b62cce4f8460b61575681bb03ff304",
+          "bytes": 2753
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/01/A-COLUMN_BEAM-003/r1-first-pass-kestermereopensteelpost/native/PF_URB_KestermereOpenSteelPost_003.tscn",
+        "work/map001/assets/01/A-COLUMN_BEAM-003/r1-first-pass-kestermereopensteelpost/native/SM_URB_KestermereOpenSteelPostFar_003.obj",
+        "work/map001/assets/01/A-COLUMN_BEAM-003/r1-first-pass-kestermereopensteelpost/native/SM_URB_KestermereOpenSteelPostNear_003.obj",
+        "work/map001/assets/01/A-COLUMN_BEAM-003/r1-first-pass-kestermereopensteelpost/native/geometry.json",
+        "work/map001/supplemental/architecture/column-family-pilot-001/source/build_column_family.py",
+        "work/map001/supplemental/architecture/column-family-pilot-001/source/column-family-recipe.json",
+        "work/map001/supplemental/architecture/column-family-pilot-001/source/exact-existing-receiver-lock.json",
+        "work/map001/supplemental/architecture/column-family-pilot-001/source/stage_column_family.py"
+      ],
+      "production_paths": [
+        "work/map001/assets/01/A-COLUMN_BEAM-003/r1-first-pass-kestermereopensteelpost/native/PF_URB_KestermereOpenSteelPost_003.tscn",
+        "work/map001/assets/01/A-COLUMN_BEAM-003/r1-first-pass-kestermereopensteelpost/native/SM_URB_KestermereOpenSteelPostFar_003.obj",
+        "work/map001/assets/01/A-COLUMN_BEAM-003/r1-first-pass-kestermereopensteelpost/native/SM_URB_KestermereOpenSteelPostNear_003.obj"
+      ],
+      "validation_proof": "work/map001/supplemental/architecture/column-family-pilot-001/checks/native-family-a.json",
+      "actual_scope": "455/455 actual native checks twice; measured actual floor/ceiling seating, independent footprint limit and lowered 20mm negative; inert decorative pillars/posts, not real structural design.",
+      "source_provenance": "Exact original native Cairnwell R1.1 and Harecroft receivers; exact registered concrete/coated source.",
+      "final_gate_status": "HELD: full visual/GPU/independent art, performance/functional requirements pending.",
       "visual_quality_score": null,
       "preview_paths": [],
       "integrated": false
