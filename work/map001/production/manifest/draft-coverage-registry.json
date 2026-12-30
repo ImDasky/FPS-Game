@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "scope": "Verified new candidate coverage after coverage-first change; not final acceptance",
-  "as_of": "2026-12-30T18:55Z",
-  "actual_distinct_new_drafts": 27,
-  "actual_drafts_with_revision_required": 3,
+  "scope": "Verified new candidate coverage only, final acceptance separate",
+  "as_of": "2026-12-30T18:58Z",
+  "actual_distinct_new_drafts": 29,
+  "actual_drafts_with_revision_required": 1,
   "additional_fully_accepted": 0,
   "additional_integrated": 0,
   "records": [
@@ -796,8 +796,8 @@
     {
       "asset_id": "L-ROAD_MARKING-001",
       "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
-      "canonical_status": "REVISION_REQUIRED",
-      "source_commit": "5048c7d355486b6e37962858b4bb602a9d662d11",
+      "canonical_status": "VALIDATING",
+      "source_commit": "dc887b1b24706fe3f9f44218fb32e44bde4ac03d",
       "own_paths": [
         {
           "path": "work/map001/assets/03/L-ROAD_MARKING-001/draft01/native/MAT_URB_PedestrianCrossingBars_001.tres",
@@ -808,6 +808,16 @@
           "path": "work/map001/assets/03/L-ROAD_MARKING-001/draft01/native/PF_URB_PedestrianCrossingBars_DraftFixture.tscn",
           "sha": "1988d87b507fb5576d2351d6f96ceb349acb23fa",
           "bytes": 1123
+        },
+        {
+          "path": "work/map001/assets/03/L-ROAD_MARKING-001/draft02-local-receiver/native/MAT_URB_PedestrianCrossingBars_001.tres",
+          "sha": "8ee5fe793ca9721d5d4088b8fbf8a7c00c9b5c31",
+          "bytes": 1598
+        },
+        {
+          "path": "work/map001/assets/03/L-ROAD_MARKING-001/draft02-local-receiver/native/PF_URB_PedestrianCrossingBars_DraftFixture.tscn",
+          "sha": "1a93cfe1899792b3f78baceebb9e59cc8008e05e",
+          "bytes": 1143
         }
       ],
       "shared_paths": [
@@ -895,36 +905,97 @@
           "path": "work/map001/production/validation/urban-markings-first-drafts-1230/verify_draft_mask_math_initial_rotation_index_checker.py",
           "sha": "0b859ffead3ef5440017cdbb95e5952e52be59e8",
           "bytes": 3293
+        },
+        {
+          "path": "work/map001/assets/03/shared-road-paint-draft02/DraftRoadReceiverLocalBind.gd",
+          "sha": "56783dd88e7cc69bb88e3b6df2cee7817c551343",
+          "bytes": 1638
+        },
+        {
+          "path": "work/map001/assets/03/shared-road-paint-draft02/SH_URB_RoadPaintBoundReceiver_Draft02.gdshader",
+          "sha": "2da73bee0bb35a681bcd9ce8b3fd0ff51a9b3483",
+          "bytes": 2955
+        },
+        {
+          "path": "work/map001/production/validation/urban-markings-local-coordinate-draft02-1230/actual-local-road-placements.json",
+          "sha": "e1ab1a4facfdb042dcc3806b3e58565d43e5fcac",
+          "bytes": 19606
+        },
+        {
+          "path": "work/map001/production/validation/urban-markings-local-coordinate-draft02-1230/actual-local-road-placements.log",
+          "sha": "7953763af7ab11bb422158de77c454dcf5d652f8",
+          "bytes": 106
+        },
+        {
+          "path": "work/map001/production/validation/urban-markings-local-coordinate-draft02-1230/actual-shared-road-coordinate-refinement-summary.json",
+          "sha": "8825e27a9ef4bb6069b10e1490eca7fa7263c5fd",
+          "bytes": 2963
+        },
+        {
+          "path": "work/map001/production/validation/urban-markings-local-coordinate-draft02-1230/predeclared-local-coordinate-road-draft02.json",
+          "sha": "d833e224b2bbbfe4a701ad55c534554befb4a22d",
+          "bytes": 4400
+        },
+        {
+          "path": "work/map001/production/validation/urban-markings-local-coordinate-draft02-1230/unchanged-mask-math-replay.json",
+          "sha": "0a07a5eddb56e2b46e6f731498823d7551a83347",
+          "bytes": 912
+        },
+        {
+          "path": "work/map001/production/validation/urban-markings-local-coordinate-draft02-1230/unchanged-mask-math-replay.log",
+          "sha": "004cb4cab41c6a09a6f8b9016c0c19900d3dc6a9",
+          "bytes": 826
+        },
+        {
+          "path": "work/map001/production/validation/urban-markings-local-coordinate-draft02-1230/verify_actual_local_road_placements.gd",
+          "sha": "f1cc004414abff3b87a86747fd465165823654c0",
+          "bytes": 10717
         }
       ],
       "source_paths": [
-        "work/map001/assets/03/shared-road-paint-draft01/DraftRoadReceiverBind.gd",
-        "work/map001/assets/03/shared-road-paint-draft01/SH_URB_RoadPaintBoundReceiver_Draft01.gdshader",
-        "work/map001/production/validation/urban-markings-first-drafts-1230/draft-recipes-and-frozen-gates.json",
-        "work/map001/production/validation/urban-markings-first-drafts-1230/pinned-original-native-source-closure.json",
-        "work/map001/assets/03/L-ROAD_MARKING-001/draft01/native/MAT_URB_PedestrianCrossingBars_001.tres",
-        "work/map001/assets/03/L-ROAD_MARKING-001/draft01/native/PF_URB_PedestrianCrossingBars_DraftFixture.tscn"
+        "work/map001/assets/03/L-ROAD_MARKING-001/draft02-local-receiver/native/MAT_URB_PedestrianCrossingBars_001.tres",
+        "work/map001/assets/03/L-ROAD_MARKING-001/draft02-local-receiver/native/PF_URB_PedestrianCrossingBars_DraftFixture.tscn",
+        "work/map001/assets/03/shared-road-paint-draft02/DraftRoadReceiverLocalBind.gd",
+        "work/map001/assets/03/shared-road-paint-draft02/SH_URB_RoadPaintBoundReceiver_Draft02.gdshader",
+        "work/map001/production/validation/urban-markings-local-coordinate-draft02-1230/predeclared-local-coordinate-road-draft02.json"
       ],
       "production_paths": [
-        "work/map001/assets/03/L-ROAD_MARKING-001/draft01/native/MAT_URB_PedestrianCrossingBars_001.tres",
-        "work/map001/assets/03/L-ROAD_MARKING-001/draft01/native/PF_URB_PedestrianCrossingBars_DraftFixture.tscn"
+        "work/map001/assets/03/L-ROAD_MARKING-001/draft02-local-receiver/native/MAT_URB_PedestrianCrossingBars_001.tres",
+        "work/map001/assets/03/L-ROAD_MARKING-001/draft02-local-receiver/native/PF_URB_PedestrianCrossingBars_DraftFixture.tscn"
       ],
-      "validation_proof": "work/map001/production/validation/urban-markings-first-drafts-1230/actual-native-draft-slots.json",
-      "actual_scope": "Family native 45/45 and mask numeric 12/12; no raster/GPU verification. Original geometry/texture data unchanged.",
+      "validation_proof": "work/map001/production/validation/urban-markings-local-coordinate-draft02-1230/actual-local-road-placements.json",
+      "actual_scope": "R2 producer native 63/63, 374400 actual native coordinate samples max .000476837mm; original mask 12/12 exact, +8m/quarter-turn negative corrected for two slots, dynamic transform and unsupported scale restoration tested; original source geometry/PBR unchanged. Independent R2 review pending.",
       "source_provenance": "Exact original CC0 photographed Distressed Painted Planks and existing Halewick receiver/maps, separate authored masks.",
-      "final_gate_status": "HELD: actual independently confirmed instance translation/rotation bug; shared correction queued; no visual/quality approval.",
+      "final_gate_status": "HELD: producer actual native shared coordinate correction; independent R2 check and whole visual/full gates pending.",
       "visual_quality_score": null,
       "preview_paths": [],
       "integrated": false,
       "independent_qa": "At +8m moved fixture, intended center mask 1→0 for both; quarter-turn arrow off-center samples 0→1 and 1→0. No change to source geometry; fixed world anchor rejected.",
       "independent_qa_state": "INDEPENDENT_ACTUAL_SOURCE_CLOSURE_AND_DISTINCTNESS_PASS_SCOPED; no whole approval",
-      "independent_qa_proof": "work/map001/production/validation/coverage-first-independent-12-20261230/actual-first12-independent-source-closure-and-relocation.json"
+      "independent_qa_proof": "work/map001/production/validation/coverage-first-independent-12-20261230/actual-first12-independent-source-closure-and-relocation.json",
+      "prior_revision": {
+        "source_commit": "5048c7d355486b6e37962858b4bb602a9d662d11",
+        "source_paths": [
+          "work/map001/assets/03/shared-road-paint-draft01/DraftRoadReceiverBind.gd",
+          "work/map001/assets/03/shared-road-paint-draft01/SH_URB_RoadPaintBoundReceiver_Draft01.gdshader",
+          "work/map001/production/validation/urban-markings-first-drafts-1230/draft-recipes-and-frozen-gates.json",
+          "work/map001/production/validation/urban-markings-first-drafts-1230/pinned-original-native-source-closure.json",
+          "work/map001/assets/03/L-ROAD_MARKING-001/draft01/native/MAT_URB_PedestrianCrossingBars_001.tres",
+          "work/map001/assets/03/L-ROAD_MARKING-001/draft01/native/PF_URB_PedestrianCrossingBars_DraftFixture.tscn"
+        ],
+        "production_paths": [
+          "work/map001/assets/03/L-ROAD_MARKING-001/draft01/native/MAT_URB_PedestrianCrossingBars_001.tres",
+          "work/map001/assets/03/L-ROAD_MARKING-001/draft01/native/PF_URB_PedestrianCrossingBars_DraftFixture.tscn"
+        ],
+        "proof": "work/map001/production/validation/urban-markings-first-drafts-1230/actual-native-draft-slots.json",
+        "actual_failed_review": "At +8m moved fixture, intended center mask 1→0 for both; quarter-turn arrow off-center samples 0→1 and 1→0. No change to source geometry; fixed world anchor rejected."
+      }
     },
     {
       "asset_id": "L-ROAD_MARKING-002",
       "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
-      "canonical_status": "REVISION_REQUIRED",
-      "source_commit": "5048c7d355486b6e37962858b4bb602a9d662d11",
+      "canonical_status": "VALIDATING",
+      "source_commit": "dc887b1b24706fe3f9f44218fb32e44bde4ac03d",
       "own_paths": [
         {
           "path": "work/map001/assets/03/L-ROAD_MARKING-002/draft01/native/MAT_URB_DirectionalRoadArrow_002.tres",
@@ -935,6 +1006,16 @@
           "path": "work/map001/assets/03/L-ROAD_MARKING-002/draft01/native/PF_URB_DirectionalRoadArrow_DraftFixture.tscn",
           "sha": "d07074666c21eda84db43395f4db86f30f0eadbe",
           "bytes": 1119
+        },
+        {
+          "path": "work/map001/assets/03/L-ROAD_MARKING-002/draft02-local-receiver/native/MAT_URB_DirectionalRoadArrow_002.tres",
+          "sha": "072f81eb36cf9bf3bc1216e0adcb1b5f1c112f8a",
+          "bytes": 1596
+        },
+        {
+          "path": "work/map001/assets/03/L-ROAD_MARKING-002/draft02-local-receiver/native/PF_URB_DirectionalRoadArrow_DraftFixture.tscn",
+          "sha": "707a331c3bfe23ab04d8bc74c87fc7c39344960e",
+          "bytes": 1139
         }
       ],
       "shared_paths": [
@@ -1022,30 +1103,91 @@
           "path": "work/map001/production/validation/urban-markings-first-drafts-1230/verify_draft_mask_math_initial_rotation_index_checker.py",
           "sha": "0b859ffead3ef5440017cdbb95e5952e52be59e8",
           "bytes": 3293
+        },
+        {
+          "path": "work/map001/assets/03/shared-road-paint-draft02/DraftRoadReceiverLocalBind.gd",
+          "sha": "56783dd88e7cc69bb88e3b6df2cee7817c551343",
+          "bytes": 1638
+        },
+        {
+          "path": "work/map001/assets/03/shared-road-paint-draft02/SH_URB_RoadPaintBoundReceiver_Draft02.gdshader",
+          "sha": "2da73bee0bb35a681bcd9ce8b3fd0ff51a9b3483",
+          "bytes": 2955
+        },
+        {
+          "path": "work/map001/production/validation/urban-markings-local-coordinate-draft02-1230/actual-local-road-placements.json",
+          "sha": "e1ab1a4facfdb042dcc3806b3e58565d43e5fcac",
+          "bytes": 19606
+        },
+        {
+          "path": "work/map001/production/validation/urban-markings-local-coordinate-draft02-1230/actual-local-road-placements.log",
+          "sha": "7953763af7ab11bb422158de77c454dcf5d652f8",
+          "bytes": 106
+        },
+        {
+          "path": "work/map001/production/validation/urban-markings-local-coordinate-draft02-1230/actual-shared-road-coordinate-refinement-summary.json",
+          "sha": "8825e27a9ef4bb6069b10e1490eca7fa7263c5fd",
+          "bytes": 2963
+        },
+        {
+          "path": "work/map001/production/validation/urban-markings-local-coordinate-draft02-1230/predeclared-local-coordinate-road-draft02.json",
+          "sha": "d833e224b2bbbfe4a701ad55c534554befb4a22d",
+          "bytes": 4400
+        },
+        {
+          "path": "work/map001/production/validation/urban-markings-local-coordinate-draft02-1230/unchanged-mask-math-replay.json",
+          "sha": "0a07a5eddb56e2b46e6f731498823d7551a83347",
+          "bytes": 912
+        },
+        {
+          "path": "work/map001/production/validation/urban-markings-local-coordinate-draft02-1230/unchanged-mask-math-replay.log",
+          "sha": "004cb4cab41c6a09a6f8b9016c0c19900d3dc6a9",
+          "bytes": 826
+        },
+        {
+          "path": "work/map001/production/validation/urban-markings-local-coordinate-draft02-1230/verify_actual_local_road_placements.gd",
+          "sha": "f1cc004414abff3b87a86747fd465165823654c0",
+          "bytes": 10717
         }
       ],
       "source_paths": [
-        "work/map001/assets/03/shared-road-paint-draft01/DraftRoadReceiverBind.gd",
-        "work/map001/assets/03/shared-road-paint-draft01/SH_URB_RoadPaintBoundReceiver_Draft01.gdshader",
-        "work/map001/production/validation/urban-markings-first-drafts-1230/draft-recipes-and-frozen-gates.json",
-        "work/map001/production/validation/urban-markings-first-drafts-1230/pinned-original-native-source-closure.json",
-        "work/map001/assets/03/L-ROAD_MARKING-002/draft01/native/MAT_URB_DirectionalRoadArrow_002.tres",
-        "work/map001/assets/03/L-ROAD_MARKING-002/draft01/native/PF_URB_DirectionalRoadArrow_DraftFixture.tscn"
+        "work/map001/assets/03/L-ROAD_MARKING-002/draft02-local-receiver/native/MAT_URB_DirectionalRoadArrow_002.tres",
+        "work/map001/assets/03/L-ROAD_MARKING-002/draft02-local-receiver/native/PF_URB_DirectionalRoadArrow_DraftFixture.tscn",
+        "work/map001/assets/03/shared-road-paint-draft02/DraftRoadReceiverLocalBind.gd",
+        "work/map001/assets/03/shared-road-paint-draft02/SH_URB_RoadPaintBoundReceiver_Draft02.gdshader",
+        "work/map001/production/validation/urban-markings-local-coordinate-draft02-1230/predeclared-local-coordinate-road-draft02.json"
       ],
       "production_paths": [
-        "work/map001/assets/03/L-ROAD_MARKING-002/draft01/native/MAT_URB_DirectionalRoadArrow_002.tres",
-        "work/map001/assets/03/L-ROAD_MARKING-002/draft01/native/PF_URB_DirectionalRoadArrow_DraftFixture.tscn"
+        "work/map001/assets/03/L-ROAD_MARKING-002/draft02-local-receiver/native/MAT_URB_DirectionalRoadArrow_002.tres",
+        "work/map001/assets/03/L-ROAD_MARKING-002/draft02-local-receiver/native/PF_URB_DirectionalRoadArrow_DraftFixture.tscn"
       ],
-      "validation_proof": "work/map001/production/validation/urban-markings-first-drafts-1230/actual-native-draft-slots.json",
-      "actual_scope": "Family native 45/45 and mask numeric 12/12; no raster/GPU verification. Original geometry/texture data unchanged.",
+      "validation_proof": "work/map001/production/validation/urban-markings-local-coordinate-draft02-1230/actual-local-road-placements.json",
+      "actual_scope": "R2 producer native 63/63, 374400 actual native coordinate samples max .000476837mm; original mask 12/12 exact, +8m/quarter-turn negative corrected for two slots, dynamic transform and unsupported scale restoration tested; original source geometry/PBR unchanged. Independent R2 review pending.",
       "source_provenance": "Exact original CC0 photographed Distressed Painted Planks and existing Halewick receiver/maps, separate authored masks.",
-      "final_gate_status": "HELD: actual independently confirmed instance translation/rotation bug; shared correction queued; no visual/quality approval.",
+      "final_gate_status": "HELD: producer actual native shared coordinate correction; independent R2 check and whole visual/full gates pending.",
       "visual_quality_score": null,
       "preview_paths": [],
       "integrated": false,
       "independent_qa": "At +8m moved fixture, intended center mask 1→0 for both; quarter-turn arrow off-center samples 0→1 and 1→0. No change to source geometry; fixed world anchor rejected.",
       "independent_qa_state": "INDEPENDENT_ACTUAL_SOURCE_CLOSURE_AND_DISTINCTNESS_PASS_SCOPED; no whole approval",
-      "independent_qa_proof": "work/map001/production/validation/coverage-first-independent-12-20261230/actual-first12-independent-source-closure-and-relocation.json"
+      "independent_qa_proof": "work/map001/production/validation/coverage-first-independent-12-20261230/actual-first12-independent-source-closure-and-relocation.json",
+      "prior_revision": {
+        "source_commit": "5048c7d355486b6e37962858b4bb602a9d662d11",
+        "source_paths": [
+          "work/map001/assets/03/shared-road-paint-draft01/DraftRoadReceiverBind.gd",
+          "work/map001/assets/03/shared-road-paint-draft01/SH_URB_RoadPaintBoundReceiver_Draft01.gdshader",
+          "work/map001/production/validation/urban-markings-first-drafts-1230/draft-recipes-and-frozen-gates.json",
+          "work/map001/production/validation/urban-markings-first-drafts-1230/pinned-original-native-source-closure.json",
+          "work/map001/assets/03/L-ROAD_MARKING-002/draft01/native/MAT_URB_DirectionalRoadArrow_002.tres",
+          "work/map001/assets/03/L-ROAD_MARKING-002/draft01/native/PF_URB_DirectionalRoadArrow_DraftFixture.tscn"
+        ],
+        "production_paths": [
+          "work/map001/assets/03/L-ROAD_MARKING-002/draft01/native/MAT_URB_DirectionalRoadArrow_002.tres",
+          "work/map001/assets/03/L-ROAD_MARKING-002/draft01/native/PF_URB_DirectionalRoadArrow_DraftFixture.tscn"
+        ],
+        "proof": "work/map001/production/validation/urban-markings-first-drafts-1230/actual-native-draft-slots.json",
+        "actual_failed_review": "At +8m moved fixture, intended center mask 1→0 for both; quarter-turn arrow off-center samples 0→1 and 1→0. No change to source geometry; fixed world anchor rejected."
+      }
     },
     {
       "asset_id": "D-METAL_FENCE-004",
@@ -3497,6 +3639,202 @@
       "actual_scope": "44/44 native and 10/10 analytic; glass angular proxy not true refraction, SVG wall graphics actual imported mip0 and source; no GPU/visual approval.",
       "source_provenance": "35 exact canonical prior source paths, font provenance and original editable vector artwork, no new donor.",
       "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "D-CONCRETE_BARRIER-004",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "f874ceba12c492993091ff527a94c7dba6667eb4",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/05/D-CONCRETE_BARRIER-004/draft-r1/D-CONCRETE_BARRIER-004-draft-registry-candidate.json",
+          "sha": "47cf985cc658e4bb6c516ee0a66adf97f17ca2a2",
+          "bytes": 2327
+        },
+        {
+          "path": "work/map001/assets/05/D-CONCRETE_BARRIER-004/draft-r1/native/PF_URB_DalesendLayeredLedge.tscn",
+          "sha": "c3930bde2f2e8a7ae76947188f97fafa2385b75a",
+          "bytes": 223
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/production/families/CivicCastFurnishingDrafts001/README.md",
+          "sha": "23c99e5c6a13212b5e95c2dc8d925eb47c859bdd",
+          "bytes": 2512
+        },
+        {
+          "path": "work/map001/production/families/CivicCastFurnishingDrafts001/evidence/actual-cast-family-native-report.json",
+          "sha": "9923ce8ed1b41cf3610a2c62f29e6ca294637c9c",
+          "bytes": 11571
+        },
+        {
+          "path": "work/map001/production/families/CivicCastFurnishingDrafts001/evidence/actual-native-cast-run1.log",
+          "sha": "4a1bad7484d4d35a0f8817a3c7418f11333c65ef",
+          "bytes": 121
+        },
+        {
+          "path": "work/map001/production/families/CivicCastFurnishingDrafts001/evidence/actual-throughput-and-hold.json",
+          "sha": "d35322112f68207e16edfe0d0b02489ed6867b70",
+          "bytes": 641
+        },
+        {
+          "path": "work/map001/production/families/CivicCastFurnishingDrafts001/evidence/fresh-archive-native-replay-receipt.json",
+          "sha": "27f0c9ba1bd8e1f313e2f02093d553b017fc7ca3",
+          "bytes": 676
+        },
+        {
+          "path": "work/map001/production/families/CivicCastFurnishingDrafts001/evidence/unique-draft-members.json",
+          "sha": "0691cff33f3f5496ffc8d1a85a8ea425ab233572",
+          "bytes": 2667
+        },
+        {
+          "path": "work/map001/production/families/CivicCastFurnishingDrafts001/production/native-install-map.json",
+          "sha": "b60e5aee700dbb1ce4b0a09e42b29813f710794f",
+          "bytes": 1156
+        },
+        {
+          "path": "work/map001/production/families/CivicCastFurnishingDrafts001/source/cast_family_mesh.gd",
+          "sha": "45b0e725a96c98df45cc3db10618e13725054fb8",
+          "bytes": 8842
+        },
+        {
+          "path": "work/map001/production/families/CivicCastFurnishingDrafts001/source/exact-live-backlog-snapshot-and-brief.json",
+          "sha": "b3afcf2d55a0430e28ee9d1fe2bf8a801937b6c7",
+          "bytes": 5745
+        },
+        {
+          "path": "work/map001/production/families/CivicCastFurnishingDrafts001/source/exact-original-stock-material-receiver-pins.json",
+          "sha": "1bc310006f2943baeb76a5ec5f09bb28b6e66fb6",
+          "bytes": 6122
+        },
+        {
+          "path": "work/map001/production/families/CivicCastFurnishingDrafts001/source/predeclared-source-native-draft-gates.json",
+          "sha": "0348550b50e7f538fd10e05f564070800a5d1536",
+          "bytes": 1377
+        },
+        {
+          "path": "work/map001/production/families/CivicCastFurnishingDrafts001/tests/verify_native_cast_family.gd",
+          "sha": "1dcb544c81de14b4ec1aa2906a17d79c384a1d78",
+          "bytes": 10137
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/05/D-CONCRETE_BARRIER-004/draft-r1/D-CONCRETE_BARRIER-004-draft-registry-candidate.json",
+        "work/map001/assets/05/D-CONCRETE_BARRIER-004/draft-r1/native/PF_URB_DalesendLayeredLedge.tscn",
+        "work/map001/production/families/CivicCastFurnishingDrafts001/source/cast_family_mesh.gd",
+        "work/map001/production/families/CivicCastFurnishingDrafts001/source/exact-live-backlog-snapshot-and-brief.json",
+        "work/map001/production/families/CivicCastFurnishingDrafts001/source/exact-original-stock-material-receiver-pins.json",
+        "work/map001/production/families/CivicCastFurnishingDrafts001/source/predeclared-source-native-draft-gates.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/05/D-CONCRETE_BARRIER-004/draft-r1/native/PF_URB_DalesendLayeredLedge.tscn"
+      ],
+      "validation_proof": "work/map001/production/families/CivicCastFurnishingDrafts001/evidence/actual-cast-family-native-report.json",
+      "actual_scope": "763/763 native twice, actual original contacts, true physical through-apertures and unchanged original controller route; no optical or full technical approval.",
+      "source_provenance": "Exact original Concrete040 and verified stock sidewalk/receiver; no new donor.",
+      "final_gate_status": "HELD: visual/UV2/static interchange/GPU/performance/independent final gates; inert game art only.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "D-CONCRETE_BARRIER-005",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "f874ceba12c492993091ff527a94c7dba6667eb4",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/05/D-CONCRETE_BARRIER-005/draft-r1/D-CONCRETE_BARRIER-005-draft-registry-candidate.json",
+          "sha": "c05178b4713490fb3999f48158ec5da8bf84dcdd",
+          "bytes": 2311
+        },
+        {
+          "path": "work/map001/assets/05/D-CONCRETE_BARRIER-005/draft-r1/native/PF_URB_StockwellPiercedCellScreen.tscn",
+          "sha": "07845113f539d197b575354c8d56054eb1af24dc",
+          "bytes": 229
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/production/families/CivicCastFurnishingDrafts001/README.md",
+          "sha": "23c99e5c6a13212b5e95c2dc8d925eb47c859bdd",
+          "bytes": 2512
+        },
+        {
+          "path": "work/map001/production/families/CivicCastFurnishingDrafts001/evidence/actual-cast-family-native-report.json",
+          "sha": "9923ce8ed1b41cf3610a2c62f29e6ca294637c9c",
+          "bytes": 11571
+        },
+        {
+          "path": "work/map001/production/families/CivicCastFurnishingDrafts001/evidence/actual-native-cast-run1.log",
+          "sha": "4a1bad7484d4d35a0f8817a3c7418f11333c65ef",
+          "bytes": 121
+        },
+        {
+          "path": "work/map001/production/families/CivicCastFurnishingDrafts001/evidence/actual-throughput-and-hold.json",
+          "sha": "d35322112f68207e16edfe0d0b02489ed6867b70",
+          "bytes": 641
+        },
+        {
+          "path": "work/map001/production/families/CivicCastFurnishingDrafts001/evidence/fresh-archive-native-replay-receipt.json",
+          "sha": "27f0c9ba1bd8e1f313e2f02093d553b017fc7ca3",
+          "bytes": 676
+        },
+        {
+          "path": "work/map001/production/families/CivicCastFurnishingDrafts001/evidence/unique-draft-members.json",
+          "sha": "0691cff33f3f5496ffc8d1a85a8ea425ab233572",
+          "bytes": 2667
+        },
+        {
+          "path": "work/map001/production/families/CivicCastFurnishingDrafts001/production/native-install-map.json",
+          "sha": "b60e5aee700dbb1ce4b0a09e42b29813f710794f",
+          "bytes": 1156
+        },
+        {
+          "path": "work/map001/production/families/CivicCastFurnishingDrafts001/source/cast_family_mesh.gd",
+          "sha": "45b0e725a96c98df45cc3db10618e13725054fb8",
+          "bytes": 8842
+        },
+        {
+          "path": "work/map001/production/families/CivicCastFurnishingDrafts001/source/exact-live-backlog-snapshot-and-brief.json",
+          "sha": "b3afcf2d55a0430e28ee9d1fe2bf8a801937b6c7",
+          "bytes": 5745
+        },
+        {
+          "path": "work/map001/production/families/CivicCastFurnishingDrafts001/source/exact-original-stock-material-receiver-pins.json",
+          "sha": "1bc310006f2943baeb76a5ec5f09bb28b6e66fb6",
+          "bytes": 6122
+        },
+        {
+          "path": "work/map001/production/families/CivicCastFurnishingDrafts001/source/predeclared-source-native-draft-gates.json",
+          "sha": "0348550b50e7f538fd10e05f564070800a5d1536",
+          "bytes": 1377
+        },
+        {
+          "path": "work/map001/production/families/CivicCastFurnishingDrafts001/tests/verify_native_cast_family.gd",
+          "sha": "1dcb544c81de14b4ec1aa2906a17d79c384a1d78",
+          "bytes": 10137
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/05/D-CONCRETE_BARRIER-005/draft-r1/D-CONCRETE_BARRIER-005-draft-registry-candidate.json",
+        "work/map001/assets/05/D-CONCRETE_BARRIER-005/draft-r1/native/PF_URB_StockwellPiercedCellScreen.tscn",
+        "work/map001/production/families/CivicCastFurnishingDrafts001/source/cast_family_mesh.gd",
+        "work/map001/production/families/CivicCastFurnishingDrafts001/source/exact-live-backlog-snapshot-and-brief.json",
+        "work/map001/production/families/CivicCastFurnishingDrafts001/source/exact-original-stock-material-receiver-pins.json",
+        "work/map001/production/families/CivicCastFurnishingDrafts001/source/predeclared-source-native-draft-gates.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/05/D-CONCRETE_BARRIER-005/draft-r1/native/PF_URB_StockwellPiercedCellScreen.tscn"
+      ],
+      "validation_proof": "work/map001/production/families/CivicCastFurnishingDrafts001/evidence/actual-cast-family-native-report.json",
+      "actual_scope": "763/763 native twice, actual original contacts, true physical through-apertures and unchanged original controller route; no optical or full technical approval.",
+      "source_provenance": "Exact original Concrete040 and verified stock sidewalk/receiver; no new donor.",
+      "final_gate_status": "HELD: visual/UV2/static interchange/GPU/performance/independent final gates; inert game art only.",
       "visual_quality_score": null,
       "preview_paths": [],
       "integrated": false

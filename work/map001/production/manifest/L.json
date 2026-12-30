@@ -2857,7 +2857,7 @@
     ],
     "technical_specifications": "Original decal masks with appropriate roughness and normal channels; true native bound decal or specific renderer blocker.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "REVISION_REQUIRED",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source and engine-compatible output where applicable",
       "real preview evidence",
@@ -2885,19 +2885,24 @@
         "event": "DRAFT_INDEPENDENT_SOURCE_QA",
         "previous": "VALIDATING",
         "note": "At +8m moved fixture, intended center mask 1→0 for both; quarter-turn arrow off-center samples 0→1 and 1→0. No change to source geometry; fixed world anchor rejected. Exact source verified at 5048c7d355486b6e37962858b4bb602a9d662d11."
+      },
+      {
+        "at": "2026-12-30T18:58Z",
+        "event": "SHARED_DRAFT02_NATIVE_PLACEMENT_CORRECTION",
+        "previous": "REVISION_REQUIRED",
+        "note": "R2 producer native 63/63, 374400 actual native coordinate samples max .000476837mm; original mask 12/12 exact, +8m/quarter-turn negative corrected for two slots, dynamic transform and unsupported scale restoration tested; original source geometry/PBR unchanged. Independent R2 review pending. Exact source verified dc887b1b24706fe3f9f44218fb32e44bde4ac03d"
       }
     ],
     "source_paths": [
-      "work/map001/assets/03/shared-road-paint-draft01/DraftRoadReceiverBind.gd",
-      "work/map001/assets/03/shared-road-paint-draft01/SH_URB_RoadPaintBoundReceiver_Draft01.gdshader",
-      "work/map001/production/validation/urban-markings-first-drafts-1230/draft-recipes-and-frozen-gates.json",
-      "work/map001/production/validation/urban-markings-first-drafts-1230/pinned-original-native-source-closure.json",
-      "work/map001/assets/03/L-ROAD_MARKING-001/draft01/native/MAT_URB_PedestrianCrossingBars_001.tres",
-      "work/map001/assets/03/L-ROAD_MARKING-001/draft01/native/PF_URB_PedestrianCrossingBars_DraftFixture.tscn"
+      "work/map001/assets/03/L-ROAD_MARKING-001/draft02-local-receiver/native/MAT_URB_PedestrianCrossingBars_001.tres",
+      "work/map001/assets/03/L-ROAD_MARKING-001/draft02-local-receiver/native/PF_URB_PedestrianCrossingBars_DraftFixture.tscn",
+      "work/map001/assets/03/shared-road-paint-draft02/DraftRoadReceiverLocalBind.gd",
+      "work/map001/assets/03/shared-road-paint-draft02/SH_URB_RoadPaintBoundReceiver_Draft02.gdshader",
+      "work/map001/production/validation/urban-markings-local-coordinate-draft02-1230/predeclared-local-coordinate-road-draft02.json"
     ],
     "production_paths": [
-      "work/map001/assets/03/L-ROAD_MARKING-001/draft01/native/MAT_URB_PedestrianCrossingBars_001.tres",
-      "work/map001/assets/03/L-ROAD_MARKING-001/draft01/native/PF_URB_PedestrianCrossingBars_DraftFixture.tscn"
+      "work/map001/assets/03/L-ROAD_MARKING-001/draft02-local-receiver/native/MAT_URB_PedestrianCrossingBars_001.tres",
+      "work/map001/assets/03/L-ROAD_MARKING-001/draft02-local-receiver/native/PF_URB_PedestrianCrossingBars_DraftFixture.tscn"
     ],
     "texture_dependencies": [],
     "prefab_references": [],
@@ -2909,20 +2914,19 @@
     "destruction_compatibility": null,
     "producing_agent": "03",
     "reviewing_agent": null,
-    "validation_status": "COVERAGE_FIRST_DRAFT_REAL_TECHNICAL_FAILURE_RETAINED",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": "5048c7d355486b6e37962858b4bb602a9d662d11",
+    "git_commit": "dc887b1b24706fe3f9f44218fb32e44bde4ac03d",
     "licensing_provenance": "Exact original CC0 photographed Distressed Painted Planks and existing Halewick receiver/maps, separate authored masks.",
     "usage_instructions": null,
     "revision_history": [],
     "draft_coverage": {
       "actual_editable_native_candidate": true,
-      "proof": "work/map001/production/validation/urban-markings-first-drafts-1230/actual-native-draft-slots.json",
-      "source_commit": "5048c7d355486b6e37962858b4bb602a9d662d11",
-      "final_gate_status": "HELD: actual independently confirmed instance translation/rotation bug; shared correction queued; no visual/quality approval.",
-      "integrated": false,
-      "independent_scoped_qa": "work/map001/production/validation/coverage-first-independent-12-20261230/actual-first12-independent-source-closure-and-relocation.json"
+      "proof": "work/map001/production/validation/urban-markings-local-coordinate-draft02-1230/actual-local-road-placements.json",
+      "source_commit": "dc887b1b24706fe3f9f44218fb32e44bde4ac03d",
+      "final_gate_status": "HELD: producer actual native shared coordinate correction; independent R2 check and whole visual/full gates pending.",
+      "integrated": false
     }
   },
   {
@@ -2941,7 +2945,7 @@
     ],
     "technical_specifications": "Original decal masks with appropriate roughness and normal channels; true native bound decal or specific renderer blocker.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "REVISION_REQUIRED",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source and engine-compatible output where applicable",
       "real preview evidence",
@@ -2969,19 +2973,24 @@
         "event": "DRAFT_INDEPENDENT_SOURCE_QA",
         "previous": "VALIDATING",
         "note": "At +8m moved fixture, intended center mask 1→0 for both; quarter-turn arrow off-center samples 0→1 and 1→0. No change to source geometry; fixed world anchor rejected. Exact source verified at 5048c7d355486b6e37962858b4bb602a9d662d11."
+      },
+      {
+        "at": "2026-12-30T18:58Z",
+        "event": "SHARED_DRAFT02_NATIVE_PLACEMENT_CORRECTION",
+        "previous": "REVISION_REQUIRED",
+        "note": "R2 producer native 63/63, 374400 actual native coordinate samples max .000476837mm; original mask 12/12 exact, +8m/quarter-turn negative corrected for two slots, dynamic transform and unsupported scale restoration tested; original source geometry/PBR unchanged. Independent R2 review pending. Exact source verified dc887b1b24706fe3f9f44218fb32e44bde4ac03d"
       }
     ],
     "source_paths": [
-      "work/map001/assets/03/shared-road-paint-draft01/DraftRoadReceiverBind.gd",
-      "work/map001/assets/03/shared-road-paint-draft01/SH_URB_RoadPaintBoundReceiver_Draft01.gdshader",
-      "work/map001/production/validation/urban-markings-first-drafts-1230/draft-recipes-and-frozen-gates.json",
-      "work/map001/production/validation/urban-markings-first-drafts-1230/pinned-original-native-source-closure.json",
-      "work/map001/assets/03/L-ROAD_MARKING-002/draft01/native/MAT_URB_DirectionalRoadArrow_002.tres",
-      "work/map001/assets/03/L-ROAD_MARKING-002/draft01/native/PF_URB_DirectionalRoadArrow_DraftFixture.tscn"
+      "work/map001/assets/03/L-ROAD_MARKING-002/draft02-local-receiver/native/MAT_URB_DirectionalRoadArrow_002.tres",
+      "work/map001/assets/03/L-ROAD_MARKING-002/draft02-local-receiver/native/PF_URB_DirectionalRoadArrow_DraftFixture.tscn",
+      "work/map001/assets/03/shared-road-paint-draft02/DraftRoadReceiverLocalBind.gd",
+      "work/map001/assets/03/shared-road-paint-draft02/SH_URB_RoadPaintBoundReceiver_Draft02.gdshader",
+      "work/map001/production/validation/urban-markings-local-coordinate-draft02-1230/predeclared-local-coordinate-road-draft02.json"
     ],
     "production_paths": [
-      "work/map001/assets/03/L-ROAD_MARKING-002/draft01/native/MAT_URB_DirectionalRoadArrow_002.tres",
-      "work/map001/assets/03/L-ROAD_MARKING-002/draft01/native/PF_URB_DirectionalRoadArrow_DraftFixture.tscn"
+      "work/map001/assets/03/L-ROAD_MARKING-002/draft02-local-receiver/native/MAT_URB_DirectionalRoadArrow_002.tres",
+      "work/map001/assets/03/L-ROAD_MARKING-002/draft02-local-receiver/native/PF_URB_DirectionalRoadArrow_DraftFixture.tscn"
     ],
     "texture_dependencies": [],
     "prefab_references": [],
@@ -2993,20 +3002,19 @@
     "destruction_compatibility": null,
     "producing_agent": "03",
     "reviewing_agent": null,
-    "validation_status": "COVERAGE_FIRST_DRAFT_REAL_TECHNICAL_FAILURE_RETAINED",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": "5048c7d355486b6e37962858b4bb602a9d662d11",
+    "git_commit": "dc887b1b24706fe3f9f44218fb32e44bde4ac03d",
     "licensing_provenance": "Exact original CC0 photographed Distressed Painted Planks and existing Halewick receiver/maps, separate authored masks.",
     "usage_instructions": null,
     "revision_history": [],
     "draft_coverage": {
       "actual_editable_native_candidate": true,
-      "proof": "work/map001/production/validation/urban-markings-first-drafts-1230/actual-native-draft-slots.json",
-      "source_commit": "5048c7d355486b6e37962858b4bb602a9d662d11",
-      "final_gate_status": "HELD: actual independently confirmed instance translation/rotation bug; shared correction queued; no visual/quality approval.",
-      "integrated": false,
-      "independent_scoped_qa": "work/map001/production/validation/coverage-first-independent-12-20261230/actual-first12-independent-source-closure-and-relocation.json"
+      "proof": "work/map001/production/validation/urban-markings-local-coordinate-draft02-1230/actual-local-road-placements.json",
+      "source_commit": "dc887b1b24706fe3f9f44218fb32e44bde4ac03d",
+      "final_gate_status": "HELD: producer actual native shared coordinate correction; independent R2 check and whole visual/full gates pending.",
+      "integrated": false
     }
   },
   {
