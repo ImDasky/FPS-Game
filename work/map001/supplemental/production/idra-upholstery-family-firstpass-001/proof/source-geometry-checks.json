@@ -1,0 +1,5731 @@
+{
+  "profiles": {
+    "C-SOFA-002": {
+      "name": "DunwickHighbackWingChair",
+      "purpose": "Single raised high-back reading chair with distinct arm/shoulder wings, shaped seat/back and actual four low timber feet. Distinct from 001 two-seater and original Idra exposed-frame chair.",
+      "components": [
+        {
+          "name": "TimberBase",
+          "kind": "rect",
+          "center": [
+            0,
+            0.175,
+            0
+          ],
+          "size": [
+            0.72,
+            0.064,
+            0.66
+          ],
+          "axis": 1,
+          "grain": 0,
+          "r": 0.013,
+          "bevel": 0.003,
+          "role": "wood"
+        },
+        {
+          "name": "Apron",
+          "kind": "soft",
+          "center": [
+            0,
+            0.3,
+            0
+          ],
+          "size": [
+            0.752,
+            0.195,
+            0.71
+          ],
+          "axis": 1,
+          "r": 0.045,
+          "role": "cloth",
+          "grade": "upholstery"
+        },
+        {
+          "name": "Foot0Felt",
+          "kind": "soft",
+          "center": [
+            -0.309,
+            0.003,
+            -0.292
+          ],
+          "size": [
+            0.059,
+            0.006,
+            0.059
+          ],
+          "axis": 1,
+          "r": 0.009,
+          "role": "cloth",
+          "grade": "felt"
+        },
+        {
+          "name": "Foot0",
+          "kind": "rect",
+          "center": [
+            -0.309,
+            0.079,
+            -0.292
+          ],
+          "size": [
+            0.066,
+            0.148,
+            0.066
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.01,
+          "bevel": 0.003,
+          "role": "wood"
+        },
+        {
+          "name": "Foot1Felt",
+          "kind": "soft",
+          "center": [
+            0.309,
+            0.003,
+            -0.292
+          ],
+          "size": [
+            0.059,
+            0.006,
+            0.059
+          ],
+          "axis": 1,
+          "r": 0.009,
+          "role": "cloth",
+          "grade": "felt"
+        },
+        {
+          "name": "Foot1",
+          "kind": "rect",
+          "center": [
+            0.309,
+            0.079,
+            -0.292
+          ],
+          "size": [
+            0.066,
+            0.148,
+            0.066
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.01,
+          "bevel": 0.003,
+          "role": "wood"
+        },
+        {
+          "name": "Foot2Felt",
+          "kind": "soft",
+          "center": [
+            -0.309,
+            0.003,
+            0.286
+          ],
+          "size": [
+            0.059,
+            0.006,
+            0.059
+          ],
+          "axis": 1,
+          "r": 0.009,
+          "role": "cloth",
+          "grade": "felt"
+        },
+        {
+          "name": "Foot2",
+          "kind": "rect",
+          "center": [
+            -0.309,
+            0.079,
+            0.286
+          ],
+          "size": [
+            0.066,
+            0.148,
+            0.066
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.01,
+          "bevel": 0.003,
+          "role": "wood"
+        },
+        {
+          "name": "Foot3Felt",
+          "kind": "soft",
+          "center": [
+            0.309,
+            0.003,
+            0.286
+          ],
+          "size": [
+            0.059,
+            0.006,
+            0.059
+          ],
+          "axis": 1,
+          "r": 0.009,
+          "role": "cloth",
+          "grade": "felt"
+        },
+        {
+          "name": "Foot3",
+          "kind": "rect",
+          "center": [
+            0.309,
+            0.079,
+            0.286
+          ],
+          "size": [
+            0.066,
+            0.148,
+            0.066
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.01,
+          "bevel": 0.003,
+          "role": "wood"
+        },
+        {
+          "name": "CrownedSeat",
+          "kind": "soft",
+          "center": [
+            0,
+            0.456,
+            0.044
+          ],
+          "size": [
+            0.561,
+            0.146,
+            0.606
+          ],
+          "axis": 1,
+          "r": 0.084,
+          "role": "cloth",
+          "grade": "upholstery"
+        },
+        {
+          "name": "CrownedSeatWelt",
+          "kind": "welt",
+          "center": [
+            0,
+            0.456,
+            0.044
+          ],
+          "size": [
+            0.561,
+            0.146,
+            0.606
+          ],
+          "axis": 1,
+          "r": 0.084,
+          "cord": 0.003,
+          "role": "cloth",
+          "grade": "corded"
+        },
+        {
+          "name": "HighBack",
+          "kind": "soft",
+          "center": [
+            0,
+            0.708,
+            -0.277
+          ],
+          "size": [
+            0.665,
+            0.674,
+            0.181
+          ],
+          "axis": 2,
+          "r": 0.11,
+          "role": "cloth",
+          "grade": "upholstery"
+        },
+        {
+          "name": "HighBackWelt",
+          "kind": "welt",
+          "center": [
+            0,
+            0.708,
+            -0.277
+          ],
+          "size": [
+            0.665,
+            0.674,
+            0.181
+          ],
+          "axis": 2,
+          "r": 0.11,
+          "cord": 0.003,
+          "role": "cloth",
+          "grade": "corded"
+        },
+        {
+          "name": "LeftPaddedArm",
+          "kind": "soft",
+          "center": [
+            -0.329,
+            0.516,
+            0.018
+          ],
+          "size": [
+            0.147,
+            0.327,
+            0.655
+          ],
+          "axis": 1,
+          "r": 0.058,
+          "role": "cloth",
+          "grade": "upholstery"
+        },
+        {
+          "name": "LeftPaddedArmWelt",
+          "kind": "welt",
+          "center": [
+            -0.329,
+            0.516,
+            0.018
+          ],
+          "size": [
+            0.147,
+            0.327,
+            0.655
+          ],
+          "axis": 1,
+          "r": 0.058,
+          "cord": 0.003,
+          "role": "cloth",
+          "grade": "corded"
+        },
+        {
+          "name": "RightPaddedArm",
+          "kind": "soft",
+          "center": [
+            0.329,
+            0.516,
+            0.018
+          ],
+          "size": [
+            0.147,
+            0.327,
+            0.655
+          ],
+          "axis": 1,
+          "r": 0.058,
+          "role": "cloth",
+          "grade": "upholstery"
+        },
+        {
+          "name": "RightPaddedArmWelt",
+          "kind": "welt",
+          "center": [
+            0.329,
+            0.516,
+            0.018
+          ],
+          "size": [
+            0.147,
+            0.327,
+            0.655
+          ],
+          "axis": 1,
+          "r": 0.058,
+          "cord": 0.003,
+          "role": "cloth",
+          "grade": "corded"
+        },
+        {
+          "name": "LeftShoulderWing",
+          "kind": "soft",
+          "center": [
+            -0.293,
+            0.862,
+            -0.222
+          ],
+          "size": [
+            0.105,
+            0.36,
+            0.202
+          ],
+          "axis": 0,
+          "r": 0.069,
+          "role": "cloth",
+          "grade": "upholstery"
+        },
+        {
+          "name": "RightShoulderWing",
+          "kind": "soft",
+          "center": [
+            0.293,
+            0.862,
+            -0.222
+          ],
+          "size": [
+            0.105,
+            0.36,
+            0.202
+          ],
+          "axis": 0,
+          "r": 0.069,
+          "role": "cloth",
+          "grade": "upholstery"
+        }
+      ],
+      "joins": [
+        [
+          "Foot0Felt",
+          "Foot0"
+        ],
+        [
+          "Foot0",
+          "TimberBase"
+        ],
+        [
+          "Foot1Felt",
+          "Foot1"
+        ],
+        [
+          "Foot1",
+          "TimberBase"
+        ],
+        [
+          "Foot2Felt",
+          "Foot2"
+        ],
+        [
+          "Foot2",
+          "TimberBase"
+        ],
+        [
+          "Foot3Felt",
+          "Foot3"
+        ],
+        [
+          "Foot3",
+          "TimberBase"
+        ],
+        [
+          "TimberBase",
+          "Apron"
+        ],
+        [
+          "CrownedSeat",
+          "CrownedSeatWelt"
+        ],
+        [
+          "HighBack",
+          "HighBackWelt"
+        ],
+        [
+          "LeftPaddedArm",
+          "LeftPaddedArmWelt"
+        ],
+        [
+          "RightPaddedArm",
+          "RightPaddedArmWelt"
+        ],
+        [
+          "Apron",
+          "CrownedSeat"
+        ],
+        [
+          "Apron",
+          "HighBack"
+        ],
+        [
+          "Apron",
+          "LeftPaddedArm"
+        ],
+        [
+          "Apron",
+          "RightPaddedArm"
+        ],
+        [
+          "HighBack",
+          "LeftShoulderWing"
+        ],
+        [
+          "HighBack",
+          "RightShoulderWing"
+        ]
+      ],
+      "seats": [
+        [
+          -0.309,
+          -0.292
+        ],
+        [
+          -0.297,
+          -0.292
+        ],
+        [
+          -0.321,
+          -0.292
+        ],
+        [
+          -0.309,
+          -0.27999999999999997
+        ],
+        [
+          -0.309,
+          -0.304
+        ],
+        [
+          0.309,
+          -0.292
+        ],
+        [
+          0.321,
+          -0.292
+        ],
+        [
+          0.297,
+          -0.292
+        ],
+        [
+          0.309,
+          -0.27999999999999997
+        ],
+        [
+          0.309,
+          -0.304
+        ],
+        [
+          -0.309,
+          0.286
+        ],
+        [
+          -0.297,
+          0.286
+        ],
+        [
+          -0.321,
+          0.286
+        ],
+        [
+          -0.309,
+          0.298
+        ],
+        [
+          -0.309,
+          0.27399999999999997
+        ],
+        [
+          0.309,
+          0.286
+        ],
+        [
+          0.321,
+          0.286
+        ],
+        [
+          0.297,
+          0.286
+        ],
+        [
+          0.309,
+          0.298
+        ],
+        [
+          0.309,
+          0.27399999999999997
+        ]
+      ],
+      "foot_centers": [
+        [
+          -0.309,
+          -0.292
+        ],
+        [
+          0.309,
+          -0.292
+        ],
+        [
+          -0.309,
+          0.286
+        ],
+        [
+          0.309,
+          0.286
+        ]
+      ],
+      "collision": [
+        {
+          "name": "Base",
+          "kind": "box",
+          "center": [
+            0,
+            0.3,
+            0
+          ],
+          "size": [
+            0.716,
+            0.32,
+            0.676
+          ]
+        },
+        {
+          "name": "Seat",
+          "kind": "box",
+          "center": [
+            0,
+            0.456,
+            0.044
+          ],
+          "size": [
+            0.53,
+            0.13,
+            0.57
+          ]
+        },
+        {
+          "name": "Back",
+          "kind": "box",
+          "center": [
+            0,
+            0.708,
+            -0.277
+          ],
+          "size": [
+            0.61,
+            0.63,
+            0.156
+          ]
+        },
+        {
+          "name": "LeftArm",
+          "kind": "box",
+          "center": [
+            -0.329,
+            0.516,
+            0.018
+          ],
+          "size": [
+            0.13,
+            0.3,
+            0.61
+          ]
+        },
+        {
+          "name": "RightArm",
+          "kind": "box",
+          "center": [
+            0.329,
+            0.516,
+            0.018
+          ],
+          "size": [
+            0.13,
+            0.3,
+            0.61
+          ]
+        }
+      ],
+      "feature": {
+        "seat": [
+          0,
+          0.044,
+          0.515,
+          0.54
+        ],
+        "low": [
+          0,
+          1.0,
+          0.0,
+          0.185
+        ],
+        "clear": [
+          0,
+          0.075,
+          0.02
+        ]
+      },
+      "receiver": [
+        -0.1,
+        0.23
+      ],
+      "lod": 7.5
+    },
+    "C-SOFA-003": {
+      "name": "BrookfieldAsymmetricDaybed",
+      "purpose": "Long exposed timber platform, one raised padded end/short rear support and continuous deep single lounging cushion; non-symmetrical reclining furnishing.",
+      "components": [
+        {
+          "name": "SolidLowPlatform",
+          "kind": "rect",
+          "center": [
+            0,
+            0.212,
+            0
+          ],
+          "size": [
+            1.746,
+            0.134,
+            0.755
+          ],
+          "axis": 1,
+          "grain": 0,
+          "r": 0.026,
+          "bevel": 0.008,
+          "role": "wood"
+        },
+        {
+          "name": "LongFrontRail",
+          "kind": "rect",
+          "center": [
+            0,
+            0.176,
+            0.335
+          ],
+          "size": [
+            1.706,
+            0.101,
+            0.046
+          ],
+          "axis": 2,
+          "grain": 0,
+          "r": 0.009,
+          "bevel": 0.003,
+          "role": "wood"
+        },
+        {
+          "name": "Foot0Felt",
+          "kind": "soft",
+          "center": [
+            -0.747,
+            0.003,
+            -0.293
+          ],
+          "size": [
+            0.059,
+            0.006,
+            0.059
+          ],
+          "axis": 1,
+          "r": 0.009,
+          "role": "cloth",
+          "grade": "felt"
+        },
+        {
+          "name": "Foot0",
+          "kind": "rect",
+          "center": [
+            -0.747,
+            0.0825,
+            -0.293
+          ],
+          "size": [
+            0.066,
+            0.155,
+            0.066
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.01,
+          "bevel": 0.003,
+          "role": "wood"
+        },
+        {
+          "name": "Foot1Felt",
+          "kind": "soft",
+          "center": [
+            0.747,
+            0.003,
+            -0.293
+          ],
+          "size": [
+            0.059,
+            0.006,
+            0.059
+          ],
+          "axis": 1,
+          "r": 0.009,
+          "role": "cloth",
+          "grade": "felt"
+        },
+        {
+          "name": "Foot1",
+          "kind": "rect",
+          "center": [
+            0.747,
+            0.0825,
+            -0.293
+          ],
+          "size": [
+            0.066,
+            0.155,
+            0.066
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.01,
+          "bevel": 0.003,
+          "role": "wood"
+        },
+        {
+          "name": "Foot2Felt",
+          "kind": "soft",
+          "center": [
+            -0.747,
+            0.003,
+            0.293
+          ],
+          "size": [
+            0.059,
+            0.006,
+            0.059
+          ],
+          "axis": 1,
+          "r": 0.009,
+          "role": "cloth",
+          "grade": "felt"
+        },
+        {
+          "name": "Foot2",
+          "kind": "rect",
+          "center": [
+            -0.747,
+            0.0825,
+            0.293
+          ],
+          "size": [
+            0.066,
+            0.155,
+            0.066
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.01,
+          "bevel": 0.003,
+          "role": "wood"
+        },
+        {
+          "name": "Foot3Felt",
+          "kind": "soft",
+          "center": [
+            0.747,
+            0.003,
+            0.293
+          ],
+          "size": [
+            0.059,
+            0.006,
+            0.059
+          ],
+          "axis": 1,
+          "r": 0.009,
+          "role": "cloth",
+          "grade": "felt"
+        },
+        {
+          "name": "Foot3",
+          "kind": "rect",
+          "center": [
+            0.747,
+            0.0825,
+            0.293
+          ],
+          "size": [
+            0.066,
+            0.155,
+            0.066
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.01,
+          "bevel": 0.003,
+          "role": "wood"
+        },
+        {
+          "name": "LongDaybedSeat",
+          "kind": "soft",
+          "center": [
+            0,
+            0.373,
+            0.005
+          ],
+          "size": [
+            1.693,
+            0.208,
+            0.712
+          ],
+          "axis": 1,
+          "r": 0.089,
+          "role": "cloth",
+          "grade": "upholstery"
+        },
+        {
+          "name": "LongDaybedSeatWelt",
+          "kind": "welt",
+          "center": [
+            0,
+            0.373,
+            0.005
+          ],
+          "size": [
+            1.693,
+            0.208,
+            0.712
+          ],
+          "axis": 1,
+          "r": 0.089,
+          "cord": 0.003,
+          "role": "cloth",
+          "grade": "corded"
+        },
+        {
+          "name": "RaisedOneEnd",
+          "kind": "soft",
+          "center": [
+            -0.753,
+            0.494,
+            0.0
+          ],
+          "size": [
+            0.229,
+            0.435,
+            0.687
+          ],
+          "axis": 0,
+          "r": 0.095,
+          "role": "cloth",
+          "grade": "upholstery"
+        },
+        {
+          "name": "RaisedOneEndWelt",
+          "kind": "welt",
+          "center": [
+            -0.753,
+            0.494,
+            0.0
+          ],
+          "size": [
+            0.229,
+            0.435,
+            0.687
+          ],
+          "axis": 0,
+          "r": 0.095,
+          "cord": 0.003,
+          "role": "cloth",
+          "grade": "corded"
+        },
+        {
+          "name": "ShortRearHeadSupport",
+          "kind": "soft",
+          "center": [
+            -0.474,
+            0.487,
+            -0.271
+          ],
+          "size": [
+            0.706,
+            0.362,
+            0.176
+          ],
+          "axis": 2,
+          "r": 0.072,
+          "role": "cloth",
+          "grade": "upholstery"
+        },
+        {
+          "name": "ShortRearHeadSupportWelt",
+          "kind": "welt",
+          "center": [
+            -0.474,
+            0.487,
+            -0.271
+          ],
+          "size": [
+            0.706,
+            0.362,
+            0.176
+          ],
+          "axis": 2,
+          "r": 0.072,
+          "cord": 0.003,
+          "role": "cloth",
+          "grade": "corded"
+        }
+      ],
+      "joins": [
+        [
+          "Foot0Felt",
+          "Foot0"
+        ],
+        [
+          "Foot0",
+          "SolidLowPlatform"
+        ],
+        [
+          "Foot1Felt",
+          "Foot1"
+        ],
+        [
+          "Foot1",
+          "SolidLowPlatform"
+        ],
+        [
+          "Foot2Felt",
+          "Foot2"
+        ],
+        [
+          "Foot2",
+          "SolidLowPlatform"
+        ],
+        [
+          "Foot3Felt",
+          "Foot3"
+        ],
+        [
+          "Foot3",
+          "SolidLowPlatform"
+        ],
+        [
+          "SolidLowPlatform",
+          "LongFrontRail"
+        ],
+        [
+          "LongDaybedSeat",
+          "LongDaybedSeatWelt"
+        ],
+        [
+          "RaisedOneEnd",
+          "RaisedOneEndWelt"
+        ],
+        [
+          "ShortRearHeadSupport",
+          "ShortRearHeadSupportWelt"
+        ],
+        [
+          "SolidLowPlatform",
+          "LongDaybedSeat"
+        ],
+        [
+          "RaisedOneEnd",
+          "LongDaybedSeat"
+        ],
+        [
+          "ShortRearHeadSupport",
+          "LongDaybedSeat"
+        ],
+        [
+          "RaisedOneEnd",
+          "ShortRearHeadSupport"
+        ]
+      ],
+      "seats": [
+        [
+          -0.747,
+          -0.293
+        ],
+        [
+          -0.735,
+          -0.293
+        ],
+        [
+          -0.759,
+          -0.293
+        ],
+        [
+          -0.747,
+          -0.28099999999999997
+        ],
+        [
+          -0.747,
+          -0.305
+        ],
+        [
+          0.747,
+          -0.293
+        ],
+        [
+          0.759,
+          -0.293
+        ],
+        [
+          0.735,
+          -0.293
+        ],
+        [
+          0.747,
+          -0.28099999999999997
+        ],
+        [
+          0.747,
+          -0.305
+        ],
+        [
+          -0.747,
+          0.293
+        ],
+        [
+          -0.735,
+          0.293
+        ],
+        [
+          -0.759,
+          0.293
+        ],
+        [
+          -0.747,
+          0.305
+        ],
+        [
+          -0.747,
+          0.28099999999999997
+        ],
+        [
+          0.747,
+          0.293
+        ],
+        [
+          0.759,
+          0.293
+        ],
+        [
+          0.735,
+          0.293
+        ],
+        [
+          0.747,
+          0.305
+        ],
+        [
+          0.747,
+          0.28099999999999997
+        ]
+      ],
+      "foot_centers": [
+        [
+          -0.747,
+          -0.293
+        ],
+        [
+          0.747,
+          -0.293
+        ],
+        [
+          -0.747,
+          0.293
+        ],
+        [
+          0.747,
+          0.293
+        ]
+      ],
+      "collision": [
+        {
+          "name": "Platform",
+          "kind": "box",
+          "center": [
+            0,
+            0.212,
+            0
+          ],
+          "size": [
+            1.704,
+            0.125,
+            0.72
+          ]
+        },
+        {
+          "name": "LongSeat",
+          "kind": "box",
+          "center": [
+            0,
+            0.373,
+            0.005
+          ],
+          "size": [
+            1.632,
+            0.19,
+            0.67
+          ]
+        },
+        {
+          "name": "EndArm",
+          "kind": "box",
+          "center": [
+            -0.753,
+            0.494,
+            0
+          ],
+          "size": [
+            0.2,
+            0.4,
+            0.64
+          ]
+        },
+        {
+          "name": "RearHead",
+          "kind": "box",
+          "center": [
+            -0.474,
+            0.487,
+            -0.271
+          ],
+          "size": [
+            0.66,
+            0.33,
+            0.151
+          ]
+        }
+      ],
+      "feature": {
+        "seat": [
+          0.38,
+          0.005,
+          0.462,
+          0.49
+        ],
+        "low": [
+          0.37,
+          0.6,
+          0.0,
+          0.19
+        ],
+        "clear": [
+          0.33,
+          0.075,
+          0.02
+        ]
+      },
+      "receiver": [
+        0.02,
+        0.21
+      ],
+      "lod": 7.5
+    },
+    "C-SOFA-004": {
+      "name": "HenswickCornerChaiseSofa",
+      "purpose": "Original L-plan sectional with actual long chaise and short crosswise seat, two physical base pieces, split cushion/back seam and asymmetric side.",
+      "components": [
+        {
+          "name": "A_TimberPlatform",
+          "kind": "rect",
+          "center": [
+            -0.389,
+            0.183,
+            -0.38
+          ],
+          "size": [
+            1.015,
+            0.072,
+            0.713
+          ],
+          "axis": 1,
+          "grain": 0,
+          "r": 0.012,
+          "bevel": 0.003,
+          "role": "wood"
+        },
+        {
+          "name": "B_TimberPlatform",
+          "kind": "rect",
+          "center": [
+            0.49,
+            0.183,
+            0
+          ],
+          "size": [
+            0.762,
+            0.072,
+            1.475
+          ],
+          "axis": 1,
+          "grain": 2,
+          "r": 0.012,
+          "bevel": 0.003,
+          "role": "wood"
+        },
+        {
+          "name": "A_LowApron",
+          "kind": "soft",
+          "center": [
+            -0.389,
+            0.303,
+            -0.38
+          ],
+          "size": [
+            1.027,
+            0.181,
+            0.72
+          ],
+          "axis": 1,
+          "r": 0.042,
+          "role": "cloth",
+          "grade": "upholstery"
+        },
+        {
+          "name": "B_LongApron",
+          "kind": "soft",
+          "center": [
+            0.49,
+            0.303,
+            0
+          ],
+          "size": [
+            0.775,
+            0.181,
+            1.49
+          ],
+          "axis": 1,
+          "r": 0.042,
+          "role": "cloth",
+          "grade": "upholstery"
+        },
+        {
+          "name": "Foot0Felt",
+          "kind": "soft",
+          "center": [
+            -0.787,
+            0.003,
+            -0.622
+          ],
+          "size": [
+            0.059,
+            0.006,
+            0.059
+          ],
+          "axis": 1,
+          "r": 0.009,
+          "role": "cloth",
+          "grade": "felt"
+        },
+        {
+          "name": "Foot0",
+          "kind": "rect",
+          "center": [
+            -0.787,
+            0.0805,
+            -0.622
+          ],
+          "size": [
+            0.066,
+            0.151,
+            0.066
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.01,
+          "bevel": 0.003,
+          "role": "wood"
+        },
+        {
+          "name": "Foot1Felt",
+          "kind": "soft",
+          "center": [
+            0.0,
+            0.003,
+            -0.622
+          ],
+          "size": [
+            0.059,
+            0.006,
+            0.059
+          ],
+          "axis": 1,
+          "r": 0.009,
+          "role": "cloth",
+          "grade": "felt"
+        },
+        {
+          "name": "Foot1",
+          "kind": "rect",
+          "center": [
+            0.0,
+            0.0805,
+            -0.622
+          ],
+          "size": [
+            0.066,
+            0.151,
+            0.066
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.01,
+          "bevel": 0.003,
+          "role": "wood"
+        },
+        {
+          "name": "Foot2Felt",
+          "kind": "soft",
+          "center": [
+            -0.787,
+            0.003,
+            -0.135
+          ],
+          "size": [
+            0.059,
+            0.006,
+            0.059
+          ],
+          "axis": 1,
+          "r": 0.009,
+          "role": "cloth",
+          "grade": "felt"
+        },
+        {
+          "name": "Foot2",
+          "kind": "rect",
+          "center": [
+            -0.787,
+            0.0805,
+            -0.135
+          ],
+          "size": [
+            0.066,
+            0.151,
+            0.066
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.01,
+          "bevel": 0.003,
+          "role": "wood"
+        },
+        {
+          "name": "Foot3Felt",
+          "kind": "soft",
+          "center": [
+            0.0,
+            0.003,
+            -0.135
+          ],
+          "size": [
+            0.059,
+            0.006,
+            0.059
+          ],
+          "axis": 1,
+          "r": 0.009,
+          "role": "cloth",
+          "grade": "felt"
+        },
+        {
+          "name": "Foot3",
+          "kind": "rect",
+          "center": [
+            0.0,
+            0.0805,
+            -0.135
+          ],
+          "size": [
+            0.066,
+            0.151,
+            0.066
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.01,
+          "bevel": 0.003,
+          "role": "wood"
+        },
+        {
+          "name": "Foot4Felt",
+          "kind": "soft",
+          "center": [
+            0.279,
+            0.003,
+            -0.622
+          ],
+          "size": [
+            0.059,
+            0.006,
+            0.059
+          ],
+          "axis": 1,
+          "r": 0.009,
+          "role": "cloth",
+          "grade": "felt"
+        },
+        {
+          "name": "Foot4",
+          "kind": "rect",
+          "center": [
+            0.279,
+            0.0805,
+            -0.622
+          ],
+          "size": [
+            0.066,
+            0.151,
+            0.066
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.01,
+          "bevel": 0.003,
+          "role": "wood"
+        },
+        {
+          "name": "Foot5Felt",
+          "kind": "soft",
+          "center": [
+            0.757,
+            0.003,
+            -0.622
+          ],
+          "size": [
+            0.059,
+            0.006,
+            0.059
+          ],
+          "axis": 1,
+          "r": 0.009,
+          "role": "cloth",
+          "grade": "felt"
+        },
+        {
+          "name": "Foot5",
+          "kind": "rect",
+          "center": [
+            0.757,
+            0.0805,
+            -0.622
+          ],
+          "size": [
+            0.066,
+            0.151,
+            0.066
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.01,
+          "bevel": 0.003,
+          "role": "wood"
+        },
+        {
+          "name": "Foot6Felt",
+          "kind": "soft",
+          "center": [
+            0.279,
+            0.003,
+            0.622
+          ],
+          "size": [
+            0.059,
+            0.006,
+            0.059
+          ],
+          "axis": 1,
+          "r": 0.009,
+          "role": "cloth",
+          "grade": "felt"
+        },
+        {
+          "name": "Foot6",
+          "kind": "rect",
+          "center": [
+            0.279,
+            0.0805,
+            0.622
+          ],
+          "size": [
+            0.066,
+            0.151,
+            0.066
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.01,
+          "bevel": 0.003,
+          "role": "wood"
+        },
+        {
+          "name": "Foot7Felt",
+          "kind": "soft",
+          "center": [
+            0.757,
+            0.003,
+            0.622
+          ],
+          "size": [
+            0.059,
+            0.006,
+            0.059
+          ],
+          "axis": 1,
+          "r": 0.009,
+          "role": "cloth",
+          "grade": "felt"
+        },
+        {
+          "name": "Foot7",
+          "kind": "rect",
+          "center": [
+            0.757,
+            0.0805,
+            0.622
+          ],
+          "size": [
+            0.066,
+            0.151,
+            0.066
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.01,
+          "bevel": 0.003,
+          "role": "wood"
+        },
+        {
+          "name": "A_WideSeat",
+          "kind": "soft",
+          "center": [
+            -0.399,
+            0.449,
+            -0.332
+          ],
+          "size": [
+            1.003,
+            0.127,
+            0.625
+          ],
+          "axis": 1,
+          "r": 0.064,
+          "role": "cloth",
+          "grade": "upholstery"
+        },
+        {
+          "name": "A_WideSeatWelt",
+          "kind": "welt",
+          "center": [
+            -0.399,
+            0.449,
+            -0.332
+          ],
+          "size": [
+            1.003,
+            0.127,
+            0.625
+          ],
+          "axis": 1,
+          "r": 0.064,
+          "cord": 0.003,
+          "role": "cloth",
+          "grade": "corded"
+        },
+        {
+          "name": "B_ChaiseSeat",
+          "kind": "soft",
+          "center": [
+            0.491,
+            0.449,
+            0.005
+          ],
+          "size": [
+            0.746,
+            0.127,
+            1.431
+          ],
+          "axis": 1,
+          "r": 0.064,
+          "role": "cloth",
+          "grade": "upholstery"
+        },
+        {
+          "name": "B_ChaiseSeatWelt",
+          "kind": "welt",
+          "center": [
+            0.491,
+            0.449,
+            0.005
+          ],
+          "size": [
+            0.746,
+            0.127,
+            1.431
+          ],
+          "axis": 1,
+          "r": 0.064,
+          "cord": 0.003,
+          "role": "cloth",
+          "grade": "corded"
+        },
+        {
+          "name": "A_Back",
+          "kind": "soft",
+          "center": [
+            -0.399,
+            0.622,
+            -0.669
+          ],
+          "size": [
+            0.997,
+            0.458,
+            0.155
+          ],
+          "axis": 2,
+          "r": 0.075,
+          "role": "cloth",
+          "grade": "upholstery"
+        },
+        {
+          "name": "A_BackWelt",
+          "kind": "welt",
+          "center": [
+            -0.399,
+            0.622,
+            -0.669
+          ],
+          "size": [
+            0.997,
+            0.458,
+            0.155
+          ],
+          "axis": 2,
+          "r": 0.075,
+          "cord": 0.003,
+          "role": "cloth",
+          "grade": "corded"
+        },
+        {
+          "name": "B_RearBack",
+          "kind": "soft",
+          "center": [
+            0.491,
+            0.622,
+            -0.669
+          ],
+          "size": [
+            0.751,
+            0.458,
+            0.155
+          ],
+          "axis": 2,
+          "r": 0.075,
+          "role": "cloth",
+          "grade": "upholstery"
+        },
+        {
+          "name": "B_RearBackWelt",
+          "kind": "welt",
+          "center": [
+            0.491,
+            0.622,
+            -0.669
+          ],
+          "size": [
+            0.751,
+            0.458,
+            0.155
+          ],
+          "axis": 2,
+          "r": 0.075,
+          "cord": 0.003,
+          "role": "cloth",
+          "grade": "corded"
+        },
+        {
+          "name": "B_RightSide",
+          "kind": "soft",
+          "center": [
+            0.791,
+            0.589,
+            -0.207
+          ],
+          "size": [
+            0.152,
+            0.404,
+            0.865
+          ],
+          "axis": 0,
+          "r": 0.072,
+          "role": "cloth",
+          "grade": "upholstery"
+        },
+        {
+          "name": "B_RightSideWelt",
+          "kind": "welt",
+          "center": [
+            0.791,
+            0.589,
+            -0.207
+          ],
+          "size": [
+            0.152,
+            0.404,
+            0.865
+          ],
+          "axis": 0,
+          "r": 0.072,
+          "cord": 0.003,
+          "role": "cloth",
+          "grade": "corded"
+        }
+      ],
+      "joins": [
+        [
+          "Foot0Felt",
+          "Foot0"
+        ],
+        [
+          "Foot0",
+          "A_TimberPlatform"
+        ],
+        [
+          "Foot1Felt",
+          "Foot1"
+        ],
+        [
+          "Foot1",
+          "A_TimberPlatform"
+        ],
+        [
+          "Foot2Felt",
+          "Foot2"
+        ],
+        [
+          "Foot2",
+          "A_TimberPlatform"
+        ],
+        [
+          "Foot3Felt",
+          "Foot3"
+        ],
+        [
+          "Foot3",
+          "A_TimberPlatform"
+        ],
+        [
+          "Foot4Felt",
+          "Foot4"
+        ],
+        [
+          "Foot4",
+          "B_TimberPlatform"
+        ],
+        [
+          "Foot5Felt",
+          "Foot5"
+        ],
+        [
+          "Foot5",
+          "B_TimberPlatform"
+        ],
+        [
+          "Foot6Felt",
+          "Foot6"
+        ],
+        [
+          "Foot6",
+          "B_TimberPlatform"
+        ],
+        [
+          "Foot7Felt",
+          "Foot7"
+        ],
+        [
+          "Foot7",
+          "B_TimberPlatform"
+        ],
+        [
+          "A_TimberPlatform",
+          "A_LowApron"
+        ],
+        [
+          "B_TimberPlatform",
+          "B_LongApron"
+        ],
+        [
+          "A_LowApron",
+          "B_LongApron"
+        ],
+        [
+          "A_WideSeat",
+          "A_WideSeatWelt"
+        ],
+        [
+          "B_ChaiseSeat",
+          "B_ChaiseSeatWelt"
+        ],
+        [
+          "A_Back",
+          "A_BackWelt"
+        ],
+        [
+          "B_RearBack",
+          "B_RearBackWelt"
+        ],
+        [
+          "B_RightSide",
+          "B_RightSideWelt"
+        ],
+        [
+          "A_LowApron",
+          "A_WideSeat"
+        ],
+        [
+          "B_LongApron",
+          "B_ChaiseSeat"
+        ],
+        [
+          "A_Back",
+          "A_LowApron"
+        ],
+        [
+          "B_RearBack",
+          "B_LongApron"
+        ],
+        [
+          "B_RightSide",
+          "B_LongApron"
+        ],
+        [
+          "B_RightSide",
+          "B_RearBack"
+        ]
+      ],
+      "seats": [
+        [
+          -0.787,
+          -0.622
+        ],
+        [
+          -0.775,
+          -0.622
+        ],
+        [
+          -0.799,
+          -0.622
+        ],
+        [
+          -0.787,
+          -0.61
+        ],
+        [
+          -0.787,
+          -0.634
+        ],
+        [
+          0.0,
+          -0.622
+        ],
+        [
+          0.012,
+          -0.622
+        ],
+        [
+          -0.012,
+          -0.622
+        ],
+        [
+          0.0,
+          -0.61
+        ],
+        [
+          0.0,
+          -0.634
+        ],
+        [
+          -0.787,
+          -0.135
+        ],
+        [
+          -0.775,
+          -0.135
+        ],
+        [
+          -0.799,
+          -0.135
+        ],
+        [
+          -0.787,
+          -0.12300000000000001
+        ],
+        [
+          -0.787,
+          -0.14700000000000002
+        ],
+        [
+          0.0,
+          -0.135
+        ],
+        [
+          0.012,
+          -0.135
+        ],
+        [
+          -0.012,
+          -0.135
+        ],
+        [
+          0.0,
+          -0.12300000000000001
+        ],
+        [
+          0.0,
+          -0.14700000000000002
+        ],
+        [
+          0.279,
+          -0.622
+        ],
+        [
+          0.29100000000000004,
+          -0.622
+        ],
+        [
+          0.267,
+          -0.622
+        ],
+        [
+          0.279,
+          -0.61
+        ],
+        [
+          0.279,
+          -0.634
+        ],
+        [
+          0.757,
+          -0.622
+        ],
+        [
+          0.769,
+          -0.622
+        ],
+        [
+          0.745,
+          -0.622
+        ],
+        [
+          0.757,
+          -0.61
+        ],
+        [
+          0.757,
+          -0.634
+        ],
+        [
+          0.279,
+          0.622
+        ],
+        [
+          0.29100000000000004,
+          0.622
+        ],
+        [
+          0.267,
+          0.622
+        ],
+        [
+          0.279,
+          0.634
+        ],
+        [
+          0.279,
+          0.61
+        ],
+        [
+          0.757,
+          0.622
+        ],
+        [
+          0.769,
+          0.622
+        ],
+        [
+          0.745,
+          0.622
+        ],
+        [
+          0.757,
+          0.634
+        ],
+        [
+          0.757,
+          0.61
+        ]
+      ],
+      "foot_centers": [
+        [
+          -0.787,
+          -0.622
+        ],
+        [
+          0.0,
+          -0.622
+        ],
+        [
+          -0.787,
+          -0.135
+        ],
+        [
+          0.0,
+          -0.135
+        ],
+        [
+          0.279,
+          -0.622
+        ],
+        [
+          0.757,
+          -0.622
+        ],
+        [
+          0.279,
+          0.622
+        ],
+        [
+          0.757,
+          0.622
+        ]
+      ],
+      "collision": [
+        {
+          "name": "LeftBase",
+          "kind": "box",
+          "center": [
+            -0.389,
+            0.303,
+            -0.38
+          ],
+          "size": [
+            1.0,
+            0.24,
+            0.69
+          ]
+        },
+        {
+          "name": "LongBase",
+          "kind": "box",
+          "center": [
+            0.49,
+            0.303,
+            0
+          ],
+          "size": [
+            0.743,
+            0.24,
+            1.45
+          ]
+        },
+        {
+          "name": "WideSeat",
+          "kind": "box",
+          "center": [
+            -0.399,
+            0.449,
+            -0.332
+          ],
+          "size": [
+            0.96,
+            0.11,
+            0.59
+          ]
+        },
+        {
+          "name": "LongSeat",
+          "kind": "box",
+          "center": [
+            0.491,
+            0.449,
+            0.005
+          ],
+          "size": [
+            0.7,
+            0.11,
+            1.38
+          ]
+        },
+        {
+          "name": "RearA",
+          "kind": "box",
+          "center": [
+            -0.399,
+            0.622,
+            -0.669
+          ],
+          "size": [
+            0.957,
+            0.422,
+            0.133
+          ]
+        },
+        {
+          "name": "RearB",
+          "kind": "box",
+          "center": [
+            0.491,
+            0.622,
+            -0.669
+          ],
+          "size": [
+            0.717,
+            0.422,
+            0.133
+          ]
+        },
+        {
+          "name": "RightSide",
+          "kind": "box",
+          "center": [
+            0.791,
+            0.595,
+            -0.207
+          ],
+          "size": [
+            0.132,
+            0.36,
+            0.82
+          ]
+        }
+      ],
+      "feature": {
+        "seat": [
+          0.49,
+          0.38,
+          0.499,
+          0.53
+        ],
+        "low": [
+          -0.39,
+          0.9,
+          0,
+          0.19
+        ],
+        "clear": [
+          0.4,
+          0.075,
+          0.0
+        ]
+      },
+      "receiver": [
+        -0.02,
+        0.19
+      ],
+      "lod": 7.5
+    }
+  },
+  "results": [
+    {
+      "asset_id": "C-SOFA-002",
+      "lod": "Near",
+      "role": "wood",
+      "file": "Map001/Props/C-SOFA-002/meshes/SM_DunwickHighbackWingChair_wood_Near.obj",
+      "triangles": 800,
+      "components": [
+        {
+          "component": "TimberBase",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.36,
+              0.143,
+              -0.33
+            ],
+            [
+              0.36,
+              0.207,
+              0.33
+            ]
+          ],
+          "volume_m3": 0.030378083555064554,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 0,
+          "face_end": 160,
+          "source_cut_end_triangles": 36,
+          "min_source_uv_area2": 1.7938285892112776e-05
+        },
+        {
+          "component": "Foot0",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.34199999999999997,
+              0.0050000000000000044,
+              -0.32499999999999996
+            ],
+            [
+              -0.276,
+              0.153,
+              -0.259
+            ]
+          ],
+          "volume_m3": 0.0006286457606636825,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 160,
+          "face_end": 320,
+          "source_cut_end_triangles": 88,
+          "min_source_uv_area2": 1.2556800124479255e-05
+        },
+        {
+          "component": "Foot1",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              0.276,
+              0.0050000000000000044,
+              -0.32499999999999996
+            ],
+            [
+              0.34199999999999997,
+              0.153,
+              -0.259
+            ]
+          ],
+          "volume_m3": 0.0006286457606636781,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 320,
+          "face_end": 480,
+          "source_cut_end_triangles": 88,
+          "min_source_uv_area2": 1.2556800124479232e-05
+        },
+        {
+          "component": "Foot2",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.34199999999999997,
+              0.0050000000000000044,
+              0.253
+            ],
+            [
+              -0.276,
+              0.153,
+              0.31899999999999995
+            ]
+          ],
+          "volume_m3": 0.0006286457606636811,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 480,
+          "face_end": 640,
+          "source_cut_end_triangles": 88,
+          "min_source_uv_area2": 1.255680012447944e-05
+        },
+        {
+          "component": "Foot3",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              0.276,
+              0.0050000000000000044,
+              0.253
+            ],
+            [
+              0.34199999999999997,
+              0.153,
+              0.31899999999999995
+            ]
+          ],
+          "volume_m3": 0.0006286457606636817,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 640,
+          "face_end": 800,
+          "source_cut_end_triangles": 88,
+          "min_source_uv_area2": 1.2556800124479232e-05
+        }
+      ],
+      "bytes": 50037,
+      "sha256": "09b4928e181216b247e66c0154434b9af72c73f3fcd44790af1add864d596543"
+    },
+    {
+      "asset_id": "C-SOFA-002",
+      "lod": "Near",
+      "role": "cloth",
+      "file": "Map001/Props/C-SOFA-002/meshes/SM_DunwickHighbackWingChair_cloth_Near.obj",
+      "triangles": 7232,
+      "components": [
+        {
+          "component": "Apron",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              -0.376,
+              0.20249999999999999,
+              -0.355
+            ],
+            [
+              0.376,
+              0.39749999999999996,
+              0.355
+            ]
+          ],
+          "volume_m3": 0.10078561809338427,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 0,
+          "face_end": 448,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.01341708812951487
+        },
+        {
+          "component": "Foot0Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              -0.3385,
+              0.0,
+              -0.3215
+            ],
+            [
+              -0.27949999999999997,
+              0.006,
+              -0.26249999999999996
+            ]
+          ],
+          "volume_m3": 1.9941049847810037e-05,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 448,
+          "face_end": 896,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.00030764685055565826
+        },
+        {
+          "component": "Foot1Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              0.27949999999999997,
+              0.0,
+              -0.3215
+            ],
+            [
+              0.3385,
+              0.006,
+              -0.26249999999999996
+            ]
+          ],
+          "volume_m3": 1.994104984781005e-05,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 896,
+          "face_end": 1344,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.00030764685055565826
+        },
+        {
+          "component": "Foot2Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              -0.3385,
+              0.0,
+              0.25649999999999995
+            ],
+            [
+              -0.27949999999999997,
+              0.006,
+              0.3155
+            ]
+          ],
+          "volume_m3": 1.9941049847810105e-05,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 1344,
+          "face_end": 1792,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.0003076468505557956
+        },
+        {
+          "component": "Foot3Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              0.27949999999999997,
+              0.0,
+              0.25649999999999995
+            ],
+            [
+              0.3385,
+              0.006,
+              0.3155
+            ]
+          ],
+          "volume_m3": 1.9941049847810136e-05,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 1792,
+          "face_end": 2240,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.0003076468505557956
+        },
+        {
+          "component": "CrownedSeat",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              -0.2805,
+              0.383,
+              -0.259
+            ],
+            [
+              0.2805,
+              0.529,
+              0.347
+            ]
+          ],
+          "volume_m3": 0.04575373077917971,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 2240,
+          "face_end": 2688,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.04467483644039914
+        },
+        {
+          "component": "CrownedSeatWelt",
+          "role": "cloth",
+          "grade": "corded",
+          "triangles": 576,
+          "vertices": 288,
+          "component_bounds": [
+            [
+              -0.28349998107390983,
+              0.453,
+              -0.2619999766845646
+            ],
+            [
+              0.28349998107390983,
+              0.459,
+              0.34999997668456456
+            ]
+          ],
+          "volume_m3": 5.565703642934857e-05,
+          "closed_edges": 864,
+          "Euler": 0,
+          "face_start": 2688,
+          "face_end": 3264,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.005977516656558024
+        },
+        {
+          "component": "HighBack",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              -0.3325,
+              0.37099999999999994,
+              -0.36750000000000005
+            ],
+            [
+              0.3325,
+              1.045,
+              -0.18650000000000003
+            ]
+          ],
+          "volume_m3": 0.0740170797918704,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 3264,
+          "face_end": 3712,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.07949291225600132
+        },
+        {
+          "component": "HighBackWelt",
+          "role": "cloth",
+          "grade": "corded",
+          "triangles": 576,
+          "vertices": 288,
+          "component_bounds": [
+            [
+              -0.3354999703577995,
+              0.3680000307970663,
+              -0.28
+            ],
+            [
+              0.3354999703577995,
+              1.0479999692029336,
+              -0.274
+            ]
+          ],
+          "volume_m3": 6.325107537878872e-05,
+          "closed_edges": 864,
+          "Euler": 0,
+          "face_start": 3712,
+          "face_end": 4288,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.007896225706811226
+        },
+        {
+          "component": "LeftPaddedArm",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              -0.4025,
+              0.35250000000000004,
+              -0.3095
+            ],
+            [
+              -0.2555,
+              0.6795,
+              0.34550000000000003
+            ]
+          ],
+          "volume_m3": 0.029183247828597186,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 4288,
+          "face_end": 4736,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.007347735292463343
+        },
+        {
+          "component": "LeftPaddedArmWelt",
+          "role": "cloth",
+          "grade": "corded",
+          "triangles": 576,
+          "vertices": 288,
+          "component_bounds": [
+            [
+              -0.40549999829044486,
+              0.513,
+              -0.3124999205146067
+            ],
+            [
+              -0.25250000170955517,
+              0.519,
+              0.3484999205146067
+            ]
+          ],
+          "volume_m3": 3.935190691023444e-05,
+          "closed_edges": 864,
+          "Euler": 0,
+          "face_start": 4736,
+          "face_end": 5312,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.002219429795629422
+        },
+        {
+          "component": "RightPaddedArm",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              0.2555,
+              0.35250000000000004,
+              -0.3095
+            ],
+            [
+              0.4025,
+              0.6795,
+              0.34550000000000003
+            ]
+          ],
+          "volume_m3": 0.029183247828597204,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 5312,
+          "face_end": 5760,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.007347735292463343
+        },
+        {
+          "component": "RightPaddedArmWelt",
+          "role": "cloth",
+          "grade": "corded",
+          "triangles": 576,
+          "vertices": 288,
+          "component_bounds": [
+            [
+              0.25250000170955517,
+              0.513,
+              -0.3124999205146067
+            ],
+            [
+              0.40549999829044486,
+              0.519,
+              0.3484999205146067
+            ]
+          ],
+          "volume_m3": 3.935190691020804e-05,
+          "closed_edges": 864,
+          "Euler": 0,
+          "face_start": 5760,
+          "face_end": 6336,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.002219429795629422
+        },
+        {
+          "component": "LeftShoulderWing",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              -0.3455,
+              0.6819999999999999,
+              -0.323
+            ],
+            [
+              -0.2405,
+              1.042,
+              -0.121
+            ]
+          ],
+          "volume_m3": 0.006863780955738898,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 6336,
+          "face_end": 6784,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.013686771600917495
+        },
+        {
+          "component": "RightShoulderWing",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              0.2405,
+              0.6819999999999999,
+              -0.323
+            ],
+            [
+              0.3455,
+              1.042,
+              -0.121
+            ]
+          ],
+          "volume_m3": 0.006863780955738879,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 6784,
+          "face_end": 7232,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.013686771600917495
+        }
+      ],
+      "bytes": 570097,
+      "sha256": "90070be7e6bc65aa554cf462fbeaff629c6617e84c5e9cf6e556fb4ff3019273"
+    },
+    {
+      "asset_id": "C-SOFA-002",
+      "lod": "Far",
+      "role": "wood",
+      "file": "Map001/Props/C-SOFA-002/meshes/SM_DunwickHighbackWingChair_wood_Far.obj",
+      "triangles": 480,
+      "components": [
+        {
+          "component": "TimberBase",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.36,
+              0.143,
+              -0.33
+            ],
+            [
+              0.36,
+              0.207,
+              0.33
+            ]
+          ],
+          "volume_m3": 0.030375613327522307,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 0,
+          "face_end": 96,
+          "source_cut_end_triangles": 28,
+          "min_source_uv_area2": 3.314563036811823e-05
+        },
+        {
+          "component": "Foot0",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.34199999999999997,
+              0.0050000000000000044,
+              -0.32499999999999996
+            ],
+            [
+              -0.276,
+              0.153,
+              -0.259
+            ]
+          ],
+          "volume_m3": 0.0006252345162520342,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 96,
+          "face_end": 192,
+          "source_cut_end_triangles": 24,
+          "min_source_uv_area2": 2.3201941257683433e-05
+        },
+        {
+          "component": "Foot1",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              0.276,
+              0.0050000000000000044,
+              -0.32499999999999996
+            ],
+            [
+              0.34199999999999997,
+              0.153,
+              -0.259
+            ]
+          ],
+          "volume_m3": 0.0006252345162520331,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 192,
+          "face_end": 288,
+          "source_cut_end_triangles": 24,
+          "min_source_uv_area2": 2.3201941257683778e-05
+        },
+        {
+          "component": "Foot2",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.34199999999999997,
+              0.0050000000000000044,
+              0.253
+            ],
+            [
+              -0.276,
+              0.153,
+              0.31899999999999995
+            ]
+          ],
+          "volume_m3": 0.0006252345162520345,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 288,
+          "face_end": 384,
+          "source_cut_end_triangles": 24,
+          "min_source_uv_area2": 2.3201941257683778e-05
+        },
+        {
+          "component": "Foot3",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              0.276,
+              0.0050000000000000044,
+              0.253
+            ],
+            [
+              0.34199999999999997,
+              0.153,
+              0.31899999999999995
+            ]
+          ],
+          "volume_m3": 0.0006252345162520338,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 384,
+          "face_end": 480,
+          "source_cut_end_triangles": 24,
+          "min_source_uv_area2": 2.3201941257683985e-05
+        }
+      ],
+      "bytes": 28405,
+      "sha256": "ad5110900dd92d507dd97bb22a1086ae3899b133999e4dd86b2b97e0e5c24ac6"
+    },
+    {
+      "asset_id": "C-SOFA-002",
+      "lod": "Far",
+      "role": "cloth",
+      "file": "Map001/Props/C-SOFA-002/meshes/SM_DunwickHighbackWingChair_cloth_Far.obj",
+      "triangles": 3424,
+      "components": [
+        {
+          "component": "Apron",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              -0.376,
+              0.20249999999999999,
+              -0.355
+            ],
+            [
+              0.376,
+              0.39749999999999996,
+              0.355
+            ]
+          ],
+          "volume_m3": 0.10074950777205598,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 0,
+          "face_end": 224,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.030526890461899357
+        },
+        {
+          "component": "Foot0Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              -0.3385,
+              0.0,
+              -0.3215
+            ],
+            [
+              -0.27949999999999997,
+              0.006,
+              -0.26249999999999996
+            ]
+          ],
+          "volume_m3": 1.9889685886272063e-05,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 224,
+          "face_end": 448,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.0006912761983469914
+        },
+        {
+          "component": "Foot1Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              0.27949999999999997,
+              0.0,
+              -0.3215
+            ],
+            [
+              0.3385,
+              0.006,
+              -0.26249999999999996
+            ]
+          ],
+          "volume_m3": 1.9889685886271954e-05,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 448,
+          "face_end": 672,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.0006912761983469914
+        },
+        {
+          "component": "Foot2Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              -0.3385,
+              0.0,
+              0.25649999999999995
+            ],
+            [
+              -0.27949999999999997,
+              0.006,
+              0.3155
+            ]
+          ],
+          "volume_m3": 1.9889685886272032e-05,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 672,
+          "face_end": 896,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.0006912761983468027
+        },
+        {
+          "component": "Foot3Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              0.27949999999999997,
+              0.0,
+              0.25649999999999995
+            ],
+            [
+              0.3385,
+              0.006,
+              0.3155
+            ]
+          ],
+          "volume_m3": 1.988968588627204e-05,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 896,
+          "face_end": 1120,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.0006912761983468027
+        },
+        {
+          "component": "CrownedSeat",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              -0.2805,
+              0.383,
+              -0.259
+            ],
+            [
+              0.2805,
+              0.529,
+              0.347
+            ]
+          ],
+          "volume_m3": 0.04565852084627092,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 1120,
+          "face_end": 1344,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.10038344628099134
+        },
+        {
+          "component": "CrownedSeatWelt",
+          "role": "cloth",
+          "grade": "corded",
+          "triangles": 240,
+          "vertices": 120,
+          "component_bounds": [
+            [
+              -0.2834997225861855,
+              0.4534019237886467,
+              -0.26199966076233167
+            ],
+            [
+              0.2834997225861855,
+              0.45859807621135334,
+              0.34999966076233163
+            ]
+          ],
+          "volume_m3": 5.089264155870786e-05,
+          "closed_edges": 360,
+          "Euler": 0,
+          "face_start": 1344,
+          "face_end": 1584,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.015673324927323193
+        },
+        {
+          "component": "HighBack",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              -0.3325,
+              0.37099999999999994,
+              -0.36750000000000005
+            ],
+            [
+              0.3325,
+              1.045,
+              -0.18650000000000003
+            ]
+          ],
+          "volume_m3": 0.07381238793975008,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 1584,
+          "face_end": 1808,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.17861895247933807
+        },
+        {
+          "component": "HighBackWelt",
+          "role": "cloth",
+          "grade": "corded",
+          "triangles": 240,
+          "vertices": 120,
+          "component_bounds": [
+            [
+              -0.33549957277492587,
+              0.36800044315497066,
+              -0.27959807621135335
+            ],
+            [
+              0.33549957277492587,
+              1.0479995568450293,
+              -0.2744019237886467
+            ]
+          ],
+          "volume_m3": 5.779751204598119e-05,
+          "closed_edges": 360,
+          "Euler": 0,
+          "face_start": 1808,
+          "face_end": 2048,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.020704268731155353
+        },
+        {
+          "component": "LeftPaddedArm",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              -0.4025,
+              0.35250000000000004,
+              -0.3095
+            ],
+            [
+              -0.2555,
+              0.6795,
+              0.34550000000000003
+            ]
+          ],
+          "volume_m3": 0.029150534919073896,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 2048,
+          "face_end": 2272,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.01675001101190787
+        },
+        {
+          "component": "LeftPaddedArmWelt",
+          "role": "cloth",
+          "grade": "corded",
+          "triangles": 240,
+          "vertices": 120,
+          "component_bounds": [
+            [
+              -0.40549997372114654,
+              0.5134019237886467,
+              -0.3124989131560512
+            ],
+            [
+              -0.2525000262788535,
+              0.5185980762113533,
+              0.34849891315605125
+            ]
+          ],
+          "volume_m3": 3.605597041097731e-05,
+          "closed_edges": 360,
+          "Euler": 0,
+          "face_start": 2272,
+          "face_end": 2512,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.005819447496163523
+        },
+        {
+          "component": "RightPaddedArm",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              0.2555,
+              0.35250000000000004,
+              -0.3095
+            ],
+            [
+              0.4025,
+              0.6795,
+              0.34550000000000003
+            ]
+          ],
+          "volume_m3": 0.02915053491907392,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 2512,
+          "face_end": 2736,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.01675001101190787
+        },
+        {
+          "component": "RightPaddedArmWelt",
+          "role": "cloth",
+          "grade": "corded",
+          "triangles": 240,
+          "vertices": 120,
+          "component_bounds": [
+            [
+              0.2525000262788535,
+              0.5134019237886467,
+              -0.3124989131560512
+            ],
+            [
+              0.40549997372114654,
+              0.5185980762113533,
+              0.34849891315605125
+            ]
+          ],
+          "volume_m3": 3.605597041096405e-05,
+          "closed_edges": 360,
+          "Euler": 0,
+          "face_start": 2736,
+          "face_end": 2976,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.005819447496163523
+        },
+        {
+          "component": "LeftShoulderWing",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              -0.3455,
+              0.6819999999999999,
+              -0.323
+            ],
+            [
+              -0.2405,
+              1.042,
+              -0.121
+            ]
+          ],
+          "volume_m3": 0.006843946111776662,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 2976,
+          "face_end": 3200,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.031140480960183188
+        },
+        {
+          "component": "RightShoulderWing",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              0.2405,
+              0.6819999999999999,
+              -0.323
+            ],
+            [
+              0.3455,
+              1.042,
+              -0.121
+            ]
+          ],
+          "volume_m3": 0.006843946111776707,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 3200,
+          "face_end": 3424,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.031140480960183188
+        }
+      ],
+      "bytes": 264051,
+      "sha256": "567db9d05403b9134e70d908cd005ff6111c6538c46591d5e423715030f9ae80"
+    },
+    {
+      "asset_id": "C-SOFA-003",
+      "lod": "Near",
+      "role": "wood",
+      "file": "Map001/Props/C-SOFA-003/meshes/SM_BrookfieldAsymmetricDaybed_wood_Near.obj",
+      "triangles": 960,
+      "components": [
+        {
+          "component": "SolidLowPlatform",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.873,
+              0.145,
+              -0.3775
+            ],
+            [
+              0.873,
+              0.279,
+              0.3775
+            ]
+          ],
+          "volume_m3": 0.1762418443854883,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 0,
+          "face_end": 160,
+          "source_cut_end_triangles": 36,
+          "min_source_uv_area2": 8.610377228214458e-05
+        },
+        {
+          "component": "LongFrontRail",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.853,
+              0.1255,
+              0.312
+            ],
+            [
+              0.853,
+              0.22649999999999998,
+              0.35800000000000004
+            ]
+          ],
+          "volume_m3": 0.00789026017643787,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 160,
+          "face_end": 320,
+          "source_cut_end_triangles": 42,
+          "min_source_uv_area2": 1.076297153526748e-05
+        },
+        {
+          "component": "Foot0",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.78,
+              0.0050000000000000044,
+              -0.32599999999999996
+            ],
+            [
+              -0.714,
+              0.16,
+              -0.26
+            ]
+          ],
+          "volume_m3": 0.0006584807878849257,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 320,
+          "face_end": 480,
+          "source_cut_end_triangles": 76,
+          "min_source_uv_area2": 1.255680012447944e-05
+        },
+        {
+          "component": "Foot1",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              0.714,
+              0.0050000000000000044,
+              -0.32599999999999996
+            ],
+            [
+              0.78,
+              0.16,
+              -0.26
+            ]
+          ],
+          "volume_m3": 0.000658480787884926,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 480,
+          "face_end": 640,
+          "source_cut_end_triangles": 76,
+          "min_source_uv_area2": 1.255680012447944e-05
+        },
+        {
+          "component": "Foot2",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.78,
+              0.0050000000000000044,
+              0.26
+            ],
+            [
+              -0.714,
+              0.16,
+              0.32599999999999996
+            ]
+          ],
+          "volume_m3": 0.0006584807878849269,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 640,
+          "face_end": 800,
+          "source_cut_end_triangles": 76,
+          "min_source_uv_area2": 1.2556800124479232e-05
+        },
+        {
+          "component": "Foot3",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              0.714,
+              0.0050000000000000044,
+              0.26
+            ],
+            [
+              0.78,
+              0.16,
+              0.32599999999999996
+            ]
+          ],
+          "volume_m3": 0.0006584807878849256,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 800,
+          "face_end": 960,
+          "source_cut_end_triangles": 76,
+          "min_source_uv_area2": 1.255680012447886e-05
+        }
+      ],
+      "bytes": 62262,
+      "sha256": "66254fe02782d2c7240df34ac981624441fe5c195c832bab7f3bcfe70abc648a"
+    },
+    {
+      "asset_id": "C-SOFA-003",
+      "lod": "Near",
+      "role": "cloth",
+      "file": "Map001/Props/C-SOFA-003/meshes/SM_BrookfieldAsymmetricDaybed_cloth_Near.obj",
+      "triangles": 4864,
+      "components": [
+        {
+          "component": "Foot0Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              -0.7765,
+              0.0,
+              -0.3225
+            ],
+            [
+              -0.7175,
+              0.006,
+              -0.26349999999999996
+            ]
+          ],
+          "volume_m3": 1.994104984780997e-05,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 0,
+          "face_end": 448,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.00030764685055567105
+        },
+        {
+          "component": "Foot1Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              0.7175,
+              0.0,
+              -0.3225
+            ],
+            [
+              0.7765,
+              0.006,
+              -0.26349999999999996
+            ]
+          ],
+          "volume_m3": 1.994104984781022e-05,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 448,
+          "face_end": 896,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.00030764685055567105
+        },
+        {
+          "component": "Foot2Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              -0.7765,
+              0.0,
+              0.26349999999999996
+            ],
+            [
+              -0.7175,
+              0.006,
+              0.3225
+            ]
+          ],
+          "volume_m3": 1.9941049847810214e-05,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 896,
+          "face_end": 1344,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.00030764685055567105
+        },
+        {
+          "component": "Foot3Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              0.7175,
+              0.0,
+              0.26349999999999996
+            ],
+            [
+              0.7765,
+              0.006,
+              0.3225
+            ]
+          ],
+          "volume_m3": 1.994104984780995e-05,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 1344,
+          "face_end": 1792,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.00030764685055567105
+        },
+        {
+          "component": "LongDaybedSeat",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              -0.8465,
+              0.269,
+              -0.351
+            ],
+            [
+              0.8465,
+              0.477,
+              0.361
+            ]
+          ],
+          "volume_m3": 0.2390178331822359,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 1792,
+          "face_end": 2240,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.05248234818463542
+        },
+        {
+          "component": "LongDaybedSeatWelt",
+          "role": "cloth",
+          "grade": "corded",
+          "triangles": 576,
+          "vertices": 288,
+          "component_bounds": [
+            [
+              -0.849499985570179,
+              0.37,
+              -0.35399999813183325
+            ],
+            [
+              0.849499985570179,
+              0.376,
+              0.36399999813183326
+            ]
+          ],
+          "volume_m3": 0.0001184619385958497,
+          "closed_edges": 864,
+          "Euler": 0,
+          "face_start": 2240,
+          "face_end": 2816,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.006346499166222093
+        },
+        {
+          "component": "RaisedOneEnd",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              -0.8675,
+              0.27649999999999997,
+              -0.3435
+            ],
+            [
+              -0.6385,
+              0.7115,
+              0.3435
+            ]
+          ],
+          "volume_m3": 0.06135873755165213,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 2816,
+          "face_end": 3264,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.059797145861170846
+        },
+        {
+          "component": "RaisedOneEndWelt",
+          "role": "cloth",
+          "grade": "corded",
+          "triangles": 576,
+          "vertices": 288,
+          "component_bounds": [
+            [
+              -0.756,
+              0.27350001880565955,
+              -0.3464999280353829
+            ],
+            [
+              -0.75,
+              0.7144999811943404,
+              0.3464999280353829
+            ]
+          ],
+          "volume_m3": 5.287417309821076e-05,
+          "closed_edges": 864,
+          "Euler": 0,
+          "face_start": 3264,
+          "face_end": 3840,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.006789278177819017
+        },
+        {
+          "component": "ShortRearHeadSupport",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              -0.827,
+              0.306,
+              -0.359
+            ],
+            [
+              -0.121,
+              0.6679999999999999,
+              -0.18300000000000002
+            ]
+          ],
+          "volume_m3": 0.04118888914182083,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 3840,
+          "face_end": 4288,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.03434774561155707
+        },
+        {
+          "component": "ShortRearHeadSupportWelt",
+          "role": "cloth",
+          "grade": "corded",
+          "triangles": 576,
+          "vertices": 288,
+          "component_bounds": [
+            [
+              -0.8299999466833664,
+              0.3030000086518182,
+              -0.274
+            ],
+            [
+              -0.11800005331663355,
+              0.6709999913481818,
+              -0.268
+            ]
+          ],
+          "volume_m3": 5.115351043048484e-05,
+          "closed_edges": 864,
+          "Euler": 0,
+          "face_start": 4288,
+          "face_end": 4864,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.005091958633364148
+        }
+      ],
+      "bytes": 400057,
+      "sha256": "283ab348b8ddd52ddf7e1f0a8b0fa6a87785d8a268d565a5d3138fe2e860c4f2"
+    },
+    {
+      "asset_id": "C-SOFA-003",
+      "lod": "Far",
+      "role": "wood",
+      "file": "Map001/Props/C-SOFA-003/meshes/SM_BrookfieldAsymmetricDaybed_wood_Far.obj",
+      "triangles": 576,
+      "components": [
+        {
+          "component": "SolidLowPlatform",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.873,
+              0.145,
+              -0.3775
+            ],
+            [
+              0.873,
+              0.279,
+              0.3775
+            ]
+          ],
+          "volume_m3": 0.1762214306736555,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 0,
+          "face_end": 96,
+          "source_cut_end_triangles": 36,
+          "min_source_uv_area2": 0.00015909902576697346
+        },
+        {
+          "component": "LongFrontRail",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.853,
+              0.1255,
+              0.312
+            ],
+            [
+              0.853,
+              0.22649999999999998,
+              0.35800000000000004
+            ]
+          ],
+          "volume_m3": 0.00788942542596085,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 96,
+          "face_end": 192,
+          "source_cut_end_triangles": 36,
+          "min_source_uv_area2": 1.988737822087152e-05
+        },
+        {
+          "component": "Foot0",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.78,
+              0.0050000000000000044,
+              -0.32599999999999996
+            ],
+            [
+              -0.714,
+              0.16,
+              -0.26
+            ]
+          ],
+          "volume_m3": 0.0006549064152393605,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 192,
+          "face_end": 288,
+          "source_cut_end_triangles": 36,
+          "min_source_uv_area2": 2.320194125768357e-05
+        },
+        {
+          "component": "Foot1",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              0.714,
+              0.0050000000000000044,
+              -0.32599999999999996
+            ],
+            [
+              0.78,
+              0.16,
+              -0.26
+            ]
+          ],
+          "volume_m3": 0.0006549064152393567,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 288,
+          "face_end": 384,
+          "source_cut_end_triangles": 36,
+          "min_source_uv_area2": 2.320194125768357e-05
+        },
+        {
+          "component": "Foot2",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.78,
+              0.0050000000000000044,
+              0.26
+            ],
+            [
+              -0.714,
+              0.16,
+              0.32599999999999996
+            ]
+          ],
+          "volume_m3": 0.000654906415239357,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 384,
+          "face_end": 480,
+          "source_cut_end_triangles": 36,
+          "min_source_uv_area2": 2.320194125768357e-05
+        },
+        {
+          "component": "Foot3",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              0.714,
+              0.0050000000000000044,
+              0.26
+            ],
+            [
+              0.78,
+              0.16,
+              0.32599999999999996
+            ]
+          ],
+          "volume_m3": 0.0006549064152393605,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 480,
+          "face_end": 576,
+          "source_cut_end_triangles": 36,
+          "min_source_uv_area2": 2.3201941257682884e-05
+        }
+      ],
+      "bytes": 36542,
+      "sha256": "b6e41dcf86cfd588f35c664ccea140852e14dd490bdd9925a3092bfcb0e33748"
+    },
+    {
+      "asset_id": "C-SOFA-003",
+      "lod": "Far",
+      "role": "cloth",
+      "file": "Map001/Props/C-SOFA-003/meshes/SM_BrookfieldAsymmetricDaybed_cloth_Far.obj",
+      "triangles": 2288,
+      "components": [
+        {
+          "component": "Foot0Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              -0.7765,
+              0.0,
+              -0.3225
+            ],
+            [
+              -0.7175,
+              0.006,
+              -0.26349999999999996
+            ]
+          ],
+          "volume_m3": 1.98896858862719e-05,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 0,
+          "face_end": 224,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.0006912761983464018
+        },
+        {
+          "component": "Foot1Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              0.7175,
+              0.0,
+              -0.3225
+            ],
+            [
+              0.7765,
+              0.006,
+              -0.26349999999999996
+            ]
+          ],
+          "volume_m3": 1.9889685886272148e-05,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 224,
+          "face_end": 448,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.0006912761983464018
+        },
+        {
+          "component": "Foot2Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              -0.7765,
+              0.0,
+              0.26349999999999996
+            ],
+            [
+              -0.7175,
+              0.006,
+              0.3225
+            ]
+          ],
+          "volume_m3": 1.9889685886272093e-05,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 448,
+          "face_end": 672,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.0006912761983464018
+        },
+        {
+          "component": "Foot3Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              0.7175,
+              0.0,
+              0.26349999999999996
+            ],
+            [
+              0.7765,
+              0.006,
+              0.3225
+            ]
+          ],
+          "volume_m3": 1.9889685886271948e-05,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 672,
+          "face_end": 896,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.0006912761983464018
+        },
+        {
+          "component": "LongDaybedSeat",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              -0.8465,
+              0.269,
+              -0.351
+            ],
+            [
+              0.8465,
+              0.477,
+              0.361
+            ]
+          ],
+          "volume_m3": 0.23886716725025683,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 896,
+          "face_end": 1120,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.11940913548084159
+        },
+        {
+          "component": "LongDaybedSeatWelt",
+          "role": "cloth",
+          "grade": "corded",
+          "triangles": 240,
+          "vertices": 120,
+          "component_bounds": [
+            [
+              -0.8494997866752634,
+              0.37040192378864667,
+              -0.35399997130989647
+            ],
+            [
+              0.8494997866752634,
+              0.3755980762113533,
+              0.3639999713098965
+            ]
+          ],
+          "volume_m3": 0.00010856701787996185,
+          "closed_edges": 360,
+          "Euler": 0,
+          "face_start": 1120,
+          "face_end": 1360,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.01664081412036782
+        },
+        {
+          "component": "RaisedOneEnd",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              -0.8675,
+              0.27649999999999997,
+              -0.3435
+            ],
+            [
+              -0.6385,
+              0.7115,
+              0.3435
+            ]
+          ],
+          "volume_m3": 0.06116974077077924,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 1360,
+          "face_end": 1584,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.13605194391043918
+        },
+        {
+          "component": "RaisedOneEndWelt",
+          "role": "cloth",
+          "grade": "corded",
+          "triangles": 240,
+          "vertices": 120,
+          "component_bounds": [
+            [
+              -0.7555980762113533,
+              0.27350027570768376,
+              -0.3464990095849999
+            ],
+            [
+              -0.7504019237886467,
+              0.7144997242923162,
+              0.3464990095849999
+            ]
+          ],
+          "volume_m3": 4.830775673643628e-05,
+          "closed_edges": 360,
+          "Euler": 0,
+          "face_start": 1584,
+          "face_end": 1824,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.01780180115202386
+        },
+        {
+          "component": "ShortRearHeadSupport",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              -0.827,
+              0.306,
+              -0.359
+            ],
+            [
+              -0.121,
+              0.6679999999999999,
+              -0.18300000000000002
+            ]
+          ],
+          "volume_m3": 0.04110545392962762,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 1824,
+          "face_end": 2048,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.07814883958246172
+        },
+        {
+          "component": "ShortRearHeadSupportWelt",
+          "role": "cloth",
+          "grade": "corded",
+          "triangles": 240,
+          "vertices": 120,
+          "component_bounds": [
+            [
+              -0.8299992530256362,
+              0.30300012962387046,
+              -0.27359807621135335
+            ],
+            [
+              -0.1180007469743638,
+              0.6709998703761295,
+              -0.2684019237886467
+            ]
+          ],
+          "volume_m3": 4.67893291155456e-05,
+          "closed_edges": 360,
+          "Euler": 0,
+          "face_start": 2048,
+          "face_end": 2288,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.013351350864015949
+        }
+      ],
+      "bytes": 182579,
+      "sha256": "e21c87b4f27553809c511b20484d10066a038cd9443ad4bca97b968a4cf6f869"
+    },
+    {
+      "asset_id": "C-SOFA-004",
+      "lod": "Near",
+      "role": "wood",
+      "file": "Map001/Props/C-SOFA-004/meshes/SM_HenswickCornerChaiseSofa_wood_Near.obj",
+      "triangles": 1600,
+      "components": [
+        {
+          "component": "A_TimberPlatform",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.8965,
+              0.147,
+              -0.7364999999999999
+            ],
+            [
+              0.11849999999999994,
+              0.219,
+              -0.02350000000000002
+            ]
+          ],
+          "volume_m3": 0.05206546312405719,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 0,
+          "face_end": 160,
+          "source_cut_end_triangles": 44,
+          "min_source_uv_area2": 1.6144457302901208e-05
+        },
+        {
+          "component": "B_TimberPlatform",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              0.10899999999999999,
+              0.147,
+              -0.7375
+            ],
+            [
+              0.871,
+              0.219,
+              0.7375
+            ]
+          ],
+          "volume_m3": 0.08087466112405724,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 160,
+          "face_end": 320,
+          "source_cut_end_triangles": 28,
+          "min_source_uv_area2": 1.6144457302901208e-05
+        },
+        {
+          "component": "Foot0",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.8200000000000001,
+              0.0050000000000000044,
+              -0.655
+            ],
+            [
+              -0.754,
+              0.156,
+              -0.589
+            ]
+          ],
+          "volume_m3": 0.0006414322009013658,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 320,
+          "face_end": 480,
+          "source_cut_end_triangles": 88,
+          "min_source_uv_area2": 1.2556800124479277e-05
+        },
+        {
+          "component": "Foot1",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.033,
+              0.0050000000000000044,
+              -0.655
+            ],
+            [
+              0.033,
+              0.156,
+              -0.589
+            ]
+          ],
+          "volume_m3": 0.0006414322009013583,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 480,
+          "face_end": 640,
+          "source_cut_end_triangles": 82,
+          "min_source_uv_area2": 1.2556800124479277e-05
+        },
+        {
+          "component": "Foot2",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.8200000000000001,
+              0.0050000000000000044,
+              -0.168
+            ],
+            [
+              -0.754,
+              0.156,
+              -0.10200000000000001
+            ]
+          ],
+          "volume_m3": 0.0006414322009013623,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 640,
+          "face_end": 800,
+          "source_cut_end_triangles": 88,
+          "min_source_uv_area2": 1.2556800124479277e-05
+        },
+        {
+          "component": "Foot3",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.033,
+              0.0050000000000000044,
+              -0.168
+            ],
+            [
+              0.033,
+              0.156,
+              -0.10200000000000001
+            ]
+          ],
+          "volume_m3": 0.0006414322009013579,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 800,
+          "face_end": 960,
+          "source_cut_end_triangles": 82,
+          "min_source_uv_area2": 1.2556800124479232e-05
+        },
+        {
+          "component": "Foot4",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              0.24600000000000002,
+              0.0050000000000000044,
+              -0.655
+            ],
+            [
+              0.31200000000000006,
+              0.156,
+              -0.589
+            ]
+          ],
+          "volume_m3": 0.0006414322009013548,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 960,
+          "face_end": 1120,
+          "source_cut_end_triangles": 92,
+          "min_source_uv_area2": 1.2556800124478859e-05
+        },
+        {
+          "component": "Foot5",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              0.724,
+              0.0050000000000000044,
+              -0.655
+            ],
+            [
+              0.79,
+              0.156,
+              -0.589
+            ]
+          ],
+          "volume_m3": 0.0006414322009013653,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 1120,
+          "face_end": 1280,
+          "source_cut_end_triangles": 88,
+          "min_source_uv_area2": 1.2556800124479276e-05
+        },
+        {
+          "component": "Foot6",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              0.24600000000000002,
+              0.0050000000000000044,
+              0.589
+            ],
+            [
+              0.31200000000000006,
+              0.156,
+              0.655
+            ]
+          ],
+          "volume_m3": 0.0006414322009013623,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 1280,
+          "face_end": 1440,
+          "source_cut_end_triangles": 92,
+          "min_source_uv_area2": 1.2556800124478859e-05
+        },
+        {
+          "component": "Foot7",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              0.724,
+              0.0050000000000000044,
+              0.589
+            ],
+            [
+              0.79,
+              0.156,
+              0.655
+            ]
+          ],
+          "volume_m3": 0.0006414322009013484,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 1440,
+          "face_end": 1600,
+          "source_cut_end_triangles": 88,
+          "min_source_uv_area2": 1.255680012447886e-05
+        }
+      ],
+      "bytes": 94576,
+      "sha256": "51bec92946f986973f7377a33525d637f33feb81280aa7745e3f629c14e07103"
+    },
+    {
+      "asset_id": "C-SOFA-004",
+      "lod": "Near",
+      "role": "cloth",
+      "file": "Map001/Props/C-SOFA-004/meshes/SM_HenswickCornerChaiseSofa_cloth_Near.obj",
+      "triangles": 9600,
+      "components": [
+        {
+          "component": "A_LowApron",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              -0.9025,
+              0.2125,
+              -0.74
+            ],
+            [
+              0.12449999999999994,
+              0.39349999999999996,
+              -0.020000000000000018
+            ]
+          ],
+          "volume_m3": 0.13044323706949937,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 0,
+          "face_end": 448,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.01168777454837684
+        },
+        {
+          "component": "B_LongApron",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              0.10249999999999998,
+              0.2125,
+              -0.745
+            ],
+            [
+              0.8775,
+              0.39349999999999996,
+              0.745
+            ]
+          ],
+          "volume_m3": 0.2046610757306193,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 448,
+          "face_end": 896,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.011687774548377314
+        },
+        {
+          "component": "Foot0Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              -0.8165,
+              0.0,
+              -0.6515
+            ],
+            [
+              -0.7575000000000001,
+              0.006,
+              -0.5925
+            ]
+          ],
+          "volume_m3": 1.994104984780964e-05,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 896,
+          "face_end": 1344,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.0003076468505556997
+        },
+        {
+          "component": "Foot1Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              -0.0295,
+              0.0,
+              -0.6515
+            ],
+            [
+              0.0295,
+              0.006,
+              -0.5925
+            ]
+          ],
+          "volume_m3": 1.994104984781007e-05,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 1344,
+          "face_end": 1792,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.00030764685055567945
+        },
+        {
+          "component": "Foot2Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              -0.8165,
+              0.0,
+              -0.1645
+            ],
+            [
+              -0.7575000000000001,
+              0.006,
+              -0.10550000000000001
+            ]
+          ],
+          "volume_m3": 1.9941049847810024e-05,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 1792,
+          "face_end": 2240,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.0003076468505557679
+        },
+        {
+          "component": "Foot3Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              -0.0295,
+              0.0,
+              -0.1645
+            ],
+            [
+              0.0295,
+              0.006,
+              -0.10550000000000001
+            ]
+          ],
+          "volume_m3": 1.9941049847810075e-05,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 2240,
+          "face_end": 2688,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.0003076468505557924
+        },
+        {
+          "component": "Foot4Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              0.24950000000000003,
+              0.0,
+              -0.6515
+            ],
+            [
+              0.3085,
+              0.006,
+              -0.5925
+            ]
+          ],
+          "volume_m3": 1.9941049847810173e-05,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 2688,
+          "face_end": 3136,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.00030764685055566785
+        },
+        {
+          "component": "Foot5Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              0.7275,
+              0.0,
+              -0.6515
+            ],
+            [
+              0.7865,
+              0.006,
+              -0.5925
+            ]
+          ],
+          "volume_m3": 1.9941049847809888e-05,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 3136,
+          "face_end": 3584,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.0003076468505556997
+        },
+        {
+          "component": "Foot6Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              0.24950000000000003,
+              0.0,
+              0.5925
+            ],
+            [
+              0.3085,
+              0.006,
+              0.6515
+            ]
+          ],
+          "volume_m3": 1.9941049847809963e-05,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 3584,
+          "face_end": 4032,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.00030764685055566785
+        },
+        {
+          "component": "Foot7Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              0.7275,
+              0.0,
+              0.5925
+            ],
+            [
+              0.7865,
+              0.006,
+              0.6515
+            ]
+          ],
+          "volume_m3": 1.994104984781039e-05,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 4032,
+          "face_end": 4480,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.0003076468505556997
+        },
+        {
+          "component": "A_WideSeat",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              -0.9005,
+              0.3855,
+              -0.6445000000000001
+            ],
+            [
+              0.10249999999999992,
+              0.5125,
+              -0.019500000000000017
+            ]
+          ],
+          "volume_m3": 0.07611589319497965,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 4480,
+          "face_end": 4928,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.027138959495551847
+        },
+        {
+          "component": "A_WideSeatWelt",
+          "role": "cloth",
+          "grade": "corded",
+          "triangles": 576,
+          "vertices": 288,
+          "component_bounds": [
+            [
+              -0.9034999912611703,
+              0.446,
+              -0.6474999971199775
+            ],
+            [
+              0.10549999126117027,
+              0.452,
+              -0.016500002880022513
+            ]
+          ],
+          "volume_m3": 8.002170992551745e-05,
+          "closed_edges": 864,
+          "Euler": 0,
+          "face_start": 4928,
+          "face_end": 5504,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.00450158661790166
+        },
+        {
+          "component": "B_ChaiseSeat",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              0.118,
+              0.3855,
+              -0.7105
+            ],
+            [
+              0.864,
+              0.5125,
+              0.7205
+            ]
+          ],
+          "volume_m3": 0.13099834338921973,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 5504,
+          "face_end": 5952,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.02713895949555164
+        },
+        {
+          "component": "B_ChaiseSeatWelt",
+          "role": "cloth",
+          "grade": "corded",
+          "triangles": 576,
+          "vertices": 288,
+          "component_bounds": [
+            [
+              0.11500000131083099,
+              0.446,
+              -0.7134999942935308
+            ],
+            [
+              0.866999998689169,
+              0.452,
+              0.7234999942935308
+            ]
+          ],
+          "volume_m3": 0.00010797219815875997,
+          "closed_edges": 864,
+          "Euler": 0,
+          "face_start": 5952,
+          "face_end": 6528,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.004501586617901716
+        },
+        {
+          "component": "A_Back",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              -0.8975,
+              0.39299999999999996,
+              -0.7465
+            ],
+            [
+              0.09949999999999998,
+              0.851,
+              -0.5915
+            ]
+          ],
+          "volume_m3": 0.06618974211986565,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 6528,
+          "face_end": 6976,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.03726968924865224
+        },
+        {
+          "component": "A_BackWelt",
+          "role": "cloth",
+          "grade": "corded",
+          "triangles": 576,
+          "vertices": 288,
+          "component_bounds": [
+            [
+              -0.9004999700731424,
+              0.3900000041960201,
+              -0.672
+            ],
+            [
+              0.10249997007314238,
+              0.8539999958039799,
+              -0.666
+            ]
+          ],
+          "volume_m3": 7.072207832287555e-05,
+          "closed_edges": 864,
+          "Euler": 0,
+          "face_start": 6976,
+          "face_end": 7552,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.0053133481391625095
+        },
+        {
+          "component": "B_RearBack",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              0.11549999999999999,
+              0.39299999999999996,
+              -0.7465
+            ],
+            [
+              0.8665,
+              0.851,
+              -0.5915
+            ]
+          ],
+          "volume_m3": 0.0494184903998656,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 7552,
+          "face_end": 8000,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.03726968924865223
+        },
+        {
+          "component": "B_RearBackWelt",
+          "role": "cloth",
+          "grade": "corded",
+          "triangles": 576,
+          "vertices": 288,
+          "component_bounds": [
+            [
+              0.11250002992685759,
+              0.39000000821936087,
+              -0.672
+            ],
+            [
+              0.8694999700731424,
+              0.8539999917806391,
+              -0.666
+            ]
+          ],
+          "volume_m3": 5.8197827531646986e-05,
+          "closed_edges": 864,
+          "Euler": 0,
+          "face_start": 8000,
+          "face_end": 8576,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.0053133481391625095
+        },
+        {
+          "component": "B_RightSide",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 448,
+          "vertices": 226,
+          "component_bounds": [
+            [
+              0.7150000000000001,
+              0.38699999999999996,
+              -0.6395
+            ],
+            [
+              0.867,
+              0.7909999999999999,
+              0.2255
+            ]
+          ],
+          "volume_m3": 0.04931068441314335,
+          "closed_edges": 672,
+          "Euler": 2,
+          "face_start": 8576,
+          "face_end": 9024,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.03434774561155778
+        },
+        {
+          "component": "B_RightSideWelt",
+          "role": "cloth",
+          "grade": "corded",
+          "triangles": 576,
+          "vertices": 288,
+          "component_bounds": [
+            [
+              0.788,
+              0.3840000053136576,
+              -0.642499961773237
+            ],
+            [
+              0.794,
+              0.7939999946863423,
+              0.22849996177323703
+            ]
+          ],
+          "volume_m3": 6.138670929419777e-05,
+          "closed_edges": 864,
+          "Euler": 0,
+          "face_start": 9024,
+          "face_end": 9600,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.005091958633364148
+        }
+      ],
+      "bytes": 739191,
+      "sha256": "eabf8eb096fb149dbbab27ee56e55314b0309b3a5e3006e16fedfe0da7073c8b"
+    },
+    {
+      "asset_id": "C-SOFA-004",
+      "lod": "Far",
+      "role": "wood",
+      "file": "Map001/Props/C-SOFA-004/meshes/SM_HenswickCornerChaiseSofa_wood_Far.obj",
+      "triangles": 960,
+      "components": [
+        {
+          "component": "A_TimberPlatform",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.8965,
+              0.147,
+              -0.7364999999999999
+            ],
+            [
+              0.11849999999999994,
+              0.219,
+              -0.02350000000000002
+            ]
+          ],
+          "volume_m3": 0.05206309310385865,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 0,
+          "face_end": 96,
+          "source_cut_end_triangles": 36,
+          "min_source_uv_area2": 2.9831067331307392e-05
+        },
+        {
+          "component": "B_TimberPlatform",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              0.10899999999999999,
+              0.147,
+              -0.7375
+            ],
+            [
+              0.871,
+              0.219,
+              0.7375
+            ]
+          ],
+          "volume_m3": 0.08087229110385868,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 96,
+          "face_end": 192,
+          "source_cut_end_triangles": 20,
+          "min_source_uv_area2": 2.9831067331306447e-05
+        },
+        {
+          "component": "Foot0",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.8200000000000001,
+              0.0050000000000000044,
+              -0.655
+            ],
+            [
+              -0.754,
+              0.156,
+              -0.589
+            ]
+          ],
+          "volume_m3": 0.0006379510443894615,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 192,
+          "face_end": 288,
+          "source_cut_end_triangles": 56,
+          "min_source_uv_area2": 2.3201941257682884e-05
+        },
+        {
+          "component": "Foot1",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.033,
+              0.0050000000000000044,
+              -0.655
+            ],
+            [
+              0.033,
+              0.156,
+              -0.589
+            ]
+          ],
+          "volume_m3": 0.0006379510443894598,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 288,
+          "face_end": 384,
+          "source_cut_end_triangles": 50,
+          "min_source_uv_area2": 2.3201941257682884e-05
+        },
+        {
+          "component": "Foot2",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.8200000000000001,
+              0.0050000000000000044,
+              -0.168
+            ],
+            [
+              -0.754,
+              0.156,
+              -0.10200000000000001
+            ]
+          ],
+          "volume_m3": 0.0006379510443894632,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 384,
+          "face_end": 480,
+          "source_cut_end_triangles": 56,
+          "min_source_uv_area2": 2.320194125768309e-05
+        },
+        {
+          "component": "Foot3",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.033,
+              0.0050000000000000044,
+              -0.168
+            ],
+            [
+              0.033,
+              0.156,
+              -0.10200000000000001
+            ]
+          ],
+          "volume_m3": 0.0006379510443894587,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 480,
+          "face_end": 576,
+          "source_cut_end_triangles": 34,
+          "min_source_uv_area2": 2.3201941257683568e-05
+        },
+        {
+          "component": "Foot4",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              0.24600000000000002,
+              0.0050000000000000044,
+              -0.655
+            ],
+            [
+              0.31200000000000006,
+              0.156,
+              -0.589
+            ]
+          ],
+          "volume_m3": 0.000637951044389459,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 576,
+          "face_end": 672,
+          "source_cut_end_triangles": 56,
+          "min_source_uv_area2": 2.3201941257682884e-05
+        },
+        {
+          "component": "Foot5",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              0.724,
+              0.0050000000000000044,
+              -0.655
+            ],
+            [
+              0.79,
+              0.156,
+              -0.589
+            ]
+          ],
+          "volume_m3": 0.0006379510443894695,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 672,
+          "face_end": 768,
+          "source_cut_end_triangles": 56,
+          "min_source_uv_area2": 2.3201941257682884e-05
+        },
+        {
+          "component": "Foot6",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              0.24600000000000002,
+              0.0050000000000000044,
+              0.589
+            ],
+            [
+              0.31200000000000006,
+              0.156,
+              0.655
+            ]
+          ],
+          "volume_m3": 0.0006379510443894612,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 768,
+          "face_end": 864,
+          "source_cut_end_triangles": 56,
+          "min_source_uv_area2": 2.3201941257682884e-05
+        },
+        {
+          "component": "Foot7",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              0.724,
+              0.0050000000000000044,
+              0.589
+            ],
+            [
+              0.79,
+              0.156,
+              0.655
+            ]
+          ],
+          "volume_m3": 0.0006379510443894522,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 864,
+          "face_end": 960,
+          "source_cut_end_triangles": 56,
+          "min_source_uv_area2": 2.3201941257682884e-05
+        }
+      ],
+      "bytes": 55346,
+      "sha256": "c9b2849cf5f912b1c7aff8a88f6322717c443b80f7bd7c0c79bfa21a0d6b03bf"
+    },
+    {
+      "asset_id": "C-SOFA-004",
+      "lod": "Far",
+      "role": "cloth",
+      "file": "Map001/Props/C-SOFA-004/meshes/SM_HenswickCornerChaiseSofa_cloth_Far.obj",
+      "triangles": 4560,
+      "components": [
+        {
+          "component": "A_LowApron",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              -0.9025,
+              0.2125,
+              -0.74
+            ],
+            [
+              0.12449999999999994,
+              0.39349999999999996,
+              -0.020000000000000018
+            ]
+          ],
+          "volume_m3": 0.13041403935418444,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 0,
+          "face_end": 224,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.026592313469031882
+        },
+        {
+          "component": "B_LongApron",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              0.10249999999999998,
+              0.2125,
+              -0.745
+            ],
+            [
+              0.8775,
+              0.39349999999999996,
+              0.745
+            ]
+          ],
+          "volume_m3": 0.20463187801530444,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 224,
+          "face_end": 448,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.026592313469032226
+        },
+        {
+          "component": "Foot0Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              -0.8165,
+              0.0,
+              -0.6515
+            ],
+            [
+              -0.7575000000000001,
+              0.006,
+              -0.5925
+            ]
+          ],
+          "volume_m3": 1.988968588627277e-05,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 448,
+          "face_end": 672,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.000691276198346952
+        },
+        {
+          "component": "Foot1Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              -0.0295,
+              0.0,
+              -0.6515
+            ],
+            [
+              0.0295,
+              0.006,
+              -0.5925
+            ]
+          ],
+          "volume_m3": 1.9889685886271995e-05,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 672,
+          "face_end": 896,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.0006912761983469996
+        },
+        {
+          "component": "Foot2Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              -0.8165,
+              0.0,
+              -0.1645
+            ],
+            [
+              -0.7575000000000001,
+              0.006,
+              -0.10550000000000001
+            ]
+          ],
+          "volume_m3": 1.9889685886271907e-05,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 896,
+          "face_end": 1120,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.0006912761983469521
+        },
+        {
+          "component": "Foot3Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              -0.0295,
+              0.0,
+              -0.1645
+            ],
+            [
+              0.0295,
+              0.006,
+              -0.10550000000000001
+            ]
+          ],
+          "volume_m3": 1.9889685886271995e-05,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 1120,
+          "face_end": 1344,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.000691276198347002
+        },
+        {
+          "component": "Foot4Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              0.24950000000000003,
+              0.0,
+              -0.6515
+            ],
+            [
+              0.3085,
+              0.006,
+              -0.5925
+            ]
+          ],
+          "volume_m3": 1.9889685886271822e-05,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 1344,
+          "face_end": 1568,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.0006912761983469914
+        },
+        {
+          "component": "Foot5Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              0.7275,
+              0.0,
+              -0.6515
+            ],
+            [
+              0.7865,
+              0.006,
+              -0.5925
+            ]
+          ],
+          "volume_m3": 1.9889685886271894e-05,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 1568,
+          "face_end": 1792,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.0006912761983469521
+        },
+        {
+          "component": "Foot6Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              0.24950000000000003,
+              0.0,
+              0.5925
+            ],
+            [
+              0.3085,
+              0.006,
+              0.6515
+            ]
+          ],
+          "volume_m3": 1.9889685886272114e-05,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 1792,
+          "face_end": 2016,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.0006912761983469914
+        },
+        {
+          "component": "Foot7Felt",
+          "role": "cloth",
+          "grade": "felt",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              0.7275,
+              0.0,
+              0.5925
+            ],
+            [
+              0.7865,
+              0.006,
+              0.6515
+            ]
+          ],
+          "volume_m3": 1.988968588627224e-05,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 2016,
+          "face_end": 2240,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.000691276198346952
+        },
+        {
+          "component": "A_WideSeat",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              -0.9005,
+              0.3855,
+              -0.6445000000000001
+            ],
+            [
+              0.10249999999999992,
+              0.5125,
+              -0.019500000000000017
+            ]
+          ],
+          "volume_m3": 0.07606832295054179,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 2240,
+          "face_end": 2464,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.0617472312750314
+        },
+        {
+          "component": "A_WideSeatWelt",
+          "role": "cloth",
+          "grade": "corded",
+          "triangles": 240,
+          "vertices": 120,
+          "component_bounds": [
+            [
+              -0.9034998691026638,
+              0.4464019237886467,
+              -0.6474999560002522
+            ],
+            [
+              0.10549986910266373,
+              0.45159807621135334,
+              -0.016500043999747804
+            ]
+          ],
+          "volume_m3": 7.332669371412522e-05,
+          "closed_edges": 360,
+          "Euler": 0,
+          "face_start": 2464,
+          "face_end": 2704,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.011803368155144614
+        },
+        {
+          "component": "B_ChaiseSeat",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              0.118,
+              0.3855,
+              -0.7105
+            ],
+            [
+              0.864,
+              0.5125,
+              0.7205
+            ]
+          ],
+          "volume_m3": 0.13095077314478185,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 2704,
+          "face_end": 2928,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.061747231275031136
+        },
+        {
+          "component": "B_ChaiseSeatWelt",
+          "role": "cloth",
+          "grade": "corded",
+          "triangles": 240,
+          "vertices": 120,
+          "component_bounds": [
+            [
+              0.11500002020161354,
+              0.4464019237886467,
+              -0.7134999137616821
+            ],
+            [
+              0.8669999797983865,
+              0.45159807621135334,
+              0.7234999137616821
+            ]
+          ],
+          "volume_m3": 9.900048351780882e-05,
+          "closed_edges": 360,
+          "Euler": 0,
+          "face_start": 2928,
+          "face_end": 3168,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.01180336815514461
+        },
+        {
+          "component": "A_Back",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              -0.8975,
+              0.39299999999999996,
+              -0.7465
+            ],
+            [
+              0.09949999999999998,
+              0.851,
+              -0.5915
+            ]
+          ],
+          "volume_m3": 0.06611001135340006,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 3168,
+          "face_end": 3392,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.0847969179497194
+        },
+        {
+          "component": "A_BackWelt",
+          "role": "cloth",
+          "grade": "corded",
+          "triangles": 240,
+          "vertices": 120,
+          "component_bounds": [
+            [
+              -0.900499568844857,
+              0.39000006375157065,
+              -0.6715980762113534
+            ],
+            [
+              0.102499568844857,
+              0.8539999362484294,
+              -0.6664019237886467
+            ]
+          ],
+          "volume_m3": 6.475493782225922e-05,
+          "closed_edges": 360,
+          "Euler": 0,
+          "face_start": 3392,
+          "face_end": 3632,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.013931844379844101
+        },
+        {
+          "component": "B_RearBack",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              0.11549999999999999,
+              0.39299999999999996,
+              -0.7465
+            ],
+            [
+              0.8665,
+              0.851,
+              -0.5915
+            ]
+          ],
+          "volume_m3": 0.049338759633400064,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 3632,
+          "face_end": 3856,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.08479691794972001
+        },
+        {
+          "component": "B_RearBackWelt",
+          "role": "cloth",
+          "grade": "corded",
+          "triangles": 240,
+          "vertices": 120,
+          "component_bounds": [
+            [
+              0.11250043115514297,
+              0.39000012328799394,
+              -0.6715980762113534
+            ],
+            [
+              0.869499568844857,
+              0.8539998767120061,
+              -0.6664019237886467
+            ]
+          ],
+          "volume_m3": 5.3250996331397214e-05,
+          "closed_edges": 360,
+          "Euler": 0,
+          "face_start": 3856,
+          "face_end": 4096,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.013931844379843987
+        },
+        {
+          "component": "B_RightSide",
+          "role": "cloth",
+          "grade": "upholstery",
+          "triangles": 224,
+          "vertices": 114,
+          "component_bounds": [
+            [
+              0.7150000000000001,
+              0.38699999999999996,
+              -0.6395
+            ],
+            [
+              0.867,
+              0.7909999999999999,
+              0.2255
+            ]
+          ],
+          "volume_m3": 0.04923862672988568,
+          "closed_edges": 336,
+          "Euler": 2,
+          "face_start": 4096,
+          "face_end": 4320,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.07814883958246227
+        },
+        {
+          "component": "B_RightSideWelt",
+          "role": "cloth",
+          "grade": "corded",
+          "triangles": 240,
+          "vertices": 120,
+          "component_bounds": [
+            [
+              0.7884019237886467,
+              0.38400008040745826,
+              -0.6424994552410067
+            ],
+            [
+              0.7935980762113534,
+              0.7939999195925417,
+              0.2284994552410067
+            ]
+          ],
+          "volume_m3": 5.6188498161358286e-05,
+          "closed_edges": 360,
+          "Euler": 0,
+          "face_start": 4320,
+          "face_end": 4560,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.013351350864017756
+        }
+      ],
+      "bytes": 344574,
+      "sha256": "7dc2926174c8b61bd1d818f5f1905410388ea60c44281efc36249b6bb0e9261f"
+    }
+  ]
+}
