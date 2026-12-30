@@ -1,0 +1,73 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="../../Shared/K-FABRIC-001/MAT_URB_CurtainLinen_SharedBinding.tres" id="m_linen"]
+[ext_resource type="ArrayMesh" path="meshes/SM_MerehillPitchedProduceStall_linen_Near.obj" id="Near_linen"]
+[ext_resource type="ArrayMesh" path="meshes/SM_MerehillPitchedProduceStall_linen_Far.obj" id="Far_linen"]
+[ext_resource type="Material" path="../B-MAILBOX-001/FensideEnamel.tres" id="m_metal"]
+[ext_resource type="ArrayMesh" path="meshes/SM_MerehillPitchedProduceStall_metal_Near.obj" id="Near_metal"]
+[ext_resource type="ArrayMesh" path="meshes/SM_MerehillPitchedProduceStall_metal_Far.obj" id="Far_metal"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-WINDOW_GLASS_SHUTTER-001/Aldwych/MAT_URB_AldwychStainedWood092_001.tres" id="m_wood"]
+[ext_resource type="ArrayMesh" path="meshes/SM_MerehillPitchedProduceStall_wood_Near.obj" id="Near_wood"]
+[ext_resource type="ArrayMesh" path="meshes/SM_MerehillPitchedProduceStall_wood_Far.obj" id="Far_wood"]
+[sub_resource type="BoxShape3D" id="CounterEnvelope"]
+size = Vector3(1.220000,0.073000,0.711000)
+[sub_resource type="BoxShape3D" id="RoofEnvelope"]
+size = Vector3(1.300000,0.180000,0.800000)
+[sub_resource type="BoxShape3D" id="P0"]
+size = Vector3(0.044000,1.866661,0.044000)
+[sub_resource type="BoxShape3D" id="P1"]
+size = Vector3(0.044000,1.866672,0.044000)
+[sub_resource type="BoxShape3D" id="P2"]
+size = Vector3(0.044000,1.866672,0.044000)
+[sub_resource type="BoxShape3D" id="P3"]
+size = Vector3(0.044000,1.866661,0.044000)
+[node name="MerehillPitchedProduceStall" type="Node3D"]
+metadata/asset_id = "B-MARKET_STALL-001"
+metadata/status = "Static market art held source-first candidate, no operational shutter, commerce, load rating, or optical/whole-map approval."
+[node name="Near_linen" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near_linen")
+material_override = ExtResource("m_linen")
+visibility_range_end = 8.5
+[node name="Near_metal" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near_metal")
+material_override = ExtResource("m_metal")
+visibility_range_end = 8.5
+[node name="Near_wood" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near_wood")
+material_override = ExtResource("m_wood")
+visibility_range_end = 8.5
+[node name="Far_linen" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far_linen")
+material_override = ExtResource("m_linen")
+visibility_range_end = 45.0
+visibility_range_begin = 8.5
+[node name="Far_metal" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far_metal")
+material_override = ExtResource("m_metal")
+visibility_range_end = 45.0
+visibility_range_begin = 8.5
+[node name="Far_wood" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far_wood")
+material_override = ExtResource("m_wood")
+visibility_range_end = 45.0
+visibility_range_begin = 8.5
+[node name="StaticPropProxy" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="CounterEnvelope" type="CollisionShape3D" parent="StaticPropProxy"]
+position = Vector3(0.000000,0.886000,0.000000)
+shape = SubResource("CounterEnvelope")
+[node name="RoofEnvelope" type="CollisionShape3D" parent="StaticPropProxy"]
+position = Vector3(0.000000,1.981000,0.000000)
+shape = SubResource("RoofEnvelope")
+[node name="P0" type="CollisionShape3D" parent="StaticPropProxy"]
+position = Vector3(-0.605000,0.946330,-0.360000)
+shape = SubResource("P0")
+[node name="P1" type="CollisionShape3D" parent="StaticPropProxy"]
+position = Vector3(0.605000,0.946336,-0.360000)
+shape = SubResource("P1")
+[node name="P2" type="CollisionShape3D" parent="StaticPropProxy"]
+position = Vector3(-0.605000,0.946336,0.360000)
+shape = SubResource("P2")
+[node name="P3" type="CollisionShape3D" parent="StaticPropProxy"]
+position = Vector3(0.605000,0.946330,0.360000)
+shape = SubResource("P3")

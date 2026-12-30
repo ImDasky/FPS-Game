@@ -1,0 +1,638 @@
+{
+  "family_id": "MAP001_PROP_ALDWYCH_MARKET_STALLS_01",
+  "baseline_new_candidates": 3,
+  "original_manifest_pin": {
+    "ref": "279f60bce29fae815ad58691bc0eb79f38ab072a",
+    "path": "work/map001/production/manifest/B.json",
+    "git_blob": "c7f3886a7b54f8fcf3af50edbf99002d27e0f1e7"
+  },
+  "nonduplicate": "Three true existing unused inventory slots. Open produce area with pitched canopy and solid timber bin dividers, distinct lean-to three-level sales rack, separate closed-down slatted booth. Original component geometry, no copies of previous outdoor sets/awnings.",
+  "stock_lock": "shared-existing-stock-lock.json",
+  "exact_original_stock_count": 48,
+  "source_helpers": [
+    {
+      "local_alias": "fenside-air-utility-fixtures-firstpass/author.py",
+      "canonical_path": "work/map001/supplemental/production/fenside-air-utility-fixtures-family-firstpass-001/author.py",
+      "git_blob": "c1da86224562ac2a49cedecc457def3e07d9cdad",
+      "sha256": "8530ec0ec6034058f450dbc1ac4c11a06a2f1d305c37667a4c790e2289c3b92d"
+    },
+    {
+      "local_alias": "fenside-sheet-fixture-firstpass/author.py",
+      "canonical_path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/author.py",
+      "git_blob": "c87c6418a25cbbd45928d366faf2333040d268b5",
+      "sha256": "543152dd1eb2f8784dc5c66106c20e24080b774ea01146c55d0134b350130dde"
+    },
+    {
+      "local_alias": "sella-shelving-family-firstpass/author.py",
+      "canonical_path": "work/map001/supplemental/production/sella-storage-furniture-family-firstpass-001/author.py",
+      "git_blob": "9b6f2e34780fb35d5ccfe6739a438d2fa3381276",
+      "sha256": "60904f783e2501109b1d073bf35f8c18434437c5a3886ec58a4ea0e6474bed8c"
+    },
+    {
+      "local_alias": "sella-shelving-family-firstpass/verify_actual_parts.py",
+      "canonical_path": "work/map001/supplemental/production/sella-storage-furniture-family-firstpass-001/verify_actual_parts.py",
+      "git_blob": "4ee5934ebc44e83fab421c6d26047766abf68d1a",
+      "sha256": "6331ea19be049563c902fc5379e5430822ad6f499c1fbbae06828bb933ebc1b5"
+    }
+  ],
+  "source": {
+    "actual_closed_components": 212,
+    "actual_mating_joins": 364,
+    "failed_final": 0,
+    "initial_failed_actual_joins": 16,
+    "initial_observed_gaps_m": [
+      0.007,
+      0.0185,
+      0.021,
+      0.022
+    ],
+    "initial_generation_s": 3.22610461700242,
+    "first_corrected_generation_s": 3.0639270539977588
+  },
+  "earlier_source_and_native": {
+    "actual_earlier_native_checks": 177,
+    "failed": 0,
+    "actual_earlier_native_receipt_sha256": "38a0cda577a4826bdc4d49d98f87f5543e635b0da805f5d499aea91bfcf4e5f7",
+    "note": "Earlier scoped pass did not catch upper canopy support intersections; later actual dense source triangular comparison found issue. Parser/key preparation errors before native proof retained as logs and original checker variants."
+  },
+  "roof_source_correction": {
+    "named_upper_supports": 19,
+    "source_actual_sample_count": 36556,
+    "actual_initial_max_above_cloth_mm": 30.36647190308761,
+    "corrected_source_max_excess_mm": -0.7500000000000284,
+    "actual_direct_native_witness_count": 114,
+    "actual_direct_native_max_excess_m": -0.000831539579738472,
+    "actual_first_failed_support_intersection_retained": true,
+    "cloth_source_unchanged": true,
+    "note": "Only named upper supports lowered/shortened and matching coarse post height corrected to fit actual canopy triangle roof; all source mate contact tests repeated. Shutter actual indigenous wood slat ray proof isolated wood role, whole upper header partly overlays last slat, documented, not false visible-all claim."
+  },
+  "final_native": {
+    "checks": 181,
+    "failed": 0,
+    "two_independent_clean_native_receipts_exact": true,
+    "receipt_sha256": "87aefbce5fd031111c1619f0bf613e466510d7508e7fdce23c201abc52ca14f3",
+    "actual_source_bodies_exact": 19,
+    "actual_native_import_and_cache_meshes_exact": 16,
+    "native_cache_bytes_total": 1709420,
+    "timings": {
+      "import_s": 6.666,
+      "native-actual-second_s": 4.733,
+      "roof-final-import_s": 6.445,
+      "roof-final-native_s": 4.934,
+      "roof-cold-generation_s": 3.944,
+      "roof-cold-import_s": 5.408,
+      "roof-cold-native_s": 4.643
+    }
+  },
+  "gate": "All three producer source/technical candidates remain held. Actual visual/GPU/player-eye, material/LOD/performance and target-map integration/final review missing. No optical bypass/no counts as accepted.",
+  "assets": [
+    {
+      "asset_id": "B-MARKET_STALL-001",
+      "name": "MerehillPitchedProduceStall",
+      "purpose": "Original open street produce stall with pitched physically modeled fabric canopy, visible separate rafters and post supports, individually beveled counter boards and distinct empty raised bin partitions. Passive fixed vendor set dressing.",
+      "manifest_status_at_pin": "BACKLOG",
+      "producer_state": "VALIDATING / SOURCE_AND_SCOPED_NATIVE_PASS_FULL_VISUAL_HOLD",
+      "closed_source_component_count_per_tier": 31,
+      "triangle_totals": {
+        "Near": 9088,
+        "Far": 4016
+      },
+      "actual_role_surfaces": [
+        "linen",
+        "metal",
+        "wood"
+      ],
+      "source_scene_runtime": "Map001/Props/B-MARKET_STALL-001/B-MARKET_STALL-001.tscn",
+      "source_bodies": [
+        {
+          "role": "linen",
+          "lod": "Near",
+          "file": "Map001/Props/B-MARKET_STALL-001/meshes/SM_MerehillPitchedProduceStall_linen_Near.obj",
+          "triangles": 4288,
+          "bytes": 355367,
+          "sha256": "68e78df05519c8219435ba6766651e3afe0aa575f17eda40c87a71296396c133"
+        },
+        {
+          "role": "metal",
+          "lod": "Near",
+          "file": "Map001/Props/B-MARKET_STALL-001/meshes/SM_MerehillPitchedProduceStall_metal_Near.obj",
+          "triangles": 3040,
+          "bytes": 177771,
+          "sha256": "a91f4843c43a1e6cc4580976dd4b7f590b716bbbea646d98e2dadd6cc10616a3"
+        },
+        {
+          "role": "wood",
+          "lod": "Near",
+          "file": "Map001/Props/B-MARKET_STALL-001/meshes/SM_MerehillPitchedProduceStall_wood_Near.obj",
+          "triangles": 1760,
+          "bytes": 115624,
+          "sha256": "4c4ccc131126d169976c9f1e6ccaa42d43854daaf39a5a0978fbbe2f4cf8681e"
+        },
+        {
+          "role": "linen",
+          "lod": "Far",
+          "file": "Map001/Props/B-MARKET_STALL-001/meshes/SM_MerehillPitchedProduceStall_linen_Far.obj",
+          "triangles": 1136,
+          "bytes": 89441,
+          "sha256": "0ddc31d4e29ce6d6c6fa0498ed621d555070dcc66cd7fe33207aa41b2a301cbd"
+        },
+        {
+          "role": "metal",
+          "lod": "Far",
+          "file": "Map001/Props/B-MARKET_STALL-001/meshes/SM_MerehillPitchedProduceStall_metal_Far.obj",
+          "triangles": 1824,
+          "bytes": 101072,
+          "sha256": "443281638b8b15f5eeb74033a0470dc6c693bbcdb84f27dff79200a85ae8ea4e"
+        },
+        {
+          "role": "wood",
+          "lod": "Far",
+          "file": "Map001/Props/B-MARKET_STALL-001/meshes/SM_MerehillPitchedProduceStall_wood_Far.obj",
+          "triangles": 1056,
+          "bytes": 68184,
+          "sha256": "7356970f620b2a0679bade55800825f39522e56742a84bb70ab6ee0383ca39ba"
+        }
+      ],
+      "actual_physical_feature_proof": [
+        {
+          "name": "B-MARKET_STALL-001/Near/ real closed fabric canopy top and underside thickness, no texture-only roof",
+          "observed": [
+            0.00400113998036522,
+            0.00400102040444072,
+            0.00400102138536496
+          ]
+        },
+        {
+          "name": "B-MARKET_STALL-001/Near/ native actual pitched or lean-to geometric roof slope",
+          "observed": [
+            0.164938222505539,
+            [
+              2.08099437336807,
+              1.91606311144293,
+              1.91605615086253
+            ]
+          ]
+        },
+        {
+          "name": "B-MARKET_STALL-001/Near/ actual native every named roof-support direct witness below actual cloth top, no above-roof protrusion",
+          "observed": {
+            "max_excess_m": -0.000942299442047601,
+            "missing": 0,
+            "support_counts": {
+              "EaveCrossBeam0": 3,
+              "EaveCrossBeam1": 3,
+              "FrontPitchedRafter0": 3,
+              "FrontPitchedRafter1": 3,
+              "RearPitchedRafter0": 3,
+              "RearPitchedRafter1": 3,
+              "SeparateRidgeBeam": 3,
+              "Upright0": 3,
+              "Upright1": 3,
+              "Upright2": 3,
+              "Upright3": 3
+            },
+            "actual_native_witness_count": 33
+          }
+        },
+        {
+          "name": "B-MARKET_STALL-001/Far/ real closed fabric canopy top and underside thickness, no texture-only roof",
+          "observed": [
+            0.00400114091956816,
+            0.00400077837061263,
+            0.00400077808731081
+          ]
+        },
+        {
+          "name": "B-MARKET_STALL-001/Far/ native actual pitched or lean-to geometric roof slope",
+          "observed": [
+            0.16494914456389,
+            [
+              2.08099440875807,
+              1.91605226222777,
+              1.91604526419418
+            ]
+          ]
+        },
+        {
+          "name": "B-MARKET_STALL-001/Far/ actual native every named roof-support direct witness below actual cloth top, no above-roof protrusion",
+          "observed": {
+            "max_excess_m": -0.000915637198171559,
+            "missing": 0,
+            "support_counts": {
+              "EaveCrossBeam0": 3,
+              "EaveCrossBeam1": 3,
+              "FrontPitchedRafter0": 3,
+              "FrontPitchedRafter1": 3,
+              "RearPitchedRafter0": 3,
+              "RearPitchedRafter1": 3,
+              "SeparateRidgeBeam": 3,
+              "Upright0": 3,
+              "Upright1": 3,
+              "Upright2": 3,
+              "Upright3": 3
+            },
+            "actual_native_witness_count": 33
+          }
+        }
+      ],
+      "receiver": {
+        "source": "Exact original native D-SIDEWALK-003 original generated Near 4700 native triangles and actual grade collider, specific detached selected station only",
+        "selected_xz_m": [
+          1.1,
+          -1.82
+        ],
+        "actual_foot_samples_each_tier": [
+          20,
+          20
+        ],
+        "actual_gap_range_m": [
+          0.0,
+          0.000117548315286958
+        ],
+        "whole_body_samples_each_tier": [
+          121,
+          121
+        ],
+        "whole_min_gap_m": 0.839984178543091
+      },
+      "visual_score": null,
+      "integrated": false,
+      "holds": [
+        "Actual rendered optical/visual screen evidence unavailable under platform output cap, no workaround. Actual physical geometry and source/native materials checked, not AAA acceptance.",
+        "True fabric thickness/roof support source pass, no weatherproof, construction rating, structural wind/cloth simulation or real-world engineering. Static fixed shading cloth only where applicable. Actual GPU material, real LOD/performance/target map placement held.",
+        "Coarse static collision intended art placement only; no operation, commerce, access or gameplay claim. Independent review >=90/no critical and integrated full project evidence remain held."
+      ]
+    },
+    {
+      "asset_id": "B-MARKET_STALL-002",
+      "name": "AldwickLeanToTierDisplayStall",
+      "purpose": "Original lean-to market display rack with real sloping textile canopy, two supported roof headers and three separately constructed timber deck tiers and rear stops/open access space. No operating mechanism.",
+      "manifest_status_at_pin": "BACKLOG",
+      "producer_state": "VALIDATING / SOURCE_AND_SCOPED_NATIVE_PASS_FULL_VISUAL_HOLD",
+      "closed_source_component_count_per_tier": 43,
+      "triangle_totals": {
+        "Near": 11008,
+        "Far": 5168
+      },
+      "actual_role_surfaces": [
+        "linen",
+        "metal",
+        "wood"
+      ],
+      "source_scene_runtime": "Map001/Props/B-MARKET_STALL-002/B-MARKET_STALL-002.tscn",
+      "source_bodies": [
+        {
+          "role": "linen",
+          "lod": "Near",
+          "file": "Map001/Props/B-MARKET_STALL-002/meshes/SM_AldwickLeanToTierDisplayStall_linen_Near.obj",
+          "triangles": 4288,
+          "bytes": 354301,
+          "sha256": "c2bfd481821f32993e123679c84713291c56ee8e25b9b6b6f2ccfd64f016d534"
+        },
+        {
+          "role": "metal",
+          "lod": "Near",
+          "file": "Map001/Props/B-MARKET_STALL-002/meshes/SM_AldwickLeanToTierDisplayStall_metal_Near.obj",
+          "triangles": 3840,
+          "bytes": 212532,
+          "sha256": "730fdd2be3d33e22ea5e1d0ee7ef7f613428deead4d111264978c049d4a05c23"
+        },
+        {
+          "role": "wood",
+          "lod": "Near",
+          "file": "Map001/Props/B-MARKET_STALL-002/meshes/SM_AldwickLeanToTierDisplayStall_wood_Near.obj",
+          "triangles": 2880,
+          "bytes": 183623,
+          "sha256": "41770f79684ac77062f24b437e18e7649ea1d1589913b18bf69cbb6a8bf01103"
+        },
+        {
+          "role": "linen",
+          "lod": "Far",
+          "file": "Map001/Props/B-MARKET_STALL-002/meshes/SM_AldwickLeanToTierDisplayStall_linen_Far.obj",
+          "triangles": 1136,
+          "bytes": 89000,
+          "sha256": "cbdf4912d4eaf22e0a8f202a81a81d315f69a47d6b524170ebc0df06566fcdbb"
+        },
+        {
+          "role": "metal",
+          "lod": "Far",
+          "file": "Map001/Props/B-MARKET_STALL-002/meshes/SM_AldwickLeanToTierDisplayStall_metal_Far.obj",
+          "triangles": 2304,
+          "bytes": 121052,
+          "sha256": "d9c1387ecf3dc50bdb625a9e6f22961cdca8837ccd716efe83dc3175057e609f"
+        },
+        {
+          "role": "wood",
+          "lod": "Far",
+          "file": "Map001/Props/B-MARKET_STALL-002/meshes/SM_AldwickLeanToTierDisplayStall_wood_Far.obj",
+          "triangles": 1728,
+          "bytes": 103309,
+          "sha256": "a5af8ed2f5627053dedc94149f41be72aa6256b6430e084088e91809d671d27f"
+        }
+      ],
+      "actual_physical_feature_proof": [
+        {
+          "name": "B-MARKET_STALL-002/Near/ real closed fabric canopy top and underside thickness, no texture-only roof",
+          "observed": [
+            0.00400090132068165,
+            0.00400102086541887,
+            0.00399916083647023
+          ]
+        },
+        {
+          "name": "B-MARKET_STALL-002/Near/ native actual pitched or lean-to geometric roof slope",
+          "observed": [
+            0.127750898027607,
+            [
+              2.05273337958388,
+              1.98349702036496,
+              1.92498248155627
+            ]
+          ]
+        },
+        {
+          "name": "B-MARKET_STALL-002/Near/ actual native every named roof-support direct witness below actual cloth top, no above-roof protrusion",
+          "observed": {
+            "max_excess_m": -0.000870211206385418,
+            "missing": 0,
+            "support_counts": {
+              "LeanToRoofHeader0": 3,
+              "LeanToRoofHeader1": 3,
+              "SlopedSideRail0": 3,
+              "SlopedSideRail1": 3,
+              "Upright0": 3,
+              "Upright1": 3,
+              "Upright2": 3,
+              "Upright3": 3
+            },
+            "actual_native_witness_count": 24
+          }
+        },
+        {
+          "name": "B-MARKET_STALL-002/Near/ actual three independently modeled open shelf levels",
+          "observed": [
+            0.443500012159348,
+            0.472496747970581,
+            0.808491051197052,
+            0.837487816810608,
+            1.16849398612976,
+            1.19749069213867,
+            1.96850623066541,
+            1.97250566189738
+          ]
+        },
+        {
+          "name": "B-MARKET_STALL-002/Far/ real closed fabric canopy top and underside thickness, no texture-only roof",
+          "observed": [
+            0.00400090221539529,
+            0.0040010217792299,
+            0.00400102137068648
+          ]
+        },
+        {
+          "name": "B-MARKET_STALL-002/Far/ native actual pitched or lean-to geometric roof slope",
+          "observed": [
+            0.127751695808103,
+            [
+              2.05270985590165,
+              1.98349705587947,
+              1.92495816009354
+            ]
+          ]
+        },
+        {
+          "name": "B-MARKET_STALL-002/Far/ actual native every named roof-support direct witness below actual cloth top, no above-roof protrusion",
+          "observed": {
+            "max_excess_m": -0.000831539579738472,
+            "missing": 0,
+            "support_counts": {
+              "LeanToRoofHeader0": 3,
+              "LeanToRoofHeader1": 3,
+              "SlopedSideRail0": 3,
+              "SlopedSideRail1": 3,
+              "Upright0": 3,
+              "Upright1": 3,
+              "Upright2": 3,
+              "Upright3": 3
+            },
+            "actual_native_witness_count": 24
+          }
+        },
+        {
+          "name": "B-MARKET_STALL-002/Far/ actual three independently modeled open shelf levels",
+          "observed": [
+            0.443500012159348,
+            0.472496747970581,
+            0.808491051197052,
+            0.837487816810608,
+            1.16849398612976,
+            1.19749069213867,
+            1.9685528323163,
+            1.97255385325175
+          ]
+        }
+      ],
+      "receiver": {
+        "source": "Exact original native D-SIDEWALK-003 original generated Near 4700 native triangles and actual grade collider, specific detached selected station only",
+        "selected_xz_m": [
+          1.1,
+          -1.82
+        ],
+        "actual_foot_samples_each_tier": [
+          20,
+          20
+        ],
+        "actual_gap_range_m": [
+          0.0,
+          7.5182804671739e-05
+        ],
+        "whole_body_samples_each_tier": [
+          121,
+          121
+        ],
+        "whole_min_gap_m": 0.0
+      },
+      "visual_score": null,
+      "integrated": false,
+      "holds": [
+        "Actual rendered optical/visual screen evidence unavailable under platform output cap, no workaround. Actual physical geometry and source/native materials checked, not AAA acceptance.",
+        "True fabric thickness/roof support source pass, no weatherproof, construction rating, structural wind/cloth simulation or real-world engineering. Static fixed shading cloth only where applicable. Actual GPU material, real LOD/performance/target map placement held.",
+        "Coarse static collision intended art placement only; no operation, commerce, access or gameplay claim. Independent review >=90/no critical and integrated full project evidence remain held."
+      ]
+    },
+    {
+      "asset_id": "B-MARKET_STALL-003",
+      "name": "BriarholtClosedShutterBooth",
+      "purpose": "Original closed-down market kiosk with actual fixed timber shutter slats across blind recess, lower counter panel, raised sill and opaque thick fixed roof/returns. Non-operating closed street set dressing, no access control.",
+      "manifest_status_at_pin": "BACKLOG",
+      "producer_state": "VALIDATING / SOURCE_AND_SCOPED_NATIVE_PASS_FULL_VISUAL_HOLD",
+      "closed_source_component_count_per_tier": 32,
+      "triangle_totals": {
+        "Near": 5120,
+        "Far": 3072
+      },
+      "actual_role_surfaces": [
+        "metal",
+        "wood"
+      ],
+      "source_scene_runtime": "Map001/Props/B-MARKET_STALL-003/B-MARKET_STALL-003.tscn",
+      "source_bodies": [
+        {
+          "role": "metal",
+          "lod": "Near",
+          "file": "Map001/Props/B-MARKET_STALL-003/meshes/SM_BriarholtClosedShutterBooth_metal_Near.obj",
+          "triangles": 3040,
+          "bytes": 179141,
+          "sha256": "ee3a4d176471777b6d7acdac5edcf530a385d2f1e65eefddead4a707914076cf"
+        },
+        {
+          "role": "wood",
+          "lod": "Near",
+          "file": "Map001/Props/B-MARKET_STALL-003/meshes/SM_BriarholtClosedShutterBooth_wood_Near.obj",
+          "triangles": 2080,
+          "bytes": 136518,
+          "sha256": "948525a971e86d464744eaae533a217015ba66ebe7574cd73436cbe8e5f9af56"
+        },
+        {
+          "role": "metal",
+          "lod": "Far",
+          "file": "Map001/Props/B-MARKET_STALL-003/meshes/SM_BriarholtClosedShutterBooth_metal_Far.obj",
+          "triangles": 1824,
+          "bytes": 100480,
+          "sha256": "18677585db6c29f693a3645f65deb988267172df69864d6696d00bbc83aa796c"
+        },
+        {
+          "role": "wood",
+          "lod": "Far",
+          "file": "Map001/Props/B-MARKET_STALL-003/meshes/SM_BriarholtClosedShutterBooth_wood_Far.obj",
+          "triangles": 1248,
+          "bytes": 80444,
+          "sha256": "ed3629e852906e04142c703e65f8459d07f8413f5daed5362be4a81a6fb99847"
+        }
+      ],
+      "actual_physical_feature_proof": [
+        {
+          "name": "B-MARKET_STALL-003/Near/ actual separate fixed shutter slats and recessed blind backing through gaps",
+          "observed": {
+            "actual_blind_gap_fronts": [
+              0.271990865468979,
+              0.271990865468979,
+              0.271990865468979,
+              0.271990865468979,
+              0.271990865468979,
+              0.271990865468979,
+              0.271990865468979,
+              0.271990865468979,
+              0.271990865468979,
+              0.271990865468979,
+              0.271990865468979
+            ],
+            "actual_full_assembly_fronts": [
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.354999452829361
+            ],
+            "actual_wood_slat_fronts": [
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648
+            ],
+            "depth_m": 0.0590085089206696
+          }
+        },
+        {
+          "name": "B-MARKET_STALL-003/Far/ actual separate fixed shutter slats and recessed blind backing through gaps",
+          "observed": {
+            "actual_blind_gap_fronts": [
+              0.271990865468979,
+              0.271990865468979,
+              0.271990865468979,
+              0.271990865468979,
+              0.271990865468979,
+              0.271990865468979,
+              0.271990865468979,
+              0.271990865468979,
+              0.271990865468979,
+              0.271990865468979,
+              0.271990865468979
+            ],
+            "actual_full_assembly_fronts": [
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.354999452829361
+            ],
+            "actual_wood_slat_fronts": [
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648,
+              0.330999374389648
+            ],
+            "depth_m": 0.0590085089206696
+          }
+        }
+      ],
+      "receiver": {
+        "source": "Exact original native D-SIDEWALK-003 original generated Near 4700 native triangles and actual grade collider, specific detached selected station only",
+        "selected_xz_m": [
+          1.1,
+          -1.82
+        ],
+        "actual_foot_samples_each_tier": [
+          20,
+          20
+        ],
+        "actual_gap_range_m": [
+          0.0,
+          0.000224998694244374
+        ],
+        "whole_body_samples_each_tier": [
+          121,
+          121
+        ],
+        "whole_min_gap_m": 0.0264782793819904
+      },
+      "visual_score": null,
+      "integrated": false,
+      "holds": [
+        "Actual rendered optical/visual screen evidence unavailable under platform output cap, no workaround. Actual physical geometry and source/native materials checked, not AAA acceptance.",
+        "True fabric thickness/roof support source pass, no weatherproof, construction rating, structural wind/cloth simulation or real-world engineering. Static fixed shading cloth only where applicable. Actual GPU material, real LOD/performance/target map placement held.",
+        "Coarse static collision intended art placement only; no operation, commerce, access or gameplay claim. Independent review >=90/no critical and integrated full project evidence remain held."
+      ]
+    }
+  ]
+}
