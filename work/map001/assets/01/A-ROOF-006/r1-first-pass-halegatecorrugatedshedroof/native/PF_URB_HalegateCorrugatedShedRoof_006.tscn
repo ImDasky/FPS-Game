@@ -1,0 +1,29 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="Shellmat"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Powder.tres" id="Covermat"]
+[ext_resource type="Mesh" path="SM_URB_HalegateCorrugatedShedRoofShell_006.obj" id="Shell"]
+[ext_resource type="Mesh" path="SM_URB_HalegateCorrugatedShedRoofNear_006.obj" id="Near"]
+[ext_resource type="Mesh" path="SM_URB_HalegateCorrugatedShedRoofFar_006.obj" id="Far"]
+[ext_resource type="Shape3D" path="COL_URB_HalegateCorrugatedShedRoofShell_006.tres" id="CShell"]
+[ext_resource type="Shape3D" path="COL_URB_HalegateCorrugatedShedRoofFar_006.tres" id="CFar"]
+[node name="HalegateCorrugatedShedRoof" type="Node3D"]
+metadata/id = "A-ROOF-006"
+metadata/role = "Static architectural roof shell, no live map or real building engineering/traversal claim."
+[node name="Shell" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Shell")
+material_override = ExtResource("Shellmat")
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near")
+material_override = ExtResource("Covermat")
+visibility_range_end = 14.0
+[node name="Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far")
+material_override = ExtResource("Covermat")
+visibility_range_begin = 14.0
+[node name="ActualRoofCollision" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="Shell" type="CollisionShape3D" parent="ActualRoofCollision"]
+shape = ExtResource("CShell")
+[node name="Far" type="CollisionShape3D" parent="ActualRoofCollision"]
+shape = ExtResource("CFar")

@@ -1,0 +1,179 @@
+{
+  "recipe": {
+    "id": "A-ROOF-006",
+    "name": "HalegateCorrugatedShedRoof",
+    "kind": "shed",
+    "material": "coat",
+    "profile": "corrugated",
+    "base_height": 0.22,
+    "top_height": 0.65,
+    "thickness": 0.009,
+    "deck_thickness": 0.032,
+    "independent_max_y": 0.687,
+    "pair_axis": "z",
+    "description": "Distinct shallow single-slope closed sheet-metal service roof shell, 20 actual geometry corrugation cycles; separate deck and physical edge closure, original authored coating."
+  },
+  "roles": {
+    "Shell": {
+      "file": "SM_URB_HalegateCorrugatedShedRoofShell_006.obj",
+      "sha256": "924a29f40fa25de9f9d567259faaa1d3b531295d21d54f81a97799c427b5bcd1",
+      "triangles": 60,
+      "vertices": 40,
+      "components": [
+        {
+          "name": "actual_separate_sloped_deck_under_cover_0",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 0.5120000000000001,
+          "bounds_m": [
+            [
+              0.0,
+              0.179,
+              0.0
+            ],
+            [
+              4.0,
+              0.641,
+              4.0
+            ]
+          ]
+        },
+        {
+          "name": "actual_front_gable_or_shed_closed_end_shell",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 0.1576,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              4.0,
+              0.609,
+              0.1
+            ]
+          ]
+        },
+        {
+          "name": "actual_back_gable_or_shed_closed_end_shell",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 0.1576000000000004,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              3.9
+            ],
+            [
+              4.0,
+              0.609,
+              4.0
+            ]
+          ]
+        },
+        {
+          "name": "actual_west_low_eave_shell",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 0.0845652,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              0.1
+            ],
+            [
+              0.12,
+              0.1919,
+              3.9
+            ]
+          ]
+        },
+        {
+          "name": "actual_east_low_eave_shell",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 0.27476279999999953,
+          "bounds_m": [
+            [
+              3.88,
+              0.0,
+              0.1
+            ],
+            [
+              4.0,
+              0.609,
+              3.9
+            ]
+          ]
+        }
+      ]
+    },
+    "Near": {
+      "file": "SM_URB_HalegateCorrugatedShedRoofNear_006.obj",
+      "sha256": "75c8cc0f07c10483a13b48542cdf9f4a18b0c50a5989e7740ed3a88830dee9e9",
+      "triangles": 1924,
+      "vertices": 964,
+      "components": [
+        {
+          "name": "actual_corrugated_closed_cover",
+          "triangles": 1924,
+          "vertices": 964,
+          "volume_m3": 0.14399999999999982,
+          "bounds_m": [
+            [
+              0.0,
+              0.211,
+              0.0
+            ],
+            [
+              4.0,
+              0.686,
+              4.0
+            ]
+          ]
+        }
+      ]
+    },
+    "Far": {
+      "file": "SM_URB_HalegateCorrugatedShedRoofFar_006.obj",
+      "sha256": "06143e6fee50e17965cbe627382bc7fbe2ba84ef78b63bfa49071ac0a81802da",
+      "triangles": 964,
+      "vertices": 484,
+      "components": [
+        {
+          "name": "actual_corrugated_closed_cover",
+          "triangles": 964,
+          "vertices": 484,
+          "volume_m3": 0.1440000000000016,
+          "bounds_m": [
+            [
+              0.0,
+              0.211,
+              0.0
+            ],
+            [
+              4.0,
+              0.686,
+              4.0
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "prefab": "PF_URB_HalegateCorrugatedShedRoof_006.tscn",
+  "prefab_sha256": "f81a47fbc9fb6844b2aa68cf0b942ef8dad6004a65de8af09032f54ec684f7ce",
+  "collision_outputs": {
+    "Shell": "COL_URB_HalegateCorrugatedShedRoofShell_006.tres",
+    "Far": "COL_URB_HalegateCorrugatedShedRoofFar_006.tres"
+  },
+  "generation_seconds": 0.07413967000320554,
+  "collision_sha256": {
+    "Shell": "2fea27a8898943d1da67c19c0d449f655785a15b2121a0006dc7e6677c39da29",
+    "Far": "2982ee7c68ea2590cb7ae33e67fad6c374d5f58852a503452e4f25b11ad51119"
+  }
+}

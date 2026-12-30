@@ -1,0 +1,32 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="Shellmat"]
+[ext_resource type="Material" path="res://MAT_URB_Zinc_Weathered_001.tres" id="Covermat"]
+[ext_resource type="Mesh" path="SM_URB_BramleighRaisedClerestoryRoofShell_007.obj" id="Shell"]
+[ext_resource type="Mesh" path="SM_URB_BramleighRaisedClerestoryRoofNear_007.obj" id="Near"]
+[ext_resource type="Mesh" path="SM_URB_BramleighRaisedClerestoryRoofFar_007.obj" id="Far"]
+[ext_resource type="Shape3D" path="COL_URB_BramleighRaisedClerestoryRoofShell_007.tres" id="CShell"]
+[ext_resource type="Shape3D" path="COL_URB_BramleighRaisedClerestoryRoofFar_007.tres" id="CFar"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-WINDOW_FRAME-004/Ashford/PF_URB_AshfordFixedHighTransom_004.tscn" id="ExistingTransom"]
+[node name="BramleighRaisedClerestoryRoof" type="Node3D"]
+metadata/id = "A-ROOF-007"
+metadata/role = "Static architectural roof shell, no live map or real building engineering/traversal claim."
+[node name="Shell" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Shell")
+material_override = ExtResource("Shellmat")
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near")
+material_override = ExtResource("Covermat")
+visibility_range_end = 14.0
+[node name="Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far")
+material_override = ExtResource("Covermat")
+visibility_range_begin = 14.0
+[node name="ActualRoofCollision" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="Shell" type="CollisionShape3D" parent="ActualRoofCollision"]
+shape = ExtResource("CShell")
+[node name="Far" type="CollisionShape3D" parent="ActualRoofCollision"]
+shape = ExtResource("CFar")
+[node name="ExistingAshfordClerestory" parent="." instance=ExtResource("ExistingTransom")]
+position = Vector3(1,0.34,4)

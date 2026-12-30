@@ -1,0 +1,37 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-CEILING-004/Cairnwell/PF_URB_CairnwellExposedBeamSoffit_004.tscn" id="C"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-ROOF-005/RookmereGabledStandingSeam/PF_URB_RookmereGabledStandingSeam_005.tscn" id="A-ROOF-005"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-ROOF-006/HalegateCorrugatedShedRoof/PF_URB_HalegateCorrugatedShedRoof_006.tscn" id="A-ROOF-006"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-ROOF-007/BramleighRaisedClerestoryRoof/PF_URB_BramleighRaisedClerestoryRoof_007.tscn" id="A-ROOF-007"]
+[node name="ActualRoofFamilyPairedBackingFixture" type="Node3D"]
+metadata/scope = "Detached original corrected ceiling support and paired roof art modules. No room, live map, real construction or traversal claim."
+[node name="Test1" type="Node3D" parent="."]
+position = Vector3(0,0,0)
+[node name="ExistingBacking1" parent="Test1" instance=ExtResource("C")]
+position = Vector3(0,0,0)
+[node name="Draft1" parent="Test1" instance=ExtResource("A-ROOF-005")]
+position = Vector3(0,0.16,0)
+[node name="ExistingBacking2" parent="Test1" instance=ExtResource("C")]
+position = Vector3(0,0,4)
+[node name="Draft2" parent="Test1" instance=ExtResource("A-ROOF-005")]
+position = Vector3(0,0.16,4)
+[node name="Test2" type="Node3D" parent="."]
+position = Vector3(12,0,0)
+[node name="ExistingBacking1" parent="Test2" instance=ExtResource("C")]
+position = Vector3(0,0,0)
+[node name="Draft1" parent="Test2" instance=ExtResource("A-ROOF-006")]
+position = Vector3(0,0.16,0)
+[node name="ExistingBacking2" parent="Test2" instance=ExtResource("C")]
+position = Vector3(0,0,4)
+[node name="Draft2" parent="Test2" instance=ExtResource("A-ROOF-006")]
+position = Vector3(0,0.16,4)
+[node name="Test3" type="Node3D" parent="."]
+position = Vector3(24,0,0)
+[node name="ExistingBacking1" parent="Test3" instance=ExtResource("C")]
+position = Vector3(0,0,0)
+[node name="Draft1" parent="Test3" instance=ExtResource("A-ROOF-007")]
+position = Vector3(0,0.16,0)
+[node name="ExistingBacking2" parent="Test3" instance=ExtResource("C")]
+position = Vector3(4,0,0)
+[node name="Draft2" parent="Test3" instance=ExtResource("A-ROOF-007")]
+position = Vector3(4,0.16,0)
