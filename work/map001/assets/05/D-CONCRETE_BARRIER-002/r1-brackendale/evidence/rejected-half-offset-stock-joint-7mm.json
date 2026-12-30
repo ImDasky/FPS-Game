@@ -1,0 +1,376 @@
+{
+  "scope": "Independent actual native meshes and original registered sidewalk source triangles; actual solid art, physical height delta and end seam, not real protective engineering or native GPU/performance.",
+  "status": "REVISION_REQUIRED",
+  "actual_mesh": {
+    "Near": {
+      "source_triangles": 5982,
+      "actual_welded_mesh_manifold": true,
+      "minimum_double_area_m2": 7.9999974071987e-05,
+      "UVs": {
+        "TEXCOORD_0": [
+          4.0816119434960996e-05,
+          0
+        ],
+        "TEXCOORD_1": [
+          3.73058988643038e-05,
+          0
+        ]
+      },
+      "terminal_pair_identical": true,
+      "actual_terminal_profile_stations": 41
+    },
+    "Far": {
+      "source_triangles": 2374,
+      "actual_welded_mesh_manifold": true,
+      "minimum_double_area_m2": 7.9999974071987e-05,
+      "UVs": {
+        "TEXCOORD_0": [
+          4.0816119434960996e-05,
+          0
+        ],
+        "TEXCOORD_1": [
+          3.770275563219627e-05,
+          0
+        ]
+      },
+      "terminal_pair_identical": true,
+      "actual_terminal_profile_stations": 41
+    },
+    "PhysicalReliefControl": {
+      "source_triangles": 5982,
+      "actual_welded_mesh_manifold": true,
+      "minimum_double_area_m2": 7.9999974071987e-05,
+      "UVs": {
+        "TEXCOORD_0": [
+          4.0816119434960996e-05,
+          0
+        ],
+        "TEXCOORD_1": [
+          3.852764711442802e-05,
+          0
+        ]
+      },
+      "terminal_pair_identical": true,
+      "actual_terminal_profile_stations": 41
+    }
+  },
+  "actual_shape": {
+    "Near": {
+      "actual_fluted_side_depth_mm_minmax": [
+        20.279999999999994,
+        23.281429999999993
+      ],
+      "actual_flute_stations": 18,
+      "height_relief_ray_comparison_count": 770,
+      "physical_relief_vs_flat_control_mm_percentiles_50_95_99_max": [
+        0.8168449999999966,
+        2.1143299999999976,
+        3.001832200000003,
+        3.802159999999999
+      ]
+    },
+    "Far": {
+      "actual_fluted_side_depth_mm_minmax": [
+        20.245189999999997,
+        22.08874999999999
+      ],
+      "actual_flute_stations": 18,
+      "height_relief_ray_comparison_count": 770,
+      "physical_relief_vs_flat_control_mm_percentiles_50_95_99_max": [
+        0.3132299999999977,
+        1.1806130000000248,
+        1.408668299999999,
+        2.1283800000000133
+      ]
+    }
+  },
+  "actual_receiving_pairs": {
+    "Near_Near": {
+      "actual_stock_pose_contacts": 273,
+      "actual_signed_base_seat_mm_minmax": [
+        -1.4720202430947849,
+        6.99999982118607
+      ],
+      "deliberately_lifted_15mm_clearance_min_mm": 13.527979756905214
+    },
+    "Near_Far": {
+      "actual_stock_pose_contacts": 273,
+      "actual_signed_base_seat_mm_minmax": [
+        -1.4720202430947849,
+        6.99999982118607
+      ],
+      "deliberately_lifted_15mm_clearance_min_mm": 13.527979756905214
+    },
+    "Far_Near": {
+      "actual_stock_pose_contacts": 273,
+      "actual_signed_base_seat_mm_minmax": [
+        -1.4661832644725092,
+        6.99999982118607
+      ],
+      "deliberately_lifted_15mm_clearance_min_mm": 13.533816735527491
+    },
+    "Far_Far": {
+      "actual_stock_pose_contacts": 273,
+      "actual_signed_base_seat_mm_minmax": [
+        -1.4661832644725092,
+        6.99999982118607
+      ],
+      "deliberately_lifted_15mm_clearance_min_mm": 13.533816735527491
+    }
+  },
+  "matched_terminal_profile_count": 41,
+  "failures": [
+    [
+      "NearNear correct visible full-base static seat contact",
+      [
+        -0.144,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "NearNear correct visible full-base static seat contact",
+      [
+        -0.096,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "NearNear correct visible full-base static seat contact",
+      [
+        -0.048,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "NearNear correct visible full-base static seat contact",
+      [
+        0.0,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "NearNear correct visible full-base static seat contact",
+      [
+        0.04799999999999999,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "NearNear correct visible full-base static seat contact",
+      [
+        0.09599999999999997,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "NearNear correct visible full-base static seat contact",
+      [
+        0.144,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "NearFar correct visible full-base static seat contact",
+      [
+        -0.144,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "NearFar correct visible full-base static seat contact",
+      [
+        -0.096,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "NearFar correct visible full-base static seat contact",
+      [
+        -0.048,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "NearFar correct visible full-base static seat contact",
+      [
+        0.0,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "NearFar correct visible full-base static seat contact",
+      [
+        0.04799999999999999,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "NearFar correct visible full-base static seat contact",
+      [
+        0.09599999999999997,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "NearFar correct visible full-base static seat contact",
+      [
+        0.144,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "FarNear correct visible full-base static seat contact",
+      [
+        -0.144,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "FarNear correct visible full-base static seat contact",
+      [
+        -0.096,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "FarNear correct visible full-base static seat contact",
+      [
+        -0.048,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "FarNear correct visible full-base static seat contact",
+      [
+        0.0,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "FarNear correct visible full-base static seat contact",
+      [
+        0.04799999999999999,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "FarNear correct visible full-base static seat contact",
+      [
+        0.09599999999999997,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "FarNear correct visible full-base static seat contact",
+      [
+        0.144,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "FarFar correct visible full-base static seat contact",
+      [
+        -0.144,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "FarFar correct visible full-base static seat contact",
+      [
+        -0.096,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "FarFar correct visible full-base static seat contact",
+      [
+        -0.048,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "FarFar correct visible full-base static seat contact",
+      [
+        0.0,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "FarFar correct visible full-base static seat contact",
+      [
+        0.04799999999999999,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "FarFar correct visible full-base static seat contact",
+      [
+        0.09599999999999997,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ],
+    [
+      "FarFar correct visible full-base static seat contact",
+      [
+        0.144,
+        -0.5,
+        -1.5,
+        6.99999982118607
+      ]
+    ]
+  ]
+}

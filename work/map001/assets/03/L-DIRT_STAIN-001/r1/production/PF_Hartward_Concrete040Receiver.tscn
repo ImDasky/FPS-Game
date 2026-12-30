@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Material" path="MAT_Hartward_Concrete040.tres" id="1"]
+[sub_resource type="PlaneMesh" id="ActualConcreteReceiverPlane"]
+size = Vector2(1.4,1.4)
+orientation = 1
+
+[node name="HartwardActualConcreteReceiver" type="MeshInstance3D"]
+mesh = SubResource("ActualConcreteReceiverPlane")
+material_override = ExtResource("1")
+metadata/inspection_only = true
+metadata/source_receiver = "Same real CC0 Concrete040 1.4 m material period; diagnostic flat visual coupon, not new physical geometry."

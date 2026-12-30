@@ -1,0 +1,26 @@
+[gd_resource type="ShaderMaterial" load_steps=8 format=3]
+[ext_resource type="Shader" path="SH_Hartward_BoundReceiverDirt.gdshader" id="s"]
+[ext_resource type="Texture2D" path="../../../K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_BaseColor.png" id="c"]
+[ext_resource type="Texture2D" path="../../../K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_NormalGL.png" id="n"]
+[ext_resource type="Texture2D" path="../../../K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_Roughness.png" id="r"]
+[ext_resource type="Texture2D" path="../../../K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_AO.png" id="o"]
+[ext_resource type="Texture2D" path="TEX_Hartward_PartialDirtFootprint_AlbedoAlpha.png" id="dc"]
+[ext_resource type="Texture2D" path="TEX_Hartward_PartialDirtFootprint_ORM.png" id="dr"]
+
+[resource]
+resource_name = "Hartward actual shared receiver Concrete040"
+shader = ExtResource("s")
+shader_parameter/base_color = ExtResource("c")
+shader_parameter/base_normal = ExtResource("n")
+shader_parameter/base_roughness = ExtResource("r")
+shader_parameter/base_ao = ExtResource("o")
+shader_parameter/dirt_color = ExtResource("dc")
+shader_parameter/dirt_orm = ExtResource("dr")
+shader_parameter/base_roughness_weights = Vector4(1,0,0,0)
+shader_parameter/base_ao_weights = Vector4(1,0,0,0)
+shader_parameter/receiver_period_m = Vector2(1.4,1.4)
+shader_parameter/stamp_center_uv = Vector2(0.5,0.5)
+shader_parameter/stamp_extent_m = Vector2(0.1765625,0.1898046875)
+shader_parameter/stamp_angle_rad = 0.0
+shader_parameter/stamp_strength = 0.46
+shader_parameter/receiver_specular = 0.5

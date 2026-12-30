@@ -1,0 +1,336 @@
+{
+  "actual": {
+    "Far": {
+      "actual_move_restore": [
+        {
+          "contact": 85,
+          "lifted": 0,
+          "miss": 0,
+          "native_offset_mm": 0.0,
+          "sunk": 0
+        },
+        {
+          "contact": 0,
+          "lifted": 85,
+          "miss": 0,
+          "native_offset_mm": 4.0,
+          "sunk": 0
+        },
+        {
+          "contact": 0,
+          "lifted": 0,
+          "miss": 0,
+          "native_offset_mm": -2.0,
+          "sunk": 85
+        },
+        {
+          "contact": 85,
+          "lifted": 0,
+          "miss": 0,
+          "native_offset_mm": 0.0,
+          "sunk": 0
+        }
+      ],
+      "below": 0,
+      "contacts": 85,
+      "flat_negative_reject_count": 7,
+      "mesh": "res://test/cold/another/assets/04/F-TILE-004/r1/production/meshes/SM_URB_Farthill_Far.obj",
+      "miss": 0,
+      "physical_profile": [
+        {
+          "actual_body_visual_thickness_mm": 8.80501791834831,
+          "actual_face_offset_mm": 0.0050179660320282,
+          "parameter": 0.1
+        },
+        {
+          "actual_body_visual_thickness_mm": 8.72421264648438,
+          "actual_face_offset_mm": -0.0756978988647461,
+          "parameter": 0.25
+        },
+        {
+          "actual_body_visual_thickness_mm": 8.87674000114202,
+          "actual_face_offset_mm": 0.152025619172491,
+          "parameter": 0.38
+        },
+        {
+          "actual_body_visual_thickness_mm": 9.16477665305138,
+          "actual_face_offset_mm": 0.214756320929155,
+          "parameter": 0.51
+        },
+        {
+          "actual_body_visual_thickness_mm": 9.44756716489792,
+          "actual_face_offset_mm": 0.267564610112458,
+          "parameter": 0.65
+        },
+        {
+          "actual_body_visual_thickness_mm": 8.73596034944057,
+          "actual_face_offset_mm": -0.0843792222440243,
+          "parameter": 0.76
+        },
+        {
+          "actual_body_visual_thickness_mm": 8.85463505983353,
+          "actual_face_offset_mm": 0.0379425473511219,
+          "parameter": 0.9
+        }
+      ],
+      "relative_actual_receiver_clearance_mm": [
+        -7.45058059692383e-06,
+        70.8000212907791
+      ],
+      "triangles": 1536,
+      "unique_vertices": 770
+    },
+    "Near": {
+      "actual_move_restore": [
+        {
+          "contact": 279,
+          "lifted": 0,
+          "miss": 0,
+          "native_offset_mm": 0.0,
+          "sunk": 0
+        },
+        {
+          "contact": 0,
+          "lifted": 279,
+          "miss": 0,
+          "native_offset_mm": 4.0,
+          "sunk": 0
+        },
+        {
+          "contact": 0,
+          "lifted": 0,
+          "miss": 0,
+          "native_offset_mm": -2.0,
+          "sunk": 279
+        },
+        {
+          "contact": 279,
+          "lifted": 0,
+          "miss": 0,
+          "native_offset_mm": 0.0,
+          "sunk": 0
+        }
+      ],
+      "below": 0,
+      "contacts": 279,
+      "flat_negative_reject_count": 7,
+      "mesh": "res://test/cold/another/assets/04/F-TILE-004/r1/production/meshes/SM_URB_Farthill_Near.obj",
+      "miss": 0,
+      "physical_profile": [
+        {
+          "actual_body_visual_thickness_mm": 8.79704765975475,
+          "actual_face_offset_mm": -0.00295042991638184,
+          "parameter": 0.1
+        },
+        {
+          "actual_body_visual_thickness_mm": 8.70134495198727,
+          "actual_face_offset_mm": -0.0986270606517792,
+          "parameter": 0.25
+        },
+        {
+          "actual_body_visual_thickness_mm": 8.86666122823954,
+          "actual_face_offset_mm": 0.100559045677073,
+          "parameter": 0.38
+        },
+        {
+          "actual_body_visual_thickness_mm": 9.22112446278334,
+          "actual_face_offset_mm": 0.111649904283695,
+          "parameter": 0.51
+        },
+        {
+          "actual_body_visual_thickness_mm": 9.56430472433567,
+          "actual_face_offset_mm": 0.235678569879383,
+          "parameter": 0.65
+        },
+        {
+          "actual_body_visual_thickness_mm": 8.76680575311184,
+          "actual_face_offset_mm": -0.0441554002463818,
+          "parameter": 0.76
+        },
+        {
+          "actual_body_visual_thickness_mm": 8.82977619767189,
+          "actual_face_offset_mm": 0.0202697701752186,
+          "parameter": 0.9
+        }
+      ],
+      "relative_actual_receiver_clearance_mm": [
+        -7.45058059692383e-06,
+        70.8000212907791
+      ],
+      "triangles": 4832,
+      "unique_vertices": 2418
+    }
+  },
+  "asset": "F-TILE-004",
+  "checks": [
+    {
+      "name": "actual static decorative two-tier scene; no collider",
+      "pass": true
+    },
+    {
+      "name": "exact native shared shader no new textures",
+      "pass": true
+    },
+    {
+      "name": "original shared donor original_color",
+      "pass": true
+    },
+    {
+      "name": "original shared donor original_arm",
+      "pass": true
+    },
+    {
+      "name": "original shared donor original_normal",
+      "pass": true
+    },
+    {
+      "name": "Near real imported original triangles",
+      "pass": true
+    },
+    {
+      "name": "Near explicit expected LOD range",
+      "pass": true
+    },
+    {
+      "name": "Near UV+normal channels present",
+      "pass": true
+    },
+    {
+      "name": "Near finite unit normals and UV data",
+      "pass": true
+    },
+    {
+      "name": "Near actual meter silhouette dimensions",
+      "pass": true
+    },
+    {
+      "name": "Near actual cove profile and real ceramic body 0.1",
+      "pass": true
+    },
+    {
+      "name": "Near actual cove profile and real ceramic body 0.25",
+      "pass": true
+    },
+    {
+      "name": "Near actual cove profile and real ceramic body 0.38",
+      "pass": true
+    },
+    {
+      "name": "Near actual cove profile and real ceramic body 0.51",
+      "pass": true
+    },
+    {
+      "name": "Near actual cove profile and real ceramic body 0.65",
+      "pass": true
+    },
+    {
+      "name": "Near actual cove profile and real ceramic body 0.76",
+      "pass": true
+    },
+    {
+      "name": "Near actual cove profile and real ceramic body 0.9",
+      "pass": true
+    },
+    {
+      "name": "Near actual deliberately flat negative cannot reproduce sculpted cove",
+      "pass": true
+    },
+    {
+      "name": "Near near/far real receiver all vertices no penetration",
+      "pass": true
+    },
+    {
+      "name": "Near actually moved +0.0mm expected foot support, lift or sink",
+      "pass": true
+    },
+    {
+      "name": "Near actually moved +4.0mm expected foot support, lift or sink",
+      "pass": true
+    },
+    {
+      "name": "Near actually moved +-2.0mm expected foot support, lift or sink",
+      "pass": true
+    },
+    {
+      "name": "Near actually moved +0.0mm expected foot support, lift or sink",
+      "pass": true
+    },
+    {
+      "name": "Far real imported original triangles",
+      "pass": true
+    },
+    {
+      "name": "Far explicit expected LOD range",
+      "pass": true
+    },
+    {
+      "name": "Far UV+normal channels present",
+      "pass": true
+    },
+    {
+      "name": "Far finite unit normals and UV data",
+      "pass": true
+    },
+    {
+      "name": "Far actual meter silhouette dimensions",
+      "pass": true
+    },
+    {
+      "name": "Far actual cove profile and real ceramic body 0.1",
+      "pass": true
+    },
+    {
+      "name": "Far actual cove profile and real ceramic body 0.25",
+      "pass": true
+    },
+    {
+      "name": "Far actual cove profile and real ceramic body 0.38",
+      "pass": true
+    },
+    {
+      "name": "Far actual cove profile and real ceramic body 0.51",
+      "pass": true
+    },
+    {
+      "name": "Far actual cove profile and real ceramic body 0.65",
+      "pass": true
+    },
+    {
+      "name": "Far actual cove profile and real ceramic body 0.76",
+      "pass": true
+    },
+    {
+      "name": "Far actual cove profile and real ceramic body 0.9",
+      "pass": true
+    },
+    {
+      "name": "Far actual deliberately flat negative cannot reproduce sculpted cove",
+      "pass": true
+    },
+    {
+      "name": "Far near/far real receiver all vertices no penetration",
+      "pass": true
+    },
+    {
+      "name": "Far actually moved +0.0mm expected foot support, lift or sink",
+      "pass": true
+    },
+    {
+      "name": "Far actually moved +4.0mm expected foot support, lift or sink",
+      "pass": true
+    },
+    {
+      "name": "Far actually moved +-2.0mm expected foot support, lift or sink",
+      "pass": true
+    },
+    {
+      "name": "Far actually moved +0.0mm expected foot support, lift or sink",
+      "pass": true
+    }
+  ],
+  "count": 41,
+  "engine": "4.8-stable (official)",
+  "failed": [],
+  "original_receiver": true,
+  "scope": "Native actual source, four clean hosts, physical raised and sunk negative controls; headless graphical/performance gate open."
+}

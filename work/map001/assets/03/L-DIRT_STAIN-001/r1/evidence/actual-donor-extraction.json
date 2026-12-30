@@ -1,0 +1,85 @@
+{
+  "asset": "L-DIRT_STAIN-001 Hartward partial deposited shoe tread stain",
+  "provenance": {
+    "original_actual_scan": "Dirty Tiles",
+    "authors": "Matterfield (Photography), Jenelle van Heerden (Processing) / Poly Haven",
+    "license": "CC0 https://polyhaven.com/license",
+    "provider": "https://polyhaven.com/a/dirty_tiles",
+    "original_canonical_branch_checkpoint": "348b9465778149a45c0645317804d0ae92b6d8c4",
+    "exact_source_sha256": {
+      "dirty_tiles_diff_2k.jpg": "f6a8277364de17e8cd1fd5f4b44640d77ecd1f3f9e06bc67593a213da6b3fb44",
+      "dirty_tiles_nor_gl_2k.jpg": "85dc33ec888d8ce529bc49eaf8c704dbf8b39d86eaba6c691d56f5a663af2273",
+      "dirty_tiles_arm_2k.jpg": "fa2a9c934c2a200da88296b1e96720660a929d8e96ebdb8cb89c36421e40dcab",
+      "dirty_tiles_disp_2k.png": "844e50328f3a59561143152699cbca30526cd3ea0f6f06fbc442282f3bbada73"
+    }
+  },
+  "scope": "Source-derived decal optical inference from actual photographed partial forefoot dirt and real same-scan neighboring clean ceramic. Never claim direct measurement of standalone soil reflectance, chemical composition or independent shoe photograph. Real source tread is in opacity; thin dust does not create geometry/parallax/normal override. Existing recipient geometry unchanged.",
+  "source_recipient_crop_xyxy": [
+    1664,
+    988,
+    1824,
+    1160
+  ],
+  "source_donor_crop_xyxy": [
+    1254,
+    988,
+    1414,
+    1160
+  ],
+  "actual_pixel_dimensions": [
+    160,
+    172
+  ],
+  "decal_extent_xz_m": [
+    0.17656249999999998,
+    0.18980468749999999
+  ],
+  "measured_original_srgb_soil_color_estimate": [
+    35,
+    21,
+    11
+  ],
+  "raw_source_darkest3pct_count": 888,
+  "authored_opacity_cap": 0.86,
+  "opacity_nonzero_pixels": 15563,
+  "opacity_minmax": [
+    0,
+    219
+  ],
+  "opacity_core_pixels_gt100": 11594,
+  "core_red_error_to_source_without_decal_p50_p95": [
+    23.18996919047714,
+    32.90547511065232
+  ],
+  "core_red_error_to_source_with_decal_p50_p95": [
+    0.055888291292522096,
+    6.451835153597534
+  ],
+  "core_source_roughness_p05_p50_p95": [
+    0.8313725490196079,
+    0.8862745098039215,
+    0.9333333333333333
+  ],
+  "inferred_deposit_roughness_p05_p50_p95": [
+    0.8111396088574041,
+    0.8961027898533813,
+    0.9527197140306963
+  ],
+  "actual_source_height_mm_p05_p50_p95": [
+    0.2612275959321767,
+    0.33006767793175557,
+    0.40984922991802236
+  ],
+  "actual_native_texture_files": {
+    "TEX_Hartward_PartialDirtFootprint_AlbedoAlpha.png": {
+      "sha256": "e039c7499a820b508e8fef74d6e718d53d2c18bafb0a91852056f825975693b2",
+      "bytes": 17596
+    },
+    "TEX_Hartward_PartialDirtFootprint_ORM.png": {
+      "sha256": "76615d6a1f67e6404aaf018a13b889f3908f3b715e1c0245dc2ca0143508f5d8",
+      "bytes": 23073
+    }
+  },
+  "normal_texture": "Not applicable: optically deposited fine dry soil film. Keep the receiver real physical normal. Separate source normal still preserved unchanged in canonical source.",
+  "placement": "One nonfunctional environmental dirt prop on hard floors (ceramic, concrete). No footsteps/spawn/physics interaction. Projected source scale retained; set receiver mask to static floors in production."
+}
