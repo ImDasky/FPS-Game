@@ -3869,7 +3869,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "REVISION_REQUIRED",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -3888,9 +3888,44 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:37Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "706/707 native twice; reproducible Near curved-edge ray missing; independent 104/104 actual source direct proof. Strict hold preserved; original frame six-ray misses remain. Exact source checkpoint 48a1f9c8429da0b186e73de31682407ea9c2481a"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-DOOR-004/r1-first-pass-ravenscourtupperglazedleaf/native/COL_URB_RavenscourtUpperGlazedLeafFarBody1_004.tres",
+      "work/map001/assets/01/A-DOOR-004/r1-first-pass-ravenscourtupperglazedleaf/native/COL_URB_RavenscourtUpperGlazedLeafGlass_004.tres",
+      "work/map001/assets/01/A-DOOR-004/r1-first-pass-ravenscourtupperglazedleaf/native/PF_URB_RavenscourtUpperGlazedLeaf_004.tscn",
+      "work/map001/assets/01/A-DOOR-004/r1-first-pass-ravenscourtupperglazedleaf/native/SM_URB_RavenscourtUpperGlazedLeafFarBody1_004.obj",
+      "work/map001/assets/01/A-DOOR-004/r1-first-pass-ravenscourtupperglazedleaf/native/SM_URB_RavenscourtUpperGlazedLeafFarPull_004.obj",
+      "work/map001/assets/01/A-DOOR-004/r1-first-pass-ravenscourtupperglazedleaf/native/SM_URB_RavenscourtUpperGlazedLeafGaskets_004.obj",
+      "work/map001/assets/01/A-DOOR-004/r1-first-pass-ravenscourtupperglazedleaf/native/SM_URB_RavenscourtUpperGlazedLeafGlass_004.obj",
+      "work/map001/assets/01/A-DOOR-004/r1-first-pass-ravenscourtupperglazedleaf/native/SM_URB_RavenscourtUpperGlazedLeafNearBody1_004.obj",
+      "work/map001/assets/01/A-DOOR-004/r1-first-pass-ravenscourtupperglazedleaf/native/SM_URB_RavenscourtUpperGlazedLeafNearPull_004.obj",
+      "work/map001/assets/01/A-DOOR-004/r1-first-pass-ravenscourtupperglazedleaf/native/geometry.json",
+      "work/map001/supplemental/architecture/door-special-family-pilot-001/source/build_special_door_family.py",
+      "work/map001/supplemental/architecture/door-special-family-pilot-001/source/exact-existing-receiver-material-lock.json",
+      "work/map001/supplemental/architecture/door-special-family-pilot-001/source/finalize_native_source_and_sidecars.py",
+      "work/map001/supplemental/architecture/door-special-family-pilot-001/source/prove_actual_native_curved_and_buffer_contacts.py",
+      "work/map001/supplemental/architecture/door-special-family-pilot-001/source/prove_actual_native_curved_and_buffer_contacts_serialization_fix.py",
+      "work/map001/supplemental/architecture/door-special-family-pilot-001/source/special-door-family-recipe.json",
+      "work/map001/supplemental/architecture/door-special-family-pilot-001/source/stage_special_door_family.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-DOOR-004/r1-first-pass-ravenscourtupperglazedleaf/native/COL_URB_RavenscourtUpperGlazedLeafFarBody1_004.tres",
+      "work/map001/assets/01/A-DOOR-004/r1-first-pass-ravenscourtupperglazedleaf/native/COL_URB_RavenscourtUpperGlazedLeafGlass_004.tres",
+      "work/map001/assets/01/A-DOOR-004/r1-first-pass-ravenscourtupperglazedleaf/native/PF_URB_RavenscourtUpperGlazedLeaf_004.tscn",
+      "work/map001/assets/01/A-DOOR-004/r1-first-pass-ravenscourtupperglazedleaf/native/SM_URB_RavenscourtUpperGlazedLeafFarBody1_004.obj",
+      "work/map001/assets/01/A-DOOR-004/r1-first-pass-ravenscourtupperglazedleaf/native/SM_URB_RavenscourtUpperGlazedLeafFarPull_004.obj",
+      "work/map001/assets/01/A-DOOR-004/r1-first-pass-ravenscourtupperglazedleaf/native/SM_URB_RavenscourtUpperGlazedLeafGaskets_004.obj",
+      "work/map001/assets/01/A-DOOR-004/r1-first-pass-ravenscourtupperglazedleaf/native/SM_URB_RavenscourtUpperGlazedLeafGlass_004.obj",
+      "work/map001/assets/01/A-DOOR-004/r1-first-pass-ravenscourtupperglazedleaf/native/SM_URB_RavenscourtUpperGlazedLeafNearBody1_004.obj",
+      "work/map001/assets/01/A-DOOR-004/r1-first-pass-ravenscourtupperglazedleaf/native/SM_URB_RavenscourtUpperGlazedLeafNearPull_004.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -3901,13 +3936,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_STRICT_NATIVE_RAY_FAILURE_RETAINED",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "48a1f9c8429da0b186e73de31682407ea9c2481a",
+    "licensing_provenance": "Exact existing original native decorative door frame, registered coating/wood/glass source; 17 actual new importer pins.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/door-special-family-pilot-001/checks/native-family-a.json",
+      "source_commit": "48a1f9c8429da0b186e73de31682407ea9c2481a",
+      "final_gate_status": "HELD: exact reproducible actual native curved-edge ray miss, separate direct source proof not replacement; final optics held.",
+      "integrated": false
+    }
   },
   {
     "id": "A-DOOR-005",
@@ -3925,7 +3967,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -3944,9 +3986,44 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:37Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "Actual native family scope, independently measured closet seam/physical louver openings, original source/receiver unchanged; 004 strict ray hold not concealed. Exact source checkpoint 48a1f9c8429da0b186e73de31682407ea9c2481a"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-DOOR-005/r1-first-pass-bexfordpairedclosetleafset/native/COL_URB_BexfordPairedClosetLeafSetFarBody1_005.tres",
+      "work/map001/assets/01/A-DOOR-005/r1-first-pass-bexfordpairedclosetleafset/native/COL_URB_BexfordPairedClosetLeafSetFarBody2_005.tres",
+      "work/map001/assets/01/A-DOOR-005/r1-first-pass-bexfordpairedclosetleafset/native/PF_URB_BexfordPairedClosetLeafSet_005.tscn",
+      "work/map001/assets/01/A-DOOR-005/r1-first-pass-bexfordpairedclosetleafset/native/SM_URB_BexfordPairedClosetLeafSetFarBody1_005.obj",
+      "work/map001/assets/01/A-DOOR-005/r1-first-pass-bexfordpairedclosetleafset/native/SM_URB_BexfordPairedClosetLeafSetFarBody2_005.obj",
+      "work/map001/assets/01/A-DOOR-005/r1-first-pass-bexfordpairedclosetleafset/native/SM_URB_BexfordPairedClosetLeafSetFarPull_005.obj",
+      "work/map001/assets/01/A-DOOR-005/r1-first-pass-bexfordpairedclosetleafset/native/SM_URB_BexfordPairedClosetLeafSetNearBody1_005.obj",
+      "work/map001/assets/01/A-DOOR-005/r1-first-pass-bexfordpairedclosetleafset/native/SM_URB_BexfordPairedClosetLeafSetNearBody2_005.obj",
+      "work/map001/assets/01/A-DOOR-005/r1-first-pass-bexfordpairedclosetleafset/native/SM_URB_BexfordPairedClosetLeafSetNearPull_005.obj",
+      "work/map001/assets/01/A-DOOR-005/r1-first-pass-bexfordpairedclosetleafset/native/geometry.json",
+      "work/map001/supplemental/architecture/door-special-family-pilot-001/source/build_special_door_family.py",
+      "work/map001/supplemental/architecture/door-special-family-pilot-001/source/exact-existing-receiver-material-lock.json",
+      "work/map001/supplemental/architecture/door-special-family-pilot-001/source/finalize_native_source_and_sidecars.py",
+      "work/map001/supplemental/architecture/door-special-family-pilot-001/source/prove_actual_native_curved_and_buffer_contacts.py",
+      "work/map001/supplemental/architecture/door-special-family-pilot-001/source/prove_actual_native_curved_and_buffer_contacts_serialization_fix.py",
+      "work/map001/supplemental/architecture/door-special-family-pilot-001/source/special-door-family-recipe.json",
+      "work/map001/supplemental/architecture/door-special-family-pilot-001/source/stage_special_door_family.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-DOOR-005/r1-first-pass-bexfordpairedclosetleafset/native/COL_URB_BexfordPairedClosetLeafSetFarBody1_005.tres",
+      "work/map001/assets/01/A-DOOR-005/r1-first-pass-bexfordpairedclosetleafset/native/COL_URB_BexfordPairedClosetLeafSetFarBody2_005.tres",
+      "work/map001/assets/01/A-DOOR-005/r1-first-pass-bexfordpairedclosetleafset/native/PF_URB_BexfordPairedClosetLeafSet_005.tscn",
+      "work/map001/assets/01/A-DOOR-005/r1-first-pass-bexfordpairedclosetleafset/native/SM_URB_BexfordPairedClosetLeafSetFarBody1_005.obj",
+      "work/map001/assets/01/A-DOOR-005/r1-first-pass-bexfordpairedclosetleafset/native/SM_URB_BexfordPairedClosetLeafSetFarBody2_005.obj",
+      "work/map001/assets/01/A-DOOR-005/r1-first-pass-bexfordpairedclosetleafset/native/SM_URB_BexfordPairedClosetLeafSetFarPull_005.obj",
+      "work/map001/assets/01/A-DOOR-005/r1-first-pass-bexfordpairedclosetleafset/native/SM_URB_BexfordPairedClosetLeafSetNearBody1_005.obj",
+      "work/map001/assets/01/A-DOOR-005/r1-first-pass-bexfordpairedclosetleafset/native/SM_URB_BexfordPairedClosetLeafSetNearBody2_005.obj",
+      "work/map001/assets/01/A-DOOR-005/r1-first-pass-bexfordpairedclosetleafset/native/SM_URB_BexfordPairedClosetLeafSetNearPull_005.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -3957,13 +4034,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "48a1f9c8429da0b186e73de31682407ea9c2481a",
+    "licensing_provenance": "Exact existing original native decorative door frame, registered coating/wood/glass source; 17 actual new importer pins.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/door-special-family-pilot-001/checks/native-family-a.json",
+      "source_commit": "48a1f9c8429da0b186e73de31682407ea9c2481a",
+      "final_gate_status": "HELD: actual final visual/independent full rubric and applicable receiver/performance/functional gates.",
+      "integrated": false
+    }
   },
   {
     "id": "A-DOOR-006",
@@ -3981,7 +4065,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -4000,9 +4084,42 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:37Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "Actual native family scope, independently measured closet seam/physical louver openings, original source/receiver unchanged; 004 strict ray hold not concealed. Exact source checkpoint 48a1f9c8429da0b186e73de31682407ea9c2481a"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-DOOR-006/r1-first-pass-harrowendlouverserviceleaf/native/COL_URB_HarrowendLouverServiceLeafFarBody1_006.tres",
+      "work/map001/assets/01/A-DOOR-006/r1-first-pass-harrowendlouverserviceleaf/native/COL_URB_HarrowendLouverServiceLeafSlats_006.tres",
+      "work/map001/assets/01/A-DOOR-006/r1-first-pass-harrowendlouverserviceleaf/native/PF_URB_HarrowendLouverServiceLeaf_006.tscn",
+      "work/map001/assets/01/A-DOOR-006/r1-first-pass-harrowendlouverserviceleaf/native/SM_URB_HarrowendLouverServiceLeafFarBody1_006.obj",
+      "work/map001/assets/01/A-DOOR-006/r1-first-pass-harrowendlouverserviceleaf/native/SM_URB_HarrowendLouverServiceLeafFarPull_006.obj",
+      "work/map001/assets/01/A-DOOR-006/r1-first-pass-harrowendlouverserviceleaf/native/SM_URB_HarrowendLouverServiceLeafNearBody1_006.obj",
+      "work/map001/assets/01/A-DOOR-006/r1-first-pass-harrowendlouverserviceleaf/native/SM_URB_HarrowendLouverServiceLeafNearPull_006.obj",
+      "work/map001/assets/01/A-DOOR-006/r1-first-pass-harrowendlouverserviceleaf/native/SM_URB_HarrowendLouverServiceLeafSlats_006.obj",
+      "work/map001/assets/01/A-DOOR-006/r1-first-pass-harrowendlouverserviceleaf/native/geometry.json",
+      "work/map001/supplemental/architecture/door-special-family-pilot-001/source/build_special_door_family.py",
+      "work/map001/supplemental/architecture/door-special-family-pilot-001/source/exact-existing-receiver-material-lock.json",
+      "work/map001/supplemental/architecture/door-special-family-pilot-001/source/finalize_native_source_and_sidecars.py",
+      "work/map001/supplemental/architecture/door-special-family-pilot-001/source/prove_actual_native_curved_and_buffer_contacts.py",
+      "work/map001/supplemental/architecture/door-special-family-pilot-001/source/prove_actual_native_curved_and_buffer_contacts_serialization_fix.py",
+      "work/map001/supplemental/architecture/door-special-family-pilot-001/source/special-door-family-recipe.json",
+      "work/map001/supplemental/architecture/door-special-family-pilot-001/source/stage_special_door_family.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-DOOR-006/r1-first-pass-harrowendlouverserviceleaf/native/COL_URB_HarrowendLouverServiceLeafFarBody1_006.tres",
+      "work/map001/assets/01/A-DOOR-006/r1-first-pass-harrowendlouverserviceleaf/native/COL_URB_HarrowendLouverServiceLeafSlats_006.tres",
+      "work/map001/assets/01/A-DOOR-006/r1-first-pass-harrowendlouverserviceleaf/native/PF_URB_HarrowendLouverServiceLeaf_006.tscn",
+      "work/map001/assets/01/A-DOOR-006/r1-first-pass-harrowendlouverserviceleaf/native/SM_URB_HarrowendLouverServiceLeafFarBody1_006.obj",
+      "work/map001/assets/01/A-DOOR-006/r1-first-pass-harrowendlouverserviceleaf/native/SM_URB_HarrowendLouverServiceLeafFarPull_006.obj",
+      "work/map001/assets/01/A-DOOR-006/r1-first-pass-harrowendlouverserviceleaf/native/SM_URB_HarrowendLouverServiceLeafNearBody1_006.obj",
+      "work/map001/assets/01/A-DOOR-006/r1-first-pass-harrowendlouverserviceleaf/native/SM_URB_HarrowendLouverServiceLeafNearPull_006.obj",
+      "work/map001/assets/01/A-DOOR-006/r1-first-pass-harrowendlouverserviceleaf/native/SM_URB_HarrowendLouverServiceLeafSlats_006.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -4013,13 +4130,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "48a1f9c8429da0b186e73de31682407ea9c2481a",
+    "licensing_provenance": "Exact existing original native decorative door frame, registered coating/wood/glass source; 17 actual new importer pins.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/door-special-family-pilot-001/checks/native-family-a.json",
+      "source_commit": "48a1f9c8429da0b186e73de31682407ea9c2481a",
+      "final_gate_status": "HELD: actual final visual/independent full rubric and applicable receiver/performance/functional gates.",
+      "integrated": false
+    }
   },
   {
     "id": "A-DOOR-007",
