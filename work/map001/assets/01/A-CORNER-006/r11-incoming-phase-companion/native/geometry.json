@@ -1,0 +1,196 @@
+{
+  "asset": "A-CORNER-006 Brackenwell phase companion",
+  "scope": "Separate actual two-plaster-role inherited phase companion. Incoming true UV +0.5 tile and matching actual height data resample, original outgoing source geometry and UV exact. Original corner core, wood, collision untouched. No new baseline or complete room.",
+  "roles": {
+    "PlasterIncomingPhaseNear": {
+      "file": "SM_URB_BrackenwellPlasterIncomingPhaseNear_006.obj",
+      "sha256": "285c7abbcc1f1039a22b87261117eea205d50fc40f469e947e2b26034f46d167",
+      "triangles": 8912,
+      "vertices": 4464,
+      "parts": [
+        {
+          "name": "actual_photogrammetry_outer_plaster_leg0",
+          "triangles": 1516,
+          "vertices": 760,
+          "volume_m3": 0.03164389192998731,
+          "bounds_m": [
+            [
+              0.0,
+              1.012,
+              0.108
+            ],
+            [
+              0.392,
+              3.0,
+              0.1513090309019608
+            ]
+          ]
+        },
+        {
+          "name": "actual_photogrammetry_rear_plaster_leg0",
+          "triangles": 2940,
+          "vertices": 1472,
+          "volume_m3": 0.013396435746970805,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              -0.0012843752286906937
+            ],
+            [
+              0.5,
+              3.0,
+              0.008
+            ]
+          ]
+        },
+        {
+          "name": "actual_photogrammetry_outer_plaster_leg1",
+          "triangles": 1516,
+          "vertices": 760,
+          "volume_m3": 0.03164293883225929,
+          "bounds_m": [
+            [
+              0.3484893924919509,
+              1.012,
+              0.108
+            ],
+            [
+              0.392,
+              3.0,
+              0.5
+            ]
+          ]
+        },
+        {
+          "name": "actual_photogrammetry_rear_plaster_leg1",
+          "triangles": 2940,
+          "vertices": 1472,
+          "volume_m3": 0.01338684448202713,
+          "bounds_m": [
+            [
+              0.492,
+              0.0,
+              0.0
+            ],
+            [
+              0.5014895966168569,
+              3.0,
+              0.5
+            ]
+          ]
+        }
+      ]
+    },
+    "PlasterIncomingPhaseFar": {
+      "file": "SM_URB_BrackenwellPlasterIncomingPhaseFar_006.obj",
+      "sha256": "da09625ee74ba47fbb1e74c1f970e2020b5e1f8cbe788129ae6472ae73c6e9ba",
+      "triangles": 1628,
+      "vertices": 822,
+      "parts": [
+        {
+          "name": "actual_photogrammetry_outer_plaster_leg0",
+          "triangles": 304,
+          "vertices": 154,
+          "volume_m3": 0.031530785620124395,
+          "bounds_m": [
+            [
+              0.0,
+              1.012,
+              0.108
+            ],
+            [
+              0.392,
+              3.0,
+              0.15118349003128098
+            ]
+          ]
+        },
+        {
+          "name": "actual_photogrammetry_rear_plaster_leg0",
+          "triangles": 510,
+          "vertices": 257,
+          "volume_m3": 0.013200541100599955,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              -0.0012502577248798294
+            ],
+            [
+              0.5,
+              3.0,
+              0.008
+            ]
+          ]
+        },
+        {
+          "name": "actual_photogrammetry_outer_plaster_leg1",
+          "triangles": 304,
+          "vertices": 154,
+          "volume_m3": 0.031536704166728075,
+          "bounds_m": [
+            [
+              0.3485461649988556,
+              1.012,
+              0.108
+            ],
+            [
+              0.392,
+              3.0,
+              0.5
+            ]
+          ]
+        },
+        {
+          "name": "actual_photogrammetry_rear_plaster_leg1",
+          "triangles": 510,
+          "vertices": 257,
+          "volume_m3": 0.013184085052323083,
+          "bounds_m": [
+            [
+              0.492,
+              0.0,
+              0.0
+            ],
+            [
+              0.5012581362630656,
+              3.0,
+              0.5
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "proof": {
+    "Near": {
+      "original_sha256": "4c19b5ea1b029a9c3f1697cafc7ba39cc4f14b25d28c0b0589d064a42ecb6c77",
+      "new_sha256": "285c7abbcc1f1039a22b87261117eea205d50fc40f469e947e2b26034f46d167",
+      "same_source_vertex_count": 4464,
+      "same_source_triangle_indices": true,
+      "incoming_changed_vertices": 1618,
+      "incoming_physical_max_displacement_change_mm": 0.4663739310896517,
+      "incoming_end_or_miter_vertices_exact": 568,
+      "outgoing_source_vertices_exact": 2232,
+      "outgoing_face_uvs_bit_exact": 4456,
+      "authentic_incoming_front_surface_phase_shift_modulo": 0.5,
+      "no_y_or_scale_change": true
+    },
+    "Far": {
+      "original_sha256": "0979e99d2f20981200794451f4a38774155c51ed7289bc514124896defbf6050",
+      "new_sha256": "da09625ee74ba47fbb1e74c1f970e2020b5e1f8cbe788129ae6472ae73c6e9ba",
+      "same_source_vertex_count": 822,
+      "same_source_triangle_indices": true,
+      "incoming_changed_vertices": 187,
+      "incoming_physical_max_displacement_change_mm": 0.3015658198470109,
+      "incoming_end_or_miter_vertices_exact": 208,
+      "outgoing_source_vertices_exact": 411,
+      "outgoing_face_uvs_bit_exact": 814,
+      "authentic_incoming_front_surface_phase_shift_modulo": 0.5,
+      "no_y_or_scale_change": true
+    }
+  },
+  "original_corner_method_sha256": "44175c0899eef87184f65adb634eb23ee20eac23640ea035f3bf76549cdb78aa",
+  "actual_original_source_height_sha256": "a0d14e98958dd64b0432478dc36f8c65f1f8687b68734cfc6ddcd03615ad692e"
+}

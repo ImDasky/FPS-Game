@@ -1,0 +1,31 @@
+one import 0 mporting Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  97% ] [90m[1mreimport[22m | Finalizing Asset Import...[39m[0m
+[92m[ DONE ][39m [1mreimport[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importing Assets (35 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Executing post-reimport operations...[39m[0m
+[92m[ DONE ][39m [1mreimport[22m
+[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Started Loading editor (5 steps)[39m[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Loading editor layout...[39m[0m
+[  16% ] [90m[1mloading_editor_layout[22m | Loading docks...[39m[0m
+[92m[ DONE ][39m [1mloading_editor_layout[22m
+[0m
+
+one runtime 1 
+
+SCRIPT ERROR: Assertion failed.
+          at: _ready (res://walk-surface-study/sidewalk_sediment.gd:49)
+          GDScript backtrace (most recent call first):
+              [0] _ready (res://walk-surface-study/sidewalk_sediment.gd:49)
+              [1] run (res://test.gd:31)
+ASSEMBLY 19318 ["exact native noncolor array WalkBefore/Near/0/1", "exact native noncolor array WalkBefore/Near/0/2", "exact native noncolor array WalkBefore/Near/1/1", "exact native noncolor array WalkBefore/Near/1/2", "exact native noncolor array WalkBefore/Far/0/1", "exact native noncolor array WalkBefore/Far/0/2", "exact native noncolor array WalkBefore/Far/1/1", "exact native noncolor array WalkBefore/Far/1/2", "exact native noncolor array WalkCenter/Near/0/1", "exact native noncolor array WalkCenter/Near/0/2"]
+
+Traceback (most recent call last):
+  File "/workspace/scratch/2843040516df/world-recovery-3/source/street-foundation/D-SIDEWALK-001/r2-weathered-panel-study/tests/cold_native.py", line 33, in <module>
+    raise RuntimeError('failed original gate or added exact material check')
+RuntimeError: failed original gate or added exact material check

@@ -1,0 +1,2062 @@
+{
+  "scope": "Exact original candidate source cold standard Godot editor imports and native resource closure only. Actual observed wall times, not frame time or AAA. Cold fresh .godot per host; OS page cache not controlled; batch then independent separate in same environment. No hardware raster. Reusing exact raw stock avoids changing asset decisions.",
+  "actual_original_full_report_sha256": "f4f029fe1896a7d74fc0581d089c3e2804bc2f8d5548551cc10352dd28e5f3e9",
+  "actual_original_full_report_scratch_reference": "integration-1229/civic-cold-batch-pilot-work/actual-benchmark-v1/report.json",
+  "actual_tool_source_sha256": "b1c0e72360ff66dd7fd8da649c0efd72b86163e5fb9943b074c338e55ff0ca73",
+  "actual_native_probe_sha256": "99e31409f78730d28f331fd6a412133daac10b4ef67db037c62f7aa1f0b45137",
+  "actual_input_manifest_sha256": "9a2b70a8415d3dcd20392e1ee8922a12a7140f860caf1073d33573f56bd565c0",
+  "actual_project_config_sha256": "e9654f2bf17259f74b06a39eaad8fbdaeecb974efab5318fde840bb0a1121b78",
+  "actual_binary": "4.8.stable.official.6b1d9928d",
+  "actual_preflight_wall_s_once_for_both_modes": 0.462917,
+  "pinned_source_commit": "a69e85cb00a7f884c24ec967a9a52687ff157e20",
+  "all_verified_ordinary_canonical_input_paths": 312,
+  "all_9_native_candidate_statuses_exact": true,
+  "actual_unique_native_resources_batch": 189,
+  "actual_native_batch_records_once": {
+    "actual_rendering_device_available": false,
+    "assets": [
+      {
+        "actual_expected_resource_count": 24,
+        "actual_native_resources": {
+          "res://Map001/Props/B-STREET_SIGN-001/PF_VellwickRowFictionalStreetPlaque.tscn": {
+            "class": "PackedScene",
+            "dependencies": [
+              "res://Map001/Props/B-STREET_SIGN-001/materials/MAT_Vellwick_face.tres",
+              "res://Map001/Props/B-STREET_SIGN-001/materials/MAT_Vellwick_paint.tres",
+              "res://Map001/Props/B-STREET_SIGN-001/materials/MAT_Vellwick_seal.tres",
+              "res://Map001/Props/B-STREET_SIGN-001/materials/MAT_Vellwick_zinc.tres",
+              "res://Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_face_Far.obj",
+              "res://Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_face_Near.obj",
+              "res://Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_paint_Far.obj",
+              "res://Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_paint_Near.obj",
+              "res://Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_seal_Far.obj",
+              "res://Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_seal_Near.obj",
+              "res://Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_zinc_Far.obj",
+              "res://Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_zinc_Near.obj"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-001/materials/MAT_Vellwick_face.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-STREET_SIGN-001/textures/Vellwick_Row_Original_Civic_Print_BaseColor.png",
+              "res://Map001/Props/B-STREET_SIGN-001/textures/Vellwick_Row_Print_and_Paint_Roughness.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-001/materials/MAT_Vellwick_paint.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-STREET_SIGN-001/textures/Vellwick_DarkSlate_PaintedBacking_BaseColor.png",
+              "res://Map001/Props/B-STREET_SIGN-001/textures/Vellwick_PaintedSteel_RegisteredResidual_Roughness.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-001/materials/MAT_Vellwick_seal.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_BaseColor.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_NormalGL.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_Roughness.png"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-001/materials/MAT_Vellwick_zinc.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-STREET_SIGN-001/textures/Vellwick_MutedRolledMetalEdge_BaseColor.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_Roughness.png",
+              "res://Map001/Shared/RegisteredFinishes/CivicStreetFinishes/TEX_URB_Zinc_Weathered_001_Metallic.png"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_face_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_face_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_paint_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_paint_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_seal_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_seal_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_zinc_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_zinc_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-001/textures/Vellwick_DarkSlate_PaintedBacking_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-001/textures/Vellwick_MutedRolledMetalEdge_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-001/textures/Vellwick_PaintedSteel_RegisteredResidual_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-001/textures/Vellwick_Row_Original_Civic_Print_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-001/textures/Vellwick_Row_Print_and_Paint_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_NormalGL.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Shared/RegisteredFinishes/CivicStreetFinishes/TEX_URB_Zinc_Weathered_001_Metallic.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          }
+        },
+        "actual_primary_root_dependency_graph_paths": [
+          "res://Map001/Props/B-STREET_SIGN-001/PF_VellwickRowFictionalStreetPlaque.tscn",
+          "res://Map001/Props/B-STREET_SIGN-001/materials/MAT_Vellwick_face.tres",
+          "res://Map001/Props/B-STREET_SIGN-001/materials/MAT_Vellwick_paint.tres",
+          "res://Map001/Props/B-STREET_SIGN-001/materials/MAT_Vellwick_seal.tres",
+          "res://Map001/Props/B-STREET_SIGN-001/materials/MAT_Vellwick_zinc.tres",
+          "res://Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_face_Far.obj",
+          "res://Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_face_Near.obj",
+          "res://Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_paint_Far.obj",
+          "res://Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_paint_Near.obj",
+          "res://Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_seal_Far.obj",
+          "res://Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_seal_Near.obj",
+          "res://Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_zinc_Far.obj",
+          "res://Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_zinc_Near.obj",
+          "res://Map001/Props/B-STREET_SIGN-001/textures/Vellwick_DarkSlate_PaintedBacking_BaseColor.png",
+          "res://Map001/Props/B-STREET_SIGN-001/textures/Vellwick_MutedRolledMetalEdge_BaseColor.png",
+          "res://Map001/Props/B-STREET_SIGN-001/textures/Vellwick_PaintedSteel_RegisteredResidual_Roughness.png",
+          "res://Map001/Props/B-STREET_SIGN-001/textures/Vellwick_Row_Original_Civic_Print_BaseColor.png",
+          "res://Map001/Props/B-STREET_SIGN-001/textures/Vellwick_Row_Print_and_Paint_Roughness.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_Roughness.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_BaseColor.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_NormalGL.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_Roughness.png",
+          "res://Map001/Shared/RegisteredFinishes/CivicStreetFinishes/TEX_URB_Zinc_Weathered_001_Metallic.png"
+        ],
+        "asset_id": "B-STREET_SIGN-001",
+        "errors": [],
+        "off_tree_root_class": "Node3D",
+        "revision": "r1",
+        "root_scene": "res://Map001/Props/B-STREET_SIGN-001/PF_VellwickRowFictionalStreetPlaque.tscn",
+        "source_resource_check_status": "PASS"
+      },
+      {
+        "actual_expected_resource_count": 24,
+        "actual_native_resources": {
+          "res://Map001/Props/B-STREET_SIGN-002/PF_CanalWalkDistrictMarker.tscn": {
+            "class": "PackedScene",
+            "dependencies": [
+              "res://Map001/Props/B-STREET_SIGN-002/materials/MAT_CanalWalk_cast.tres",
+              "res://Map001/Props/B-STREET_SIGN-002/materials/MAT_CanalWalk_face.tres",
+              "res://Map001/Props/B-STREET_SIGN-002/materials/MAT_CanalWalk_seal.tres",
+              "res://Map001/Props/B-STREET_SIGN-002/materials/MAT_CanalWalk_zinc.tres",
+              "res://Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_cast_Far.obj",
+              "res://Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_cast_Near.obj",
+              "res://Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_face_Far.obj",
+              "res://Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_face_Near.obj",
+              "res://Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_seal_Far.obj",
+              "res://Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_seal_Near.obj",
+              "res://Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_zinc_Far.obj",
+              "res://Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_zinc_Near.obj"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-002/materials/MAT_CanalWalk_cast.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-STREET_SIGN-002/textures/CanalWalk_CastPaint_NoBrushedBias_Roughness.png",
+              "res://Map001/Props/B-STREET_SIGN-002/textures/CanalWalk_DarkWeatheredCastPaint_BaseColor.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-002/materials/MAT_CanalWalk_face.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-STREET_SIGN-002/textures/CanalWalk_Original_District_Wayfinding_Enamel_BaseColor.png",
+              "res://Map001/Props/B-STREET_SIGN-002/textures/CanalWalk_Rough_Enamel_and_Print_Roughness.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-002/materials/MAT_CanalWalk_seal.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_BaseColor.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_NormalGL.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_Roughness.png"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-002/materials/MAT_CanalWalk_zinc.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-STREET_SIGN-002/textures/CanalWalk_MutedZinc_Returns_BaseColor.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_Roughness.png",
+              "res://Map001/Shared/RegisteredFinishes/CivicStreetFinishes/TEX_URB_Zinc_Weathered_001_Metallic.png"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_cast_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_cast_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_face_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_face_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_seal_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_seal_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_zinc_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_zinc_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-002/textures/CanalWalk_CastPaint_NoBrushedBias_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-002/textures/CanalWalk_DarkWeatheredCastPaint_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-002/textures/CanalWalk_MutedZinc_Returns_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-002/textures/CanalWalk_Original_District_Wayfinding_Enamel_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-002/textures/CanalWalk_Rough_Enamel_and_Print_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_NormalGL.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Shared/RegisteredFinishes/CivicStreetFinishes/TEX_URB_Zinc_Weathered_001_Metallic.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          }
+        },
+        "actual_primary_root_dependency_graph_paths": [
+          "res://Map001/Props/B-STREET_SIGN-002/PF_CanalWalkDistrictMarker.tscn",
+          "res://Map001/Props/B-STREET_SIGN-002/materials/MAT_CanalWalk_cast.tres",
+          "res://Map001/Props/B-STREET_SIGN-002/materials/MAT_CanalWalk_face.tres",
+          "res://Map001/Props/B-STREET_SIGN-002/materials/MAT_CanalWalk_seal.tres",
+          "res://Map001/Props/B-STREET_SIGN-002/materials/MAT_CanalWalk_zinc.tres",
+          "res://Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_cast_Far.obj",
+          "res://Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_cast_Near.obj",
+          "res://Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_face_Far.obj",
+          "res://Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_face_Near.obj",
+          "res://Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_seal_Far.obj",
+          "res://Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_seal_Near.obj",
+          "res://Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_zinc_Far.obj",
+          "res://Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_zinc_Near.obj",
+          "res://Map001/Props/B-STREET_SIGN-002/textures/CanalWalk_CastPaint_NoBrushedBias_Roughness.png",
+          "res://Map001/Props/B-STREET_SIGN-002/textures/CanalWalk_DarkWeatheredCastPaint_BaseColor.png",
+          "res://Map001/Props/B-STREET_SIGN-002/textures/CanalWalk_MutedZinc_Returns_BaseColor.png",
+          "res://Map001/Props/B-STREET_SIGN-002/textures/CanalWalk_Original_District_Wayfinding_Enamel_BaseColor.png",
+          "res://Map001/Props/B-STREET_SIGN-002/textures/CanalWalk_Rough_Enamel_and_Print_Roughness.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_Roughness.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_BaseColor.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_NormalGL.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_Roughness.png",
+          "res://Map001/Shared/RegisteredFinishes/CivicStreetFinishes/TEX_URB_Zinc_Weathered_001_Metallic.png"
+        ],
+        "asset_id": "B-STREET_SIGN-002",
+        "errors": [],
+        "off_tree_root_class": "Node3D",
+        "revision": "r1",
+        "root_scene": "res://Map001/Props/B-STREET_SIGN-002/PF_CanalWalkDistrictMarker.tscn",
+        "source_resource_check_status": "PASS"
+      },
+      {
+        "actual_expected_resource_count": 28,
+        "actual_native_resources": {
+          "res://Map001/Props/B-STREET_SIGN-003/PF_MeregateFictionalCivicSeal.tscn": {
+            "class": "PackedScene",
+            "dependencies": [
+              "res://Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_emblem.tres",
+              "res://Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_face.tres",
+              "res://Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_paint.tres",
+              "res://Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_seal.tres",
+              "res://Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_zinc.tres",
+              "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_emblem_Far.obj",
+              "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_emblem_Near.obj",
+              "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_face_Far.obj",
+              "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_face_Near.obj",
+              "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_paint_Far.obj",
+              "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_paint_Near.obj",
+              "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_seal_Far.obj",
+              "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_seal_Near.obj",
+              "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_zinc_Far.obj",
+              "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_zinc_Near.obj"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_emblem.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-STREET_SIGN-003/textures/Meregate_RegisteredCastPaint_Roughness.png",
+              "res://Map001/Props/B-STREET_SIGN-003/textures/Meregate_WaterRelief_Enamel_BaseColor.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_face.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-STREET_SIGN-003/textures/Meregate_Original_DistrictEmblem_BaseColor.png",
+              "res://Map001/Props/B-STREET_SIGN-003/textures/Meregate_Original_Print_and_Enamel_Roughness.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_paint.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-STREET_SIGN-003/textures/Meregate_CastGraphite_BaseColor.png",
+              "res://Map001/Props/B-STREET_SIGN-003/textures/Meregate_RegisteredCastPaint_Roughness.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_seal.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_BaseColor.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_NormalGL.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_Roughness.png"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_zinc.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-STREET_SIGN-003/textures/Meregate_WarmSatinMetal_BaseColor.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_Roughness.png",
+              "res://Map001/Shared/RegisteredFinishes/CivicStreetFinishes/TEX_URB_Zinc_Weathered_001_Metallic.png"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_emblem_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_emblem_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_face_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_face_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_paint_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_paint_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_seal_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_seal_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_zinc_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_zinc_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-003/textures/Meregate_CastGraphite_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-003/textures/Meregate_Original_DistrictEmblem_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-003/textures/Meregate_Original_Print_and_Enamel_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-003/textures/Meregate_RegisteredCastPaint_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-003/textures/Meregate_WarmSatinMetal_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-003/textures/Meregate_WaterRelief_Enamel_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_NormalGL.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Shared/RegisteredFinishes/CivicStreetFinishes/TEX_URB_Zinc_Weathered_001_Metallic.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          }
+        },
+        "actual_primary_root_dependency_graph_paths": [
+          "res://Map001/Props/B-STREET_SIGN-003/PF_MeregateFictionalCivicSeal.tscn",
+          "res://Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_emblem.tres",
+          "res://Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_face.tres",
+          "res://Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_paint.tres",
+          "res://Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_seal.tres",
+          "res://Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_zinc.tres",
+          "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_emblem_Far.obj",
+          "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_emblem_Near.obj",
+          "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_face_Far.obj",
+          "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_face_Near.obj",
+          "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_paint_Far.obj",
+          "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_paint_Near.obj",
+          "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_seal_Far.obj",
+          "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_seal_Near.obj",
+          "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_zinc_Far.obj",
+          "res://Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_zinc_Near.obj",
+          "res://Map001/Props/B-STREET_SIGN-003/textures/Meregate_CastGraphite_BaseColor.png",
+          "res://Map001/Props/B-STREET_SIGN-003/textures/Meregate_Original_DistrictEmblem_BaseColor.png",
+          "res://Map001/Props/B-STREET_SIGN-003/textures/Meregate_Original_Print_and_Enamel_Roughness.png",
+          "res://Map001/Props/B-STREET_SIGN-003/textures/Meregate_RegisteredCastPaint_Roughness.png",
+          "res://Map001/Props/B-STREET_SIGN-003/textures/Meregate_WarmSatinMetal_BaseColor.png",
+          "res://Map001/Props/B-STREET_SIGN-003/textures/Meregate_WaterRelief_Enamel_BaseColor.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_Roughness.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_BaseColor.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_NormalGL.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_Roughness.png",
+          "res://Map001/Shared/RegisteredFinishes/CivicStreetFinishes/TEX_URB_Zinc_Weathered_001_Metallic.png"
+        ],
+        "asset_id": "B-STREET_SIGN-003",
+        "errors": [],
+        "off_tree_root_class": "Node3D",
+        "revision": "r1",
+        "root_scene": "res://Map001/Props/B-STREET_SIGN-003/PF_MeregateFictionalCivicSeal.tscn",
+        "source_resource_check_status": "PASS"
+      },
+      {
+        "actual_expected_resource_count": 29,
+        "actual_native_resources": {
+          "res://Map001/Props/B-STREET_SIGN-004/PF_OrchardMewsFictionalNoticeBoard.tscn": {
+            "class": "PackedScene",
+            "dependencies": [
+              "res://Map001/Props/B-STREET_SIGN-004/materials/MAT_Orchard_face.tres",
+              "res://Map001/Props/B-STREET_SIGN-004/materials/MAT_Orchard_notice.tres",
+              "res://Map001/Props/B-STREET_SIGN-004/materials/MAT_Orchard_paint.tres",
+              "res://Map001/Props/B-STREET_SIGN-004/materials/MAT_Orchard_seal.tres",
+              "res://Map001/Props/B-STREET_SIGN-004/materials/MAT_Orchard_zinc.tres",
+              "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_face_Far.obj",
+              "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_face_Near.obj",
+              "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_notice_Far.obj",
+              "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_notice_Near.obj",
+              "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_paint_Far.obj",
+              "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_paint_Near.obj",
+              "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_seal_Far.obj",
+              "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_seal_Near.obj",
+              "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_zinc_Far.obj",
+              "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_zinc_Near.obj"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-004/materials/MAT_Orchard_face.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-STREET_SIGN-004/textures/Orchard_Original_Board_Print_Roughness.png",
+              "res://Map001/Props/B-STREET_SIGN-004/textures/Orchard_Original_Noticeboard_Header_BaseColor.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-004/materials/MAT_Orchard_notice.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-STREET_SIGN-004/textures/Orchard_Laminated_Card_Roughness.png",
+              "res://Map001/Props/B-STREET_SIGN-004/textures/Orchard_Two_Original_Laminated_Notices_BaseColor.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-004/materials/MAT_Orchard_paint.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-STREET_SIGN-004/textures/Orchard_Weathered_CastPaint_Roughness.png",
+              "res://Map001/Props/B-STREET_SIGN-004/textures/Orchard_Weathered_Charcoal_Olive_BaseColor.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-004/materials/MAT_Orchard_seal.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_BaseColor.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_NormalGL.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_Roughness.png"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-004/materials/MAT_Orchard_zinc.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-STREET_SIGN-004/textures/Orchard_Muted_Stamped_Metal_BaseColor.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_Roughness.png",
+              "res://Map001/Shared/RegisteredFinishes/CivicStreetFinishes/TEX_URB_Zinc_Weathered_001_Metallic.png"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_face_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_face_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_notice_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_notice_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_paint_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_paint_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_seal_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_seal_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_zinc_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_zinc_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-004/textures/Orchard_Laminated_Card_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-004/textures/Orchard_Muted_Stamped_Metal_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-004/textures/Orchard_Original_Board_Print_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-004/textures/Orchard_Original_Noticeboard_Header_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-004/textures/Orchard_Two_Original_Laminated_Notices_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-004/textures/Orchard_Weathered_CastPaint_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-004/textures/Orchard_Weathered_Charcoal_Olive_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_NormalGL.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Shared/RegisteredFinishes/CivicStreetFinishes/TEX_URB_Zinc_Weathered_001_Metallic.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          }
+        },
+        "actual_primary_root_dependency_graph_paths": [
+          "res://Map001/Props/B-STREET_SIGN-004/PF_OrchardMewsFictionalNoticeBoard.tscn",
+          "res://Map001/Props/B-STREET_SIGN-004/materials/MAT_Orchard_face.tres",
+          "res://Map001/Props/B-STREET_SIGN-004/materials/MAT_Orchard_notice.tres",
+          "res://Map001/Props/B-STREET_SIGN-004/materials/MAT_Orchard_paint.tres",
+          "res://Map001/Props/B-STREET_SIGN-004/materials/MAT_Orchard_seal.tres",
+          "res://Map001/Props/B-STREET_SIGN-004/materials/MAT_Orchard_zinc.tres",
+          "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_face_Far.obj",
+          "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_face_Near.obj",
+          "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_notice_Far.obj",
+          "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_notice_Near.obj",
+          "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_paint_Far.obj",
+          "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_paint_Near.obj",
+          "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_seal_Far.obj",
+          "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_seal_Near.obj",
+          "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_zinc_Far.obj",
+          "res://Map001/Props/B-STREET_SIGN-004/meshes/SM_Orchard_zinc_Near.obj",
+          "res://Map001/Props/B-STREET_SIGN-004/textures/Orchard_Laminated_Card_Roughness.png",
+          "res://Map001/Props/B-STREET_SIGN-004/textures/Orchard_Muted_Stamped_Metal_BaseColor.png",
+          "res://Map001/Props/B-STREET_SIGN-004/textures/Orchard_Original_Board_Print_Roughness.png",
+          "res://Map001/Props/B-STREET_SIGN-004/textures/Orchard_Original_Noticeboard_Header_BaseColor.png",
+          "res://Map001/Props/B-STREET_SIGN-004/textures/Orchard_Two_Original_Laminated_Notices_BaseColor.png",
+          "res://Map001/Props/B-STREET_SIGN-004/textures/Orchard_Weathered_CastPaint_Roughness.png",
+          "res://Map001/Props/B-STREET_SIGN-004/textures/Orchard_Weathered_Charcoal_Olive_BaseColor.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_Roughness.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_BaseColor.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_NormalGL.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_Roughness.png",
+          "res://Map001/Shared/RegisteredFinishes/CivicStreetFinishes/TEX_URB_Zinc_Weathered_001_Metallic.png"
+        ],
+        "asset_id": "B-STREET_SIGN-004",
+        "errors": [],
+        "off_tree_root_class": "Node3D",
+        "revision": "r1",
+        "root_scene": "res://Map001/Props/B-STREET_SIGN-004/PF_OrchardMewsFictionalNoticeBoard.tscn",
+        "source_resource_check_status": "PASS"
+      },
+      {
+        "actual_expected_resource_count": 24,
+        "actual_native_resources": {
+          "res://Map001/Props/B-STREET_SIGN-005/PF_HavencrossFictionalProjectedDistrictMarker.tscn": {
+            "class": "PackedScene",
+            "dependencies": [
+              "res://Map001/Props/B-STREET_SIGN-005/materials/MAT_Havencross_bracket.tres",
+              "res://Map001/Props/B-STREET_SIGN-005/materials/MAT_Havencross_edge.tres",
+              "res://Map001/Props/B-STREET_SIGN-005/materials/MAT_Havencross_face.tres",
+              "res://Map001/Props/B-STREET_SIGN-005/materials/MAT_Havencross_pad.tres",
+              "res://Map001/Props/B-STREET_SIGN-005/meshes/SM_Havencross_bracket_Far.obj",
+              "res://Map001/Props/B-STREET_SIGN-005/meshes/SM_Havencross_bracket_Near.obj",
+              "res://Map001/Props/B-STREET_SIGN-005/meshes/SM_Havencross_edge_Far.obj",
+              "res://Map001/Props/B-STREET_SIGN-005/meshes/SM_Havencross_edge_Near.obj",
+              "res://Map001/Props/B-STREET_SIGN-005/meshes/SM_Havencross_face_Far.obj",
+              "res://Map001/Props/B-STREET_SIGN-005/meshes/SM_Havencross_face_Near.obj",
+              "res://Map001/Props/B-STREET_SIGN-005/meshes/SM_Havencross_pad_Far.obj",
+              "res://Map001/Props/B-STREET_SIGN-005/meshes/SM_Havencross_pad_Near.obj"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-005/materials/MAT_Havencross_bracket.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-STREET_SIGN-005/textures/Havencross_Cast_Independent_Roughness.png",
+              "res://Map001/Props/B-STREET_SIGN-005/textures/Havencross_Coated_Cast_BaseColor.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-005/materials/MAT_Havencross_edge.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-STREET_SIGN-005/textures/Havencross_Muted_Zinc_Return_BaseColor.png",
+              "res://Map001/Props/B-STREET_SIGN-005/textures/Havencross_Muted_Zinc_Return_Roughness.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png",
+              "res://Map001/Shared/RegisteredFinishes/CivicStreetFinishes/TEX_URB_Zinc_Weathered_001_Metallic.png"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-005/materials/MAT_Havencross_face.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-STREET_SIGN-005/textures/Havencross_Glaze_Independent_Roughness.png",
+              "res://Map001/Props/B-STREET_SIGN-005/textures/Havencross_Original_Two_Sided_Glazed_Print.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-005/materials/MAT_Havencross_pad.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_BaseColor.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_NormalGL.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_Roughness.png"
+            ]
+          },
+          "res://Map001/Props/B-STREET_SIGN-005/meshes/SM_Havencross_bracket_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-005/meshes/SM_Havencross_bracket_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-005/meshes/SM_Havencross_edge_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-005/meshes/SM_Havencross_edge_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-005/meshes/SM_Havencross_face_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-005/meshes/SM_Havencross_face_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-005/meshes/SM_Havencross_pad_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-005/meshes/SM_Havencross_pad_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-005/textures/Havencross_Cast_Independent_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-005/textures/Havencross_Coated_Cast_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-005/textures/Havencross_Glaze_Independent_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-005/textures/Havencross_Muted_Zinc_Return_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-005/textures/Havencross_Muted_Zinc_Return_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREET_SIGN-005/textures/Havencross_Original_Two_Sided_Glazed_Print.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_NormalGL.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Shared/RegisteredFinishes/CivicStreetFinishes/TEX_URB_Zinc_Weathered_001_Metallic.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          }
+        },
+        "actual_primary_root_dependency_graph_paths": [
+          "res://Map001/Props/B-STREET_SIGN-005/PF_HavencrossFictionalProjectedDistrictMarker.tscn",
+          "res://Map001/Props/B-STREET_SIGN-005/materials/MAT_Havencross_bracket.tres",
+          "res://Map001/Props/B-STREET_SIGN-005/materials/MAT_Havencross_edge.tres",
+          "res://Map001/Props/B-STREET_SIGN-005/materials/MAT_Havencross_face.tres",
+          "res://Map001/Props/B-STREET_SIGN-005/materials/MAT_Havencross_pad.tres",
+          "res://Map001/Props/B-STREET_SIGN-005/meshes/SM_Havencross_bracket_Far.obj",
+          "res://Map001/Props/B-STREET_SIGN-005/meshes/SM_Havencross_bracket_Near.obj",
+          "res://Map001/Props/B-STREET_SIGN-005/meshes/SM_Havencross_edge_Far.obj",
+          "res://Map001/Props/B-STREET_SIGN-005/meshes/SM_Havencross_edge_Near.obj",
+          "res://Map001/Props/B-STREET_SIGN-005/meshes/SM_Havencross_face_Far.obj",
+          "res://Map001/Props/B-STREET_SIGN-005/meshes/SM_Havencross_face_Near.obj",
+          "res://Map001/Props/B-STREET_SIGN-005/meshes/SM_Havencross_pad_Far.obj",
+          "res://Map001/Props/B-STREET_SIGN-005/meshes/SM_Havencross_pad_Near.obj",
+          "res://Map001/Props/B-STREET_SIGN-005/textures/Havencross_Cast_Independent_Roughness.png",
+          "res://Map001/Props/B-STREET_SIGN-005/textures/Havencross_Coated_Cast_BaseColor.png",
+          "res://Map001/Props/B-STREET_SIGN-005/textures/Havencross_Glaze_Independent_Roughness.png",
+          "res://Map001/Props/B-STREET_SIGN-005/textures/Havencross_Muted_Zinc_Return_BaseColor.png",
+          "res://Map001/Props/B-STREET_SIGN-005/textures/Havencross_Muted_Zinc_Return_Roughness.png",
+          "res://Map001/Props/B-STREET_SIGN-005/textures/Havencross_Original_Two_Sided_Glazed_Print.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_BaseColor.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_NormalGL.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_Roughness.png",
+          "res://Map001/Shared/RegisteredFinishes/CivicStreetFinishes/TEX_URB_Zinc_Weathered_001_Metallic.png"
+        ],
+        "asset_id": "B-STREET_SIGN-005",
+        "errors": [],
+        "off_tree_root_class": "Node3D",
+        "revision": "r2",
+        "root_scene": "res://Map001/Props/B-STREET_SIGN-005/PF_HavencrossFictionalProjectedDistrictMarker.tscn",
+        "source_resource_check_status": "PASS"
+      },
+      {
+        "actual_expected_resource_count": 28,
+        "actual_native_resources": {
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_NormalGL.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/PF_BranwickSquare.tscn": {
+            "class": "PackedScene",
+            "dependencies": [
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/materials/MAT_Branwick_cast.tres",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/materials/MAT_Branwick_label.tres",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/materials/MAT_Branwick_liner.tres",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/materials/MAT_Branwick_shell.tres",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/materials/MAT_Branwick_zinc.tres",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_cast_Far.obj",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_cast_Near.obj",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_label_Far.obj",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_label_Near.obj",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_liner_Far.obj",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_liner_Near.obj",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_shell_Far.obj",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_shell_Near.obj",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_zinc_Far.obj",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_zinc_Near.obj"
+            ]
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/materials/MAT_Branwick_cast.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/textures/Branwick_CastPaint_Registered_Roughness.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/textures/Branwick_WeatheredCharcoalCastPaint_BaseColor.png"
+            ]
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/materials/MAT_Branwick_label.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/textures/Branwick_CastPaint_Registered_Roughness.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/textures/Branwick_OriginalCivicText_BaseColor.png"
+            ]
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/materials/MAT_Branwick_liner.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_BaseColor.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_NormalGL.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_Roughness.png"
+            ]
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/materials/MAT_Branwick_shell.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/textures/Branwick_RegisteredSageShell_LocalizedWeathering_BaseColor.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/textures/Branwick_RegisteredSageShell_LocalizedWeathering_Roughness.png"
+            ]
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/materials/MAT_Branwick_zinc.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_Roughness.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/textures/Branwick_DullGalvanizedReturns_BaseColor.png",
+              "res://Map001/Shared/RegisteredFinishes/CivicStreetFinishes/TEX_URB_Zinc_Weathered_001_Metallic.png"
+            ]
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_cast_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_cast_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_label_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_label_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_liner_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_liner_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_shell_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_shell_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_zinc_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_zinc_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/textures/Branwick_CastPaint_Registered_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/textures/Branwick_DullGalvanizedReturns_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/textures/Branwick_OriginalCivicText_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/textures/Branwick_RegisteredSageShell_LocalizedWeathering_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/textures/Branwick_RegisteredSageShell_LocalizedWeathering_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/textures/Branwick_WeatheredCharcoalCastPaint_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Shared/RegisteredFinishes/CivicStreetFinishes/TEX_URB_Zinc_Weathered_001_Metallic.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          }
+        },
+        "actual_primary_root_dependency_graph_paths": [
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_Roughness.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_BaseColor.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_NormalGL.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_Roughness.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/PF_BranwickSquare.tscn",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/materials/MAT_Branwick_cast.tres",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/materials/MAT_Branwick_label.tres",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/materials/MAT_Branwick_liner.tres",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/materials/MAT_Branwick_shell.tres",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/materials/MAT_Branwick_zinc.tres",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_cast_Far.obj",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_cast_Near.obj",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_label_Far.obj",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_label_Near.obj",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_liner_Far.obj",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_liner_Near.obj",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_shell_Far.obj",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_shell_Near.obj",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_zinc_Far.obj",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/meshes/SM_Branwick_zinc_Near.obj",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/textures/Branwick_CastPaint_Registered_Roughness.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/textures/Branwick_DullGalvanizedReturns_BaseColor.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/textures/Branwick_OriginalCivicText_BaseColor.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/textures/Branwick_RegisteredSageShell_LocalizedWeathering_BaseColor.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/textures/Branwick_RegisteredSageShell_LocalizedWeathering_Roughness.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/textures/Branwick_WeatheredCharcoalCastPaint_BaseColor.png",
+          "res://Map001/Shared/RegisteredFinishes/CivicStreetFinishes/TEX_URB_Zinc_Weathered_001_Metallic.png"
+        ],
+        "asset_id": "B-TRASH_CAN_DUMPSTER-005",
+        "errors": [],
+        "off_tree_root_class": "Node3D",
+        "revision": "r1-1-rim-continuity",
+        "root_scene": "res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/PF_BranwickSquare.tscn",
+        "source_resource_check_status": "PASS"
+      },
+      {
+        "actual_expected_resource_count": 27,
+        "actual_native_resources": {
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_NormalGL.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/PF_KinsleyMewsDReceptacle.tscn": {
+            "class": "PackedScene",
+            "dependencies": [
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/materials/MAT_Kinsley_base.tres",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/materials/MAT_Kinsley_liner.tres",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/materials/MAT_Kinsley_paint.tres",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/materials/MAT_Kinsley_zinc.tres",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/meshes/SM_Kinsley_base_Far.obj",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/meshes/SM_Kinsley_base_Near.obj",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/meshes/SM_Kinsley_liner_Far.obj",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/meshes/SM_Kinsley_liner_Near.obj",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/meshes/SM_Kinsley_paint_Far.obj",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/meshes/SM_Kinsley_paint_Near.obj",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/meshes/SM_Kinsley_zinc_Far.obj",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/meshes/SM_Kinsley_zinc_Near.obj"
+            ]
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/materials/MAT_Kinsley_base.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/textures/Kinsley_CastBase_RegisteredResidual_Roughness.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/textures/Kinsley_MutedCastBase_RegisteredMetal_BaseColor.png"
+            ]
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/materials/MAT_Kinsley_liner.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_BaseColor.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_NormalGL.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_Roughness.png"
+            ]
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/materials/MAT_Kinsley_paint.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/textures/Kinsley_CoatedSteel_NoBrushedBias_Roughness.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/textures/Kinsley_WeatheredSlatePetrol_PunchedPaint_BaseColor.png"
+            ]
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/materials/MAT_Kinsley_zinc.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_Roughness.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/textures/Kinsley_MutedRolledZinc_BaseColor.png",
+              "res://Map001/Shared/RegisteredFinishes/CivicStreetFinishes/TEX_URB_Zinc_Weathered_001_Metallic.png"
+            ]
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/meshes/SM_Kinsley_base_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/meshes/SM_Kinsley_base_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/meshes/SM_Kinsley_liner_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/meshes/SM_Kinsley_liner_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/meshes/SM_Kinsley_paint_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/meshes/SM_Kinsley_paint_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/meshes/SM_Kinsley_zinc_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/meshes/SM_Kinsley_zinc_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/revisions/r1_1/PF_KinsleyMewsDReceptacle_R1_1.tscn": {
+            "class": "PackedScene",
+            "dependencies": [
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/PF_KinsleyMewsDReceptacle.tscn",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/revisions/r1_1/meshes/SM_Kinsley_paint_Far.obj",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/revisions/r1_1/meshes/SM_Kinsley_paint_Near.obj"
+            ]
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/revisions/r1_1/meshes/SM_Kinsley_paint_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/revisions/r1_1/meshes/SM_Kinsley_paint_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/textures/Kinsley_CastBase_RegisteredResidual_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/textures/Kinsley_CoatedSteel_NoBrushedBias_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/textures/Kinsley_MutedCastBase_RegisteredMetal_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/textures/Kinsley_MutedRolledZinc_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/textures/Kinsley_WeatheredSlatePetrol_PunchedPaint_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Shared/RegisteredFinishes/CivicStreetFinishes/TEX_URB_Zinc_Weathered_001_Metallic.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          }
+        },
+        "actual_primary_root_dependency_graph_paths": [
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_Roughness.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_BaseColor.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_NormalGL.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_Roughness.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/PF_KinsleyMewsDReceptacle.tscn",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/materials/MAT_Kinsley_base.tres",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/materials/MAT_Kinsley_liner.tres",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/materials/MAT_Kinsley_paint.tres",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/materials/MAT_Kinsley_zinc.tres",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/meshes/SM_Kinsley_base_Far.obj",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/meshes/SM_Kinsley_base_Near.obj",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/meshes/SM_Kinsley_liner_Far.obj",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/meshes/SM_Kinsley_liner_Near.obj",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/meshes/SM_Kinsley_paint_Far.obj",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/meshes/SM_Kinsley_paint_Near.obj",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/meshes/SM_Kinsley_zinc_Far.obj",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/meshes/SM_Kinsley_zinc_Near.obj",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/revisions/r1_1/PF_KinsleyMewsDReceptacle_R1_1.tscn",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/revisions/r1_1/meshes/SM_Kinsley_paint_Far.obj",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/revisions/r1_1/meshes/SM_Kinsley_paint_Near.obj",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/textures/Kinsley_CastBase_RegisteredResidual_Roughness.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/textures/Kinsley_CoatedSteel_NoBrushedBias_Roughness.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/textures/Kinsley_MutedCastBase_RegisteredMetal_BaseColor.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/textures/Kinsley_MutedRolledZinc_BaseColor.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/textures/Kinsley_WeatheredSlatePetrol_PunchedPaint_BaseColor.png",
+          "res://Map001/Shared/RegisteredFinishes/CivicStreetFinishes/TEX_URB_Zinc_Weathered_001_Metallic.png"
+        ],
+        "asset_id": "B-TRASH_CAN_DUMPSTER-006",
+        "errors": [],
+        "off_tree_root_class": "Node3D",
+        "revision": "r1-1-sheet-normals",
+        "root_scene": "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/revisions/r1_1/PF_KinsleyMewsDReceptacle_R1_1.tscn",
+        "source_resource_check_status": "PASS"
+      },
+      {
+        "actual_expected_resource_count": 28,
+        "actual_native_resources": {
+          "res://Map001/Props/B-STREETLIGHT-001/textures/Thornmere_optic_NormalGL.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREETLIGHT-001/textures/Thornmere_optic_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREETLIGHT-003/PF_BrookmereLaneWallFixture.tscn": {
+            "class": "PackedScene",
+            "dependencies": [
+              "res://Map001/Props/B-STREETLIGHT-003/materials/MAT_Brookmere_cast.tres",
+              "res://Map001/Props/B-STREETLIGHT-003/materials/MAT_Brookmere_opal.tres",
+              "res://Map001/Props/B-STREETLIGHT-003/materials/MAT_Brookmere_seal.tres",
+              "res://Map001/Props/B-STREETLIGHT-003/materials/MAT_Brookmere_zinc.tres",
+              "res://Map001/Props/B-STREETLIGHT-003/meshes/SM_Brookmere_cast_Far.obj",
+              "res://Map001/Props/B-STREETLIGHT-003/meshes/SM_Brookmere_cast_Near.obj",
+              "res://Map001/Props/B-STREETLIGHT-003/meshes/SM_Brookmere_opal_Far.obj",
+              "res://Map001/Props/B-STREETLIGHT-003/meshes/SM_Brookmere_opal_Near.obj",
+              "res://Map001/Props/B-STREETLIGHT-003/meshes/SM_Brookmere_seal_Far.obj",
+              "res://Map001/Props/B-STREETLIGHT-003/meshes/SM_Brookmere_seal_Near.obj",
+              "res://Map001/Props/B-STREETLIGHT-003/meshes/SM_Brookmere_zinc_Far.obj",
+              "res://Map001/Props/B-STREETLIGHT-003/meshes/SM_Brookmere_zinc_Near.obj"
+            ]
+          },
+          "res://Map001/Props/B-STREETLIGHT-003/materials/MAT_Brookmere_cast.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-STREETLIGHT-003/textures/Brookmere_DeepWarmGraphite_RegisteredCastPaint_BaseColor.png",
+              "res://Map001/Props/B-STREETLIGHT-003/textures/Brookmere_WeatheredSatinCast_Registered_Roughness.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png"
+            ]
+          },
+          "res://Map001/Props/B-STREETLIGHT-003/materials/MAT_Brookmere_opal.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-STREETLIGHT-001/textures/Thornmere_optic_NormalGL.png",
+              "res://Map001/Props/B-STREETLIGHT-001/textures/Thornmere_optic_Roughness.png",
+              "res://Map001/Props/B-STREETLIGHT-003/textures/Brookmere_NeutralWarmFrostedInsert_BaseColor.png"
+            ]
+          },
+          "res://Map001/Props/B-STREETLIGHT-003/materials/MAT_Brookmere_seal.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_BaseColor.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_NormalGL.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_Roughness.png"
+            ]
+          },
+          "res://Map001/Props/B-STREETLIGHT-003/materials/MAT_Brookmere_zinc.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-STREETLIGHT-003/textures/Brookmere_DullZinc_RegisteredEdge_BaseColor.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_Roughness.png",
+              "res://Map001/Shared/RegisteredFinishes/CivicStreetFinishes/TEX_URB_Zinc_Weathered_001_Metallic.png"
+            ]
+          },
+          "res://Map001/Props/B-STREETLIGHT-003/meshes/SM_Brookmere_cast_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREETLIGHT-003/meshes/SM_Brookmere_cast_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREETLIGHT-003/meshes/SM_Brookmere_opal_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREETLIGHT-003/meshes/SM_Brookmere_opal_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREETLIGHT-003/meshes/SM_Brookmere_seal_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREETLIGHT-003/meshes/SM_Brookmere_seal_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREETLIGHT-003/meshes/SM_Brookmere_zinc_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREETLIGHT-003/meshes/SM_Brookmere_zinc_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREETLIGHT-003/revisions/r1_1/PF_BrookmereLaneWallFixture_R1_1.tscn": {
+            "class": "PackedScene",
+            "dependencies": [
+              "res://Map001/Props/B-STREETLIGHT-003/PF_BrookmereLaneWallFixture.tscn",
+              "res://Map001/Props/B-STREETLIGHT-003/revisions/r1_1/materials/MAT_Brookmere_cast_R1_1.tres"
+            ]
+          },
+          "res://Map001/Props/B-STREETLIGHT-003/revisions/r1_1/materials/MAT_Brookmere_cast_R1_1.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Props/B-STREETLIGHT-003/revisions/r1_1/textures/Brookmere_CastPaint_DirectionalBiasCorrected_Roughness.png",
+              "res://Map001/Props/B-STREETLIGHT-003/textures/Brookmere_DeepWarmGraphite_RegisteredCastPaint_BaseColor.png",
+              "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png"
+            ]
+          },
+          "res://Map001/Props/B-STREETLIGHT-003/revisions/r1_1/textures/Brookmere_CastPaint_DirectionalBiasCorrected_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREETLIGHT-003/textures/Brookmere_DeepWarmGraphite_RegisteredCastPaint_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREETLIGHT-003/textures/Brookmere_DullZinc_RegisteredEdge_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREETLIGHT-003/textures/Brookmere_NeutralWarmFrostedInsert_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-STREETLIGHT-003/textures/Brookmere_WeatheredSatinCast_Registered_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_NormalGL.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Shared/RegisteredFinishes/CivicStreetFinishes/TEX_URB_Zinc_Weathered_001_Metallic.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          }
+        },
+        "actual_primary_root_dependency_graph_paths": [
+          "res://Map001/Props/B-STREETLIGHT-001/textures/Thornmere_optic_NormalGL.png",
+          "res://Map001/Props/B-STREETLIGHT-001/textures/Thornmere_optic_Roughness.png",
+          "res://Map001/Props/B-STREETLIGHT-003/PF_BrookmereLaneWallFixture.tscn",
+          "res://Map001/Props/B-STREETLIGHT-003/materials/MAT_Brookmere_cast.tres",
+          "res://Map001/Props/B-STREETLIGHT-003/materials/MAT_Brookmere_opal.tres",
+          "res://Map001/Props/B-STREETLIGHT-003/materials/MAT_Brookmere_seal.tres",
+          "res://Map001/Props/B-STREETLIGHT-003/materials/MAT_Brookmere_zinc.tres",
+          "res://Map001/Props/B-STREETLIGHT-003/meshes/SM_Brookmere_cast_Far.obj",
+          "res://Map001/Props/B-STREETLIGHT-003/meshes/SM_Brookmere_cast_Near.obj",
+          "res://Map001/Props/B-STREETLIGHT-003/meshes/SM_Brookmere_opal_Far.obj",
+          "res://Map001/Props/B-STREETLIGHT-003/meshes/SM_Brookmere_opal_Near.obj",
+          "res://Map001/Props/B-STREETLIGHT-003/meshes/SM_Brookmere_seal_Far.obj",
+          "res://Map001/Props/B-STREETLIGHT-003/meshes/SM_Brookmere_seal_Near.obj",
+          "res://Map001/Props/B-STREETLIGHT-003/meshes/SM_Brookmere_zinc_Far.obj",
+          "res://Map001/Props/B-STREETLIGHT-003/meshes/SM_Brookmere_zinc_Near.obj",
+          "res://Map001/Props/B-STREETLIGHT-003/revisions/r1_1/PF_BrookmereLaneWallFixture_R1_1.tscn",
+          "res://Map001/Props/B-STREETLIGHT-003/revisions/r1_1/materials/MAT_Brookmere_cast_R1_1.tres",
+          "res://Map001/Props/B-STREETLIGHT-003/revisions/r1_1/textures/Brookmere_CastPaint_DirectionalBiasCorrected_Roughness.png",
+          "res://Map001/Props/B-STREETLIGHT-003/textures/Brookmere_DeepWarmGraphite_RegisteredCastPaint_BaseColor.png",
+          "res://Map001/Props/B-STREETLIGHT-003/textures/Brookmere_DullZinc_RegisteredEdge_BaseColor.png",
+          "res://Map001/Props/B-STREETLIGHT-003/textures/Brookmere_NeutralWarmFrostedInsert_BaseColor.png",
+          "res://Map001/Props/B-STREETLIGHT-003/textures/Brookmere_WeatheredSatinCast_Registered_Roughness.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_Roughness.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_BaseColor.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_NormalGL.png",
+          "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_rubber_Roughness.png",
+          "res://Map001/Shared/RegisteredFinishes/CivicStreetFinishes/TEX_URB_Zinc_Weathered_001_Metallic.png"
+        ],
+        "asset_id": "B-STREETLIGHT-003",
+        "errors": [],
+        "off_tree_root_class": "Node3D",
+        "revision": "r1-1-cast-roughness",
+        "root_scene": "res://Map001/Props/B-STREETLIGHT-003/revisions/r1_1/PF_BrookmereLaneWallFixture_R1_1.tscn",
+        "source_resource_check_status": "PASS"
+      },
+      {
+        "actual_expected_resource_count": 18,
+        "actual_native_resources": {
+          "res://Map001/Props/B-PLANTER-004/PF_RookeryCourtEmptyMasonryPlanter.tscn": {
+            "class": "PackedScene",
+            "dependencies": [
+              "res://Map001/Props/B-PLANTER-004/materials/MAT_RookeryCourt_coping.tres",
+              "res://Map001/Props/B-PLANTER-004/materials/MAT_RookeryCourt_mortar.tres",
+              "res://Map001/Props/B-PLANTER-004/materials/MAT_RookeryCourt_stone.tres",
+              "res://Map001/Props/B-PLANTER-004/meshes/SM_RookeryCourt_coping_Far.obj",
+              "res://Map001/Props/B-PLANTER-004/meshes/SM_RookeryCourt_coping_Near.obj",
+              "res://Map001/Props/B-PLANTER-004/meshes/SM_RookeryCourt_mortar_Far.obj",
+              "res://Map001/Props/B-PLANTER-004/meshes/SM_RookeryCourt_mortar_Near.obj",
+              "res://Map001/Props/B-PLANTER-004/meshes/SM_RookeryCourt_stone_Far.obj",
+              "res://Map001/Props/B-PLANTER-004/meshes/SM_RookeryCourt_stone_Near.obj"
+            ]
+          },
+          "res://Map001/Props/B-PLANTER-004/materials/MAT_RookeryCourt_coping.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Stone_Plinth_001_AO.png",
+              "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Stone_Plinth_001_BaseColor.png",
+              "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Stone_Plinth_001_NormalGL.png",
+              "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Stone_Plinth_001_Roughness.png"
+            ]
+          },
+          "res://Map001/Props/B-PLANTER-004/materials/MAT_RookeryCourt_mortar.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Concrete_Cast_001_AO.png",
+              "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Concrete_Cast_001_BaseColor.png",
+              "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Concrete_Cast_001_NormalGL.png",
+              "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Concrete_Cast_001_Roughness.png"
+            ]
+          },
+          "res://Map001/Props/B-PLANTER-004/materials/MAT_RookeryCourt_stone.tres": {
+            "class": "StandardMaterial3D",
+            "dependencies": [
+              "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Stone_Plinth_001_AO.png",
+              "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Stone_Plinth_001_BaseColor.png",
+              "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Stone_Plinth_001_NormalGL.png",
+              "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Stone_Plinth_001_Roughness.png"
+            ]
+          },
+          "res://Map001/Props/B-PLANTER-004/meshes/SM_RookeryCourt_coping_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-PLANTER-004/meshes/SM_RookeryCourt_coping_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-PLANTER-004/meshes/SM_RookeryCourt_mortar_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-PLANTER-004/meshes/SM_RookeryCourt_mortar_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-PLANTER-004/meshes/SM_RookeryCourt_stone_Far.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Props/B-PLANTER-004/meshes/SM_RookeryCourt_stone_Near.obj": {
+            "class": "ArrayMesh",
+            "dependencies": []
+          },
+          "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Concrete_Cast_001_AO.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Concrete_Cast_001_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Concrete_Cast_001_NormalGL.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Concrete_Cast_001_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Stone_Plinth_001_AO.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Stone_Plinth_001_BaseColor.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Stone_Plinth_001_NormalGL.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          },
+          "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Stone_Plinth_001_Roughness.png": {
+            "class": "CompressedTexture2D",
+            "dependencies": []
+          }
+        },
+        "actual_primary_root_dependency_graph_paths": [
+          "res://Map001/Props/B-PLANTER-004/PF_RookeryCourtEmptyMasonryPlanter.tscn",
+          "res://Map001/Props/B-PLANTER-004/materials/MAT_RookeryCourt_coping.tres",
+          "res://Map001/Props/B-PLANTER-004/materials/MAT_RookeryCourt_mortar.tres",
+          "res://Map001/Props/B-PLANTER-004/materials/MAT_RookeryCourt_stone.tres",
+          "res://Map001/Props/B-PLANTER-004/meshes/SM_RookeryCourt_coping_Far.obj",
+          "res://Map001/Props/B-PLANTER-004/meshes/SM_RookeryCourt_coping_Near.obj",
+          "res://Map001/Props/B-PLANTER-004/meshes/SM_RookeryCourt_mortar_Far.obj",
+          "res://Map001/Props/B-PLANTER-004/meshes/SM_RookeryCourt_mortar_Near.obj",
+          "res://Map001/Props/B-PLANTER-004/meshes/SM_RookeryCourt_stone_Far.obj",
+          "res://Map001/Props/B-PLANTER-004/meshes/SM_RookeryCourt_stone_Near.obj",
+          "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Concrete_Cast_001_AO.png",
+          "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Concrete_Cast_001_BaseColor.png",
+          "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Concrete_Cast_001_NormalGL.png",
+          "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Concrete_Cast_001_Roughness.png",
+          "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Stone_Plinth_001_AO.png",
+          "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Stone_Plinth_001_BaseColor.png",
+          "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Stone_Plinth_001_NormalGL.png",
+          "res://Map001/Shared/RegisteredFinishes/RookeryCourt/TEX_URB_Stone_Plinth_001_Roughness.png"
+        ],
+        "asset_id": "B-PLANTER-004",
+        "errors": [],
+        "off_tree_root_class": "Node3D",
+        "revision": "r2",
+        "root_scene": "res://Map001/Props/B-PLANTER-004/PF_RookeryCourtEmptyMasonryPlanter.tscn",
+        "source_resource_check_status": "PASS"
+      }
+    ],
+    "configured_renderer": "gl_compatibility",
+    "display_server": "headless",
+    "engine": "4.8-stable (official)",
+    "failure_count": 0,
+    "scope": "Standard Godot headless cold source import/resource closure and off-tree PackedScene instantiate only. Not native rendered pixels, collision/mesh quality, visual acceptance, gameplay, GPU or FPS.",
+    "unique_native_resources_loaded": 189
+  },
+  "actual_run_timing_and_duplicate_native_record_hashes": [
+    {
+      "host": "batch",
+      "asset_slots": [
+        "B-STREET_SIGN-001",
+        "B-STREET_SIGN-002",
+        "B-STREET_SIGN-003",
+        "B-STREET_SIGN-004",
+        "B-STREET_SIGN-005",
+        "B-TRASH_CAN_DUMPSTER-005",
+        "B-TRASH_CAN_DUMPSTER-006",
+        "B-STREETLIGHT-003",
+        "B-PLANTER-004"
+      ],
+      "cold_staged_source_files": 312,
+      "cold_staged_source_bytes": 78632037,
+      "stage_wall_s": 0.129158,
+      "standard_editor_import": {
+        "exit_code": 0,
+        "wall_s": 10.088755,
+        "error_lines": [],
+        "log_sha256": "cb5300ac42dfe950707dabe8c98c17142493217cc11a15c6706d0d50ff5b1408"
+      },
+      "standard_native_resource_probe": {
+        "exit_code": 0,
+        "wall_s": 1.386402,
+        "error_lines": [],
+        "log_sha256": "f733911c6acf76e7f5253e99691d7f0cd91e8d2b235744b8fc301b76332d58d5"
+      },
+      "host_total_wall_s": 11.673545,
+      "success": true,
+      "actual_native_report_sha256": "1803ea54a8af9782f261f132bcb0a63ee15226cbc81ec0aac3769625cfe7cf85",
+      "actual_source_raw_body_changes": [],
+      "actual_pinned_import_metadata_rewrites": [],
+      "actual_unique_native_resources": 189,
+      "actual_native_records": [
+        {
+          "asset_id": "B-STREET_SIGN-001",
+          "revision": "r1",
+          "actual_native_record_sha256": "1a24e34d59ed91f70ab7368935b981421f70ea7bb67fc70f00d59de146482960",
+          "actual_expected_resource_count": 24,
+          "source_resource_check_status": "PASS"
+        },
+        {
+          "asset_id": "B-STREET_SIGN-002",
+          "revision": "r1",
+          "actual_native_record_sha256": "cfad2a81567e68830f35cb630258d7a215dceca0657e406cc5ce38d88e48fed4",
+          "actual_expected_resource_count": 24,
+          "source_resource_check_status": "PASS"
+        },
+        {
+          "asset_id": "B-STREET_SIGN-003",
+          "revision": "r1",
+          "actual_native_record_sha256": "60343a7d52e18141b9f115034d8c4dcdff7de6787703d7b67dee65a07d13f5b8",
+          "actual_expected_resource_count": 28,
+          "source_resource_check_status": "PASS"
+        },
+        {
+          "asset_id": "B-STREET_SIGN-004",
+          "revision": "r1",
+          "actual_native_record_sha256": "56eac5c870e50d5e3a832f5e31c65debc4fa9775b2a2dfda39f4407e5b3ee5a5",
+          "actual_expected_resource_count": 29,
+          "source_resource_check_status": "PASS"
+        },
+        {
+          "asset_id": "B-STREET_SIGN-005",
+          "revision": "r2",
+          "actual_native_record_sha256": "f79fdd99085c25efb57fd9de58bf33877526bdc5ae4a8af1c5531277edeac3b2",
+          "actual_expected_resource_count": 24,
+          "source_resource_check_status": "PASS"
+        },
+        {
+          "asset_id": "B-TRASH_CAN_DUMPSTER-005",
+          "revision": "r1-1-rim-continuity",
+          "actual_native_record_sha256": "9f81c173da07deb466f9346ebdbbf632f62b428d8392bdbe41aea5dcd1f23e85",
+          "actual_expected_resource_count": 28,
+          "source_resource_check_status": "PASS"
+        },
+        {
+          "asset_id": "B-TRASH_CAN_DUMPSTER-006",
+          "revision": "r1-1-sheet-normals",
+          "actual_native_record_sha256": "68a54d390d560ed4961e92fe763dea8e06d335ed2d97176ccd3440e41f226a6a",
+          "actual_expected_resource_count": 27,
+          "source_resource_check_status": "PASS"
+        },
+        {
+          "asset_id": "B-STREETLIGHT-003",
+          "revision": "r1-1-cast-roughness",
+          "actual_native_record_sha256": "7ad4dc4766af7da1c7e4a617e4224dc3c11c726d5d5258b7d758677bdfe0f255",
+          "actual_expected_resource_count": 28,
+          "source_resource_check_status": "PASS"
+        },
+        {
+          "asset_id": "B-PLANTER-004",
+          "revision": "r2",
+          "actual_native_record_sha256": "5c941c145d156ba8451b1bb7b71611e237ee00811c49a9745927897910fe767f",
+          "actual_expected_resource_count": 18,
+          "source_resource_check_status": "PASS"
+        }
+      ]
+    },
+    {
+      "host": "separate-01-B-STREET_SIGN-001",
+      "asset_slots": [
+        "B-STREET_SIGN-001"
+      ],
+      "cold_staged_source_files": 37,
+      "cold_staged_source_bytes": 3391658,
+      "stage_wall_s": 0.005814,
+      "standard_editor_import": {
+        "exit_code": 0,
+        "wall_s": 4.476641,
+        "error_lines": [],
+        "log_sha256": "ef917bccdc36156953b4197d5043f861fb6a4bdb8c2cba25b0be5d52f51d3f51"
+      },
+      "standard_native_resource_probe": {
+        "exit_code": 0,
+        "wall_s": 0.349712,
+        "error_lines": [],
+        "log_sha256": "441128e99562649a192229e8e70f9561535c14e8fa3a5f2305d72e9751597de5"
+      },
+      "host_total_wall_s": 4.836086,
+      "success": true,
+      "actual_native_report_sha256": "4539c52dcdd6eff23df90e4cac07fac16eaae9df6e1636d5f7ba210fe37ed07d",
+      "actual_source_raw_body_changes": [],
+      "actual_pinned_import_metadata_rewrites": [],
+      "actual_unique_native_resources": 24,
+      "actual_native_records": [
+        {
+          "asset_id": "B-STREET_SIGN-001",
+          "revision": "r1",
+          "actual_native_record_sha256": "1a24e34d59ed91f70ab7368935b981421f70ea7bb67fc70f00d59de146482960",
+          "actual_expected_resource_count": 24,
+          "source_resource_check_status": "PASS"
+        }
+      ]
+    },
+    {
+      "host": "separate-02-B-STREET_SIGN-002",
+      "asset_slots": [
+        "B-STREET_SIGN-002"
+      ],
+      "cold_staged_source_files": 37,
+      "cold_staged_source_bytes": 4615102,
+      "stage_wall_s": 0.006604,
+      "standard_editor_import": {
+        "exit_code": 0,
+        "wall_s": 4.285001,
+        "error_lines": [],
+        "log_sha256": "1b8f94e8b566096893b6f8478e648727f956dc0aca55e95579cff90830310312"
+      },
+      "standard_native_resource_probe": {
+        "exit_code": 0,
+        "wall_s": 0.358359,
+        "error_lines": [],
+        "log_sha256": "441128e99562649a192229e8e70f9561535c14e8fa3a5f2305d72e9751597de5"
+      },
+      "host_total_wall_s": 4.655025,
+      "success": true,
+      "actual_native_report_sha256": "9090b3c4c0dff745b3bb602daee04ce36a224aaed1b7d13774daa8cbafb55b06",
+      "actual_source_raw_body_changes": [],
+      "actual_pinned_import_metadata_rewrites": [],
+      "actual_unique_native_resources": 24,
+      "actual_native_records": [
+        {
+          "asset_id": "B-STREET_SIGN-002",
+          "revision": "r1",
+          "actual_native_record_sha256": "cfad2a81567e68830f35cb630258d7a215dceca0657e406cc5ce38d88e48fed4",
+          "actual_expected_resource_count": 24,
+          "source_resource_check_status": "PASS"
+        }
+      ]
+    },
+    {
+      "host": "separate-03-B-STREET_SIGN-003",
+      "asset_slots": [
+        "B-STREET_SIGN-003"
+      ],
+      "cold_staged_source_files": 44,
+      "cold_staged_source_bytes": 3865983,
+      "stage_wall_s": 0.008024,
+      "standard_editor_import": {
+        "exit_code": 0,
+        "wall_s": 3.809433,
+        "error_lines": [],
+        "log_sha256": "b173b9d55de17594eecfeaba52bd8c11ed135401cec8fec7c2440fce05698263"
+      },
+      "standard_native_resource_probe": {
+        "exit_code": 0,
+        "wall_s": 0.247018,
+        "error_lines": [],
+        "log_sha256": "f26709a668f73095b7ad1eac9154b0a4f754f788c53270d3124f1c1946d7a33d"
+      },
+      "host_total_wall_s": 4.068854,
+      "success": true,
+      "actual_native_report_sha256": "7357d5c67299ef5be85cd693babad0d509231212953a0f05439adb5375f9e95b",
+      "actual_source_raw_body_changes": [],
+      "actual_pinned_import_metadata_rewrites": [],
+      "actual_unique_native_resources": 28,
+      "actual_native_records": [
+        {
+          "asset_id": "B-STREET_SIGN-003",
+          "revision": "r1",
+          "actual_native_record_sha256": "60343a7d52e18141b9f115034d8c4dcdff7de6787703d7b67dee65a07d13f5b8",
+          "actual_expected_resource_count": 28,
+          "source_resource_check_status": "PASS"
+        }
+      ]
+    },
+    {
+      "host": "separate-04-B-STREET_SIGN-004",
+      "asset_slots": [
+        "B-STREET_SIGN-004"
+      ],
+      "cold_staged_source_files": 46,
+      "cold_staged_source_bytes": 3081537,
+      "stage_wall_s": 0.003399,
+      "standard_editor_import": {
+        "exit_code": 0,
+        "wall_s": 4.09255,
+        "error_lines": [],
+        "log_sha256": "9de92832f48fecca8cb1c099fa895bd92bbc8bb3ef8dea01262a06adeed101bf"
+      },
+      "standard_native_resource_probe": {
+        "exit_code": 0,
+        "wall_s": 0.347774,
+        "error_lines": [],
+        "log_sha256": "bb9045fa31d392f16c4c8690e538bd199854ba4e274bcd3398dbb7167637445c"
+      },
+      "host_total_wall_s": 4.44808,
+      "success": true,
+      "actual_native_report_sha256": "a2ff88bdbecb311aec664f07885384c230f86fe66891415602cb81bb25df1a30",
+      "actual_source_raw_body_changes": [],
+      "actual_pinned_import_metadata_rewrites": [],
+      "actual_unique_native_resources": 29,
+      "actual_native_records": [
+        {
+          "asset_id": "B-STREET_SIGN-004",
+          "revision": "r1",
+          "actual_native_record_sha256": "56eac5c870e50d5e3a832f5e31c65debc4fa9775b2a2dfda39f4407e5b3ee5a5",
+          "actual_expected_resource_count": 29,
+          "source_resource_check_status": "PASS"
+        }
+      ]
+    },
+    {
+      "host": "separate-05-B-STREET_SIGN-005",
+      "asset_slots": [
+        "B-STREET_SIGN-005"
+      ],
+      "cold_staged_source_files": 38,
+      "cold_staged_source_bytes": 1677167,
+      "stage_wall_s": 0.007659,
+      "standard_editor_import": {
+        "exit_code": 0,
+        "wall_s": 3.924435,
+        "error_lines": [],
+        "log_sha256": "b6f9836f36fab18fdbbdbe388fec12a675d329bd6b15079e9be2ce00f1d9e4a8"
+      },
+      "standard_native_resource_probe": {
+        "exit_code": 0,
+        "wall_s": 0.255532,
+        "error_lines": [],
+        "log_sha256": "441128e99562649a192229e8e70f9561535c14e8fa3a5f2305d72e9751597de5"
+      },
+      "host_total_wall_s": 4.190842,
+      "success": true,
+      "actual_native_report_sha256": "dee232f0c30dddcf56b8edb629c31eaa960ecaa2dd68efae8f92a946dcbe935a",
+      "actual_source_raw_body_changes": [],
+      "actual_pinned_import_metadata_rewrites": [],
+      "actual_unique_native_resources": 24,
+      "actual_native_records": [
+        {
+          "asset_id": "B-STREET_SIGN-005",
+          "revision": "r2",
+          "actual_native_record_sha256": "f79fdd99085c25efb57fd9de58bf33877526bdc5ae4a8af1c5531277edeac3b2",
+          "actual_expected_resource_count": 24,
+          "source_resource_check_status": "PASS"
+        }
+      ]
+    },
+    {
+      "host": "separate-06-B-TRASH_CAN_DUMPSTER-005",
+      "asset_slots": [
+        "B-TRASH_CAN_DUMPSTER-005"
+      ],
+      "cold_staged_source_files": 44,
+      "cold_staged_source_bytes": 4647184,
+      "stage_wall_s": 0.014828,
+      "standard_editor_import": {
+        "exit_code": 0,
+        "wall_s": 3.995426,
+        "error_lines": [],
+        "log_sha256": "cc947174570b8613e6a5200e7aa282a08ce0b4556abaaa2fb93869c278908514"
+      },
+      "standard_native_resource_probe": {
+        "exit_code": 0,
+        "wall_s": 0.376039,
+        "error_lines": [],
+        "log_sha256": "f26709a668f73095b7ad1eac9154b0a4f754f788c53270d3124f1c1946d7a33d"
+      },
+      "host_total_wall_s": 4.393877,
+      "success": true,
+      "actual_native_report_sha256": "c2553e10c410d4c267d849dfea1853aabc0aeaf3ebcb46cddfa415145460bfb9",
+      "actual_source_raw_body_changes": [],
+      "actual_pinned_import_metadata_rewrites": [],
+      "actual_unique_native_resources": 28,
+      "actual_native_records": [
+        {
+          "asset_id": "B-TRASH_CAN_DUMPSTER-005",
+          "revision": "r1-1-rim-continuity",
+          "actual_native_record_sha256": "9f81c173da07deb466f9346ebdbbf632f62b428d8392bdbe41aea5dcd1f23e85",
+          "actual_expected_resource_count": 28,
+          "source_resource_check_status": "PASS"
+        }
+      ]
+    },
+    {
+      "host": "separate-07-B-TRASH_CAN_DUMPSTER-006",
+      "asset_slots": [
+        "B-TRASH_CAN_DUMPSTER-006"
+      ],
+      "cold_staged_source_files": 42,
+      "cold_staged_source_bytes": 11242918,
+      "stage_wall_s": 0.020256,
+      "standard_editor_import": {
+        "exit_code": 0,
+        "wall_s": 4.200177,
+        "error_lines": [],
+        "log_sha256": "efc0c3381291bbc58b0764a97c21276631d01c271abd3bcd2fb204a1b863f75d"
+      },
+      "standard_native_resource_probe": {
+        "exit_code": 0,
+        "wall_s": 0.350536,
+        "error_lines": [],
+        "log_sha256": "c952184d831b3436ba89c6dee243d93dd3d339e182719def6228abd9ad497bed"
+      },
+      "host_total_wall_s": 4.580543,
+      "success": true,
+      "actual_native_report_sha256": "1c3d38a7cf8b3a4eeda0480247ad19f934dc62986fca40c16b46e240d0bd7244",
+      "actual_source_raw_body_changes": [],
+      "actual_pinned_import_metadata_rewrites": [],
+      "actual_unique_native_resources": 27,
+      "actual_native_records": [
+        {
+          "asset_id": "B-TRASH_CAN_DUMPSTER-006",
+          "revision": "r1-1-sheet-normals",
+          "actual_native_record_sha256": "68a54d390d560ed4961e92fe763dea8e06d335ed2d97176ccd3440e41f226a6a",
+          "actual_expected_resource_count": 27,
+          "source_resource_check_status": "PASS"
+        }
+      ]
+    },
+    {
+      "host": "separate-08-B-STREETLIGHT-003",
+      "asset_slots": [
+        "B-STREETLIGHT-003"
+      ],
+      "cold_staged_source_files": 41,
+      "cold_staged_source_bytes": 3949050,
+      "stage_wall_s": 0.010168,
+      "standard_editor_import": {
+        "exit_code": 0,
+        "wall_s": 3.832393,
+        "error_lines": [],
+        "log_sha256": "e382b7b86ed6f175868ca5ac619ea8fd4cfa9a1d9476aa3a8b11bc26d4fab623"
+      },
+      "standard_native_resource_probe": {
+        "exit_code": 0,
+        "wall_s": 0.355259,
+        "error_lines": [],
+        "log_sha256": "f26709a668f73095b7ad1eac9154b0a4f754f788c53270d3124f1c1946d7a33d"
+      },
+      "host_total_wall_s": 4.202008,
+      "success": true,
+      "actual_native_report_sha256": "8738683db1125ca26156ae8f9219758957f8533524579bbf8a73d39aa8ae1c14",
+      "actual_source_raw_body_changes": [],
+      "actual_pinned_import_metadata_rewrites": [],
+      "actual_unique_native_resources": 28,
+      "actual_native_records": [
+        {
+          "asset_id": "B-STREETLIGHT-003",
+          "revision": "r1-1-cast-roughness",
+          "actual_native_record_sha256": "7ad4dc4766af7da1c7e4a617e4224dc3c11c726d5d5258b7d758677bdfe0f255",
+          "actual_expected_resource_count": 28,
+          "source_resource_check_status": "PASS"
+        }
+      ]
+    },
+    {
+      "host": "separate-09-B-PLANTER-004",
+      "asset_slots": [
+        "B-PLANTER-004"
+      ],
+      "cold_staged_source_files": 24,
+      "cold_staged_source_bytes": 44445101,
+      "stage_wall_s": 0.025478,
+      "standard_editor_import": {
+        "exit_code": 0,
+        "wall_s": 5.130017,
+        "error_lines": [],
+        "log_sha256": "4a485d2e97e31830c7aae74d71aaa9cc17a488789711d33c40736a0bb2902c92"
+      },
+      "standard_native_resource_probe": {
+        "exit_code": 0,
+        "wall_s": 0.813624,
+        "error_lines": [],
+        "log_sha256": "340a5f365d8bcb758153c2dc1244b6b5a36ac2083642d62ddda522f7f4cd2a35"
+      },
+      "host_total_wall_s": 5.999879,
+      "success": true,
+      "actual_native_report_sha256": "261637f04ea0c59e8dcb5799f3dde8d15e57b06580a95f5dce137abcf3771648",
+      "actual_source_raw_body_changes": [],
+      "actual_pinned_import_metadata_rewrites": [],
+      "actual_unique_native_resources": 18,
+      "actual_native_records": [
+        {
+          "asset_id": "B-PLANTER-004",
+          "revision": "r2",
+          "actual_native_record_sha256": "5c941c145d156ba8451b1bb7b71611e237ee00811c49a9745927897910fe767f",
+          "actual_expected_resource_count": 18,
+          "source_resource_check_status": "PASS"
+        }
+      ]
+    }
+  ],
+  "actual_same_host_wall_time_comparison": {
+    "per_asset_native_records_exact": {
+      "B-STREET_SIGN-001": true,
+      "B-STREET_SIGN-002": true,
+      "B-STREET_SIGN-003": true,
+      "B-STREET_SIGN-004": true,
+      "B-STREET_SIGN-005": true,
+      "B-TRASH_CAN_DUMPSTER-005": true,
+      "B-TRASH_CAN_DUMPSTER-006": true,
+      "B-STREETLIGHT-003": true,
+      "B-PLANTER-004": true
+    },
+    "all_assets_native_records_exact": true,
+    "stage_wall_s": {
+      "batch": 0.129158,
+      "separate_total": 0.10223
+    },
+    "host_total_wall_s": {
+      "batch": 11.673545,
+      "separate_total": 41.375194
+    },
+    "cold_staged_source_files": {
+      "batch": 312,
+      "separate_total": 353
+    },
+    "cold_staged_source_bytes": {
+      "batch": 78632037,
+      "separate_total": 80915700
+    },
+    "standard_editor_import_wall_s": {
+      "batch": 10.088755,
+      "separate_total": 37.746073
+    },
+    "standard_native_resource_probe_wall_s": {
+      "batch": 1.386402,
+      "separate_total": 3.453853
+    },
+    "batch_vs_separate_wall_time_ratio": 3.5444
+  },
+  "actual_host_total_wall_time_saved_s": 29.701649,
+  "actual_host_total_wall_time_reduction_percent": 71.79,
+  "actual_imported_source_uses_exact_params_and_cache_bytes": 180,
+  "actual_unique_imported_native_source_paths": 139,
+  "actual_cache_identity_evidence_sha256": "1d10de7f762407df8133a0b4ba060ac8bdbdb0fe3c11f30b2c308e76f34332b3",
+  "actual_negative_control_evidence_sha256": "c00dd137d4d9f431447ae0b59b22150de41d5d47769a5caaa9bfd19f70c75c79",
+  "source_quality_limits": "No geometry/collision/UV/pivot/visual review, renderer color, performance or AAA approval. Source cache byte parity within this exact engine/import configuration only. 16 distinct relocated shared donor texture sidecars regenerated with matching settings and caches in both modes. Original raw source and pinned sidecars unchanged."
+}

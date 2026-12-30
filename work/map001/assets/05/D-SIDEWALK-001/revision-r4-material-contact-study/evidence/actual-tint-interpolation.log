@@ -1,0 +1,79 @@
+{
+  "scope": "Actual already archived original stock and cut receiver source triangles, emitted native-equivalent packed 8-bit linear vertex tint interpolation. All geometry remains original. Material appearance only, no real world infrastructure design or native GPU claim.",
+  "source_samples": 5575,
+  "mixed_near_far": [
+    {
+      "receiver": "before",
+      "actual_tier_samples": 1716,
+      "missing_original_probe": 0,
+      "linear_rgb_near_far_abs_max": 0.03712637823893006,
+      "p95": 0.012404196898769704
+    },
+    {
+      "receiver": "center",
+      "actual_tier_samples": 1716,
+      "missing_original_probe": 0,
+      "linear_rgb_near_far_abs_max": 0.03712637823893006,
+      "p95": 0.012404196898769704
+    },
+    {
+      "receiver": "after",
+      "actual_tier_samples": 1591,
+      "missing_original_probe": 0,
+      "linear_rgb_near_far_abs_max": 0.04038682902717394,
+      "p95": 0.012404196898769815
+    }
+  ],
+  "paired_material_join_modes": {
+    "north_Near_Near": {
+      "samples": 69,
+      "missing": 0,
+      "max_linear_color_difference": 0.00700827670506976,
+      "p95": 0.003821585636174517
+    },
+    "north_Near_Far": {
+      "samples": 69,
+      "missing": 0,
+      "max_linear_color_difference": 0.01124295610294701,
+      "p95": 0.008781436642947057
+    },
+    "north_Far_Near": {
+      "samples": 69,
+      "missing": 0,
+      "max_linear_color_difference": 0.025519011727881735,
+      "p95": 0.014287885985852665
+    },
+    "north_Far_Far": {
+      "samples": 69,
+      "missing": 0,
+      "max_linear_color_difference": 0.02113389529293419,
+      "p95": 0.013478975796258178
+    },
+    "south_Near_Near": {
+      "samples": 69,
+      "missing": 0,
+      "max_linear_color_difference": 0.009444469505570652,
+      "p95": 0.004104196788300494
+    },
+    "south_Near_Far": {
+      "samples": 69,
+      "missing": 0,
+      "max_linear_color_difference": 0.015132999413833725,
+      "p95": 0.01044474029529143
+    },
+    "south_Far_Near": {
+      "samples": 69,
+      "missing": 0,
+      "max_linear_color_difference": 0.03313146145685364,
+      "p95": 0.017099107535493235
+    },
+    "south_Far_Far": {
+      "samples": 69,
+      "missing": 0,
+      "max_linear_color_difference": 0.032972798204213616,
+      "p95": 0.013943333193585903
+    }
+  },
+  "failures": [],
+  "status": "PASS"
+}

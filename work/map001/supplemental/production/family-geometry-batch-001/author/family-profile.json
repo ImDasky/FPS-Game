@@ -1,0 +1,1119 @@
+{
+  "family": "Map001_civic_frontage",
+  "profile_version": 1,
+  "unit": "meter",
+  "up_axis": "Y",
+  "shape_bounds_tolerance_m": 7.5e-05,
+  "uv_extent_tolerance": 0.001,
+  "uv_zero_area_threshold": 1e-10,
+  "direct_surface_world_m_to_mm": 1000.0,
+  "seat_plane_tolerance_m": 0.00035,
+  "assets": [
+    {
+      "family_interface": "wall_plane_z0_two_ear_pads",
+      "lod": [
+        [
+          0,
+          8
+        ],
+        [
+          8,
+          70
+        ]
+      ],
+      "collision_shapes": 10,
+      "print_size": [
+        2048,
+        512
+      ],
+      "seat_role": "seal",
+      "seat_axis": 2,
+      "seat_points": [
+        [
+          -0.368,
+          -0.038,
+          0
+        ],
+        [
+          -0.324,
+          0.018,
+          0
+        ],
+        [
+          0.324,
+          -0.013,
+          0
+        ],
+        [
+          0.368,
+          0.036,
+          0
+        ]
+      ],
+      "negative_shift_m": 0.04,
+      "distinct_probes": [
+        {
+          "name": "physical inset enamel face",
+          "role": "face",
+          "start": [
+            0.017,
+            0.017,
+            0.065
+          ],
+          "end": [
+            0.017,
+            0.017,
+            0.012
+          ],
+          "axis": 2,
+          "range": [
+            0.0235,
+            0.0245
+          ]
+        },
+        {
+          "name": "actual raised rolled rim",
+          "role": "zinc",
+          "start": [
+            0.14,
+            0.084,
+            0.065
+          ],
+          "end": [
+            0.14,
+            0.084,
+            0.016
+          ],
+          "axis": 2,
+          "range": [
+            0.025,
+            0.029
+          ]
+        }
+      ],
+      "asset_id": "B-STREET_SIGN-001",
+      "name": "vellwick",
+      "scene_path": "Map001/Props/B-STREET_SIGN-001/PF_VellwickRowFictionalStreetPlaque.tscn",
+      "collision": {
+        "body_path": "StaticCollision",
+        "layer": 1,
+        "mask": 1,
+        "shape_types": {
+          "Shape_Wall_Seated_Ear_Pad_0": "ConvexPolygonShape3D",
+          "Shape_Separate_Returned_Mounting_Ear_0": "ConvexPolygonShape3D",
+          "Shape_Wall_Seated_Ear_Pad_1": "ConvexPolygonShape3D",
+          "Shape_Separate_Returned_Mounting_Ear_1": "ConvexPolygonShape3D",
+          "Shape_Pressed_Painted_Rear_Backing": "ConvexPolygonShape3D",
+          "Shape_Continuous_Physically_Rolled_Plaque_Metal_Edge": "ConcavePolygonShape3D",
+          "Shape_Separate_Original_Enamel_Face_Sheet": "ConvexPolygonShape3D",
+          "Shape_Thin_Continuous_Recess_Seat": "ConcavePolygonShape3D",
+          "Shape_Exact_Rolled_Side_Envelope_0": "ConvexPolygonShape3D",
+          "Shape_Exact_Rolled_Side_Envelope_1": "ConvexPolygonShape3D"
+        }
+      },
+      "roles": {
+        "Near_seal": {
+          "tier": "Near",
+          "role": "seal",
+          "mesh_path": "Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_seal_Near.obj",
+          "material_path": "Map001/Props/B-STREET_SIGN-001/materials/MAT_Vellwick_seal.tres",
+          "exact_source_sha256": "0505d02a26a86fa288f346ae9a481d1c75ad96763a4b73d22495559a6e7db6e6",
+          "expected_triangles": 1664,
+          "expected_local_min_m": [
+            -0.391,
+            -0.087,
+            0.0
+          ],
+          "expected_local_max_m": [
+            0.391,
+            0.087,
+            0.022
+          ],
+          "expected_source_native_uv_min": [
+            -1.15,
+            0.835294
+          ],
+          "expected_source_native_uv_max": [
+            5.0,
+            1.164706
+          ],
+          "original_source_uv_zero_area_triangles": 0,
+          "uv_policy": "original_registered_tiled_extent",
+          "expected_source_component_groups": 3
+        },
+        "Near_paint": {
+          "tier": "Near",
+          "role": "paint",
+          "mesh_path": "Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_paint_Near.obj",
+          "material_path": "Map001/Props/B-STREET_SIGN-001/materials/MAT_Vellwick_paint.tres",
+          "exact_source_sha256": "8d30be6a35f0106aafd10156802f53693bce43a8dbf832a5ff2b4f324c0be629",
+          "expected_triangles": 1248,
+          "expected_local_min_m": [
+            -0.395,
+            -0.092,
+            0.003
+          ],
+          "expected_local_max_m": [
+            0.395,
+            0.092,
+            0.015
+          ],
+          "expected_source_native_uv_min": [
+            -1.161765,
+            0.729412
+          ],
+          "expected_source_native_uv_max": [
+            1.161765,
+            1.270588
+          ],
+          "original_source_uv_zero_area_triangles": 0,
+          "uv_policy": "original_registered_tiled_extent",
+          "expected_source_component_groups": 3
+        },
+        "Near_zinc": {
+          "tier": "Near",
+          "role": "zinc",
+          "mesh_path": "Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_zinc_Near.obj",
+          "material_path": "Map001/Props/B-STREET_SIGN-001/materials/MAT_Vellwick_zinc.tres",
+          "exact_source_sha256": "68fa0e3eea609c048af7c556f121c0bccdb3a72111928062e7464198c475a05e",
+          "expected_triangles": 2552,
+          "expected_local_min_m": [
+            -0.3756,
+            -0.102,
+            0.01
+          ],
+          "expected_local_max_m": [
+            0.3756,
+            0.102,
+            0.028
+          ],
+          "expected_source_native_uv_min": [
+            -1.104706,
+            0.780083
+          ],
+          "expected_source_native_uv_max": [
+            5.0,
+            1.116471
+          ],
+          "original_source_uv_zero_area_triangles": 0,
+          "uv_policy": "original_registered_tiled_extent",
+          "expected_source_component_groups": 5
+        },
+        "Near_face": {
+          "tier": "Near",
+          "role": "face",
+          "mesh_path": "Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_face_Near.obj",
+          "material_path": "Map001/Props/B-STREET_SIGN-001/materials/MAT_Vellwick_face.tres",
+          "exact_source_sha256": "6a3ff008bd07368f0903698cfce37caa318cd729163da3c89ba09f5b5d13579b",
+          "expected_triangles": 416,
+          "expected_local_min_m": [
+            -0.336,
+            -0.084,
+            0.013
+          ],
+          "expected_local_max_m": [
+            0.336,
+            0.084,
+            0.024
+          ],
+          "expected_source_native_uv_min": [
+            0.0,
+            0.0
+          ],
+          "expected_source_native_uv_max": [
+            1.0,
+            1.0
+          ],
+          "original_source_uv_zero_area_triangles": 104,
+          "uv_policy": "graphic_unit_square_with_inherited_degenerate_edge_debt",
+          "expected_source_component_groups": 1
+        },
+        "Far_seal": {
+          "tier": "Far",
+          "role": "seal",
+          "mesh_path": "Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_seal_Far.obj",
+          "material_path": "Map001/Props/B-STREET_SIGN-001/materials/MAT_Vellwick_seal.tres",
+          "exact_source_sha256": "2d79f33f66b1e267056ad294320c8522da21f978c20767b5dd8de7b981d67dfe",
+          "expected_triangles": 896,
+          "expected_local_min_m": [
+            -0.391,
+            -0.087,
+            0.0
+          ],
+          "expected_local_max_m": [
+            0.391,
+            0.087,
+            0.022
+          ],
+          "expected_source_native_uv_min": [
+            -1.15,
+            0.835294
+          ],
+          "expected_source_native_uv_max": [
+            5.0,
+            1.164706
+          ],
+          "original_source_uv_zero_area_triangles": 0,
+          "uv_policy": "original_registered_tiled_extent",
+          "expected_source_component_groups": 3
+        },
+        "Far_paint": {
+          "tier": "Far",
+          "role": "paint",
+          "mesh_path": "Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_paint_Far.obj",
+          "material_path": "Map001/Props/B-STREET_SIGN-001/materials/MAT_Vellwick_paint.tres",
+          "exact_source_sha256": "a85505f8b3d52ce6a5896661aadee52512144e18abc3563c61e398fc644772c8",
+          "expected_triangles": 672,
+          "expected_local_min_m": [
+            -0.395,
+            -0.092,
+            0.003
+          ],
+          "expected_local_max_m": [
+            0.395,
+            0.092,
+            0.015
+          ],
+          "expected_source_native_uv_min": [
+            -1.156471,
+            0.729412
+          ],
+          "expected_source_native_uv_max": [
+            1.156471,
+            1.270588
+          ],
+          "original_source_uv_zero_area_triangles": 0,
+          "uv_policy": "original_registered_tiled_extent",
+          "expected_source_component_groups": 3
+        },
+        "Far_zinc": {
+          "tier": "Far",
+          "role": "zinc",
+          "mesh_path": "Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_zinc_Far.obj",
+          "material_path": "Map001/Props/B-STREET_SIGN-001/materials/MAT_Vellwick_zinc.tres",
+          "exact_source_sha256": "fd185753c191322bbe5335fbbe165d81ee1d533f641d859ce62f839d7d8d7c95",
+          "expected_triangles": 856,
+          "expected_local_min_m": [
+            -0.375326,
+            -0.102,
+            0.01
+          ],
+          "expected_local_max_m": [
+            0.375326,
+            0.102,
+            0.028
+          ],
+          "expected_source_native_uv_min": [
+            -1.1039,
+            0.790821
+          ],
+          "expected_source_native_uv_max": [
+            5.0,
+            1.116471
+          ],
+          "original_source_uv_zero_area_triangles": 0,
+          "uv_policy": "original_registered_tiled_extent",
+          "expected_source_component_groups": 5
+        },
+        "Far_face": {
+          "tier": "Far",
+          "role": "face",
+          "mesh_path": "Map001/Props/B-STREET_SIGN-001/meshes/SM_Vellwick_face_Far.obj",
+          "material_path": "Map001/Props/B-STREET_SIGN-001/materials/MAT_Vellwick_face.tres",
+          "exact_source_sha256": "cb1ec0bba2eb09b682c052f8c8dea6f3eb24acb473a37ec25576ac7f8475d0f9",
+          "expected_triangles": 224,
+          "expected_local_min_m": [
+            -0.336,
+            -0.084,
+            0.013
+          ],
+          "expected_local_max_m": [
+            0.336,
+            0.084,
+            0.024
+          ],
+          "expected_source_native_uv_min": [
+            0.0,
+            0.0
+          ],
+          "expected_source_native_uv_max": [
+            1.0,
+            1.0
+          ],
+          "original_source_uv_zero_area_triangles": 56,
+          "uv_policy": "graphic_unit_square_with_inherited_degenerate_edge_debt",
+          "expected_source_component_groups": 1
+        }
+      },
+      "original_geometry_receipt_sha256": "373e42fbfebb00d4d41c0a29e013f2f9faa924be996e7ab63b4b1dfa083b5a04",
+      "original_native_receipt_sha256": "3b88d43acdf84c38476bc603615be20c424bd4c601bb2ce764396cd8eb79114e",
+      "original_native_receipt_passed": 97,
+      "original_source_handoff_sha256": "5b448dd7381e57dabb84d89feef77b4a151bb2414d16e8d95f28fdde228fbac0"
+    },
+    {
+      "family_interface": "grade_y0_independent_base_flange",
+      "lod": [
+        [
+          0,
+          9
+        ],
+        [
+          9,
+          75
+        ]
+      ],
+      "collision_shapes": 12,
+      "print_size": [
+        1024,
+        1600
+      ],
+      "seat_role": "cast",
+      "seat_axis": 1,
+      "seat_points": [
+        [
+          -0.076,
+          0,
+          -0.062
+        ],
+        [
+          -0.029,
+          0,
+          0.059
+        ],
+        [
+          0.031,
+          0,
+          -0.062
+        ],
+        [
+          0.074,
+          0,
+          0.059
+        ]
+      ],
+      "negative_shift_m": 0.025,
+      "distinct_probes": [
+        {
+          "name": "actual square post",
+          "role": "cast",
+          "start": [
+            0.13,
+            0.79,
+            0.005
+          ],
+          "end": [
+            0,
+            0.79,
+            0.005
+          ],
+          "axis": 0,
+          "range": [
+            0.034,
+            0.036
+          ]
+        },
+        {
+          "name": "actual independent base sleeve",
+          "role": "cast",
+          "start": [
+            0.14,
+            0.075,
+            0.006
+          ],
+          "end": [
+            0,
+            0.075,
+            0.006
+          ],
+          "axis": 0,
+          "range": [
+            0.052,
+            0.06
+          ]
+        },
+        {
+          "name": "inset enamel plane",
+          "role": "face",
+          "start": [
+            0.018,
+            1.555,
+            0.105
+          ],
+          "end": [
+            0.018,
+            1.555,
+            0.049
+          ],
+          "axis": 2,
+          "range": [
+            0.0674,
+            0.0686
+          ]
+        }
+      ],
+      "asset_id": "B-STREET_SIGN-002",
+      "name": "canalwalk",
+      "scene_path": "Map001/Props/B-STREET_SIGN-002/PF_CanalWalkDistrictMarker.tscn",
+      "collision": {
+        "body_path": "StaticCollision",
+        "layer": 1,
+        "mask": 1,
+        "shape_types": {
+          "Shape_Grade_Seated_Cast_Base_Flange": "ConvexPolygonShape3D",
+          "Shape_Rounded_Square_Single_Post": "ConvexPolygonShape3D",
+          "Shape_Separate_Rounded_Base_Sleeve": "ConcavePolygonShape3D",
+          "Shape_Separate_Formed_Top_Cap": "ConvexPolygonShape3D",
+          "Shape_Rounded_Mount_Collar_0": "ConcavePolygonShape3D",
+          "Shape_Independent_Forward_Plaque_Seat_0": "ConvexPolygonShape3D",
+          "Shape_Rounded_Mount_Collar_1": "ConcavePolygonShape3D",
+          "Shape_Independent_Forward_Plaque_Seat_1": "ConvexPolygonShape3D",
+          "Shape_Pressed_Rear_Sign_Backing": "ConvexPolygonShape3D",
+          "Shape_Continuous_Thin_Returned_Plaque_Edge": "ConcavePolygonShape3D",
+          "Shape_Inset_Continuous_Dark_Face_Seat": "ConcavePolygonShape3D",
+          "Shape_Original_Fictional_Directional_Enamel_Plate": "ConvexPolygonShape3D"
+        }
+      },
+      "roles": {
+        "Near_cast": {
+          "tier": "Near",
+          "role": "cast",
+          "mesh_path": "Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_cast_Near.obj",
+          "material_path": "Map001/Props/B-STREET_SIGN-002/materials/MAT_CanalWalk_cast.tres",
+          "exact_source_sha256": "6842f7931a91c478e1c0072cfcf28f77e307af709145df424f9c0bcc9d6554a5",
+          "expected_triangles": 2816,
+          "expected_local_min_m": [
+            -0.207,
+            0.0,
+            -0.109
+          ],
+          "expected_local_max_m": [
+            0.207,
+            1.916,
+            0.109
+          ],
+          "expected_source_native_uv_min": [
+            -0.645674,
+            -5.179541
+          ],
+          "expected_source_native_uv_max": [
+            1.0,
+            1.340625
+          ],
+          "original_source_uv_zero_area_triangles": 0,
+          "uv_policy": "original_registered_tiled_extent",
+          "expected_source_component_groups": 6
+        },
+        "Near_zinc": {
+          "tier": "Near",
+          "role": "zinc",
+          "mesh_path": "Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_zinc_Near.obj",
+          "material_path": "Map001/Props/B-STREET_SIGN-002/materials/MAT_CanalWalk_zinc.tres",
+          "exact_source_sha256": "26e5a6eabd0d13bbb41f3c0cc7ed25646d16319e28903c0ba6118d05ad8603e4",
+          "expected_triangles": 4408,
+          "expected_local_min_m": [
+            -0.212,
+            0.023,
+            -0.082
+          ],
+          "expected_local_max_m": [
+            0.212,
+            1.927,
+            0.082
+          ],
+          "expected_source_native_uv_min": [
+            -0.284375,
+            -4.205625
+          ],
+          "expected_source_native_uv_max": [
+            7.0,
+            1.25625
+          ],
+          "original_source_uv_zero_area_triangles": 0,
+          "uv_policy": "original_registered_tiled_extent",
+          "expected_source_component_groups": 12
+        },
+        "Near_seal": {
+          "tier": "Near",
+          "role": "seal",
+          "mesh_path": "Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_seal_Near.obj",
+          "material_path": "Map001/Props/B-STREET_SIGN-002/materials/MAT_CanalWalk_seal.tres",
+          "exact_source_sha256": "c028ab99ca9defa3b4c0a5f5a73ef774391087c5e9eda188eeecaea50fed280b",
+          "expected_triangles": 704,
+          "expected_local_min_m": [
+            -0.205,
+            1.17,
+            0.056
+          ],
+          "expected_local_max_m": [
+            0.205,
+            1.81,
+            0.066
+          ],
+          "expected_source_native_uv_min": [
+            0.0,
+            0.882112
+          ],
+          "expected_source_native_uv_max": [
+            6.0,
+            1.0
+          ],
+          "original_source_uv_zero_area_triangles": 0,
+          "uv_policy": "original_registered_tiled_extent",
+          "expected_source_component_groups": 1
+        },
+        "Near_face": {
+          "tier": "Near",
+          "role": "face",
+          "mesh_path": "Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_face_Near.obj",
+          "material_path": "Map001/Props/B-STREET_SIGN-002/materials/MAT_CanalWalk_face.tres",
+          "exact_source_sha256": "7e42ae33e174f9d0bca71fef72eed8dd0bd06d52e317e48b1b50326a4ee267f4",
+          "expected_triangles": 352,
+          "expected_local_min_m": [
+            -0.203,
+            1.172,
+            0.057
+          ],
+          "expected_local_max_m": [
+            0.203,
+            1.808,
+            0.068
+          ],
+          "expected_source_native_uv_min": [
+            0.0,
+            0.0
+          ],
+          "expected_source_native_uv_max": [
+            1.0,
+            1.0
+          ],
+          "original_source_uv_zero_area_triangles": 88,
+          "uv_policy": "graphic_unit_square_with_inherited_degenerate_edge_debt",
+          "expected_source_component_groups": 1
+        },
+        "Far_cast": {
+          "tier": "Far",
+          "role": "cast",
+          "mesh_path": "Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_cast_Far.obj",
+          "material_path": "Map001/Props/B-STREET_SIGN-002/materials/MAT_CanalWalk_cast.tres",
+          "exact_source_sha256": "f5951d9f8c22842fdfa769b386c1df4eb48831c1b6abb31e1dec530ab2d2fd69",
+          "expected_triangles": 1536,
+          "expected_local_min_m": [
+            -0.207,
+            0.0,
+            -0.109
+          ],
+          "expected_local_max_m": [
+            0.207,
+            1.916,
+            0.109
+          ],
+          "expected_source_native_uv_min": [
+            -0.646875,
+            -5.170414
+          ],
+          "expected_source_native_uv_max": [
+            1.0,
+            1.340625
+          ],
+          "original_source_uv_zero_area_triangles": 0,
+          "uv_policy": "original_registered_tiled_extent",
+          "expected_source_component_groups": 6
+        },
+        "Far_zinc": {
+          "tier": "Far",
+          "role": "zinc",
+          "mesh_path": "Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_zinc_Far.obj",
+          "material_path": "Map001/Props/B-STREET_SIGN-002/materials/MAT_CanalWalk_zinc.tres",
+          "exact_source_sha256": "a79a39656b5f5792db89e86f09ace9a64aa3a73bad24a79aabb17c3ff3c767c7",
+          "expected_triangles": 1920,
+          "expected_local_min_m": [
+            -0.212,
+            0.023,
+            -0.082
+          ],
+          "expected_local_max_m": [
+            0.212,
+            1.927,
+            0.082
+          ],
+          "expected_source_native_uv_min": [
+            -0.282998,
+            -4.205625
+          ],
+          "expected_source_native_uv_max": [
+            7.0,
+            1.25625
+          ],
+          "original_source_uv_zero_area_triangles": 0,
+          "uv_policy": "original_registered_tiled_extent",
+          "expected_source_component_groups": 12
+        },
+        "Far_seal": {
+          "tier": "Far",
+          "role": "seal",
+          "mesh_path": "Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_seal_Far.obj",
+          "material_path": "Map001/Props/B-STREET_SIGN-002/materials/MAT_CanalWalk_seal.tres",
+          "exact_source_sha256": "0d2c0bcad710b0884a341b088f9f4ac7616565da2124e0ba338922eac878701d",
+          "expected_triangles": 384,
+          "expected_local_min_m": [
+            -0.205,
+            1.17,
+            0.056
+          ],
+          "expected_local_max_m": [
+            0.205,
+            1.81,
+            0.066
+          ],
+          "expected_source_native_uv_min": [
+            0.0,
+            0.883189
+          ],
+          "expected_source_native_uv_max": [
+            6.0,
+            1.0
+          ],
+          "original_source_uv_zero_area_triangles": 0,
+          "uv_policy": "original_registered_tiled_extent",
+          "expected_source_component_groups": 1
+        },
+        "Far_face": {
+          "tier": "Far",
+          "role": "face",
+          "mesh_path": "Map001/Props/B-STREET_SIGN-002/meshes/SM_CanalWalk_face_Far.obj",
+          "material_path": "Map001/Props/B-STREET_SIGN-002/materials/MAT_CanalWalk_face.tres",
+          "exact_source_sha256": "80a8ee96b2a376d093f8792904c198fc1acf81403f24f11dc29afcc74e40e8d0",
+          "expected_triangles": 192,
+          "expected_local_min_m": [
+            -0.203,
+            1.172,
+            0.057
+          ],
+          "expected_local_max_m": [
+            0.203,
+            1.808,
+            0.068
+          ],
+          "expected_source_native_uv_min": [
+            0.0,
+            0.0
+          ],
+          "expected_source_native_uv_max": [
+            1.0,
+            1.0
+          ],
+          "original_source_uv_zero_area_triangles": 48,
+          "uv_policy": "graphic_unit_square_with_inherited_degenerate_edge_debt",
+          "expected_source_component_groups": 1
+        }
+      },
+      "original_geometry_receipt_sha256": "eb4f820422a22e82e732c24679bbe0e53d129dc2a6a9e4e4703ca6f359aa4dd7",
+      "original_native_receipt_sha256": "c20bd9c080175d6db5ddc5816f76d23fff47ca9cf311d4e5a77ab8840386d9ab",
+      "original_native_receipt_passed": 103,
+      "original_source_handoff_sha256": "479cc18e80d5cd781d1497b4f586c766ec5b240aa656d5fa04364bfaa88da0f2"
+    },
+    {
+      "family_interface": "wall_plane_z0_central_pad_circle",
+      "lod": [
+        [
+          0,
+          8
+        ],
+        [
+          8,
+          70
+        ]
+      ],
+      "collision_shapes": 8,
+      "print_size": [
+        1024,
+        1024
+      ],
+      "seat_role": "seal",
+      "seat_axis": 2,
+      "seat_points": [
+        [
+          -0.044,
+          -0.105,
+          0
+        ],
+        [
+          -0.016,
+          -0.042,
+          0
+        ],
+        [
+          0.016,
+          0.043,
+          0
+        ],
+        [
+          0.044,
+          0.105,
+          0
+        ]
+      ],
+      "negative_shift_m": 0.04,
+      "distinct_probes": [
+        {
+          "name": "actual inset disk plane",
+          "role": "face",
+          "start": [
+            0.013,
+            0.065,
+            0.095
+          ],
+          "end": [
+            0.013,
+            0.065,
+            0.015
+          ],
+          "axis": 2,
+          "range": [
+            0.0474,
+            0.0486
+          ]
+        },
+        {
+          "name": "cast circular raised border",
+          "role": "zinc",
+          "start": [
+            0.16236052175945584,
+            0.15140363593387465,
+            0.1
+          ],
+          "end": [
+            0.16236052175945584,
+            0.15140363593387465,
+            0.015
+          ],
+          "axis": 2,
+          "range": [
+            0.057,
+            0.064
+          ]
+        }
+      ],
+      "distinct_role_z_span_m": {
+        "role": "emblem",
+        "min": 0.0085,
+        "max": 0.0091
+      },
+      "asset_id": "B-STREET_SIGN-003",
+      "name": "meregate",
+      "scene_path": "Map001/Props/B-STREET_SIGN-003/PF_MeregateFictionalCivicSeal.tscn",
+      "collision": {
+        "body_path": "StaticCollision",
+        "layer": 1,
+        "mask": 1,
+        "shape_types": {
+          "Shape_Wall_Contact_Pad": "ConvexPolygonShape3D",
+          "Shape_Independent_Cast_Wall_Mount": "ConvexPolygonShape3D",
+          "Shape_Separate_Standoff_Block_0": "ConvexPolygonShape3D",
+          "Shape_Separate_Standoff_Block_1": "ConvexPolygonShape3D",
+          "Shape_Circular_Pressed_Backplate": "ConvexPolygonShape3D",
+          "Shape_Continuous_Cast_Bevelled_Perimeter": "ConcavePolygonShape3D",
+          "Shape_Physically_Recessed_Perimeter_Gasket": "ConcavePolygonShape3D",
+          "Shape_Separate_Circular_Enamel_Disk": "ConvexPolygonShape3D"
+        }
+      },
+      "roles": {
+        "Near_seal": {
+          "tier": "Near",
+          "role": "seal",
+          "mesh_path": "Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_seal_Near.obj",
+          "material_path": "Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_seal.tres",
+          "exact_source_sha256": "0418e81489f025fb4a1ec2837b9cfb2d8f6e4955d549cfefe79cdce38bf2babb",
+          "expected_triangles": 1408,
+          "expected_local_min_m": [
+            -0.221,
+            -0.221,
+            0.0
+          ],
+          "expected_local_max_m": [
+            0.221,
+            0.221,
+            0.047
+          ],
+          "expected_source_native_uv_min": [
+            -0.253571,
+            0.514286
+          ],
+          "expected_source_native_uv_max": [
+            4.0,
+            1.485714
+          ],
+          "original_source_uv_zero_area_triangles": 0,
+          "uv_policy": "original_registered_tiled_extent",
+          "expected_source_component_groups": 2
+        },
+        "Near_paint": {
+          "tier": "Near",
+          "role": "paint",
+          "mesh_path": "Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_paint_Near.obj",
+          "material_path": "Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_paint.tres",
+          "exact_source_sha256": "d65fcf39836f476c7d237c5e076c5232b30ce96800b38b29784f82a758f52f5b",
+          "expected_triangles": 1504,
+          "expected_local_min_m": [
+            -0.221,
+            -0.221,
+            0.002
+          ],
+          "expected_local_max_m": [
+            0.221,
+            0.221,
+            0.04
+          ],
+          "expected_source_native_uv_min": [
+            -0.789286,
+            0.21071399999999996
+          ],
+          "expected_source_native_uv_max": [
+            0.789286,
+            1.7892860000000002
+          ],
+          "original_source_uv_zero_area_triangles": 0,
+          "uv_policy": "original_registered_tiled_extent",
+          "expected_source_component_groups": 4
+        },
+        "Near_zinc": {
+          "tier": "Near",
+          "role": "zinc",
+          "mesh_path": "Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_zinc_Near.obj",
+          "material_path": "Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_zinc.tres",
+          "exact_source_sha256": "7bcdae5d6333faa59fa1dd90bcb94dc6b5ab5c652382598e9714908677e8adaa",
+          "expected_triangles": 2720,
+          "expected_local_min_m": [
+            -0.234,
+            -0.234,
+            0.011
+          ],
+          "expected_local_max_m": [
+            0.234,
+            0.234,
+            0.062
+          ],
+          "expected_source_native_uv_min": [
+            -0.192857,
+            0.610714
+          ],
+          "expected_source_native_uv_max": [
+            4.0,
+            1.389286
+          ],
+          "original_source_uv_zero_area_triangles": 0,
+          "uv_policy": "original_registered_tiled_extent",
+          "expected_source_component_groups": 5
+        },
+        "Near_face": {
+          "tier": "Near",
+          "role": "face",
+          "mesh_path": "Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_face_Near.obj",
+          "material_path": "Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_face.tres",
+          "exact_source_sha256": "df9647381e17cce55fcdea8b59d3fe97e01d3f8b529f469c069015b03c09ff84",
+          "expected_triangles": 640,
+          "expected_local_min_m": [
+            -0.217,
+            -0.217,
+            0.038
+          ],
+          "expected_local_max_m": [
+            0.217,
+            0.217,
+            0.048
+          ],
+          "expected_source_native_uv_min": [
+            0.0,
+            0.0
+          ],
+          "expected_source_native_uv_max": [
+            1.0,
+            1.0
+          ],
+          "original_source_uv_zero_area_triangles": 160,
+          "uv_policy": "graphic_unit_square_with_inherited_degenerate_edge_debt",
+          "expected_source_component_groups": 1
+        },
+        "Near_emblem": {
+          "tier": "Near",
+          "role": "emblem",
+          "mesh_path": "Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_emblem_Near.obj",
+          "material_path": "Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_emblem.tres",
+          "exact_source_sha256": "831b2e84a7c641dc6628e83e933476d0f3aafe70729b4aa4e1a4a73fb3bbcd97",
+          "expected_triangles": 1800,
+          "expected_local_min_m": [
+            -0.096001,
+            -0.054,
+            0.0441
+          ],
+          "expected_local_max_m": [
+            0.096001,
+            0.054,
+            0.0529
+          ],
+          "expected_source_native_uv_min": [
+            -0.342862,
+            0.811449
+          ],
+          "expected_source_native_uv_max": [
+            0.342862,
+            1.188551
+          ],
+          "original_source_uv_zero_area_triangles": 0,
+          "uv_policy": "original_registered_tiled_extent",
+          "expected_source_component_groups": 3
+        },
+        "Far_seal": {
+          "tier": "Far",
+          "role": "seal",
+          "mesh_path": "Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_seal_Far.obj",
+          "material_path": "Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_seal.tres",
+          "exact_source_sha256": "6ed2bc0f62afa1620630e31d441e6bc089163a5464864f98622a14eea7d2d3fb",
+          "expected_triangles": 752,
+          "expected_local_min_m": [
+            -0.221,
+            -0.221,
+            0.0
+          ],
+          "expected_local_max_m": [
+            0.221,
+            0.221,
+            0.047
+          ],
+          "expected_source_native_uv_min": [
+            -0.253571,
+            0.514286
+          ],
+          "expected_source_native_uv_max": [
+            4.0,
+            1.485714
+          ],
+          "original_source_uv_zero_area_triangles": 0,
+          "uv_policy": "original_registered_tiled_extent",
+          "expected_source_component_groups": 2
+        },
+        "Far_paint": {
+          "tier": "Far",
+          "role": "paint",
+          "mesh_path": "Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_paint_Far.obj",
+          "material_path": "Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_paint.tres",
+          "exact_source_sha256": "ca2de618a0d78ad86f17f798ee36f45ff48a90f98440e1339c7ec911e0d1c356",
+          "expected_triangles": 896,
+          "expected_local_min_m": [
+            -0.221,
+            -0.221,
+            0.002
+          ],
+          "expected_local_max_m": [
+            0.221,
+            0.221,
+            0.04
+          ],
+          "expected_source_native_uv_min": [
+            -0.789286,
+            0.21071399999999996
+          ],
+          "expected_source_native_uv_max": [
+            0.789286,
+            1.7892860000000002
+          ],
+          "original_source_uv_zero_area_triangles": 0,
+          "uv_policy": "original_registered_tiled_extent",
+          "expected_source_component_groups": 4
+        },
+        "Far_zinc": {
+          "tier": "Far",
+          "role": "zinc",
+          "mesh_path": "Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_zinc_Far.obj",
+          "material_path": "Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_zinc.tres",
+          "exact_source_sha256": "208a27a5167ec7f5971d89b2591fd16ace3b0cf58a0226db766810b7b5a26bdf",
+          "expected_triangles": 1360,
+          "expected_local_min_m": [
+            -0.234,
+            -0.234,
+            0.011
+          ],
+          "expected_local_max_m": [
+            0.234,
+            0.234,
+            0.062
+          ],
+          "expected_source_native_uv_min": [
+            -0.191459,
+            0.610714
+          ],
+          "expected_source_native_uv_max": [
+            4.0,
+            1.389286
+          ],
+          "original_source_uv_zero_area_triangles": 0,
+          "uv_policy": "original_registered_tiled_extent",
+          "expected_source_component_groups": 5
+        },
+        "Far_face": {
+          "tier": "Far",
+          "role": "face",
+          "mesh_path": "Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_face_Far.obj",
+          "material_path": "Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_face.tres",
+          "exact_source_sha256": "6944237c9ed6ebf50d8381c5e47213da72322e27b49d1262b996a2eafab9f133",
+          "expected_triangles": 320,
+          "expected_local_min_m": [
+            -0.217,
+            -0.217,
+            0.038
+          ],
+          "expected_local_max_m": [
+            0.217,
+            0.217,
+            0.048
+          ],
+          "expected_source_native_uv_min": [
+            0.0,
+            0.0
+          ],
+          "expected_source_native_uv_max": [
+            1.0,
+            1.0
+          ],
+          "original_source_uv_zero_area_triangles": 80,
+          "uv_policy": "graphic_unit_square_with_inherited_degenerate_edge_debt",
+          "expected_source_component_groups": 1
+        },
+        "Far_emblem": {
+          "tier": "Far",
+          "role": "emblem",
+          "mesh_path": "Map001/Props/B-STREET_SIGN-003/meshes/SM_Meregate_emblem_Far.obj",
+          "material_path": "Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_emblem.tres",
+          "exact_source_sha256": "874869fed0e1835129f4748cf81dc201bc38312ab1351bd952f87db377161ee8",
+          "expected_triangles": 624,
+          "expected_local_min_m": [
+            -0.096001,
+            -0.054,
+            0.0441
+          ],
+          "expected_local_max_m": [
+            0.096001,
+            0.054,
+            0.0529
+          ],
+          "expected_source_native_uv_min": [
+            -0.342862,
+            0.815674
+          ],
+          "expected_source_native_uv_max": [
+            0.342862,
+            1.183443
+          ],
+          "original_source_uv_zero_area_triangles": 0,
+          "uv_policy": "original_registered_tiled_extent",
+          "expected_source_component_groups": 3
+        }
+      },
+      "original_geometry_receipt_sha256": "a6c7b853964f367ce47152e5604d38cb2b4c176dc7d18e28c72f603d71201b4f",
+      "original_native_receipt_sha256": "a693358accfccddff93d9e2e49aa140a3cc8f632db50a859dc9221ee4dc39d8e",
+      "original_native_receipt_passed": 103,
+      "original_source_handoff_sha256": "5a0e36c88853437e0cdd01c25509314a2dbd7f1318b3d59453c278d7daea928a"
+    }
+  ],
+  "architecture_future_interfaces_note": "Profile adapter supports primary seat plane and world direct ray/typed shape checks. Architecture paired socket section endpoint plane/UV phase and actual receiver tests remain separate specialized gates, not auto-passed."
+}

@@ -1,0 +1,172 @@
+{
+  "scope": "Measured same exact imported source host/cache, cold process startups and native geometry validation; source import prerequisite measured separately, not a demonstrated cold import speedup. Same helper/asset results and individual checks; no visual, target GPU or specialized receiver claim.",
+  "engine": "4.8-stable (official)",
+  "exact_source_fixture_path_count": 114,
+  "exact_source_fixture_bytes": 13017079,
+  "single_fixture_import_prereq_wall_sec": 7.16986705599993,
+  "run_observations": [
+    {
+      "cycle": 1,
+      "mode": "singles",
+      "selected": "B-STREET_SIGN-001",
+      "wall_seconds": 0.34830549800244626,
+      "result_file": "1-singles-B-STREET_SIGN-001.json",
+      "exit_status": 0,
+      "asset_checks_total": 129,
+      "failed_total": 0,
+      "distinct_geometry_signatures_count": 1,
+      "actual_result_sha256": "c9b26fcec880ca8612869c4d4981b7cbc9d78e0112485f5c1aaa0e7c1bde554c"
+    },
+    {
+      "cycle": 1,
+      "mode": "singles",
+      "selected": "B-STREET_SIGN-002",
+      "wall_seconds": 0.45035254600225016,
+      "result_file": "1-singles-B-STREET_SIGN-002.json",
+      "exit_status": 0,
+      "asset_checks_total": 133,
+      "failed_total": 0,
+      "distinct_geometry_signatures_count": 1,
+      "actual_result_sha256": "5d9628f980653e8b4580b9501f637da4debfbf13b4fed407feec16c4214635e0"
+    },
+    {
+      "cycle": 1,
+      "mode": "singles",
+      "selected": "B-STREET_SIGN-003",
+      "wall_seconds": 0.3557621410000138,
+      "result_file": "1-singles-B-STREET_SIGN-003.json",
+      "exit_status": 0,
+      "asset_checks_total": 152,
+      "failed_total": 0,
+      "distinct_geometry_signatures_count": 1,
+      "actual_result_sha256": "a790761dff380a432c4769f44f09283f9cd5ec73e46eabacd15521bb0af96cb5"
+    },
+    {
+      "cycle": 1,
+      "mode": "batch",
+      "selected": "all",
+      "wall_seconds": 0.5320579190010903,
+      "result_file": "1-batch-all.json",
+      "exit_status": 0,
+      "asset_checks_total": 414,
+      "failed_total": 0,
+      "distinct_geometry_signatures_count": 3,
+      "actual_result_sha256": "1e409860e72f46183edc899f99b61d7e153c0864731cf167957c6d0b219d054d"
+    },
+    {
+      "cycle": 2,
+      "mode": "batch",
+      "selected": "all",
+      "wall_seconds": 0.5351251569954911,
+      "result_file": "2-batch-all.json",
+      "exit_status": 0,
+      "asset_checks_total": 414,
+      "failed_total": 0,
+      "distinct_geometry_signatures_count": 3,
+      "actual_result_sha256": "39a7dc8de6a87b3a6c0a46e4c2e7520e64dc70a57062fdfa892a15218d169b09"
+    },
+    {
+      "cycle": 2,
+      "mode": "singles",
+      "selected": "B-STREET_SIGN-001",
+      "wall_seconds": 0.3469084730022587,
+      "result_file": "2-singles-B-STREET_SIGN-001.json",
+      "exit_status": 0,
+      "asset_checks_total": 129,
+      "failed_total": 0,
+      "distinct_geometry_signatures_count": 1,
+      "actual_result_sha256": "4e0c7393fc0cfe5519432c76a701a01ad1223495acb53bdd5314cc75822ed818"
+    },
+    {
+      "cycle": 2,
+      "mode": "singles",
+      "selected": "B-STREET_SIGN-002",
+      "wall_seconds": 0.5074207260040566,
+      "result_file": "2-singles-B-STREET_SIGN-002.json",
+      "exit_status": 0,
+      "asset_checks_total": 133,
+      "failed_total": 0,
+      "distinct_geometry_signatures_count": 1,
+      "actual_result_sha256": "6c03696984e942c27fbec50b31c7417609f6ceab00efdc5bc6bfdc6937cdf124"
+    },
+    {
+      "cycle": 2,
+      "mode": "singles",
+      "selected": "B-STREET_SIGN-003",
+      "wall_seconds": 0.34703121799975634,
+      "result_file": "2-singles-B-STREET_SIGN-003.json",
+      "exit_status": 0,
+      "asset_checks_total": 152,
+      "failed_total": 0,
+      "distinct_geometry_signatures_count": 1,
+      "actual_result_sha256": "34960826f07eea89af3a2fa80f2992b31935400f4d4d6852db07997e5503b089"
+    }
+  ],
+  "cycles": [
+    {
+      "cycle": 1,
+      "singles_wall_seconds": 1.1544201850047102,
+      "batch_wall_seconds": 0.5320579190010903,
+      "observed_batch_vs_singles_wall_ratio": 0.4608875744830462,
+      "same_asset_output_exact_except_timing": true,
+      "asset_count": 3
+    },
+    {
+      "cycle": 2,
+      "singles_wall_seconds": 1.2013604170060717,
+      "batch_wall_seconds": 0.5351251569954911,
+      "observed_batch_vs_singles_wall_ratio": 0.44543265236679314,
+      "same_asset_output_exact_except_timing": true,
+      "asset_count": 3
+    }
+  ],
+  "actual_all_single_and_batch_per_asset_data_exact_except_timing": true,
+  "actual_candidate_geometry_checks_per_family": 414,
+  "actual_candidate_geometry_fails_per_family": 0,
+  "actual_distinct_geometry_signatures_count": 3,
+  "quality_debt_records": {
+    "B-STREET_SIGN-001": [
+      {
+        "issue": "Inherited actual zero-area UV triangles; compatibility check not a repaired or quality-approved UV unwrap. Keep variation-specific art/normal review.",
+        "native_count": 104,
+        "original_source_count": 104.0,
+        "role": "Near_face"
+      },
+      {
+        "issue": "Inherited actual zero-area UV triangles; compatibility check not a repaired or quality-approved UV unwrap. Keep variation-specific art/normal review.",
+        "native_count": 56,
+        "original_source_count": 56.0,
+        "role": "Far_face"
+      }
+    ],
+    "B-STREET_SIGN-002": [
+      {
+        "issue": "Inherited actual zero-area UV triangles; compatibility check not a repaired or quality-approved UV unwrap. Keep variation-specific art/normal review.",
+        "native_count": 88,
+        "original_source_count": 88.0,
+        "role": "Near_face"
+      },
+      {
+        "issue": "Inherited actual zero-area UV triangles; compatibility check not a repaired or quality-approved UV unwrap. Keep variation-specific art/normal review.",
+        "native_count": 48,
+        "original_source_count": 48.0,
+        "role": "Far_face"
+      }
+    ],
+    "B-STREET_SIGN-003": [
+      {
+        "issue": "Inherited actual zero-area UV triangles; compatibility check not a repaired or quality-approved UV unwrap. Keep variation-specific art/normal review.",
+        "native_count": 160,
+        "original_source_count": 160.0,
+        "role": "Near_face"
+      },
+      {
+        "issue": "Inherited actual zero-area UV triangles; compatibility check not a repaired or quality-approved UV unwrap. Keep variation-specific art/normal review.",
+        "native_count": 80,
+        "original_source_count": 80.0,
+        "role": "Far_face"
+      }
+    ]
+  },
+  "other_specialized_receiver_art_lod_transition_gates_required": "Existing exact individual wall/grade receiver tests, direct registered socket joins, LOD silhouette/performance and visual QA are not replaced by this batch utility."
+}
