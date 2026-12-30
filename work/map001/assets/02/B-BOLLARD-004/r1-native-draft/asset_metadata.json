@@ -1,0 +1,72 @@
+{
+  "asset_id": "B-BOLLARD-004",
+  "display_name": "MerefordRoundedStonePlazaMarker",
+  "category": "B",
+  "subcategory": "bollard",
+  "baseline_candidate": true,
+  "current_status": "VALIDATING",
+  "integrated": false,
+  "producing_agent": "04 (Agent02 released, Agent05 no overlap, root assigned)",
+  "assignment_manifest_blob": "c7f3886a7b54f8fcf3af50edbf99002d27e0f1e7",
+  "description": "Original low round natural-stone plaza boundary marker with flat seated sole, broadly spherical closed sculpted solid and true irregular stone source relief. Not artwork torsion/fins, ordinary inert civic boundary prop, no vehicle barrier rating.",
+  "dimensions_m": [
+    0.44091389999999997,
+    0.4,
+    0.4384435
+  ],
+  "lod_triangles": {
+    "Near": 3456,
+    "Far": 896
+  },
+  "native_scene": "Map001/Props/B-BOLLARD-004/B-BOLLARD-004.tscn",
+  "material_source": "Exact original registered Poly Haven Worn Rock Natural01 CC0 Stone001 direct native PBR and exact source field grid",
+  "collision": "Real native source-derived convex static art proxy, sampled exact original Far positions, collision simplifies microrelief and flutes; no actual vehicle/security/barrier performance or engineering claim.",
+  "source_files": [
+    "author/layout.json",
+    "work/map001/supplemental/production/civic-cast-stone-markers-001/author/build.py"
+  ],
+  "validation": {
+    "actual_native_own_checks": 32,
+    "native_shared_original_receiver_checks": 2,
+    "actual_native_family_total": "98/98",
+    "actual_independent_candidate_control_own_checks": 22,
+    "actual_independent_family_total": "66/66",
+    "actual_grade_own_receiver_samples": 36,
+    "actual_grade_gap_minmax_mm": [
+      -0.480437741818274,
+      -0.367969365654114
+    ],
+    "actual_whole_body_native_envelope_samples": 354,
+    "selected_actual_original_D_SIDEWALK_001_fixture": [
+      1.65,
+      0.1,
+      -0.25
+    ],
+    "actual_common_Lod_anchor_count": 450,
+    "actual_common_native_relief_anchor_max_m": 0.0,
+    "actual_displacement_max_mm": {
+      "Near": 2.800094753014083,
+      "Far": 2.8000659972749355
+    },
+    "actual_fixed_native_grade_vertices": {
+      "Near": 65,
+      "Far": 33
+    },
+    "actual_source_features": {
+      "Near": {
+        "mid_to_upper_radius_ratio": 2.65173372772938
+      },
+      "Far": {
+        "mid_to_upper_radius_ratio": 2.6517306756842
+      }
+    }
+  },
+  "visual_quality_score": null,
+  "preview_paths": [],
+  "whole_visual_status": "HOLD: no optical/rendered visual review, visual score, GPU/frame-time, gameplay/map/final GLB or integration verification. No real safety-rated or functional barrier claim.",
+  "proof_paths": [
+    "work/map001/supplemental/production/civic-cast-stone-markers-001/proof/actual-native-marker-validation.json",
+    "work/map001/supplemental/production/civic-cast-stone-markers-001/proof/actual-independent-native-source-relief.json"
+  ],
+  "provenance": "Original decorative macro shape and authored relief amplitude using verified exact existing real CC0 source materials and source field; current canonical direct mat/field verified, original retained actual source receiver no LFS claim."
+}

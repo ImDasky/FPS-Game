@@ -1,0 +1,72 @@
+{
+  "asset_id": "B-BOLLARD-002",
+  "display_name": "BrackenwickTaperedSquareCastMarker",
+  "category": "B",
+  "subcategory": "bollard",
+  "baseline_candidate": true,
+  "current_status": "VALIDATING",
+  "integrated": false,
+  "producing_agent": "04 (Agent02 released, Agent05 no overlap, root assigned)",
+  "assignment_manifest_blob": "c7f3886a7b54f8fcf3af50edbf99002d27e0f1e7",
+  "description": "Original tall tapered square architectural cast-concrete civic boundary marker with individually modeled rounded plan corners, real stepped plinth, slightly tapering shaft and bevel crown. Not vehicle-rated, not a working safety device.",
+  "dimensions_m": [
+    0.238765,
+    0.82,
+    0.23866110000000001
+  ],
+  "lod_triangles": {
+    "Near": 2960,
+    "Far": 760
+  },
+  "native_scene": "Map001/Props/B-BOLLARD-002/B-BOLLARD-002.tscn",
+  "material_source": "Exact original Concrete040 registered CC0 and exact original Stonemere direct metric PBR",
+  "collision": "Real native source-derived convex static art proxy, sampled exact original Far positions, collision simplifies microrelief and flutes; no actual vehicle/security/barrier performance or engineering claim.",
+  "source_files": [
+    "author/layout.json",
+    "work/map001/supplemental/production/civic-cast-stone-markers-001/author/build.py"
+  ],
+  "validation": {
+    "actual_native_own_checks": 32,
+    "native_shared_original_receiver_checks": 2,
+    "actual_native_family_total": "98/98",
+    "actual_independent_candidate_control_own_checks": 22,
+    "actual_independent_family_total": "66/66",
+    "actual_grade_own_receiver_samples": 36,
+    "actual_grade_gap_minmax_mm": [
+      -0.480437741818274,
+      -0.367969365654114
+    ],
+    "actual_whole_body_native_envelope_samples": 468,
+    "selected_actual_original_D_SIDEWALK_001_fixture": [
+      1.65,
+      0.1,
+      -0.25
+    ],
+    "actual_common_Lod_anchor_count": 382,
+    "actual_common_native_relief_anchor_max_m": 0.0,
+    "actual_displacement_max_mm": {
+      "Near": 1.700020806718752,
+      "Far": 1.700020806718752
+    },
+    "actual_fixed_native_grade_vertices": {
+      "Near": 41,
+      "Far": 21
+    },
+    "actual_source_features": {
+      "Near": {
+        "square_radial_ratio": 1.32789614597325
+      },
+      "Far": {
+        "square_radial_ratio": 1.32894676993227
+      }
+    }
+  },
+  "visual_quality_score": null,
+  "preview_paths": [],
+  "whole_visual_status": "HOLD: no optical/rendered visual review, visual score, GPU/frame-time, gameplay/map/final GLB or integration verification. No real safety-rated or functional barrier claim.",
+  "proof_paths": [
+    "work/map001/supplemental/production/civic-cast-stone-markers-001/proof/actual-native-marker-validation.json",
+    "work/map001/supplemental/production/civic-cast-stone-markers-001/proof/actual-independent-native-source-relief.json"
+  ],
+  "provenance": "Original decorative macro shape and authored relief amplitude using verified exact existing real CC0 source materials and source field; current canonical direct mat/field verified, original retained actual source receiver no LFS claim."
+}
