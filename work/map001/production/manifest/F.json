@@ -547,7 +547,7 @@
     ],
     "technical_specifications": "Original fictional debris with genuine thickness/fracture, bounded physics only where applicable; no live world placement.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "REVISION_REQUIRED",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -566,9 +566,29 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:01Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "21/21 scoped actual indexed native checks, 284/284 contact, physical height max .4941mm; 2 actual engine BVH boundary anomalies retained; no full ray pass. Exact source checkpoint b1994448176182b8a152cfc854e6c2d43d740aba"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/author/build.py",
+      "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/author/native_volume_diagnostic.gd",
+      "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/author/run.py",
+      "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/author/source-pins.json",
+      "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/author/verify.gd",
+      "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/production/meshes/SM_URB_Halecliff_Far.obj",
+      "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/production/meshes/SM_URB_Halecliff_Near.obj"
+    ],
+    "production_paths": [
+      "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/production/F-CONCRETE-008.tscn",
+      "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/production/materials/MAT_URB_Halecliff_SharedCast.tres",
+      "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/production/meshes/SM_URB_Halecliff_Far.obj",
+      "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/production/meshes/SM_URB_Halecliff_Near.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -579,13 +599,20 @@
     "destruction_compatibility": null,
     "producing_agent": "04",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_ACTUAL_BVH_CAVEAT_RETAINED",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "b1994448176182b8a152cfc854e6c2d43d740aba",
+    "licensing_provenance": "Exact existing original native licensed stock and source pin receipt, no new donor.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/proof/actual-native-validation.json",
+      "source_commit": "b1994448176182b8a152cfc854e6c2d43d740aba",
+      "final_gate_status": "HELD: actual engine BVH grid-edge anomalies and full visual gates.",
+      "integrated": false
+    }
   },
   {
     "id": "F-BRICK-001",
@@ -2246,7 +2273,7 @@
     ],
     "technical_specifications": "Original fictional debris with genuine thickness/fracture, bounded physics only where applicable; no live world placement.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -2265,9 +2292,24 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:01Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "208/208 native, 196/196 contacts, 5.097mm min mixed LOD gap, actual five separate original shard pairs no duplicate body. Exact source checkpoint b1994448176182b8a152cfc854e6c2d43d740aba"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/04/F-GLASS_PILE-004/r1-family-draft/author/build.py",
+      "work/map001/assets/04/F-GLASS_PILE-004/r1-family-draft/author/layout.json",
+      "work/map001/assets/04/F-GLASS_PILE-004/r1-family-draft/author/run.py",
+      "work/map001/assets/04/F-GLASS_PILE-004/r1-family-draft/author/source-pins.json",
+      "work/map001/assets/04/F-GLASS_PILE-004/r1-family-draft/author/verify.gd"
+    ],
+    "production_paths": [
+      "work/map001/assets/04/F-GLASS_PILE-004/r1-family-draft/production/F-GLASS_PILE-004.tscn"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -2278,13 +2320,20 @@
     "destruction_compatibility": null,
     "producing_agent": "04",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "b1994448176182b8a152cfc854e6c2d43d740aba",
+    "licensing_provenance": "Exact existing original native licensed stock and source pin receipt, no new donor.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/assets/04/F-GLASS_PILE-004/r1-family-draft/proof/actual-native-validation.json",
+      "source_commit": "b1994448176182b8a152cfc854e6c2d43d740aba",
+      "final_gate_status": "HELD: whole visual/optimization/independent rubric pending.",
+      "integrated": false
+    }
   },
   {
     "id": "F-PAPER_LITTER-001",

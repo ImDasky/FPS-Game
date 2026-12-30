@@ -1,0 +1,20 @@
+[gd_resource type="ShaderMaterial" load_steps=6 format=3]
+[ext_resource type="Shader" path="res://work/map001/assets/03/shared-wall-graphics-draft01/SH_URB_WallGraphicRegistered_Draft01.gdshader" id="sh"]
+[ext_resource type="Texture2D" path="res://work/map001/assets/03/K-CONCRETE-007/r1/production/TEX_Tavernell_CastPanelAlbedo.jpg" id="base_color"]
+[ext_resource type="Texture2D" path="res://work/map001/assets/03/K-CONCRETE-007/r1/production/TEX_Tavernell_ResidualNormalGL.png" id="base_normal"]
+[ext_resource type="Texture2D" path="res://work/map001/assets/03/K-CONCRETE-007/r1/production/TEX_Tavernell_ORM.png" id="base_orm"]
+[ext_resource type="Texture2D" path="res://work/map001/assets/03/L-ORIGINAL_POSTER-002/draft01/native/TEX_URB_LostMiso_OriginalNotice_002.svg" id="art"]
+[resource]
+resource_name = "L-ORIGINAL_POSTER-002 original LostMisoNotice, draft only"
+shader = ExtResource("sh")
+shader_parameter/base_color = ExtResource("base_color")
+shader_parameter/base_normal = ExtResource("base_normal")
+shader_parameter/base_orm = ExtResource("base_orm")
+shader_parameter/overlay_art = ExtResource("art")
+shader_parameter/receiver_period_m = Vector2(2.1023159,2.1023159)
+shader_parameter/center_uv = Vector2(0.68,0.305419921875)
+shader_parameter/extent_m = Vector2(0.16,0.24)
+shader_parameter/rotation_rad = 0.0
+shader_parameter/film_kind = 1
+shader_parameter/strength = 0.97
+shader_parameter/film_roughness = 0.86

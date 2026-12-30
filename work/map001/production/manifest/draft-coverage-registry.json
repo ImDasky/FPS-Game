@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "scope": "Verified new candidate coverage only, final acceptance separate",
-  "as_of": "2026-12-30T18:58Z",
-  "actual_distinct_new_drafts": 29,
-  "actual_drafts_with_revision_required": 1,
+  "scope": "Verified new candidate coverage only; no final acceptance",
+  "as_of": "2026-12-30T19:01Z",
+  "actual_distinct_new_drafts": 31,
+  "actual_drafts_with_revision_required": 2,
   "additional_fully_accepted": 0,
   "additional_integrated": 0,
   "records": [
@@ -966,7 +966,7 @@
       "validation_proof": "work/map001/production/validation/urban-markings-local-coordinate-draft02-1230/actual-local-road-placements.json",
       "actual_scope": "R2 producer native 63/63, 374400 actual native coordinate samples max .000476837mm; original mask 12/12 exact, +8m/quarter-turn negative corrected for two slots, dynamic transform and unsupported scale restoration tested; original source geometry/PBR unchanged. Independent R2 review pending.",
       "source_provenance": "Exact original CC0 photographed Distressed Painted Planks and existing Halewick receiver/maps, separate authored masks.",
-      "final_gate_status": "HELD: producer actual native shared coordinate correction; independent R2 check and whole visual/full gates pending.",
+      "final_gate_status": "HELD: native producer and independent transformed placement checks passed, final visual/whole gates pending.",
       "visual_quality_score": null,
       "preview_paths": [],
       "integrated": false,
@@ -989,7 +989,9 @@
         ],
         "proof": "work/map001/production/validation/urban-markings-first-drafts-1230/actual-native-draft-slots.json",
         "actual_failed_review": "At +8m moved fixture, intended center mask 1→0 for both; quarter-turn arrow off-center samples 0→1 and 1→0. No change to source geometry; fixed world anchor rejected."
-      }
+      },
+      "independent_refinement_qa": "Independent actual 22/22 parent transform and reflected parent restoration; exact 13 source bodies; no final visual review.",
+      "independent_refinement_proof": "work/map001/production/validation/coverage-first-road-parent-transform-draft02-20261230/"
     },
     {
       "asset_id": "L-ROAD_MARKING-002",
@@ -1164,7 +1166,7 @@
       "validation_proof": "work/map001/production/validation/urban-markings-local-coordinate-draft02-1230/actual-local-road-placements.json",
       "actual_scope": "R2 producer native 63/63, 374400 actual native coordinate samples max .000476837mm; original mask 12/12 exact, +8m/quarter-turn negative corrected for two slots, dynamic transform and unsupported scale restoration tested; original source geometry/PBR unchanged. Independent R2 review pending.",
       "source_provenance": "Exact original CC0 photographed Distressed Painted Planks and existing Halewick receiver/maps, separate authored masks.",
-      "final_gate_status": "HELD: producer actual native shared coordinate correction; independent R2 check and whole visual/full gates pending.",
+      "final_gate_status": "HELD: native producer and independent transformed placement checks passed, final visual/whole gates pending.",
       "visual_quality_score": null,
       "preview_paths": [],
       "integrated": false,
@@ -1187,7 +1189,9 @@
         ],
         "proof": "work/map001/production/validation/urban-markings-first-drafts-1230/actual-native-draft-slots.json",
         "actual_failed_review": "At +8m moved fixture, intended center mask 1→0 for both; quarter-turn arrow off-center samples 0→1 and 1→0. No change to source geometry; fixed world anchor rejected."
-      }
+      },
+      "independent_refinement_qa": "Independent actual 22/22 parent transform and reflected parent restoration; exact 13 source bodies; no final visual review.",
+      "independent_refinement_proof": "work/map001/production/validation/coverage-first-road-parent-transform-draft02-20261230/"
     },
     {
       "asset_id": "D-METAL_FENCE-004",
@@ -3835,6 +3839,198 @@
       "actual_scope": "763/763 native twice, actual original contacts, true physical through-apertures and unchanged original controller route; no optical or full technical approval.",
       "source_provenance": "Exact original Concrete040 and verified stock sidewalk/receiver; no new donor.",
       "final_gate_status": "HELD: visual/UV2/static interchange/GPU/performance/independent final gates; inert game art only.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "F-GLASS_PILE-004",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "b1994448176182b8a152cfc854e6c2d43d740aba",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/04/F-GLASS_PILE-004/r1-family-draft/README.md",
+          "sha": "3bd5d725fb74cdd92e557ce3702c11192e11082a",
+          "bytes": 1596
+        },
+        {
+          "path": "work/map001/assets/04/F-GLASS_PILE-004/r1-family-draft/asset_metadata.json",
+          "sha": "7c0d7b12b56c682c55fd394283dca03c6e227fbb",
+          "bytes": 2136
+        },
+        {
+          "path": "work/map001/assets/04/F-GLASS_PILE-004/r1-family-draft/author/build.py",
+          "sha": "1dbdbbe96ce5a5f1ccabac62092c9b9f3416a274",
+          "bytes": 5432
+        },
+        {
+          "path": "work/map001/assets/04/F-GLASS_PILE-004/r1-family-draft/author/layout.json",
+          "sha": "30e0e2a4dbb5bdb2d0199bb9fb9bb240adfee366",
+          "bytes": 5269
+        },
+        {
+          "path": "work/map001/assets/04/F-GLASS_PILE-004/r1-family-draft/author/run.py",
+          "sha": "d90974f59983b84c3f2cce7ab983935e1d1529ad",
+          "bytes": 3530
+        },
+        {
+          "path": "work/map001/assets/04/F-GLASS_PILE-004/r1-family-draft/author/source-pins.json",
+          "sha": "3c58cc1f6d3ebe850f16a5ac74f1412485beb966",
+          "bytes": 27345
+        },
+        {
+          "path": "work/map001/assets/04/F-GLASS_PILE-004/r1-family-draft/author/verify.gd",
+          "sha": "875e7065a01e04adea9f29722cf6473006bf99b3",
+          "bytes": 9032
+        },
+        {
+          "path": "work/map001/assets/04/F-GLASS_PILE-004/r1-family-draft/production/F-GLASS_PILE-004.tscn",
+          "sha": "1c27b20fdb8d2f0017be9e61f2a71f9121527eff",
+          "bytes": 6204
+        },
+        {
+          "path": "work/map001/assets/04/F-GLASS_PILE-004/r1-family-draft/proof/actual-native-validation.json",
+          "sha": "e60a75acf49d70fe384209e967130a160923ccd5",
+          "bytes": 46677
+        }
+      ],
+      "shared_paths": [],
+      "source_paths": [
+        "work/map001/assets/04/F-GLASS_PILE-004/r1-family-draft/author/build.py",
+        "work/map001/assets/04/F-GLASS_PILE-004/r1-family-draft/author/layout.json",
+        "work/map001/assets/04/F-GLASS_PILE-004/r1-family-draft/author/run.py",
+        "work/map001/assets/04/F-GLASS_PILE-004/r1-family-draft/author/source-pins.json",
+        "work/map001/assets/04/F-GLASS_PILE-004/r1-family-draft/author/verify.gd"
+      ],
+      "production_paths": [
+        "work/map001/assets/04/F-GLASS_PILE-004/r1-family-draft/production/F-GLASS_PILE-004.tscn"
+      ],
+      "validation_proof": "work/map001/assets/04/F-GLASS_PILE-004/r1-family-draft/proof/actual-native-validation.json",
+      "actual_scope": "208/208 native, 196/196 contacts, 5.097mm min mixed LOD gap, actual five separate original shard pairs no duplicate body.",
+      "source_provenance": "Exact existing original native licensed stock and source pin receipt, no new donor.",
+      "final_gate_status": "HELD: whole visual/optimization/independent rubric pending.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "F-CONCRETE-008",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "REVISION_REQUIRED",
+      "source_commit": "b1994448176182b8a152cfc854e6c2d43d740aba",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/README.md",
+          "sha": "13a7210cf3be9292b16a79f2531c687279317e03",
+          "bytes": 2400
+        },
+        {
+          "path": "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/asset_metadata.json",
+          "sha": "19ff1dec0937f5be9f1e4a7c818b846104d726d7",
+          "bytes": 3649
+        },
+        {
+          "path": "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/author/build.py",
+          "sha": "9a29851f513cc0987bb9e933bdccf2986d997c6b",
+          "bytes": 6361
+        },
+        {
+          "path": "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/author/native_volume_diagnostic.gd",
+          "sha": "caca30358bfd042efea54323e12abd26b05f65f7",
+          "bytes": 1193
+        },
+        {
+          "path": "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/author/run.py",
+          "sha": "b2c51e2c1f6c1e57f4420139309ca36c3446eb67",
+          "bytes": 2603
+        },
+        {
+          "path": "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/author/source-pins.json",
+          "sha": "02ce09c8fb1f1a15eb4332472e48694cf9b85e8c",
+          "bytes": 8160
+        },
+        {
+          "path": "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/author/verify.gd",
+          "sha": "95f69b54ec5e6d9c825270886e623155888ec78a",
+          "bytes": 10686
+        },
+        {
+          "path": "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/production/F-CONCRETE-008.tscn",
+          "sha": "523f0ea0a9f2e93498367008be5a7fb66acf656a",
+          "bytes": 933
+        },
+        {
+          "path": "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/production/materials/MAT_URB_Halecliff_SharedCast.tres",
+          "sha": "393de33f90646ec4c2c501ee7f89ee3dc15004e7",
+          "bytes": 1017
+        },
+        {
+          "path": "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/production/meshes/SM_URB_Halecliff_Far.obj",
+          "sha": "142eb8121e5a727fad6b97097b65ca5d14a7dc63",
+          "bytes": 36020
+        },
+        {
+          "path": "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/production/meshes/SM_URB_Halecliff_Far.obj.import",
+          "sha": "314dc3eaecb1382519b3aad9cfa7e1325b3511ba",
+          "bytes": 828
+        },
+        {
+          "path": "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/production/meshes/SM_URB_Halecliff_Near.obj",
+          "sha": "13da86628605e097c22039ac814a61eac2c0f246",
+          "bytes": 102930
+        },
+        {
+          "path": "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/production/meshes/SM_URB_Halecliff_Near.obj.import",
+          "sha": "2295b21518a4a7f67f4a7675a55204aea4848d8d",
+          "bytes": 834
+        },
+        {
+          "path": "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/proof/actual-imported-volume-and-position-diagnostic.json",
+          "sha": "f4547db77a752a1c38c0586972cc99be25f47a61",
+          "bytes": 1163
+        },
+        {
+          "path": "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/proof/actual-native-validation.json",
+          "sha": "f26cc0720ab17c9b6c5ff26be6ffe2943c145c0f",
+          "bytes": 9212
+        },
+        {
+          "path": "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/proof/authored-geometry.json",
+          "sha": "e73f5eb1c48c43c24a993afed940761a0798e30a",
+          "bytes": 1519
+        },
+        {
+          "path": "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/proof/initial-default-compression-native-failure.json",
+          "sha": "dc11600ece076921e64c3c309633dd0cba17c1b9",
+          "bytes": 8152
+        },
+        {
+          "path": "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/proof/uncompressed-actual-bvh-grid-boundary-failure.json",
+          "sha": "89fa27439bdf2b477b8734682527791fac290903",
+          "bytes": 8092
+        }
+      ],
+      "shared_paths": [],
+      "source_paths": [
+        "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/author/build.py",
+        "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/author/native_volume_diagnostic.gd",
+        "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/author/run.py",
+        "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/author/source-pins.json",
+        "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/author/verify.gd",
+        "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/production/meshes/SM_URB_Halecliff_Far.obj",
+        "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/production/meshes/SM_URB_Halecliff_Near.obj"
+      ],
+      "production_paths": [
+        "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/production/F-CONCRETE-008.tscn",
+        "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/production/materials/MAT_URB_Halecliff_SharedCast.tres",
+        "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/production/meshes/SM_URB_Halecliff_Far.obj",
+        "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/production/meshes/SM_URB_Halecliff_Near.obj"
+      ],
+      "validation_proof": "work/map001/assets/04/F-CONCRETE-008/r1-family-draft/proof/actual-native-validation.json",
+      "actual_scope": "21/21 scoped actual indexed native checks, 284/284 contact, physical height max .4941mm; 2 actual engine BVH boundary anomalies retained; no full ray pass.",
+      "source_provenance": "Exact existing original native licensed stock and source pin receipt, no new donor.",
+      "final_gate_status": "HELD: actual engine BVH grid-edge anomalies and full visual gates.",
       "visual_quality_score": null,
       "preview_paths": [],
       "integrated": false
