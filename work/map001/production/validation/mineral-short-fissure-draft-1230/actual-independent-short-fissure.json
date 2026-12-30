@@ -1,0 +1,79 @@
+{
+  "scope": "Independent source exact texture reconstruction and actual sampled receiver numeric shader controls; native proof separate. No actual shader pixels or GPU optical evidence.",
+  "checks": [
+    {
+      "check": "independent source witness exact 163 connected pixels and actual registered bbox",
+      "pass": true,
+      "observed": null
+    },
+    {
+      "check": "independent original source data reconstruction exact all 5120 texels",
+      "pass": true,
+      "observed": "828f3f5f930e22035adc26918d2f63a03308f0a3895d1a1ba54efefc4ca36899"
+    },
+    {
+      "check": "independent original source measured profile and recovered normal map exact",
+      "pass": true,
+      "observed": -1.6312271323086214
+    },
+    {
+      "check": "actual derivative shader zero-centered RG reconstruction bounded below 1.0 degree max",
+      "pass": true,
+      "observed": [
+        0.36702281844071083,
+        0.9480777781991993
+      ]
+    },
+    {
+      "check": "actual same registered receiver, compatibility/forward numeric domain parity and no brighten",
+      "pass": true,
+      "observed": [
+        5.551115123125783e-17,
+        0.10196078431372549
+      ]
+    },
+    {
+      "check": "exact unchanged source outside measured active coverage",
+      "pass": true,
+      "observed": null
+    },
+    {
+      "check": "actual disabled or outside-domain negative exact original sampled stock (0, True)",
+      "pass": true,
+      "observed": null
+    },
+    {
+      "check": "actual disabled or outside-domain negative exact original sampled stock (1, False)",
+      "pass": true,
+      "observed": null
+    },
+    {
+      "check": "actual active receiver standalone real change in color, variable roughness, valid finite normal",
+      "pass": true,
+      "observed": [
+        -0.32935081923334975,
+        -0.04705882352941182,
+        0.06666666666666665
+      ]
+    },
+    {
+      "check": "actual native valid all input data/mips and UV footprint both original LODs",
+      "pass": true,
+      "observed": null
+    },
+    {
+      "check": "actual shader source matches independent explicit branch and no double-mask premise",
+      "pass": true,
+      "observed": null
+    }
+  ],
+  "passed": 11,
+  "total": 11,
+  "actual_active_source_pixels": 736,
+  "actual_source_derived_normal_error_deg_max": 0.9480777781991993,
+  "actual_receiver_linear_ratio_min": 0.10196078431372549,
+  "actual_rough_delta_min_max": [
+    -0.047058823529411764,
+    0.06666666666666667
+  ]
+}
