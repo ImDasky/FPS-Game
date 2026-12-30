@@ -1,0 +1,14 @@
+A-WINDOW_FRAME-005 WellingfordDeepPictureCasing 0.011110867009847425 [('Near', 192), ('Far', 176), ('Seal', 112)]
+Traceback (most recent call last):
+  File "/workspace/scratch/2843040516df/arch-recovery/window-draft-family-1230/work/map001/supplemental/architecture/window-family-pilot-001/source/build_window_family.py", line 94, in <module>
+    for tier in ['Near','Far']:d[tier]=save(body(a,tier),p/('SM_URB_'+a['name']+tier+'_'+a['id'][-3:]+'.obj'))
+                                            ^^^^^^^^^^^^
+  File "/workspace/scratch/2843040516df/arch-recovery/window-draft-family-1230/work/map001/supplemental/architecture/window-family-pilot-001/source/build_window_family.py", line 73, in body
+    if a['kind']=='cross':cross_loft(m,[(.044,-.149),(.050,-.145),(.050,-.108),(.058,-.105),(.058,-.089),(.042,-.089),(.042,-.049),(.046,-.044)]if near else[(.044,-.149),(.050,-.145),(.058,-.105),(.058,-.089),(.042,-.089),(.046,-.044)],tile)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/2843040516df/arch-recovery/window-draft-family-1230/work/map001/supplemental/architecture/window-family-pilot-001/source/build_window_family.py", line 67, in cross_loft
+    m.add(points,f,uv,sm,'single_closed_fourlight_cross_muntin_with_actual_rebated_shoulders')
+  File "/workspace/scratch/2843040516df/arch-recovery/ventclad-012/work/map001/assets/01/A-WALL-012/r1-westbrook/source/surface_kernel.py", line 22, in add
+    assert vol>1e-10 and np.linalg.norm(np.cross(v[f[:,1]]-v[f[:,0]],v[f[:,2]]-v[f[:,0]]),axis=1).min()>1e-11
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

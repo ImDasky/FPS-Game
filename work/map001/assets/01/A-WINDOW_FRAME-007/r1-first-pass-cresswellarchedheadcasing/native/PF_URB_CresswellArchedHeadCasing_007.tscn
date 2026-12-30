@@ -1,0 +1,26 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-INT-008/Briarwell/MAT_URB_BriarwellWood092Varnish_008.tres" id="Framemat"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Buffer.tres" id="Sealmat"]
+[ext_resource type="Mesh" path="SM_URB_CresswellArchedHeadCasingNear_007.obj" id="Near"]
+[ext_resource type="Mesh" path="SM_URB_CresswellArchedHeadCasingFar_007.obj" id="Far"]
+[ext_resource type="Mesh" path="SM_URB_CresswellArchedHeadCasingMountSeal_007.obj" id="Seal"]
+[ext_resource type="Shape3D" path="COL_URB_CresswellArchedHeadCasingActualFrame_007.tres" id="collision"]
+[node name="CresswellArchedHeadCasing" type="Node3D"]
+metadata/id = "A-WINDOW_FRAME-007"
+metadata/role = "Static unglazed frame component. Separate actual future glazing. No functionality or live map."
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near")
+material_override = ExtResource("Framemat")
+visibility_range_end = 9.0
+[node name="Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far")
+material_override = ExtResource("Framemat")
+visibility_range_begin = 9.0
+[node name="MountSeal" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Seal")
+material_override = ExtResource("Sealmat")
+[node name="ActualOpenFrameCollision" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="ActualFarShape" type="CollisionShape3D" parent="ActualOpenFrameCollision"]
+shape = ExtResource("collision")
