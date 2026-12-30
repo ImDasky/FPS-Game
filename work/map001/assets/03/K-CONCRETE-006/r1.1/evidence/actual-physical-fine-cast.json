@@ -1,0 +1,274 @@
+{
+  "asset": "K-CONCRETE-006 Bexley fine textured cast-panel finish, explicit same-slot R1.1 alternate real less-honeycombed crop of original licensed panel stock; A unchanged; donor is photographed cast panel, no verified factory process.",
+  "actual_source_metric_mm": [
+    4000,
+    4000
+  ],
+  "revision_scope": "Only B changes to a second non-overlapping region of the actual same scanned inner face (A y480\u20132080, B y2180\u20133780); no photo re-color or flattened pores. A source scale frozen and compared byte-identical.",
+  "actual_crop_size_mm": [
+    800.0,
+    1600.0
+  ],
+  "source_origins_top_left_mm": [
+    [
+      850.0,
+      480.0
+    ],
+    [
+      790.0,
+      2180.0
+    ]
+  ],
+  "metric_slope_calibration_mm_per_source_unit": 17.823784470558167,
+  "calibration": [
+    {
+      "panel": 0,
+      "source_crop_origin_mm_top_left": [
+        850.0,
+        480.0
+      ],
+      "metrics": [
+        {
+          "source_smoothing_px": 0.75,
+          "x_scale_mm": 12.671736717224121,
+          "x_r": 0.8176286506214653,
+          "photo_y_scale_mm": 15.912591934204102,
+          "photo_y_r": 0.9197504027512103
+        },
+        {
+          "source_smoothing_px": 1.5,
+          "x_scale_mm": 15.507487297058105,
+          "x_r": 0.9093689939356197,
+          "photo_y_scale_mm": 17.010892868041992,
+          "photo_y_r": 0.939236655599254
+        },
+        {
+          "source_smoothing_px": 3.0,
+          "x_scale_mm": 17.2670841217041,
+          "x_r": 0.956000129326499,
+          "photo_y_scale_mm": 17.286996841430664,
+          "photo_y_r": 0.9433472127873479
+        }
+      ]
+    },
+    {
+      "panel": 1,
+      "source_crop_origin_mm_top_left": [
+        790.0,
+        2180.0
+      ],
+      "metrics": [
+        {
+          "source_smoothing_px": 0.75,
+          "x_scale_mm": 14.91347885131836,
+          "x_r": 0.806164183732204,
+          "photo_y_scale_mm": 17.76557731628418,
+          "photo_y_r": 0.9488995283247911
+        },
+        {
+          "source_smoothing_px": 1.5,
+          "x_scale_mm": 18.048480987548828,
+          "x_r": 0.924287898579741,
+          "photo_y_scale_mm": 19.478492736816406,
+          "photo_y_r": 0.9770982429605325
+        },
+        {
+          "source_smoothing_px": 3.0,
+          "x_scale_mm": 20.686172485351562,
+          "x_r": 0.9898315234483521,
+          "photo_y_scale_mm": 20.974159240722656,
+          "photo_y_r": 0.99489491679103
+        }
+      ]
+    }
+  ],
+  "actual_runtime_shared_atlas_px": [
+    2048,
+    2048
+  ],
+  "each_atlas_interior_px": [
+    992,
+    2016
+  ],
+  "atlas_gutters_px": 16,
+  "physical_depth_atlas_mm_encoding": [
+    0,
+    36
+  ],
+  "edge_depth_mm": 29.2,
+  "gap_mm": 8.0,
+  "true_source_panels": [
+    {
+      "panel": 0,
+      "metric_front_z_mm": [
+        22.456378936767578,
+        30.908653259277344
+      ],
+      "datum": 0.7914924621582031,
+      "source_albedo_median": [
+        125.0,
+        117.0,
+        100.0
+      ]
+    },
+    {
+      "panel": 1,
+      "metric_front_z_mm": [
+        25.49596405029297,
+        30.966875076293945
+      ],
+      "datum": 0.8091176152229309,
+      "source_albedo_median": [
+        127.0,
+        118.0,
+        102.0
+      ]
+    }
+  ],
+  "native_geometry": [
+    {
+      "panel": 0,
+      "tier": "Near",
+      "file": "SM_Bexley_CastFace_0_Near.obj",
+      "triangles": 15572,
+      "vertices": 8027,
+      "sha256": "d66e0f5a71aaf2d4441b1c03ceab1262111749a1213313f9d748847ab4c733c5",
+      "bytes": 1508738,
+      "source_y_mm_minmax": [
+        22.551820755004883,
+        30.869434356689453
+      ],
+      "independent_offgrid_count": 3200,
+      "p95_error_mm": 0.12208937686863378,
+      "max_error_mm": 1.861014512259029
+    },
+    {
+      "panel": 0,
+      "tier": "Far",
+      "file": "SM_Bexley_CastFace_0_Far.obj",
+      "triangles": 1422,
+      "vertices": 952,
+      "sha256": "670dad60269e80b7688a040b50a6efcb5cbfe73afe7ef275d1e43bb64b7faedd",
+      "bytes": 147380,
+      "source_y_mm_minmax": [
+        22.830806732177734,
+        30.811731338500977
+      ],
+      "independent_offgrid_count": 3200,
+      "p95_error_mm": 0.2937814415114803,
+      "max_error_mm": 1.02270284584543
+    },
+    {
+      "panel": 1,
+      "tier": "Near",
+      "file": "SM_Bexley_CastFace_1_Near.obj",
+      "triangles": 25104,
+      "vertices": 12793,
+      "sha256": "319997d52e48725b9ff94d8cb4d52b201f755741b7306c5316e845f4e5b402ef",
+      "bytes": 2476922,
+      "source_y_mm_minmax": [
+        25.612422943115234,
+        30.947898864746094
+      ],
+      "independent_offgrid_count": 3200,
+      "p95_error_mm": 0.13047764627196845,
+      "max_error_mm": 0.24273620545864105
+    },
+    {
+      "panel": 1,
+      "tier": "Far",
+      "file": "SM_Bexley_CastFace_1_Far.obj",
+      "triangles": 1314,
+      "vertices": 898,
+      "sha256": "b5e4777efcf06cb723efb674c140d8a07a8a6016433f925ab31b9e29451301cc",
+      "bytes": 138014,
+      "source_y_mm_minmax": [
+        25.950342178344727,
+        30.915555953979492
+      ],
+      "independent_offgrid_count": 3200,
+      "p95_error_mm": 0.3124408289158932,
+      "max_error_mm": 0.8534688651431068
+    },
+    {
+      "panel": 0,
+      "tier": "Return",
+      "file": "SM_Bexley_CastReturn_0.obj",
+      "triangles": 1440,
+      "vertices": 961,
+      "sha256": "2bb7d2ef6d367d387a81064f36c58f960676a5ec6b22fc85df36fcb27946cb7c",
+      "bytes": 262265
+    },
+    {
+      "panel": 1,
+      "tier": "Return",
+      "file": "SM_Bexley_CastReturn_1.obj",
+      "triangles": 1440,
+      "vertices": 961,
+      "sha256": "84bc8633b1e8da854c8348c7f16be5d56bd851cc5d10cef82e3a098cd8234677",
+      "bytes": 262265
+    }
+  ],
+  "actual_joins": [
+    {
+      "panel": 0,
+      "edge": 0,
+      "stations": 161,
+      "max_geom_uv_normal_delta": 0.0,
+      "raised_wrong_control_rejected": true
+    },
+    {
+      "panel": 0,
+      "edge": 1,
+      "stations": 161,
+      "max_geom_uv_normal_delta": 0.0,
+      "raised_wrong_control_rejected": true
+    },
+    {
+      "panel": 0,
+      "edge": 2,
+      "stations": 81,
+      "max_geom_uv_normal_delta": 0.0,
+      "raised_wrong_control_rejected": true
+    },
+    {
+      "panel": 0,
+      "edge": 3,
+      "stations": 81,
+      "max_geom_uv_normal_delta": 0.0,
+      "raised_wrong_control_rejected": true
+    },
+    {
+      "panel": 1,
+      "edge": 0,
+      "stations": 161,
+      "max_geom_uv_normal_delta": 0.0,
+      "raised_wrong_control_rejected": true
+    },
+    {
+      "panel": 1,
+      "edge": 1,
+      "stations": 161,
+      "max_geom_uv_normal_delta": 0.0,
+      "raised_wrong_control_rejected": true
+    },
+    {
+      "panel": 1,
+      "edge": 2,
+      "stations": 81,
+      "max_geom_uv_normal_delta": 0.0,
+      "raised_wrong_control_rejected": true
+    },
+    {
+      "panel": 1,
+      "edge": 3,
+      "stations": 81,
+      "max_geom_uv_normal_delta": 0.0,
+      "raised_wrong_control_rejected": true
+    }
+  ],
+  "all_near_far_perimeter_stations": 968,
+  "visible_near_triangles": 43556,
+  "visible_far_triangles": 5616,
+  "scope": "Two finite material finish witnesses and shared actual scanned dielectric PBR; crop excludes photographed panel seams and real install gap forms joint. Intended use alternate actual mapped panels, not unbroken repeating texture. No new structural asset or collisions, no Godot GPU or overall AAA grade."
+}
