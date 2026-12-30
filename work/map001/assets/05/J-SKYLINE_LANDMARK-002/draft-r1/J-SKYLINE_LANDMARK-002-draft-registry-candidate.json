@@ -1,0 +1,85 @@
+{
+  "asset_id": "J-SKYLINE_LANDMARK-002",
+  "name": "Alderline stepped civic skyline landmark",
+  "category": "J",
+  "subcategory": "skyline-landmark",
+  "former_registry_status": "Exact main e5972661c3603a324068dacb144918f32ec68745 BACKLOG, no source/production paths",
+  "status_proposed": "VALIDATING \u2014 real native first-pass draft, scoped native actual geometry/PBR source depth gates pass. Whole/final skyline art/context, UV2/static interchange/GPU and measured performance independent review remain HOLD. Not APPROVED or INTEGRATED.",
+  "producing_agent": "05",
+  "reviewing_agent": null,
+  "shared_editable_recipe": "work/map001/production/families/CivicSkylineLandmarkDrafts001/source/skyline_landmark_family.gd",
+  "actual_native_prefab": "work/map001/assets/05/J-SKYLINE_LANDMARK-002/draft-r1/native/PF_URB_AlderlineSteppedTower.tscn",
+  "form_index": 1,
+  "actual_native_tiers": {
+    "Far": {
+      "triangles": 4928,
+      "closed_modeled_parts": 302,
+      "actual_raw_native_array_bytes": 709632,
+      "actual_pbr_roles": [
+        "Cast",
+        "Stone",
+        "Zinc"
+      ],
+      "physical_shape_metrics": {
+        "actual_min_window_recess_m": 0.339999914169312,
+        "actual_stepped_body_widths_m": [
+          6.00000023841863,
+          4.84999990463257,
+          1.77096762238469
+        ]
+      },
+      "actual_bounds": [
+        [
+          -4.0,
+          0.0,
+          -3.0
+        ],
+        [
+          4.0,
+          16.5799999237061,
+          3.0
+        ]
+      ]
+    },
+    "Near": {
+      "triangles": 28160,
+      "closed_modeled_parts": 440,
+      "actual_raw_native_array_bytes": 4055040,
+      "actual_pbr_roles": [
+        "Cast",
+        "Stone",
+        "Zinc"
+      ],
+      "physical_shape_metrics": {
+        "actual_min_window_recess_m": 0.339999914169312,
+        "actual_stepped_body_widths_m": [
+          5.95440021157246,
+          4.84999990463257,
+          1.77096761709723
+        ]
+      },
+      "actual_bounds": [
+        [
+          -4.0,
+          0.0,
+          -3.0
+        ],
+        [
+          4.0,
+          16.5799999237061,
+          3.0
+        ]
+      ]
+    }
+  },
+  "native_usage_scope": "Original fictional distant-only non-playable landmark art, static decorative clock face does not work, no real engineering or playable interior. Native distances45\u2013120m/120\u2013500m, original known4m stock native scale witnessed, no live placement.",
+  "original_source_materials": "Existing exact registered architectural Stone/Cast/Plaster photo PBR and authored Zinc; no new donor or extracted commercial-game asset. Actual materials preserved with source refs.",
+  "preview_paths": [],
+  "visual_quality_score": null,
+  "baseline_completed": false,
+  "remaining_gates": [
+    "actual skyline visual composition/city context, visual quality and material response/closeup where appropriate, independent quality review",
+    "static interchange/UV2, actual GPU lighting and measured performance, repeated-component/drawcall/mesh memory optimization",
+    "final placement validation and integration; no functioning clock/structure"
+  ]
+}
