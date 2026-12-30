@@ -1,0 +1,1621 @@
+{
+  "checks": [
+    {
+      "name": "Actual one original Fenside native four role PBR material",
+      "observed": "res://Map001/Props/B-MAILBOX-001/FensideEnamel.tres",
+      "pass": true
+    },
+    {
+      "name": "Actual exact existing original BaseColor 1024 native RGB role, mip count 10",
+      "observed": [
+        10,
+        3145728,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "name": "Actual exact existing original Roughness 1024 native RGB role, mip count 10",
+      "observed": [
+        10,
+        3145728,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "name": "Actual exact existing original NormalGL 1024 native RGB role, mip count 10",
+      "observed": [
+        10,
+        3145728,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "name": "Actual exact existing original Metallic 1024 native RGB role, mip count 10",
+      "observed": [
+        10,
+        3145728,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "name": "Exact existing actual generated D-SIDEWALK-003 Near native source faces and original grade y.1 transform -.1",
+      "observed": [
+        4700,
+        "(0.0, -0.1, 0.0)"
+      ],
+      "pass": true
+    },
+    {
+      "name": "Same original detached ground grade shape/pivot",
+      "observed": [
+        "(1.8, 0.13, 4.0)",
+        "(1.1, 0.035, -2.0)"
+      ],
+      "pass": true
+    },
+    {
+      "name": "Actual exact native Ridgemere near visual shell source loaded",
+      "observed": [
+        "res://assets/map001/architecture/A-WALL-007/SM_URB_RidgemerePiercedRenderedShell_007.obj",
+        19556
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001 native PackedScene actual",
+      "observed": "res://Map001/Props/B-AC_UNIT-001/B-AC_UNIT-001.tscn",
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001 intentional static coarse body box exact from authored source",
+      "observed": [
+        "(0.0, 0.317, 0.158)",
+        "(0.729, 0.55, 0.285)"
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001/Near/ one shared exact original PBR material surface",
+      "observed": [
+        "res://Map001/Props/B-MAILBOX-001/FensideEnamel.tres",
+        1
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001/Near/ exact actual source triangles",
+      "observed": 11392,
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001/Near/ actual native finite complete normal UV tangent arrays",
+      "observed": [
+        0,
+        0,
+        12385
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001/Near/ no actual native geometric or UV degeneracy",
+      "observed": {
+        "UV": 0,
+        "geometry": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001/Near/ exact guarded original unprinted atlas material role membership; no unauthorized printed field",
+      "observed": {
+        "counts": {
+          "face": 1280,
+          "gasket": 640,
+          "hardware": 8192,
+          "liner": 160,
+          "shell": 1120
+        },
+        "expected": {
+          "face": 1280.0,
+          "gasket": 640.0,
+          "hardware": 8192.0,
+          "liner": 160.0,
+          "shell": 1120.0
+        },
+        "unexpected": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001/Near/ authored LOD transition/cull",
+      "observed": [
+        0.0,
+        6.59999990463257
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001/Near/ actual physical blind recess openings behind adjacent raised front surfaces",
+      "observed": {
+        "actual_depth": 0.179501503705978,
+        "adjacent_front_hits": [
+          0.307999819517136,
+          0.307999819517136,
+          0.307999819517136
+        ],
+        "back_hits": [
+          0.128498315811157,
+          0.128498315811157,
+          0.128498315811157,
+          0.128498315811157
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001/Near/ deliberate actual solid cap negative invalidates recess depth",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001/Near/ actual local base or wall pad source rear/min reaches grade zero",
+      "observed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001/Near/ selected exact Ridgemere original native visual shell pier pads real wall surface fit",
+      "observed": {
+        "actual_gap": [
+          0.000108971532724988,
+          0.000137047464937645,
+          0.000124404170044168,
+          -0.00000000538032762786855,
+          0.000133936960356185,
+          0.000373155569430378,
+          0.000340192745024004,
+          0.000377010062298011,
+          0.000373166702357597,
+          0.000327533196896906,
+          0.000146869852283626,
+          0.000148399704764657,
+          0.000164176937221316,
+          0.000166530906053286,
+          0.000159693958756424,
+          0.000352476458920198,
+          0.000513205372108166,
+          0.000236920759800641,
+          0.000131974113095956,
+          0.000572978835365862
+        ],
+        "actual_source_first_contact_world_z": 0.250179653779681,
+        "source_shell_hits": [
+          0.250070676866628,
+          0.250042600934415,
+          0.250055244229309,
+          0.250179653779681,
+          0.250045711438997,
+          0.249806492829923,
+          0.249839455654329,
+          0.249802638337055,
+          0.249806481696995,
+          0.249852115202456,
+          0.250032778547069,
+          0.250031248694588,
+          0.250015471462132,
+          0.2500131174933,
+          0.250019954440597,
+          0.249827171940433,
+          0.249666443027245,
+          0.249942727639552,
+          0.250047674286257,
+          0.249606669563987
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001/Near/ real scene +5mm away wall wrong-control rejected",
+      "observed": [
+        0.00510896676435341,
+        0.00513704269656606,
+        0.00512439940167259,
+        0.00499998985130079,
+        0.0051339321919846,
+        0.0053731508010588,
+        0.00534018797665242,
+        0.00537700529392643,
+        0.00537316193398601,
+        0.00532752842852532,
+        0.00514686508391204,
+        0.00514839493639307,
+        0.00516417216884973,
+        0.0051665261376817,
+        0.00515968919038484,
+        0.00535247169054862,
+        0.00551320060373658,
+        0.00523691599142906,
+        0.00513196934472437,
+        0.00557297406699428
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001/Near/ whole native wall-mounted visual envelope does not extend behind local seat datum",
+      "observed": 0.0,
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001/Near/ direct selected original native visual wall shell source has no body penetration beyond contact tolerance",
+      "observed": {
+        "actual_body_source_samples": 49,
+        "failed": 0,
+        "minimum_actual_body_gap": 0.00503721443581845
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001/Far/ one shared exact original PBR material surface",
+      "observed": [
+        "res://Map001/Props/B-MAILBOX-001/FensideEnamel.tres",
+        1
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001/Far/ exact actual source triangles",
+      "observed": 4736,
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001/Far/ actual native finite complete normal UV tangent arrays",
+      "observed": [
+        0,
+        0,
+        5646
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001/Far/ no actual native geometric or UV degeneracy",
+      "observed": {
+        "UV": 0,
+        "geometry": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001/Far/ exact guarded original unprinted atlas material role membership; no unauthorized printed field",
+      "observed": {
+        "counts": {
+          "face": 640,
+          "gasket": 384,
+          "hardware": 2944,
+          "liner": 96,
+          "shell": 672
+        },
+        "expected": {
+          "face": 640.0,
+          "gasket": 384.0,
+          "hardware": 2944.0,
+          "liner": 96.0,
+          "shell": 672.0
+        },
+        "unexpected": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001/Far/ authored LOD transition/cull",
+      "observed": [
+        6.59999990463257,
+        42.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001/Far/ actual physical blind recess openings behind adjacent raised front surfaces",
+      "observed": {
+        "actual_depth": 0.179501503705978,
+        "adjacent_front_hits": [
+          0.307999819517136,
+          0.307999819517136,
+          0.307999819517136
+        ],
+        "back_hits": [
+          0.128498315811157,
+          0.128498315811157,
+          0.128498315811157,
+          0.128498315811157
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001/Far/ deliberate actual solid cap negative invalidates recess depth",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001/Far/ actual local base or wall pad source rear/min reaches grade zero",
+      "observed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001/Far/ selected exact Ridgemere original native visual shell pier pads real wall surface fit",
+      "observed": {
+        "actual_gap": [
+          0.000108971532724988,
+          0.000137047464937645,
+          0.000124404170044168,
+          -0.00000000538032762786855,
+          0.000133936960356185,
+          0.000373155569430378,
+          0.000340192745024004,
+          0.000377010062298011,
+          0.000373166702357597,
+          0.000327533196896906,
+          0.000146869852283626,
+          0.000148399704764657,
+          0.000164176937221316,
+          0.000166530906053286,
+          0.000159693958756424,
+          0.000352476458920198,
+          0.000513205372108166,
+          0.000236920759800641,
+          0.000131974113095956,
+          0.000572978835365862
+        ],
+        "actual_source_first_contact_world_z": 0.250179653779681,
+        "source_shell_hits": [
+          0.250070676866628,
+          0.250042600934415,
+          0.250055244229309,
+          0.250179653779681,
+          0.250045711438997,
+          0.249806492829923,
+          0.249839455654329,
+          0.249802638337055,
+          0.249806481696995,
+          0.249852115202456,
+          0.250032778547069,
+          0.250031248694588,
+          0.250015471462132,
+          0.2500131174933,
+          0.250019954440597,
+          0.249827171940433,
+          0.249666443027245,
+          0.249942727639552,
+          0.250047674286257,
+          0.249606669563987
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001/Far/ real scene +5mm away wall wrong-control rejected",
+      "observed": [
+        0.00510896676435341,
+        0.00513704269656606,
+        0.00512439940167259,
+        0.00499998985130079,
+        0.0051339321919846,
+        0.0053731508010588,
+        0.00534018797665242,
+        0.00537700529392643,
+        0.00537316193398601,
+        0.00532752842852532,
+        0.00514686508391204,
+        0.00514839493639307,
+        0.00516417216884973,
+        0.0051665261376817,
+        0.00515968919038484,
+        0.00535247169054862,
+        0.00551320060373658,
+        0.00523691599142906,
+        0.00513196934472437,
+        0.00557297406699428
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001/Far/ whole native wall-mounted visual envelope does not extend behind local seat datum",
+      "observed": 0.0,
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001/Far/ direct selected original native visual wall shell source has no body penetration beyond contact tolerance",
+      "observed": {
+        "actual_body_source_samples": 49,
+        "failed": 0,
+        "minimum_actual_body_gap": 0.00503721443581845
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-001 actual native Jolt coarse body hit only, not operational access",
+      "observed": "(0.0, 0.317, 0.3005)",
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002 native PackedScene actual",
+      "observed": "res://Map001/Props/B-AC_UNIT-002/B-AC_UNIT-002.tscn",
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002 intentional static coarse body box exact from authored source",
+      "observed": [
+        "(0.0, 0.667, 0.0)",
+        "(0.6, 1.19, 0.41)"
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002/Near/ one shared exact original PBR material surface",
+      "observed": [
+        "res://Map001/Props/B-MAILBOX-001/FensideEnamel.tres",
+        1
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002/Near/ exact actual source triangles",
+      "observed": 4320,
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002/Near/ actual native finite complete normal UV tangent arrays",
+      "observed": [
+        0,
+        0,
+        5190
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002/Near/ no actual native geometric or UV degeneracy",
+      "observed": {
+        "UV": 0,
+        "geometry": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002/Near/ exact guarded original unprinted atlas material role membership; no unauthorized printed field",
+      "observed": {
+        "counts": {
+          "face": 320,
+          "gasket": 0,
+          "hardware": 2240,
+          "liner": 160,
+          "shell": 1600
+        },
+        "expected": {
+          "face": 320.0,
+          "gasket": 0.0,
+          "hardware": 2240.0,
+          "liner": 160.0,
+          "shell": 1600.0
+        },
+        "unexpected": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002/Near/ authored LOD transition/cull",
+      "observed": [
+        0.0,
+        7.19999980926514
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002/Near/ actual physical blind recess openings behind adjacent raised front surfaces",
+      "observed": {
+        "actual_depth": 0.184492452771348,
+        "adjacent_front_hits": [
+          0.242524763935575,
+          0.242486803361796,
+          0.242496263570013,
+          0.242501240679743,
+          0.242510733986422,
+          0.242520149656523,
+          0.242529642963201,
+          0.242514312954257,
+          0.242523793120847,
+          0.242485834986848,
+          0.242495301915227,
+          0.242504769000011,
+          0.242509841006063,
+          0.242519178960309
+        ],
+        "back_hits": [
+          0.0579933822154999,
+          0.0579933822154999,
+          0.0579933822154999,
+          0.0579933822154999,
+          0.0579933822154999,
+          0.0579933822154999,
+          0.0579933822154999,
+          0.0579933822154999,
+          0.0579933822154999,
+          0.0579933822154999,
+          0.0579933822154999,
+          0.0579933822154999
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002/Near/ deliberate actual solid cap negative invalidates recess depth",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002/Near/ actual local base or wall pad source rear/min reaches grade zero",
+      "observed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002/Near/ actual selected exact D-SIDEWALK-003 generated Near visual source and original grade ground seat",
+      "observed": {
+        "actual_visual_hit": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "original_grade_hits": 6
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002/Near/ actual raised +5mm pedestal negative rejected grade",
+      "observed": [
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002/Near/ whole native ground visual envelope does not extend below local seat datum",
+      "observed": 0.0,
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002/Near/ whole selected original sidewalk Near visual source body footprint nonpenetration",
+      "observed": {
+        "failed": 0,
+        "min_body_gap": 0.0,
+        "samples": 47
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002/Far/ one shared exact original PBR material surface",
+      "observed": [
+        "res://Map001/Props/B-MAILBOX-001/FensideEnamel.tres",
+        1
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002/Far/ exact actual source triangles",
+      "observed": 2592,
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002/Far/ actual native finite complete normal UV tangent arrays",
+      "observed": [
+        0,
+        0,
+        3522
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002/Far/ no actual native geometric or UV degeneracy",
+      "observed": {
+        "UV": 0,
+        "geometry": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002/Far/ exact guarded original unprinted atlas material role membership; no unauthorized printed field",
+      "observed": {
+        "counts": {
+          "face": 192,
+          "gasket": 0,
+          "hardware": 1344,
+          "liner": 96,
+          "shell": 960
+        },
+        "expected": {
+          "face": 192.0,
+          "gasket": 0.0,
+          "hardware": 1344.0,
+          "liner": 96.0,
+          "shell": 960.0
+        },
+        "unexpected": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002/Far/ authored LOD transition/cull",
+      "observed": [
+        7.19999980926514,
+        42.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002/Far/ actual physical blind recess openings behind adjacent raised front surfaces",
+      "observed": {
+        "actual_depth": 0.184492452771348,
+        "adjacent_front_hits": [
+          0.242524763935575,
+          0.242486803361796,
+          0.242496263570013,
+          0.242501240679743,
+          0.242510733986422,
+          0.242520149656523,
+          0.242529642963201,
+          0.242514312954257,
+          0.242523793120847,
+          0.242485834986848,
+          0.242495301915227,
+          0.242504769000011,
+          0.242509841006063,
+          0.242519178960309
+        ],
+        "back_hits": [
+          0.0579933822154999,
+          0.0579933822154999,
+          0.0579933822154999,
+          0.0579933822154999,
+          0.0579933822154999,
+          0.0579933822154999,
+          0.0579933822154999,
+          0.0579933822154999,
+          0.0579933822154999,
+          0.0579933822154999,
+          0.0579933822154999,
+          0.0579933822154999
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002/Far/ deliberate actual solid cap negative invalidates recess depth",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002/Far/ actual local base or wall pad source rear/min reaches grade zero",
+      "observed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002/Far/ actual selected exact D-SIDEWALK-003 generated Near visual source and original grade ground seat",
+      "observed": {
+        "actual_visual_hit": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "original_grade_hits": 6
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002/Far/ actual raised +5mm pedestal negative rejected grade",
+      "observed": [
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002/Far/ whole native ground visual envelope does not extend below local seat datum",
+      "observed": 0.0,
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002/Far/ whole selected original sidewalk Near visual source body footprint nonpenetration",
+      "observed": {
+        "failed": 0,
+        "min_body_gap": 0.0,
+        "samples": 47
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-002 actual native Jolt coarse body hit only, not operational access",
+      "observed": "(0.0, 0.667, 0.205)",
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003 native PackedScene actual",
+      "observed": "res://Map001/Props/B-AC_UNIT-003/B-AC_UNIT-003.tscn",
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003 intentional static coarse body box exact from authored source",
+      "observed": [
+        "(0.0, 0.29, 0.0)",
+        "(0.62, 0.46, 1.2)"
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003/Near/ one shared exact original PBR material surface",
+      "observed": [
+        "res://Map001/Props/B-MAILBOX-001/FensideEnamel.tres",
+        1
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003/Near/ exact actual source triangles",
+      "observed": 20384,
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003/Near/ actual native finite complete normal UV tangent arrays",
+      "observed": [
+        0,
+        0,
+        21853
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003/Near/ no actual native geometric or UV degeneracy",
+      "observed": {
+        "UV": 0,
+        "geometry": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003/Near/ exact guarded original unprinted atlas material role membership; no unauthorized printed field",
+      "observed": {
+        "counts": {
+          "face": 2720,
+          "gasket": 0,
+          "hardware": 16384,
+          "liner": 160,
+          "shell": 1120
+        },
+        "expected": {
+          "face": 2720.0,
+          "gasket": 0.0,
+          "hardware": 16384.0,
+          "liner": 160.0,
+          "shell": 1120.0
+        },
+        "unexpected": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003/Near/ authored LOD transition/cull",
+      "observed": [
+        0.0,
+        7.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003/Near/ actual physical blind recess openings behind adjacent raised front surfaces",
+      "observed": {
+        "actual_depth": 0.210496366024017,
+        "adjacent_front_hits": [
+          0.540493369102478,
+          0.540493369102478,
+          0.544995009899139
+        ],
+        "back_hits": [
+          0.329997003078461,
+          0.329997003078461,
+          0.329997003078461,
+          0.329997003078461,
+          0.329997003078461,
+          0.329997003078461,
+          0.329997003078461,
+          0.329997003078461
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003/Near/ deliberate actual solid cap negative invalidates recess depth",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003/Near/ actual local base or wall pad source rear/min reaches grade zero",
+      "observed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003/Near/ actual selected exact D-SIDEWALK-003 generated Near visual source and original grade ground seat",
+      "observed": {
+        "actual_visual_hit": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "original_grade_hits": 10
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003/Near/ actual raised +5mm pedestal negative rejected grade",
+      "observed": [
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003/Near/ whole native ground visual envelope does not extend below local seat datum",
+      "observed": 0.0,
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003/Near/ whole selected original sidewalk Near visual source body footprint nonpenetration",
+      "observed": {
+        "failed": 0,
+        "min_body_gap": 0.0,
+        "samples": 49
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003/Far/ one shared exact original PBR material surface",
+      "observed": [
+        "res://Map001/Props/B-MAILBOX-001/FensideEnamel.tres",
+        1
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003/Far/ exact actual source triangles",
+      "observed": 8032,
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003/Far/ actual native finite complete normal UV tangent arrays",
+      "observed": [
+        0,
+        0,
+        9122
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003/Far/ no actual native geometric or UV degeneracy",
+      "observed": {
+        "UV": 0,
+        "geometry": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003/Far/ exact guarded original unprinted atlas material role membership; no unauthorized printed field",
+      "observed": {
+        "counts": {
+          "face": 1376,
+          "gasket": 0,
+          "hardware": 5888,
+          "liner": 96,
+          "shell": 672
+        },
+        "expected": {
+          "face": 1376.0,
+          "gasket": 0.0,
+          "hardware": 5888.0,
+          "liner": 96.0,
+          "shell": 672.0
+        },
+        "unexpected": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003/Far/ authored LOD transition/cull",
+      "observed": [
+        7.0,
+        42.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003/Far/ actual physical blind recess openings behind adjacent raised front surfaces",
+      "observed": {
+        "actual_depth": 0.210496366024017,
+        "adjacent_front_hits": [
+          0.540493369102478,
+          0.540493369102478,
+          0.544995009899139
+        ],
+        "back_hits": [
+          0.329997003078461,
+          0.329997003078461,
+          0.329997003078461,
+          0.329997003078461,
+          0.329997003078461,
+          0.329997003078461,
+          0.329997003078461,
+          0.329997003078461
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003/Far/ deliberate actual solid cap negative invalidates recess depth",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003/Far/ actual local base or wall pad source rear/min reaches grade zero",
+      "observed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003/Far/ actual selected exact D-SIDEWALK-003 generated Near visual source and original grade ground seat",
+      "observed": {
+        "actual_visual_hit": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "original_grade_hits": 10
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003/Far/ actual raised +5mm pedestal negative rejected grade",
+      "observed": [
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129
+      ],
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003/Far/ whole native ground visual envelope does not extend below local seat datum",
+      "observed": 0.0,
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003/Far/ whole selected original sidewalk Near visual source body footprint nonpenetration",
+      "observed": {
+        "failed": 0,
+        "min_body_gap": 0.0,
+        "samples": 49
+      },
+      "pass": true
+    },
+    {
+      "name": "B-AC_UNIT-003 actual native Jolt coarse body hit only, not operational access",
+      "observed": "(0.0, 0.29, 0.6)",
+      "pass": true
+    }
+  ],
+  "checks_failed": 0,
+  "checks_total": 95,
+  "engine": "4.8-stable (official)",
+  "receiver_records": [
+    {
+      "actual_body_min_gap": 0.00503721443581845,
+      "actual_body_nonpenetration_samples": 49,
+      "actual_gaps": [
+        0.000108971532724988,
+        0.000137047464937645,
+        0.000124404170044168,
+        -0.00000000538032762786855,
+        0.000133936960356185,
+        0.000373155569430378,
+        0.000340192745024004,
+        0.000377010062298011,
+        0.000373166702357597,
+        0.000327533196896906,
+        0.000146869852283626,
+        0.000148399704764657,
+        0.000164176937221316,
+        0.000166530906053286,
+        0.000159693958756424,
+        0.000352476458920198,
+        0.000513205372108166,
+        0.000236920759800641,
+        0.000131974113095956,
+        0.000572978835365862
+      ],
+      "actual_origin": [
+        0.51,
+        0.82,
+        0.250179653779681
+      ],
+      "declared_max_gap_m": 0.0012,
+      "id": "B-AC_UNIT-001",
+      "lod": "Near",
+      "receiver": "original exact native Ridgemere near visual shell; selected solid-pier site only",
+      "source_actual_hits": [
+        0.250070676866628,
+        0.250042600934415,
+        0.250055244229309,
+        0.250179653779681,
+        0.250045711438997,
+        0.249806492829923,
+        0.249839455654329,
+        0.249802638337055,
+        0.249806481696995,
+        0.249852115202456,
+        0.250032778547069,
+        0.250031248694588,
+        0.250015471462132,
+        0.2500131174933,
+        0.250019954440597,
+        0.249827171940433,
+        0.249666443027245,
+        0.249942727639552,
+        0.250047674286257,
+        0.249606669563987
+      ],
+      "wrong_away_gaps": [
+        0.00510896676435341,
+        0.00513704269656606,
+        0.00512439940167259,
+        0.00499998985130079,
+        0.0051339321919846,
+        0.0053731508010588,
+        0.00534018797665242,
+        0.00537700529392643,
+        0.00537316193398601,
+        0.00532752842852532,
+        0.00514686508391204,
+        0.00514839493639307,
+        0.00516417216884973,
+        0.0051665261376817,
+        0.00515968919038484,
+        0.00535247169054862,
+        0.00551320060373658,
+        0.00523691599142906,
+        0.00513196934472437,
+        0.00557297406699428
+      ]
+    },
+    {
+      "actual_body_min_gap": 0.00503721443581845,
+      "actual_body_nonpenetration_samples": 49,
+      "actual_gaps": [
+        0.000108971532724988,
+        0.000137047464937645,
+        0.000124404170044168,
+        -0.00000000538032762786855,
+        0.000133936960356185,
+        0.000373155569430378,
+        0.000340192745024004,
+        0.000377010062298011,
+        0.000373166702357597,
+        0.000327533196896906,
+        0.000146869852283626,
+        0.000148399704764657,
+        0.000164176937221316,
+        0.000166530906053286,
+        0.000159693958756424,
+        0.000352476458920198,
+        0.000513205372108166,
+        0.000236920759800641,
+        0.000131974113095956,
+        0.000572978835365862
+      ],
+      "actual_origin": [
+        0.51,
+        0.82,
+        0.250179653779681
+      ],
+      "declared_max_gap_m": 0.0012,
+      "id": "B-AC_UNIT-001",
+      "lod": "Far",
+      "receiver": "original exact native Ridgemere near visual shell; selected solid-pier site only",
+      "source_actual_hits": [
+        0.250070676866628,
+        0.250042600934415,
+        0.250055244229309,
+        0.250179653779681,
+        0.250045711438997,
+        0.249806492829923,
+        0.249839455654329,
+        0.249802638337055,
+        0.249806481696995,
+        0.249852115202456,
+        0.250032778547069,
+        0.250031248694588,
+        0.250015471462132,
+        0.2500131174933,
+        0.250019954440597,
+        0.249827171940433,
+        0.249666443027245,
+        0.249942727639552,
+        0.250047674286257,
+        0.249606669563987
+      ],
+      "wrong_away_gaps": [
+        0.00510896676435341,
+        0.00513704269656606,
+        0.00512439940167259,
+        0.00499998985130079,
+        0.0051339321919846,
+        0.0053731508010588,
+        0.00534018797665242,
+        0.00537700529392643,
+        0.00537316193398601,
+        0.00532752842852532,
+        0.00514686508391204,
+        0.00514839493639307,
+        0.00516417216884973,
+        0.0051665261376817,
+        0.00515968919038484,
+        0.00535247169054862,
+        0.00551320060373658,
+        0.00523691599142906,
+        0.00513196934472437,
+        0.00557297406699428
+      ]
+    },
+    {
+      "actual_gaps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_ground_body_samples": 47,
+      "actual_origin": [
+        0.61,
+        0.0,
+        -1.65
+      ],
+      "declared_abs_gap_m": 0.0005,
+      "id": "B-AC_UNIT-002",
+      "lod": "Near",
+      "min_actual_ground_body_gap": 0.0,
+      "original_grade_hits": 6,
+      "receiver": "exact generated original D-SIDEWALK-003 Near concrete panel, chosen local station",
+      "source_visual_hits": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wrong_raised_gaps": [
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129
+      ]
+    },
+    {
+      "actual_gaps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_ground_body_samples": 47,
+      "actual_origin": [
+        0.61,
+        0.0,
+        -1.65
+      ],
+      "declared_abs_gap_m": 0.0005,
+      "id": "B-AC_UNIT-002",
+      "lod": "Far",
+      "min_actual_ground_body_gap": 0.0,
+      "original_grade_hits": 6,
+      "receiver": "exact generated original D-SIDEWALK-003 Near concrete panel, chosen local station",
+      "source_visual_hits": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wrong_raised_gaps": [
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129
+      ]
+    },
+    {
+      "actual_gaps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_ground_body_samples": 49,
+      "actual_origin": [
+        1.42,
+        0.0,
+        -2.58
+      ],
+      "declared_abs_gap_m": 0.0005,
+      "id": "B-AC_UNIT-003",
+      "lod": "Near",
+      "min_actual_ground_body_gap": 0.0,
+      "original_grade_hits": 10,
+      "receiver": "exact generated original D-SIDEWALK-003 Near concrete panel, chosen local station",
+      "source_visual_hits": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wrong_raised_gaps": [
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129
+      ]
+    },
+    {
+      "actual_gaps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_ground_body_samples": 49,
+      "actual_origin": [
+        1.42,
+        0.0,
+        -2.58
+      ],
+      "declared_abs_gap_m": 0.0005,
+      "id": "B-AC_UNIT-003",
+      "lod": "Far",
+      "min_actual_ground_body_gap": 0.0,
+      "original_grade_hits": 10,
+      "receiver": "exact generated original D-SIDEWALK-003 Near concrete panel, chosen local station",
+      "source_visual_hits": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wrong_raised_gaps": [
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129,
+        0.00499999988824129
+      ]
+    }
+  ],
+  "results": [
+    {
+      "actual_source_role_counts": {
+        "face": 1280,
+        "gasket": 640,
+        "hardware": 8192,
+        "liner": 160,
+        "shell": 1120
+      },
+      "actual_triangles": 11392,
+      "bounds": [
+        "(-0.3885, 0.0195, 0.0)",
+        "(0.3885, 0.616, 0.3205)"
+      ],
+      "depth_m": 0.179501503705978,
+      "id": "B-AC_UNIT-001",
+      "lod": "Near",
+      "native_vertices": 12385
+    },
+    {
+      "actual_source_role_counts": {
+        "face": 640,
+        "gasket": 384,
+        "hardware": 2944,
+        "liner": 96,
+        "shell": 672
+      },
+      "actual_triangles": 4736,
+      "bounds": [
+        "(-0.3885, 0.0195, 0.0)",
+        "(0.3885, 0.616, 0.3205)"
+      ],
+      "depth_m": 0.179501503705978,
+      "id": "B-AC_UNIT-001",
+      "lod": "Far",
+      "native_vertices": 5646
+    },
+    {
+      "actual_source_role_counts": {
+        "face": 320,
+        "gasket": 0,
+        "hardware": 2240,
+        "liner": 160,
+        "shell": 1600
+      },
+      "actual_triangles": 4320,
+      "bounds": [
+        "(-0.316, 0.0, -0.2265)",
+        "(0.316, 1.304, 0.24472)"
+      ],
+      "depth_m": 0.184492452771348,
+      "id": "B-AC_UNIT-002",
+      "lod": "Near",
+      "native_vertices": 5190
+    },
+    {
+      "actual_source_role_counts": {
+        "face": 192,
+        "gasket": 0,
+        "hardware": 1344,
+        "liner": 96,
+        "shell": 960
+      },
+      "actual_triangles": 2592,
+      "bounds": [
+        "(-0.316, 0.0, -0.2265)",
+        "(0.316, 1.304, 0.24472)"
+      ],
+      "depth_m": 0.184492452771348,
+      "id": "B-AC_UNIT-002",
+      "lod": "Far",
+      "native_vertices": 3522
+    },
+    {
+      "actual_source_role_counts": {
+        "face": 2720,
+        "gasket": 0,
+        "hardware": 16384,
+        "liner": 160,
+        "shell": 1120
+      },
+      "actual_triangles": 20384,
+      "bounds": [
+        "(-0.323, 0.0, -0.613)",
+        "(0.323, 0.5535, 0.613)"
+      ],
+      "depth_m": 0.210496366024017,
+      "id": "B-AC_UNIT-003",
+      "lod": "Near",
+      "native_vertices": 21853
+    },
+    {
+      "actual_source_role_counts": {
+        "face": 1376,
+        "gasket": 0,
+        "hardware": 5888,
+        "liner": 96,
+        "shell": 672
+      },
+      "actual_triangles": 8032,
+      "bounds": [
+        "(-0.323, 0.0, -0.613)",
+        "(0.323, 0.5535, 0.613)"
+      ],
+      "depth_m": 0.210496366024017,
+      "id": "B-AC_UNIT-003",
+      "lod": "Far",
+      "native_vertices": 9122
+    }
+  ],
+  "scope": "Actual detached native original decorative utility enclosure data/PBR role and blind source recesses, exact selected original source ground visual geometry and Ridgemere near shell pad fit. No target map receiving, visual, operational systems or AAA acceptance."
+}
