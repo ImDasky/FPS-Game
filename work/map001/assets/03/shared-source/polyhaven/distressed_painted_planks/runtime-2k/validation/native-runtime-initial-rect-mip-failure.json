@@ -1,0 +1,830 @@
+{
+  "checks": [
+    {
+      "details": {
+        "all_bytes": 12582912,
+        "base_bytes": 12582912,
+        "base_sha256": "1e6a7e7c83ae098ebbd93094dda717687b3836c0c3028cac9786ee1e36e593e7",
+        "format": 4,
+        "height": 2048,
+        "mip_count": 0,
+        "mipmaps": false,
+        "valid": true,
+        "width": 2048
+      },
+      "pass": true,
+      "test": "diff direct supported decoded"
+    },
+    {
+      "details": {
+        "all_bytes": 16777215,
+        "base_bytes": 12582912,
+        "base_sha256": "1e6a7e7c83ae098ebbd93094dda717687b3836c0c3028cac9786ee1e36e593e7",
+        "format": 4,
+        "height": 2048,
+        "mip_count": 11,
+        "mipmaps": true,
+        "valid": true,
+        "width": 2048
+      },
+      "pass": true,
+      "test": "diff imported actual resource"
+    },
+    {
+      "details": {
+        "compress/channel_pack": "0",
+        "compress/hdr_compression": "1",
+        "compress/high_quality": "false",
+        "compress/high_quality_mode": "0",
+        "compress/lossy_quality": "0.7",
+        "compress/mode": "0",
+        "compress/normal_map": "2",
+        "compress/rdo_quality_loss": "0.0",
+        "compress/uastc_level": "0",
+        "detect_3d/compress_to": "0",
+        "mipmaps/alpha_test_threshold": "0.5",
+        "mipmaps/generate": "true",
+        "mipmaps/limit": "-1",
+        "mipmaps/preserve_alpha_test_coverage": "false",
+        "process/channel_remap/alpha": "3",
+        "process/channel_remap/blue": "2",
+        "process/channel_remap/green": "1",
+        "process/channel_remap/red": "0",
+        "process/fix_alpha_border": "false",
+        "process/hdr_as_srgb": "false",
+        "process/hdr_clamp_exposure": "false",
+        "process/normal_map_invert_y": "false",
+        "process/premult_alpha": "false",
+        "process/size_limit": "0",
+        "roughness/mode": "0",
+        "roughness/src_normal": ""
+      },
+      "pass": true,
+      "test": "diff explicit lossless source data flags"
+    },
+    {
+      "details": null,
+      "pass": true,
+      "test": "diff correct normal map setting"
+    },
+    {
+      "details": {
+        "all_bytes": 16777215,
+        "base_bytes": 12582912,
+        "base_sha256": "1e6a7e7c83ae098ebbd93094dda717687b3836c0c3028cac9786ee1e36e593e7",
+        "format": 4,
+        "height": 2048,
+        "mip_count": 11,
+        "mipmaps": true,
+        "valid": true,
+        "width": 2048
+      },
+      "pass": true,
+      "test": "diff correct mip policy"
+    },
+    {
+      "details": "1e6a7e7c83ae098ebbd93094dda717687b3836c0c3028cac9786ee1e36e593e7",
+      "pass": true,
+      "test": "diff full 2048² lossless direct code array"
+    },
+    {
+      "details": "c165f258df549b4e62a9b584adb6a006ad79c38f5631bd9763c481cc5b841faa",
+      "pass": false,
+      "test": "diff full 2048² native imported base codes"
+    },
+    {
+      "details": {
+        "all_bytes": 12582912,
+        "base_bytes": 12582912,
+        "base_sha256": "3b7b0406c14f776781a50168c9593b9603a5c54d6bf45000bb3f473fcf32721b",
+        "format": 4,
+        "height": 2048,
+        "mip_count": 0,
+        "mipmaps": false,
+        "valid": true,
+        "width": 2048
+      },
+      "pass": true,
+      "test": "nor_gl direct supported decoded"
+    },
+    {
+      "details": {
+        "all_bytes": 16777215,
+        "base_bytes": 12582912,
+        "base_sha256": "3b7b0406c14f776781a50168c9593b9603a5c54d6bf45000bb3f473fcf32721b",
+        "format": 4,
+        "height": 2048,
+        "mip_count": 11,
+        "mipmaps": true,
+        "valid": true,
+        "width": 2048
+      },
+      "pass": true,
+      "test": "nor_gl imported actual resource"
+    },
+    {
+      "details": {
+        "compress/channel_pack": "0",
+        "compress/hdr_compression": "1",
+        "compress/high_quality": "false",
+        "compress/high_quality_mode": "0",
+        "compress/lossy_quality": "0.7",
+        "compress/mode": "0",
+        "compress/normal_map": "1",
+        "compress/rdo_quality_loss": "0.0",
+        "compress/uastc_level": "0",
+        "detect_3d/compress_to": "0",
+        "mipmaps/alpha_test_threshold": "0.5",
+        "mipmaps/generate": "true",
+        "mipmaps/limit": "-1",
+        "mipmaps/preserve_alpha_test_coverage": "false",
+        "process/channel_remap/alpha": "3",
+        "process/channel_remap/blue": "2",
+        "process/channel_remap/green": "1",
+        "process/channel_remap/red": "0",
+        "process/fix_alpha_border": "false",
+        "process/hdr_as_srgb": "false",
+        "process/hdr_clamp_exposure": "false",
+        "process/normal_map_invert_y": "false",
+        "process/premult_alpha": "false",
+        "process/size_limit": "0",
+        "roughness/mode": "0",
+        "roughness/src_normal": ""
+      },
+      "pass": true,
+      "test": "nor_gl explicit lossless source data flags"
+    },
+    {
+      "details": null,
+      "pass": true,
+      "test": "nor_gl correct normal map setting"
+    },
+    {
+      "details": {
+        "all_bytes": 16777215,
+        "base_bytes": 12582912,
+        "base_sha256": "3b7b0406c14f776781a50168c9593b9603a5c54d6bf45000bb3f473fcf32721b",
+        "format": 4,
+        "height": 2048,
+        "mip_count": 11,
+        "mipmaps": true,
+        "valid": true,
+        "width": 2048
+      },
+      "pass": true,
+      "test": "nor_gl correct mip policy"
+    },
+    {
+      "details": "3b7b0406c14f776781a50168c9593b9603a5c54d6bf45000bb3f473fcf32721b",
+      "pass": true,
+      "test": "nor_gl full 2048² lossless direct code array"
+    },
+    {
+      "details": "335fb45ebcf4c94f71a67655911d11dd170b39e1acef0417f4b53e48f78a359b",
+      "pass": false,
+      "test": "nor_gl full 2048² native imported base codes"
+    },
+    {
+      "details": {
+        "all_bytes": 4194304,
+        "base_bytes": 4194304,
+        "base_sha256": "dfea959d463ce0d9a232a23cca230a339151199f0e5acb8daf3bfdcee6e9d814",
+        "format": 0,
+        "height": 2048,
+        "mip_count": 0,
+        "mipmaps": false,
+        "valid": true,
+        "width": 2048
+      },
+      "pass": true,
+      "test": "rough direct supported decoded"
+    },
+    {
+      "details": {
+        "all_bytes": 5592405,
+        "base_bytes": 4194304,
+        "base_sha256": "dfea959d463ce0d9a232a23cca230a339151199f0e5acb8daf3bfdcee6e9d814",
+        "format": 0,
+        "height": 2048,
+        "mip_count": 11,
+        "mipmaps": true,
+        "valid": true,
+        "width": 2048
+      },
+      "pass": true,
+      "test": "rough imported actual resource"
+    },
+    {
+      "details": {
+        "compress/channel_pack": "0",
+        "compress/hdr_compression": "1",
+        "compress/high_quality": "false",
+        "compress/high_quality_mode": "0",
+        "compress/lossy_quality": "0.7",
+        "compress/mode": "0",
+        "compress/normal_map": "2",
+        "compress/rdo_quality_loss": "0.0",
+        "compress/uastc_level": "0",
+        "detect_3d/compress_to": "0",
+        "mipmaps/alpha_test_threshold": "0.5",
+        "mipmaps/generate": "true",
+        "mipmaps/limit": "-1",
+        "mipmaps/preserve_alpha_test_coverage": "false",
+        "process/channel_remap/alpha": "3",
+        "process/channel_remap/blue": "2",
+        "process/channel_remap/green": "1",
+        "process/channel_remap/red": "0",
+        "process/fix_alpha_border": "false",
+        "process/hdr_as_srgb": "false",
+        "process/hdr_clamp_exposure": "false",
+        "process/normal_map_invert_y": "false",
+        "process/premult_alpha": "false",
+        "process/size_limit": "0",
+        "roughness/mode": "0",
+        "roughness/src_normal": ""
+      },
+      "pass": true,
+      "test": "rough explicit lossless source data flags"
+    },
+    {
+      "details": null,
+      "pass": true,
+      "test": "rough correct normal map setting"
+    },
+    {
+      "details": {
+        "all_bytes": 5592405,
+        "base_bytes": 4194304,
+        "base_sha256": "dfea959d463ce0d9a232a23cca230a339151199f0e5acb8daf3bfdcee6e9d814",
+        "format": 0,
+        "height": 2048,
+        "mip_count": 11,
+        "mipmaps": true,
+        "valid": true,
+        "width": 2048
+      },
+      "pass": true,
+      "test": "rough correct mip policy"
+    },
+    {
+      "details": "dfea959d463ce0d9a232a23cca230a339151199f0e5acb8daf3bfdcee6e9d814",
+      "pass": true,
+      "test": "rough full 2048² lossless direct code array"
+    },
+    {
+      "details": "30968ed96b769e32ef360c72ed91ea173f300e3568fceeb0d00eebeb8e7ecc25",
+      "pass": false,
+      "test": "rough full 2048² native imported base codes"
+    },
+    {
+      "details": {
+        "all_bytes": 4194304,
+        "base_bytes": 4194304,
+        "base_sha256": "d9c92bcc0a3217ff2497acf5e0a30ef2c5b9f71be605a01e2e6f7e8dd353fdd9",
+        "format": 0,
+        "height": 2048,
+        "mip_count": 0,
+        "mipmaps": false,
+        "valid": true,
+        "width": 2048
+      },
+      "pass": true,
+      "test": "ao direct supported decoded"
+    },
+    {
+      "details": {
+        "all_bytes": 5592405,
+        "base_bytes": 4194304,
+        "base_sha256": "d9c92bcc0a3217ff2497acf5e0a30ef2c5b9f71be605a01e2e6f7e8dd353fdd9",
+        "format": 0,
+        "height": 2048,
+        "mip_count": 11,
+        "mipmaps": true,
+        "valid": true,
+        "width": 2048
+      },
+      "pass": true,
+      "test": "ao imported actual resource"
+    },
+    {
+      "details": {
+        "compress/channel_pack": "0",
+        "compress/hdr_compression": "1",
+        "compress/high_quality": "false",
+        "compress/high_quality_mode": "0",
+        "compress/lossy_quality": "0.7",
+        "compress/mode": "0",
+        "compress/normal_map": "2",
+        "compress/rdo_quality_loss": "0.0",
+        "compress/uastc_level": "0",
+        "detect_3d/compress_to": "0",
+        "mipmaps/alpha_test_threshold": "0.5",
+        "mipmaps/generate": "true",
+        "mipmaps/limit": "-1",
+        "mipmaps/preserve_alpha_test_coverage": "false",
+        "process/channel_remap/alpha": "3",
+        "process/channel_remap/blue": "2",
+        "process/channel_remap/green": "1",
+        "process/channel_remap/red": "0",
+        "process/fix_alpha_border": "false",
+        "process/hdr_as_srgb": "false",
+        "process/hdr_clamp_exposure": "false",
+        "process/normal_map_invert_y": "false",
+        "process/premult_alpha": "false",
+        "process/size_limit": "0",
+        "roughness/mode": "0",
+        "roughness/src_normal": ""
+      },
+      "pass": true,
+      "test": "ao explicit lossless source data flags"
+    },
+    {
+      "details": null,
+      "pass": true,
+      "test": "ao correct normal map setting"
+    },
+    {
+      "details": {
+        "all_bytes": 5592405,
+        "base_bytes": 4194304,
+        "base_sha256": "d9c92bcc0a3217ff2497acf5e0a30ef2c5b9f71be605a01e2e6f7e8dd353fdd9",
+        "format": 0,
+        "height": 2048,
+        "mip_count": 11,
+        "mipmaps": true,
+        "valid": true,
+        "width": 2048
+      },
+      "pass": true,
+      "test": "ao correct mip policy"
+    },
+    {
+      "details": "d9c92bcc0a3217ff2497acf5e0a30ef2c5b9f71be605a01e2e6f7e8dd353fdd9",
+      "pass": true,
+      "test": "ao full 2048² lossless direct code array"
+    },
+    {
+      "details": "eed45a9090a17fbc70f7dfbd9e878620625678af8434cb2362b065767abd1012",
+      "pass": false,
+      "test": "ao full 2048² native imported base codes"
+    },
+    {
+      "details": {
+        "all_bytes": 4194304,
+        "base_bytes": 4194304,
+        "base_sha256": "ce0d1399b6f7048d93371ff699a535f485a96d96af5e5108d27c4d9a6629d264",
+        "format": 0,
+        "height": 2048,
+        "mip_count": 0,
+        "mipmaps": false,
+        "valid": true,
+        "width": 2048
+      },
+      "pass": true,
+      "test": "disp direct supported decoded"
+    },
+    {
+      "details": {
+        "all_bytes": 4194304,
+        "base_bytes": 4194304,
+        "base_sha256": "ce0d1399b6f7048d93371ff699a535f485a96d96af5e5108d27c4d9a6629d264",
+        "format": 0,
+        "height": 2048,
+        "mip_count": 0,
+        "mipmaps": false,
+        "valid": true,
+        "width": 2048
+      },
+      "pass": true,
+      "test": "disp imported actual resource"
+    },
+    {
+      "details": {
+        "compress/channel_pack": "0",
+        "compress/hdr_compression": "1",
+        "compress/high_quality": "false",
+        "compress/high_quality_mode": "0",
+        "compress/lossy_quality": "0.7",
+        "compress/mode": "0",
+        "compress/normal_map": "2",
+        "compress/rdo_quality_loss": "0.0",
+        "compress/uastc_level": "0",
+        "detect_3d/compress_to": "0",
+        "mipmaps/alpha_test_threshold": "0.5",
+        "mipmaps/generate": "false",
+        "mipmaps/limit": "-1",
+        "mipmaps/preserve_alpha_test_coverage": "false",
+        "process/channel_remap/alpha": "3",
+        "process/channel_remap/blue": "2",
+        "process/channel_remap/green": "1",
+        "process/channel_remap/red": "0",
+        "process/fix_alpha_border": "false",
+        "process/hdr_as_srgb": "false",
+        "process/hdr_clamp_exposure": "false",
+        "process/normal_map_invert_y": "false",
+        "process/premult_alpha": "false",
+        "process/size_limit": "0",
+        "roughness/mode": "0",
+        "roughness/src_normal": ""
+      },
+      "pass": true,
+      "test": "disp explicit lossless source data flags"
+    },
+    {
+      "details": null,
+      "pass": true,
+      "test": "disp correct normal map setting"
+    },
+    {
+      "details": {
+        "all_bytes": 4194304,
+        "base_bytes": 4194304,
+        "base_sha256": "ce0d1399b6f7048d93371ff699a535f485a96d96af5e5108d27c4d9a6629d264",
+        "format": 0,
+        "height": 2048,
+        "mip_count": 0,
+        "mipmaps": false,
+        "valid": true,
+        "width": 2048
+      },
+      "pass": true,
+      "test": "disp correct mip policy"
+    },
+    {
+      "details": {
+        "direct_native_format": 0,
+        "imported_native_format": 0,
+        "original_source16_not_bound": true
+      },
+      "pass": true,
+      "test": "disp source-only not assumed 16-bit-native"
+    }
+  ],
+  "count": 34,
+  "engine": {
+    "build": "official",
+    "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+    "hex": 264192,
+    "major": 4,
+    "minor": 8,
+    "patch": 0,
+    "status": "stable",
+    "string": "4.8-stable (official)",
+    "timestamp": 0
+  },
+  "failures": [
+    "diff full 2048² native imported base codes",
+    "nor_gl full 2048² native imported base codes",
+    "rough full 2048² native imported base codes",
+    "ao full 2048² native imported base codes"
+  ],
+  "pass_count": 30,
+  "roles": [
+    {
+      "direct": {
+        "all_bytes": 12582912,
+        "base_bytes": 12582912,
+        "base_sha256": "1e6a7e7c83ae098ebbd93094dda717687b3836c0c3028cac9786ee1e36e593e7",
+        "format": 4,
+        "height": 2048,
+        "mip_count": 0,
+        "mipmaps": false,
+        "valid": true,
+        "width": 2048
+      },
+      "flags": {
+        "deps": {
+          "dest_files": "[\"res://.godot/imported/distressed_painted_planks_basecolor_sRGB_2k.png-89fe6febb1354bad9f814f6455f93389.ctex\"]",
+          "source_file": "res://work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k/distressed_painted_planks_basecolor_sRGB_2k.png"
+        },
+        "load_error": 0,
+        "params": {
+          "compress/channel_pack": "0",
+          "compress/hdr_compression": "1",
+          "compress/high_quality": "false",
+          "compress/high_quality_mode": "0",
+          "compress/lossy_quality": "0.7",
+          "compress/mode": "0",
+          "compress/normal_map": "2",
+          "compress/rdo_quality_loss": "0.0",
+          "compress/uastc_level": "0",
+          "detect_3d/compress_to": "0",
+          "mipmaps/alpha_test_threshold": "0.5",
+          "mipmaps/generate": "true",
+          "mipmaps/limit": "-1",
+          "mipmaps/preserve_alpha_test_coverage": "false",
+          "process/channel_remap/alpha": "3",
+          "process/channel_remap/blue": "2",
+          "process/channel_remap/green": "1",
+          "process/channel_remap/red": "0",
+          "process/fix_alpha_border": "false",
+          "process/hdr_as_srgb": "false",
+          "process/hdr_clamp_exposure": "false",
+          "process/normal_map_invert_y": "false",
+          "process/premult_alpha": "false",
+          "process/size_limit": "0",
+          "roughness/mode": "0",
+          "roughness/src_normal": ""
+        },
+        "remap": {
+          "importer": "texture",
+          "metadata": "{ \"vram_texture\": false }",
+          "path": "res://.godot/imported/distressed_painted_planks_basecolor_sRGB_2k.png-89fe6febb1354bad9f814f6455f93389.ctex",
+          "type": "CompressedTexture2D",
+          "uid": "uid://b6t8e6voox5lu"
+        }
+      },
+      "native": {
+        "all_bytes": 16777215,
+        "base_bytes": 12582912,
+        "base_sha256": "1e6a7e7c83ae098ebbd93094dda717687b3836c0c3028cac9786ee1e36e593e7",
+        "format": 4,
+        "height": 2048,
+        "mip_count": 11,
+        "mipmaps": true,
+        "valid": true,
+        "width": 2048
+      },
+      "role": "diff",
+      "source_decoder_error": 0,
+      "source_file": "res://work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k/distressed_painted_planks_basecolor_sRGB_2k.png"
+    },
+    {
+      "direct": {
+        "all_bytes": 12582912,
+        "base_bytes": 12582912,
+        "base_sha256": "3b7b0406c14f776781a50168c9593b9603a5c54d6bf45000bb3f473fcf32721b",
+        "format": 4,
+        "height": 2048,
+        "mip_count": 0,
+        "mipmaps": false,
+        "valid": true,
+        "width": 2048
+      },
+      "flags": {
+        "deps": {
+          "dest_files": "[\"res://.godot/imported/distressed_painted_planks_normalGL_2k.png-01a15ea4a96037253449f876f9ea6bfe.ctex\"]",
+          "source_file": "res://work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k/distressed_painted_planks_normalGL_2k.png"
+        },
+        "load_error": 0,
+        "params": {
+          "compress/channel_pack": "0",
+          "compress/hdr_compression": "1",
+          "compress/high_quality": "false",
+          "compress/high_quality_mode": "0",
+          "compress/lossy_quality": "0.7",
+          "compress/mode": "0",
+          "compress/normal_map": "1",
+          "compress/rdo_quality_loss": "0.0",
+          "compress/uastc_level": "0",
+          "detect_3d/compress_to": "0",
+          "mipmaps/alpha_test_threshold": "0.5",
+          "mipmaps/generate": "true",
+          "mipmaps/limit": "-1",
+          "mipmaps/preserve_alpha_test_coverage": "false",
+          "process/channel_remap/alpha": "3",
+          "process/channel_remap/blue": "2",
+          "process/channel_remap/green": "1",
+          "process/channel_remap/red": "0",
+          "process/fix_alpha_border": "false",
+          "process/hdr_as_srgb": "false",
+          "process/hdr_clamp_exposure": "false",
+          "process/normal_map_invert_y": "false",
+          "process/premult_alpha": "false",
+          "process/size_limit": "0",
+          "roughness/mode": "0",
+          "roughness/src_normal": ""
+        },
+        "remap": {
+          "importer": "texture",
+          "metadata": "{ \"vram_texture\": false }",
+          "path": "res://.godot/imported/distressed_painted_planks_normalGL_2k.png-01a15ea4a96037253449f876f9ea6bfe.ctex",
+          "type": "CompressedTexture2D",
+          "uid": "uid://dhjjwedq0n7cl"
+        }
+      },
+      "native": {
+        "all_bytes": 16777215,
+        "base_bytes": 12582912,
+        "base_sha256": "3b7b0406c14f776781a50168c9593b9603a5c54d6bf45000bb3f473fcf32721b",
+        "format": 4,
+        "height": 2048,
+        "mip_count": 11,
+        "mipmaps": true,
+        "valid": true,
+        "width": 2048
+      },
+      "role": "nor_gl",
+      "source_decoder_error": 0,
+      "source_file": "res://work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k/distressed_painted_planks_normalGL_2k.png"
+    },
+    {
+      "direct": {
+        "all_bytes": 4194304,
+        "base_bytes": 4194304,
+        "base_sha256": "dfea959d463ce0d9a232a23cca230a339151199f0e5acb8daf3bfdcee6e9d814",
+        "format": 0,
+        "height": 2048,
+        "mip_count": 0,
+        "mipmaps": false,
+        "valid": true,
+        "width": 2048
+      },
+      "flags": {
+        "deps": {
+          "dest_files": "[\"res://.godot/imported/distressed_painted_planks_roughness_2k.png-525d76c41bbd3e6ab43bd7ad1fab00ad.ctex\"]",
+          "source_file": "res://work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k/distressed_painted_planks_roughness_2k.png"
+        },
+        "load_error": 0,
+        "params": {
+          "compress/channel_pack": "0",
+          "compress/hdr_compression": "1",
+          "compress/high_quality": "false",
+          "compress/high_quality_mode": "0",
+          "compress/lossy_quality": "0.7",
+          "compress/mode": "0",
+          "compress/normal_map": "2",
+          "compress/rdo_quality_loss": "0.0",
+          "compress/uastc_level": "0",
+          "detect_3d/compress_to": "0",
+          "mipmaps/alpha_test_threshold": "0.5",
+          "mipmaps/generate": "true",
+          "mipmaps/limit": "-1",
+          "mipmaps/preserve_alpha_test_coverage": "false",
+          "process/channel_remap/alpha": "3",
+          "process/channel_remap/blue": "2",
+          "process/channel_remap/green": "1",
+          "process/channel_remap/red": "0",
+          "process/fix_alpha_border": "false",
+          "process/hdr_as_srgb": "false",
+          "process/hdr_clamp_exposure": "false",
+          "process/normal_map_invert_y": "false",
+          "process/premult_alpha": "false",
+          "process/size_limit": "0",
+          "roughness/mode": "0",
+          "roughness/src_normal": ""
+        },
+        "remap": {
+          "importer": "texture",
+          "metadata": "{ \"vram_texture\": false }",
+          "path": "res://.godot/imported/distressed_painted_planks_roughness_2k.png-525d76c41bbd3e6ab43bd7ad1fab00ad.ctex",
+          "type": "CompressedTexture2D",
+          "uid": "uid://muttrbrbfbv5"
+        }
+      },
+      "native": {
+        "all_bytes": 5592405,
+        "base_bytes": 4194304,
+        "base_sha256": "dfea959d463ce0d9a232a23cca230a339151199f0e5acb8daf3bfdcee6e9d814",
+        "format": 0,
+        "height": 2048,
+        "mip_count": 11,
+        "mipmaps": true,
+        "valid": true,
+        "width": 2048
+      },
+      "role": "rough",
+      "source_decoder_error": 0,
+      "source_file": "res://work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k/distressed_painted_planks_roughness_2k.png"
+    },
+    {
+      "direct": {
+        "all_bytes": 4194304,
+        "base_bytes": 4194304,
+        "base_sha256": "d9c92bcc0a3217ff2497acf5e0a30ef2c5b9f71be605a01e2e6f7e8dd353fdd9",
+        "format": 0,
+        "height": 2048,
+        "mip_count": 0,
+        "mipmaps": false,
+        "valid": true,
+        "width": 2048
+      },
+      "flags": {
+        "deps": {
+          "dest_files": "[\"res://.godot/imported/distressed_painted_planks_AO_2k.png-ecf2cad139c38887758e62ebfe9e4cf4.ctex\"]",
+          "source_file": "res://work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k/distressed_painted_planks_AO_2k.png"
+        },
+        "load_error": 0,
+        "params": {
+          "compress/channel_pack": "0",
+          "compress/hdr_compression": "1",
+          "compress/high_quality": "false",
+          "compress/high_quality_mode": "0",
+          "compress/lossy_quality": "0.7",
+          "compress/mode": "0",
+          "compress/normal_map": "2",
+          "compress/rdo_quality_loss": "0.0",
+          "compress/uastc_level": "0",
+          "detect_3d/compress_to": "0",
+          "mipmaps/alpha_test_threshold": "0.5",
+          "mipmaps/generate": "true",
+          "mipmaps/limit": "-1",
+          "mipmaps/preserve_alpha_test_coverage": "false",
+          "process/channel_remap/alpha": "3",
+          "process/channel_remap/blue": "2",
+          "process/channel_remap/green": "1",
+          "process/channel_remap/red": "0",
+          "process/fix_alpha_border": "false",
+          "process/hdr_as_srgb": "false",
+          "process/hdr_clamp_exposure": "false",
+          "process/normal_map_invert_y": "false",
+          "process/premult_alpha": "false",
+          "process/size_limit": "0",
+          "roughness/mode": "0",
+          "roughness/src_normal": ""
+        },
+        "remap": {
+          "importer": "texture",
+          "metadata": "{ \"vram_texture\": false }",
+          "path": "res://.godot/imported/distressed_painted_planks_AO_2k.png-ecf2cad139c38887758e62ebfe9e4cf4.ctex",
+          "type": "CompressedTexture2D",
+          "uid": "uid://cmvuqppu2pdm4"
+        }
+      },
+      "native": {
+        "all_bytes": 5592405,
+        "base_bytes": 4194304,
+        "base_sha256": "d9c92bcc0a3217ff2497acf5e0a30ef2c5b9f71be605a01e2e6f7e8dd353fdd9",
+        "format": 0,
+        "height": 2048,
+        "mip_count": 11,
+        "mipmaps": true,
+        "valid": true,
+        "width": 2048
+      },
+      "role": "ao",
+      "source_decoder_error": 0,
+      "source_file": "res://work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k/distressed_painted_planks_AO_2k.png"
+    },
+    {
+      "direct": {
+        "all_bytes": 4194304,
+        "base_bytes": 4194304,
+        "base_sha256": "ce0d1399b6f7048d93371ff699a535f485a96d96af5e5108d27c4d9a6629d264",
+        "format": 0,
+        "height": 2048,
+        "mip_count": 0,
+        "mipmaps": false,
+        "valid": true,
+        "width": 2048
+      },
+      "flags": {
+        "deps": {
+          "dest_files": "[\"res://.godot/imported/distressed_painted_planks_height_source16_2k.png-dc500195af42cebd9d954620f8b90894.ctex\"]",
+          "source_file": "res://work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k/distressed_painted_planks_height_source16_2k.png"
+        },
+        "load_error": 0,
+        "params": {
+          "compress/channel_pack": "0",
+          "compress/hdr_compression": "1",
+          "compress/high_quality": "false",
+          "compress/high_quality_mode": "0",
+          "compress/lossy_quality": "0.7",
+          "compress/mode": "0",
+          "compress/normal_map": "2",
+          "compress/rdo_quality_loss": "0.0",
+          "compress/uastc_level": "0",
+          "detect_3d/compress_to": "0",
+          "mipmaps/alpha_test_threshold": "0.5",
+          "mipmaps/generate": "false",
+          "mipmaps/limit": "-1",
+          "mipmaps/preserve_alpha_test_coverage": "false",
+          "process/channel_remap/alpha": "3",
+          "process/channel_remap/blue": "2",
+          "process/channel_remap/green": "1",
+          "process/channel_remap/red": "0",
+          "process/fix_alpha_border": "false",
+          "process/hdr_as_srgb": "false",
+          "process/hdr_clamp_exposure": "false",
+          "process/normal_map_invert_y": "false",
+          "process/premult_alpha": "false",
+          "process/size_limit": "0",
+          "roughness/mode": "0",
+          "roughness/src_normal": ""
+        },
+        "remap": {
+          "importer": "texture",
+          "metadata": "{ \"vram_texture\": false }",
+          "path": "res://.godot/imported/distressed_painted_planks_height_source16_2k.png-dc500195af42cebd9d954620f8b90894.ctex",
+          "type": "CompressedTexture2D",
+          "uid": "uid://m5g655i4rb5l"
+        }
+      },
+      "native": {
+        "all_bytes": 4194304,
+        "base_bytes": 4194304,
+        "base_sha256": "ce0d1399b6f7048d93371ff699a535f485a96d96af5e5108d27c4d9a6629d264",
+        "format": 0,
+        "height": 2048,
+        "mip_count": 0,
+        "mipmaps": false,
+        "valid": true,
+        "width": 2048
+      },
+      "role": "disp",
+      "source_decoder_error": 0,
+      "source_file": "res://work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k/distressed_painted_planks_height_source16_2k.png"
+    }
+  ],
+  "scope": "Isolated native Godot actual direct and imported texture base bytes, role flags and mip policy; no GPU, material bound or gameplay. Height source-only 16bit PNG; do not infer native 16-bit from file."
+}

@@ -1,0 +1,76 @@
+{
+  "status": "SOURCE_DERIVATIVE_5_OF_5_FILES; NATIVE_40_OF_40_X2; HELD_UNTIL_ROOT_EXACT_REMOTE_PUBLICATION_AND_ONE_MASTER_OPTICAL_PROOF",
+  "original_source_parent": "work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/",
+  "prior_exact_original_intake_sha256": "3d14f65525b17748724d92880fb285436d9107d0ae27bf12468336837d811b02",
+  "verified_project_source_checkpoint": "bf0065220370feca5a89ecc56f70488b3105c934",
+  "project_instruction_pins": {
+    "AGENTS.md": "6f32f34b887a6340f406ce2f5567097e46a5d76b",
+    "work/map001/AGENTS.md": "7e28421e22a95dc46e0d42443c133c302bc1af7d",
+    "work/map001/production/EFFICIENCY_AND_QUALITY_STANDARD.md": "debce45a4d0561d53a6890b0ef416966459a5ee9",
+    "work/map001/production/FAMILY_PRODUCTION_PILOT.md": "face929dc352681e5c3e525deebf75e67833be29",
+    "work/map001/production/FOUNDATION.md": "376fd021039645ea3a02bee2299b6482874b73ff"
+  },
+  "raw_original_roles_unchanged": 5,
+  "unique_texture_body_bytes": 9222689,
+  "runtime_bound_potential_four_texture_bytes": 7959253,
+  "source_only_height_png16_bytes": 1263436,
+  "decoded_actual_native_base_four_runtime_role_bytes": 33554432,
+  "decoded_actual_native_complete_mipmap_four_runtime_role_bytes": 44739240,
+  "actual_isolated_cache_sizes": [
+    {
+      "filename": "distressed_painted_planks_AO_2k.png-ecf2cad139c38887758e62ebfe9e4cf4.ctex",
+      "bytes": 785890
+    },
+    {
+      "filename": "distressed_painted_planks_basecolor_sRGB_2k.png-89fe6febb1354bad9f814f6455f93389.ctex",
+      "bytes": 3208708
+    },
+    {
+      "filename": "distressed_painted_planks_height_source16_2k.png-dc500195af42cebd9d954620f8b90894.ctex",
+      "bytes": 330750
+    },
+    {
+      "filename": "distressed_painted_planks_normalGL_2k.png-01a15ea4a96037253449f876f9ea6bfe.ctex",
+      "bytes": 4263056
+    },
+    {
+      "filename": "distressed_painted_planks_roughness_2k.png-525d76c41bbd3e6ab43bd7ad1fab00ad.ctex",
+      "bytes": 1583536
+    }
+  ],
+  "cache_bytes": 10171940,
+  "cache_bodies_not_published": true,
+  "physical_GPU_memory_and_perf_unverified": true,
+  "native": {
+    "initial_strict_failure": {
+      "tests": "30/34",
+      "sha256": "79d75c364e435cac0eb1a82096fbb080ca7099c79eebbea85ac10d6f98ec251a",
+      "cause": "Wrong comparison hashed a full mip-bearing get_region including identical first mip + lower mips; raw directly imported base span already exact on all4."
+    },
+    "source_height_wrong_hypothesis": {
+      "tests": "38/39",
+      "sha256": "3fd5b082ec7ba22462c59eb06739c1c19df51e8ea59de8115e23c99d47d40ed8",
+      "cause": "Native Godot chosen actual nearest 8bit not high-byte truncation of source16; this fail was retained; corrected final requires exact measured nearest and explicitly rejects high-byte wrong hypothesis."
+    },
+    "final": {
+      "process_a": "40/40",
+      "process_b": "40/40",
+      "each_receipt_sha256": "e73441c610a6f3208da1ab4485475dfcfa9ad9426ffff6ccb848b9ed329e07a0",
+      "identical_full_receipts": true,
+      "all_4_runtime_role_full_base_code_hashes_match": true,
+      "four_runtime_role_mips_each": 11,
+      "height_source16_file_but_native_read_L8_nearest_no_mip_not_runtime_bound": true,
+      "negative_one_byte_corruption_rejected_all_four": true
+    }
+  },
+  "independent_source_check_summary": "Agent03 independently actual all-pixel source\u2192five PNG files 5/5 exact nearest expected codes and final reconstructed normal B from quantized RG; initial independent uint8 overflow detector failure preserved by reviewer and corrected only arithmetic. Reviewer provides own exact independent receipt, no duplicate textures.",
+  "not_approved": [
+    "No material instantiated on Aldwych or any other asset. No actual art or GPU, no target performance, no new baseline count. Original XR codec was lossy DWAA45; file output lossless PNG, runtime encoding quantization measured, not claim no numerical loss. Actual source height remains nonbinding.",
+    "Source role color management for future StandardMaterial3D (color sRGB, normal GL data, rough/AO linear) must be validated in actual receiving master with source optical comparison; no native shader sampling or performance claim from decode."
+  ],
+  "reproduce": [
+    "Use Blender 4.3.2 with installed NumPy/Pillow on exact registered EXR original and intake.json. Stage source/convert_runtime.py in isolated new path and run blender -b --python convert_runtime.py -- ORIGINAL NEW_OUTPUT. Existing output must not be overwritten. Optional source/measure_encoding.py is in-memory sizing only (its prior normal estimate uses rejected all-RGB normalization; not final content, no output image bodies).",
+    "Create isolated project root (source/project.godot); stage final runtime folder beneath res://work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k; original EXRs source-only outside active engine resource tree. Run Godot headless --editor --import --quit once; stage source/set_import_flags.py at host root and run; import again. Stage validation/height-native-expected.json at host root, source/verify_runtime.gd at root, run twice godot --headless --script verify_runtime.gd -- ABSOLUTE_JSON_RECEIPT. Source role PNG files not altered.",
+    "Only exact original byte/readback publication by root, then one genuine held master optical material application can occur. No direct Git/paid/LFS."
+  ]
+}
