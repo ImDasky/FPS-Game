@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" load_steps=6 format=3]
+[ext_resource type="Shader" path="res://work/map001/assets/03/L-DIRT_STAIN-002/draft01/native/SH_URB_GreystoneRegisteredDryDeposit_002.gdshader" id="s"]
+[ext_resource type="Texture2D" path="res://work/map001/assets/03/K-CONCRETE-004/r1/production/TEX_Greystone_AggregateAlbedo.jpg" id="col"]
+[ext_resource type="Texture2D" path="res://work/map001/assets/03/K-CONCRETE-004/r1/production/TEX_Greystone_ResidualNormalGL.png" id="norm"]
+[ext_resource type="Texture2D" path="res://work/map001/assets/03/K-CONCRETE-004/r1/production/TEX_Greystone_ORM.png" id="orm"]
+[ext_resource type="Texture2D" path="res://work/map001/assets/03/L-DIRT_STAIN-002/draft01/native/TEX_URB_RegisteredNeutralDryDepositData_002.png" id="data"]
+[resource]
+resource_name = "L-DIRT_STAIN-002 actual registered neutral dry deposit, source draft only"
+shader = ExtResource("s")
+shader_parameter/base_color = ExtResource("col")
+shader_parameter/base_normal = ExtResource("norm")
+shader_parameter/base_orm = ExtResource("orm")
+shader_parameter/soil_data = ExtResource("data")
+shader_parameter/center_local_m = Vector2(0.54,0.56)
+shader_parameter/extent_m = Vector2(0.1765625,0.1898046875)
+shader_parameter/stamp_strength = 1.0

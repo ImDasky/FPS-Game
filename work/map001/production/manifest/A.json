@@ -5349,7 +5349,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -5368,9 +5368,36 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:49Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "509/509 native twice, true hollow shell/standing seam/corrugation/clerestory physical relief, exact original complete backing top contact and mixed tier actual seams; initial wrong underside-only selected rays preserved; inherited glass optics and +13mm hood documented. No roof traversal/live map/real structural design. Exact source checkpoint 50dbd894308bba3ab686c8d3220e97ed7a13729b"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-ROOF-005/r1-first-pass-rookmeregabledstandingseam/native/COL_URB_RookmereGabledStandingSeamFar_005.tres",
+      "work/map001/assets/01/A-ROOF-005/r1-first-pass-rookmeregabledstandingseam/native/COL_URB_RookmereGabledStandingSeamShell_005.tres",
+      "work/map001/assets/01/A-ROOF-005/r1-first-pass-rookmeregabledstandingseam/native/PF_URB_RookmereGabledStandingSeam_005.tscn",
+      "work/map001/assets/01/A-ROOF-005/r1-first-pass-rookmeregabledstandingseam/native/SM_URB_RookmereGabledStandingSeamFar_005.obj",
+      "work/map001/assets/01/A-ROOF-005/r1-first-pass-rookmeregabledstandingseam/native/SM_URB_RookmereGabledStandingSeamNear_005.obj",
+      "work/map001/assets/01/A-ROOF-005/r1-first-pass-rookmeregabledstandingseam/native/SM_URB_RookmereGabledStandingSeamShell_005.obj",
+      "work/map001/assets/01/A-ROOF-005/r1-first-pass-rookmeregabledstandingseam/native/geometry.json",
+      "work/map001/supplemental/architecture/roof-family-pilot-001/source/build_roof_family.py",
+      "work/map001/supplemental/architecture/roof-family-pilot-001/source/exact-original-roof-receiver-stock-lock.json",
+      "work/map001/supplemental/architecture/roof-family-pilot-001/source/finalize_native_roof_sidecars.py",
+      "work/map001/supplemental/architecture/roof-family-pilot-001/source/roof-family-recipe.json",
+      "work/map001/supplemental/architecture/roof-family-pilot-001/source/stage_roof_family.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-ROOF-005/r1-first-pass-rookmeregabledstandingseam/native/COL_URB_RookmereGabledStandingSeamFar_005.tres",
+      "work/map001/assets/01/A-ROOF-005/r1-first-pass-rookmeregabledstandingseam/native/COL_URB_RookmereGabledStandingSeamShell_005.tres",
+      "work/map001/assets/01/A-ROOF-005/r1-first-pass-rookmeregabledstandingseam/native/PF_URB_RookmereGabledStandingSeam_005.tscn",
+      "work/map001/assets/01/A-ROOF-005/r1-first-pass-rookmeregabledstandingseam/native/SM_URB_RookmereGabledStandingSeamFar_005.obj",
+      "work/map001/assets/01/A-ROOF-005/r1-first-pass-rookmeregabledstandingseam/native/SM_URB_RookmereGabledStandingSeamNear_005.obj",
+      "work/map001/assets/01/A-ROOF-005/r1-first-pass-rookmeregabledstandingseam/native/SM_URB_RookmereGabledStandingSeamShell_005.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -5381,13 +5408,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "50dbd894308bba3ab686c8d3220e97ed7a13729b",
+    "licensing_provenance": "Exact original corrected Cairnwell complete backing and original Ashford high transom, existing registered material stock; no duplicated donors.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/roof-family-pilot-001/checks/native-family-a.json",
+      "source_commit": "50dbd894308bba3ab686c8d3220e97ed7a13729b",
+      "final_gate_status": "HELD: actual visual, runtime/GPU/UV2/export/performance and independent full acceptance gates as applicable.",
+      "integrated": false
+    }
   },
   {
     "id": "A-ROOF-006",
@@ -5405,7 +5439,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -5424,9 +5458,36 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:49Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "509/509 native twice, true hollow shell/standing seam/corrugation/clerestory physical relief, exact original complete backing top contact and mixed tier actual seams; initial wrong underside-only selected rays preserved; inherited glass optics and +13mm hood documented. No roof traversal/live map/real structural design. Exact source checkpoint 50dbd894308bba3ab686c8d3220e97ed7a13729b"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-ROOF-006/r1-first-pass-halegatecorrugatedshedroof/native/COL_URB_HalegateCorrugatedShedRoofFar_006.tres",
+      "work/map001/assets/01/A-ROOF-006/r1-first-pass-halegatecorrugatedshedroof/native/COL_URB_HalegateCorrugatedShedRoofShell_006.tres",
+      "work/map001/assets/01/A-ROOF-006/r1-first-pass-halegatecorrugatedshedroof/native/PF_URB_HalegateCorrugatedShedRoof_006.tscn",
+      "work/map001/assets/01/A-ROOF-006/r1-first-pass-halegatecorrugatedshedroof/native/SM_URB_HalegateCorrugatedShedRoofFar_006.obj",
+      "work/map001/assets/01/A-ROOF-006/r1-first-pass-halegatecorrugatedshedroof/native/SM_URB_HalegateCorrugatedShedRoofNear_006.obj",
+      "work/map001/assets/01/A-ROOF-006/r1-first-pass-halegatecorrugatedshedroof/native/SM_URB_HalegateCorrugatedShedRoofShell_006.obj",
+      "work/map001/assets/01/A-ROOF-006/r1-first-pass-halegatecorrugatedshedroof/native/geometry.json",
+      "work/map001/supplemental/architecture/roof-family-pilot-001/source/build_roof_family.py",
+      "work/map001/supplemental/architecture/roof-family-pilot-001/source/exact-original-roof-receiver-stock-lock.json",
+      "work/map001/supplemental/architecture/roof-family-pilot-001/source/finalize_native_roof_sidecars.py",
+      "work/map001/supplemental/architecture/roof-family-pilot-001/source/roof-family-recipe.json",
+      "work/map001/supplemental/architecture/roof-family-pilot-001/source/stage_roof_family.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-ROOF-006/r1-first-pass-halegatecorrugatedshedroof/native/COL_URB_HalegateCorrugatedShedRoofFar_006.tres",
+      "work/map001/assets/01/A-ROOF-006/r1-first-pass-halegatecorrugatedshedroof/native/COL_URB_HalegateCorrugatedShedRoofShell_006.tres",
+      "work/map001/assets/01/A-ROOF-006/r1-first-pass-halegatecorrugatedshedroof/native/PF_URB_HalegateCorrugatedShedRoof_006.tscn",
+      "work/map001/assets/01/A-ROOF-006/r1-first-pass-halegatecorrugatedshedroof/native/SM_URB_HalegateCorrugatedShedRoofFar_006.obj",
+      "work/map001/assets/01/A-ROOF-006/r1-first-pass-halegatecorrugatedshedroof/native/SM_URB_HalegateCorrugatedShedRoofNear_006.obj",
+      "work/map001/assets/01/A-ROOF-006/r1-first-pass-halegatecorrugatedshedroof/native/SM_URB_HalegateCorrugatedShedRoofShell_006.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -5437,13 +5498,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "50dbd894308bba3ab686c8d3220e97ed7a13729b",
+    "licensing_provenance": "Exact original corrected Cairnwell complete backing and original Ashford high transom, existing registered material stock; no duplicated donors.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/roof-family-pilot-001/checks/native-family-a.json",
+      "source_commit": "50dbd894308bba3ab686c8d3220e97ed7a13729b",
+      "final_gate_status": "HELD: actual visual, runtime/GPU/UV2/export/performance and independent full acceptance gates as applicable.",
+      "integrated": false
+    }
   },
   {
     "id": "A-ROOF-007",
@@ -5461,7 +5529,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -5480,9 +5548,36 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:49Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "509/509 native twice, true hollow shell/standing seam/corrugation/clerestory physical relief, exact original complete backing top contact and mixed tier actual seams; initial wrong underside-only selected rays preserved; inherited glass optics and +13mm hood documented. No roof traversal/live map/real structural design. Exact source checkpoint 50dbd894308bba3ab686c8d3220e97ed7a13729b"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-ROOF-007/r1-first-pass-bramleighraisedclerestoryroof/native/COL_URB_BramleighRaisedClerestoryRoofFar_007.tres",
+      "work/map001/assets/01/A-ROOF-007/r1-first-pass-bramleighraisedclerestoryroof/native/COL_URB_BramleighRaisedClerestoryRoofShell_007.tres",
+      "work/map001/assets/01/A-ROOF-007/r1-first-pass-bramleighraisedclerestoryroof/native/PF_URB_BramleighRaisedClerestoryRoof_007.tscn",
+      "work/map001/assets/01/A-ROOF-007/r1-first-pass-bramleighraisedclerestoryroof/native/SM_URB_BramleighRaisedClerestoryRoofFar_007.obj",
+      "work/map001/assets/01/A-ROOF-007/r1-first-pass-bramleighraisedclerestoryroof/native/SM_URB_BramleighRaisedClerestoryRoofNear_007.obj",
+      "work/map001/assets/01/A-ROOF-007/r1-first-pass-bramleighraisedclerestoryroof/native/SM_URB_BramleighRaisedClerestoryRoofShell_007.obj",
+      "work/map001/assets/01/A-ROOF-007/r1-first-pass-bramleighraisedclerestoryroof/native/geometry.json",
+      "work/map001/supplemental/architecture/roof-family-pilot-001/source/build_roof_family.py",
+      "work/map001/supplemental/architecture/roof-family-pilot-001/source/exact-original-roof-receiver-stock-lock.json",
+      "work/map001/supplemental/architecture/roof-family-pilot-001/source/finalize_native_roof_sidecars.py",
+      "work/map001/supplemental/architecture/roof-family-pilot-001/source/roof-family-recipe.json",
+      "work/map001/supplemental/architecture/roof-family-pilot-001/source/stage_roof_family.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-ROOF-007/r1-first-pass-bramleighraisedclerestoryroof/native/COL_URB_BramleighRaisedClerestoryRoofFar_007.tres",
+      "work/map001/assets/01/A-ROOF-007/r1-first-pass-bramleighraisedclerestoryroof/native/COL_URB_BramleighRaisedClerestoryRoofShell_007.tres",
+      "work/map001/assets/01/A-ROOF-007/r1-first-pass-bramleighraisedclerestoryroof/native/PF_URB_BramleighRaisedClerestoryRoof_007.tscn",
+      "work/map001/assets/01/A-ROOF-007/r1-first-pass-bramleighraisedclerestoryroof/native/SM_URB_BramleighRaisedClerestoryRoofFar_007.obj",
+      "work/map001/assets/01/A-ROOF-007/r1-first-pass-bramleighraisedclerestoryroof/native/SM_URB_BramleighRaisedClerestoryRoofNear_007.obj",
+      "work/map001/assets/01/A-ROOF-007/r1-first-pass-bramleighraisedclerestoryroof/native/SM_URB_BramleighRaisedClerestoryRoofShell_007.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -5493,13 +5588,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "50dbd894308bba3ab686c8d3220e97ed7a13729b",
+    "licensing_provenance": "Exact original corrected Cairnwell complete backing and original Ashford high transom, existing registered material stock; no duplicated donors.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/roof-family-pilot-001/checks/native-family-a.json",
+      "source_commit": "50dbd894308bba3ab686c8d3220e97ed7a13729b",
+      "final_gate_status": "HELD: actual visual, runtime/GPU/UV2/export/performance and independent full acceptance gates as applicable.",
+      "integrated": false
+    }
   },
   {
     "id": "A-ROOF-008",
