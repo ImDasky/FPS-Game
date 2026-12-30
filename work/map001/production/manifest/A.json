@@ -2782,7 +2782,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -2801,9 +2801,32 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:29Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "746/746 actual native twice, real 6mm separate physical pane(s), actual gasket and frame source contact/collision, negative20mm separation, actual exact original frame importer sidecars recovered. Inherited glass optical quality held. Exact source checkpoint 42ed4491ad842e21535efc5cc8cd395d7cf07dbe"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-002/r1-first-pass-wellingfordsingleglazingcassette/native/COL_URB_WellingfordSingleGlazingCassettePane1_002.tres",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-002/r1-first-pass-wellingfordsingleglazingcassette/native/PF_URB_WellingfordSingleGlazingCassette_002.tscn",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-002/r1-first-pass-wellingfordsingleglazingcassette/native/SM_URB_WellingfordSingleGlazingCassetteGaskets_002.obj",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-002/r1-first-pass-wellingfordsingleglazingcassette/native/SM_URB_WellingfordSingleGlazingCassettePane1_002.obj",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-002/r1-first-pass-wellingfordsingleglazingcassette/native/geometry.json",
+      "work/map001/supplemental/architecture/glazing-family-pilot-001/source/build_glazing_family.py",
+      "work/map001/supplemental/architecture/glazing-family-pilot-001/source/exact-existing-frame-and-material-lock.json",
+      "work/map001/supplemental/architecture/glazing-family-pilot-001/source/finalize_actual_native_metadata.py",
+      "work/map001/supplemental/architecture/glazing-family-pilot-001/source/glazing-family-recipe.json",
+      "work/map001/supplemental/architecture/glazing-family-pilot-001/source/stage_glazing_family.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-002/r1-first-pass-wellingfordsingleglazingcassette/native/COL_URB_WellingfordSingleGlazingCassettePane1_002.tres",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-002/r1-first-pass-wellingfordsingleglazingcassette/native/PF_URB_WellingfordSingleGlazingCassette_002.tscn",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-002/r1-first-pass-wellingfordsingleglazingcassette/native/SM_URB_WellingfordSingleGlazingCassetteGaskets_002.obj",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-002/r1-first-pass-wellingfordsingleglazingcassette/native/SM_URB_WellingfordSingleGlazingCassettePane1_002.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -2814,13 +2837,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "42ed4491ad842e21535efc5cc8cd395d7cf07dbe",
+    "licensing_provenance": "Exact original new frame005/006/007 interfaces and held original glazing source/material; no live map.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/glazing-family-pilot-001/checks/native-family-a.json",
+      "source_commit": "42ed4491ad842e21535efc5cc8cd395d7cf07dbe",
+      "final_gate_status": "HELD: actual final visual/independent full rubric and applicable receiver/performance/functional gates.",
+      "integrated": false
+    }
   },
   {
     "id": "A-WINDOW_GLASS_SHUTTER-003",
@@ -2838,7 +2868,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -2857,9 +2887,44 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:29Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "746/746 actual native twice, real 6mm separate physical pane(s), actual gasket and frame source contact/collision, negative20mm separation, actual exact original frame importer sidecars recovered. Inherited glass optical quality held. Exact source checkpoint 42ed4491ad842e21535efc5cc8cd395d7cf07dbe"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-003/r1-first-pass-bramblegatefourlightglazingset/native/COL_URB_BramblegateFourLightGlazingSetPane1_003.tres",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-003/r1-first-pass-bramblegatefourlightglazingset/native/COL_URB_BramblegateFourLightGlazingSetPane2_003.tres",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-003/r1-first-pass-bramblegatefourlightglazingset/native/COL_URB_BramblegateFourLightGlazingSetPane3_003.tres",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-003/r1-first-pass-bramblegatefourlightglazingset/native/COL_URB_BramblegateFourLightGlazingSetPane4_003.tres",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-003/r1-first-pass-bramblegatefourlightglazingset/native/PF_URB_BramblegateFourLightGlazingSet_003.tscn",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-003/r1-first-pass-bramblegatefourlightglazingset/native/SM_URB_BramblegateFourLightGlazingSetGaskets_003.obj",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-003/r1-first-pass-bramblegatefourlightglazingset/native/SM_URB_BramblegateFourLightGlazingSetPane1_003.obj",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-003/r1-first-pass-bramblegatefourlightglazingset/native/SM_URB_BramblegateFourLightGlazingSetPane2_003.obj",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-003/r1-first-pass-bramblegatefourlightglazingset/native/SM_URB_BramblegateFourLightGlazingSetPane3_003.obj",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-003/r1-first-pass-bramblegatefourlightglazingset/native/SM_URB_BramblegateFourLightGlazingSetPane4_003.obj",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-003/r1-first-pass-bramblegatefourlightglazingset/native/geometry.json",
+      "work/map001/supplemental/architecture/glazing-family-pilot-001/source/build_glazing_family.py",
+      "work/map001/supplemental/architecture/glazing-family-pilot-001/source/exact-existing-frame-and-material-lock.json",
+      "work/map001/supplemental/architecture/glazing-family-pilot-001/source/finalize_actual_native_metadata.py",
+      "work/map001/supplemental/architecture/glazing-family-pilot-001/source/glazing-family-recipe.json",
+      "work/map001/supplemental/architecture/glazing-family-pilot-001/source/stage_glazing_family.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-003/r1-first-pass-bramblegatefourlightglazingset/native/COL_URB_BramblegateFourLightGlazingSetPane1_003.tres",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-003/r1-first-pass-bramblegatefourlightglazingset/native/COL_URB_BramblegateFourLightGlazingSetPane2_003.tres",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-003/r1-first-pass-bramblegatefourlightglazingset/native/COL_URB_BramblegateFourLightGlazingSetPane3_003.tres",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-003/r1-first-pass-bramblegatefourlightglazingset/native/COL_URB_BramblegateFourLightGlazingSetPane4_003.tres",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-003/r1-first-pass-bramblegatefourlightglazingset/native/PF_URB_BramblegateFourLightGlazingSet_003.tscn",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-003/r1-first-pass-bramblegatefourlightglazingset/native/SM_URB_BramblegateFourLightGlazingSetGaskets_003.obj",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-003/r1-first-pass-bramblegatefourlightglazingset/native/SM_URB_BramblegateFourLightGlazingSetPane1_003.obj",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-003/r1-first-pass-bramblegatefourlightglazingset/native/SM_URB_BramblegateFourLightGlazingSetPane2_003.obj",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-003/r1-first-pass-bramblegatefourlightglazingset/native/SM_URB_BramblegateFourLightGlazingSetPane3_003.obj",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-003/r1-first-pass-bramblegatefourlightglazingset/native/SM_URB_BramblegateFourLightGlazingSetPane4_003.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -2870,13 +2935,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "42ed4491ad842e21535efc5cc8cd395d7cf07dbe",
+    "licensing_provenance": "Exact original new frame005/006/007 interfaces and held original glazing source/material; no live map.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/glazing-family-pilot-001/checks/native-family-a.json",
+      "source_commit": "42ed4491ad842e21535efc5cc8cd395d7cf07dbe",
+      "final_gate_status": "HELD: actual final visual/independent full rubric and applicable receiver/performance/functional gates.",
+      "integrated": false
+    }
   },
   {
     "id": "A-WINDOW_GLASS_SHUTTER-004",
@@ -2894,7 +2966,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -2913,9 +2985,32 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:29Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "746/746 actual native twice, real 6mm separate physical pane(s), actual gasket and frame source contact/collision, negative20mm separation, actual exact original frame importer sidecars recovered. Inherited glass optical quality held. Exact source checkpoint 42ed4491ad842e21535efc5cc8cd395d7cf07dbe"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-004/r1-first-pass-cresswellarchedglazingcassette/native/COL_URB_CresswellArchedGlazingCassettePane1_004.tres",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-004/r1-first-pass-cresswellarchedglazingcassette/native/PF_URB_CresswellArchedGlazingCassette_004.tscn",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-004/r1-first-pass-cresswellarchedglazingcassette/native/SM_URB_CresswellArchedGlazingCassetteGaskets_004.obj",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-004/r1-first-pass-cresswellarchedglazingcassette/native/SM_URB_CresswellArchedGlazingCassettePane1_004.obj",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-004/r1-first-pass-cresswellarchedglazingcassette/native/geometry.json",
+      "work/map001/supplemental/architecture/glazing-family-pilot-001/source/build_glazing_family.py",
+      "work/map001/supplemental/architecture/glazing-family-pilot-001/source/exact-existing-frame-and-material-lock.json",
+      "work/map001/supplemental/architecture/glazing-family-pilot-001/source/finalize_actual_native_metadata.py",
+      "work/map001/supplemental/architecture/glazing-family-pilot-001/source/glazing-family-recipe.json",
+      "work/map001/supplemental/architecture/glazing-family-pilot-001/source/stage_glazing_family.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-004/r1-first-pass-cresswellarchedglazingcassette/native/COL_URB_CresswellArchedGlazingCassettePane1_004.tres",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-004/r1-first-pass-cresswellarchedglazingcassette/native/PF_URB_CresswellArchedGlazingCassette_004.tscn",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-004/r1-first-pass-cresswellarchedglazingcassette/native/SM_URB_CresswellArchedGlazingCassetteGaskets_004.obj",
+      "work/map001/assets/01/A-WINDOW_GLASS_SHUTTER-004/r1-first-pass-cresswellarchedglazingcassette/native/SM_URB_CresswellArchedGlazingCassettePane1_004.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -2926,13 +3021,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "42ed4491ad842e21535efc5cc8cd395d7cf07dbe",
+    "licensing_provenance": "Exact original new frame005/006/007 interfaces and held original glazing source/material; no live map.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/glazing-family-pilot-001/checks/native-family-a.json",
+      "source_commit": "42ed4491ad842e21535efc5cc8cd395d7cf07dbe",
+      "final_gate_status": "HELD: actual final visual/independent full rubric and applicable receiver/performance/functional gates.",
+      "integrated": false
+    }
   },
   {
     "id": "A-WINDOW_GLASS_SHUTTER-005",
