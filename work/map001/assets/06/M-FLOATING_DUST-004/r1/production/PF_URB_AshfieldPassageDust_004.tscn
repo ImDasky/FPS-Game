@@ -1,0 +1,17 @@
+[gd_scene load_steps=5 format=3]
+[ext_resource type="Script" path="AshfieldDust.gd" id="1"]
+[ext_resource type="Shader" path="ashfield_sunlit_mote.gdshader" id="2"]
+[ext_resource type="Resource" path="PROF_URB_AshfieldOriginalPassageDust_004.tres" id="3"]
+[sub_resource type="ShaderMaterial" id="mote"]
+resource_local_to_scene=true
+shader=ExtResource("2")
+shader_parameter/lit_tone_linear=Vector3(0.70,0.61,0.47)
+shader_parameter/visibility_cap=0.34
+[node name="AshfieldOriginalPassageDust004" type="Node3D"]
+script=ExtResource("1")
+profile=ExtResource("3")
+mote_template=SubResource("mote")
+[node name="Motes" type="Node3D" parent="."]
+visible=false
+[node name="Deadline" type="Timer" parent="."]
+one_shot=true

@@ -1,0 +1,6 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="../../r1/production/PF_URB_WoldmereSkylineWisp_004.tscn" id="veil"]
+[node name="WoldmereDetachedPlacementR2" type="Node3D"]
+metadata/scope="Same-ID placement offset only, retains exact original wisp scene and all controls. No changed skyline or new source."
+[node name="RaisedVeil" parent="." instance=ExtResource("veil")]
+position = Vector3(0,0.76,0)

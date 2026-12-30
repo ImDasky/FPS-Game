@@ -1,0 +1,155 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-WALL-007/PF_URB_RidgemereTwinSashResidence_007.tscn" id="w"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-CEILING-002/PF_URB_MerrinRoundServiceCeiling_002.tscn" id="c"]
+[node name="OriginalModuleDistantDiagnostic" type="Node3D"]
+metadata/scope="New diagnostic placement only. Exact original architecture bodies, not the missing historical J-DISTANT_BUILDING-001. Original modules are never edited."
+[node name="NearAnnex_F_0_0" parent="." instance=ExtResource("w")]
+position=Vector3(-8.000000,0.000000,-42.000000)
+rotation=Vector3(0,0.000000000,0)
+[node name="NearAnnex_B_0_0" parent="." instance=ExtResource("w")]
+position=Vector3(0.000000,0.000000,-46.000000)
+rotation=Vector3(0,3.141592654,0)
+[node name="NearAnnex_F_0_1" parent="." instance=ExtResource("w")]
+position=Vector3(-4.000000,0.000000,-42.000000)
+rotation=Vector3(0,0.000000000,0)
+[node name="NearAnnex_B_0_1" parent="." instance=ExtResource("w")]
+position=Vector3(-4.000000,0.000000,-46.000000)
+rotation=Vector3(0,3.141592654,0)
+[node name="NearAnnex_L_0_0" parent="." instance=ExtResource("w")]
+position=Vector3(-8.000000,0.000000,-42.000000)
+rotation=Vector3(0,1.570796327,0)
+[node name="NearAnnex_R_0_0" parent="." instance=ExtResource("w")]
+position=Vector3(0.000000,0.000000,-46.000000)
+rotation=Vector3(0,-1.570796327,0)
+[node name="NearAnnex_F_1_0" parent="." instance=ExtResource("w")]
+position=Vector3(-8.000000,3.000000,-42.000000)
+rotation=Vector3(0,0.000000000,0)
+[node name="NearAnnex_B_1_0" parent="." instance=ExtResource("w")]
+position=Vector3(0.000000,3.000000,-46.000000)
+rotation=Vector3(0,3.141592654,0)
+[node name="NearAnnex_F_1_1" parent="." instance=ExtResource("w")]
+position=Vector3(-4.000000,3.000000,-42.000000)
+rotation=Vector3(0,0.000000000,0)
+[node name="NearAnnex_B_1_1" parent="." instance=ExtResource("w")]
+position=Vector3(-4.000000,3.000000,-46.000000)
+rotation=Vector3(0,3.141592654,0)
+[node name="NearAnnex_L_1_0" parent="." instance=ExtResource("w")]
+position=Vector3(-8.000000,3.000000,-42.000000)
+rotation=Vector3(0,1.570796327,0)
+[node name="NearAnnex_R_1_0" parent="." instance=ExtResource("w")]
+position=Vector3(0.000000,3.000000,-46.000000)
+rotation=Vector3(0,-1.570796327,0)
+[node name="NearAnnex_F_2_0" parent="." instance=ExtResource("w")]
+position=Vector3(-8.000000,6.000000,-42.000000)
+rotation=Vector3(0,0.000000000,0)
+[node name="NearAnnex_B_2_0" parent="." instance=ExtResource("w")]
+position=Vector3(0.000000,6.000000,-46.000000)
+rotation=Vector3(0,3.141592654,0)
+[node name="NearAnnex_F_2_1" parent="." instance=ExtResource("w")]
+position=Vector3(-4.000000,6.000000,-42.000000)
+rotation=Vector3(0,0.000000000,0)
+[node name="NearAnnex_B_2_1" parent="." instance=ExtResource("w")]
+position=Vector3(-4.000000,6.000000,-46.000000)
+rotation=Vector3(0,3.141592654,0)
+[node name="NearAnnex_L_2_0" parent="." instance=ExtResource("w")]
+position=Vector3(-8.000000,6.000000,-42.000000)
+rotation=Vector3(0,1.570796327,0)
+[node name="NearAnnex_R_2_0" parent="." instance=ExtResource("w")]
+position=Vector3(0.000000,6.000000,-46.000000)
+rotation=Vector3(0,-1.570796327,0)
+[node name="NearAnnex_DiagnosticCap_0" parent="." instance=ExtResource("c")]
+position=Vector3(-8.000000,9.000000,-46.000000)
+rotation=Vector3(0,0.000000000,0)
+[node name="NearAnnex_DiagnosticCap_1" parent="." instance=ExtResource("c")]
+position=Vector3(-4.000000,9.000000,-46.000000)
+rotation=Vector3(0,0.000000000,0)
+[node name="FarAnnex_F_0_0" parent="." instance=ExtResource("w")]
+position=Vector3(2.000000,0.000000,-51.000000)
+rotation=Vector3(0,0.000000000,0)
+[node name="FarAnnex_B_0_0" parent="." instance=ExtResource("w")]
+position=Vector3(10.000000,0.000000,-55.000000)
+rotation=Vector3(0,3.141592654,0)
+[node name="FarAnnex_F_0_1" parent="." instance=ExtResource("w")]
+position=Vector3(6.000000,0.000000,-51.000000)
+rotation=Vector3(0,0.000000000,0)
+[node name="FarAnnex_B_0_1" parent="." instance=ExtResource("w")]
+position=Vector3(6.000000,0.000000,-55.000000)
+rotation=Vector3(0,3.141592654,0)
+[node name="FarAnnex_L_0_0" parent="." instance=ExtResource("w")]
+position=Vector3(2.000000,0.000000,-51.000000)
+rotation=Vector3(0,1.570796327,0)
+[node name="FarAnnex_R_0_0" parent="." instance=ExtResource("w")]
+position=Vector3(10.000000,0.000000,-55.000000)
+rotation=Vector3(0,-1.570796327,0)
+[node name="FarAnnex_F_1_0" parent="." instance=ExtResource("w")]
+position=Vector3(2.000000,3.000000,-51.000000)
+rotation=Vector3(0,0.000000000,0)
+[node name="FarAnnex_B_1_0" parent="." instance=ExtResource("w")]
+position=Vector3(10.000000,3.000000,-55.000000)
+rotation=Vector3(0,3.141592654,0)
+[node name="FarAnnex_F_1_1" parent="." instance=ExtResource("w")]
+position=Vector3(6.000000,3.000000,-51.000000)
+rotation=Vector3(0,0.000000000,0)
+[node name="FarAnnex_B_1_1" parent="." instance=ExtResource("w")]
+position=Vector3(6.000000,3.000000,-55.000000)
+rotation=Vector3(0,3.141592654,0)
+[node name="FarAnnex_L_1_0" parent="." instance=ExtResource("w")]
+position=Vector3(2.000000,3.000000,-51.000000)
+rotation=Vector3(0,1.570796327,0)
+[node name="FarAnnex_R_1_0" parent="." instance=ExtResource("w")]
+position=Vector3(10.000000,3.000000,-55.000000)
+rotation=Vector3(0,-1.570796327,0)
+[node name="FarAnnex_F_2_0" parent="." instance=ExtResource("w")]
+position=Vector3(2.000000,6.000000,-51.000000)
+rotation=Vector3(0,0.000000000,0)
+[node name="FarAnnex_B_2_0" parent="." instance=ExtResource("w")]
+position=Vector3(10.000000,6.000000,-55.000000)
+rotation=Vector3(0,3.141592654,0)
+[node name="FarAnnex_F_2_1" parent="." instance=ExtResource("w")]
+position=Vector3(6.000000,6.000000,-51.000000)
+rotation=Vector3(0,0.000000000,0)
+[node name="FarAnnex_B_2_1" parent="." instance=ExtResource("w")]
+position=Vector3(6.000000,6.000000,-55.000000)
+rotation=Vector3(0,3.141592654,0)
+[node name="FarAnnex_L_2_0" parent="." instance=ExtResource("w")]
+position=Vector3(2.000000,6.000000,-51.000000)
+rotation=Vector3(0,1.570796327,0)
+[node name="FarAnnex_R_2_0" parent="." instance=ExtResource("w")]
+position=Vector3(10.000000,6.000000,-55.000000)
+rotation=Vector3(0,-1.570796327,0)
+[node name="FarAnnex_F_3_0" parent="." instance=ExtResource("w")]
+position=Vector3(2.000000,9.000000,-51.000000)
+rotation=Vector3(0,0.000000000,0)
+[node name="FarAnnex_B_3_0" parent="." instance=ExtResource("w")]
+position=Vector3(10.000000,9.000000,-55.000000)
+rotation=Vector3(0,3.141592654,0)
+[node name="FarAnnex_F_3_1" parent="." instance=ExtResource("w")]
+position=Vector3(6.000000,9.000000,-51.000000)
+rotation=Vector3(0,0.000000000,0)
+[node name="FarAnnex_B_3_1" parent="." instance=ExtResource("w")]
+position=Vector3(6.000000,9.000000,-55.000000)
+rotation=Vector3(0,3.141592654,0)
+[node name="FarAnnex_L_3_0" parent="." instance=ExtResource("w")]
+position=Vector3(2.000000,9.000000,-51.000000)
+rotation=Vector3(0,1.570796327,0)
+[node name="FarAnnex_R_3_0" parent="." instance=ExtResource("w")]
+position=Vector3(10.000000,9.000000,-55.000000)
+rotation=Vector3(0,-1.570796327,0)
+[node name="FarAnnex_DiagnosticCap_0" parent="." instance=ExtResource("c")]
+position=Vector3(2.000000,12.000000,-55.000000)
+rotation=Vector3(0,0.000000000,0)
+[node name="FarAnnex_DiagnosticCap_1" parent="." instance=ExtResource("c")]
+position=Vector3(6.000000,12.000000,-55.000000)
+rotation=Vector3(0,0.000000000,0)
+[node name="StreetEye" type="Camera3D" parent="."]
+position=Vector3(0,1.62,1.5)
+fov=27.0
+near=0.03
+far=140.0
+current=true
+[node name="OffAxisEye" type="Camera3D" parent="."]
+position=Vector3(-7.2,1.62,2.75)
+fov=27.0
+near=0.03
+far=140.0
+current=false
