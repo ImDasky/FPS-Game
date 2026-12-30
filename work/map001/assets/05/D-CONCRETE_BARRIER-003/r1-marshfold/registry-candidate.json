@@ -1,0 +1,44 @@
+{
+  "asset_id": "D-CONCRETE_BARRIER-003",
+  "name": "Marshfold Curved Civic Planting Surround",
+  "map": "Urban Conflict 001",
+  "category": "D",
+  "subcategory": "static original decorative curved civic furnishing",
+  "status": "REVISION_REQUIRED",
+  "same_inventory_slot": true,
+  "producer": "05 world",
+  "actual_source": "source/Marshfold-Editable.blend",
+  "source_archive": {
+    "name": "Map001-Marshfold-D-CONCRETE_BARRIER-003-Actual-Source-Native-First.zip",
+    "library_file_id": "libfile_0bec91672098819192aa5dc2ac4980d5",
+    "bytes": 397261,
+    "sha256": "d655031564a683bcd51e2c619c7c6a743356d46d4a5d41bbca96e4f178115979",
+    "exact_fresh_readback_verified": true,
+    "member_count": 29
+  },
+  "actual_native": [
+    "production/Marshfold-Near.glb",
+    "production/Marshfold-Far.glb"
+  ],
+  "true_native_control": "production/Marshfold-PhysicalReliefControl.glb",
+  "native_triangles": [
+    2648,
+    1152
+  ],
+  "native_lod_m": 15,
+  "original_stock_reference_only": "source/shared-dependency-pins.json",
+  "actual_source_geometry_proof": "evidence/actual-geometry-proof.json",
+  "native_fixture": "production/PF_Map001_MarshfoldActualStockFixture.tscn",
+  "native_prefab": "production/PF_URB_MarshfoldCurvedCivicEdging.tscn",
+  "technical_results": [
+    "evidence/host-1.json",
+    "evidence/host-2.json",
+    "evidence/fresh-source-first-restoration.json"
+  ],
+  "review": "evidence/final-review.md",
+  "visual_evidence": "previews/camera-register.json",
+  "visual_score": null,
+  "integration": false,
+  "provenance": "Original static fictional decorative game geometry; exact pre-existing licensed Concrete040 PBR and 16-bit height referenced, no donor duplicated, no game extraction.",
+  "note": "Actual technical and source shape pass; whole art held. No native GPU or performance claims. Independent review requested."
+}

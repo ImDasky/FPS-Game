@@ -1,0 +1,31 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-WALL-007/PF_URB_RidgemereTwinSashResidence_007.tscn" id="wall"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-ARCHITECTURAL_TRIM-003/Kingsgate/PF_URB_KingsgateStoneStringcourse_003.tscn" id="trim"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-WINDOW_GLASS_SHUTTER-001/Aldwych/MutedStain/PF_URB_AldwychStationaryMutedPair_001.tscn" id="shutters"]
+[node name="RidgemereMixedTrimShutterAssembly001" type="Node3D"]
+metadata/scope = "Static test fixture assembling two original four-metre wall bays and both original accessory candidates; not new baseline inventory or main integration."
+[node name="BayWest" parent="." instance=ExtResource("wall")]
+position = Vector3(-4,0,0)
+[node name="BayEast" parent="." instance=ExtResource("wall")]
+[node name="BandWest0" parent="." instance=ExtResource("trim")]
+position = Vector3(-4,0,0)
+[node name="BandWest1" parent="." instance=ExtResource("trim")]
+position = Vector3(-2,0,0)
+[node name="BandEast0" parent="." instance=ExtResource("trim")]
+[node name="BandEast1" parent="." instance=ExtResource("trim")]
+position = Vector3(2,0,0)
+[node name="ShuttersWest" parent="." instance=ExtResource("shutters")]
+position = Vector3(-4,0,0)
+[node name="ShuttersEast" parent="." instance=ExtResource("shutters")]
+[node name="Eye" type="Camera3D" parent="."]
+position = Vector3(-0.45,1.55,3.55)
+rotation = Vector3(-0.12,-0.18,0)
+fov = 61.0
+near = 0.025
+far = 36.0
+[node name="CloseEye" type="Camera3D" parent="."]
+position = Vector3(1.13,1.45,1.60)
+rotation = Vector3(-0.17,-0.13,0)
+fov = 61.0
+near = 0.025
+far = 36.0

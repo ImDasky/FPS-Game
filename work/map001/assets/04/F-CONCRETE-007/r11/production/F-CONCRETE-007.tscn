@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="ArrayMesh" path="../../r1/production/meshes/SM_URB_Eldermere_Near.obj" id="near"]
+[ext_resource type="ArrayMesh" path="../../r1/production/meshes/SM_URB_Eldermere_Far.obj" id="far"]
+[ext_resource type="Material" path="materials/MAT_Eldermere_Tactile.tres" id="m"]
+[node name="Eldermere_DiscardedTactilePavingFragment" type="Node3D"]
+metadata/asset_id = "F-CONCRETE-007"
+metadata/revision = "R1.1 metric fracture surface mapping and muted aged ochre cast pigment; exact original source meshes"
+metadata/use = "Original inert fictional discarded broken tactile paver corner, visual-only static nonblocking clutter. No installation, gameplay or destruction function or collider."
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh=ExtResource("near")
+material_override=ExtResource("m")
+visibility_range_end=2.5
+[node name="Far" type="MeshInstance3D" parent="."]
+mesh=ExtResource("far")
+material_override=ExtResource("m")
+visibility_range_begin=2.5
+visibility_range_end=13.

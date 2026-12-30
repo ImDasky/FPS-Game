@@ -1,0 +1,22 @@
+{
+  "scope": "Measured single optical shader correction: actual source endpoint / actual median clean-reference linear RGB across the exact 575 original nonzero-core source pixels. Absolute deposit RGB mixing suppressed receiver aggregate; thin multiplicative optical attenuation retains all relative high-frequency source-color detail where mask applies. Source photograph, mask, roughness and native physical geometry are unchanged. Native standalone Decal remains original absolute-color approximation, not visually preferred until tested. No arbitrary repaint.",
+  "clean_reference_source_core_count": 575,
+  "clean_reference_linear_RGB": [
+    0.2573678016441357,
+    0.2259398084890817,
+    0.18580136547668827
+  ],
+  "actual_RGB_endpoint_linear": [
+    0.25415209433082675,
+    0.19806931955994886,
+    0.13286832155381798
+  ],
+  "actual_linear_attenuation_ratio": [
+    0.9875054016362337,
+    0.8766463992533673,
+    0.7151094999379238
+  ],
+  "actual_source_RGBA_sha256": "3152b5f3eb27d0ad002bb7a2cfce78479b26c25e969fb390333f4b3c5a238ec9",
+  "actual_source_ORM_sha256": "19eaba0512015d915bfdb401eb1127594d8a0b970f10f6e2a456e291b60d07af",
+  "recipient_color_response": "stock_linear_rgb * mix(vec3(1), observed_endpoint / measured_adjacent_clean_reference, actual_alpha); actual normals and AO unchanged; local roughness treatment exactly R1."
+}

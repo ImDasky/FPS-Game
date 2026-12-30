@@ -1,0 +1,326 @@
+{
+  "asset_id": "F-CONCRETE-007",
+  "name": "Eldermere broken tactile paving corner",
+  "revision": "r11",
+  "producer": "04",
+  "status": "REVISION_REQUIRED",
+  "integrated": false,
+  "quality_score": null,
+  "source_manifest_git_blob": "9504e3775ec235ba103bbc8dd48c626da61771e5",
+  "distinct_scope": "Original fictional inert visually molded tactile-paving corner, not curb or stair-nose chunk. Five identifiable original dome crowns and cut sixth shoulder, true authentic source-sampled height and closed cast body. No installed accessibility/gameplay function.",
+  "source": [
+    "../r1/author/build.py",
+    "author/revision.py",
+    "author/base-pins.json",
+    "../r1/production/meshes/SM_URB_Eldermere_Near.obj",
+    "../r1/production/meshes/SM_URB_Eldermere_Far.obj"
+  ],
+  "native_scene": "production/F-CONCRETE-007.tscn",
+  "licensed_source": "Original existing ambientCG Concrete040 photograph maps, retained original 16-bit source height exact member and 4 registered native shared PBR maps. No new donor data. Warm cast color authored. Geometry artist amplitude explicitly not provider measured.",
+  "height_source_custody": "proof/height-source-custody.json",
+  "geometry": {
+    "Near": {
+      "triangles": 9088,
+      "vertices": 4546,
+      "closed_edges": 13632,
+      "solid_material_volume_m3_visual_only": 0.0006506864837089552,
+      "world_bbox_m": [
+        [
+          -0.08311719553885503,
+          0.0,
+          -0.07021467855070967
+        ],
+        [
+          0.08427320850019504,
+          0.041037367924188814,
+          0.0746729080311234
+        ]
+      ],
+      "actual_registered_height_mm": [
+        -1.1877752756149753,
+        1.0
+      ],
+      "actual_source_height_rms_mm": 0.1964933915563525,
+      "contact_vertex_count_0_075_mm": 2009,
+      "role_triangles": {
+        "0": 3840,
+        "1": 3840,
+        "2": 1408
+      },
+      "min_triangle_area_m2": 5.650844782582335e-07,
+      "mesh_sha256": "c6dc55fcadf8f2330693e0fa94c2775d9ebe3d81454749c2ebdc6bcd96917f2d",
+      "mesh_bytes": 851512,
+      "grid": [
+        49,
+        41
+      ]
+    },
+    "Far": {
+      "triangles": 3520,
+      "vertices": 1762,
+      "closed_edges": 5280,
+      "solid_material_volume_m3_visual_only": 0.0006505582298808061,
+      "world_bbox_m": [
+        [
+          -0.08308103110381805,
+          0.0,
+          -0.0701902723097886
+        ],
+        [
+          0.08427320850019504,
+          0.041091219346906,
+          0.07424999999999998
+        ]
+      ],
+      "actual_registered_height_mm": [
+        -0.950758320846749,
+        0.267050204984714
+      ],
+      "actual_source_height_rms_mm": 0.2033475478268885,
+      "contact_vertex_count_0_075_mm": 725,
+      "role_triangles": {
+        "0": 1344,
+        "1": 1344,
+        "2": 832
+      },
+      "min_triangle_area_m2": 3.7240188855109032e-06,
+      "mesh_sha256": "7479ea6a2c2eb85e5ac77541f72f3e33c466a7aae268fde3c541e8a7c5c3a180",
+      "mesh_bytes": 322774,
+      "grid": [
+        29,
+        25
+      ]
+    }
+  },
+  "same_both_original_mesh_bodies": true,
+  "native_source_host_receipts_exact_match_r1_r11": true,
+  "native_tests": {
+    "r1": {
+      "canonical-flat": {
+        "count": 48,
+        "failures": []
+      },
+      "canonical-receiver": {
+        "count": 48,
+        "failures": []
+      },
+      "reloc-flat": {
+        "count": 48,
+        "failures": []
+      },
+      "reloc-receiver": {
+        "count": 48,
+        "failures": []
+      }
+    },
+    "r11": {
+      "canonical-flat": {
+        "count": 48,
+        "failures": []
+      },
+      "canonical-receiver": {
+        "count": 48,
+        "failures": []
+      },
+      "reloc-flat": {
+        "count": 48,
+        "failures": []
+      },
+      "reloc-receiver": {
+        "count": 48,
+        "failures": []
+      }
+    }
+  },
+  "actual_original_receiver_contacts": {
+    "Far": {
+      "support_vertices": 725,
+      "penetrations": 0,
+      "misses": 0,
+      "physical_profile": [
+        {
+          "physical_y_mm": 40.9493297338486,
+          "site": "crown",
+          "xz_m": [
+            -0.0540000014007092,
+            -0.0309999994933605
+          ]
+        },
+        {
+          "physical_y_mm": 40.483221411705,
+          "site": "crown",
+          "xz_m": [
+            0.0,
+            -0.0309999994933605
+          ]
+        },
+        {
+          "physical_y_mm": 40.1509702205658,
+          "site": "crown",
+          "xz_m": [
+            0.0540000014007092,
+            -0.0309999994933605
+          ]
+        },
+        {
+          "physical_y_mm": 40.8754348754883,
+          "site": "crown",
+          "xz_m": [
+            -0.0540000014007092,
+            0.025000000372529
+          ]
+        },
+        {
+          "physical_y_mm": 39.8977398872375,
+          "site": "crown",
+          "xz_m": [
+            0.0,
+            0.025000000372529
+          ]
+        },
+        {
+          "physical_y_mm": 34.8123162984848,
+          "site": "valley",
+          "xz_m": [
+            -0.0280000008642673,
+            -0.0309999994933605
+          ]
+        },
+        {
+          "physical_y_mm": 34.7980558872223,
+          "site": "valley",
+          "xz_m": [
+            0.0270000007003546,
+            -0.0309999994933605
+          ]
+        },
+        {
+          "physical_y_mm": 35.0805670022964,
+          "site": "valley",
+          "xz_m": [
+            -0.0260000005364418,
+            0.025000000372529
+          ]
+        },
+        {
+          "physical_y_mm": 34.982830286026,
+          "site": "valley",
+          "xz_m": [
+            0.0,
+            -0.00300000002607703
+          ]
+        },
+        {
+          "original_center_is_absent": true,
+          "physical_y_mm": 36.7805957794189,
+          "site": "partial dome shoulder",
+          "xz_m": [
+            0.043,
+            0.025
+          ]
+        }
+      ]
+    },
+    "Near": {
+      "support_vertices": 2009,
+      "penetrations": 0,
+      "misses": 0,
+      "physical_profile": [
+        {
+          "physical_y_mm": 41.006475687027,
+          "site": "crown",
+          "xz_m": [
+            -0.0540000014007092,
+            -0.0309999994933605
+          ]
+        },
+        {
+          "physical_y_mm": 40.217325091362,
+          "site": "crown",
+          "xz_m": [
+            0.0,
+            -0.0309999994933605
+          ]
+        },
+        {
+          "physical_y_mm": 40.1935130357742,
+          "site": "crown",
+          "xz_m": [
+            0.0540000014007092,
+            -0.0309999994933605
+          ]
+        },
+        {
+          "physical_y_mm": 40.7814085483551,
+          "site": "crown",
+          "xz_m": [
+            -0.0540000014007092,
+            0.025000000372529
+          ]
+        },
+        {
+          "physical_y_mm": 40.15251994133,
+          "site": "crown",
+          "xz_m": [
+            0.0,
+            0.025000000372529
+          ]
+        },
+        {
+          "physical_y_mm": 35.0711047649384,
+          "site": "valley",
+          "xz_m": [
+            -0.0280000008642673,
+            -0.0309999994933605
+          ]
+        },
+        {
+          "physical_y_mm": 34.8689705133438,
+          "site": "valley",
+          "xz_m": [
+            0.0270000007003546,
+            -0.0309999994933605
+          ]
+        },
+        {
+          "physical_y_mm": 34.7694456577301,
+          "site": "valley",
+          "xz_m": [
+            -0.0260000005364418,
+            0.025000000372529
+          ]
+        },
+        {
+          "physical_y_mm": 34.9625498056412,
+          "site": "valley",
+          "xz_m": [
+            0.0,
+            -0.00300000002607703
+          ]
+        },
+        {
+          "original_center_is_absent": true,
+          "physical_y_mm": 37.0245277881622,
+          "site": "partial dome shoulder",
+          "xz_m": [
+            0.043,
+            0.025
+          ]
+        }
+      ]
+    }
+  },
+  "lod": {
+    "views": 51,
+    "distance": 2.5,
+    "min_iou": 0.9942451990334478,
+    "max_error_px": 0.7071067811865476,
+    "negative_median": 0.5938168498168498,
+    "passes": true,
+    "both_revisions_exact_same_geometry": true
+  },
+  "preview": "work/map001/production/previews/F-CONCRETE-007/ELDERMERE-F-CONCRETE-007-R11-actual-matched-review.jpg",
+  "independent_review": "proof/independent-visual-review.json",
+  "shared_original_unchanged_evidence": "R1 unchanged physical clay, wire, Far and scale/eye-height original proof still authoritative. R1.1 material only requires matched source color/alternate and separate neutral; no duplicate mesh/unchanged geometry proof bytes.",
+  "approval": "Independent scoped metric texture projection improvement PASS. Whole artwork hold; broad fracture, smooth nubs and material grain need further source-grounded refinements, native GPU appearance/performance unverified. No integration."
+}

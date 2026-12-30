@@ -1,0 +1,576 @@
+{
+  "scope": "Actual original fresh exported native room geometry and registered original PBR maps, exact native source camera transforms, actual detached native light parameters as relative CPU light inputs. Fixed source CPU tone/exposure/geometry; approximate original world/sun color mapping and point-power mapping, not GL Compatibility runtime optics, true game GI or actual real-world installation.",
+  "actual_original_source_manifest_sha256": "ba003790757fed4eacba04aed9b3316e41247b2cfcdb1b3aca890d19d8f0e705",
+  "actual_original_opaque_triangles": 297680,
+  "placed_native_source_mesh_objects": 77,
+  "texture_dependencies_checked": {
+    "textures/TEX_URB_Plaster_Painted_001_BaseColor.png": {
+      "bytes": 7980191,
+      "sha256": "868dd2815dcfcf97dd15187a52d5a625e15c9b1303c298602be878ad83e0cbbf"
+    },
+    "textures/TEX_URB_Plaster_Painted_001_NormalGL.png": {
+      "bytes": 8325391,
+      "sha256": "e176b1ed5b287a728b87d3453fa6944347171f2ce265957422ddd43b2f078ad0"
+    },
+    "textures/TEX_URB_Plaster_Painted_001_Roughness.png": {
+      "bytes": 1744329,
+      "sha256": "e1471cd5e9ad7e9bd14db2a3e587cb47ed7ac7ee4241e8ce58fcd5db1e53ffc4"
+    },
+    "textures/TEX_URB_Plaster_Painted_001_AO.png": {
+      "bytes": 2134929,
+      "sha256": "c8f133af67c91a4935a5ef26899f8ee50bf8743b27c1b1b35eb1bd00dd08eaa5"
+    },
+    "assets/map001/architecture/A-DOOR_FRAME-002/material/TEX_Frame_Powder_BaseColor.png": {
+      "bytes": 3457,
+      "sha256": "e020f08bfcb6a7232fb5b711f2d0b9df88c7e0e8ec55a44991410266468ae434"
+    },
+    "assets/map001/architecture/A-DOOR_FRAME-002/material/TEX_Frame_Powder_NormalGL.png": {
+      "bytes": 212287,
+      "sha256": "ae5303701b9040e10f7112c43fc0e987d00bedbe4be37f7f604b86c10924b7fa"
+    },
+    "assets/map001/architecture/A-DOOR_FRAME-002/material/TEX_Frame_Powder_Roughness.png": {
+      "bytes": 52897,
+      "sha256": "0ddfc937f6efd8ec3da7f207d0bc9888a30eda42e0d19cfdcc9b0465fcd67505"
+    },
+    "textures/TEX_URB_Stone_Plinth_001_BaseColor.png": {
+      "bytes": 7735221,
+      "sha256": "317959b078db21c7d4bca0b7d9f4e036cf6132a183820878510784ff0807f851"
+    },
+    "textures/TEX_URB_Stone_Plinth_001_NormalGL.png": {
+      "bytes": 7146770,
+      "sha256": "f463ff001269e7aaca4bdc18304a9357e077fb829f4ca65e23a9286476073298"
+    },
+    "textures/TEX_URB_Stone_Plinth_001_Roughness.png": {
+      "bytes": 2136362,
+      "sha256": "71b17fc23c46d726f2c86e48988a6e81a92019759bfde2010eb722f6a56489db"
+    },
+    "textures/TEX_URB_Stone_Plinth_001_AO.png": {
+      "bytes": 1222130,
+      "sha256": "aa663862cc0a98416a58eb13181337311613b926ee61043ec9294d8189685672"
+    },
+    "textures/TEX_URB_Concrete_Cast_001_BaseColor.png": {
+      "bytes": 9022503,
+      "sha256": "36a1a1ae05b7f6f7021b89a6a5f89d990e6eb395e922ce9d076397b55e15e142"
+    },
+    "textures/TEX_URB_Concrete_Cast_001_NormalGL.png": {
+      "bytes": 9460920,
+      "sha256": "9248761505af800b948f4c654246a432711903379d24e096d244ce3a4b791bab"
+    },
+    "textures/TEX_URB_Concrete_Cast_001_Roughness.png": {
+      "bytes": 2604952,
+      "sha256": "997f26f4e6ac9ae580ba6e517f9dd4989f1fc52d955fd48b5b2f910f9b6f36a5"
+    },
+    "textures/TEX_URB_Concrete_Cast_001_AO.png": {
+      "bytes": 2787267,
+      "sha256": "ef97602421c7ab47d15be5c9e80586b927c69b8800ff098e42aea3da88885b25"
+    },
+    "assets/map001/shared/materials/RowanParquet/rectangular_parquet_diff_2k.jpg": {
+      "bytes": 2724071,
+      "sha256": "fdc14d07dc9af34715fbd314c4bf343861960b174a0a4768839fd7b589c67b05"
+    },
+    "assets/map001/shared/materials/RowanParquet/rectangular_parquet_nor_gl_2k.png": {
+      "bytes": 19892650,
+      "sha256": "c910e6f57dd25c1047606c195d25965ffb1488f60f27c367d6bfc6ac45a03c0d"
+    },
+    "assets/map001/shared/materials/RowanParquet/rectangular_parquet_arm_2k.jpg": {
+      "bytes": 1872934,
+      "sha256": "655b00abd29b5f1490fd7338c4e215c6372e058902405c252bd49286cea46092"
+    },
+    "Map001/Props/C-TABLE-003/textures/Wood092_Color.png": {
+      "bytes": 1092692,
+      "sha256": "bd68ea79908d3c5d96fe6c2fb11d74aec5dd12b82051e1f33a2bfb8a07e923c2"
+    },
+    "Map001/Props/C-TABLE-003/textures/Wood092_Roughness.png": {
+      "bytes": 424973,
+      "sha256": "eb7eda8a72254bec750a355e4d06f1605eddc7bd6806c006d29f3a2a7799d555"
+    },
+    "Map001/Props/C-TABLE-003/textures/Wood092_NormalGL.png": {
+      "bytes": 4723016,
+      "sha256": "d9213b2897c705dc3a9d754efe76a248721286e7663497563ea3cdcdb2e1dad9"
+    },
+    "Map001/Props/C-TABLE-003/textures/Sella_original_endcut.png": {
+      "bytes": 39207,
+      "sha256": "3f20c4adf749a5299e8a69ee6710f5a2a42240acb0a2d6594bfc12898f2c8d80"
+    },
+    "Map001/Props/C-TABLE-005/textures/Elsen_PressedSheet_BaseColor.png": {
+      "bytes": 364700,
+      "sha256": "2acb1339bf914f625b0162b56ad467344b4fe2f5135bc0cb5115498f6e15b13e"
+    },
+    "Map001/Props/C-TABLE-005/textures/Elsen_PressedSheet_NormalGL.png": {
+      "bytes": 516255,
+      "sha256": "fffe687a9f1d9b50a8752efd1e929d767aab0b44a8c0180c556a8b9b250b6d8a"
+    },
+    "Map001/Props/C-TABLE-005/textures/Elsen_PressedSheet_ARH.png": {
+      "bytes": 1058911,
+      "sha256": "5ecee2b17db3ab979e943395cc3a423aeed81f5017b4d47d8b3b74c2482b253b"
+    },
+    "Map001/Props/C-TABLE-004/textures/Tressa_FinishRoles_BaseColor.png": {
+      "bytes": 51930,
+      "sha256": "03434360920fa67e04cb16eeccabcaa4fe407917f12481c703ccca2c05070d18"
+    },
+    "Map001/Props/C-TABLE-004/textures/Tressa_FinishRoles_Roughness.png": {
+      "bytes": 149022,
+      "sha256": "c8d10d1d75b6edecfef8f62b385f058778a3547a00970095ace46383b29ed90f"
+    },
+    "Map001/Props/C-TABLE-004/textures/Tressa_FinishRoles_NormalGL.png": {
+      "bytes": 228206,
+      "sha256": "52913987ea3597fd5766f6cfc16a735ee15e4cd2126ebd548ae4adad97aebe05"
+    },
+    "Map001/Props/C-CHAIR-003/textures/Idra_Hopsack_BaseColor.png": {
+      "bytes": 363961,
+      "sha256": "5e7bfe87c19270f9d07a889ea8d3faa1b1487bcd450df12a0288a25dec16a26a"
+    },
+    "Map001/Props/C-CHAIR-003/textures/Idra_Hopsack_Roughness.png": {
+      "bytes": 154234,
+      "sha256": "54e55fb9d23e248b313c79d8eb763ba15bb600308bfb572a6bc28c5f3ae05a78"
+    },
+    "Map001/Props/C-CHAIR-003/textures/Idra_Hopsack_NormalGL.png": {
+      "bytes": 1564104,
+      "sha256": "3adf771966182dc79cfc9b2b50206809e41ce72ecc7f08b1a606328033febe9d"
+    }
+  },
+  "actual_matched_cameras": {
+    "doorway_inward": {
+      "native_source_camera": {
+        "far": 50.0,
+        "fov_vertical": 43.6028175354004,
+        "keep_aspect": 1,
+        "near": 0.0199999995529652,
+        "projection": 0,
+        "transform": [
+          [
+            0.981322765350342,
+            0.0,
+            -0.192368492484093
+          ],
+          [
+            -0.00655415328219533,
+            0.999419391155243,
+            -0.0334344767034054
+          ],
+          [
+            0.192256808280945,
+            0.0340708270668983,
+            0.980753064155579
+          ],
+          [
+            1.91999995708466,
+            1.62000000476837,
+            0.479999989271164
+          ]
+        ]
+      },
+      "actual_CPU_camera_horizontal_focal_equivalent_mm": 27.000001907348633,
+      "actual_render_resolution": [
+        640,
+        384
+      ],
+      "camera_transform_locked": true
+    },
+    "original_inside_eye": {
+      "native_source_camera": {
+        "far": 80.0,
+        "fov_vertical": 39.0976753234863,
+        "keep_aspect": 1,
+        "near": 0.0179999992251396,
+        "projection": 0,
+        "transform": [
+          [
+            -0.976131319999695,
+            0.0,
+            -0.217181250452995
+          ],
+          [
+            -0.00342995068058372,
+            0.99987530708313,
+            0.0154160745441914
+          ],
+          [
+            0.217154175043106,
+            0.0157930329442024,
+            -0.976009607315063
+          ],
+          [
+            2.45000004768372,
+            1.52999997138977,
+            -2.40000009536743
+          ]
+        ]
+      },
+      "actual_CPU_camera_horizontal_focal_equivalent_mm": 30.415842056274414,
+      "actual_render_resolution": [
+        640,
+        384
+      ],
+      "camera_transform_locked": true
+    }
+  },
+  "actual_source_renders": [
+    {
+      "camera": "doorway_inward",
+      "profile": "baseline",
+      "actual_file": "doorway_inward-baseline.jpg",
+      "bytes": 79210,
+      "sha256": "26a44d10346abe4c8f2216bfd42627dec82664a83e12da998d33482afc6bf58d",
+      "native_practical_property": {
+        "attenuation": 1.0,
+        "cast_shadows": true,
+        "color": [
+          1.0,
+          0.800000011920929,
+          0.639999985694885,
+          1.0
+        ],
+        "energy": 0.779999971389771,
+        "range": 3.70000004768372,
+        "size": 0.0,
+        "type": "OmniLight3D",
+        "visible": true,
+        "world": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            3.05999994277954,
+            2.4300000667572,
+            -2.75
+          ]
+        ]
+      },
+      "native_local_fill_property": null,
+      "actual_CPU_point_power_W_relative_heuristic": 31.999998092651367,
+      "actual_CPU_fill_power_W_relative_heuristic": 0.0,
+      "actual_fixed_CPU_exposure": 0.0,
+      "actual_fixed_Cycles_samples": 96
+    },
+    {
+      "camera": "doorway_inward",
+      "profile": "underfilled_negative",
+      "actual_file": "doorway_inward-underfilled_negative.jpg",
+      "bytes": 68986,
+      "sha256": "1148e8c9613f3712118c5ed0847ec178b6f5f943aef1625880e7c9fe25abc3d7",
+      "native_practical_property": {
+        "attenuation": 1.0,
+        "cast_shadows": true,
+        "color": [
+          1.0,
+          0.800000011920929,
+          0.639999985694885,
+          1.0
+        ],
+        "energy": 0.180000007152557,
+        "range": 3.70000004768372,
+        "size": 0.0,
+        "type": "OmniLight3D",
+        "visible": true,
+        "world": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            3.05999994277954,
+            2.4300000667572,
+            -2.75
+          ]
+        ]
+      },
+      "native_local_fill_property": null,
+      "actual_CPU_point_power_W_relative_heuristic": 7.384615898132324,
+      "actual_CPU_fill_power_W_relative_heuristic": 0.0,
+      "actual_fixed_CPU_exposure": 0.0,
+      "actual_fixed_Cycles_samples": 96
+    },
+    {
+      "camera": "doorway_inward",
+      "profile": "balanced_candidate",
+      "actual_file": "doorway_inward-balanced_candidate.jpg",
+      "bytes": 90399,
+      "sha256": "f8a2cef24dcb4b779ec8a90d4de03ee9a2410f785ff56b4ef63b7c360b4f1d13",
+      "native_practical_property": {
+        "attenuation": 1.0,
+        "cast_shadows": true,
+        "color": [
+          1.0,
+          0.899999976158142,
+          0.779999971389771,
+          1.0
+        ],
+        "energy": 0.939999997615814,
+        "range": 3.70000004768372,
+        "size": 0.0,
+        "type": "OmniLight3D",
+        "visible": true,
+        "world": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            3.05999994277954,
+            2.4300000667572,
+            -2.75
+          ]
+        ]
+      },
+      "native_local_fill_property": {
+        "attenuation": 1.39999997615814,
+        "cast_shadows": true,
+        "color": [
+          0.899999976158142,
+          0.939999997615814,
+          1.0,
+          1.0
+        ],
+        "energy": 0.230000004172325,
+        "range": 3.25,
+        "size": 0.0,
+        "type": "OmniLight3D",
+        "visible": true,
+        "world": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.12000000476837,
+            2.42000007629395,
+            -1.63999998569489
+          ]
+        ]
+      },
+      "actual_CPU_point_power_W_relative_heuristic": 38.56410217285156,
+      "actual_CPU_fill_power_W_relative_heuristic": 9.435897827148438,
+      "actual_fixed_CPU_exposure": 0.0,
+      "actual_fixed_Cycles_samples": 96
+    },
+    {
+      "camera": "original_inside_eye",
+      "profile": "baseline",
+      "actual_file": "original_inside_eye-baseline.jpg",
+      "bytes": 55407,
+      "sha256": "9fc535294f60705c7288b5b62fa7345b0798f112e59e322cf7b16641c4f570df",
+      "native_practical_property": {
+        "attenuation": 1.0,
+        "cast_shadows": true,
+        "color": [
+          1.0,
+          0.800000011920929,
+          0.639999985694885,
+          1.0
+        ],
+        "energy": 0.779999971389771,
+        "range": 3.70000004768372,
+        "size": 0.0,
+        "type": "OmniLight3D",
+        "visible": true,
+        "world": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            3.05999994277954,
+            2.4300000667572,
+            -2.75
+          ]
+        ]
+      },
+      "native_local_fill_property": null,
+      "actual_CPU_point_power_W_relative_heuristic": 31.999998092651367,
+      "actual_CPU_fill_power_W_relative_heuristic": 0.0,
+      "actual_fixed_CPU_exposure": 0.0,
+      "actual_fixed_Cycles_samples": 96
+    },
+    {
+      "camera": "original_inside_eye",
+      "profile": "underfilled_negative",
+      "actual_file": "original_inside_eye-underfilled_negative.jpg",
+      "bytes": 46215,
+      "sha256": "eedc57941fd55db86972e84fca2d60d5f6ee425a3b3ab2f0384fa74ce5225ec0",
+      "native_practical_property": {
+        "attenuation": 1.0,
+        "cast_shadows": true,
+        "color": [
+          1.0,
+          0.800000011920929,
+          0.639999985694885,
+          1.0
+        ],
+        "energy": 0.180000007152557,
+        "range": 3.70000004768372,
+        "size": 0.0,
+        "type": "OmniLight3D",
+        "visible": true,
+        "world": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            3.05999994277954,
+            2.4300000667572,
+            -2.75
+          ]
+        ]
+      },
+      "native_local_fill_property": null,
+      "actual_CPU_point_power_W_relative_heuristic": 7.384615898132324,
+      "actual_CPU_fill_power_W_relative_heuristic": 0.0,
+      "actual_fixed_CPU_exposure": 0.0,
+      "actual_fixed_Cycles_samples": 96
+    },
+    {
+      "camera": "original_inside_eye",
+      "profile": "balanced_candidate",
+      "actual_file": "original_inside_eye-balanced_candidate.jpg",
+      "bytes": 63390,
+      "sha256": "0195af145b1c796326bdd18886be6aa9e92f179bc22d2513d8cc71bfa5cffdde",
+      "native_practical_property": {
+        "attenuation": 1.0,
+        "cast_shadows": true,
+        "color": [
+          1.0,
+          0.899999976158142,
+          0.779999971389771,
+          1.0
+        ],
+        "energy": 0.939999997615814,
+        "range": 3.70000004768372,
+        "size": 0.0,
+        "type": "OmniLight3D",
+        "visible": true,
+        "world": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            3.05999994277954,
+            2.4300000667572,
+            -2.75
+          ]
+        ]
+      },
+      "native_local_fill_property": {
+        "attenuation": 1.39999997615814,
+        "cast_shadows": true,
+        "color": [
+          0.899999976158142,
+          0.939999997615814,
+          1.0,
+          1.0
+        ],
+        "energy": 0.230000004172325,
+        "range": 3.25,
+        "size": 0.0,
+        "type": "OmniLight3D",
+        "visible": true,
+        "world": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.12000000476837,
+            2.42000007629395,
+            -1.63999998569489
+          ]
+        ]
+      },
+      "actual_CPU_point_power_W_relative_heuristic": 38.56410217285156,
+      "actual_CPU_fill_power_W_relative_heuristic": 9.435897827148438,
+      "actual_fixed_CPU_exposure": 0.0,
+      "actual_fixed_Cycles_samples": 96
+    }
+  ]
+}
