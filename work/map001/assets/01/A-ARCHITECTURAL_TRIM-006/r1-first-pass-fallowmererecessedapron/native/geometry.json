@@ -1,0 +1,139 @@
+{
+  "asset_id": "A-ARCHITECTURAL_TRIM-006",
+  "name": "FallowmereRecessedApron",
+  "purpose": "Standalone shallow under-window cast spandrel with genuine continuous stepped, mitered frame and recessed rectangular field; not a continuous stringcourse or glass/frame replacement.",
+  "classification": "Editable distinct draft geometry, native import/actual socket validation pending. No art/AAA approval",
+  "recipe": {
+    "id": "A-ARCHITECTURAL_TRIM-006",
+    "name": "FallowmereRecessedApron",
+    "purpose": "Standalone shallow under-window cast spandrel with genuine continuous stepped, mitered frame and recessed rectangular field; not a continuous stringcourse or glass/frame replacement.",
+    "type": "panel",
+    "size": [
+      0.92,
+      0.34
+    ],
+    "rings": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0.014
+      ],
+      [
+        0.006,
+        0.024
+      ],
+      [
+        0.017,
+        0.036
+      ],
+      [
+        0.027,
+        0.044
+      ],
+      [
+        0.035,
+        0.041
+      ],
+      [
+        0.045,
+        0.026
+      ],
+      [
+        0.055,
+        0.02
+      ]
+    ],
+    "installations": [
+      [
+        0.98,
+        0.28
+      ]
+    ],
+    "collider": [
+      0.92,
+      0.34,
+      0.044
+    ],
+    "phase": [
+      0.12,
+      0.63
+    ]
+  },
+  "placement_seat_z": 0.2491,
+  "reusable_material_source": "Exact existing MAT_URB_Concrete_Cast_001 CC0 stock source at native project path",
+  "source_dependency_sha256": {
+    "height": "e93659ccd1f648c4afeafbae32bfcba553b0d14c4d21da4e40d34277e6e39508",
+    "kernel": "ff83c466803ab5a887381cae28b735e4106c9ea0d08f97c7040d9f676ca80fdd",
+    "recipe": "e3c18be239610b0fb053f7181df95bebc44a0d213d5e1e07a3f33e959c98cf07"
+  },
+  "roles": {
+    "Near": {
+      "file": "SM_URB_FallowmereRecessedApronNear_006.obj",
+      "sha256": "626acf4b880d1b446fab545c93b8470deacd2925fa2446dc7110f5812454f66d",
+      "triangles": 810,
+      "vertices": 407,
+      "components": [
+        {
+          "name": "closed_miter_ring_recessed_field",
+          "triangles": 810,
+          "vertices": 407,
+          "volume_m3": 0.0077442992670843066,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.92,
+              0.34,
+              0.044
+            ]
+          ]
+        }
+      ]
+    },
+    "Far": {
+      "file": "SM_URB_FallowmereRecessedApronFar_006.obj",
+      "sha256": "66b1251fd966e64788ac5cd6b57ffd3078bb513565c74d95de47d2465208cfd5",
+      "triangles": 342,
+      "vertices": 173,
+      "components": [
+        {
+          "name": "closed_miter_ring_recessed_field",
+          "triangles": 342,
+          "vertices": 173,
+          "volume_m3": 0.007746250666666665,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.92,
+              0.34,
+              0.044
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "prefab": "PF_URB_FallowmereRecessedApron_006.tscn",
+  "actual_source_relief_signed_mm": {
+    "Near": [
+      -0.6318704360810717,
+      0.13578655854560218
+    ],
+    "Far": [
+      0.0,
+      0.0
+    ]
+  },
+  "actual_generation_elapsed_s": 0.02046698699996341,
+  "source_closed_volume_edges_UV": "K.Mesh actual source positive volume, directed closed 2-incidence edges, nondegenerate geometry/UV"
+}

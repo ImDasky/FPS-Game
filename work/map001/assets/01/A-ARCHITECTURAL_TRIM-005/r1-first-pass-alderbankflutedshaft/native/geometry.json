@@ -1,0 +1,184 @@
+{
+  "asset_id": "A-ARCHITECTURAL_TRIM-005",
+  "name": "AlderbankFlutedShaft",
+  "purpose": "2.4m shallow exterior pilaster shaft with two physically recessed longitudinal quirk channels, chamfered shoulders and raised central rib; distinct from shopfront pilaster base shoe. Static decorative shaft, no structural claim.",
+  "classification": "Editable distinct draft geometry, native import/actual socket validation pending. No art/AAA approval",
+  "recipe": {
+    "id": "A-ARCHITECTURAL_TRIM-005",
+    "name": "AlderbankFlutedShaft",
+    "purpose": "2.4m shallow exterior pilaster shaft with two physically recessed longitudinal quirk channels, chamfered shoulders and raised central rib; distinct from shopfront pilaster base shoe. Static decorative shaft, no structural claim.",
+    "type": "linear_y",
+    "span": 2.4,
+    "profile": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0.016
+      ],
+      [
+        0.012,
+        0.028
+      ],
+      [
+        0.028,
+        0.028
+      ],
+      [
+        0.036,
+        0.04
+      ],
+      [
+        0.053,
+        0.052
+      ],
+      [
+        0.068,
+        0.052
+      ],
+      [
+        0.068,
+        0.042
+      ],
+      [
+        0.078,
+        0.042
+      ],
+      [
+        0.078,
+        0.052
+      ],
+      [
+        0.112,
+        0.052
+      ],
+      [
+        0.112,
+        0.042
+      ],
+      [
+        0.122,
+        0.042
+      ],
+      [
+        0.122,
+        0.052
+      ],
+      [
+        0.165,
+        0.052
+      ],
+      [
+        0.184,
+        0.04
+      ],
+      [
+        0.192,
+        0.028
+      ],
+      [
+        0.208,
+        0.028
+      ],
+      [
+        0.22,
+        0.016
+      ],
+      [
+        0.22,
+        0
+      ]
+    ],
+    "installations": [
+      [
+        3.5,
+        0.2
+      ]
+    ],
+    "collider": [
+      0.22,
+      2.4,
+      0.052
+    ],
+    "phase": [
+      0.58,
+      0.37
+    ]
+  },
+  "placement_seat_z": 0.2491,
+  "reusable_material_source": "Exact existing MAT_URB_Concrete_Cast_001 CC0 stock source at native project path",
+  "source_dependency_sha256": {
+    "height": "e93659ccd1f648c4afeafbae32bfcba553b0d14c4d21da4e40d34277e6e39508",
+    "kernel": "ff83c466803ab5a887381cae28b735e4106c9ea0d08f97c7040d9f676ca80fdd",
+    "recipe": "e3c18be239610b0fb053f7181df95bebc44a0d213d5e1e07a3f33e959c98cf07"
+  },
+  "roles": {
+    "Near": {
+      "file": "SM_URB_AlderbankFlutedShaftNear_005.obj",
+      "sha256": "99cad578352277c78a8265a2ab662c62acadda4cc608ed3715cc6b2294728d69",
+      "triangles": 2352,
+      "vertices": 1178,
+      "components": [
+        {
+          "name": "closed_continuous_molded_linear_y",
+          "triangles": 2352,
+          "vertices": 1178,
+          "volume_m3": 0.0221942685272374,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.22,
+              2.4,
+              0.05214817081242222
+            ]
+          ]
+        }
+      ]
+    },
+    "Far": {
+      "file": "SM_URB_AlderbankFlutedShaftFar_005.obj",
+      "sha256": "052971919b5717b30fc7dfc4b291ad458e894afb6f8e4869c88c85d7a7676a52",
+      "triangles": 870,
+      "vertices": 437,
+      "components": [
+        {
+          "name": "closed_continuous_molded_linear_y",
+          "triangles": 870,
+          "vertices": 437,
+          "volume_m3": 0.022195199999999998,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.22,
+              2.4,
+              0.052
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "prefab": "PF_URB_AlderbankFlutedShaft_005.tscn",
+  "actual_source_relief_signed_mm": {
+    "Near": [
+      -0.37095327445119514,
+      0.14817081242222463
+    ],
+    "Far": [
+      0.0,
+      0.0
+    ]
+  },
+  "actual_generation_elapsed_s": 0.10819272400112823,
+  "source_closed_volume_edges_UV": "K.Mesh actual source positive volume, directed closed 2-incidence edges, nondegenerate geometry/UV"
+}

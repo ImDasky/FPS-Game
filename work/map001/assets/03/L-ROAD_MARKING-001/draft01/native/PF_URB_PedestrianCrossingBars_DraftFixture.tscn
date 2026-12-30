@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="PackedScene" path="res://work/map001/assets/03/K-ASPHALT-004/r1/production/PF_Halewick_PhysicalSurfacePeriod.tscn" id="stock"]
+[ext_resource type="Script" path="res://work/map001/assets/03/shared-road-paint-draft01/DraftRoadReceiverBind.gd" id="bind"]
+[ext_resource type="Material" path="res://work/map001/assets/03/L-ROAD_MARKING-001/draft01/native/MAT_URB_PedestrianCrossingBars_001.tres" id="paint"]
+[node name="DraftPedestrianCrossingBarsFixture" type="Node3D"]
+script = ExtResource("bind")
+paint_material = ExtResource("paint")
+metadata/asset_id = "L-ROAD_MARKING-001"
+metadata/scope = "Detached source-preserving proof; no live map installation, collision change or optical pass"
+
+[node name="Period00" parent="." instance=ExtResource("stock")]
+position = Vector3(0.0,0,0.0)
+
+[node name="Period10" parent="." instance=ExtResource("stock")]
+position = Vector3(1.25,0,0.0)
+
+[node name="Period01" parent="." instance=ExtResource("stock")]
+position = Vector3(0.0,0,1.25)
+
+[node name="Period11" parent="." instance=ExtResource("stock")]
+position = Vector3(1.25,0,1.25)

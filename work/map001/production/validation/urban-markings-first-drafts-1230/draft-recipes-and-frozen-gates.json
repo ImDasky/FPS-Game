@@ -1,0 +1,51 @@
+{
+  "scope": "Ben authorized draft-first breadth; actual editable and native resources. No final acceptance or extra baseline counted until root registry reconciliation. Source original unchanged; no live map placement.",
+  "pinned_manifest_git_commit": "12bea3a8ec85e7d299cfeaa042d75d221193d615",
+  "slots": [
+    {
+      "id": "K-WOOD-004",
+      "previous_state": "BACKLOG zero paths/history at pinned main",
+      "name": "Weathered painted exterior plank material",
+      "distinct_from": [
+        "K-WOOD-001 raw utility wooden planks",
+        "K-WOOD-002 lacquered cherry interior",
+        "K-WOOD-003 raw joinery"
+      ],
+      "material_path": "work/map001/assets/03/K-WOOD-004/draft01/native/MAT_URB_Wood_WeatheredPaintedExterior_004.tres",
+      "source": "Existing official Rob Tuytel / Poly Haven Distressed Painted Planks, CC0, 1.600m measured source field. Actual exact 4 PBR native maps registered; source height16 retained but not bound. Current Aldwych crop-specific coating uses nonrepeating local crop charts; this stock-consuming reusable material prescribes metric repeated 1.6 m field on geometry whose UVs represent metres. Do not apply to Aldwych cropped UVs or substitute physical modeled slat/plank construction.",
+      "recipe": "uv1_scale (0.625,0.625,1) maps each metre of owner-authored metric UVs to 0.625 source periods. Grain orientation by actual authored UV, no random crop/channel rotations. White albedo multiplier, true registered sRGB base, linear rough/AO/normal maps, dielectric metallic 0, repeating anisotropic filtering. No material recolor, non-scanned new source or displacement inference.",
+      "remaining": "Matched real repeated seams, close material/geometry/paint response, actual supported graphics, independent >=90 full rubric. Does not assert paint geometry or complete cladding."
+    },
+    {
+      "id": "L-ROAD_MARKING-001",
+      "previous_state": "BACKLOG zero paths/history at pinned main",
+      "name": "Pedestrian crossing bars",
+      "use": "Original fictional crosswalk paint sample, three distinct 0.32 x 1.90 m bars on existing exact Halewick source bearing surface. Dimensions are authored game-art example, not real-world traffic regulation.",
+      "shape": "Three bars centers x \u22120.60,0,+0.60, y=0; no geometry replacement, source relief remains exact.",
+      "native_path": "work/map001/assets/03/L-ROAD_MARKING-001/draft01/native/MAT_URB_PedestrianCrossingBars_001.tres",
+      "fixture": "work/map001/assets/03/L-ROAD_MARKING-001/draft01/native/PF_URB_PedestrianCrossingBars_DraftFixture.tscn"
+    },
+    {
+      "id": "L-ROAD_MARKING-002",
+      "previous_state": "BACKLOG zero paths/history at pinned main",
+      "name": "Directional road arrow",
+      "use": "Original fictional road alignment paint, directional cue distinct from pedestrian crossing; shaft and triangular head, physical dimensions explicitly in shared shader; not legal traffic guidance.",
+      "shape": "Shaft 0.22 x 0.96 m, head width 0.84 m taper to positive y over 0.47 m, overlapping join. Same substrate/paint mechanism but genuinely distinct geometry and use, not recolor.",
+      "native_path": "work/map001/assets/03/L-ROAD_MARKING-002/draft01/native/MAT_URB_DirectionalRoadArrow_002.tres",
+      "fixture": "work/map001/assets/03/L-ROAD_MARKING-002/draft01/native/PF_URB_DirectionalRoadArrow_DraftFixture.tscn"
+    }
+  ],
+  "shared_road_recipe": {
+    "stock": "K-ASPHALT-004 Halewick exact current production native receiver/stock color, residual normal, roughness, AO. ambientCG Asphalt023S originally licensed CC0 authentic 1.25m photogrammetry.",
+    "native_shader": "work/map001/assets/03/shared-road-paint-draft01/SH_URB_RoadPaintBoundReceiver_Draft01.gdshader",
+    "fixture_bind": "work/map001/assets/03/shared-road-paint-draft01/DraftRoadReceiverBind.gd",
+    "projection": "World XZ anchored localized mask, explicit center and radians, independent from periodic original UV and source boundaries. Usage: assign only intended static receiver(s), all contiguous pieces with same center/orientation; set per-placement duplicated parameter resource, not duplicate textures. No native Decal effect assumed on GL Compatibility, no alpha quad/floating edge, no billboard.",
+    "coating": "Authored pigment white-gray and dielectric coverage 0.93, roughness base .72 blends with actual asphalt at .60 factor, existing AO retained, actual residual normal preserved but optical depth adjusts inside. No random noise, original scan only substrate, no claim painted material scan. Feather 2mm illustrative, not measured film thickness. Original unpainted response maintained outside mask (all source channels unchanged, source specular .38).",
+    "native_fixture": "2x2 exact original source periods; original Near/Far geometry/resources, transforms and node LOD unchanged. Detached root applies material_override only, no collision altered/added, no route change. Not final road placement.",
+    "remaining": "Actual in-engine GPU/first-person optics, color/roughness comparison under neutral/shallow lighting, edge wear, repetition, authored scale and role, independent rubric and perf; no art approval."
+  },
+  "frozen_checks": {
+    "native": "All resources load from exact pinned source or new draft configs; material types/paths and exact native bind; wood meter UV scale/filter/roles; native original 32 mesh resource identities across two LODs+four periods and exact transforms/LOD, no collisions introduced, shader common identity and distinct kind; source material original preserved in untouched control; actual texture path bindings.",
+    "math": "Independent same mask equations at deterministic dense 2.5m square: crosswalk 3 connected positive components and arrow 1; correct sampling coverage outside/inside, arrow laterally broad head/narrow shaft, 90deg rotated mapping and missing/unknown mode zero negative; distinct footprints not recolor. Algorithm math only, not native GPU shading. All thresholds defined before testing: 3 bars area within 2% of 1.824m\u00b2; arrow footprint .33\u2013.43m\u00b2; crosswalk vs arrow Jaccard<0.30; full hull remains within 2.5m fixture."
+  }
+}
