@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "scope": "Verified new candidate coverage only; no final acceptance",
-  "as_of": "2026-12-30T19:21Z",
-  "actual_distinct_new_drafts": 59,
+  "as_of": "2026-12-30T19:23Z",
+  "actual_distinct_new_drafts": 65,
   "actual_drafts_with_revision_required": 4,
   "additional_fully_accepted": 0,
   "additional_integrated": 0,
@@ -8689,6 +8689,1019 @@
       "actual_scope": "2238/2238 native twice, actual closed 3D deep recessed window bays and distinct molded roof/crown; source native hierarchy/metric original scale. True LOD buffers, final optimization/graphics not measured.",
       "source_provenance": "28 exact existing photographed stone/cast and authored zinc material pins, original native scale source; original scenery only.",
       "final_gate_status": "HELD: final city art/actual graphics/game performance/integration/UV2/interchange.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "A-WINDOW_FRAME-005",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "12d3cc76a0fbaac67eee4f29fd0874e7bfcf1e5a",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/01/A-WINDOW_FRAME-005/r1-first-pass-wellingforddeeppicturecasing/native/COL_URB_WellingfordDeepPictureCasingActualFrame_005.tres",
+          "sha": "9643c61db6e557016ac0c43eec3c4de8319a95dc",
+          "bytes": 15044
+        },
+        {
+          "path": "work/map001/assets/01/A-WINDOW_FRAME-005/r1-first-pass-wellingforddeeppicturecasing/native/PF_URB_WellingfordDeepPictureCasing_005.tscn",
+          "sha": "d192649e5160dc89017c5a079307dbf23990a797",
+          "bytes": 1547
+        },
+        {
+          "path": "work/map001/assets/01/A-WINDOW_FRAME-005/r1-first-pass-wellingforddeeppicturecasing/native/SM_URB_WellingfordDeepPictureCasingFar_005.obj",
+          "sha": "86a7565b3990b3af11f2b0ed1470a02165c6d1de",
+          "bytes": 9405
+        },
+        {
+          "path": "work/map001/assets/01/A-WINDOW_FRAME-005/r1-first-pass-wellingforddeeppicturecasing/native/SM_URB_WellingfordDeepPictureCasingMountSeal_005.obj",
+          "sha": "850f08528aadbd2f07d073d09932a91855d4703f",
+          "bytes": 6049
+        },
+        {
+          "path": "work/map001/assets/01/A-WINDOW_FRAME-005/r1-first-pass-wellingforddeeppicturecasing/native/SM_URB_WellingfordDeepPictureCasingNear_005.obj",
+          "sha": "8a8b22e3c7cecde258a48771db02cc8bbafa6331",
+          "bytes": 10286
+        },
+        {
+          "path": "work/map001/assets/01/A-WINDOW_FRAME-005/r1-first-pass-wellingforddeeppicturecasing/native/geometry.json",
+          "sha": "8ee6120d953f8a121810a38580d820bce555f73f",
+          "bytes": 2829
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/README.md",
+          "sha": "7797cd39625badc08c12ab9cfd253e295f010dc3",
+          "bytes": 2118
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/actual-collision-source.json",
+          "sha": "b5bf172dcbc7366040309a5931df8b3bc2e5dd33",
+          "bytes": 1207
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/actual-collision-source.log",
+          "sha": "60e247ea040b62f656f6ef619c5f33989681aadd",
+          "bytes": 1218
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/actual-original-window-socket.json",
+          "sha": "0a1d0c7c957300df66b988900f64cc7d7e1e3784",
+          "bytes": 3634
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/family-draft-disposition.json",
+          "sha": "54f1fe06fe07d83f46e353b3e5d3f9216630f1ab",
+          "bytes": 4121
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/generation-pending-cross-fix.log",
+          "sha": "c3f567f74212c4eb15299d21369b2d188c6073f1",
+          "bytes": 225
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/generation.log",
+          "sha": "bc41bae79ade71d783f38ca593d773f3bbafdcde",
+          "bytes": 1867
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/initial-cross-generator-failure.txt",
+          "sha": "14e1861199d46f94a7fb003e7c9553a6cfcf1667",
+          "bytes": 314
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-family-a-timing.json",
+          "sha": "344e9dee9a08181b277e6b15f03adb48de18fc86",
+          "bytes": 43
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-family-a.json",
+          "sha": "e48864a84ee3181f9ef210a43f3add364844a4ee",
+          "bytes": 50562
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-family-a.log",
+          "sha": "f6d3415f2d4c0f9bf9e52b85b1fbfdb90a2eb541",
+          "bytes": 102
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-family-b.log",
+          "sha": "f6d3415f2d4c0f9bf9e52b85b1fbfdb90a2eb541",
+          "bytes": 102
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-family-import-timing.json",
+          "sha": "20a09304ce9d64e0e7d46671801a857c94702963",
+          "bytes": 42
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-family-import.log",
+          "sha": "27fc73b1489f5c837a79e7497605ce16a93f9d8b",
+          "bytes": 4065
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-repeat-timing.json",
+          "sha": "5aba74e107401e9d69a611857ca7ea68e3300c57",
+          "bytes": 283
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/receiver-native-cold-import.log",
+          "sha": "72bc14ff654d9a65b74a2355e74a79c016ee89f0",
+          "bytes": 3241
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/fixtures/PF_WindowFamilyActualOriginalSocket.tscn",
+          "sha": "c092635949ebd4c95741fa8e45f473ea86dc2722",
+          "bytes": 1637
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/fixtures/build_actual_native_frame_collision.gd",
+          "sha": "27de7cbf2655a446e44f6da42b626581f5a6b9dd",
+          "bytes": 954
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/fixtures/preflight_actual_window_socket.gd",
+          "sha": "48db497e2ea64d4c243fb363fe7101a442109138",
+          "bytes": 1697
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/fixtures/verify_window_family.gd",
+          "sha": "a1bbf87036ab00bdf81e1d3a66ce09f65ad62e00",
+          "bytes": 9170
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/source/build_window_family.py",
+          "sha": "83b6b73b4f270b5b18a83254c2227c9c65e277b5",
+          "bytes": 7718
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/source/build_window_family_pending_cross_fix.py",
+          "sha": "726391b1eb467ced44d6e61d42247d49159f7cb1",
+          "bytes": 7749
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/source/exact-existing-receiver-lock.json",
+          "sha": "f8dbdfaba58387c81ae89ba66ecdecd1f7a0d0d5",
+          "bytes": 2162
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/source/stage_window_family.py",
+          "sha": "1e6b7200bf6938846027df9c18840dbf9cd8c478",
+          "bytes": 2247
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/source/window-family-recipe.json",
+          "sha": "b0971387bdd2e175c89d3fa353f48ad6313a4f85",
+          "bytes": 1773
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/01/A-WINDOW_FRAME-005/r1-first-pass-wellingforddeeppicturecasing/native/COL_URB_WellingfordDeepPictureCasingActualFrame_005.tres",
+        "work/map001/assets/01/A-WINDOW_FRAME-005/r1-first-pass-wellingforddeeppicturecasing/native/PF_URB_WellingfordDeepPictureCasing_005.tscn",
+        "work/map001/assets/01/A-WINDOW_FRAME-005/r1-first-pass-wellingforddeeppicturecasing/native/SM_URB_WellingfordDeepPictureCasingFar_005.obj",
+        "work/map001/assets/01/A-WINDOW_FRAME-005/r1-first-pass-wellingforddeeppicturecasing/native/SM_URB_WellingfordDeepPictureCasingMountSeal_005.obj",
+        "work/map001/assets/01/A-WINDOW_FRAME-005/r1-first-pass-wellingforddeeppicturecasing/native/SM_URB_WellingfordDeepPictureCasingNear_005.obj",
+        "work/map001/assets/01/A-WINDOW_FRAME-005/r1-first-pass-wellingforddeeppicturecasing/native/geometry.json",
+        "work/map001/supplemental/architecture/window-family-pilot-001/source/build_window_family.py",
+        "work/map001/supplemental/architecture/window-family-pilot-001/source/build_window_family_pending_cross_fix.py",
+        "work/map001/supplemental/architecture/window-family-pilot-001/source/exact-existing-receiver-lock.json",
+        "work/map001/supplemental/architecture/window-family-pilot-001/source/stage_window_family.py",
+        "work/map001/supplemental/architecture/window-family-pilot-001/source/window-family-recipe.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/01/A-WINDOW_FRAME-005/r1-first-pass-wellingforddeeppicturecasing/native/PF_URB_WellingfordDeepPictureCasing_005.tscn",
+        "work/map001/assets/01/A-WINDOW_FRAME-005/r1-first-pass-wellingforddeeppicturecasing/native/SM_URB_WellingfordDeepPictureCasingFar_005.obj",
+        "work/map001/assets/01/A-WINDOW_FRAME-005/r1-first-pass-wellingforddeeppicturecasing/native/SM_URB_WellingfordDeepPictureCasingMountSeal_005.obj",
+        "work/map001/assets/01/A-WINDOW_FRAME-005/r1-first-pass-wellingforddeeppicturecasing/native/SM_URB_WellingfordDeepPictureCasingNear_005.obj"
+      ],
+      "validation_proof": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-family-a.json",
+      "actual_scope": "337/337 repeated actual native frame geometry/socket, 17mm real rebate, correct open glazing apertures and misplacement controls; no glass/operation claim. Initial real geometry failure preserved and fixed.",
+      "source_provenance": "Exact existing native Holbeck source socket and registered original wood/coating/metal stock.",
+      "final_gate_status": "HELD: actual final graphical/independent whole rubric and applicable performance/receiver gates; source/native scope only.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "A-WINDOW_FRAME-006",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "12d3cc76a0fbaac67eee4f29fd0874e7bfcf1e5a",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/01/A-WINDOW_FRAME-006/r1-first-pass-bramblegatefourlightfixedgrid/native/COL_URB_BramblegateFourLightFixedGridActualFrame_006.tres",
+          "sha": "8466c665eb8ca3312746e310c574dc094bc7d9f6",
+          "bytes": 26341
+        },
+        {
+          "path": "work/map001/assets/01/A-WINDOW_FRAME-006/r1-first-pass-bramblegatefourlightfixedgrid/native/PF_URB_BramblegateFourLightFixedGrid_006.tscn",
+          "sha": "e947df6f7a9d7891eeca79886e2cae9f48fd3441",
+          "bytes": 1539
+        },
+        {
+          "path": "work/map001/assets/01/A-WINDOW_FRAME-006/r1-first-pass-bramblegatefourlightfixedgrid/native/SM_URB_BramblegateFourLightFixedGridFar_006.obj",
+          "sha": "2dfaca35e3107b8c938abf2b3444612c7c6ef459",
+          "bytes": 19053
+        },
+        {
+          "path": "work/map001/assets/01/A-WINDOW_FRAME-006/r1-first-pass-bramblegatefourlightfixedgrid/native/SM_URB_BramblegateFourLightFixedGridMountSeal_006.obj",
+          "sha": "850f08528aadbd2f07d073d09932a91855d4703f",
+          "bytes": 6049
+        },
+        {
+          "path": "work/map001/assets/01/A-WINDOW_FRAME-006/r1-first-pass-bramblegatefourlightfixedgrid/native/SM_URB_BramblegateFourLightFixedGridNear_006.obj",
+          "sha": "87c890b2953660e861ec27c50d78873c2cb729d0",
+          "bytes": 22604
+        },
+        {
+          "path": "work/map001/assets/01/A-WINDOW_FRAME-006/r1-first-pass-bramblegatefourlightfixedgrid/native/geometry.json",
+          "sha": "9043305d57dea617df65fcb2e8d2f3edcc3ba694",
+          "bytes": 3680
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/README.md",
+          "sha": "7797cd39625badc08c12ab9cfd253e295f010dc3",
+          "bytes": 2118
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/actual-collision-source.json",
+          "sha": "b5bf172dcbc7366040309a5931df8b3bc2e5dd33",
+          "bytes": 1207
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/actual-collision-source.log",
+          "sha": "60e247ea040b62f656f6ef619c5f33989681aadd",
+          "bytes": 1218
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/actual-original-window-socket.json",
+          "sha": "0a1d0c7c957300df66b988900f64cc7d7e1e3784",
+          "bytes": 3634
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/family-draft-disposition.json",
+          "sha": "54f1fe06fe07d83f46e353b3e5d3f9216630f1ab",
+          "bytes": 4121
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/generation-pending-cross-fix.log",
+          "sha": "c3f567f74212c4eb15299d21369b2d188c6073f1",
+          "bytes": 225
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/generation.log",
+          "sha": "bc41bae79ade71d783f38ca593d773f3bbafdcde",
+          "bytes": 1867
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/initial-cross-generator-failure.txt",
+          "sha": "14e1861199d46f94a7fb003e7c9553a6cfcf1667",
+          "bytes": 314
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-family-a-timing.json",
+          "sha": "344e9dee9a08181b277e6b15f03adb48de18fc86",
+          "bytes": 43
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-family-a.json",
+          "sha": "e48864a84ee3181f9ef210a43f3add364844a4ee",
+          "bytes": 50562
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-family-a.log",
+          "sha": "f6d3415f2d4c0f9bf9e52b85b1fbfdb90a2eb541",
+          "bytes": 102
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-family-b.log",
+          "sha": "f6d3415f2d4c0f9bf9e52b85b1fbfdb90a2eb541",
+          "bytes": 102
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-family-import-timing.json",
+          "sha": "20a09304ce9d64e0e7d46671801a857c94702963",
+          "bytes": 42
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-family-import.log",
+          "sha": "27fc73b1489f5c837a79e7497605ce16a93f9d8b",
+          "bytes": 4065
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-repeat-timing.json",
+          "sha": "5aba74e107401e9d69a611857ca7ea68e3300c57",
+          "bytes": 283
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/receiver-native-cold-import.log",
+          "sha": "72bc14ff654d9a65b74a2355e74a79c016ee89f0",
+          "bytes": 3241
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/fixtures/PF_WindowFamilyActualOriginalSocket.tscn",
+          "sha": "c092635949ebd4c95741fa8e45f473ea86dc2722",
+          "bytes": 1637
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/fixtures/build_actual_native_frame_collision.gd",
+          "sha": "27de7cbf2655a446e44f6da42b626581f5a6b9dd",
+          "bytes": 954
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/fixtures/preflight_actual_window_socket.gd",
+          "sha": "48db497e2ea64d4c243fb363fe7101a442109138",
+          "bytes": 1697
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/fixtures/verify_window_family.gd",
+          "sha": "a1bbf87036ab00bdf81e1d3a66ce09f65ad62e00",
+          "bytes": 9170
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/source/build_window_family.py",
+          "sha": "83b6b73b4f270b5b18a83254c2227c9c65e277b5",
+          "bytes": 7718
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/source/build_window_family_pending_cross_fix.py",
+          "sha": "726391b1eb467ced44d6e61d42247d49159f7cb1",
+          "bytes": 7749
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/source/exact-existing-receiver-lock.json",
+          "sha": "f8dbdfaba58387c81ae89ba66ecdecd1f7a0d0d5",
+          "bytes": 2162
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/source/stage_window_family.py",
+          "sha": "1e6b7200bf6938846027df9c18840dbf9cd8c478",
+          "bytes": 2247
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/source/window-family-recipe.json",
+          "sha": "b0971387bdd2e175c89d3fa353f48ad6313a4f85",
+          "bytes": 1773
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/01/A-WINDOW_FRAME-006/r1-first-pass-bramblegatefourlightfixedgrid/native/COL_URB_BramblegateFourLightFixedGridActualFrame_006.tres",
+        "work/map001/assets/01/A-WINDOW_FRAME-006/r1-first-pass-bramblegatefourlightfixedgrid/native/PF_URB_BramblegateFourLightFixedGrid_006.tscn",
+        "work/map001/assets/01/A-WINDOW_FRAME-006/r1-first-pass-bramblegatefourlightfixedgrid/native/SM_URB_BramblegateFourLightFixedGridFar_006.obj",
+        "work/map001/assets/01/A-WINDOW_FRAME-006/r1-first-pass-bramblegatefourlightfixedgrid/native/SM_URB_BramblegateFourLightFixedGridMountSeal_006.obj",
+        "work/map001/assets/01/A-WINDOW_FRAME-006/r1-first-pass-bramblegatefourlightfixedgrid/native/SM_URB_BramblegateFourLightFixedGridNear_006.obj",
+        "work/map001/assets/01/A-WINDOW_FRAME-006/r1-first-pass-bramblegatefourlightfixedgrid/native/geometry.json",
+        "work/map001/supplemental/architecture/window-family-pilot-001/source/build_window_family.py",
+        "work/map001/supplemental/architecture/window-family-pilot-001/source/build_window_family_pending_cross_fix.py",
+        "work/map001/supplemental/architecture/window-family-pilot-001/source/exact-existing-receiver-lock.json",
+        "work/map001/supplemental/architecture/window-family-pilot-001/source/stage_window_family.py",
+        "work/map001/supplemental/architecture/window-family-pilot-001/source/window-family-recipe.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/01/A-WINDOW_FRAME-006/r1-first-pass-bramblegatefourlightfixedgrid/native/PF_URB_BramblegateFourLightFixedGrid_006.tscn",
+        "work/map001/assets/01/A-WINDOW_FRAME-006/r1-first-pass-bramblegatefourlightfixedgrid/native/SM_URB_BramblegateFourLightFixedGridFar_006.obj",
+        "work/map001/assets/01/A-WINDOW_FRAME-006/r1-first-pass-bramblegatefourlightfixedgrid/native/SM_URB_BramblegateFourLightFixedGridMountSeal_006.obj",
+        "work/map001/assets/01/A-WINDOW_FRAME-006/r1-first-pass-bramblegatefourlightfixedgrid/native/SM_URB_BramblegateFourLightFixedGridNear_006.obj"
+      ],
+      "validation_proof": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-family-a.json",
+      "actual_scope": "337/337 repeated actual native frame geometry/socket, 17mm real rebate, correct open glazing apertures and misplacement controls; no glass/operation claim. Initial real geometry failure preserved and fixed.",
+      "source_provenance": "Exact existing native Holbeck source socket and registered original wood/coating/metal stock.",
+      "final_gate_status": "HELD: actual final graphical/independent whole rubric and applicable performance/receiver gates; source/native scope only.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "A-WINDOW_FRAME-007",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "12d3cc76a0fbaac67eee4f29fd0874e7bfcf1e5a",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/01/A-WINDOW_FRAME-007/r1-first-pass-cresswellarchedheadcasing/native/COL_URB_CresswellArchedHeadCasingActualFrame_007.tres",
+          "sha": "da6abe120a74fd394821e534a90ea09666565839",
+          "bytes": 30014
+        },
+        {
+          "path": "work/map001/assets/01/A-WINDOW_FRAME-007/r1-first-pass-cresswellarchedheadcasing/native/PF_URB_CresswellArchedHeadCasing_007.tscn",
+          "sha": "3488f3e31943e6ebbf4b946680dddb9031a440b6",
+          "bytes": 1532
+        },
+        {
+          "path": "work/map001/assets/01/A-WINDOW_FRAME-007/r1-first-pass-cresswellarchedheadcasing/native/SM_URB_CresswellArchedHeadCasingFar_007.obj",
+          "sha": "1a50ec061bc4692db234d85ceb973bdb4fa2277f",
+          "bytes": 20997
+        },
+        {
+          "path": "work/map001/assets/01/A-WINDOW_FRAME-007/r1-first-pass-cresswellarchedheadcasing/native/SM_URB_CresswellArchedHeadCasingMountSeal_007.obj",
+          "sha": "850f08528aadbd2f07d073d09932a91855d4703f",
+          "bytes": 6049
+        },
+        {
+          "path": "work/map001/assets/01/A-WINDOW_FRAME-007/r1-first-pass-cresswellarchedheadcasing/native/SM_URB_CresswellArchedHeadCasingNear_007.obj",
+          "sha": "0fe2e77418a98d96eae6a9e7463b670639848cde",
+          "bytes": 32457
+        },
+        {
+          "path": "work/map001/assets/01/A-WINDOW_FRAME-007/r1-first-pass-cresswellarchedheadcasing/native/geometry.json",
+          "sha": "60f2709a400ba3b62affec1c5152a7133ca0f77a",
+          "bytes": 4460
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/README.md",
+          "sha": "7797cd39625badc08c12ab9cfd253e295f010dc3",
+          "bytes": 2118
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/actual-collision-source.json",
+          "sha": "b5bf172dcbc7366040309a5931df8b3bc2e5dd33",
+          "bytes": 1207
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/actual-collision-source.log",
+          "sha": "60e247ea040b62f656f6ef619c5f33989681aadd",
+          "bytes": 1218
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/actual-original-window-socket.json",
+          "sha": "0a1d0c7c957300df66b988900f64cc7d7e1e3784",
+          "bytes": 3634
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/family-draft-disposition.json",
+          "sha": "54f1fe06fe07d83f46e353b3e5d3f9216630f1ab",
+          "bytes": 4121
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/generation-pending-cross-fix.log",
+          "sha": "c3f567f74212c4eb15299d21369b2d188c6073f1",
+          "bytes": 225
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/generation.log",
+          "sha": "bc41bae79ade71d783f38ca593d773f3bbafdcde",
+          "bytes": 1867
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/initial-cross-generator-failure.txt",
+          "sha": "14e1861199d46f94a7fb003e7c9553a6cfcf1667",
+          "bytes": 314
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-family-a-timing.json",
+          "sha": "344e9dee9a08181b277e6b15f03adb48de18fc86",
+          "bytes": 43
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-family-a.json",
+          "sha": "e48864a84ee3181f9ef210a43f3add364844a4ee",
+          "bytes": 50562
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-family-a.log",
+          "sha": "f6d3415f2d4c0f9bf9e52b85b1fbfdb90a2eb541",
+          "bytes": 102
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-family-b.log",
+          "sha": "f6d3415f2d4c0f9bf9e52b85b1fbfdb90a2eb541",
+          "bytes": 102
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-family-import-timing.json",
+          "sha": "20a09304ce9d64e0e7d46671801a857c94702963",
+          "bytes": 42
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-family-import.log",
+          "sha": "27fc73b1489f5c837a79e7497605ce16a93f9d8b",
+          "bytes": 4065
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-repeat-timing.json",
+          "sha": "5aba74e107401e9d69a611857ca7ea68e3300c57",
+          "bytes": 283
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/checks/receiver-native-cold-import.log",
+          "sha": "72bc14ff654d9a65b74a2355e74a79c016ee89f0",
+          "bytes": 3241
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/fixtures/PF_WindowFamilyActualOriginalSocket.tscn",
+          "sha": "c092635949ebd4c95741fa8e45f473ea86dc2722",
+          "bytes": 1637
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/fixtures/build_actual_native_frame_collision.gd",
+          "sha": "27de7cbf2655a446e44f6da42b626581f5a6b9dd",
+          "bytes": 954
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/fixtures/preflight_actual_window_socket.gd",
+          "sha": "48db497e2ea64d4c243fb363fe7101a442109138",
+          "bytes": 1697
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/fixtures/verify_window_family.gd",
+          "sha": "a1bbf87036ab00bdf81e1d3a66ce09f65ad62e00",
+          "bytes": 9170
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/source/build_window_family.py",
+          "sha": "83b6b73b4f270b5b18a83254c2227c9c65e277b5",
+          "bytes": 7718
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/source/build_window_family_pending_cross_fix.py",
+          "sha": "726391b1eb467ced44d6e61d42247d49159f7cb1",
+          "bytes": 7749
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/source/exact-existing-receiver-lock.json",
+          "sha": "f8dbdfaba58387c81ae89ba66ecdecd1f7a0d0d5",
+          "bytes": 2162
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/source/stage_window_family.py",
+          "sha": "1e6b7200bf6938846027df9c18840dbf9cd8c478",
+          "bytes": 2247
+        },
+        {
+          "path": "work/map001/supplemental/architecture/window-family-pilot-001/source/window-family-recipe.json",
+          "sha": "b0971387bdd2e175c89d3fa353f48ad6313a4f85",
+          "bytes": 1773
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/01/A-WINDOW_FRAME-007/r1-first-pass-cresswellarchedheadcasing/native/COL_URB_CresswellArchedHeadCasingActualFrame_007.tres",
+        "work/map001/assets/01/A-WINDOW_FRAME-007/r1-first-pass-cresswellarchedheadcasing/native/PF_URB_CresswellArchedHeadCasing_007.tscn",
+        "work/map001/assets/01/A-WINDOW_FRAME-007/r1-first-pass-cresswellarchedheadcasing/native/SM_URB_CresswellArchedHeadCasingFar_007.obj",
+        "work/map001/assets/01/A-WINDOW_FRAME-007/r1-first-pass-cresswellarchedheadcasing/native/SM_URB_CresswellArchedHeadCasingMountSeal_007.obj",
+        "work/map001/assets/01/A-WINDOW_FRAME-007/r1-first-pass-cresswellarchedheadcasing/native/SM_URB_CresswellArchedHeadCasingNear_007.obj",
+        "work/map001/assets/01/A-WINDOW_FRAME-007/r1-first-pass-cresswellarchedheadcasing/native/geometry.json",
+        "work/map001/supplemental/architecture/window-family-pilot-001/source/build_window_family.py",
+        "work/map001/supplemental/architecture/window-family-pilot-001/source/build_window_family_pending_cross_fix.py",
+        "work/map001/supplemental/architecture/window-family-pilot-001/source/exact-existing-receiver-lock.json",
+        "work/map001/supplemental/architecture/window-family-pilot-001/source/stage_window_family.py",
+        "work/map001/supplemental/architecture/window-family-pilot-001/source/window-family-recipe.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/01/A-WINDOW_FRAME-007/r1-first-pass-cresswellarchedheadcasing/native/PF_URB_CresswellArchedHeadCasing_007.tscn",
+        "work/map001/assets/01/A-WINDOW_FRAME-007/r1-first-pass-cresswellarchedheadcasing/native/SM_URB_CresswellArchedHeadCasingFar_007.obj",
+        "work/map001/assets/01/A-WINDOW_FRAME-007/r1-first-pass-cresswellarchedheadcasing/native/SM_URB_CresswellArchedHeadCasingMountSeal_007.obj",
+        "work/map001/assets/01/A-WINDOW_FRAME-007/r1-first-pass-cresswellarchedheadcasing/native/SM_URB_CresswellArchedHeadCasingNear_007.obj"
+      ],
+      "validation_proof": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-family-a.json",
+      "actual_scope": "337/337 repeated actual native frame geometry/socket, 17mm real rebate, correct open glazing apertures and misplacement controls; no glass/operation claim. Initial real geometry failure preserved and fixed.",
+      "source_provenance": "Exact existing native Holbeck source socket and registered original wood/coating/metal stock.",
+      "final_gate_status": "HELD: actual final graphical/independent whole rubric and applicable performance/receiver gates; source/native scope only.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "K-DETAIL_DAMAGE-001",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "b7914cb9ff7396b548f789001b3c80f269943d5b",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/03/K-DETAIL_DAMAGE-001/draft01/native/MAT_URB_Detail_SandstoneErodedGrain_001.tres",
+          "sha": "9d393249334f9de4d3199b74617719f21ffbce67",
+          "bytes": 1132
+        },
+        {
+          "path": "work/map001/assets/03/K-DETAIL_DAMAGE-001/draft01/native/PF_URB_Detail_SandstoneErodedGrain_MetricDataCoupon.tscn",
+          "sha": "abdb2dc3684e13f536488a7a402962be72ac4c21",
+          "bytes": 693
+        },
+        {
+          "path": "work/map001/assets/03/K-DETAIL_DAMAGE-001/draft01/native/SM_SandstoneErodedGrain_MetricDataCoupon.obj",
+          "sha": "dba28921a0b9777e166f905396dd9229dd15bf1c",
+          "bytes": 389
+        },
+        {
+          "path": "work/map001/assets/03/K-DETAIL_DAMAGE-001/draft01/native/textures/TEX_URB_SandstoneGrain_ValidRG_001.png",
+          "sha": "eaa8c06b3801a0fe3517551b236ff18d0a3dccb4",
+          "bytes": 74808
+        },
+        {
+          "path": "work/map001/assets/03/K-DETAIL_DAMAGE-001/draft01/native/SM_SandstoneErodedGrain_MetricDataCoupon.obj.import",
+          "sha": "2cf12f8b45e28e9deb2d2d90a45a680e7c3e6cc7",
+          "bytes": 916
+        },
+        {
+          "path": "work/map001/assets/03/K-DETAIL_DAMAGE-001/draft01/native/textures/TEX_URB_SandstoneGrain_ValidRG_001.png.import",
+          "sha": "c80c7e9adeac735769195a2e69a004eb452ead19",
+          "bytes": 1177
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/draft-recipes-and-frozen-gates.json",
+          "sha": "c38b61eb7c3a36de27c621d19057abd7bdbcf3a5",
+          "bytes": 11806
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/initial-authoring-record-metadata-error.txt",
+          "sha": "3894144ba45163eecfba1fc54fe5325bdcd243d9",
+          "bytes": 328
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-sandstone-normal-minimal-correction.json",
+          "sha": "fe76c4ccf6659d14a59c6041bdc1e513a488ec13",
+          "bytes": 10902
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-sandstone-normal-minimal-correction.log",
+          "sha": "e23df017da35c32b3c5a86400c68662a48eb9094",
+          "bytes": 76
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/derive_sandstone_normal_minimal_guard.py",
+          "sha": "3eb00151ecf53375a83fa307ecbf0262bee0c8b2",
+          "bytes": 2304
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/predeclared-sandstone-normal-invalid-guard.json",
+          "sha": "f957caf29910a6b56335a93c2be789d41ceb36c6",
+          "bytes": 8629
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-fifth-wave-detail-material-summary.json",
+          "sha": "a7319460deeb1160192d3b3ec3beeef3d96d4d68",
+          "bytes": 5151
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-independent-crop-role-precision.json",
+          "sha": "6bddcaafc80aacbd8e9c073acdf801a6bfa7bb99",
+          "bytes": 1337
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-independent-crop-role-precision.log",
+          "sha": "15e3c23671fbbdc120683a3a65d92d02e17be03f",
+          "bytes": 1262
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-initial-native-detail-import.log",
+          "sha": "cc4cdd6729b7dce66a08dccf7aee29d56152e16e",
+          "bytes": 5130
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-native-detail-material-roles.json",
+          "sha": "d7f9f90f66a5208e105e0e7dd2f50388c166bf35",
+          "bytes": 14865
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-native-detail-material-roles.log",
+          "sha": "053de3657cc3991aaec5f3273dce533fd48a4bef",
+          "bytes": 119
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-native-detail-material-roles_initial_aabb_proxy_failure.json",
+          "sha": "99293f07d9b052b0ccd856a5ea1a25738679038e",
+          "bytes": 13848
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-native-detail-material-roles_initial_aabb_proxy_failure.log",
+          "sha": "7956e14e415e396f3159598db7ace4f988386c18",
+          "bytes": 119
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-native-explicit-detail-policy-import.log",
+          "sha": "be7f983c62cb6df9ed78b14014ee4556bed0a49d",
+          "bytes": 4342
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/initial-import-sidecar-role-flags.json",
+          "sha": "f6f2ffd2e1322c4df9af12e8917ce01d8733539d",
+          "bytes": 16154
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/verify_actual_detail_material_roles.gd",
+          "sha": "5f9e0388ec31624e082686e946634bee26334738",
+          "bytes": 9082
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/verify_actual_detail_material_roles_initial_aabb_proxy_checker.gd",
+          "sha": "74d1f1c0250e51adf23f19fc781e1c3fb6214610",
+          "bytes": 8699
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/verify_independent_original_crop_roles.py",
+          "sha": "4f305ea9bf141b5b7eef7a320d883b778936529b",
+          "bytes": 3041
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/03/K-DETAIL_DAMAGE-001/draft01/native/MAT_URB_Detail_SandstoneErodedGrain_001.tres",
+        "work/map001/assets/03/K-DETAIL_DAMAGE-001/draft01/native/PF_URB_Detail_SandstoneErodedGrain_MetricDataCoupon.tscn",
+        "work/map001/assets/03/K-DETAIL_DAMAGE-001/draft01/native/SM_SandstoneErodedGrain_MetricDataCoupon.obj",
+        "work/map001/assets/03/K-DETAIL_DAMAGE-001/draft01/native/textures/TEX_URB_SandstoneGrain_ValidRG_001.png",
+        "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/draft-recipes-and-frozen-gates.json",
+        "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/derive_sandstone_normal_minimal_guard.py",
+        "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/predeclared-sandstone-normal-invalid-guard.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/03/K-DETAIL_DAMAGE-001/draft01/native/MAT_URB_Detail_SandstoneErodedGrain_001.tres"
+      ],
+      "validation_proof": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-native-detail-material-roles.json",
+      "actual_scope": "40/40 applicable native, 5/5 discrete RG guard. Strict original 34/37 planar proxy AABB pad difference retained; actual indexed vertex Z=0 independently; original photograph crop roles/physical UV scale and exact native import. Data coupons are not production 3D damage geometry.",
+      "source_provenance": "Actual exact licensed original photographs, historic source crops restored earlier, minimal separate corrected 44-pixel normal derivative; surface external face, not fracture core photo.",
+      "final_gate_status": "HELD: actual final graphical/independent whole rubric and applicable performance/receiver gates; source/native scope only.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "K-DETAIL_DAMAGE-002",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "b7914cb9ff7396b548f789001b3c80f269943d5b",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/03/K-DETAIL_DAMAGE-002/draft01/native/MAT_URB_Detail_AgedFiredClayFace_002.tres",
+          "sha": "3a1bd097a035067049aa75a8674017a620ecbf7b",
+          "bytes": 1050
+        },
+        {
+          "path": "work/map001/assets/03/K-DETAIL_DAMAGE-002/draft01/native/PF_URB_Detail_AgedFiredClayFace_MetricDataCoupon.tscn",
+          "sha": "7f7c037f3e65beab1f77d0576cf909e5daba9291",
+          "bytes": 684
+        },
+        {
+          "path": "work/map001/assets/03/K-DETAIL_DAMAGE-002/draft01/native/SM_AgedFiredClayFace_MetricDataCoupon.obj",
+          "sha": "ddc723541f619d582605bb1f093fcbbbe877d5da",
+          "bytes": 386
+        },
+        {
+          "path": "work/map001/assets/03/K-DETAIL_DAMAGE-002/draft01/native/SM_AgedFiredClayFace_MetricDataCoupon.obj.import",
+          "sha": "501dea016697d8de8f2f0f92dfe75a4505a9840b",
+          "bytes": 900
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/draft-recipes-and-frozen-gates.json",
+          "sha": "c38b61eb7c3a36de27c621d19057abd7bdbcf3a5",
+          "bytes": 11806
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/initial-authoring-record-metadata-error.txt",
+          "sha": "3894144ba45163eecfba1fc54fe5325bdcd243d9",
+          "bytes": 328
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-sandstone-normal-minimal-correction.json",
+          "sha": "fe76c4ccf6659d14a59c6041bdc1e513a488ec13",
+          "bytes": 10902
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-sandstone-normal-minimal-correction.log",
+          "sha": "e23df017da35c32b3c5a86400c68662a48eb9094",
+          "bytes": 76
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/derive_sandstone_normal_minimal_guard.py",
+          "sha": "3eb00151ecf53375a83fa307ecbf0262bee0c8b2",
+          "bytes": 2304
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/predeclared-sandstone-normal-invalid-guard.json",
+          "sha": "f957caf29910a6b56335a93c2be789d41ceb36c6",
+          "bytes": 8629
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-fifth-wave-detail-material-summary.json",
+          "sha": "a7319460deeb1160192d3b3ec3beeef3d96d4d68",
+          "bytes": 5151
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-independent-crop-role-precision.json",
+          "sha": "6bddcaafc80aacbd8e9c073acdf801a6bfa7bb99",
+          "bytes": 1337
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-independent-crop-role-precision.log",
+          "sha": "15e3c23671fbbdc120683a3a65d92d02e17be03f",
+          "bytes": 1262
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-initial-native-detail-import.log",
+          "sha": "cc4cdd6729b7dce66a08dccf7aee29d56152e16e",
+          "bytes": 5130
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-native-detail-material-roles.json",
+          "sha": "d7f9f90f66a5208e105e0e7dd2f50388c166bf35",
+          "bytes": 14865
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-native-detail-material-roles.log",
+          "sha": "053de3657cc3991aaec5f3273dce533fd48a4bef",
+          "bytes": 119
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-native-detail-material-roles_initial_aabb_proxy_failure.json",
+          "sha": "99293f07d9b052b0ccd856a5ea1a25738679038e",
+          "bytes": 13848
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-native-detail-material-roles_initial_aabb_proxy_failure.log",
+          "sha": "7956e14e415e396f3159598db7ace4f988386c18",
+          "bytes": 119
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-native-explicit-detail-policy-import.log",
+          "sha": "be7f983c62cb6df9ed78b14014ee4556bed0a49d",
+          "bytes": 4342
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/initial-import-sidecar-role-flags.json",
+          "sha": "f6f2ffd2e1322c4df9af12e8917ce01d8733539d",
+          "bytes": 16154
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/verify_actual_detail_material_roles.gd",
+          "sha": "5f9e0388ec31624e082686e946634bee26334738",
+          "bytes": 9082
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/verify_actual_detail_material_roles_initial_aabb_proxy_checker.gd",
+          "sha": "74d1f1c0250e51adf23f19fc781e1c3fb6214610",
+          "bytes": 8699
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/verify_independent_original_crop_roles.py",
+          "sha": "4f305ea9bf141b5b7eef7a320d883b778936529b",
+          "bytes": 3041
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/03/K-DETAIL_DAMAGE-002/draft01/native/MAT_URB_Detail_AgedFiredClayFace_002.tres",
+        "work/map001/assets/03/K-DETAIL_DAMAGE-002/draft01/native/PF_URB_Detail_AgedFiredClayFace_MetricDataCoupon.tscn",
+        "work/map001/assets/03/K-DETAIL_DAMAGE-002/draft01/native/SM_AgedFiredClayFace_MetricDataCoupon.obj",
+        "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/draft-recipes-and-frozen-gates.json",
+        "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/derive_sandstone_normal_minimal_guard.py",
+        "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/predeclared-sandstone-normal-invalid-guard.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/03/K-DETAIL_DAMAGE-002/draft01/native/MAT_URB_Detail_AgedFiredClayFace_002.tres"
+      ],
+      "validation_proof": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-native-detail-material-roles.json",
+      "actual_scope": "40/40 applicable native, 5/5 discrete RG guard. Strict original 34/37 planar proxy AABB pad difference retained; actual indexed vertex Z=0 independently; original photograph crop roles/physical UV scale and exact native import. Data coupons are not production 3D damage geometry.",
+      "source_provenance": "Actual exact licensed original photographs, historic source crops restored earlier, minimal separate corrected 44-pixel normal derivative; surface external face, not fracture core photo.",
+      "final_gate_status": "HELD: actual final graphical/independent whole rubric and applicable performance/receiver gates; source/native scope only.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "K-DETAIL_DAMAGE-003",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "b7914cb9ff7396b548f789001b3c80f269943d5b",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/03/K-DETAIL_DAMAGE-003/draft01/native/MAT_URB_Detail_WeatheredRoofCeramicFace_003.tres",
+          "sha": "623c175bc81b795e61504bbeef5f2f87700d0ca0",
+          "bytes": 1057
+        },
+        {
+          "path": "work/map001/assets/03/K-DETAIL_DAMAGE-003/draft01/native/PF_URB_Detail_WeatheredRoofCeramicFace_MetricDataCoupon.tscn",
+          "sha": "e874b866b3f100971854c569fe43b1576934f7df",
+          "bytes": 705
+        },
+        {
+          "path": "work/map001/assets/03/K-DETAIL_DAMAGE-003/draft01/native/SM_WeatheredRoofCeramicFace_MetricDataCoupon.obj",
+          "sha": "7bafcdbb38d84d4933be3acfd544ace6203fc988",
+          "bytes": 393
+        },
+        {
+          "path": "work/map001/assets/03/K-DETAIL_DAMAGE-003/draft01/native/SM_WeatheredRoofCeramicFace_MetricDataCoupon.obj.import",
+          "sha": "51c4b7fc72ddaea80636ca69f7646cadd4a6aa81",
+          "bytes": 936
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/draft-recipes-and-frozen-gates.json",
+          "sha": "c38b61eb7c3a36de27c621d19057abd7bdbcf3a5",
+          "bytes": 11806
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/initial-authoring-record-metadata-error.txt",
+          "sha": "3894144ba45163eecfba1fc54fe5325bdcd243d9",
+          "bytes": 328
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-sandstone-normal-minimal-correction.json",
+          "sha": "fe76c4ccf6659d14a59c6041bdc1e513a488ec13",
+          "bytes": 10902
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-sandstone-normal-minimal-correction.log",
+          "sha": "e23df017da35c32b3c5a86400c68662a48eb9094",
+          "bytes": 76
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/derive_sandstone_normal_minimal_guard.py",
+          "sha": "3eb00151ecf53375a83fa307ecbf0262bee0c8b2",
+          "bytes": 2304
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/predeclared-sandstone-normal-invalid-guard.json",
+          "sha": "f957caf29910a6b56335a93c2be789d41ceb36c6",
+          "bytes": 8629
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-fifth-wave-detail-material-summary.json",
+          "sha": "a7319460deeb1160192d3b3ec3beeef3d96d4d68",
+          "bytes": 5151
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-independent-crop-role-precision.json",
+          "sha": "6bddcaafc80aacbd8e9c073acdf801a6bfa7bb99",
+          "bytes": 1337
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-independent-crop-role-precision.log",
+          "sha": "15e3c23671fbbdc120683a3a65d92d02e17be03f",
+          "bytes": 1262
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-initial-native-detail-import.log",
+          "sha": "cc4cdd6729b7dce66a08dccf7aee29d56152e16e",
+          "bytes": 5130
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-native-detail-material-roles.json",
+          "sha": "d7f9f90f66a5208e105e0e7dd2f50388c166bf35",
+          "bytes": 14865
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-native-detail-material-roles.log",
+          "sha": "053de3657cc3991aaec5f3273dce533fd48a4bef",
+          "bytes": 119
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-native-detail-material-roles_initial_aabb_proxy_failure.json",
+          "sha": "99293f07d9b052b0ccd856a5ea1a25738679038e",
+          "bytes": 13848
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-native-detail-material-roles_initial_aabb_proxy_failure.log",
+          "sha": "7956e14e415e396f3159598db7ace4f988386c18",
+          "bytes": 119
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-native-explicit-detail-policy-import.log",
+          "sha": "be7f983c62cb6df9ed78b14014ee4556bed0a49d",
+          "bytes": 4342
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/initial-import-sidecar-role-flags.json",
+          "sha": "f6f2ffd2e1322c4df9af12e8917ce01d8733539d",
+          "bytes": 16154
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/verify_actual_detail_material_roles.gd",
+          "sha": "5f9e0388ec31624e082686e946634bee26334738",
+          "bytes": 9082
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/verify_actual_detail_material_roles_initial_aabb_proxy_checker.gd",
+          "sha": "74d1f1c0250e51adf23f19fc781e1c3fb6214610",
+          "bytes": 8699
+        },
+        {
+          "path": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/verify_independent_original_crop_roles.py",
+          "sha": "4f305ea9bf141b5b7eef7a320d883b778936529b",
+          "bytes": 3041
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/03/K-DETAIL_DAMAGE-003/draft01/native/MAT_URB_Detail_WeatheredRoofCeramicFace_003.tres",
+        "work/map001/assets/03/K-DETAIL_DAMAGE-003/draft01/native/PF_URB_Detail_WeatheredRoofCeramicFace_MetricDataCoupon.tscn",
+        "work/map001/assets/03/K-DETAIL_DAMAGE-003/draft01/native/SM_WeatheredRoofCeramicFace_MetricDataCoupon.obj",
+        "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/draft-recipes-and-frozen-gates.json",
+        "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/derive_sandstone_normal_minimal_guard.py",
+        "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/predeclared-sandstone-normal-invalid-guard.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/03/K-DETAIL_DAMAGE-003/draft01/native/MAT_URB_Detail_WeatheredRoofCeramicFace_003.tres"
+      ],
+      "validation_proof": "work/map001/production/validation/detail-damage-materials-fifth-wave-1230/actual-native-detail-material-roles.json",
+      "actual_scope": "40/40 applicable native, 5/5 discrete RG guard. Strict original 34/37 planar proxy AABB pad difference retained; actual indexed vertex Z=0 independently; original photograph crop roles/physical UV scale and exact native import. Data coupons are not production 3D damage geometry.",
+      "source_provenance": "Actual exact licensed original photographs, historic source crops restored earlier, minimal separate corrected 44-pixel normal derivative; surface external face, not fracture core photo.",
+      "final_gate_status": "HELD: actual final graphical/independent whole rubric and applicable performance/receiver gates; source/native scope only.",
       "visual_quality_score": null,
       "preview_paths": [],
       "integrated": false

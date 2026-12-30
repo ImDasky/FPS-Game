@@ -2402,7 +2402,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -2421,9 +2421,33 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:23Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "337/337 repeated actual native frame geometry/socket, 17mm real rebate, correct open glazing apertures and misplacement controls; no glass/operation claim. Initial real geometry failure preserved and fixed. Exact source checkpoint 12d3cc76a0fbaac67eee4f29fd0874e7bfcf1e5a"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-WINDOW_FRAME-005/r1-first-pass-wellingforddeeppicturecasing/native/COL_URB_WellingfordDeepPictureCasingActualFrame_005.tres",
+      "work/map001/assets/01/A-WINDOW_FRAME-005/r1-first-pass-wellingforddeeppicturecasing/native/PF_URB_WellingfordDeepPictureCasing_005.tscn",
+      "work/map001/assets/01/A-WINDOW_FRAME-005/r1-first-pass-wellingforddeeppicturecasing/native/SM_URB_WellingfordDeepPictureCasingFar_005.obj",
+      "work/map001/assets/01/A-WINDOW_FRAME-005/r1-first-pass-wellingforddeeppicturecasing/native/SM_URB_WellingfordDeepPictureCasingMountSeal_005.obj",
+      "work/map001/assets/01/A-WINDOW_FRAME-005/r1-first-pass-wellingforddeeppicturecasing/native/SM_URB_WellingfordDeepPictureCasingNear_005.obj",
+      "work/map001/assets/01/A-WINDOW_FRAME-005/r1-first-pass-wellingforddeeppicturecasing/native/geometry.json",
+      "work/map001/supplemental/architecture/window-family-pilot-001/source/build_window_family.py",
+      "work/map001/supplemental/architecture/window-family-pilot-001/source/build_window_family_pending_cross_fix.py",
+      "work/map001/supplemental/architecture/window-family-pilot-001/source/exact-existing-receiver-lock.json",
+      "work/map001/supplemental/architecture/window-family-pilot-001/source/stage_window_family.py",
+      "work/map001/supplemental/architecture/window-family-pilot-001/source/window-family-recipe.json"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-WINDOW_FRAME-005/r1-first-pass-wellingforddeeppicturecasing/native/PF_URB_WellingfordDeepPictureCasing_005.tscn",
+      "work/map001/assets/01/A-WINDOW_FRAME-005/r1-first-pass-wellingforddeeppicturecasing/native/SM_URB_WellingfordDeepPictureCasingFar_005.obj",
+      "work/map001/assets/01/A-WINDOW_FRAME-005/r1-first-pass-wellingforddeeppicturecasing/native/SM_URB_WellingfordDeepPictureCasingMountSeal_005.obj",
+      "work/map001/assets/01/A-WINDOW_FRAME-005/r1-first-pass-wellingforddeeppicturecasing/native/SM_URB_WellingfordDeepPictureCasingNear_005.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -2434,13 +2458,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "12d3cc76a0fbaac67eee4f29fd0874e7bfcf1e5a",
+    "licensing_provenance": "Exact existing native Holbeck source socket and registered original wood/coating/metal stock.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-family-a.json",
+      "source_commit": "12d3cc76a0fbaac67eee4f29fd0874e7bfcf1e5a",
+      "final_gate_status": "HELD: actual final graphical/independent whole rubric and applicable performance/receiver gates; source/native scope only.",
+      "integrated": false
+    }
   },
   {
     "id": "A-WINDOW_FRAME-006",
@@ -2458,7 +2489,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -2477,9 +2508,33 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:23Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "337/337 repeated actual native frame geometry/socket, 17mm real rebate, correct open glazing apertures and misplacement controls; no glass/operation claim. Initial real geometry failure preserved and fixed. Exact source checkpoint 12d3cc76a0fbaac67eee4f29fd0874e7bfcf1e5a"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-WINDOW_FRAME-006/r1-first-pass-bramblegatefourlightfixedgrid/native/COL_URB_BramblegateFourLightFixedGridActualFrame_006.tres",
+      "work/map001/assets/01/A-WINDOW_FRAME-006/r1-first-pass-bramblegatefourlightfixedgrid/native/PF_URB_BramblegateFourLightFixedGrid_006.tscn",
+      "work/map001/assets/01/A-WINDOW_FRAME-006/r1-first-pass-bramblegatefourlightfixedgrid/native/SM_URB_BramblegateFourLightFixedGridFar_006.obj",
+      "work/map001/assets/01/A-WINDOW_FRAME-006/r1-first-pass-bramblegatefourlightfixedgrid/native/SM_URB_BramblegateFourLightFixedGridMountSeal_006.obj",
+      "work/map001/assets/01/A-WINDOW_FRAME-006/r1-first-pass-bramblegatefourlightfixedgrid/native/SM_URB_BramblegateFourLightFixedGridNear_006.obj",
+      "work/map001/assets/01/A-WINDOW_FRAME-006/r1-first-pass-bramblegatefourlightfixedgrid/native/geometry.json",
+      "work/map001/supplemental/architecture/window-family-pilot-001/source/build_window_family.py",
+      "work/map001/supplemental/architecture/window-family-pilot-001/source/build_window_family_pending_cross_fix.py",
+      "work/map001/supplemental/architecture/window-family-pilot-001/source/exact-existing-receiver-lock.json",
+      "work/map001/supplemental/architecture/window-family-pilot-001/source/stage_window_family.py",
+      "work/map001/supplemental/architecture/window-family-pilot-001/source/window-family-recipe.json"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-WINDOW_FRAME-006/r1-first-pass-bramblegatefourlightfixedgrid/native/PF_URB_BramblegateFourLightFixedGrid_006.tscn",
+      "work/map001/assets/01/A-WINDOW_FRAME-006/r1-first-pass-bramblegatefourlightfixedgrid/native/SM_URB_BramblegateFourLightFixedGridFar_006.obj",
+      "work/map001/assets/01/A-WINDOW_FRAME-006/r1-first-pass-bramblegatefourlightfixedgrid/native/SM_URB_BramblegateFourLightFixedGridMountSeal_006.obj",
+      "work/map001/assets/01/A-WINDOW_FRAME-006/r1-first-pass-bramblegatefourlightfixedgrid/native/SM_URB_BramblegateFourLightFixedGridNear_006.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -2490,13 +2545,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "12d3cc76a0fbaac67eee4f29fd0874e7bfcf1e5a",
+    "licensing_provenance": "Exact existing native Holbeck source socket and registered original wood/coating/metal stock.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-family-a.json",
+      "source_commit": "12d3cc76a0fbaac67eee4f29fd0874e7bfcf1e5a",
+      "final_gate_status": "HELD: actual final graphical/independent whole rubric and applicable performance/receiver gates; source/native scope only.",
+      "integrated": false
+    }
   },
   {
     "id": "A-WINDOW_FRAME-007",
@@ -2514,7 +2576,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -2533,9 +2595,33 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:23Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "337/337 repeated actual native frame geometry/socket, 17mm real rebate, correct open glazing apertures and misplacement controls; no glass/operation claim. Initial real geometry failure preserved and fixed. Exact source checkpoint 12d3cc76a0fbaac67eee4f29fd0874e7bfcf1e5a"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-WINDOW_FRAME-007/r1-first-pass-cresswellarchedheadcasing/native/COL_URB_CresswellArchedHeadCasingActualFrame_007.tres",
+      "work/map001/assets/01/A-WINDOW_FRAME-007/r1-first-pass-cresswellarchedheadcasing/native/PF_URB_CresswellArchedHeadCasing_007.tscn",
+      "work/map001/assets/01/A-WINDOW_FRAME-007/r1-first-pass-cresswellarchedheadcasing/native/SM_URB_CresswellArchedHeadCasingFar_007.obj",
+      "work/map001/assets/01/A-WINDOW_FRAME-007/r1-first-pass-cresswellarchedheadcasing/native/SM_URB_CresswellArchedHeadCasingMountSeal_007.obj",
+      "work/map001/assets/01/A-WINDOW_FRAME-007/r1-first-pass-cresswellarchedheadcasing/native/SM_URB_CresswellArchedHeadCasingNear_007.obj",
+      "work/map001/assets/01/A-WINDOW_FRAME-007/r1-first-pass-cresswellarchedheadcasing/native/geometry.json",
+      "work/map001/supplemental/architecture/window-family-pilot-001/source/build_window_family.py",
+      "work/map001/supplemental/architecture/window-family-pilot-001/source/build_window_family_pending_cross_fix.py",
+      "work/map001/supplemental/architecture/window-family-pilot-001/source/exact-existing-receiver-lock.json",
+      "work/map001/supplemental/architecture/window-family-pilot-001/source/stage_window_family.py",
+      "work/map001/supplemental/architecture/window-family-pilot-001/source/window-family-recipe.json"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-WINDOW_FRAME-007/r1-first-pass-cresswellarchedheadcasing/native/PF_URB_CresswellArchedHeadCasing_007.tscn",
+      "work/map001/assets/01/A-WINDOW_FRAME-007/r1-first-pass-cresswellarchedheadcasing/native/SM_URB_CresswellArchedHeadCasingFar_007.obj",
+      "work/map001/assets/01/A-WINDOW_FRAME-007/r1-first-pass-cresswellarchedheadcasing/native/SM_URB_CresswellArchedHeadCasingMountSeal_007.obj",
+      "work/map001/assets/01/A-WINDOW_FRAME-007/r1-first-pass-cresswellarchedheadcasing/native/SM_URB_CresswellArchedHeadCasingNear_007.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -2546,13 +2632,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "12d3cc76a0fbaac67eee4f29fd0874e7bfcf1e5a",
+    "licensing_provenance": "Exact existing native Holbeck source socket and registered original wood/coating/metal stock.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/window-family-pilot-001/checks/native-family-a.json",
+      "source_commit": "12d3cc76a0fbaac67eee4f29fd0874e7bfcf1e5a",
+      "final_gate_status": "HELD: actual final graphical/independent whole rubric and applicable performance/receiver gates; source/native scope only.",
+      "integrated": false
+    }
   },
   {
     "id": "A-WINDOW_FRAME-008",
