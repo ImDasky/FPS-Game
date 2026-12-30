@@ -1,0 +1,6 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://PF_Map001_CivicFrontageInteriorBenchmark001.tscn" id="held"]
+[ext_resource type="Script" path="res://frontage-placement-alternative/apply_two_actual_clearance_placements.gd" id="move"]
+[node name="CivicFrontageInteriorPlacementAlternative001" instance=ExtResource("held")]
+script = ExtResource("move")
+metadata/scope="Detached separate placement-only alternative; original held fixture source, original receiver, actual art geometry and source collider unchanged, no live layout modification."

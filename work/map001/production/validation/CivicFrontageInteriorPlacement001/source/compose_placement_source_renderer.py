@@ -1,0 +1,11 @@
+from pathlib import Path
+import sys,hashlib
+q,old=map(Path,sys.argv[1:]);p=old/'tests/photograph_actual_inner_context.py';assert hashlib.sha256(p.read_bytes()).hexdigest()=='b60bb910a4b4a7dd951f625ea34cc096e425962bafcf0a45566343577444fe55';s=p.read_text()
+s=s.replace("data,host,q,archive=map(lambda p:Path(p).resolve(),sys.argv[sys.argv.index('--')+1:]);out=q/'previews';out.mkdir(exist_ok=True)","data,host,q,archive,oldq=map(lambda p:Path(p).resolve(),sys.argv[sys.argv.index('--')+1:]);out=q/'previews';out.mkdir(exist_ok=True)",1)
+s=s.replace("q/'source/actual-inner-context-source-lock.json'","oldq/'source/actual-inner-context-source-lock.json'",1)
+s=s.replace("assert validation['status']=='HOLD' and validation['checks_passed']==1111 and validation['failures']==['actual original 6mm fixed sidelights front/back','actual transformed original six capsule crossing 2.31 true'],validation","assert validation['status']=='PASS' and validation['checks_passed']==1139 and not validation['failures'],validation\nassert j['cameras']==json.loads((oldq/'evidence/actual-native-geometry-manifest.json').read_text())['cameras']\nfor k,v in json.loads((q/'source/exact-detached-placement-lock.json').read_text())['new_unique_reference_text_pins'].items():assert sha(host/k)==v['sha256']",1)
+s=s.replace("for context in [False,True]:","for context in [True]:",1)
+s=s.replace("fn=view+('-actual-inner-room'if context else'-original-frontage-only')+'.jpg'","fn=view+'-actual-placement-clearance-alternative.jpg'",1)
+s=s.replace("FRONTAGE_INNER_REAL_SOURCE","FRONTAGE_PLACEMENT_ALT_SOURCE",1)
+s=s.replace("Same exact original composed frontage baseline; matched control hides only original inner room placements. Full native gate HOLD: bin occludes three sidelights and existing Marshfold causes eight outward capsule wall contacts; these failures retained. No source body or collision alteration.","Exact original held inner-room matched camera/lighting unchanged. Only actual bin and paired Marshfold instance positions moved in detached alternative. Native clearance now passes original full gates without exceptions; previous source room strict 15 failures remain separate, no whole approval. Reference held controls are existing actual prior source frame images, not rerendered.",1)
+(q/'tests/photograph_actual_placement_alternative.py').write_text(s)
