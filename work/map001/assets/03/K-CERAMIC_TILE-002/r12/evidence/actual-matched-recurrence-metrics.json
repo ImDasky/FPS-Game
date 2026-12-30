@@ -1,0 +1,85 @@
+{
+  "scope": "Actual source geometry, actual original/variant optical PBR CPU captures (final JPEG). Camera exact captured baseline. No whole-asset or GPU performance claim. Strong mask remains inside tile, original geometry and source channels unchanged. 101 extremely faint alpha texels are within measured 12mm shoulder band in X, at most 7/255; no strong patch on joint.",
+  "mask_joint_clearance": {
+    "x": {
+      "min_distance_mm_nonzero": 9.931640625,
+      "min_distance_mm_alpha_ge128": 18.759765625,
+      "min_distance_mm_alpha_ge220": 28.69140625,
+      "nonzero_in_12mm_center_band_count": 101,
+      "max_alpha_in_12mm_center_band": 7
+    },
+    "z": {
+      "min_distance_mm_nonzero": 23.15389479908913,
+      "min_distance_mm_alpha_ge128": 36.41588640133773,
+      "min_distance_mm_alpha_ge220": 46.34567458010997,
+      "nonzero_in_12mm_center_band_count": 0,
+      "max_alpha_in_12mm_center_band": 0
+    }
+  },
+  "actual_locked_overhead_rcore_pixels": [
+    {
+      "period": [
+        0,
+        0
+      ],
+      "observed_sample_center_px": [
+        277.69707679748535,
+        183.49908638000488
+      ],
+      "selected_alternate_period": false,
+      "pixel_count": 202,
+      "source_original_render_mean_red": 53.82673267326733,
+      "variant_render_mean_red": 53.82673267326733,
+      "matched_core_rgb_difference_max": 0.0
+    },
+    {
+      "period": [
+        1,
+        0
+      ],
+      "observed_sample_center_px": [
+        543.4236392974854,
+        183.49908638000488
+      ],
+      "selected_alternate_period": true,
+      "pixel_count": 208,
+      "source_original_render_mean_red": 53.76442307692308,
+      "variant_render_mean_red": 64.7548076923077,
+      "matched_core_rgb_difference_max": 11.333333333333334
+    },
+    {
+      "period": [
+        0,
+        1
+      ],
+      "observed_sample_center_px": [
+        277.69707679748535,
+        449.2256488800049
+      ],
+      "selected_alternate_period": true,
+      "pixel_count": 202,
+      "source_original_render_mean_red": 53.08910891089109,
+      "variant_render_mean_red": 63.539603960396036,
+      "matched_core_rgb_difference_max": 13.0
+    },
+    {
+      "period": [
+        1,
+        1
+      ],
+      "observed_sample_center_px": [
+        543.4236392974854,
+        449.2256488800049
+      ],
+      "selected_alternate_period": true,
+      "pixel_count": 201,
+      "source_original_render_mean_red": 53.149253731343286,
+      "variant_render_mean_red": 64.38308457711443,
+      "matched_core_rgb_difference_max": 11.333333333333334
+    }
+  ],
+  "image_difference_mean_rgb_code_units": 0.01585201982027379,
+  "image_difference_fraction_ge4": 0.0009649785840262031,
+  "image_difference_max_rgb_average": 13.0,
+  "local_visual_review": "Near zoom reveals a real shoe-tread print inside the stained tile. Low-frequency optical correction suppresses broad dark mass but leaves authentic tread detail and some halo. Do not claim recurrence eliminated or a different physical material."
+}

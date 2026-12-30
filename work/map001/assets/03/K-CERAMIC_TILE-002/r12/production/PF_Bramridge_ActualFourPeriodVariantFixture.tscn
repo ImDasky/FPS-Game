@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="../../r1/production/PF_Bramridge_OpticalTierFloorPeriod.tscn" id="orig"]
+[ext_resource type="PackedScene" path="PF_Bramridge_AlternateCleanTilePeriod.tscn" id="clean"]
+
+[node name="BramridgeActualFourPeriodVariantFixture" type="Node3D"]
+metadata/inspection_only = true
+
+[node name="Period00" parent="." instance=ExtResource("orig")]
+position = Vector3(0.0, 0, 0.0)
+
+[node name="Period10" parent="." instance=ExtResource("clean")]
+position = Vector3(2.26, 0, 0.0)
+
+[node name="Period01" parent="." instance=ExtResource("clean")]
+position = Vector3(0.0, 0, 2.26)
+
+[node name="Period11" parent="." instance=ExtResource("clean")]
+position = Vector3(2.26, 0, 2.26)
