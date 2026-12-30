@@ -1,0 +1,31 @@
+{
+  "scope": "Dense numerical evaluation of independently transcribed analytic source shader masks; no image output or native GPU claim",
+  "sample_count_per_mask": 1562500,
+  "spacing_m": 0.002,
+  "area_m2": [
+    1.824015,
+    0.3866025333500284
+  ],
+  "components": [
+    3,
+    1
+  ],
+  "intersection_over_union": 0.16368437232846367,
+  "rotated_comparison_max": 8.315570454442422e-14,
+  "checks": {
+    "crosswalk_three_components": true,
+    "crosswalk_expected_area_2pct": true,
+    "arrow_single_component": true,
+    "arrow_distinct_area": true,
+    "distinct_geometry_not_recolor": true,
+    "crossing_bar_centers": true,
+    "crossing_gap": true,
+    "arrow_shaft_vs_head": true,
+    "unknown_mode_zero_negative": true,
+    "out_of_domain_center_negative": true,
+    "no_mask_at_fixture_border": true,
+    "rotation_preserves_area_and_rotates_footprint": true
+  },
+  "pass_count": 12,
+  "count": 12
+}
