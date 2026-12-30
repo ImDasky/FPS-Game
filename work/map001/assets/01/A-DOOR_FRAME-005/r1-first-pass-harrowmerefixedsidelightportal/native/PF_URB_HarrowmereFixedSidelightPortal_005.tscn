@@ -1,0 +1,39 @@
+[gd_scene format=3]
+[ext_resource type="Mesh" path="SM_URB_HarrowmereFixedSidelightPortalNear_005.obj" id="Near"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Powder.tres" id="MNear"]
+[ext_resource type="Mesh" path="SM_URB_HarrowmereFixedSidelightPortalFar_005.obj" id="Far"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Powder.tres" id="MFar"]
+[ext_resource type="Shape3D" path="COL_URB_HarrowmereFixedSidelightPortalFar_005.tres" id="CFar"]
+[ext_resource type="Mesh" path="SM_URB_HarrowmereFixedSidelightPortalPane_005.obj" id="Pane"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-WALL-006/MAT_URB_SeatedCommercialGlass_006.tres" id="MPane"]
+[ext_resource type="Shape3D" path="COL_URB_HarrowmereFixedSidelightPortalPane_005.tres" id="CPane"]
+[ext_resource type="Mesh" path="SM_URB_HarrowmereFixedSidelightPortalSeal_005.obj" id="Seal"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Buffer.tres" id="MSeal"]
+[ext_resource type="Shape3D" path="COL_URB_HarrowmereFixedSidelightPortalSeal_005.tres" id="CSeal"]
+[node name="HarrowmereFixedSidelightPortal" type="Node3D"]
+metadata/id = "A-DOOR_FRAME-005"
+metadata/datum = "Lower-left finished floor of exact 1.248m by 2.224m rough doorway; +Z toward original storefront front."
+metadata/role = "Asymmetric commercial portal with a physically separate fixed narrow sidelight, dimensional mullion and bottom kick panel. Real 6mm static glass and edge gasket; leaves central 890mm nominal open portal. No operable door or glass breakability."
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near")
+material_override = ExtResource("MNear")
+visibility_range_end = 12.0
+[node name="Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far")
+material_override = ExtResource("MFar")
+visibility_range_begin = 12.0
+[node name="Pane" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Pane")
+material_override = ExtResource("MPane")
+[node name="Seal" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Seal")
+material_override = ExtResource("MSeal")
+[node name="ActualShapeCollision" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="Far" type="CollisionShape3D" parent="ActualShapeCollision"]
+shape = ExtResource("CFar")
+[node name="Pane" type="CollisionShape3D" parent="ActualShapeCollision"]
+shape = ExtResource("CPane")
+[node name="Seal" type="CollisionShape3D" parent="ActualShapeCollision"]
+shape = ExtResource("CSeal")

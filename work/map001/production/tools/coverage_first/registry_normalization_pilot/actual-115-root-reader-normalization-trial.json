@@ -1,0 +1,103 @@
+{
+  "scope": "Metadata-only pinned snapshot transition and explicit root reader local trial. No canonical or asset state change.",
+  "source_commit": "6f11d3e2b6bcde3a19edd5f709aa4c0f71c8abae",
+  "target_expanded_git_blob": "982f66a257e9762dc5b88dc484a2a5dec65eec9b",
+  "target_source_index_git_blob": "46c36fdb4b4f7901977054194ae47fcf2c4b8c38",
+  "target_snapshot_receipt_git_blob": "4637b550ba23143a9b6d9793414bf98079d91fe9",
+  "target_normalized_manifest_git_blob": "3451da852fbbbf56d6945341dad5da5990329dce",
+  "actual_verify_both_and_normalized_only_identical_raw_bytes": 997289,
+  "actual_current_legacy_materialization_exact": true,
+  "actual_report_summary": {
+    "new_verified_editable_native_candidates": 115,
+    "actual_revision_required": 5,
+    "new_integrated": 0,
+    "new_fully_accepted": 0,
+    "canonical_status_counts": {
+      "VALIDATING": 110,
+      "REVISION_REQUIRED": 5
+    },
+    "as_of": "2026-12-30T19:59Z"
+  },
+  "actual_index_fields_match": true,
+  "all_original_inputs_untouched": true,
+  "actual_target_full_snapshot": {
+    "active_files": 293,
+    "total_bytes": 539536,
+    "largest_shard": [
+      5193,
+      "paths/19.json"
+    ],
+    "receipt_bytes": 1470,
+    "expanded_bytes": 997289,
+    "counts": {
+      "assets": 115,
+      "families": 49,
+      "unique_paths": 1565,
+      "unique_receipts": 1559,
+      "expanded_receipt_occurrences": 2951
+    }
+  },
+  "actual_historical_changed_only_trial": {
+    "old_snapshot_count": 106,
+    "old_expanded_git_blob": "4f1d793be92a2f476bed072bf78a2375fdc1d7d2",
+    "target_snapshot_count": 115,
+    "patch_bytes": 85942,
+    "exact_new_or_updated_record_count": 9,
+    "logical_changed_or_new_shards": 129,
+    "logical_unchanged_shards": 164,
+    "logical_retired_metadata_paths": [],
+    "logical_changed_or_new_bytes": 369279,
+    "logical_incremental_reduction_fraction_if_prior_actually_published_and_only_shards_written": 0.6297171632295152,
+    "actual_patch_equals_exact_fresh_direct_pack": true,
+    "first_publication_must_publish_every_active_target_shard_if_old_not_published": true,
+    "no_net_saving_claim_if_expanded_also_written": true
+  },
+  "negative_controls": [
+    {
+      "control": "wrong receipt Git identity",
+      "rejected": true,
+      "observed": "registry does not match independently pinned expected Git blob"
+    },
+    {
+      "control": "old normalized manifest under new receipt",
+      "rejected": true,
+      "observed": "snapshot body identity mismatch"
+    },
+    {
+      "control": "old normalized shard set under new receipt",
+      "rejected": true,
+      "observed": "snapshot body identity mismatch"
+    },
+    {
+      "control": "old legacy compatibility body no fallback",
+      "rejected": true,
+      "observed": "compatibility snapshot stale/different"
+    },
+    {
+      "control": "old index with own valid prior Git pin",
+      "rejected": true,
+      "observed": "index/actual draft report mismatch new_verified_editable_native_candidates"
+    },
+    {
+      "control": "missing active shard",
+      "rejected": true,
+      "observed": "[Errno 2] No such file or directory: 'integration-1229/registry-normalization-scratch/latest115-negative-missing-active/assets/A-ARCHITECTURAL_TRIM-004.json'"
+    },
+    {
+      "control": "noncanonical extra ignored field in actual active shard",
+      "rejected": true,
+      "observed": "noncanonical active normalized shard assets/A-ARCHITECTURAL_TRIM-004.json"
+    },
+    {
+      "control": "legacy output refuses overwrite",
+      "rejected": true,
+      "observed": "[Errno 17] File exists: 'integration-1229/registry-normalization-scratch/latest115-root-legacy-projection.json'"
+    },
+    {
+      "control": "normalized mode cannot mix expanded",
+      "rejected": true,
+      "observed": "expanded input must exist only for verify-both"
+    }
+  ],
+  "known_root_reader_contract_only": "Inherited canonical expanded pointer retained. Existing category manifests and validators unchanged; actual coherent remote publication and readback root-managed."
+}

@@ -1,0 +1,193 @@
+{
+  "scope": "Separately named diagnostic: float64 ray against actual decoded native triangles, plus before/after PhysicsServer consistency.\nFrozen gates: authored physical x=-0.25mm \u00b10.01mm (unchanged actual receiver), wrong physical delta=20mm \u00b10.01mm,\nactual source/transform and original/restored physics hit equality within 0.01mm. Does not supersede original 0.05mm PhysicsServer absolute failed checks.\n",
+  "checks": {
+    "A-DOOR_FRAME-003 Near": {
+      "checks": {
+        "before": {
+          "native_direct_x_m": -0.0002999532551053452,
+          "expected_x_m": -0.00025,
+          "direct_abs_error_m": 4.99532551053452e-05,
+          "physics_x_m": -0.0003000030517599228,
+          "actual_physics_minus_native_m": -4.979665457760518e-08,
+          "direct_pass": false
+        },
+        "wrong": {
+          "native_direct_x_m": 0.019700027671414766,
+          "expected_x_m": 0.01975,
+          "direct_abs_error_m": 4.997232858523423e-05,
+          "physics_x_m": 0.01969997787476019,
+          "actual_physics_minus_native_m": -4.979665457760518e-08,
+          "direct_pass": false
+        },
+        "restored": {
+          "native_direct_x_m": -0.0002999532551053452,
+          "expected_x_m": -0.00025,
+          "direct_abs_error_m": 4.99532551053452e-05,
+          "physics_x_m": -0.0003000030517599228,
+          "actual_physics_minus_native_m": -4.979665457760518e-08,
+          "direct_pass": false
+        }
+      },
+      "before_restored_same_pass": true,
+      "pass": false
+    },
+    "A-DOOR_FRAME-003 Far": {
+      "checks": {
+        "before": {
+          "native_direct_x_m": -0.0002999532551053452,
+          "expected_x_m": -0.00025,
+          "direct_abs_error_m": 4.99532551053452e-05,
+          "physics_x_m": -0.0003000030517599228,
+          "actual_physics_minus_native_m": -4.979665457760518e-08,
+          "direct_pass": false
+        },
+        "wrong": {
+          "native_direct_x_m": 0.019700027671414766,
+          "expected_x_m": 0.01975,
+          "direct_abs_error_m": 4.997232858523423e-05,
+          "physics_x_m": 0.01969997787476019,
+          "actual_physics_minus_native_m": -4.979665457760518e-08,
+          "direct_pass": false
+        },
+        "restored": {
+          "native_direct_x_m": -0.0002999532551053452,
+          "expected_x_m": -0.00025,
+          "direct_abs_error_m": 4.99532551053452e-05,
+          "physics_x_m": -0.0003000030517599228,
+          "actual_physics_minus_native_m": -4.979665457760518e-08,
+          "direct_pass": false
+        }
+      },
+      "before_restored_same_pass": true,
+      "pass": false
+    },
+    "A-DOOR_FRAME-004 Near": {
+      "checks": {
+        "before": {
+          "native_direct_x_m": -0.00030054930154577164,
+          "expected_x_m": -0.00025,
+          "direct_abs_error_m": 5.0549301545771636e-05,
+          "physics_x_m": -0.0003000030518016672,
+          "actual_physics_minus_native_m": 5.462497441044434e-07,
+          "direct_pass": false
+        },
+        "wrong": {
+          "native_direct_x_m": 0.019699908462154525,
+          "expected_x_m": 0.01975,
+          "direct_abs_error_m": 5.0091537845475126e-05,
+          "physics_x_m": 0.01970045471189863,
+          "actual_physics_minus_native_m": 5.462497441044434e-07,
+          "direct_pass": false
+        },
+        "restored": {
+          "native_direct_x_m": -0.00030054930154577164,
+          "expected_x_m": -0.00025,
+          "direct_abs_error_m": 5.0549301545771636e-05,
+          "physics_x_m": -0.0003000030518016672,
+          "actual_physics_minus_native_m": 5.462497441044434e-07,
+          "direct_pass": false
+        }
+      },
+      "before_restored_same_pass": true,
+      "pass": false
+    },
+    "A-DOOR_FRAME-004 Far": {
+      "checks": {
+        "before": {
+          "native_direct_x_m": -0.00030054930154577164,
+          "expected_x_m": -0.00025,
+          "direct_abs_error_m": 5.0549301545771636e-05,
+          "physics_x_m": -0.0003000030518016672,
+          "actual_physics_minus_native_m": 5.462497441044434e-07,
+          "direct_pass": false
+        },
+        "wrong": {
+          "native_direct_x_m": 0.019699908462154525,
+          "expected_x_m": 0.01975,
+          "direct_abs_error_m": 5.0091537845475126e-05,
+          "physics_x_m": 0.01970045471189863,
+          "actual_physics_minus_native_m": 5.462497441044434e-07,
+          "direct_pass": false
+        },
+        "restored": {
+          "native_direct_x_m": -0.00030054930154577164,
+          "expected_x_m": -0.00025,
+          "direct_abs_error_m": 5.0549301545771636e-05,
+          "physics_x_m": -0.0003000030518016672,
+          "actual_physics_minus_native_m": 5.462497441044434e-07,
+          "direct_pass": false
+        }
+      },
+      "before_restored_same_pass": true,
+      "pass": false
+    },
+    "A-DOOR_FRAME-005 Near": {
+      "checks": {
+        "before": {
+          "native_direct_x_m": -0.00030106810034169484,
+          "expected_x_m": -0.00025,
+          "direct_abs_error_m": 5.106810034169484e-05,
+          "physics_x_m": -0.00030242919919487576,
+          "actual_physics_minus_native_m": -1.3610988531809198e-06,
+          "direct_pass": false
+        },
+        "wrong": {
+          "native_direct_x_m": 0.019699389663259126,
+          "expected_x_m": 0.01975,
+          "direct_abs_error_m": 5.061033674087431e-05,
+          "physics_x_m": 0.01969802856450542,
+          "actual_physics_minus_native_m": -1.3610987537049368e-06,
+          "direct_pass": false
+        },
+        "restored": {
+          "native_direct_x_m": -0.00030106810034169484,
+          "expected_x_m": -0.00025,
+          "direct_abs_error_m": 5.106810034169484e-05,
+          "physics_x_m": -0.00030242919919487576,
+          "actual_physics_minus_native_m": -1.3610988531809198e-06,
+          "direct_pass": false
+        }
+      },
+      "before_restored_same_pass": true,
+      "pass": false
+    },
+    "A-DOOR_FRAME-005 Far": {
+      "checks": {
+        "before": {
+          "native_direct_x_m": -0.00030106810034169484,
+          "expected_x_m": -0.00025,
+          "direct_abs_error_m": 5.106810034169484e-05,
+          "physics_x_m": -0.00030242919919487576,
+          "actual_physics_minus_native_m": -1.3610988531809198e-06,
+          "direct_pass": false
+        },
+        "wrong": {
+          "native_direct_x_m": 0.019699389663259126,
+          "expected_x_m": 0.01975,
+          "direct_abs_error_m": 5.061033674087431e-05,
+          "physics_x_m": 0.01969802856450542,
+          "actual_physics_minus_native_m": -1.3610987537049368e-06,
+          "direct_pass": false
+        },
+        "restored": {
+          "native_direct_x_m": -0.00030106810034169484,
+          "expected_x_m": -0.00025,
+          "direct_abs_error_m": 5.106810034169484e-05,
+          "physics_x_m": -0.00030242919919487576,
+          "actual_physics_minus_native_m": -1.3610988531809198e-06,
+          "direct_pass": false
+        }
+      },
+      "before_restored_same_pass": true,
+      "pass": false
+    }
+  },
+  "failed": [
+    "A-DOOR_FRAME-003 Near",
+    "A-DOOR_FRAME-003 Far",
+    "A-DOOR_FRAME-004 Near",
+    "A-DOOR_FRAME-004 Far",
+    "A-DOOR_FRAME-005 Near",
+    "A-DOOR_FRAME-005 Far"
+  ]
+}

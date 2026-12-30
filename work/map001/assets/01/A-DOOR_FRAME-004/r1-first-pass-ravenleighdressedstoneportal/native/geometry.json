@@ -1,0 +1,520 @@
+{
+  "recipe": {
+    "id": "A-DOOR_FRAME-004",
+    "name": "RavenleighDressedStonePortal",
+    "kind": "stone",
+    "receiver": "BramleyCenteredPictureShop",
+    "receiver_id": "001",
+    "receiver_sha": "17f8fd573acd8194a9b9bf99ff63653c39060a430f099a10174312af69568db3",
+    "door_x": 1.376,
+    "door_z": 0.1,
+    "clear_x": [
+      0.029,
+      1.219
+    ],
+    "clear_head": 2.195,
+    "portal_x": 0.624,
+    "bounds": [
+      [
+        -0.04,
+        0,
+        -0.0001
+      ],
+      [
+        1.288,
+        2.264,
+        0.206
+      ]
+    ],
+    "description": "Dressed stone external entrance surround with separate beveled masonry jamb courses, real recessed horizontal joints, stone lintel and continuous cast reveal backing. Physical independent stone pieces, not a recolor."
+  },
+  "roles": {
+    "Backing": {
+      "file": "SM_URB_RavenleighDressedStonePortalBacking_004.obj",
+      "sha256": "4343d47da1063fe9edee09e3a288d31bea509c74fbc2019df1ca09e4f40aa139",
+      "triangles": 36,
+      "vertices": 24,
+      "components": [
+        {
+          "name": "continuous_cast_reveal_and_mortar_backing_left_actual_miter",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 0.008046604687500002,
+          "bounds_m": [
+            [
+              -0.00025,
+              0.0,
+              0.0
+            ],
+            [
+              0.024,
+              2.22425,
+              0.15
+            ]
+          ]
+        },
+        {
+          "name": "continuous_cast_reveal_and_mortar_backing_right_actual_miter",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 0.008046604687500042,
+          "bounds_m": [
+            [
+              1.224,
+              0.0,
+              0.0
+            ],
+            [
+              1.24825,
+              2.22425,
+              0.15
+            ]
+          ]
+        },
+        {
+          "name": "continuous_cast_reveal_and_mortar_backing_head_actual_miter",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 0.004453209374999961,
+          "bounds_m": [
+            [
+              -0.00025,
+              2.2,
+              0.0
+            ],
+            [
+              1.2482499999999999,
+              2.22425,
+              0.15
+            ]
+          ]
+        }
+      ],
+      "material": "cast",
+      "collision": true
+    },
+    "Near": {
+      "file": "SM_URB_RavenleighDressedStonePortalNear_004.obj",
+      "sha256": "e1d1b115d0bda9144fc979b82a27164d070100b0f1b5a8910ff6106d9bfbf408",
+      "triangles": 352,
+      "vertices": 198,
+      "components": [
+        {
+          "name": "separate_dressed_left_course_0",
+          "triangles": 32,
+          "vertices": 18,
+          "volume_m3": 0.0016297705,
+          "bounds_m": [
+            [
+              -0.04,
+              0.0,
+              0.149
+            ],
+            [
+              0.029,
+              0.428,
+              0.206
+            ]
+          ]
+        },
+        {
+          "name": "separate_dressed_right_course_0",
+          "triangles": 32,
+          "vertices": 18,
+          "volume_m3": 0.0016297705,
+          "bounds_m": [
+            [
+              1.219,
+              0.0,
+              0.149
+            ],
+            [
+              1.288,
+              0.428,
+              0.206
+            ]
+          ]
+        },
+        {
+          "name": "separate_dressed_left_course_1",
+          "triangles": 32,
+          "vertices": 18,
+          "volume_m3": 0.0018125485000000012,
+          "bounds_m": [
+            [
+              -0.04,
+              0.432,
+              0.149
+            ],
+            [
+              0.029,
+              0.908,
+              0.206
+            ]
+          ]
+        },
+        {
+          "name": "separate_dressed_right_course_1",
+          "triangles": 32,
+          "vertices": 18,
+          "volume_m3": 0.0018125485000000119,
+          "bounds_m": [
+            [
+              1.219,
+              0.432,
+              0.149
+            ],
+            [
+              1.288,
+              0.908,
+              0.206
+            ]
+          ]
+        },
+        {
+          "name": "separate_dressed_left_course_2",
+          "triangles": 32,
+          "vertices": 18,
+          "volume_m3": 0.0018125484999999995,
+          "bounds_m": [
+            [
+              -0.04,
+              0.912,
+              0.149
+            ],
+            [
+              0.029,
+              1.388,
+              0.206
+            ]
+          ]
+        },
+        {
+          "name": "separate_dressed_right_course_2",
+          "triangles": 32,
+          "vertices": 18,
+          "volume_m3": 0.0018125485000000004,
+          "bounds_m": [
+            [
+              1.219,
+              0.912,
+              0.149
+            ],
+            [
+              1.288,
+              1.388,
+              0.206
+            ]
+          ]
+        },
+        {
+          "name": "separate_dressed_left_course_3",
+          "triangles": 32,
+          "vertices": 18,
+          "volume_m3": 0.0017744697500000019,
+          "bounds_m": [
+            [
+              -0.04,
+              1.392,
+              0.149
+            ],
+            [
+              0.029,
+              1.858,
+              0.206
+            ]
+          ]
+        },
+        {
+          "name": "separate_dressed_right_course_3",
+          "triangles": 32,
+          "vertices": 18,
+          "volume_m3": 0.0017744697500000396,
+          "bounds_m": [
+            [
+              1.219,
+              1.392,
+              0.149
+            ],
+            [
+              1.288,
+              1.858,
+              0.206
+            ]
+          ]
+        },
+        {
+          "name": "separate_dressed_left_course_4",
+          "triangles": 32,
+          "vertices": 18,
+          "volume_m3": 0.0012527908749999977,
+          "bounds_m": [
+            [
+              -0.04,
+              1.862,
+              0.149
+            ],
+            [
+              0.029,
+              2.191,
+              0.206
+            ]
+          ]
+        },
+        {
+          "name": "separate_dressed_right_course_4",
+          "triangles": 32,
+          "vertices": 18,
+          "volume_m3": 0.001252790875000006,
+          "bounds_m": [
+            [
+              1.219,
+              1.862,
+              0.149
+            ],
+            [
+              1.288,
+              2.191,
+              0.206
+            ]
+          ]
+        },
+        {
+          "name": "separate_true_stone_lintel",
+          "triangles": 32,
+          "vertices": 18,
+          "volume_m3": 0.005056857999999974,
+          "bounds_m": [
+            [
+              -0.04,
+              2.1950000000000003,
+              0.149
+            ],
+            [
+              1.288,
+              2.2640000000000002,
+              0.206
+            ]
+          ]
+        }
+      ],
+      "material": "stone",
+      "collision": false
+    },
+    "Far": {
+      "file": "SM_URB_RavenleighDressedStonePortalFar_004.obj",
+      "sha256": "9ce305017f770f200e0f55fed584ab8bc4d81de3cc96aeef9f1792b777516748",
+      "triangles": 308,
+      "vertices": 176,
+      "components": [
+        {
+          "name": "separate_dressed_left_course_0",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0015976705000000004,
+          "bounds_m": [
+            [
+              -0.04,
+              0.0,
+              0.149
+            ],
+            [
+              0.029,
+              0.428,
+              0.206
+            ]
+          ]
+        },
+        {
+          "name": "separate_dressed_right_course_0",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0015976704999999972,
+          "bounds_m": [
+            [
+              1.219,
+              0.0,
+              0.149
+            ],
+            [
+              1.288,
+              0.428,
+              0.206
+            ]
+          ]
+        },
+        {
+          "name": "separate_dressed_left_course_1",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0017768485000000014,
+          "bounds_m": [
+            [
+              -0.04,
+              0.432,
+              0.149
+            ],
+            [
+              0.029,
+              0.908,
+              0.206
+            ]
+          ]
+        },
+        {
+          "name": "separate_dressed_right_course_1",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0017768485000000094,
+          "bounds_m": [
+            [
+              1.219,
+              0.432,
+              0.149
+            ],
+            [
+              1.288,
+              0.908,
+              0.206
+            ]
+          ]
+        },
+        {
+          "name": "separate_dressed_left_course_2",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0017768485,
+          "bounds_m": [
+            [
+              -0.04,
+              0.912,
+              0.149
+            ],
+            [
+              0.029,
+              1.388,
+              0.206
+            ]
+          ]
+        },
+        {
+          "name": "separate_dressed_right_course_2",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.001776848499999998,
+          "bounds_m": [
+            [
+              1.219,
+              0.912,
+              0.149
+            ],
+            [
+              1.288,
+              1.388,
+              0.206
+            ]
+          ]
+        },
+        {
+          "name": "separate_dressed_left_course_3",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0017395197500000021,
+          "bounds_m": [
+            [
+              -0.04,
+              1.392,
+              0.149
+            ],
+            [
+              0.029,
+              1.858,
+              0.206
+            ]
+          ]
+        },
+        {
+          "name": "separate_dressed_right_course_3",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0017395197500000275,
+          "bounds_m": [
+            [
+              1.219,
+              1.392,
+              0.149
+            ],
+            [
+              1.288,
+              1.858,
+              0.206
+            ]
+          ]
+        },
+        {
+          "name": "separate_dressed_left_course_4",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0012281158749999977,
+          "bounds_m": [
+            [
+              -0.04,
+              1.862,
+              0.149
+            ],
+            [
+              0.029,
+              2.191,
+              0.206
+            ]
+          ]
+        },
+        {
+          "name": "separate_dressed_right_course_4",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0012281158749999925,
+          "bounds_m": [
+            [
+              1.219,
+              1.862,
+              0.149
+            ],
+            [
+              1.288,
+              2.191,
+              0.206
+            ]
+          ]
+        },
+        {
+          "name": "separate_true_stone_lintel",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0049572579999999835,
+          "bounds_m": [
+            [
+              -0.04,
+              2.1950000000000003,
+              0.149
+            ],
+            [
+              1.288,
+              2.2640000000000002,
+              0.206
+            ]
+          ]
+        }
+      ],
+      "material": "stone",
+      "collision": true
+    }
+  },
+  "prefab": "PF_URB_RavenleighDressedStonePortal_004.tscn",
+  "prefab_sha256": "5e71aebbe1a6521312c029deec1e8fa1d719a8cc4c38b236dcd6688b1c4ade1a",
+  "collision_outputs": {
+    "Backing": "COL_URB_RavenleighDressedStonePortalBacking_004.tres",
+    "Far": "COL_URB_RavenleighDressedStonePortalFar_004.tres"
+  },
+  "generation_seconds": 0.02255198200873565
+}

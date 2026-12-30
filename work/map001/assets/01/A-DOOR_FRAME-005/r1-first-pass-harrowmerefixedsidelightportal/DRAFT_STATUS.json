@@ -1,0 +1,366 @@
+{
+  "scope": "First-pass original actual source and exact imported artifact roles. Detached source native direct and original gameplay-controller fit proven separately; strict physics coordinate restoration retains six failures. No final optics, integration or real engineering.",
+  "asset": "A-DOOR_FRAME-005",
+  "active_revision": "r1-first-pass-harrowmerefixedsidelightportal",
+  "runtime": "assets/map001/architecture/A-DOOR_FRAME-005/HarrowmereFixedSidelightPortal",
+  "status": "REVISION_REQUIRED_DRAFT_NATIVE_PHYSICS_ABSOLUTE_COORDINATE_AND_VISUAL_HOLD",
+  "new_sidecar_count": 4,
+  "source_geometry": {
+    "recipe": {
+      "id": "A-DOOR_FRAME-005",
+      "name": "HarrowmereFixedSidelightPortal",
+      "kind": "sidelight",
+      "receiver": "HarrowgateSideEntryGridDisplay",
+      "receiver_id": "002",
+      "receiver_sha": "4b200102751ed8c291388a44452da9ccc228eb5709b01244db266ab6e5102ea6",
+      "door_x": 0.12,
+      "door_z": 0.1,
+      "clear_x": [
+        0.334,
+        1.224
+      ],
+      "clear_head": 2.2,
+      "portal_x": 0.779,
+      "bounds": [
+        [
+          -0.031,
+          0,
+          -0.018
+        ],
+        [
+          1.279,
+          2.255,
+          0.169
+        ]
+      ],
+      "description": "Asymmetric commercial portal with a physically separate fixed narrow sidelight, dimensional mullion and bottom kick panel. Real 6mm static glass and edge gasket; leaves central 890mm nominal open portal. No operable door or glass breakability."
+    },
+    "roles": {
+      "Near": {
+        "file": "SM_URB_HarrowmereFixedSidelightPortalNear_005.obj",
+        "sha256": "432b157dff5c5cefdde3715cee54ec8382965f16e819731fa1a31cbb5430465f",
+        "triangles": 248,
+        "vertices": 134,
+        "components": [
+          {
+            "name": "extruded_commercial_perimeter_return_left_actual_miter",
+            "triangles": 64,
+            "vertices": 34,
+            "volume_m3": 0.010581613958333335,
+            "bounds_m": [
+              [
+                -0.031,
+                0.0,
+                -0.018
+              ],
+              [
+                0.024,
+                2.2550000000000003,
+                0.169
+              ]
+            ]
+          },
+          {
+            "name": "extruded_commercial_perimeter_return_right_actual_miter",
+            "triangles": 64,
+            "vertices": 34,
+            "volume_m3": 0.01058161395833331,
+            "bounds_m": [
+              [
+                1.224,
+                0.0,
+                -0.018
+              ],
+              [
+                1.279,
+                2.2550000000000003,
+                0.169
+              ]
+            ]
+          },
+          {
+            "name": "extruded_commercial_perimeter_return_head_actual_miter",
+            "triangles": 64,
+            "vertices": 34,
+            "volume_m3": 0.005904827916666577,
+            "bounds_m": [
+              [
+                -0.031,
+                2.2,
+                -0.018
+              ],
+              [
+                1.2790000000000001,
+                2.2550000000000003,
+                0.169
+              ]
+            ]
+          },
+          {
+            "name": "full_height_projecting_mullion",
+            "triangles": 28,
+            "vertices": 16,
+            "volume_m3": 0.006349199999999995,
+            "bounds_m": [
+              [
+                0.29,
+                0.0,
+                0.065
+              ],
+              [
+                0.334,
+                2.2,
+                0.131
+              ]
+            ]
+          },
+          {
+            "name": "fixed_opaque_sidelight_kick_panel",
+            "triangles": 28,
+            "vertices": 16,
+            "volume_m3": 0.002640264,
+            "bounds_m": [
+              [
+                0.024,
+                0.0,
+                0.079
+              ],
+              [
+                0.29,
+                0.292,
+                0.113
+              ]
+            ]
+          }
+        ],
+        "material": "coat",
+        "collision": false
+      },
+      "Far": {
+        "file": "SM_URB_HarrowmereFixedSidelightPortalFar_005.obj",
+        "sha256": "8b38985e861a2371943eea1d5449ffeeb1dcbdea4170f86b1b3a8276a3ac378d",
+        "triangles": 224,
+        "vertices": 122,
+        "components": [
+          {
+            "name": "extruded_commercial_perimeter_return_left_actual_miter",
+            "triangles": 56,
+            "vertices": 30,
+            "volume_m3": 0.010216097791666668,
+            "bounds_m": [
+              [
+                -0.031,
+                0.0,
+                -0.018
+              ],
+              [
+                0.024,
+                2.2550000000000003,
+                0.169
+              ]
+            ]
+          },
+          {
+            "name": "extruded_commercial_perimeter_return_right_actual_miter",
+            "triangles": 56,
+            "vertices": 30,
+            "volume_m3": 0.010216097791666656,
+            "bounds_m": [
+              [
+                1.224,
+                0.0,
+                -0.018
+              ],
+              [
+                1.279,
+                2.2550000000000003,
+                0.169
+              ]
+            ]
+          },
+          {
+            "name": "extruded_commercial_perimeter_return_head_actual_miter",
+            "triangles": 56,
+            "vertices": 30,
+            "volume_m3": 0.005698595583333262,
+            "bounds_m": [
+              [
+                -0.031,
+                2.2,
+                -0.018
+              ],
+              [
+                1.2790000000000001,
+                2.2550000000000003,
+                0.169
+              ]
+            ]
+          },
+          {
+            "name": "full_height_projecting_mullion",
+            "triangles": 28,
+            "vertices": 16,
+            "volume_m3": 0.006384400000000001,
+            "bounds_m": [
+              [
+                0.29,
+                0.0,
+                0.065
+              ],
+              [
+                0.334,
+                2.2,
+                0.131
+              ]
+            ]
+          },
+          {
+            "name": "fixed_opaque_sidelight_kick_panel",
+            "triangles": 28,
+            "vertices": 16,
+            "volume_m3": 0.002640264,
+            "bounds_m": [
+              [
+                0.024,
+                0.0,
+                0.079
+              ],
+              [
+                0.29,
+                0.292,
+                0.113
+              ]
+            ]
+          }
+        ],
+        "material": "coat",
+        "collision": true
+      },
+      "Pane": {
+        "file": "SM_URB_HarrowmereFixedSidelightPortalPane_005.obj",
+        "sha256": "67288ba21d1a4dd8df7d9b8ee044bdaa0737d9d4caba29269ec066183b1c6721",
+        "triangles": 12,
+        "vertices": 8,
+        "components": [
+          {
+            "name": "static_sidelight_glass",
+            "triangles": 12,
+            "vertices": 8,
+            "volume_m3": 0.0029930879999999944,
+            "bounds_m": [
+              [
+                0.026,
+                0.294,
+                0.096
+              ],
+              [
+                0.288,
+                2.198,
+                0.102
+              ]
+            ]
+          }
+        ],
+        "material": "glass",
+        "collision": true
+      },
+      "Seal": {
+        "file": "SM_URB_HarrowmereFixedSidelightPortalSeal_005.obj",
+        "sha256": "6250dd4d45f0795618acacfebf6ff43839fb0c57c4dc2b0e95b118ae27e3e422",
+        "triangles": 48,
+        "vertices": 32,
+        "components": [
+          {
+            "name": "real_fixed_glazing_seat_0",
+            "triangles": 12,
+            "vertices": 8,
+            "volume_m3": 0.00013737599999999974,
+            "bounds_m": [
+              [
+                0.022,
+                0.292,
+                0.093
+              ],
+              [
+                0.028,
+                2.2,
+                0.105
+              ]
+            ]
+          },
+          {
+            "name": "real_fixed_glazing_seat_1",
+            "triangles": 12,
+            "vertices": 8,
+            "volume_m3": 0.00013737599999999968,
+            "bounds_m": [
+              [
+                0.286,
+                0.292,
+                0.093
+              ],
+              [
+                0.292,
+                2.2,
+                0.105
+              ]
+            ]
+          },
+          {
+            "name": "real_fixed_glazing_seat_2",
+            "triangles": 12,
+            "vertices": 8,
+            "volume_m3": 1.8575999999999458e-05,
+            "bounds_m": [
+              [
+                0.028,
+                0.29,
+                0.093
+              ],
+              [
+                0.286,
+                0.296,
+                0.105
+              ]
+            ]
+          },
+          {
+            "name": "real_fixed_glazing_seat_3",
+            "triangles": 12,
+            "vertices": 8,
+            "volume_m3": 1.857599999999789e-05,
+            "bounds_m": [
+              [
+                0.028,
+                2.196,
+                0.093
+              ],
+              [
+                0.286,
+                2.202,
+                0.105
+              ]
+            ]
+          }
+        ],
+        "material": "rubber",
+        "collision": true
+      }
+    },
+    "prefab": "PF_URB_HarrowmereFixedSidelightPortal_005.tscn",
+    "prefab_sha256": "44e59fbc8e292bb41ef883fe56637498cc7e317b39e36ed443ae1bf03149db86",
+    "collision_outputs": {
+      "Far": "COL_URB_HarrowmereFixedSidelightPortalFar_005.tres",
+      "Pane": "COL_URB_HarrowmereFixedSidelightPortalPane_005.tres",
+      "Seal": "COL_URB_HarrowmereFixedSidelightPortalSeal_005.tres"
+    },
+    "generation_seconds": 0.015326325010391884
+  },
+  "actual_native_receipt": "work/map001/supplemental/architecture/doorframe-family-pilot-001/checks/actual-family-a.json",
+  "revision_history": [
+    {
+      "revision": "r1",
+      "note": "Real independent first-pass static artwork. Actual native source fit exact to selected existing socket; collision face API 0.05mm snap mismatch retained."
+    }
+  ]
+}

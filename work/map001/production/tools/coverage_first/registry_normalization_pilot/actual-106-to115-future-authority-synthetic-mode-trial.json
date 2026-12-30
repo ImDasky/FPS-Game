@@ -1,0 +1,67 @@
+{
+  "scope": "Synthetic future authority election trial on actual remote verified 106 and actual pinned 115 exact source metadata ONLY. Current actual115 stays dual, no canonical edit or published v2 receipt. No actual connector limit assumed.",
+  "actual_previous_remote_commit": "f92ddbeab1a2fb1545008a9ff7285a2973e5467c",
+  "actual_source_target_commit": "6f11d3e2b6bcde3a19edd5f709aa4c0f71c8abae",
+  "actual_historical_retained_legacy_git_blob": "4f1d793be92a2f476bed072bf78a2375fdc1d7d2",
+  "actual_target_projected_git_blob": "982f66a257e9762dc5b88dc484a2a5dec65eec9b",
+  "actual_target_exact_raw_bytes": 997289,
+  "synthetic_v2_proposed_receipt_git_blob": "cfa4a42ba580a210d40e49a34a84750fac470bb7",
+  "synthetic_v2_proposed_index_git_blob": "d5b88c8ff428b04223ff6f4cfe3a186d5640b0ae",
+  "actual_v2_reader_exact_target_projection": true,
+  "historical_legacy_count": 106,
+  "current_projection_count": 115,
+  "actual_target_report_summary": {
+    "new_verified_editable_native_candidates": 115,
+    "actual_revision_required": 5,
+    "new_integrated": 0,
+    "new_fully_accepted": 0,
+    "canonical_status_counts": {
+      "VALIDATING": 110,
+      "REVISION_REQUIRED": 5
+    },
+    "as_of": "2026-12-30T19:59Z"
+  },
+  "synthetic_authority_plan": {
+    "changed_shards": 129,
+    "unchanged_shards": 164,
+    "no_retired_path_deletion": true,
+    "proposed_changed_shards_plus_receipt_index_files": 131,
+    "proposed_total_logical_bytes": 377587,
+    "no_physical_expanded_current_write": true,
+    "no_root_handoff_or_canonical_changes": true
+  },
+  "all_original_actual_metadata_untouched": true,
+  "negative_controls": [
+    {
+      "control": "no explicit authority election",
+      "rejected": true,
+      "observed": "explicit root authority election required; do not assume a connector limit"
+    },
+    {
+      "control": "historical actual Git blob not retained",
+      "rejected": true,
+      "observed": "still-present historical compatibility actual Git blob mismatch"
+    },
+    {
+      "control": "v1 dual reader cannot silently accept v2",
+      "rejected": true,
+      "observed": "unsupported root reader path/schema"
+    },
+    {
+      "control": "legacy expanded incorrectly marked current",
+      "rejected": true,
+      "observed": "current index historical compatibility contract mismatch"
+    },
+    {
+      "control": "current projected pin incorrectly equals retained historical body",
+      "rejected": true,
+      "observed": "current index projected/receipt authority mismatch"
+    },
+    {
+      "control": "old actual index lacks new explicit authority",
+      "rejected": true,
+      "observed": "index/actual draft report mismatch new_verified_editable_native_candidates"
+    }
+  ],
+  "future_limit": "Real v2 authority requires explicit root election, actual authorized source evidence, prior coherent remote readback, actual historical compatibility Git pin, actual current index+receipt and all active shards fetched from same new commit."
+}

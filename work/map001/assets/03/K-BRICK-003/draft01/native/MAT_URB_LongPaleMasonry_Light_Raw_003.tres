@@ -1,0 +1,23 @@
+[gd_resource type="StandardMaterial3D" load_steps=5 format=3]
+[ext_resource type="Texture2D" path="res://work/map001/assets/04/F-BRICK-004/r1/author/stock/stocklight_c.png" id="col"]
+[ext_resource type="Texture2D" path="res://work/map001/assets/04/F-BRICK-004/r1/author/stock/stocklight_n.png" id="norm"]
+[ext_resource type="Texture2D" path="res://work/map001/assets/04/F-BRICK-004/r1/author/stock/stocklight_r.png" id="rough"]
+[ext_resource type="Texture2D" path="res://work/map001/assets/04/F-BRICK-004/r1/author/stock/stocklight_a.png" id="ao"]
+[resource]
+resource_name = "Long pale masonry Light Raw exact metric registered source draft"
+albedo_color = Color(1,1,1,1)
+albedo_texture=ExtResource("col")
+metallic = 0.0
+metallic_specular=0.45
+roughness=1.0
+roughness_texture=ExtResource("rough")
+roughness_texture_channel=0
+normal_enabled=true
+normal_texture=ExtResource("norm")
+normal_scale=1.0
+ao_enabled=true
+ao_texture=ExtResource("ao")
+ao_texture_channel=0
+ao_light_affect=0.0
+texture_repeat=false
+texture_filter=5

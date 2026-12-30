@@ -1,0 +1,737 @@
+{
+  "scope": "K-BRICK-003 one genuine distinct per-face slender pale masonry material set, two actual registered original brick-face raw PBR variants and companion original mortar role, with exact corresponding physical source-height diagnostic + residual-normal. No full wall tiling, actual composition, production geometry inventory, native GPU/actual beauty or AAA claim.",
+  "source_math9_of_9": {
+    "scope": "Source-relative true metric local face relief, source calibrated common 6.4mm/normalized height units diagnostic not supplier physical measured depth. Raw full original source normal for separately modeled non-displaced face; derived residual maps only for exact generated near surface and native tangent verification. No whole source tile, actual real structure, gameplay, optics, quality or GPU claim.",
+    "rows": [
+      {
+        "role": "Light",
+        "original_crop": "stocklight",
+        "physical_crop_extent_m": [
+          0.271728515625,
+          0.02666015625
+        ],
+        "actual_source_samples": [
+          530,
+          52
+        ],
+        "source_calibrated_gain_m_per_unit": 0.006258248490150543,
+        "source_height_normal_gradient_cosine": 0.9630641708290736,
+        "authored_shared_gain_m_per_unit": 0.0064,
+        "source_height_micro_sample_p2p_mm": 2.3711299305714504,
+        "actual_near_p2p_mm": 2.3028183413443197,
+        "actual_source_height_interpolation_error_mm_p95": 0.057841000991836415,
+        "actual_source_height_interpolation_error_mm_max": 0.5866330968184938,
+        "residual_source_direction_error_deg_p95": 0.26937378283777985,
+        "residual_source_direction_error_deg_max": 0.3213232658427502,
+        "actual_near_triangles": 3458,
+        "native_near_mesh_bytes": 332080,
+        "actual_unique_residual_bytes": 36735,
+        "near_mesh_sha256": "971c5ae4998b101600ad2dc276967229c0d81a2b8001772430c68d4483d2088d",
+        "residual_sha256": "0417091d66b782bb2b677d11f8eef28446566017ab7f2282235554ac86b6ed27"
+      },
+      {
+        "role": "Warm",
+        "original_crop": "stockwarm",
+        "physical_crop_extent_m": [
+          0.230712890625,
+          0.024609375000000003
+        ],
+        "actual_source_samples": [
+          450,
+          48
+        ],
+        "source_calibrated_gain_m_per_unit": 0.006398705579524928,
+        "source_height_normal_gradient_cosine": 0.9449012316363852,
+        "authored_shared_gain_m_per_unit": 0.0064,
+        "source_height_micro_sample_p2p_mm": 1.0599771114671555,
+        "actual_near_p2p_mm": 1.0261142900740066,
+        "actual_source_height_interpolation_error_mm_p95": 0.05935469596398849,
+        "actual_source_height_interpolation_error_mm_max": 0.25871366445410865,
+        "residual_source_direction_error_deg_p95": 0.2695470044019916,
+        "residual_source_direction_error_deg_max": 0.316424409038194,
+        "actual_near_triangles": 2712,
+        "native_near_mesh_bytes": 257145,
+        "actual_unique_residual_bytes": 29525,
+        "near_mesh_sha256": "b2a8630349c178c63802180c7e69cc5b01a8a11f7bca0ad90916860a80450a79",
+        "residual_sha256": "a4d29c1d2ddf48be4cc6bddbf3e61d81bf4ffa4db2373583ed885bd3603daaac"
+      },
+      {
+        "role": "Mortar",
+        "original_crop": "mortar0",
+        "physical_crop_extent_m": [
+          0.179443359375,
+          0.005126953125
+        ],
+        "actual_source_samples": [
+          350,
+          10
+        ],
+        "source_calibrated_gain_m_per_unit": 0.006525969753758859,
+        "source_height_normal_gradient_cosine": 0.9387257459940201,
+        "authored_shared_gain_m_per_unit": 0.0064,
+        "source_height_micro_sample_p2p_mm": 1.045426108186465,
+        "actual_near_p2p_mm": 0.9347310597390708,
+        "actual_source_height_interpolation_error_mm_p95": 0.09040161745632082,
+        "actual_source_height_interpolation_error_mm_max": 0.26414587624933233,
+        "residual_source_direction_error_deg_p95": 0.2700187642993564,
+        "residual_source_direction_error_deg_max": 0.3176542124454887,
+        "actual_near_triangles": 528,
+        "native_near_mesh_bytes": 54560,
+        "actual_unique_residual_bytes": 5784,
+        "near_mesh_sha256": "edbf98f1246c5b047e7899e30c3bb4108e3b59a9d78c2bf29c57facd6d5977d4",
+        "residual_sha256": "7f90c53fa5bbb5ea3344cd70bf37e80a4bca29808f42ab72e7892b60550bb6b2"
+      }
+    ],
+    "checks": [
+      {
+        "check": "Light source RG all valid and coherent height-normal slope calibration",
+        "passed": true,
+        "fact": [
+          0.006258248490150543,
+          0.9630641708290736
+        ]
+      },
+      {
+        "check": "Light source actual mesh sample significant physical relief, original source remains intact",
+        "passed": true,
+        "fact": [
+          0.00230281834134432,
+          0.0005866330968184939
+        ]
+      },
+      {
+        "check": "Light residual normal positive hemisphere, exact valid RG and reconstructed source direction p95 <1deg, max <2deg",
+        "passed": true,
+        "fact": [
+          0.26937378283777985,
+          0.3213232658427502
+        ]
+      },
+      {
+        "check": "Warm source RG all valid and coherent height-normal slope calibration",
+        "passed": true,
+        "fact": [
+          0.006398705579524928,
+          0.9449012316363852
+        ]
+      },
+      {
+        "check": "Warm source actual mesh sample significant physical relief, original source remains intact",
+        "passed": true,
+        "fact": [
+          0.0010261142900740065,
+          0.00025871366445410864
+        ]
+      },
+      {
+        "check": "Warm residual normal positive hemisphere, exact valid RG and reconstructed source direction p95 <1deg, max <2deg",
+        "passed": true,
+        "fact": [
+          0.2695470044019916,
+          0.316424409038194
+        ]
+      },
+      {
+        "check": "Mortar source RG all valid and coherent height-normal slope calibration",
+        "passed": true,
+        "fact": [
+          0.006525969753758859,
+          0.9387257459940201
+        ]
+      },
+      {
+        "check": "Mortar source actual mesh sample significant physical relief, original source remains intact",
+        "passed": true,
+        "fact": [
+          0.0009347310597390707,
+          0.00026414587624933234
+        ]
+      },
+      {
+        "check": "Mortar residual normal positive hemisphere, exact valid RG and reconstructed source direction p95 <1deg, max <2deg",
+        "passed": true,
+        "fact": [
+          0.2700187642993564,
+          0.3176542124454887
+        ]
+      }
+    ],
+    "passed": 9,
+    "total": 9
+  },
+  "native55_of_55": {
+    "actual_native_geometry": [
+      {
+        "actual_native_normal_y_min": 0.908804357051849,
+        "actual_native_tangent_dot_error_max": 5.09453457198106e-08,
+        "actual_native_uv_error_m": 4.14252463087905e-06,
+        "native_array_sha256": {
+          "index": "d7746cfa4bddb13fbd02eec06f9392c8987b96fe00c7654b34a9842a7030a855",
+          "normal": "66b3555a8edf318a66b786d6066c987c2f96c76e20c4586558fcb677405c0523",
+          "tangent": "a9395a4b6fc5a2a333b027239b704469ac343fd4a2faa59c7528de0afe948dc4",
+          "uv": "93b44b8e8b6a340df1ca1a7d27c287c9630585a4f7b9fb5cf8f7efe1be56bae4",
+          "xyz": "6b79db9d7b743c75c5284c31c57efb106f89718ad7d67b0d7609180e0b37f833"
+        },
+        "role": "Light",
+        "source_native_aabb": "(0.271729, 0.002303, 0.02666)",
+        "triangles": 3458,
+        "vertices": 1876
+      },
+      {
+        "actual_native_normal_y_min": 0.992093086242676,
+        "actual_native_tangent_dot_error_max": 2.19952198676765e-08,
+        "actual_native_uv_error_m": 3.72529029846191e-07,
+        "native_array_sha256": {
+          "index": "bbe5178b42cfe623199b106f2f221b8a1b7db2bc0786bc9fcc3322ec945f5254",
+          "normal": "e0893e653017dad7545ba1bdcad44b9de6f5114f8fe5e26d8bdd07fc66f144ee",
+          "tangent": "6bc4a3483ac58596c2d2c0aa1d74cc17faf338109a889d2896841eb01f9c69c2",
+          "uv": "c120fd708facee19c75a29850cb2d83f3e999e82393cd899329e932ac6e5a53b",
+          "xyz": "66215e0845cb7e54e60615f157f02a0f391e337a98d04c9f47c383c359306b00"
+        },
+        "role": "Warm",
+        "source_native_aabb": "(0.230713, 0.001026, 0.024609)",
+        "triangles": 2712,
+        "vertices": 1482
+      },
+      {
+        "actual_native_normal_y_min": 0.981255710124969,
+        "actual_native_tangent_dot_error_max": 8.47239789436571e-09,
+        "actual_native_uv_error_m": 2.73436489806045e-06,
+        "native_array_sha256": {
+          "index": "e7cd58a34edaea1361427fddb94336178686a4ae19d0dc4b6fceb2dcd8fc8076",
+          "normal": "4dd1a75ec9149707772c875f221d695e83a60ee76792ebb8e2bceb9f71f1ed1a",
+          "tangent": "00f07ff3668575479d2c75c5320f24fab13a4dc36d71d22cb0c6b389c2a071b8",
+          "uv": "7a3a645f6cf462b9d86d19d235216f82bdb78ecea295502431ecab307f43cf79",
+          "xyz": "b529faf7d56d9486a4544d45e0287ab823ed87e828bf17887e671e198469b4d3"
+        },
+        "role": "Mortar",
+        "source_native_aabb": "(0.179443, 0.000935, 0.005127)",
+        "triangles": 528,
+        "vertices": 356
+      }
+    ],
+    "checks": [
+      {
+        "check": "actual source material diagnostic 6 mesh nodes",
+        "observed": null,
+        "pass": true
+      },
+      {
+        "check": "LightPhysicalNear actual native PBR mapped original source C/R/A and correct raw vs residual normal",
+        "observed": null,
+        "pass": true
+      },
+      {
+        "check": "LightPhysicalNear actual native source metre geometry dimensions",
+        "observed": [
+          "(0.271729, 0.002303, 0.02666)",
+          "(0.271729, 0.02666)"
+        ],
+        "pass": true
+      },
+      {
+        "check": "LightPhysicalNear actual native UV metres, positive normal, correct +X native tangent and +w source green-up basis",
+        "observed": [
+          4.14252463087905e-06,
+          0.908804357051849,
+          true,
+          5.09453457198106e-08
+        ],
+        "pass": true
+      },
+      {
+        "check": "Light actual native source-derived nonflat geometry significant true relief and editable triangle topology",
+        "observed": [
+          0.00230281008407474,
+          3458
+        ],
+        "pass": true
+      },
+      {
+        "check": "LightRaw actual native PBR mapped original source C/R/A and correct raw vs residual normal",
+        "observed": null,
+        "pass": true
+      },
+      {
+        "check": "LightRaw actual native source metre geometry dimensions",
+        "observed": [
+          "(0.271729, 0.00001, 0.02666)",
+          "(0.271729, 0.02666)"
+        ],
+        "pass": true
+      },
+      {
+        "check": "LightRaw actual native UV metres, positive normal, correct +X native tangent and +w source green-up basis",
+        "observed": [
+          3.72529029846191e-09,
+          1.0,
+          true,
+          2.42889042212369e-13
+        ],
+        "pass": true
+      },
+      {
+        "check": "Light raw flat normal control actual plane with zero source vertex y",
+        "observed": 9.99999974737875e-06,
+        "pass": true
+      },
+      {
+        "check": "Light stocklight_c.png actual native exact source RGB8 codes and full lower mips",
+        "observed": [
+          "(530, 52)",
+          9,
+          9
+        ],
+        "pass": true
+      },
+      {
+        "check": "stocklight_c.png actual lossless correct role mip import metadata",
+        "observed": null,
+        "pass": true
+      },
+      {
+        "check": "Light stocklight_n.png actual native exact source RGB8 codes and full lower mips",
+        "observed": [
+          "(530, 52)",
+          9,
+          9
+        ],
+        "pass": true
+      },
+      {
+        "check": "stocklight_n.png actual lossless correct role mip import metadata",
+        "observed": null,
+        "pass": true
+      },
+      {
+        "check": "Light stocklight_r.png actual native exact source RGB8 codes and full lower mips",
+        "observed": [
+          "(530, 52)",
+          9,
+          9
+        ],
+        "pass": true
+      },
+      {
+        "check": "stocklight_r.png actual lossless correct role mip import metadata",
+        "observed": null,
+        "pass": true
+      },
+      {
+        "check": "Light stocklight_a.png actual native exact source RGB8 codes and full lower mips",
+        "observed": [
+          "(530, 52)",
+          9,
+          9
+        ],
+        "pass": true
+      },
+      {
+        "check": "stocklight_a.png actual lossless correct role mip import metadata",
+        "observed": null,
+        "pass": true
+      },
+      {
+        "check": "Light TEX_URB_LongPaleMasonry_Light_ResidualNormalGL.png actual native exact source RGB8 codes and full lower mips",
+        "observed": [
+          "(530, 52)",
+          9,
+          9
+        ],
+        "pass": true
+      },
+      {
+        "check": "TEX_URB_LongPaleMasonry_Light_ResidualNormalGL.png actual lossless correct role mip import metadata",
+        "observed": null,
+        "pass": true
+      },
+      {
+        "check": "WarmPhysicalNear actual native PBR mapped original source C/R/A and correct raw vs residual normal",
+        "observed": null,
+        "pass": true
+      },
+      {
+        "check": "WarmPhysicalNear actual native source metre geometry dimensions",
+        "observed": [
+          "(0.230713, 0.001026, 0.024609)",
+          "(0.230713, 0.024609)"
+        ],
+        "pass": true
+      },
+      {
+        "check": "WarmPhysicalNear actual native UV metres, positive normal, correct +X native tangent and +w source green-up basis",
+        "observed": [
+          3.72529029846191e-07,
+          0.992093086242676,
+          true,
+          2.19952198676765e-08
+        ],
+        "pass": true
+      },
+      {
+        "check": "Warm actual native source-derived nonflat geometry significant true relief and editable triangle topology",
+        "observed": [
+          0.00102612003684044,
+          2712
+        ],
+        "pass": true
+      },
+      {
+        "check": "WarmRaw actual native PBR mapped original source C/R/A and correct raw vs residual normal",
+        "observed": null,
+        "pass": true
+      },
+      {
+        "check": "WarmRaw actual native source metre geometry dimensions",
+        "observed": [
+          "(0.230713, 0.00001, 0.024609)",
+          "(0.230713, 0.024609)"
+        ],
+        "pass": true
+      },
+      {
+        "check": "WarmRaw actual native UV metres, positive normal, correct +X native tangent and +w source green-up basis",
+        "observed": [
+          3.72529029846191e-09,
+          1.0,
+          true,
+          2.42889042212369e-13
+        ],
+        "pass": true
+      },
+      {
+        "check": "Warm raw flat normal control actual plane with zero source vertex y",
+        "observed": 9.99999974737875e-06,
+        "pass": true
+      },
+      {
+        "check": "Warm stockwarm_c.png actual native exact source RGB8 codes and full lower mips",
+        "observed": [
+          "(450, 48)",
+          8,
+          8
+        ],
+        "pass": true
+      },
+      {
+        "check": "stockwarm_c.png actual lossless correct role mip import metadata",
+        "observed": null,
+        "pass": true
+      },
+      {
+        "check": "Warm stockwarm_n.png actual native exact source RGB8 codes and full lower mips",
+        "observed": [
+          "(450, 48)",
+          8,
+          8
+        ],
+        "pass": true
+      },
+      {
+        "check": "stockwarm_n.png actual lossless correct role mip import metadata",
+        "observed": null,
+        "pass": true
+      },
+      {
+        "check": "Warm stockwarm_r.png actual native exact source RGB8 codes and full lower mips",
+        "observed": [
+          "(450, 48)",
+          8,
+          8
+        ],
+        "pass": true
+      },
+      {
+        "check": "stockwarm_r.png actual lossless correct role mip import metadata",
+        "observed": null,
+        "pass": true
+      },
+      {
+        "check": "Warm stockwarm_a.png actual native exact source RGB8 codes and full lower mips",
+        "observed": [
+          "(450, 48)",
+          8,
+          8
+        ],
+        "pass": true
+      },
+      {
+        "check": "stockwarm_a.png actual lossless correct role mip import metadata",
+        "observed": null,
+        "pass": true
+      },
+      {
+        "check": "Warm TEX_URB_LongPaleMasonry_Warm_ResidualNormalGL.png actual native exact source RGB8 codes and full lower mips",
+        "observed": [
+          "(450, 48)",
+          8,
+          8
+        ],
+        "pass": true
+      },
+      {
+        "check": "TEX_URB_LongPaleMasonry_Warm_ResidualNormalGL.png actual lossless correct role mip import metadata",
+        "observed": null,
+        "pass": true
+      },
+      {
+        "check": "MortarPhysicalNear actual native PBR mapped original source C/R/A and correct raw vs residual normal",
+        "observed": null,
+        "pass": true
+      },
+      {
+        "check": "MortarPhysicalNear actual native source metre geometry dimensions",
+        "observed": [
+          "(0.179443, 0.000935, 0.005127)",
+          "(0.179443, 0.005127)"
+        ],
+        "pass": true
+      },
+      {
+        "check": "MortarPhysicalNear actual native UV metres, positive normal, correct +X native tangent and +w source green-up basis",
+        "observed": [
+          2.73436489806045e-06,
+          0.981255710124969,
+          true,
+          8.47239789436571e-09
+        ],
+        "pass": true
+      },
+      {
+        "check": "Mortar actual native source-derived nonflat geometry significant true relief and editable triangle topology",
+        "observed": [
+          0.000934729992877692,
+          528
+        ],
+        "pass": true
+      },
+      {
+        "check": "MortarRaw actual native PBR mapped original source C/R/A and correct raw vs residual normal",
+        "observed": null,
+        "pass": true
+      },
+      {
+        "check": "MortarRaw actual native source metre geometry dimensions",
+        "observed": [
+          "(0.179443, 0.00001, 0.005127)",
+          "(0.179443, 0.005127)"
+        ],
+        "pass": true
+      },
+      {
+        "check": "MortarRaw actual native UV metres, positive normal, correct +X native tangent and +w source green-up basis",
+        "observed": [
+          3.25962901115417e-09,
+          1.0,
+          true,
+          2.42889042212369e-13
+        ],
+        "pass": true
+      },
+      {
+        "check": "Mortar raw flat normal control actual plane with zero source vertex y",
+        "observed": 9.99999974737875e-06,
+        "pass": true
+      },
+      {
+        "check": "Mortar mortar0_c.png actual native exact source RGB8 codes and full lower mips",
+        "observed": [
+          "(350, 10)",
+          8,
+          8
+        ],
+        "pass": true
+      },
+      {
+        "check": "mortar0_c.png actual lossless correct role mip import metadata",
+        "observed": null,
+        "pass": true
+      },
+      {
+        "check": "Mortar mortar0_n.png actual native exact source RGB8 codes and full lower mips",
+        "observed": [
+          "(350, 10)",
+          8,
+          8
+        ],
+        "pass": true
+      },
+      {
+        "check": "mortar0_n.png actual lossless correct role mip import metadata",
+        "observed": null,
+        "pass": true
+      },
+      {
+        "check": "Mortar mortar0_r.png actual native exact source RGB8 codes and full lower mips",
+        "observed": [
+          "(350, 10)",
+          8,
+          8
+        ],
+        "pass": true
+      },
+      {
+        "check": "mortar0_r.png actual lossless correct role mip import metadata",
+        "observed": null,
+        "pass": true
+      },
+      {
+        "check": "Mortar mortar0_a.png actual native exact source RGB8 codes and full lower mips",
+        "observed": [
+          "(350, 10)",
+          8,
+          8
+        ],
+        "pass": true
+      },
+      {
+        "check": "mortar0_a.png actual lossless correct role mip import metadata",
+        "observed": null,
+        "pass": true
+      },
+      {
+        "check": "Mortar TEX_URB_LongPaleMasonry_Mortar_ResidualNormalGL.png actual native exact source RGB8 codes and full lower mips",
+        "observed": [
+          "(350, 10)",
+          8,
+          8
+        ],
+        "pass": true
+      },
+      {
+        "check": "TEX_URB_LongPaleMasonry_Mortar_ResidualNormalGL.png actual lossless correct role mip import metadata",
+        "observed": null,
+        "pass": true
+      }
+    ]
+  },
+  "independent_native_actual_frame12_of_12": {
+    "scope": "Independent actual native arrays reconstruct actual source intended geometric displacement and native tangent basis plus actual derived residual code; no native GPU or rendered proof. Native arrays are transient, digest captured in native receipt; regenerate from actual source fixture.",
+    "checks": [
+      {
+        "check": "Light actual native triangle grid all cells exactly two triangles",
+        "passed": true,
+        "fact": [
+          1729,
+          0.007942140102386475
+        ]
+      },
+      {
+        "check": "Light exact actual native UV triangle coverage all original crop pixel centres",
+        "passed": true,
+        "fact": 27560
+      },
+      {
+        "check": "Light actual native frame residual reconstructs target source normal p95<1deg max<2deg",
+        "passed": true,
+        "fact": [
+          0.26948343229550153,
+          0.4060288031074741
+        ]
+      },
+      {
+        "check": "Light actual imported triangle height error <1.5mm at all real source pixel centres",
+        "passed": true,
+        "fact": 0.0005869608595031937
+      },
+      {
+        "check": "Warm actual native triangle grid all cells exactly two triangles",
+        "passed": true,
+        "fact": [
+          1356,
+          0.006418943405151367
+        ]
+      },
+      {
+        "check": "Warm exact actual native UV triangle coverage all original crop pixel centres",
+        "passed": true,
+        "fact": 21600
+      },
+      {
+        "check": "Warm actual native frame residual reconstructs target source normal p95<1deg max<2deg",
+        "passed": true,
+        "fact": [
+          0.2697593025525213,
+          0.31802866589174533
+        ]
+      },
+      {
+        "check": "Warm actual imported triangle height error <1.5mm at all real source pixel centres",
+        "passed": true,
+        "fact": 0.00025870080074072053
+      },
+      {
+        "check": "Mortar actual native triangle grid all cells exactly two triangles",
+        "passed": true,
+        "fact": [
+          264,
+          0.005188068374991417
+        ]
+      },
+      {
+        "check": "Mortar exact actual native UV triangle coverage all original crop pixel centres",
+        "passed": true,
+        "fact": 3500
+      },
+      {
+        "check": "Mortar actual native frame residual reconstructs target source normal p95<1deg max<2deg",
+        "passed": true,
+        "fact": [
+          0.27004042925828214,
+          0.319546004162847
+        ]
+      },
+      {
+        "check": "Mortar actual imported triangle height error <1.5mm at all real source pixel centres",
+        "passed": true,
+        "fact": 0.0002640376345496605
+      }
+    ],
+    "passed": 12,
+    "total": 12,
+    "roles": [
+      {
+        "role": "Light",
+        "actual_native_vertices": 1876,
+        "actual_native_triangles": 3458,
+        "all_source_pixel_centres": 27560,
+        "native_uv_grid_coordinate_max_px": 0.007942140102386475,
+        "native_actual_height_error_mm_p95": 0.05781334500035032,
+        "native_actual_height_error_mm_max": 0.5869608595031938,
+        "native_frame_source_normal_angle_error_p95_deg": 0.26948343229550153,
+        "native_frame_source_normal_angle_error_max_deg": 0.4060288031074741
+      },
+      {
+        "role": "Warm",
+        "actual_native_vertices": 1482,
+        "actual_native_triangles": 2712,
+        "all_source_pixel_centres": 21600,
+        "native_uv_grid_coordinate_max_px": 0.006418943405151367,
+        "native_actual_height_error_mm_p95": 0.05934098139963241,
+        "native_actual_height_error_mm_max": 0.25870080074072055,
+        "native_frame_source_normal_angle_error_p95_deg": 0.2697593025525213,
+        "native_frame_source_normal_angle_error_max_deg": 0.31802866589174533
+      },
+      {
+        "role": "Mortar",
+        "actual_native_vertices": 356,
+        "actual_native_triangles": 528,
+        "all_source_pixel_centres": 3500,
+        "native_uv_grid_coordinate_max_px": 0.005188068374991417,
+        "native_actual_height_error_mm_p95": 0.09038304543446037,
+        "native_actual_height_error_mm_max": 0.2640376345496605,
+        "native_frame_source_normal_angle_error_p95_deg": 0.27004042925828214,
+        "native_frame_source_normal_angle_error_max_deg": 0.319546004162847
+      }
+    ]
+  },
+  "original_16_source_bodies_unchanged": true,
+  "new_canonical_import_metadata_only_for_previously_unregistered_12_source_crop_files": true,
+  "original_full_vendor_archive_not_locally_recovered_no_new_donor": true,
+  "native_array_payload_transient_measurement_only_not_in_handoff": true,
+  "held": [
+    "Close gray/beauty optical at actual in-engine GPU and independent heterogeneous material review",
+    "Full brick module joint fit, physical source detail across complete modular architecture, optimized LODs, budget and performance in assembled context",
+    "Source metric crop material roles not whole facade tileable; residual branch bound only exact diagnostic mesh tangent model; authored scaled height not actual supplier measured product depth"
+  ]
+}

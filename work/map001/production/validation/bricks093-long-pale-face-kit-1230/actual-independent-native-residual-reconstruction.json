@@ -1,0 +1,120 @@
+{
+  "scope": "Independent actual native arrays reconstruct actual source intended geometric displacement and native tangent basis plus actual derived residual code; no native GPU or rendered proof. Native arrays are transient, digest captured in native receipt; regenerate from actual source fixture.",
+  "checks": [
+    {
+      "check": "Light actual native triangle grid all cells exactly two triangles",
+      "passed": true,
+      "fact": [
+        1729,
+        0.007942140102386475
+      ]
+    },
+    {
+      "check": "Light exact actual native UV triangle coverage all original crop pixel centres",
+      "passed": true,
+      "fact": 27560
+    },
+    {
+      "check": "Light actual native frame residual reconstructs target source normal p95<1deg max<2deg",
+      "passed": true,
+      "fact": [
+        0.26948343229550153,
+        0.4060288031074741
+      ]
+    },
+    {
+      "check": "Light actual imported triangle height error <1.5mm at all real source pixel centres",
+      "passed": true,
+      "fact": 0.0005869608595031937
+    },
+    {
+      "check": "Warm actual native triangle grid all cells exactly two triangles",
+      "passed": true,
+      "fact": [
+        1356,
+        0.006418943405151367
+      ]
+    },
+    {
+      "check": "Warm exact actual native UV triangle coverage all original crop pixel centres",
+      "passed": true,
+      "fact": 21600
+    },
+    {
+      "check": "Warm actual native frame residual reconstructs target source normal p95<1deg max<2deg",
+      "passed": true,
+      "fact": [
+        0.2697593025525213,
+        0.31802866589174533
+      ]
+    },
+    {
+      "check": "Warm actual imported triangle height error <1.5mm at all real source pixel centres",
+      "passed": true,
+      "fact": 0.00025870080074072053
+    },
+    {
+      "check": "Mortar actual native triangle grid all cells exactly two triangles",
+      "passed": true,
+      "fact": [
+        264,
+        0.005188068374991417
+      ]
+    },
+    {
+      "check": "Mortar exact actual native UV triangle coverage all original crop pixel centres",
+      "passed": true,
+      "fact": 3500
+    },
+    {
+      "check": "Mortar actual native frame residual reconstructs target source normal p95<1deg max<2deg",
+      "passed": true,
+      "fact": [
+        0.27004042925828214,
+        0.319546004162847
+      ]
+    },
+    {
+      "check": "Mortar actual imported triangle height error <1.5mm at all real source pixel centres",
+      "passed": true,
+      "fact": 0.0002640376345496605
+    }
+  ],
+  "passed": 12,
+  "total": 12,
+  "roles": [
+    {
+      "role": "Light",
+      "actual_native_vertices": 1876,
+      "actual_native_triangles": 3458,
+      "all_source_pixel_centres": 27560,
+      "native_uv_grid_coordinate_max_px": 0.007942140102386475,
+      "native_actual_height_error_mm_p95": 0.05781334500035032,
+      "native_actual_height_error_mm_max": 0.5869608595031938,
+      "native_frame_source_normal_angle_error_p95_deg": 0.26948343229550153,
+      "native_frame_source_normal_angle_error_max_deg": 0.4060288031074741
+    },
+    {
+      "role": "Warm",
+      "actual_native_vertices": 1482,
+      "actual_native_triangles": 2712,
+      "all_source_pixel_centres": 21600,
+      "native_uv_grid_coordinate_max_px": 0.006418943405151367,
+      "native_actual_height_error_mm_p95": 0.05934098139963241,
+      "native_actual_height_error_mm_max": 0.25870080074072055,
+      "native_frame_source_normal_angle_error_p95_deg": 0.2697593025525213,
+      "native_frame_source_normal_angle_error_max_deg": 0.31802866589174533
+    },
+    {
+      "role": "Mortar",
+      "actual_native_vertices": 356,
+      "actual_native_triangles": 528,
+      "all_source_pixel_centres": 3500,
+      "native_uv_grid_coordinate_max_px": 0.005188068374991417,
+      "native_actual_height_error_mm_p95": 0.09038304543446037,
+      "native_actual_height_error_mm_max": 0.2640376345496605,
+      "native_frame_source_normal_angle_error_p95_deg": 0.27004042925828214,
+      "native_frame_source_normal_angle_error_max_deg": 0.319546004162847
+    }
+  ]
+}

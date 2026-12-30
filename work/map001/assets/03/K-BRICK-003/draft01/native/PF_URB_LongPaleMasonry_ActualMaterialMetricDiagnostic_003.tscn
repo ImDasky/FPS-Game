@@ -1,0 +1,39 @@
+[gd_scene load_steps=13 format=3]
+[ext_resource type="Mesh" path="res://work/map001/assets/03/K-BRICK-003/draft01/native/SM_URB_LongPaleMasonry_Light_SourceNear.obj" id="m00"]
+[ext_resource type="Material" path="res://work/map001/assets/03/K-BRICK-003/draft01/native/MAT_URB_LongPaleMasonry_Light_PhysicalNear_003.tres" id="t00"]
+[ext_resource type="Mesh" path="res://work/map001/assets/03/K-BRICK-003/draft01/native/SM_URB_LongPaleMasonry_Light_RawFlatControl.obj" id="m01"]
+[ext_resource type="Material" path="res://work/map001/assets/03/K-BRICK-003/draft01/native/MAT_URB_LongPaleMasonry_Light_Raw_003.tres" id="t01"]
+[ext_resource type="Mesh" path="res://work/map001/assets/03/K-BRICK-003/draft01/native/SM_URB_LongPaleMasonry_Warm_SourceNear.obj" id="m10"]
+[ext_resource type="Material" path="res://work/map001/assets/03/K-BRICK-003/draft01/native/MAT_URB_LongPaleMasonry_Warm_PhysicalNear_003.tres" id="t10"]
+[ext_resource type="Mesh" path="res://work/map001/assets/03/K-BRICK-003/draft01/native/SM_URB_LongPaleMasonry_Warm_RawFlatControl.obj" id="m11"]
+[ext_resource type="Material" path="res://work/map001/assets/03/K-BRICK-003/draft01/native/MAT_URB_LongPaleMasonry_Warm_Raw_003.tres" id="t11"]
+[ext_resource type="Mesh" path="res://work/map001/assets/03/K-BRICK-003/draft01/native/SM_URB_LongPaleMasonry_Mortar_SourceNear.obj" id="m20"]
+[ext_resource type="Material" path="res://work/map001/assets/03/K-BRICK-003/draft01/native/MAT_URB_LongPaleMasonry_Mortar_PhysicalNear_003.tres" id="t20"]
+[ext_resource type="Mesh" path="res://work/map001/assets/03/K-BRICK-003/draft01/native/SM_URB_LongPaleMasonry_Mortar_RawFlatControl.obj" id="m21"]
+[ext_resource type="Material" path="res://work/map001/assets/03/K-BRICK-003/draft01/native/MAT_URB_LongPaleMasonry_Mortar_Raw_003.tres" id="t21"]
+[node name="LongPaleMasonryActualSourceDiagnostic" type="Node3D"]
+metadata/scope = "Three source face roles and raw/physical diagnostic only; no structural assembly, collision, LOD or game asset credit"
+[node name="LightPhysicalNear" type="MeshInstance3D" parent="."]
+position=Vector3(0.0,0,0.0)
+mesh=ExtResource("m00")
+material_override=ExtResource("t00")
+[node name="LightRaw" type="MeshInstance3D" parent="."]
+position=Vector3(0.32,0,0.0)
+mesh=ExtResource("m01")
+material_override=ExtResource("t01")
+[node name="WarmPhysicalNear" type="MeshInstance3D" parent="."]
+position=Vector3(0.0,0,0.055)
+mesh=ExtResource("m10")
+material_override=ExtResource("t10")
+[node name="WarmRaw" type="MeshInstance3D" parent="."]
+position=Vector3(0.32,0,0.055)
+mesh=ExtResource("m11")
+material_override=ExtResource("t11")
+[node name="MortarPhysicalNear" type="MeshInstance3D" parent="."]
+position=Vector3(0.0,0,0.11)
+mesh=ExtResource("m20")
+material_override=ExtResource("t20")
+[node name="MortarRaw" type="MeshInstance3D" parent="."]
+position=Vector3(0.32,0,0.11)
+mesh=ExtResource("m21")
+material_override=ExtResource("t21")
