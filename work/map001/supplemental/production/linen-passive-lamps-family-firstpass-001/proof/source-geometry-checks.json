@@ -1,0 +1,3465 @@
+{
+  "profiles": {
+    "C-LAMP_FIXTURE-001": {
+      "name": "WestfieldTripodFloorLampArt",
+      "purpose": "Original unlit tall domestic floor lamp with three physically splayed wood supports, distinct central metal carrier and hollow tapered linen shade. Passive fixed decorative piece only.",
+      "components": [
+        {
+          "name": "TripodLeg0GroundPad",
+          "kind": "disc",
+          "center": [
+            0.21685730317056753,
+            0.009,
+            0.030559942107087793
+          ],
+          "axis": 1,
+          "radius": 0.037,
+          "thick": 0.018,
+          "role": "gasket"
+        },
+        {
+          "name": "TripodLeg0",
+          "kind": "tripod_leg",
+          "role": "wood",
+          "grain": 1,
+          "lower": [
+            0.21685730317056753,
+            0.013,
+            0.030559942107087793
+          ],
+          "upper": [
+            0.04257928783714339,
+            1.062,
+            0.0060003539297021685
+          ],
+          "r1": 0.028,
+          "r2": 0.02,
+          "axis": 1
+        },
+        {
+          "name": "TripodLeg1GroundPad",
+          "kind": "disc",
+          "center": [
+            -0.13489433778820353,
+            0.009,
+            0.1725239624883513
+          ],
+          "axis": 1,
+          "radius": 0.037,
+          "thick": 0.018,
+          "role": "gasket"
+        },
+        {
+          "name": "TripodLeg1",
+          "kind": "tripod_leg",
+          "role": "wood",
+          "grain": 1,
+          "lower": [
+            -0.13489433778820353,
+            0.013,
+            0.1725239624883513
+          ],
+          "upper": [
+            -0.02648610285339156,
+            1.062,
+            0.033874567977164864
+          ],
+          "r1": 0.028,
+          "r2": 0.02,
+          "axis": 1
+        },
+        {
+          "name": "TripodLeg2GroundPad",
+          "kind": "disc",
+          "center": [
+            -0.08196296538236415,
+            0.009,
+            -0.203083904595439
+          ],
+          "axis": 1,
+          "radius": 0.037,
+          "thick": 0.018,
+          "role": "gasket"
+        },
+        {
+          "name": "TripodLeg2",
+          "kind": "tripod_leg",
+          "role": "wood",
+          "grain": 1,
+          "lower": [
+            -0.08196296538236415,
+            0.013,
+            -0.203083904595439
+          ],
+          "upper": [
+            -0.016093184983751865,
+            1.062,
+            -0.03987492190686702
+          ],
+          "r1": 0.028,
+          "r2": 0.02,
+          "axis": 1
+        },
+        {
+          "name": "SolidTripodCollar",
+          "kind": "outdoor_lathe",
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "axis": 1,
+          "rings": [
+            [
+              1.033,
+              0
+            ],
+            [
+              1.033,
+              0.064
+            ],
+            [
+              1.04,
+              0.076
+            ],
+            [
+              1.094,
+              0.074
+            ],
+            [
+              1.108,
+              0.046
+            ],
+            [
+              1.108,
+              0
+            ]
+          ],
+          "role": "shell"
+        },
+        {
+          "name": "DecorativeCentralNeck",
+          "kind": "outdoor_lathe",
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "axis": 1,
+          "rings": [
+            [
+              1.09,
+              0
+            ],
+            [
+              1.09,
+              0.025
+            ],
+            [
+              1.107,
+              0.027
+            ],
+            [
+              1.18,
+              0.015
+            ],
+            [
+              1.34,
+              0.015
+            ],
+            [
+              1.36,
+              0.023
+            ],
+            [
+              1.363,
+              0
+            ]
+          ],
+          "role": "hardware"
+        },
+        {
+          "name": "TallTaperedLinenShade",
+          "kind": "shade",
+          "role": "linen",
+          "grade": "linen",
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "profile": [
+            [
+              1.225,
+              0.203
+            ],
+            [
+              1.231,
+              0.202
+            ],
+            [
+              1.29,
+              0.189
+            ],
+            [
+              1.385,
+              0.164
+            ],
+            [
+              1.467,
+              0.144
+            ],
+            [
+              1.504,
+              0.135
+            ]
+          ],
+          "thickness": 0.0028,
+          "pleats": 0,
+          "amplitude": 0
+        },
+        {
+          "name": "TallNonfunctionalShadeCarrier0",
+          "kind": "rect",
+          "center": [
+            0.10537500000000001,
+            1.235,
+            0.0
+          ],
+          "size": [
+            0.19125,
+            0.009,
+            0.014
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.0025,
+          "bevel": 0.001,
+          "role": "hardware",
+          "rot": 0,
+          "other_axis_rotation": [
+            1,
+            0.0
+          ]
+        },
+        {
+          "name": "TallNonfunctionalShadeCarrier1",
+          "kind": "rect",
+          "center": [
+            -0.052687499999999984,
+            1.235,
+            0.09125742692378523
+          ],
+          "size": [
+            0.19125,
+            0.009,
+            0.014
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.0025,
+          "bevel": 0.001,
+          "role": "hardware",
+          "rot": 0,
+          "other_axis_rotation": [
+            1,
+            2.0943951023931953
+          ]
+        },
+        {
+          "name": "TallNonfunctionalShadeCarrier2",
+          "kind": "rect",
+          "center": [
+            -0.052687500000000054,
+            1.235,
+            -0.0912574269237852
+          ],
+          "size": [
+            0.19125,
+            0.009,
+            0.014
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.0025,
+          "bevel": 0.001,
+          "role": "hardware",
+          "rot": 0,
+          "other_axis_rotation": [
+            1,
+            4.1887902047863905
+          ]
+        }
+      ],
+      "joins": [
+        [
+          "TripodLeg0GroundPad",
+          "TripodLeg0"
+        ],
+        [
+          "TripodLeg0",
+          "SolidTripodCollar"
+        ],
+        [
+          "TripodLeg1GroundPad",
+          "TripodLeg1"
+        ],
+        [
+          "TripodLeg1",
+          "SolidTripodCollar"
+        ],
+        [
+          "TripodLeg2GroundPad",
+          "TripodLeg2"
+        ],
+        [
+          "TripodLeg2",
+          "SolidTripodCollar"
+        ],
+        [
+          "SolidTripodCollar",
+          "DecorativeCentralNeck"
+        ],
+        [
+          "TallNonfunctionalShadeCarrier0",
+          "DecorativeCentralNeck"
+        ],
+        [
+          "TallNonfunctionalShadeCarrier0",
+          "TallTaperedLinenShade"
+        ],
+        [
+          "TallNonfunctionalShadeCarrier1",
+          "DecorativeCentralNeck"
+        ],
+        [
+          "TallNonfunctionalShadeCarrier1",
+          "TallTaperedLinenShade"
+        ],
+        [
+          "TallNonfunctionalShadeCarrier2",
+          "DecorativeCentralNeck"
+        ],
+        [
+          "TallNonfunctionalShadeCarrier2",
+          "TallTaperedLinenShade"
+        ]
+      ],
+      "seats": [
+        [
+          0.21685730317056753,
+          0.030559942107087793
+        ],
+        [
+          0.22885730317056754,
+          0.030559942107087793
+        ],
+        [
+          0.20485730317056752,
+          0.030559942107087793
+        ],
+        [
+          0.21685730317056753,
+          0.03955994210708779
+        ],
+        [
+          0.21685730317056753,
+          0.021559942107087796
+        ],
+        [
+          -0.13489433778820353,
+          0.1725239624883513
+        ],
+        [
+          -0.12289433778820354,
+          0.1725239624883513
+        ],
+        [
+          -0.14689433778820354,
+          0.1725239624883513
+        ],
+        [
+          -0.13489433778820353,
+          0.18152396248835131
+        ],
+        [
+          -0.13489433778820353,
+          0.1635239624883513
+        ],
+        [
+          -0.08196296538236415,
+          -0.203083904595439
+        ],
+        [
+          -0.06996296538236416,
+          -0.203083904595439
+        ],
+        [
+          -0.09396296538236415,
+          -0.203083904595439
+        ],
+        [
+          -0.08196296538236415,
+          -0.194083904595439
+        ],
+        [
+          -0.08196296538236415,
+          -0.21208390459543902
+        ]
+      ],
+      "feature": {
+        "mode": "floor",
+        "receiver": [
+          0.1,
+          0.35
+        ],
+        "shade_center": [
+          0,
+          0
+        ],
+        "shade_y": [
+          1.225,
+          1.504
+        ],
+        "shade_radius": [
+          0.203,
+          0.135
+        ],
+        "open_samples": [
+          [
+            0.06,
+            0.06
+          ],
+          [
+            -0.06,
+            0.06
+          ],
+          [
+            0.06,
+            -0.06
+          ]
+        ],
+        "shell_y": 1.39,
+        "shell_probe_z": 0.0,
+        "expected_side": 0.162,
+        "side_min_void": 0.29
+      },
+      "lod": 7.0,
+      "far_cull": 32.0
+    },
+    "C-LAMP_FIXTURE-002": {
+      "name": "CeladonBedsideLampArt",
+      "purpose": "Original shorter tabletop ornamental lamp with sculpted full rounded celadon stoneware base, actual short metal stem and gathered bell-shaped hollow linen shade. No operating components.",
+      "components": [
+        {
+          "name": "CeramicBaseIsolationFoot",
+          "kind": "disc",
+          "center": [
+            0,
+            0.005,
+            0
+          ],
+          "axis": 1,
+          "radius": 0.088,
+          "thick": 0.01,
+          "role": "gasket"
+        },
+        {
+          "name": "OriginalBulgedCeladonBase",
+          "kind": "outdoor_lathe",
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "axis": 1,
+          "rings": [
+            [
+              0.008,
+              0
+            ],
+            [
+              0.008,
+              0.083
+            ],
+            [
+              0.014,
+              0.089
+            ],
+            [
+              0.027,
+              0.093
+            ],
+            [
+              0.053,
+              0.098
+            ],
+            [
+              0.082,
+              0.1
+            ],
+            [
+              0.112,
+              0.091
+            ],
+            [
+              0.151,
+              0.073
+            ],
+            [
+              0.188,
+              0.055
+            ],
+            [
+              0.208,
+              0.039
+            ],
+            [
+              0.219,
+              0.039
+            ],
+            [
+              0.221,
+              0
+            ]
+          ],
+          "role": "ceramic"
+        },
+        {
+          "name": "ShortPassiveMetalNeck",
+          "kind": "outdoor_lathe",
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "axis": 1,
+          "rings": [
+            [
+              0.212,
+              0
+            ],
+            [
+              0.212,
+              0.029
+            ],
+            [
+              0.225,
+              0.03
+            ],
+            [
+              0.232,
+              0.021
+            ],
+            [
+              0.282,
+              0.018
+            ],
+            [
+              0.323,
+              0.02
+            ],
+            [
+              0.325,
+              0
+            ]
+          ],
+          "role": "shell"
+        },
+        {
+          "name": "GatheredBellLinenShade",
+          "kind": "shade",
+          "role": "linen",
+          "grade": "linen",
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "profile": [
+            [
+              0.274,
+              0.15
+            ],
+            [
+              0.279,
+              0.15
+            ],
+            [
+              0.298,
+              0.147
+            ],
+            [
+              0.333,
+              0.138
+            ],
+            [
+              0.381,
+              0.117
+            ],
+            [
+              0.422,
+              0.112
+            ]
+          ],
+          "thickness": 0.0028,
+          "pleats": 12,
+          "amplitude": 0.0018
+        },
+        {
+          "name": "DeskNonfunctionalShadeCarrier0",
+          "kind": "rect",
+          "center": [
+            0.08084999999999999,
+            0.282,
+            0.0
+          ],
+          "size": [
+            0.1383,
+            0.009,
+            0.014
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.0025,
+          "bevel": 0.001,
+          "role": "hardware",
+          "rot": 0,
+          "other_axis_rotation": [
+            1,
+            0.0
+          ]
+        },
+        {
+          "name": "DeskNonfunctionalShadeCarrier1",
+          "kind": "rect",
+          "center": [
+            -0.040424999999999975,
+            0.282,
+            0.07001815389597187
+          ],
+          "size": [
+            0.1383,
+            0.009,
+            0.014
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.0025,
+          "bevel": 0.001,
+          "role": "hardware",
+          "rot": 0,
+          "other_axis_rotation": [
+            1,
+            2.0943951023931953
+          ]
+        },
+        {
+          "name": "DeskNonfunctionalShadeCarrier2",
+          "kind": "rect",
+          "center": [
+            -0.04042500000000003,
+            0.282,
+            -0.07001815389597184
+          ],
+          "size": [
+            0.1383,
+            0.009,
+            0.014
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.0025,
+          "bevel": 0.001,
+          "role": "hardware",
+          "rot": 0,
+          "other_axis_rotation": [
+            1,
+            4.1887902047863905
+          ]
+        }
+      ],
+      "joins": [
+        [
+          "CeramicBaseIsolationFoot",
+          "OriginalBulgedCeladonBase"
+        ],
+        [
+          "OriginalBulgedCeladonBase",
+          "ShortPassiveMetalNeck"
+        ],
+        [
+          "DeskNonfunctionalShadeCarrier0",
+          "ShortPassiveMetalNeck"
+        ],
+        [
+          "DeskNonfunctionalShadeCarrier0",
+          "GatheredBellLinenShade"
+        ],
+        [
+          "DeskNonfunctionalShadeCarrier1",
+          "ShortPassiveMetalNeck"
+        ],
+        [
+          "DeskNonfunctionalShadeCarrier1",
+          "GatheredBellLinenShade"
+        ],
+        [
+          "DeskNonfunctionalShadeCarrier2",
+          "ShortPassiveMetalNeck"
+        ],
+        [
+          "DeskNonfunctionalShadeCarrier2",
+          "GatheredBellLinenShade"
+        ]
+      ],
+      "seats": [
+        [
+          0,
+          0
+        ],
+        [
+          0.05,
+          0
+        ],
+        [
+          -0.05,
+          0
+        ],
+        [
+          0,
+          0.05
+        ],
+        [
+          0,
+          -0.05
+        ]
+      ],
+      "feature": {
+        "mode": "table",
+        "receiver": [
+          0.11,
+          0.04
+        ],
+        "shade_center": [
+          0,
+          0
+        ],
+        "shade_y": [
+          0.274,
+          0.422
+        ],
+        "shade_radius": [
+          0.15,
+          0.112
+        ],
+        "open_samples": [
+          [
+            0.05,
+            0.05
+          ],
+          [
+            -0.05,
+            0.05
+          ],
+          [
+            0.05,
+            -0.05
+          ]
+        ],
+        "shell_y": 0.37,
+        "shell_probe_z": 0.0,
+        "expected_side": 0.122,
+        "side_min_void": 0.2
+      },
+      "lod": 4.5,
+      "far_cull": 32.0
+    },
+    "C-LAMP_FIXTURE-003": {
+      "name": "BriarfordUpliftWallSconceArt",
+      "purpose": "Original compact passive wall sconce with physically separated wall plate, offset decorative arm and upward flared hollow linen shade. No lighting system or functional mounting design.",
+      "components": [
+        {
+          "name": "OpaqueRearPad0",
+          "kind": "rect",
+          "center": [
+            -0.041,
+            -0.081,
+            0.006
+          ],
+          "size": [
+            0.034,
+            0.032,
+            0.012
+          ],
+          "axis": 2,
+          "grain": 2,
+          "r": 0.005,
+          "bevel": 0.001,
+          "role": "gasket",
+          "rot": 0
+        },
+        {
+          "name": "OpaqueRearPad1",
+          "kind": "rect",
+          "center": [
+            0.041,
+            -0.081,
+            0.006
+          ],
+          "size": [
+            0.034,
+            0.032,
+            0.012
+          ],
+          "axis": 2,
+          "grain": 2,
+          "r": 0.005,
+          "bevel": 0.001,
+          "role": "gasket",
+          "rot": 0
+        },
+        {
+          "name": "OpaqueRearPad2",
+          "kind": "rect",
+          "center": [
+            -0.041,
+            0.081,
+            0.006
+          ],
+          "size": [
+            0.034,
+            0.032,
+            0.012
+          ],
+          "axis": 2,
+          "grain": 2,
+          "r": 0.005,
+          "bevel": 0.001,
+          "role": "gasket",
+          "rot": 0
+        },
+        {
+          "name": "OpaqueRearPad3",
+          "kind": "rect",
+          "center": [
+            0.041,
+            0.081,
+            0.006
+          ],
+          "size": [
+            0.034,
+            0.032,
+            0.012
+          ],
+          "axis": 2,
+          "grain": 2,
+          "r": 0.005,
+          "bevel": 0.001,
+          "role": "gasket",
+          "rot": 0
+        },
+        {
+          "name": "RoundedWallPlate",
+          "kind": "rect",
+          "center": [
+            0,
+            0,
+            0.023
+          ],
+          "size": [
+            0.126,
+            0.22,
+            0.026
+          ],
+          "axis": 2,
+          "grain": 2,
+          "r": 0.025,
+          "bevel": 0.003,
+          "role": "shell",
+          "rot": 0
+        },
+        {
+          "name": "PassiveOffsetHorizontalArm",
+          "kind": "rect",
+          "center": [
+            0,
+            -0.045,
+            0.087
+          ],
+          "size": [
+            0.039,
+            0.036,
+            0.132
+          ],
+          "axis": 2,
+          "grain": 2,
+          "r": 0.006,
+          "bevel": 0.0017,
+          "role": "shell",
+          "rot": 0
+        },
+        {
+          "name": "PassiveUpturnedShadeStem",
+          "kind": "outdoor_lathe",
+          "center": [
+            0,
+            0,
+            0.15
+          ],
+          "axis": 1,
+          "rings": [
+            [
+              -0.064,
+              0
+            ],
+            [
+              -0.064,
+              0.024
+            ],
+            [
+              -0.056,
+              0.027
+            ],
+            [
+              -0.007,
+              0.018
+            ],
+            [
+              0.095,
+              0.015
+            ],
+            [
+              0.122,
+              0.018
+            ],
+            [
+              0.123,
+              0
+            ]
+          ],
+          "role": "hardware"
+        },
+        {
+          "name": "UpliftShortFlaredLinenShade",
+          "kind": "shade",
+          "role": "linen",
+          "grade": "linen",
+          "center": [
+            0,
+            0,
+            0.15
+          ],
+          "profile": [
+            [
+              0.02,
+              0.076
+            ],
+            [
+              0.026,
+              0.077
+            ],
+            [
+              0.071,
+              0.087
+            ],
+            [
+              0.126,
+              0.098
+            ],
+            [
+              0.179,
+              0.107
+            ],
+            [
+              0.211,
+              0.113
+            ]
+          ],
+          "thickness": 0.0028,
+          "pleats": 0,
+          "amplitude": 0
+        },
+        {
+          "name": "WallNonfunctionalShadeCarrier0",
+          "kind": "rect",
+          "center": [
+            0.04535,
+            0.028,
+            0.15
+          ],
+          "size": [
+            0.0673,
+            0.009,
+            0.014
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.0025,
+          "bevel": 0.001,
+          "role": "hardware",
+          "rot": 0,
+          "other_axis_rotation": [
+            1,
+            0.0
+          ]
+        },
+        {
+          "name": "WallNonfunctionalShadeCarrier1",
+          "kind": "rect",
+          "center": [
+            -0.02267499999999999,
+            0.028,
+            0.1892742520616243
+          ],
+          "size": [
+            0.0673,
+            0.009,
+            0.014
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.0025,
+          "bevel": 0.001,
+          "role": "hardware",
+          "rot": 0,
+          "other_axis_rotation": [
+            1,
+            2.0943951023931953
+          ]
+        },
+        {
+          "name": "WallNonfunctionalShadeCarrier2",
+          "kind": "rect",
+          "center": [
+            -0.02267500000000002,
+            0.028,
+            0.11072574793837571
+          ],
+          "size": [
+            0.0673,
+            0.009,
+            0.014
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.0025,
+          "bevel": 0.001,
+          "role": "hardware",
+          "rot": 0,
+          "other_axis_rotation": [
+            1,
+            4.1887902047863905
+          ]
+        }
+      ],
+      "joins": [
+        [
+          "OpaqueRearPad0",
+          "RoundedWallPlate"
+        ],
+        [
+          "OpaqueRearPad1",
+          "RoundedWallPlate"
+        ],
+        [
+          "OpaqueRearPad2",
+          "RoundedWallPlate"
+        ],
+        [
+          "OpaqueRearPad3",
+          "RoundedWallPlate"
+        ],
+        [
+          "RoundedWallPlate",
+          "PassiveOffsetHorizontalArm"
+        ],
+        [
+          "PassiveOffsetHorizontalArm",
+          "PassiveUpturnedShadeStem"
+        ],
+        [
+          "WallNonfunctionalShadeCarrier0",
+          "PassiveUpturnedShadeStem"
+        ],
+        [
+          "WallNonfunctionalShadeCarrier0",
+          "UpliftShortFlaredLinenShade"
+        ],
+        [
+          "WallNonfunctionalShadeCarrier1",
+          "PassiveUpturnedShadeStem"
+        ],
+        [
+          "WallNonfunctionalShadeCarrier1",
+          "UpliftShortFlaredLinenShade"
+        ],
+        [
+          "WallNonfunctionalShadeCarrier2",
+          "PassiveUpturnedShadeStem"
+        ],
+        [
+          "WallNonfunctionalShadeCarrier2",
+          "UpliftShortFlaredLinenShade"
+        ]
+      ],
+      "seats": [
+        [
+          -0.041,
+          -0.081
+        ],
+        [
+          -0.029,
+          -0.081
+        ],
+        [
+          -0.053000000000000005,
+          -0.081
+        ],
+        [
+          -0.041,
+          -0.07200000000000001
+        ],
+        [
+          -0.041,
+          -0.09
+        ],
+        [
+          0.041,
+          -0.081
+        ],
+        [
+          0.053000000000000005,
+          -0.081
+        ],
+        [
+          0.029,
+          -0.081
+        ],
+        [
+          0.041,
+          -0.07200000000000001
+        ],
+        [
+          0.041,
+          -0.09
+        ],
+        [
+          -0.041,
+          0.081
+        ],
+        [
+          -0.029,
+          0.081
+        ],
+        [
+          -0.053000000000000005,
+          0.081
+        ],
+        [
+          -0.041,
+          0.09
+        ],
+        [
+          -0.041,
+          0.07200000000000001
+        ],
+        [
+          0.041,
+          0.081
+        ],
+        [
+          0.053000000000000005,
+          0.081
+        ],
+        [
+          0.029,
+          0.081
+        ],
+        [
+          0.041,
+          0.09
+        ],
+        [
+          0.041,
+          0.07200000000000001
+        ]
+      ],
+      "feature": {
+        "mode": "wall",
+        "receiver": [
+          1.03,
+          1.69
+        ],
+        "shade_center": [
+          0,
+          0.15
+        ],
+        "shade_y": [
+          0.02,
+          0.211
+        ],
+        "shade_radius": [
+          0.076,
+          0.113
+        ],
+        "open_samples": [
+          [
+            0.035,
+            0.185
+          ],
+          [
+            -0.035,
+            0.185
+          ],
+          [
+            0.035,
+            0.115
+          ]
+        ],
+        "shell_y": 0.143,
+        "shell_probe_z": 0.15,
+        "expected_side": 0.101,
+        "side_min_void": 0.17
+      },
+      "lod": 4.5,
+      "far_cull": 32.0
+    }
+  },
+  "results": [
+    {
+      "asset_id": "C-LAMP_FIXTURE-001",
+      "lod": "Near",
+      "role": "linen",
+      "file": "Map001/Props/C-LAMP_FIXTURE-001/meshes/SM_WestfieldTripodFloorLampArt_linen_Near.obj",
+      "triangles": 1920,
+      "components": [
+        {
+          "component": "TallTaperedLinenShade",
+          "role": "linen",
+          "grade": "linen",
+          "triangles": 1920,
+          "vertices": 960,
+          "component_bounds": [
+            [
+              -0.203,
+              1.225,
+              -0.203
+            ],
+            [
+              0.203,
+              1.504,
+              0.203
+            ]
+          ],
+          "volume_m3": 0.0008245393159937812,
+          "closed_edges": 2880,
+          "Euler": 0,
+          "face_start": 0,
+          "face_end": 1920,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.00039544100123081147
+        }
+      ],
+      "sha256": "a1b07a17c6c9ad02a81a8b7cee50b1e176395224770ab394c428ee9f62e25a49",
+      "bytes": 145513
+    },
+    {
+      "asset_id": "C-LAMP_FIXTURE-001",
+      "lod": "Near",
+      "file": "Map001/Props/C-LAMP_FIXTURE-001/meshes/SM_WestfieldTripodFloorLampArt_metal_Near.obj",
+      "triangles": 3168,
+      "components": [
+        {
+          "component": "TripodLeg0GroundPad",
+          "role": "gasket",
+          "triangles": 512,
+          "vertices": 258,
+          "Euler": 2,
+          "closed_edges": 768,
+          "volume_m3": 7.677564981446084e-05,
+          "bounds": [
+            [
+              0.17985730317056753,
+              0.0,
+              -0.006440057892912205
+            ],
+            [
+              0.25385730317056754,
+              0.018,
+              0.0675599421070878
+            ]
+          ],
+          "face_start": 0,
+          "face_end": 512,
+          "min_source_uv_area2": 1.9730066354409928e-05,
+          "rotated_bounds": [
+            [
+              0.17985730317056753,
+              0.0,
+              -0.006440057892912205
+            ],
+            [
+              0.25385730317056754,
+              0.018,
+              0.0675599421070878
+            ]
+          ]
+        },
+        {
+          "component": "TripodLeg1GroundPad",
+          "role": "gasket",
+          "triangles": 512,
+          "vertices": 258,
+          "Euler": 2,
+          "closed_edges": 768,
+          "volume_m3": 7.677564981446056e-05,
+          "bounds": [
+            [
+              -0.17189433778820354,
+              0.0,
+              0.1355239624883513
+            ],
+            [
+              -0.09789433778820353,
+              0.018,
+              0.2095239624883513
+            ]
+          ],
+          "face_start": 512,
+          "face_end": 1024,
+          "min_source_uv_area2": 1.9730066354409935e-05,
+          "rotated_bounds": [
+            [
+              -0.17189433778820354,
+              0.0,
+              0.1355239624883513
+            ],
+            [
+              -0.09789433778820353,
+              0.018,
+              0.2095239624883513
+            ]
+          ]
+        },
+        {
+          "component": "TripodLeg2GroundPad",
+          "role": "gasket",
+          "triangles": 512,
+          "vertices": 258,
+          "Euler": 2,
+          "closed_edges": 768,
+          "volume_m3": 7.677564981446073e-05,
+          "bounds": [
+            [
+              -0.11896296538236414,
+              0.0,
+              -0.24008390459543902
+            ],
+            [
+              -0.044962965382364155,
+              0.018,
+              -0.166083904595439
+            ]
+          ],
+          "face_start": 1024,
+          "face_end": 1536,
+          "min_source_uv_area2": 1.9730066354409935e-05,
+          "rotated_bounds": [
+            [
+              -0.11896296538236414,
+              0.0,
+              -0.24008390459543902
+            ],
+            [
+              -0.044962965382364155,
+              0.018,
+              -0.166083904595439
+            ]
+          ]
+        },
+        {
+          "component": "SolidTripodCollar",
+          "role": "shell",
+          "triangles": 512,
+          "vertices": 258,
+          "Euler": 2,
+          "closed_edges": 768,
+          "volume_m3": 0.0012215810854512947,
+          "bounds": [
+            [
+              -0.076,
+              1.033,
+              -0.076
+            ],
+            [
+              0.076,
+              1.108,
+              0.076
+            ]
+          ],
+          "face_start": 1536,
+          "face_end": 2048,
+          "min_source_uv_area2": 0.0005545435108285096,
+          "rotated_bounds": [
+            [
+              -0.076,
+              1.033,
+              -0.076
+            ],
+            [
+              0.076,
+              1.108,
+              0.076
+            ]
+          ]
+        },
+        {
+          "component": "DecorativeCentralNeck",
+          "role": "hardware",
+          "triangles": 640,
+          "vertices": 322,
+          "Euler": 2,
+          "closed_edges": 960,
+          "volume_m3": 0.00027734093614721644,
+          "bounds": [
+            [
+              -0.027,
+              1.09,
+              -0.027
+            ],
+            [
+              0.027,
+              1.363,
+              0.027
+            ]
+          ],
+          "face_start": 2048,
+          "face_end": 2688,
+          "min_source_uv_area2": 0.00012216577765996722,
+          "rotated_bounds": [
+            [
+              -0.027,
+              1.09,
+              -0.027
+            ],
+            [
+              0.027,
+              1.363,
+              0.027
+            ]
+          ]
+        },
+        {
+          "component": "TallNonfunctionalShadeCarrier0",
+          "role": "hardware",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              0.009750000000000009,
+              1.2305000000000001,
+              -0.007000000000000001
+            ],
+            [
+              0.201,
+              1.2395,
+              0.007000000000000001
+            ]
+          ],
+          "volume_m3": 2.3640941185575196e-05,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 2688,
+          "face_end": 2848,
+          "min_source_uv_area2": 1.769991270367161e-05,
+          "rotated_bounds": [
+            [
+              0.009750000000000009,
+              1.2305000000000001,
+              -0.007000000000000001
+            ],
+            [
+              0.201,
+              1.2395,
+              0.007000000000000001
+            ]
+          ]
+        },
+        {
+          "component": "TallNonfunctionalShadeCarrier1",
+          "role": "hardware",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.14831249999999999,
+              1.2305000000000001,
+              0.08425742692378523
+            ],
+            [
+              0.04293750000000002,
+              1.2395,
+              0.09825742692378524
+            ]
+          ],
+          "volume_m3": 2.3640941185572306e-05,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 2848,
+          "face_end": 3008,
+          "min_source_uv_area2": 1.7699912703671587e-05,
+          "rotated_bounds": [
+            [
+              -0.10562572647046446,
+              1.2305000000000001,
+              0.005880199042924861
+            ],
+            [
+              0.00025072647046448654,
+              1.2395,
+              0.1766346548046456
+            ]
+          ]
+        },
+        {
+          "component": "TallNonfunctionalShadeCarrier2",
+          "role": "hardware",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.14831250000000007,
+              1.2305000000000001,
+              -0.09825742692378521
+            ],
+            [
+              0.04293749999999995,
+              1.2395,
+              -0.0842574269237852
+            ]
+          ],
+          "volume_m3": 2.3640941185573895e-05,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 3008,
+          "face_end": 3168,
+          "min_source_uv_area2": 1.7699912703671587e-05,
+          "rotated_bounds": [
+            [
+              -0.10562572647046459,
+              1.2305000000000001,
+              -0.17663465480464557
+            ],
+            [
+              0.00025072647046448654,
+              1.2395,
+              -0.005880199042924861
+            ]
+          ]
+        }
+      ],
+      "bytes": 237719,
+      "sha256": "3449108ef77a3ed2289c9019a4668173edeecca4d684a6c9db82e95ba4242e3f",
+      "role": "metal"
+    },
+    {
+      "asset_id": "C-LAMP_FIXTURE-001",
+      "lod": "Near",
+      "role": "wood",
+      "file": "Map001/Props/C-LAMP_FIXTURE-001/meshes/SM_WestfieldTripodFloorLampArt_wood_Near.obj",
+      "triangles": 1008,
+      "components": [
+        {
+          "component": "TripodLeg0",
+          "role": "wood",
+          "grade": "none",
+          "triangles": 336,
+          "vertices": 170,
+          "component_bounds": [
+            [
+              0.02519345806714478,
+              0.013,
+              -0.013631252247637046
+            ],
+            [
+              0.24241741095589958,
+              1.062,
+              0.058216107872604395
+            ]
+          ],
+          "volume_m3": 0.0018765077968119874,
+          "closed_edges": 504,
+          "Euler": 2,
+          "face_start": 0,
+          "face_end": 336,
+          "source_cut_end_triangles": 56,
+          "min_source_uv_area2": 6.540204154016562e-05
+        },
+        {
+          "component": "TripodLeg1",
+          "role": "wood",
+          "grade": "none",
+          "triangles": 336,
+          "vertices": 170,
+          "component_bounds": [
+            [
+              -0.16137662249911616,
+              0.013,
+              0.01595430889483267
+            ],
+            [
+              -0.008112226377413743,
+              1.062,
+              0.1985828709651947
+            ]
+          ],
+          "volume_m3": 0.0018765077968119876,
+          "closed_edges": 504,
+          "Euler": 2,
+          "face_start": 336,
+          "face_end": 672,
+          "source_cut_end_triangles": 56,
+          "min_source_uv_area2": 6.540204154016507e-05
+        },
+        {
+          "component": "TripodLeg2",
+          "role": "wood",
+          "grade": "none",
+          "triangles": 336,
+          "vertices": 170,
+          "component_bounds": [
+            [
+              -0.10904078845678358,
+              0.013,
+              -0.228798978837799
+            ],
+            [
+              0.002918768310268948,
+              1.062,
+              -0.022323056647195628
+            ]
+          ],
+          "volume_m3": 0.0018765077968119863,
+          "closed_edges": 504,
+          "Euler": 2,
+          "face_start": 672,
+          "face_end": 1008,
+          "source_cut_end_triangles": 56,
+          "min_source_uv_area2": 6.540204154016582e-05
+        }
+      ],
+      "sha256": "41b351df32efb5dd9cef15d29b9f991a5b052b6b40d75126e121bea6aec5942b",
+      "bytes": 81886
+    },
+    {
+      "asset_id": "C-LAMP_FIXTURE-001",
+      "lod": "Far",
+      "role": "linen",
+      "file": "Map001/Props/C-LAMP_FIXTURE-001/meshes/SM_WestfieldTripodFloorLampArt_linen_Far.obj",
+      "triangles": 960,
+      "components": [
+        {
+          "component": "TallTaperedLinenShade",
+          "role": "linen",
+          "grade": "linen",
+          "triangles": 960,
+          "vertices": 480,
+          "component_bounds": [
+            [
+              -0.203,
+              1.225,
+              -0.203
+            ],
+            [
+              0.203,
+              1.504,
+              0.203
+            ]
+          ],
+          "volume_m3": 0.000821997536458637,
+          "closed_edges": 1440,
+          "Euler": 0,
+          "face_start": 0,
+          "face_end": 960,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.0007884439771915582
+        }
+      ],
+      "sha256": "6d9d3cf36e2fdf4f6ee0d62b38ce2b76f3e2de739b3a8d0036ac1a1b787f3eea",
+      "bytes": 71420
+    },
+    {
+      "asset_id": "C-LAMP_FIXTURE-001",
+      "lod": "Far",
+      "file": "Map001/Props/C-LAMP_FIXTURE-001/meshes/SM_WestfieldTripodFloorLampArt_metal_Far.obj",
+      "triangles": 1632,
+      "components": [
+        {
+          "component": "TripodLeg0GroundPad",
+          "role": "gasket",
+          "triangles": 256,
+          "vertices": 130,
+          "Euler": 2,
+          "closed_edges": 384,
+          "volume_m3": 7.640595407568453e-05,
+          "bounds": [
+            [
+              0.17985730317056753,
+              0.0,
+              -0.006440057892912205
+            ],
+            [
+              0.25385730317056754,
+              0.018,
+              0.0675599421070878
+            ]
+          ],
+          "face_start": 0,
+          "face_end": 256,
+          "min_source_uv_area2": 3.9270121384276086e-05,
+          "rotated_bounds": [
+            [
+              0.17985730317056753,
+              0.0,
+              -0.006440057892912205
+            ],
+            [
+              0.25385730317056754,
+              0.018,
+              0.0675599421070878
+            ]
+          ]
+        },
+        {
+          "component": "TripodLeg1GroundPad",
+          "role": "gasket",
+          "triangles": 256,
+          "vertices": 130,
+          "Euler": 2,
+          "closed_edges": 384,
+          "volume_m3": 7.640595407568434e-05,
+          "bounds": [
+            [
+              -0.17189433778820354,
+              0.0,
+              0.1355239624883513
+            ],
+            [
+              -0.09789433778820353,
+              0.018,
+              0.2095239624883513
+            ]
+          ],
+          "face_start": 256,
+          "face_end": 512,
+          "min_source_uv_area2": 3.9270121384276025e-05,
+          "rotated_bounds": [
+            [
+              -0.17189433778820354,
+              0.0,
+              0.1355239624883513
+            ],
+            [
+              -0.09789433778820353,
+              0.018,
+              0.2095239624883513
+            ]
+          ]
+        },
+        {
+          "component": "TripodLeg2GroundPad",
+          "role": "gasket",
+          "triangles": 256,
+          "vertices": 130,
+          "Euler": 2,
+          "closed_edges": 384,
+          "volume_m3": 7.640595407568446e-05,
+          "bounds": [
+            [
+              -0.11896296538236414,
+              0.0,
+              -0.24008390459543902
+            ],
+            [
+              -0.044962965382364155,
+              0.018,
+              -0.166083904595439
+            ]
+          ],
+          "face_start": 512,
+          "face_end": 768,
+          "min_source_uv_area2": 3.927012138427615e-05,
+          "rotated_bounds": [
+            [
+              -0.11896296538236414,
+              0.0,
+              -0.24008390459543902
+            ],
+            [
+              -0.044962965382364155,
+              0.018,
+              -0.166083904595439
+            ]
+          ]
+        },
+        {
+          "component": "SolidTripodCollar",
+          "role": "shell",
+          "triangles": 256,
+          "vertices": 130,
+          "Euler": 2,
+          "closed_edges": 384,
+          "volume_m3": 0.0012156988386327731,
+          "bounds": [
+            [
+              -0.076,
+              1.033,
+              -0.076
+            ],
+            [
+              0.076,
+              1.108,
+              0.076
+            ]
+          ],
+          "face_start": 768,
+          "face_end": 1024,
+          "min_source_uv_area2": 0.0011037464645034295,
+          "rotated_bounds": [
+            [
+              -0.076,
+              1.033,
+              -0.076
+            ],
+            [
+              0.076,
+              1.108,
+              0.076
+            ]
+          ]
+        },
+        {
+          "component": "DecorativeCentralNeck",
+          "role": "hardware",
+          "triangles": 320,
+          "vertices": 162,
+          "Euler": 2,
+          "closed_edges": 480,
+          "volume_m3": 0.0002760054637346788,
+          "bounds": [
+            [
+              -0.027,
+              1.09,
+              -0.027
+            ],
+            [
+              0.027,
+              1.363,
+              0.027
+            ]
+          ],
+          "face_start": 1024,
+          "face_end": 1344,
+          "min_source_uv_area2": 0.0002545962030252938,
+          "rotated_bounds": [
+            [
+              -0.027,
+              1.09,
+              -0.027
+            ],
+            [
+              0.027,
+              1.363,
+              0.027
+            ]
+          ]
+        },
+        {
+          "component": "TallNonfunctionalShadeCarrier0",
+          "role": "hardware",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              0.009750000000000009,
+              1.2305000000000001,
+              -0.007000000000000001
+            ],
+            [
+              0.201,
+              1.2395,
+              0.007000000000000001
+            ]
+          ],
+          "volume_m3": 2.3628842508225946e-05,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 1344,
+          "face_end": 1440,
+          "min_source_uv_area2": 3.270517414832215e-05,
+          "rotated_bounds": [
+            [
+              0.009750000000000009,
+              1.2305000000000001,
+              -0.007000000000000001
+            ],
+            [
+              0.201,
+              1.2395,
+              0.007000000000000001
+            ]
+          ]
+        },
+        {
+          "component": "TallNonfunctionalShadeCarrier1",
+          "role": "hardware",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.14831249999999999,
+              1.2305000000000001,
+              0.08425742692378523
+            ],
+            [
+              0.04293750000000002,
+              1.2395,
+              0.09825742692378524
+            ]
+          ],
+          "volume_m3": 2.362884250822566e-05,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 1440,
+          "face_end": 1536,
+          "min_source_uv_area2": 3.2705174148322105e-05,
+          "rotated_bounds": [
+            [
+              -0.1055619288827526,
+              1.2305000000000001,
+              0.00594399663063673
+            ],
+            [
+              0.0001869288827526308,
+              1.2395,
+              0.17657085721693375
+            ]
+          ]
+        },
+        {
+          "component": "TallNonfunctionalShadeCarrier2",
+          "role": "hardware",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.14831250000000007,
+              1.2305000000000001,
+              -0.09825742692378521
+            ],
+            [
+              0.04293749999999995,
+              1.2395,
+              -0.0842574269237852
+            ]
+          ],
+          "volume_m3": 2.3628842508224574e-05,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 1536,
+          "face_end": 1632,
+          "min_source_uv_area2": 3.2705174148322105e-05,
+          "rotated_bounds": [
+            [
+              -0.10556192888275273,
+              1.2305000000000001,
+              -0.1765708572169337
+            ],
+            [
+              0.00018692888275262387,
+              1.2395,
+              -0.0059439966306367165
+            ]
+          ]
+        }
+      ],
+      "bytes": 118522,
+      "sha256": "f53c65168e7374749d88fcd5126944843aa6c1bff8f5df3a0cd7bf82db3714a2",
+      "role": "metal"
+    },
+    {
+      "asset_id": "C-LAMP_FIXTURE-001",
+      "lod": "Far",
+      "role": "wood",
+      "file": "Map001/Props/C-LAMP_FIXTURE-001/meshes/SM_WestfieldTripodFloorLampArt_wood_Far.obj",
+      "triangles": 576,
+      "components": [
+        {
+          "component": "TripodLeg0",
+          "role": "wood",
+          "grade": "none",
+          "triangles": 192,
+          "vertices": 98,
+          "component_bounds": [
+            [
+              0.02519345806714478,
+              0.013,
+              -0.013631252247637046
+            ],
+            [
+              0.24241741095589958,
+              1.062,
+              0.058216107872604395
+            ]
+          ],
+          "volume_m3": 0.0018440857464540985,
+          "closed_edges": 288,
+          "Euler": 2,
+          "face_start": 0,
+          "face_end": 192,
+          "source_cut_end_triangles": 32,
+          "min_source_uv_area2": 0.0001340010365847719
+        },
+        {
+          "component": "TripodLeg1",
+          "role": "wood",
+          "grade": "none",
+          "triangles": 192,
+          "vertices": 98,
+          "component_bounds": [
+            [
+              -0.16137662249911616,
+              0.013,
+              0.01595430889483267
+            ],
+            [
+              -0.008112226377413743,
+              1.062,
+              0.1985828709651947
+            ]
+          ],
+          "volume_m3": 0.0018440857464540998,
+          "closed_edges": 288,
+          "Euler": 2,
+          "face_start": 192,
+          "face_end": 384,
+          "source_cut_end_triangles": 32,
+          "min_source_uv_area2": 0.0001340010365847719
+        },
+        {
+          "component": "TripodLeg2",
+          "role": "wood",
+          "grade": "none",
+          "triangles": 192,
+          "vertices": 98,
+          "component_bounds": [
+            [
+              -0.10904078845678358,
+              0.013,
+              -0.228798978837799
+            ],
+            [
+              0.002918768310268948,
+              1.062,
+              -0.022323056647195628
+            ]
+          ],
+          "volume_m3": 0.0018440857464540987,
+          "closed_edges": 288,
+          "Euler": 2,
+          "face_start": 384,
+          "face_end": 576,
+          "source_cut_end_triangles": 32,
+          "min_source_uv_area2": 0.00013400103658477288
+        }
+      ],
+      "sha256": "8ed9387df83c51a7b14d9db76b02ced086dd2c9e6958b1f607d1e9732f212f1c",
+      "bytes": 46158
+    },
+    {
+      "asset_id": "C-LAMP_FIXTURE-002",
+      "lod": "Near",
+      "role": "ceramic",
+      "file": "Map001/Props/C-LAMP_FIXTURE-002/meshes/SM_CeladonBedsideLampArt_ceramic_Near.obj",
+      "triangles": 1280,
+      "components": [
+        {
+          "component": "OriginalBulgedCeladonBase",
+          "role": "ceramic",
+          "triangles": 1280,
+          "vertices": 642,
+          "Euler": 2,
+          "closed_edges": 1920,
+          "volume_m3": 0.004471103870562042,
+          "bounds": [
+            [
+              -0.1,
+              0.008,
+              -0.1
+            ],
+            [
+              0.1,
+              0.221,
+              0.1
+            ]
+          ],
+          "face_start": 0,
+          "face_end": 1280,
+          "min_source_uv_area2": 1.8855582705111144e-05
+        }
+      ],
+      "bytes": 103214,
+      "sha256": "3d4ba4203aba1853514f7504e3c574459f436eced2df2d3e88736de4727d7616"
+    },
+    {
+      "asset_id": "C-LAMP_FIXTURE-002",
+      "lod": "Near",
+      "role": "linen",
+      "file": "Map001/Props/C-LAMP_FIXTURE-002/meshes/SM_CeladonBedsideLampArt_linen_Near.obj",
+      "triangles": 1920,
+      "components": [
+        {
+          "component": "GatheredBellLinenShade",
+          "role": "linen",
+          "grade": "linen",
+          "triangles": 1920,
+          "vertices": 960,
+          "component_bounds": [
+            [
+              -0.1518,
+              0.274,
+              -0.1518
+            ],
+            [
+              0.1518,
+              0.422,
+              0.1518
+            ]
+          ],
+          "volume_m3": 0.0003368446068844841,
+          "closed_edges": 2880,
+          "Euler": 0,
+          "face_start": 0,
+          "face_end": 1920,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.00032125842308766505
+        }
+      ],
+      "sha256": "37e3c8b9b23c6de3380c3decc56250b765f566f016860364022b379c39bb5dde",
+      "bytes": 145083
+    },
+    {
+      "asset_id": "C-LAMP_FIXTURE-002",
+      "lod": "Near",
+      "file": "Map001/Props/C-LAMP_FIXTURE-002/meshes/SM_CeladonBedsideLampArt_metal_Near.obj",
+      "triangles": 1632,
+      "components": [
+        {
+          "component": "CeramicBaseIsolationFoot",
+          "role": "gasket",
+          "triangles": 512,
+          "vertices": 258,
+          "Euler": 2,
+          "closed_edges": 768,
+          "volume_m3": 0.00024165929913972503,
+          "bounds": [
+            [
+              -0.088,
+              0.0,
+              -0.088
+            ],
+            [
+              0.088,
+              0.01,
+              0.088
+            ]
+          ],
+          "face_start": 0,
+          "face_end": 512,
+          "min_source_uv_area2": 8.498737278072316e-06,
+          "rotated_bounds": [
+            [
+              -0.088,
+              0.0,
+              -0.088
+            ],
+            [
+              0.088,
+              0.01,
+              0.088
+            ]
+          ]
+        },
+        {
+          "component": "ShortPassiveMetalNeck",
+          "role": "shell",
+          "triangles": 640,
+          "vertices": 322,
+          "Euler": 2,
+          "closed_edges": 960,
+          "volume_m3": 0.0001569675236932081,
+          "bounds": [
+            [
+              -0.03,
+              0.212,
+              -0.03
+            ],
+            [
+              0.03,
+              0.325,
+              0.03
+            ]
+          ],
+          "face_start": 512,
+          "face_end": 1152,
+          "min_source_uv_area2": 0.000688154958978356,
+          "rotated_bounds": [
+            [
+              -0.03,
+              0.212,
+              -0.03
+            ],
+            [
+              0.03,
+              0.325,
+              0.03
+            ]
+          ]
+        },
+        {
+          "component": "DeskNonfunctionalShadeCarrier0",
+          "role": "hardware",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              0.011699999999999988,
+              0.27749999999999997,
+              -0.007000000000000001
+            ],
+            [
+              0.15,
+              0.2865,
+              0.007000000000000001
+            ]
+          ],
+          "volume_m3": 1.707514118557564e-05,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 1152,
+          "face_end": 1312,
+          "min_source_uv_area2": 2.4476560409091912e-05,
+          "rotated_bounds": [
+            [
+              0.011699999999999988,
+              0.27749999999999997,
+              -0.007000000000000001
+            ],
+            [
+              0.15,
+              0.2865,
+              0.007000000000000001
+            ]
+          ]
+        },
+        {
+          "component": "DeskNonfunctionalShadeCarrier1",
+          "role": "hardware",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.10957499999999998,
+              0.27749999999999997,
+              0.06301815389597186
+            ],
+            [
+              0.02872500000000003,
+              0.2865,
+              0.07701815389597187
+            ]
+          ],
+          "volume_m3": 1.7075141185575443e-05,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 1312,
+          "face_end": 1472,
+          "min_source_uv_area2": 2.4476560409091837e-05,
+          "rotated_bounds": [
+            [
+              -0.08012572647046445,
+              0.27749999999999997,
+              0.007568948580304505
+            ],
+            [
+              -0.0007242735295354893,
+              0.2865,
+              0.1324673592116392
+            ]
+          ]
+        },
+        {
+          "component": "DeskNonfunctionalShadeCarrier2",
+          "role": "hardware",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.10957500000000003,
+              0.27749999999999997,
+              -0.07701815389597184
+            ],
+            [
+              0.028724999999999973,
+              0.2865,
+              -0.06301815389597183
+            ]
+          ],
+          "volume_m3": 1.7075141185576073e-05,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 1472,
+          "face_end": 1632,
+          "min_source_uv_area2": 2.4476560409091837e-05,
+          "rotated_bounds": [
+            [
+              -0.08012572647046456,
+              0.27749999999999997,
+              -0.13246735921163919
+            ],
+            [
+              -0.0007242735295355032,
+              0.2865,
+              -0.007568948580304498
+            ]
+          ]
+        }
+      ],
+      "bytes": 141831,
+      "sha256": "146972309eb48fd1846b0495bc894570028f8e69de9a8d521ff8e731af81c919",
+      "role": "metal"
+    },
+    {
+      "asset_id": "C-LAMP_FIXTURE-002",
+      "lod": "Far",
+      "role": "ceramic",
+      "file": "Map001/Props/C-LAMP_FIXTURE-002/meshes/SM_CeladonBedsideLampArt_ceramic_Far.obj",
+      "triangles": 640,
+      "components": [
+        {
+          "component": "OriginalBulgedCeladonBase",
+          "role": "ceramic",
+          "triangles": 640,
+          "vertices": 322,
+          "Euler": 2,
+          "closed_edges": 960,
+          "volume_m3": 0.004449574283348286,
+          "bounds": [
+            [
+              -0.1,
+              0.008,
+              -0.1
+            ],
+            [
+              0.1,
+              0.221,
+              0.1
+            ]
+          ],
+          "face_start": 0,
+          "face_end": 640,
+          "min_source_uv_area2": 3.929545454138985e-05
+        }
+      ],
+      "bytes": 50820,
+      "sha256": "bfdfedfa253c2583d7e1241a1c897956a2ac8652fac5f108a27e55119f9bd0ca"
+    },
+    {
+      "asset_id": "C-LAMP_FIXTURE-002",
+      "lod": "Far",
+      "role": "linen",
+      "file": "Map001/Props/C-LAMP_FIXTURE-002/meshes/SM_CeladonBedsideLampArt_linen_Far.obj",
+      "triangles": 960,
+      "components": [
+        {
+          "component": "GatheredBellLinenShade",
+          "role": "linen",
+          "grade": "linen",
+          "triangles": 960,
+          "vertices": 480,
+          "component_bounds": [
+            [
+              -0.1518,
+              0.274,
+              -0.1518
+            ],
+            [
+              0.1518,
+              0.422,
+              0.1518
+            ]
+          ],
+          "volume_m3": 0.00033580622737766744,
+          "closed_edges": 1440,
+          "Euler": 0,
+          "face_start": 0,
+          "face_end": 960,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.0006405361811677277
+        }
+      ],
+      "sha256": "855575f72c8fe6c104df937a4945232f943ad40a5f467ef60ca86f2ad035df5c",
+      "bytes": 71452
+    },
+    {
+      "asset_id": "C-LAMP_FIXTURE-002",
+      "lod": "Far",
+      "file": "Map001/Props/C-LAMP_FIXTURE-002/meshes/SM_CeladonBedsideLampArt_metal_Far.obj",
+      "triangles": 864,
+      "components": [
+        {
+          "component": "CeramicBaseIsolationFoot",
+          "role": "gasket",
+          "triangles": 256,
+          "vertices": 130,
+          "Euler": 2,
+          "closed_edges": 384,
+          "volume_m3": 0.00024049564356216197,
+          "bounds": [
+            [
+              -0.088,
+              0.0,
+              -0.088
+            ],
+            [
+              0.088,
+              0.01,
+              0.088
+            ]
+          ],
+          "face_start": 0,
+          "face_end": 256,
+          "min_source_uv_area2": 1.6915627070274365e-05,
+          "rotated_bounds": [
+            [
+              -0.088,
+              0.0,
+              -0.088
+            ],
+            [
+              0.088,
+              0.01,
+              0.088
+            ]
+          ]
+        },
+        {
+          "component": "ShortPassiveMetalNeck",
+          "role": "shell",
+          "triangles": 320,
+          "vertices": 162,
+          "Euler": 2,
+          "closed_edges": 480,
+          "volume_m3": 0.00015621168216303687,
+          "bounds": [
+            [
+              -0.03,
+              0.212,
+              -0.03
+            ],
+            [
+              0.03,
+              0.325,
+              0.03
+            ]
+          ],
+          "face_start": 256,
+          "face_end": 576,
+          "min_source_uv_area2": 0.0014341302695798368,
+          "rotated_bounds": [
+            [
+              -0.03,
+              0.212,
+              -0.03
+            ],
+            [
+              0.03,
+              0.325,
+              0.03
+            ]
+          ]
+        },
+        {
+          "component": "DeskNonfunctionalShadeCarrier0",
+          "role": "hardware",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              0.011699999999999988,
+              0.27749999999999997,
+              -0.007000000000000001
+            ],
+            [
+              0.15,
+              0.2865,
+              0.007000000000000001
+            ]
+          ],
+          "volume_m3": 1.7063042508226454e-05,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 576,
+          "face_end": 672,
+          "min_source_uv_area2": 4.5226786376478735e-05,
+          "rotated_bounds": [
+            [
+              0.011699999999999988,
+              0.27749999999999997,
+              -0.007000000000000001
+            ],
+            [
+              0.15,
+              0.2865,
+              0.007000000000000001
+            ]
+          ]
+        },
+        {
+          "component": "DeskNonfunctionalShadeCarrier1",
+          "role": "hardware",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.10957499999999998,
+              0.27749999999999997,
+              0.06301815389597186
+            ],
+            [
+              0.02872500000000003,
+              0.2865,
+              0.07701815389597187
+            ]
+          ],
+          "volume_m3": 1.7063042508226237e-05,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 672,
+          "face_end": 768,
+          "min_source_uv_area2": 4.5226786376478505e-05,
+          "rotated_bounds": [
+            [
+              -0.0800619288827526,
+              0.27749999999999997,
+              0.0076327461680163605
+            ],
+            [
+              -0.0007880711172473451,
+              0.2865,
+              0.13240356162392736
+            ]
+          ]
+        },
+        {
+          "component": "DeskNonfunctionalShadeCarrier2",
+          "role": "hardware",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.10957500000000003,
+              0.27749999999999997,
+              -0.07701815389597184
+            ],
+            [
+              0.028724999999999973,
+              0.2865,
+              -0.06301815389597183
+            ]
+          ],
+          "volume_m3": 1.7063042508227006e-05,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 768,
+          "face_end": 864,
+          "min_source_uv_area2": 4.5226786376478505e-05,
+          "rotated_bounds": [
+            [
+              -0.0800619288827527,
+              0.27749999999999997,
+              -0.13240356162392733
+            ],
+            [
+              -0.0007880711172473659,
+              0.2865,
+              -0.007632746168016354
+            ]
+          ]
+        }
+      ],
+      "bytes": 73557,
+      "sha256": "822b2992693156dc3f8483d2fc0ee690c0e4e03b9f768bdf66833d12e22e3651",
+      "role": "metal"
+    },
+    {
+      "asset_id": "C-LAMP_FIXTURE-003",
+      "lod": "Near",
+      "role": "linen",
+      "file": "Map001/Props/C-LAMP_FIXTURE-003/meshes/SM_BriarfordUpliftWallSconceArt_linen_Near.obj",
+      "triangles": 1920,
+      "components": [
+        {
+          "component": "UpliftShortFlaredLinenShade",
+          "role": "linen",
+          "grade": "linen",
+          "triangles": 1920,
+          "vertices": 960,
+          "component_bounds": [
+            [
+              -0.113,
+              0.02,
+              0.03699999999999999
+            ],
+            [
+              0.113,
+              0.211,
+              0.263
+            ]
+          ],
+          "volume_m3": 0.0003149692067191372,
+          "closed_edges": 2880,
+          "Euler": 0,
+          "face_start": 0,
+          "face_end": 1920,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.00021895825484186774
+        }
+      ],
+      "sha256": "f32928549e06a6d771161cd3dbcad3d2085be064f9447e5da131984bc09377cc",
+      "bytes": 152294
+    },
+    {
+      "asset_id": "C-LAMP_FIXTURE-003",
+      "lod": "Near",
+      "file": "Map001/Props/C-LAMP_FIXTURE-003/meshes/SM_BriarfordUpliftWallSconceArt_metal_Near.obj",
+      "triangles": 2080,
+      "components": [
+        {
+          "component": "OpaqueRearPad0",
+          "role": "gasket",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.058,
+              -0.097,
+              0.0
+            ],
+            [
+              -0.024,
+              -0.065,
+              0.012
+            ]
+          ],
+          "volume_m3": 1.265386654139296e-05,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 0,
+          "face_end": 160,
+          "min_source_uv_area2": 2.9123334742489602e-05,
+          "rotated_bounds": [
+            [
+              -0.058,
+              -0.097,
+              0.0
+            ],
+            [
+              -0.024,
+              -0.065,
+              0.012
+            ]
+          ]
+        },
+        {
+          "component": "OpaqueRearPad1",
+          "role": "gasket",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              0.024,
+              -0.097,
+              0.0
+            ],
+            [
+              0.058,
+              -0.065,
+              0.012
+            ]
+          ],
+          "volume_m3": 1.2653866541392951e-05,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 160,
+          "face_end": 320,
+          "min_source_uv_area2": 2.9123334742489602e-05,
+          "rotated_bounds": [
+            [
+              0.024,
+              -0.097,
+              0.0
+            ],
+            [
+              0.058,
+              -0.065,
+              0.012
+            ]
+          ]
+        },
+        {
+          "component": "OpaqueRearPad2",
+          "role": "gasket",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.058,
+              0.065,
+              0.0
+            ],
+            [
+              -0.024,
+              0.097,
+              0.012
+            ]
+          ],
+          "volume_m3": 1.2653866541392956e-05,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 320,
+          "face_end": 480,
+          "min_source_uv_area2": 2.9123334742489602e-05,
+          "rotated_bounds": [
+            [
+              -0.058,
+              0.065,
+              0.0
+            ],
+            [
+              -0.024,
+              0.097,
+              0.012
+            ]
+          ]
+        },
+        {
+          "component": "OpaqueRearPad3",
+          "role": "gasket",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              0.024,
+              0.065,
+              0.0
+            ],
+            [
+              0.058,
+              0.097,
+              0.012
+            ]
+          ],
+          "volume_m3": 1.265386654139296e-05,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 480,
+          "face_end": 640,
+          "min_source_uv_area2": 2.9123334742489602e-05,
+          "rotated_bounds": [
+            [
+              0.024,
+              0.065,
+              0.0
+            ],
+            [
+              0.058,
+              0.097,
+              0.012
+            ]
+          ]
+        },
+        {
+          "component": "RoundedWallPlate",
+          "role": "shell",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.063,
+              -0.10999999999999999,
+              0.01
+            ],
+            [
+              0.063,
+              0.10999999999999999,
+              0.036
+            ]
+          ],
+          "volume_m3": 0.0006997182922652078,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 640,
+          "face_end": 800,
+          "min_source_uv_area2": 0.00015507790521080306,
+          "rotated_bounds": [
+            [
+              -0.063,
+              -0.10999999999999999,
+              0.01
+            ],
+            [
+              0.063,
+              0.10999999999999999,
+              0.036
+            ]
+          ]
+        },
+        {
+          "component": "PassiveOffsetHorizontalArm",
+          "role": "shell",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.0195,
+              -0.063,
+              0.02099999999999999
+            ],
+            [
+              0.0195,
+              -0.027,
+              0.153
+            ]
+          ],
+          "volume_m3": 0.00018047716899973298,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 800,
+          "face_end": 960,
+          "min_source_uv_area2": 9.248643834075644e-05,
+          "rotated_bounds": [
+            [
+              -0.0195,
+              -0.063,
+              0.02099999999999999
+            ],
+            [
+              0.0195,
+              -0.027,
+              0.153
+            ]
+          ]
+        },
+        {
+          "component": "PassiveUpturnedShadeStem",
+          "role": "hardware",
+          "triangles": 640,
+          "vertices": 322,
+          "Euler": 2,
+          "closed_edges": 960,
+          "volume_m3": 0.00020597713937415182,
+          "bounds": [
+            [
+              -0.027,
+              -0.064,
+              0.123
+            ],
+            [
+              0.027,
+              0.123,
+              0.177
+            ]
+          ],
+          "face_start": 960,
+          "face_end": 1600,
+          "min_source_uv_area2": 0.00011414334049598425,
+          "rotated_bounds": [
+            [
+              -0.027,
+              -0.064,
+              0.123
+            ],
+            [
+              0.027,
+              0.123,
+              0.177
+            ]
+          ]
+        },
+        {
+          "component": "WallNonfunctionalShadeCarrier0",
+          "role": "hardware",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              0.011700000000000002,
+              0.0235,
+              0.143
+            ],
+            [
+              0.079,
+              0.0325,
+              0.157
+            ]
+          ],
+          "volume_m3": 8.271141185575669e-06,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 1600,
+          "face_end": 1760,
+          "min_source_uv_area2": 5.029878610071246e-05,
+          "rotated_bounds": [
+            [
+              0.011700000000000002,
+              0.0235,
+              0.143
+            ],
+            [
+              0.079,
+              0.0325,
+              0.157
+            ]
+          ]
+        },
+        {
+          "component": "WallNonfunctionalShadeCarrier1",
+          "role": "hardware",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.056324999999999986,
+              0.0235,
+              0.1822742520616243
+            ],
+            [
+              0.010975000000000009,
+              0.0325,
+              0.1962742520616243
+            ]
+          ],
+          "volume_m3": 8.271141185575635e-06,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 1760,
+          "face_end": 1920,
+          "min_source_uv_area2": 5.029878610071246e-05,
+          "rotated_bounds": [
+            [
+              -0.044625726470464484,
+              0.0235,
+              0.15756894858030449
+            ],
+            [
+              -0.0007242735295354928,
+              0.0325,
+              0.22097955554294407
+            ]
+          ]
+        },
+        {
+          "component": "WallNonfunctionalShadeCarrier2",
+          "role": "hardware",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.05632500000000002,
+              0.0235,
+              0.1037257479383757
+            ],
+            [
+              0.010974999999999978,
+              0.0325,
+              0.11772574793837572
+            ]
+          ],
+          "volume_m3": 8.271141185575644e-06,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 1920,
+          "face_end": 2080,
+          "min_source_uv_area2": 5.029878610071326e-05,
+          "rotated_bounds": [
+            [
+              -0.04462572647046453,
+              0.0235,
+              0.07902044445705593
+            ],
+            [
+              -0.0007242735295355102,
+              0.0325,
+              0.14243105141969548
+            ]
+          ]
+        }
+      ],
+      "bytes": 145385,
+      "sha256": "1c74bb999827126aae5ecb22395c6421e6456a62736722f5cd3df3ee8431bcff",
+      "role": "metal"
+    },
+    {
+      "asset_id": "C-LAMP_FIXTURE-003",
+      "lod": "Far",
+      "role": "linen",
+      "file": "Map001/Props/C-LAMP_FIXTURE-003/meshes/SM_BriarfordUpliftWallSconceArt_linen_Far.obj",
+      "triangles": 960,
+      "components": [
+        {
+          "component": "UpliftShortFlaredLinenShade",
+          "role": "linen",
+          "grade": "linen",
+          "triangles": 960,
+          "vertices": 480,
+          "component_bounds": [
+            [
+              -0.113,
+              0.02,
+              0.03699999999999999
+            ],
+            [
+              0.113,
+              0.211,
+              0.263
+            ]
+          ],
+          "volume_m3": 0.00031399826177048025,
+          "closed_edges": 1440,
+          "Euler": 0,
+          "face_start": 0,
+          "face_end": 960,
+          "source_cut_end_triangles": 0,
+          "min_source_uv_area2": 0.00043656655923162693
+        }
+      ],
+      "sha256": "38f4f3f3f11be215940f5869a7cacaa9e7146cae1ea394d6e4dcc94e99b68789",
+      "bytes": 74786
+    },
+    {
+      "asset_id": "C-LAMP_FIXTURE-003",
+      "lod": "Far",
+      "file": "Map001/Props/C-LAMP_FIXTURE-003/meshes/SM_BriarfordUpliftWallSconceArt_metal_Far.obj",
+      "triangles": 1184,
+      "components": [
+        {
+          "component": "OpaqueRearPad0",
+          "role": "gasket",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.058,
+              -0.097,
+              0.0
+            ],
+            [
+              -0.024,
+              -0.065,
+              0.012
+            ]
+          ],
+          "volume_m3": 1.2586129484259567e-05,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 0,
+          "face_end": 96,
+          "min_source_uv_area2": 5.381290577412208e-05,
+          "rotated_bounds": [
+            [
+              -0.058,
+              -0.097,
+              0.0
+            ],
+            [
+              -0.024,
+              -0.065,
+              0.012
+            ]
+          ]
+        },
+        {
+          "component": "OpaqueRearPad1",
+          "role": "gasket",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              0.024,
+              -0.097,
+              0.0
+            ],
+            [
+              0.058,
+              -0.065,
+              0.012
+            ]
+          ],
+          "volume_m3": 1.2586129484259555e-05,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 96,
+          "face_end": 192,
+          "min_source_uv_area2": 5.381290577412208e-05,
+          "rotated_bounds": [
+            [
+              0.024,
+              -0.097,
+              0.0
+            ],
+            [
+              0.058,
+              -0.065,
+              0.012
+            ]
+          ]
+        },
+        {
+          "component": "OpaqueRearPad2",
+          "role": "gasket",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.058,
+              0.065,
+              0.0
+            ],
+            [
+              -0.024,
+              0.097,
+              0.012
+            ]
+          ],
+          "volume_m3": 1.2586129484259555e-05,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 192,
+          "face_end": 288,
+          "min_source_uv_area2": 5.381290577412208e-05,
+          "rotated_bounds": [
+            [
+              -0.058,
+              0.065,
+              0.0
+            ],
+            [
+              -0.024,
+              0.097,
+              0.012
+            ]
+          ]
+        },
+        {
+          "component": "OpaqueRearPad3",
+          "role": "gasket",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              0.024,
+              0.065,
+              0.0
+            ],
+            [
+              0.058,
+              0.097,
+              0.012
+            ]
+          ],
+          "volume_m3": 1.2586129484259567e-05,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 288,
+          "face_end": 384,
+          "min_source_uv_area2": 5.381290577412208e-05,
+          "rotated_bounds": [
+            [
+              0.024,
+              0.065,
+              0.0
+            ],
+            [
+              0.058,
+              0.097,
+              0.012
+            ]
+          ]
+        },
+        {
+          "component": "RoundedWallPlate",
+          "role": "shell",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.063,
+              -0.10999999999999999,
+              0.01
+            ],
+            [
+              0.063,
+              0.10999999999999999,
+              0.036
+            ]
+          ],
+          "volume_m3": 0.0006960320602592351,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 384,
+          "face_end": 480,
+          "min_source_uv_area2": 0.0002865466051379719,
+          "rotated_bounds": [
+            [
+              -0.063,
+              -0.10999999999999999,
+              0.01
+            ],
+            [
+              0.063,
+              0.10999999999999999,
+              0.036
+            ]
+          ]
+        },
+        {
+          "component": "PassiveOffsetHorizontalArm",
+          "role": "shell",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.0195,
+              -0.063,
+              0.02099999999999999
+            ],
+            [
+              0.0195,
+              -0.027,
+              0.153
+            ]
+          ],
+          "volume_m3": 0.00017937707988575032,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 480,
+          "face_end": 576,
+          "min_source_uv_area2": 0.00017089265483578305,
+          "rotated_bounds": [
+            [
+              -0.0195,
+              -0.063,
+              0.02099999999999999
+            ],
+            [
+              0.0195,
+              -0.027,
+              0.153
+            ]
+          ]
+        },
+        {
+          "component": "PassiveUpturnedShadeStem",
+          "role": "hardware",
+          "triangles": 320,
+          "vertices": 162,
+          "Euler": 2,
+          "closed_edges": 480,
+          "volume_m3": 0.00020498530314878621,
+          "bounds": [
+            [
+              -0.027,
+              -0.064,
+              0.123
+            ],
+            [
+              0.027,
+              0.123,
+              0.177
+            ]
+          ],
+          "face_start": 576,
+          "face_end": 896,
+          "min_source_uv_area2": 0.00023787726520095825,
+          "rotated_bounds": [
+            [
+              -0.027,
+              -0.064,
+              0.123
+            ],
+            [
+              0.027,
+              0.123,
+              0.177
+            ]
+          ]
+        },
+        {
+          "component": "WallNonfunctionalShadeCarrier0",
+          "role": "hardware",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              0.011700000000000002,
+              0.0235,
+              0.143
+            ],
+            [
+              0.079,
+              0.0325,
+              0.157
+            ]
+          ],
+          "volume_m3": 8.259042508226434e-06,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 896,
+          "face_end": 992,
+          "min_source_uv_area2": 9.294003797722568e-05,
+          "rotated_bounds": [
+            [
+              0.011700000000000002,
+              0.0235,
+              0.143
+            ],
+            [
+              0.079,
+              0.0325,
+              0.157
+            ]
+          ]
+        },
+        {
+          "component": "WallNonfunctionalShadeCarrier1",
+          "role": "hardware",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.056324999999999986,
+              0.0235,
+              0.1822742520616243
+            ],
+            [
+              0.010975000000000009,
+              0.0325,
+              0.1962742520616243
+            ]
+          ],
+          "volume_m3": 8.259042508226389e-06,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 992,
+          "face_end": 1088,
+          "min_source_uv_area2": 9.294003797722143e-05,
+          "rotated_bounds": [
+            [
+              -0.044561928882752636,
+              0.0235,
+              0.15763274616801634
+            ],
+            [
+              -0.0007880711172473381,
+              0.0325,
+              0.22091575795523222
+            ]
+          ]
+        },
+        {
+          "component": "WallNonfunctionalShadeCarrier2",
+          "role": "hardware",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.05632500000000002,
+              0.0235,
+              0.1037257479383757
+            ],
+            [
+              0.010974999999999978,
+              0.0325,
+              0.11772574793837572
+            ]
+          ],
+          "volume_m3": 8.259042508226402e-06,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 1088,
+          "face_end": 1184,
+          "min_source_uv_area2": 9.294003797722568e-05,
+          "rotated_bounds": [
+            [
+              -0.04456192888275268,
+              0.0235,
+              0.07908424204476779
+            ],
+            [
+              -0.0007880711172473694,
+              0.0325,
+              0.14236725383198362
+            ]
+          ]
+        }
+      ],
+      "bytes": 79931,
+      "sha256": "efd0892bb43bfda6649050b1bc6856f0379c3cdb7244089f98ae94c6997b148a",
+      "role": "metal"
+    }
+  ],
+  "metal_roles": {
+    "face": [
+      0.305,
+      0.385,
+      0.685,
+      0.9
+    ],
+    "shell": [
+      0.594,
+      0.779,
+      0.04,
+      0.96
+    ],
+    "hardware": [
+      0.81,
+      0.906,
+      0.07,
+      0.93
+    ],
+    "liner": [
+      0.928,
+      0.954,
+      0.05,
+      0.95
+    ],
+    "gasket": [
+      0.969,
+      0.992,
+      0.05,
+      0.95
+    ]
+  },
+  "linen_source_repeat_m": [
+    0.270708139,
+    0.271299988
+  ],
+  "ceramic_guarded_rectangle": [
+    0.205,
+    0.308,
+    0.31,
+    0.56
+  ]
+}

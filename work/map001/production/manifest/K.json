@@ -5422,7 +5422,7 @@
     ],
     "technical_specifications": "2K target standard shared materials; separate applicable physical channels and right/provenance; neutral/bright/low, flat sphere close and tiling.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source and engine-compatible output where applicable",
       "real preview evidence",
@@ -5438,9 +5438,40 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:22Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "25/25 source,8/8 native subset builder,31/31 reopened native,33/33 independent;671 source positions bit exact, exact winding/order, zero UV pixel error,60 guarded mip checks and 7 actual unsafe mip8 mixing blocks retained. Existing actual physical coating, no double height. GPU guard held. Exact source checkpoint c7af1318e521c326746dd31c85f0149d40fa99c0"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-002/draft01/native/MAT_URB_PaintedTimberJoineryTrimAtlas_002.tres",
+      "work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-002/draft01/native/PF_URB_PaintedTimberJoineryTrimAtlas_Diagnostic_002.tscn",
+      "work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-002/draft01/native/SH_URB_PaintedTimberJoineryTrimAtlas_002.gdshader",
+      "work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-002/draft01/native/TEX_URB_PaintedTimberTrimAtlas_Color_002.png",
+      "work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-002/draft01/native/TEX_URB_PaintedTimberTrimAtlas_HeightSource16_002.png",
+      "work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-002/draft01/native/TEX_URB_PaintedTimberTrimAtlas_NormalGL_002.png",
+      "work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-002/draft01/native/TEX_URB_PaintedTimberTrimAtlas_ORM_002.png",
+      "work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-002/draft01/native/SM_URB_AldwychSelectedOriginalCoatingFar_002.tres",
+      "work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-002/draft01/native/SM_URB_AldwychSelectedOriginalCoatingNear_002.tres",
+      "work/map001/production/validation/aldwych-painted-timber-trim-atlas-draft-1230/build_actual_native_registered_coating_subset.gd",
+      "work/map001/production/validation/aldwych-painted-timber-trim-atlas-draft-1230/derive_actual_original_timber_trim_atlas.py",
+      "work/map001/production/validation/aldwych-painted-timber-trim-atlas-draft-1230/independent_actual_timber_atlas_pixel_and_source_slot_audit.py",
+      "work/map001/production/validation/aldwych-painted-timber-trim-atlas-draft-1230/verify_actual_native_timber_atlas_guard_and_subsets.gd"
+    ],
+    "production_paths": [
+      "work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-002/draft01/native/MAT_URB_PaintedTimberJoineryTrimAtlas_002.tres",
+      "work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-002/draft01/native/PF_URB_PaintedTimberJoineryTrimAtlas_Diagnostic_002.tscn",
+      "work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-002/draft01/native/SH_URB_PaintedTimberJoineryTrimAtlas_002.gdshader",
+      "work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-002/draft01/native/TEX_URB_PaintedTimberTrimAtlas_Color_002.png",
+      "work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-002/draft01/native/TEX_URB_PaintedTimberTrimAtlas_HeightSource16_002.png",
+      "work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-002/draft01/native/TEX_URB_PaintedTimberTrimAtlas_NormalGL_002.png",
+      "work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-002/draft01/native/TEX_URB_PaintedTimberTrimAtlas_ORM_002.png",
+      "work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-002/draft01/native/SM_URB_AldwychSelectedOriginalCoatingFar_002.tres",
+      "work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-002/draft01/native/SM_URB_AldwychSelectedOriginalCoatingNear_002.tres"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -5451,13 +5482,20 @@
     "destruction_compatibility": null,
     "producing_agent": "03",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "c7af1318e521c326746dd31c85f0149d40fa99c0",
+    "licensing_provenance": "Authentic existing CC0 Distressed Painted Planks and actual Aldwych R3 source/photo/mesh; four real source regions and no new donor, original bodies unchanged.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "c7af1318e521c326746dd31c85f0149d40fa99c0",
+      "validation_proof": "work/map001/production/validation/aldwych-painted-timber-trim-atlas-draft-1230/actual-native-timber-atlas-guard-and-subset-reopen.json",
+      "actual_scope": "25/25 source,8/8 native subset builder,31/31 reopened native,33/33 independent;671 source positions bit exact, exact winding/order, zero UV pixel error,60 guarded mip checks and 7 actual unsafe mip8 mixing blocks retained. Existing actual physical coating, no double height. GPU guard held.",
+      "final_gate_status": "HELD: actual whole visual, independent rubric, runtime GPU and applicable full acceptance; initial genuine failures retained."
+    }
   },
   {
     "id": "K-ARCHITECTURAL_TRIM_SHEET-003",

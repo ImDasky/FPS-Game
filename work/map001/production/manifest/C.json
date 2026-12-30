@@ -426,7 +426,7 @@
     ],
     "technical_specifications": "Real metric furnishing; grounded feet/mating surfaces; tiled/atlas budget; room use.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -445,9 +445,32 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:22Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "124/124 actual native,56/56 true declared joints, 504/504 actual contacts, original eight incorrect full-shaft projected AABB test failures retained; true actual indexed cap contact domain separate; actual dish, wall mount source contacts zero, original floor seats. Exact source checkpoint 3a6014dcb628b1aee16709f28cbb5174519e6654"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/02/C-CHAIR-006/r1-native-draft/author/layout.json",
+      "work/map001/assets/02/C-CHAIR-006/r1-native-draft/production/Map001/Props/C-CHAIR-006/C-CHAIR-006.tscn",
+      "work/map001/assets/02/C-CHAIR-006/r1-native-draft/production/Map001/Props/C-CHAIR-006/meshes/SM_BramwickCarvedHighPrepStool_wood_Far.obj",
+      "work/map001/assets/02/C-CHAIR-006/r1-native-draft/production/Map001/Props/C-CHAIR-006/meshes/SM_BramwickCarvedHighPrepStool_wood_Near.obj",
+      "work/map001/supplemental/production/bramwick-seating-and-wall-counter-001/author/build.py",
+      "work/map001/supplemental/production/bramwick-seating-and-wall-counter-001/author/source-pins.json",
+      "work/map001/supplemental/production/bramwick-seating-and-wall-counter-001/author/stage_base.py",
+      "work/map001/supplemental/production/bramwick-seating-and-wall-counter-001/author/wall_preflight.gd",
+      "work/map001/supplemental/production/bramwick-seating-and-wall-counter-001/author/stage_and_run.py",
+      "work/map001/supplemental/production/bramwick-seating-and-wall-counter-001/author/verify.gd",
+      "work/map001/supplemental/production/bramwick-seating-and-wall-counter-001/author/verify_native_joints.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/02/C-CHAIR-006/r1-native-draft/production/Map001/Props/C-CHAIR-006/C-CHAIR-006.tscn",
+      "work/map001/assets/02/C-CHAIR-006/r1-native-draft/production/Map001/Props/C-CHAIR-006/meshes/SM_BramwickCarvedHighPrepStool_wood_Far.obj",
+      "work/map001/assets/02/C-CHAIR-006/r1-native-draft/production/Map001/Props/C-CHAIR-006/meshes/SM_BramwickCarvedHighPrepStool_wood_Near.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -456,15 +479,22 @@
     "collision": null,
     "lod": null,
     "destruction_compatibility": null,
-    "producing_agent": "02",
+    "producing_agent": "04",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "3a6014dcb628b1aee16709f28cbb5174519e6654",
+    "licensing_provenance": "Exact original material and actual A-INT003 board visual/collider and native floor receiver; no original source change, owner release Agent02→Agent04.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "3a6014dcb628b1aee16709f28cbb5174519e6654",
+      "validation_proof": "work/map001/supplemental/production/bramwick-seating-and-wall-counter-001/proof/actual-native-furniture-validation.json",
+      "actual_scope": "124/124 actual native,56/56 true declared joints, 504/504 actual contacts, original eight incorrect full-shaft projected AABB test failures retained; true actual indexed cap contact domain separate; actual dish, wall mount source contacts zero, original floor seats.",
+      "final_gate_status": "HELD: actual whole visual, independent rubric, runtime GPU and applicable full acceptance; initial genuine failures retained."
+    }
   },
   {
     "id": "C-TABLE-001",
@@ -3038,7 +3068,7 @@
     ],
     "technical_specifications": "Real metric furnishing; grounded feet/mating surfaces; tiled/atlas budget; room use.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -3057,9 +3087,36 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:22Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "124/124 actual native,56/56 true declared joints, 504/504 actual contacts, original eight incorrect full-shaft projected AABB test failures retained; true actual indexed cap contact domain separate; actual dish, wall mount source contacts zero, original floor seats. Exact source checkpoint 3a6014dcb628b1aee16709f28cbb5174519e6654"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/02/C-KITCHEN_COUNTER-004/r1-native-draft/author/layout.json",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-004/r1-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-004/C-KITCHEN_COUNTER-004.tscn",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-004/r1-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-004/meshes/SM_FallowmereWallBreakfastCounter_laminate_Far.obj",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-004/r1-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-004/meshes/SM_FallowmereWallBreakfastCounter_laminate_Near.obj",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-004/r1-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-004/meshes/SM_FallowmereWallBreakfastCounter_wood_Far.obj",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-004/r1-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-004/meshes/SM_FallowmereWallBreakfastCounter_wood_Near.obj",
+      "work/map001/supplemental/production/bramwick-seating-and-wall-counter-001/author/build.py",
+      "work/map001/supplemental/production/bramwick-seating-and-wall-counter-001/author/source-pins.json",
+      "work/map001/supplemental/production/bramwick-seating-and-wall-counter-001/author/stage_base.py",
+      "work/map001/supplemental/production/bramwick-seating-and-wall-counter-001/author/wall_preflight.gd",
+      "work/map001/supplemental/production/bramwick-seating-and-wall-counter-001/author/stage_and_run.py",
+      "work/map001/supplemental/production/bramwick-seating-and-wall-counter-001/author/verify.gd",
+      "work/map001/supplemental/production/bramwick-seating-and-wall-counter-001/author/verify_native_joints.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/02/C-KITCHEN_COUNTER-004/r1-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-004/C-KITCHEN_COUNTER-004.tscn",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-004/r1-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-004/meshes/SM_FallowmereWallBreakfastCounter_laminate_Far.obj",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-004/r1-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-004/meshes/SM_FallowmereWallBreakfastCounter_laminate_Near.obj",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-004/r1-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-004/meshes/SM_FallowmereWallBreakfastCounter_wood_Far.obj",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-004/r1-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-004/meshes/SM_FallowmereWallBreakfastCounter_wood_Near.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -3068,15 +3125,22 @@
     "collision": null,
     "lod": null,
     "destruction_compatibility": null,
-    "producing_agent": "02",
+    "producing_agent": "04",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "3a6014dcb628b1aee16709f28cbb5174519e6654",
+    "licensing_provenance": "Exact original material and actual A-INT003 board visual/collider and native floor receiver; no original source change, owner release Agent02→Agent04.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "3a6014dcb628b1aee16709f28cbb5174519e6654",
+      "validation_proof": "work/map001/supplemental/production/bramwick-seating-and-wall-counter-001/proof/actual-native-furniture-validation.json",
+      "actual_scope": "124/124 actual native,56/56 true declared joints, 504/504 actual contacts, original eight incorrect full-shaft projected AABB test failures retained; true actual indexed cap contact domain separate; actual dish, wall mount source contacts zero, original floor seats.",
+      "final_gate_status": "HELD: actual whole visual, independent rubric, runtime GPU and applicable full acceptance; initial genuine failures retained."
+    }
   },
   {
     "id": "C-BATHROOM_FIXTURE-001",
@@ -4928,7 +4992,7 @@
     ],
     "technical_specifications": "Real metric furnishing; grounded feet/mating surfaces; tiled/atlas budget; room use.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -4947,9 +5011,30 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:22Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "122/122 actual native twice,90/90 actual joints, actual mounted wall envelopes and negatives. Distinct original wood inlay relief, pleated woven relief and three open metal ellipse sculpture. Exact source checkpoint 405f86b9285571eb02ace12ff1aa92999f5d8ed8"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/02/C-PICTURE_ART-001/r1-firstpass/production/Map001/Props/C-PICTURE_ART-001/C-PICTURE_ART-001.tscn",
+      "work/map001/assets/02/C-PICTURE_ART-001/r1-firstpass/production/Map001/Props/C-PICTURE_ART-001/meshes/SM_RiverfoldMiteredTimberRelief_linen_Far.obj",
+      "work/map001/assets/02/C-PICTURE_ART-001/r1-firstpass/production/Map001/Props/C-PICTURE_ART-001/meshes/SM_RiverfoldMiteredTimberRelief_linen_Near.obj",
+      "work/map001/assets/02/C-PICTURE_ART-001/r1-firstpass/production/Map001/Props/C-PICTURE_ART-001/meshes/SM_RiverfoldMiteredTimberRelief_wood_Far.obj",
+      "work/map001/assets/02/C-PICTURE_ART-001/r1-firstpass/production/Map001/Props/C-PICTURE_ART-001/meshes/SM_RiverfoldMiteredTimberRelief_wood_Near.obj",
+      "work/map001/supplemental/production/briarwell-wall-art-family-firstpass-001/author.py",
+      "work/map001/supplemental/production/briarwell-wall-art-family-firstpass-001/host/verify_wall_art.gd"
+    ],
+    "production_paths": [
+      "work/map001/assets/02/C-PICTURE_ART-001/r1-firstpass/production/Map001/Props/C-PICTURE_ART-001/C-PICTURE_ART-001.tscn",
+      "work/map001/assets/02/C-PICTURE_ART-001/r1-firstpass/production/Map001/Props/C-PICTURE_ART-001/meshes/SM_RiverfoldMiteredTimberRelief_linen_Far.obj",
+      "work/map001/assets/02/C-PICTURE_ART-001/r1-firstpass/production/Map001/Props/C-PICTURE_ART-001/meshes/SM_RiverfoldMiteredTimberRelief_linen_Near.obj",
+      "work/map001/assets/02/C-PICTURE_ART-001/r1-firstpass/production/Map001/Props/C-PICTURE_ART-001/meshes/SM_RiverfoldMiteredTimberRelief_wood_Far.obj",
+      "work/map001/assets/02/C-PICTURE_ART-001/r1-firstpass/production/Map001/Props/C-PICTURE_ART-001/meshes/SM_RiverfoldMiteredTimberRelief_wood_Near.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -4960,13 +5045,20 @@
     "destruction_compatibility": null,
     "producing_agent": "02",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "405f86b9285571eb02ace12ff1aa92999f5d8ed8",
+    "licensing_provenance": "Exact original Briarwell plaster visual/native receiver and authentic existing timber/linen/metal, no copied artwork.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "405f86b9285571eb02ace12ff1aa92999f5d8ed8",
+      "validation_proof": "work/map001/supplemental/production/briarwell-wall-art-family-firstpass-001/proof/native-receipt.json",
+      "actual_scope": "122/122 actual native twice,90/90 actual joints, actual mounted wall envelopes and negatives. Distinct original wood inlay relief, pleated woven relief and three open metal ellipse sculpture.",
+      "final_gate_status": "HELD: actual whole visual, independent rubric, runtime GPU and applicable full acceptance; initial genuine failures retained."
+    }
   },
   {
     "id": "C-PICTURE_ART-002",
@@ -4984,7 +5076,7 @@
     ],
     "technical_specifications": "Real metric furnishing; grounded feet/mating surfaces; tiled/atlas budget; room use.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -5003,9 +5095,30 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:22Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "122/122 actual native twice,90/90 actual joints, actual mounted wall envelopes and negatives. Distinct original wood inlay relief, pleated woven relief and three open metal ellipse sculpture. Exact source checkpoint 405f86b9285571eb02ace12ff1aa92999f5d8ed8"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/02/C-PICTURE_ART-002/r1-firstpass/production/Map001/Props/C-PICTURE_ART-002/C-PICTURE_ART-002.tscn",
+      "work/map001/assets/02/C-PICTURE_ART-002/r1-firstpass/production/Map001/Props/C-PICTURE_ART-002/meshes/SM_HarewickPleatedWovenWallHanging_linen_Far.obj",
+      "work/map001/assets/02/C-PICTURE_ART-002/r1-firstpass/production/Map001/Props/C-PICTURE_ART-002/meshes/SM_HarewickPleatedWovenWallHanging_linen_Near.obj",
+      "work/map001/assets/02/C-PICTURE_ART-002/r1-firstpass/production/Map001/Props/C-PICTURE_ART-002/meshes/SM_HarewickPleatedWovenWallHanging_wood_Far.obj",
+      "work/map001/assets/02/C-PICTURE_ART-002/r1-firstpass/production/Map001/Props/C-PICTURE_ART-002/meshes/SM_HarewickPleatedWovenWallHanging_wood_Near.obj",
+      "work/map001/supplemental/production/briarwell-wall-art-family-firstpass-001/author.py",
+      "work/map001/supplemental/production/briarwell-wall-art-family-firstpass-001/host/verify_wall_art.gd"
+    ],
+    "production_paths": [
+      "work/map001/assets/02/C-PICTURE_ART-002/r1-firstpass/production/Map001/Props/C-PICTURE_ART-002/C-PICTURE_ART-002.tscn",
+      "work/map001/assets/02/C-PICTURE_ART-002/r1-firstpass/production/Map001/Props/C-PICTURE_ART-002/meshes/SM_HarewickPleatedWovenWallHanging_linen_Far.obj",
+      "work/map001/assets/02/C-PICTURE_ART-002/r1-firstpass/production/Map001/Props/C-PICTURE_ART-002/meshes/SM_HarewickPleatedWovenWallHanging_linen_Near.obj",
+      "work/map001/assets/02/C-PICTURE_ART-002/r1-firstpass/production/Map001/Props/C-PICTURE_ART-002/meshes/SM_HarewickPleatedWovenWallHanging_wood_Far.obj",
+      "work/map001/assets/02/C-PICTURE_ART-002/r1-firstpass/production/Map001/Props/C-PICTURE_ART-002/meshes/SM_HarewickPleatedWovenWallHanging_wood_Near.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -5016,13 +5129,20 @@
     "destruction_compatibility": null,
     "producing_agent": "02",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "405f86b9285571eb02ace12ff1aa92999f5d8ed8",
+    "licensing_provenance": "Exact original Briarwell plaster visual/native receiver and authentic existing timber/linen/metal, no copied artwork.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "405f86b9285571eb02ace12ff1aa92999f5d8ed8",
+      "validation_proof": "work/map001/supplemental/production/briarwell-wall-art-family-firstpass-001/proof/native-receipt.json",
+      "actual_scope": "122/122 actual native twice,90/90 actual joints, actual mounted wall envelopes and negatives. Distinct original wood inlay relief, pleated woven relief and three open metal ellipse sculpture.",
+      "final_gate_status": "HELD: actual whole visual, independent rubric, runtime GPU and applicable full acceptance; initial genuine failures retained."
+    }
   },
   {
     "id": "C-PICTURE_ART-003",
@@ -5040,7 +5160,7 @@
     ],
     "technical_specifications": "Real metric furnishing; grounded feet/mating surfaces; tiled/atlas budget; room use.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -5059,9 +5179,26 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:22Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "122/122 actual native twice,90/90 actual joints, actual mounted wall envelopes and negatives. Distinct original wood inlay relief, pleated woven relief and three open metal ellipse sculpture. Exact source checkpoint 405f86b9285571eb02ace12ff1aa92999f5d8ed8"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/02/C-PICTURE_ART-003/r1-firstpass/production/Map001/Props/C-PICTURE_ART-003/C-PICTURE_ART-003.tscn",
+      "work/map001/assets/02/C-PICTURE_ART-003/r1-firstpass/production/Map001/Props/C-PICTURE_ART-003/meshes/SM_OrbitsThreeOpenMetalEllipses_metal_Far.obj",
+      "work/map001/assets/02/C-PICTURE_ART-003/r1-firstpass/production/Map001/Props/C-PICTURE_ART-003/meshes/SM_OrbitsThreeOpenMetalEllipses_metal_Near.obj",
+      "work/map001/supplemental/production/briarwell-wall-art-family-firstpass-001/author.py",
+      "work/map001/supplemental/production/briarwell-wall-art-family-firstpass-001/host/verify_wall_art.gd"
+    ],
+    "production_paths": [
+      "work/map001/assets/02/C-PICTURE_ART-003/r1-firstpass/production/Map001/Props/C-PICTURE_ART-003/C-PICTURE_ART-003.tscn",
+      "work/map001/assets/02/C-PICTURE_ART-003/r1-firstpass/production/Map001/Props/C-PICTURE_ART-003/meshes/SM_OrbitsThreeOpenMetalEllipses_metal_Far.obj",
+      "work/map001/assets/02/C-PICTURE_ART-003/r1-firstpass/production/Map001/Props/C-PICTURE_ART-003/meshes/SM_OrbitsThreeOpenMetalEllipses_metal_Near.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -5072,13 +5209,20 @@
     "destruction_compatibility": null,
     "producing_agent": "02",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "405f86b9285571eb02ace12ff1aa92999f5d8ed8",
+    "licensing_provenance": "Exact original Briarwell plaster visual/native receiver and authentic existing timber/linen/metal, no copied artwork.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "405f86b9285571eb02ace12ff1aa92999f5d8ed8",
+      "validation_proof": "work/map001/supplemental/production/briarwell-wall-art-family-firstpass-001/proof/native-receipt.json",
+      "actual_scope": "122/122 actual native twice,90/90 actual joints, actual mounted wall envelopes and negatives. Distinct original wood inlay relief, pleated woven relief and three open metal ellipse sculpture.",
+      "final_gate_status": "HELD: actual whole visual, independent rubric, runtime GPU and applicable full acceptance; initial genuine failures retained."
+    }
   },
   {
     "id": "C-PICTURE_ART-004",

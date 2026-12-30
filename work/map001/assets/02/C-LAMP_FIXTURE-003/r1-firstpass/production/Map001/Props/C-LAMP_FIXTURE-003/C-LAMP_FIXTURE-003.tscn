@@ -1,0 +1,28 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="../../Shared/K-FABRIC-001/MAT_URB_CurtainLinen_SharedBinding.tres" id="m_linen"]
+[ext_resource type="ArrayMesh" path="meshes/SM_BriarfordUpliftWallSconceArt_linen_Near.obj" id="Near_linen"]
+[ext_resource type="ArrayMesh" path="meshes/SM_BriarfordUpliftWallSconceArt_linen_Far.obj" id="Far_linen"]
+[ext_resource type="Material" path="../B-MAILBOX-001/FensideEnamel.tres" id="m_metal"]
+[ext_resource type="ArrayMesh" path="meshes/SM_BriarfordUpliftWallSconceArt_metal_Near.obj" id="Near_metal"]
+[ext_resource type="ArrayMesh" path="meshes/SM_BriarfordUpliftWallSconceArt_metal_Far.obj" id="Far_metal"]
+[node name="BriarfordUpliftWallSconceArt" type="Node3D"]
+metadata/asset_id = "C-LAMP_FIXTURE-003"
+metadata/status = "Passive unlit source-first held decorative fixture; no illumination, electrical or working components, no visual/GPU approval."
+[node name="Near_linen" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near_linen")
+material_override = ExtResource("m_linen")
+visibility_range_end = 4.5
+[node name="Near_metal" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near_metal")
+material_override = ExtResource("m_metal")
+visibility_range_end = 4.5
+[node name="Far_linen" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far_linen")
+material_override = ExtResource("m_linen")
+visibility_range_end = 32.0
+visibility_range_begin = 4.5
+[node name="Far_metal" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far_metal")
+material_override = ExtResource("m_metal")
+visibility_range_end = 32.0
+visibility_range_begin = 4.5
