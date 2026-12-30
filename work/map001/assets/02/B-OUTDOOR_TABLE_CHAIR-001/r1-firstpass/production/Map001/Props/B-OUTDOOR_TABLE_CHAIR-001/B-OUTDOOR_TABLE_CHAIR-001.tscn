@@ -1,0 +1,46 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="../B-MAILBOX-001/FensideEnamel.tres" id="m_metal"]
+[ext_resource type="ArrayMesh" path="meshes/SM_BrackenfordCircularBistroTable_metal_Near.obj" id="Near_metal"]
+[ext_resource type="ArrayMesh" path="meshes/SM_BrackenfordCircularBistroTable_metal_Far.obj" id="Far_metal"]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="m_concrete"]
+[ext_resource type="ArrayMesh" path="meshes/SM_BrackenfordCircularBistroTable_concrete_Near.obj" id="Near_concrete"]
+[ext_resource type="ArrayMesh" path="meshes/SM_BrackenfordCircularBistroTable_concrete_Far.obj" id="Far_concrete"]
+[sub_resource type="BoxShape3D" id="TableTop"]
+size = Vector3(0.610000,0.061000,0.610000)
+[sub_resource type="BoxShape3D" id="Stem"]
+size = Vector3(0.130000,0.635000,0.130000)
+[sub_resource type="BoxShape3D" id="Foot"]
+size = Vector3(0.390000,0.024000,0.390000)
+[node name="BrackenfordCircularBistroTable" type="Node3D"]
+metadata/asset_id = "B-OUTDOOR_TABLE_CHAIR-001"
+metadata/status = "Native source-first held draft; no visual or whole map approval."
+[node name="Near_metal" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near_metal")
+material_override = ExtResource("m_metal")
+visibility_range_end = 7.4
+[node name="Near_concrete" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near_concrete")
+material_override = ExtResource("m_concrete")
+visibility_range_end = 7.4
+[node name="Far_metal" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far_metal")
+material_override = ExtResource("m_metal")
+visibility_range_end = 42.0
+visibility_range_begin = 7.4
+[node name="Far_concrete" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far_concrete")
+material_override = ExtResource("m_concrete")
+visibility_range_end = 42.0
+visibility_range_begin = 7.4
+[node name="StaticFurnitureProxy" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="TableTop" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.000000,0.716000,0.000000)
+shape = SubResource("TableTop")
+[node name="Stem" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.000000,0.345000,0.000000)
+shape = SubResource("Stem")
+[node name="Foot" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.000000,0.012000,0.000000)
+shape = SubResource("Foot")

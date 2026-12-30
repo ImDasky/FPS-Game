@@ -1,0 +1,39 @@
+{
+  "scope": "Actual prior remote verified 106 normalized base and exact historical real index; new index fields planted in synthetic scratch controls ONLY, not current canonical or published state.",
+  "actual_remote_previous_106_commit": "f92ddbeab1a2fb1545008a9ff7285a2973e5467c",
+  "actual_current_106_index_git_blob": "69da5deaa162e9fbade4d38190b7e7424b2a5839",
+  "actual_106_projection_git_blob": "4f1d793be92a2f476bed072bf78a2375fdc1d7d2",
+  "actual_previous_remote_receipt_blob": "4e7d21d4efbace73b2f9f5b3cf8caa8cdf893d24",
+  "synthetic_valid_index_git_blob": "c7bdb64efb87449e61e7c3c2c0466c6fb4f645cd",
+  "actual_historical_compatibility_read_still_pass": true,
+  "synthetic_strict_index_read_exact_106": true,
+  "actual_canonical_source_unchanged": true,
+  "negative_controls": [
+    {
+      "control": "same counts/timestamp but stale expanded identity, valid synthetic index body hash",
+      "rejected": true,
+      "observed": "current authoritative expanded index pin differs from normalized receipt"
+    },
+    {
+      "control": "same counts/timestamp but stale receipt identity",
+      "rejected": true,
+      "observed": "current authoritative normalized receipt index pin differs"
+    },
+    {
+      "control": "strict migrated reader without current authoritative field",
+      "rejected": true,
+      "observed": "current authoritative expanded index pin required for migrated reader"
+    },
+    {
+      "control": "strict migrated reader without current pinned index",
+      "rejected": true,
+      "observed": "migrated reader requires same-commit authoritative pinned index"
+    },
+    {
+      "control": "historical compatibility mode still rejects a supplied stale pin",
+      "rejected": true,
+      "observed": "current authoritative expanded index pin differs from normalized receipt"
+    }
+  ],
+  "known_future_root_action": "Publish current expanded_registry_git_blob field with each coherent root snapshot; strict actual remote readback of real field required after introduction."
+}

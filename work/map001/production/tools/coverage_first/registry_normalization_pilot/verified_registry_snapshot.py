@@ -68,10 +68,22 @@ def fetch_plan(receipt_path,expected_receipt_git_blob,manifest_path):
             "receipt_path":RECEIPT,"expected_receipt_git_blob":expected_receipt_git_blob,"source_snapshot_commit":r["source_snapshot_commit"],
             "original_expected_expanded_blob":r["expanded_snapshot"]["git_blob"],"normalized_manifest_expected_blob":r["normalized_manifest"]["git_blob"],
             "paths":[{"repository_path":NORMALIZED+"/"+p,"native_relative_path":p}for p in paths]}
-def read_pinned(receipt_path,expected_receipt_git_blob,normalized,mode,expanded=None,index=None,expected_index_blob=None):
+def check_current_index_snapshot_pins(idx,summary,receipt,receipt_blob,strict=False):
+    d=check_index(idx,summary)
+    if "expanded_registry_git_blob" in d:
+        require(d["expanded_registry_git_blob"]==receipt["expanded_snapshot"]["git_blob"],"current authoritative expanded index pin differs from normalized receipt")
+    if "normalized_registry_receipt" in d:
+        require(d["normalized_registry_receipt"]==RECEIPT,"current normalized registry receipt path differs")
+    if "normalized_snapshot_receipt_git_blob" in d:
+        require(d["normalized_snapshot_receipt_git_blob"]==receipt_blob,"current authoritative normalized receipt index pin differs")
+    if strict:
+        require("expanded_registry_git_blob" in d,"current authoritative expanded index pin required for migrated reader")
+    return d
+def read_pinned(receipt_path,expected_receipt_git_blob,normalized,mode,expanded=None,index=None,expected_index_blob=None,require_current_index_snapshot_pin=False):
     require(mode in ("verify-both","normalized"),"deliberately select root reader mode; no fallback")
     require((expanded is not None)==(mode=="verify-both"),"expanded input must exist only for verify-both")
     require((index is None)==(expected_index_blob is None),"index path and independent Git pin must be paired")
+    require(not require_current_index_snapshot_pin or index is not None,"migrated reader requires same-commit authoritative pinned index")
     r=pinned_receipt(receipt_path,expected_receipt_git_blob);base=pathlib.Path(normalized)
     m=pinned_manifest(r,base/"manifest.json")
     plan=fetch_plan(receipt_path,expected_receipt_git_blob,base/"manifest.json")
@@ -83,7 +95,7 @@ def read_pinned(receipt_path,expected_receipt_git_blob,normalized,mode,expanded=
     if mode=="verify-both":
         can=pathlib.Path(expanded).read_bytes();require(can==raw,"compatibility snapshot stale/different")
     if index is not None:
-        current=exact_identity(pathlib.Path(index).read_bytes(),expected_index_blob);check_index(current,summary)
+        current=exact_identity(pathlib.Path(index).read_bytes(),expected_index_blob);check_current_index_snapshot_pins(current,summary,r,expected_receipt_git_blob,require_current_index_snapshot_pin)
     return raw,summary
 def exclusive_json(path,obj):
     path=pathlib.Path(path);raw=compact(obj)+b"\n"
@@ -93,12 +105,12 @@ def main():
     a=argparse.ArgumentParser(description=__doc__);q=a.add_subparsers(dest="mode",required=True)
     b=q.add_parser("create");b.add_argument("expanded",type=pathlib.Path);b.add_argument("normalized",type=pathlib.Path);b.add_argument("index",type=pathlib.Path);b.add_argument("source_ref");b.add_argument("expected_expanded_blob");b.add_argument("expected_index_blob");b.add_argument("new_receipt",type=pathlib.Path)
     b=q.add_parser("fetch-plan");b.add_argument("receipt",type=pathlib.Path);b.add_argument("expected_receipt_git_blob");b.add_argument("manifest",type=pathlib.Path)
-    b=q.add_parser("read");b.add_argument("receipt",type=pathlib.Path);b.add_argument("expected_receipt_git_blob");b.add_argument("normalized",type=pathlib.Path);b.add_argument("--reader-mode",required=True,choices=["verify-both","normalized"]);b.add_argument("--expanded",type=pathlib.Path);b.add_argument("--index",type=pathlib.Path);b.add_argument("--expected-index-blob");b.add_argument("--summary",action="store_true");b.add_argument("--new-legacy-output",type=pathlib.Path)
+    b=q.add_parser("read");b.add_argument("receipt",type=pathlib.Path);b.add_argument("expected_receipt_git_blob");b.add_argument("normalized",type=pathlib.Path);b.add_argument("--reader-mode",required=True,choices=["verify-both","normalized"]);b.add_argument("--expanded",type=pathlib.Path);b.add_argument("--index",type=pathlib.Path);b.add_argument("--expected-index-blob");b.add_argument("--require-current-index-snapshot-pin",action="store_true");b.add_argument("--summary",action="store_true");b.add_argument("--new-legacy-output",type=pathlib.Path)
     x=a.parse_args()
     if x.mode=="create":
         r=new_receipt(x.expanded,x.normalized,x.index,x.source_ref,x.expected_expanded_blob,x.expected_index_blob);exclusive_json(x.new_receipt,r);print(git_blob(x.new_receipt.read_bytes()));return
     if x.mode=="fetch-plan":print(json.dumps(fetch_plan(x.receipt,x.expected_receipt_git_blob,x.manifest),indent=2));return
-    raw,summary=read_pinned(x.receipt,x.expected_receipt_git_blob,x.normalized,x.reader_mode,x.expanded,x.index,x.expected_index_blob)
+    raw,summary=read_pinned(x.receipt,x.expected_receipt_git_blob,x.normalized,x.reader_mode,x.expanded,x.index,x.expected_index_blob,x.require_current_index_snapshot_pin)
     if x.new_legacy_output:materialize_legacy(raw,x.new_legacy_output)
     elif x.summary:print(json.dumps(summary,indent=2))
     else:sys.stdout.buffer.write(raw)

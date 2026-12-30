@@ -1,0 +1,13 @@
+# B-OUTDOOR_TABLE_CHAIR-003 — RookfieldCompactPicnicAssembly — held first-pass source/native draft
+
+Compact park picnic assembly with true distinct long rectangular cast tabletop and two separately seated narrow cast benches, actual continuous cross carriers and independent feet, different use and construction from standalone circular table/armchair. Original modular contemporary environmental prop; no operative mechanism, real load rating, player cover approval, or tactical function.
+
+## Technical source
+SI units Godot Y up, +Z front, source ground contact Y=0. Distinct closed geometry with 23 physically modeled components each tier. Actual native Near/Far 3,680/2,208 triangles, material surface count 2 each tier. Trial LOD switch 8.4m, Far cull 42m. Separate coarse static box proxies, actual selected open toe and top collision native Jolt. Original Fenside guarded coating/hardware/gasket role source and original authentic ambientCG Concrete040 CC0 surface PBR where applicable, actual 1.4m metric charts. Existing material texture bodies reused exactly. New actual geometric profile/thick edge/cavity where appropriate; no new photoscan or physical microdisplacement claim. Original Fenside 4 level-zero maps exact with 10 mips; original Concrete040 four 2048² level-zero maps exact with no mip chain in retained actual local import policy, held for later shared optimization/GPU verification.
+
+Family source and native proof: `work/map001/supplemental/production/fenside-outdoor-furniture-family-firstpass-001`. Exact prior source helpers and original materials/receiver fixture path aliases and hashes in shared stock lock. Input helper can be located using FENSIDE_AIR_SOURCE_HELPER with exact prior source dependencies. No duplicated donor or new external assets.
+
+Exact original D-SIDEWALK-003 actual generated 4700 triangle Near and grade source selected station x,z=[1.1, -1.82], actual 40 sole probes/tier and whole selected body sample counts [109, 109]. Actual gap range [0.0, 1.16588325368983e-07]m; actual wrong +5mm lift rejected. Actual full native body nonpenetration samples passed. This is one detached source station, not live target map compatibility.
+
+## Gate
+Actual 106 closed component records and 128/128 source geometric mating contacts across both tiers/family. 130/130 actual native checks twice exact first and independent cold import/regeneration. Actual chair separate slatted source openings (four seat, three back gaps) and inserted diagnostic cap negative where applicable. No actual visual proof or quality grade yet. Optical appearance, GPU, performance, target map placement/assembly and independently reviewed 90+/no critical checks must still pass. No integration claims.

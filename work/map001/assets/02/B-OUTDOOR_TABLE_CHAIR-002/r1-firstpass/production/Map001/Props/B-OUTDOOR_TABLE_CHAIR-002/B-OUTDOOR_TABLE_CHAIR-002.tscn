@@ -1,0 +1,39 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="../B-MAILBOX-001/FensideEnamel.tres" id="m_metal"]
+[ext_resource type="ArrayMesh" path="meshes/SM_HatherwickSlattedArmchair_metal_Near.obj" id="Near_metal"]
+[ext_resource type="ArrayMesh" path="meshes/SM_HatherwickSlattedArmchair_metal_Far.obj" id="Far_metal"]
+[sub_resource type="BoxShape3D" id="SeatProxy"]
+size = Vector3(0.445000,0.026000,0.374000)
+[sub_resource type="BoxShape3D" id="BackProxy"]
+size = Vector3(0.438000,0.335000,0.026000)
+[sub_resource type="BoxShape3D" id="ArmProxyL"]
+size = Vector3(0.056000,0.037000,0.397000)
+[sub_resource type="BoxShape3D" id="ArmProxyR"]
+size = Vector3(0.056000,0.037000,0.397000)
+[node name="HatherwickSlattedArmchair" type="Node3D"]
+metadata/asset_id = "B-OUTDOOR_TABLE_CHAIR-002"
+metadata/status = "Native source-first held draft; no visual or whole map approval."
+[node name="Near_metal" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near_metal")
+material_override = ExtResource("m_metal")
+visibility_range_end = 6.8
+[node name="Far_metal" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far_metal")
+material_override = ExtResource("m_metal")
+visibility_range_end = 42.0
+visibility_range_begin = 6.8
+[node name="StaticFurnitureProxy" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="SeatProxy" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.000000,0.446000,0.001000)
+shape = SubResource("SeatProxy")
+[node name="BackProxy" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.000000,0.723000,-0.181000)
+shape = SubResource("BackProxy")
+[node name="ArmProxyL" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(-0.218000,0.638000,-0.006000)
+shape = SubResource("ArmProxyL")
+[node name="ArmProxyR" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.218000,0.638000,-0.006000)
+shape = SubResource("ArmProxyR")
