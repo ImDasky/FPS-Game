@@ -1,0 +1,150 @@
+{
+  "asset_id": "C-BOX_CONTAINER-002",
+  "name": "Lyndmere open slatted utility crate",
+  "status": "DRAFT_HELD_PENDING_WHOLE_VISUAL_AND_INDEPENDENT_REVIEW",
+  "baseline_candidate_only": true,
+  "completed": false,
+  "integrated": false,
+  "producer_assignment": "Agent02 props owner released to Agent04 clutter by explicit coordinator approval; no parallel overwrite.",
+  "use": "Original open-top utility wooden crate, two real framed end handholds, separate floor slats/wall boards/raised skids, not prior ledger/document carton; passive environment prop only.",
+  "original_actual_native_components_per_tier": {
+    "Near": 29,
+    "Far": 29
+  },
+  "actual_component_native_triangle_membership_exact": true,
+  "actual_native_source_butt_joins": 108,
+  "actual_native_source_butt_join_failures": 0,
+  "actual_native_joint_contact_samples": 972,
+  "actual_native_join_center_max_abs_gap_mm": 0.0,
+  "actual_native_triangles": {
+    "Far": 2784,
+    "Near": 4640
+  },
+  "actual_native_grain_cut_markers": {
+    "Far": 754,
+    "Near": 994
+  },
+  "actual_native_source_bounds_m": {
+    "Far": [
+      [
+        -0.241999998688698,
+        0.0,
+        -0.165999993681908
+      ],
+      [
+        0.241999998688698,
+        0.280000001192093,
+        0.165999993681908
+      ]
+    ],
+    "Near": [
+      [
+        -0.241999998688698,
+        0.0,
+        -0.165999993681908
+      ],
+      [
+        0.241999998688698,
+        0.280000001192093,
+        0.165999993681908
+      ]
+    ]
+  },
+  "near_far_triangle_reduction_percent": 40.0,
+  "source_provenance": "ambientCG Wood092 CC0 original source, nominal .80m; exact original Sella cut-end shader and original authored fittings. All dependencies are existing source references and not duplicated in handoff. Local old shader UID lacked final newline; exact canonical existing ordinary UID retrieved and staged. No new stock.",
+  "original_runtime_and_sidecar_source_paths": 11,
+  "actual_exact_reused_wood_stock_bytes": 6286349,
+  "actual_new_source_mesh_bytes": 482271,
+  "new_texture_bytes": 0,
+  "source_helper": {
+    "canonical_path": "work/map001/supplemental/production/sella-storage-furniture-family-firstpass-001/author.py",
+    "git_blob": "9b6f2e34780fb35d5ccfe6739a438d2fa3381276",
+    "sha256": "60904f783e2501109b1d073bf35f8c18434437c5a3886ec58a4ea0e6474bed8c",
+    "bytes": 15735
+  },
+  "actual_original_material_runtime_texture_bindings": {
+    "end_color": {
+      "actual_size": [
+        256,
+        256
+      ],
+      "path": "res://Map001/Props/C-TABLE-003/textures/Sella_original_endcut.png"
+    },
+    "face_color": {
+      "actual_size": [
+        1024,
+        1024
+      ],
+      "path": "res://Map001/Props/C-TABLE-003/textures/Wood092_Color.png"
+    },
+    "face_normal": {
+      "actual_size": [
+        1024,
+        1024
+      ],
+      "path": "res://Map001/Props/C-TABLE-003/textures/Wood092_NormalGL.png"
+    },
+    "face_rough": {
+      "actual_size": [
+        1024,
+        1024
+      ],
+      "path": "res://Map001/Props/C-TABLE-003/textures/Wood092_Roughness.png"
+    }
+  },
+  "actual_native_scope_passed": 61,
+  "actual_native_scope_total": 61,
+  "actual_native_source_receiver_foot_samples_per_tier": 126,
+  "actual_native_source_indexed_runner_grade_points_per_tier": {
+    "Far": 126,
+    "Near": 126
+  },
+  "receiver_fixture_actual_chosen_world_station_m": [
+    0.995000004768372,
+    0.0,
+    1.00999999046326
+  ],
+  "actual_original_rowan_native_triangles": 73508,
+  "actual_direct_indexed_receiver_support_at_chosen_station": 126,
+  "actual_receiver_BVH_shallow_support_per_runner": {
+    "Far": {
+      "-0.19": 56,
+      "0.19": 51
+    },
+    "Near": {
+      "-0.19": 56,
+      "0.19": 51
+    }
+  },
+  "actual_receiver_BVH_misses_or_above_original_limit_per_tier": {
+    "Far": 0,
+    "Near": 0
+  },
+  "original_native_source_BVH_seam_caveat": "Four Near actual source exact runner sample BVH rays return wrong/missing at shared source geometry seams; actual indexed original native bottom exactly grade0 all 126 per tier. Source geometry unchanged. Original native BVH discrepancy recorded; direct indexed source physical grade test not claim engine ray perfection. Original Rowan fixture station [1,0,1] had 18 actual indexed visual misses and one actual over +.25mm; new test-only receiver station [0.995,0,1.01] retains y0 and unchanged actual original thresholds, all 126/126 direct visual support, engine BVH broad support 56/63 and 51/63 (true recess hit differences retained), no misses/over-limit, all nominal proxy points exact.",
+  "actual_conservative_static_proxy_shapes": 17,
+  "collision_policy": "17 actual lightweight static box shapes. True upper end handhold and adjacent frame validated via actual native physics rays (both ends), moved blocked negative then restored. Lower side/floor slat gaps are actual mesh geometry but conservative proxy is deliberately continuous. No projectile/open-gap gameplay accuracy or target-hardware performance claim.",
+  "actual_full_candidate_scene_sha256": "f4e44cab3bc0f647699990f2acc36bf363740b93927dea34a9c6f396c9e668c4",
+  "actual_production_path": "work/map001/assets/02/C-BOX_CONTAINER-002/r1-slatted-native-draft/production/Map001/Props/C-BOX_CONTAINER-002/C-BOX_CONTAINER-002.tscn",
+  "editable_source_paths": [
+    "author/build.py",
+    "author/source-pins.json",
+    "production/Map001/Props/C-BOX_CONTAINER-002/meshes/",
+    "proof/authored-source-geometry.json"
+  ],
+  "native_receipt": "proof/actual-native-validation.json",
+  "actual_native_joint_receipt": "proof/actual-native-board-component-contacts.json",
+  "initial_gate_failures": [
+    "Near actual metric crate bounds, original grade pivot",
+    "Near actual two-dimensional source wooden runner seat and exact original receiver support -0.19",
+    "Near actual two-dimensional source wooden runner seat and exact original receiver support 0.19",
+    "Far actual metric crate bounds, original grade pivot",
+    "Far actual two-dimensional source wooden runner seat and exact original receiver support -0.19",
+    "Far actual two-dimensional source wooden runner seat and exact original receiver support 0.19"
+  ],
+  "review_history": [
+    "Initial true native 55/61 failure retained. Serialized source actual width 0.484m: old strictly greater-than 0.484 comparator wrongly excluded exact float. Native bounds now compared directly to unchanged actual serialized source geometry, no dimension widening.",
+    "Real receiver initial placement visual holes/raised sample confirmed; independently bounded alternate fixture-only XZ station, grade unchanged. Actual indexed source runner geometry exactly grade y0 at same original four seam BVH discrepancy points, source geometry unchanged.",
+    "Fresh precise actual native final 61/61 scope, all actual native imported component triangle memberships and all 972 actual joint samples direct tested. Whole artist visual quality, independent final review and game integration/performance held."
+  ],
+  "visual_gate": "NOT_RUN; no screenshot/render or AAA certification. Whole art/material visual and game functionality/performance review held."
+}

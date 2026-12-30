@@ -1,0 +1,1 @@
+Initial actual 97/99 preserved; first fixture has 10 lower mips each, second and third observe 0 after first audit clear_mipmaps mutated the shared get_image object returned by headless texture. Corrected harness to duplicate Image before clearing mips; no shader/stock/threshold or importer modification.

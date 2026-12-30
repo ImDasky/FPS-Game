@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="Material" path="../../Shared/K-FABRIC-001/MAT_URB_CurtainLinen_SharedBinding.tres" id="m_linen"]
+[ext_resource type="ArrayMesh" path="meshes/SM_DenswickRoundBoundAreaRug_linen_Near.obj" id="Near_linen"]
+[ext_resource type="ArrayMesh" path="meshes/SM_DenswickRoundBoundAreaRug_linen_Far.obj" id="Far_linen"]
+[node name="DenswickRoundBoundAreaRug" type="Node3D"]
+metadata/asset_id = "C-RUG_CARPET-002"
+metadata/placement = "Decorative static nonblocking floor textile, local grade Y=0. Actual exact Rowan sourced near visual floor and original ground datum checked in detached receiver. No gameplay system."
+metadata/approval = "Source-first held draft; not visual, actual map performance or AAA approval."
+[node name="Near_linen" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near_linen")
+material_override = ExtResource("m_linen")
+visibility_range_end = 6.0
+[node name="Far_linen" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far_linen")
+material_override = ExtResource("m_linen")
+visibility_range_end = 30.0
+visibility_range_begin = 6.0
