@@ -1,0 +1,23 @@
+[gd_scene format=3]
+[ext_resource type="Mesh" path="SM_URB_MardenwellChamferedCastSpanNear_004.obj" id="Near"]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="MNear"]
+[ext_resource type="Mesh" path="SM_URB_MardenwellChamferedCastSpanFar_004.obj" id="Far"]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="MFar"]
+[ext_resource type="Shape3D" path="COL_URB_MardenwellChamferedCastSpanFar_004.tres" id="CFar"]
+[node name="MardenwellChamferedCastSpan" type="Node3D"]
+metadata/id = "A-COLUMN_BEAM-004"
+metadata/datum = "Nominal 4m span length +Z, centre X0, nominal underside Y0. Beam art role only."
+metadata/role = "Solid cast decorative downstand with original sampled concrete geometric relief on broad side planes, real stepped arris and eased lower corners. 4m exact endpoint interface; source material 1.4m."
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near")
+material_override = ExtResource("MNear")
+visibility_range_end = 12.0
+[node name="Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far")
+material_override = ExtResource("MFar")
+visibility_range_begin = 12.0
+[node name="ActualMeshCollision" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="Far" type="CollisionShape3D" parent="ActualMeshCollision"]
+shape = ExtResource("CFar")

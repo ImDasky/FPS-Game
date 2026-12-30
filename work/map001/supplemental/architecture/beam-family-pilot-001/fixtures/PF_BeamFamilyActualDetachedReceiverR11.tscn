@@ -1,0 +1,87 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-CEILING-004/Cairnwell/PF_URB_CairnwellExposedBeamSoffit_004.tscn" id="Ceiling"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-COLUMN_BEAM-001/RavenfordChamferedPier/PF_URB_RavenfordChamferedPier_001.tscn" id="Pier"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-FLOOR-002/Harecroft/PF_URB_HarecroftScoredScreed_002.tscn" id="Floor"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-COLUMN_BEAM-004/MardenwellChamferedCastSpan/PF_URB_MardenwellChamferedCastSpan_004.tscn" id="A-COLUMN_BEAM-004"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-COLUMN_BEAM-005/AshmereTimberLintelSpanR11/PF_URB_AshmereTimberLintelSpan_005.tscn" id="A-COLUMN_BEAM-005"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-COLUMN_BEAM-006/KestrelfordOpenFlangeSpan/PF_URB_KestrelfordOpenFlangeSpan_006.tscn" id="A-COLUMN_BEAM-006"]
+[node name="BeamFamilyActualDetachedReceiver" type="Node3D"]
+metadata/scope = "Original source floor, Ravenford piers and Cairnwell slab fixture, modular beams only; no real structural engineering."
+[node name="Test1" type="Node3D" parent="."]
+position = Vector3(0,0,0)
+[node name="Ceiling0" parent="Test1" instance=ExtResource("Ceiling")]
+position = Vector3(0,3,0)
+[node name="Span0" parent="Test1" instance=ExtResource("A-COLUMN_BEAM-004")]
+position = Vector3(0.65,2.819,0)
+[node name="Ceiling1" parent="Test1" instance=ExtResource("Ceiling")]
+position = Vector3(0,3,4)
+[node name="Span1" parent="Test1" instance=ExtResource("A-COLUMN_BEAM-004")]
+position = Vector3(0.65,2.819,4)
+[node name="Pier0" parent="Test1" instance=ExtResource("Pier")]
+position = Vector3(0.65,0,0.2)
+[node name="Pier1" parent="Test1" instance=ExtResource("Pier")]
+position = Vector3(0.65,0,3.8)
+[node name="Pier2" parent="Test1" instance=ExtResource("Pier")]
+position = Vector3(0.65,0,4.2)
+[node name="Pier3" parent="Test1" instance=ExtResource("Pier")]
+position = Vector3(0.65,0,7.8)
+[node name="Floor0" parent="Test1" instance=ExtResource("Floor")]
+position = Vector3(0,0,0)
+[node name="Floor1" parent="Test1" instance=ExtResource("Floor")]
+position = Vector3(0,0,2)
+[node name="Floor2" parent="Test1" instance=ExtResource("Floor")]
+position = Vector3(0,0,4)
+[node name="Floor3" parent="Test1" instance=ExtResource("Floor")]
+position = Vector3(0,0,6)
+[node name="Test2" type="Node3D" parent="."]
+position = Vector3(8,0,0)
+[node name="Ceiling0" parent="Test2" instance=ExtResource("Ceiling")]
+position = Vector3(0,3,0)
+[node name="Span0" parent="Test2" instance=ExtResource("A-COLUMN_BEAM-005")]
+position = Vector3(0.65,2.819,0)
+[node name="Ceiling1" parent="Test2" instance=ExtResource("Ceiling")]
+position = Vector3(0,3,4)
+[node name="Span1" parent="Test2" instance=ExtResource("A-COLUMN_BEAM-005")]
+position = Vector3(0.65,2.819,4)
+[node name="Pier0" parent="Test2" instance=ExtResource("Pier")]
+position = Vector3(0.65,0,0.2)
+[node name="Pier1" parent="Test2" instance=ExtResource("Pier")]
+position = Vector3(0.65,0,3.8)
+[node name="Pier2" parent="Test2" instance=ExtResource("Pier")]
+position = Vector3(0.65,0,4.2)
+[node name="Pier3" parent="Test2" instance=ExtResource("Pier")]
+position = Vector3(0.65,0,7.8)
+[node name="Floor0" parent="Test2" instance=ExtResource("Floor")]
+position = Vector3(0,0,0)
+[node name="Floor1" parent="Test2" instance=ExtResource("Floor")]
+position = Vector3(0,0,2)
+[node name="Floor2" parent="Test2" instance=ExtResource("Floor")]
+position = Vector3(0,0,4)
+[node name="Floor3" parent="Test2" instance=ExtResource("Floor")]
+position = Vector3(0,0,6)
+[node name="Test3" type="Node3D" parent="."]
+position = Vector3(16,0,0)
+[node name="Ceiling0" parent="Test3" instance=ExtResource("Ceiling")]
+position = Vector3(0,3,0)
+[node name="Span0" parent="Test3" instance=ExtResource("A-COLUMN_BEAM-006")]
+position = Vector3(0.65,2.819,0)
+[node name="Ceiling1" parent="Test3" instance=ExtResource("Ceiling")]
+position = Vector3(0,3,4)
+[node name="Span1" parent="Test3" instance=ExtResource("A-COLUMN_BEAM-006")]
+position = Vector3(0.65,2.819,4)
+[node name="Pier0" parent="Test3" instance=ExtResource("Pier")]
+position = Vector3(0.65,0,0.2)
+[node name="Pier1" parent="Test3" instance=ExtResource("Pier")]
+position = Vector3(0.65,0,3.8)
+[node name="Pier2" parent="Test3" instance=ExtResource("Pier")]
+position = Vector3(0.65,0,4.2)
+[node name="Pier3" parent="Test3" instance=ExtResource("Pier")]
+position = Vector3(0.65,0,7.8)
+[node name="Floor0" parent="Test3" instance=ExtResource("Floor")]
+position = Vector3(0,0,0)
+[node name="Floor1" parent="Test3" instance=ExtResource("Floor")]
+position = Vector3(0,0,2)
+[node name="Floor2" parent="Test3" instance=ExtResource("Floor")]
+position = Vector3(0,0,4)
+[node name="Floor3" parent="Test3" instance=ExtResource("Floor")]
+position = Vector3(0,0,6)

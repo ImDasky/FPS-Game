@@ -1,0 +1,119 @@
+{
+  "recipe": {
+    "id": "A-COLUMN_BEAM-005",
+    "name": "AshmereTimberLintelSpan",
+    "kind": "wood",
+    "description": "Solid real timber-grain aligned decorative lintel, physically beveled long grain member, independent dark coated end seating shoes with raised returns. Distinct material construction and actual modeled end assembly."
+  },
+  "roles": {
+    "Near": {
+      "file": "SM_URB_AshmereTimberLintelSpanNear_005.obj",
+      "sha256": "1fea8c80f0bf84c7dfa66a38f3a4bca497b77938829c44ce3b44de365e852282",
+      "triangles": 28,
+      "vertices": 16,
+      "components": [
+        {
+          "name": "closed_timber_lintel_beveled_long_grain",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.175536,
+          "bounds_m": [
+            [
+              -0.135,
+              0.02,
+              0.0
+            ],
+            [
+              0.135,
+              0.1828,
+              4.0
+            ]
+          ]
+        }
+      ],
+      "material": "wood",
+      "collision": false
+    },
+    "Far": {
+      "file": "SM_URB_AshmereTimberLintelSpanFar_005.obj",
+      "sha256": "8a025ca6bb2ee5151799f271dfad5875df3303b89b28f06643c5b8e0d5f9843a",
+      "triangles": 28,
+      "vertices": 16,
+      "components": [
+        {
+          "name": "closed_timber_lintel_beveled_long_grain",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.175696,
+          "bounds_m": [
+            [
+              -0.135,
+              0.02,
+              0.0
+            ],
+            [
+              0.135,
+              0.1828,
+              4.0
+            ]
+          ]
+        }
+      ],
+      "material": "wood",
+      "collision": true
+    },
+    "Shoes": {
+      "file": "SM_URB_AshmereTimberLintelSpanShoes_005.obj",
+      "sha256": "5a06ed8cf4c0707e0ad8433238942b52de4225b42939f508cec147e04637c7bb",
+      "triangles": 56,
+      "vertices": 32,
+      "components": [
+        {
+          "name": "actual_separate_returned_end_shoe_near",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0030183199999999997,
+          "bounds_m": [
+            [
+              -0.151,
+              0.0001,
+              0.0
+            ],
+            [
+              0.151,
+              0.068,
+              0.4
+            ]
+          ]
+        },
+        {
+          "name": "actual_separate_returned_end_shoe_far",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.003018319999999998,
+          "bounds_m": [
+            [
+              -0.151,
+              0.0001,
+              3.6
+            ],
+            [
+              0.151,
+              0.068,
+              4.0
+            ]
+          ]
+        }
+      ],
+      "material": "coat",
+      "collision": true
+    }
+  },
+  "prefab": "PF_URB_AshmereTimberLintelSpan_005.tscn",
+  "prefab_sha256": "2f972fd4377d6f8d86e313d6a4a099411f39a5e4e92babc5d7b7b00443f92e2f",
+  "collision_outputs": {
+    "Far": "COL_URB_AshmereTimberLintelSpanFar_005.tres",
+    "Shoes": "COL_URB_AshmereTimberLintelSpanShoes_005.tres"
+  },
+  "generation_seconds": 0.005800062994239852
+}
