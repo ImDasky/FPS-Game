@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "scope": "Verified new candidate coverage only; no final acceptance",
-  "as_of": "2026-12-30T19:37Z",
-  "actual_distinct_new_drafts": 85,
+  "as_of": "2026-12-30T19:39Z",
+  "actual_distinct_new_drafts": 88,
   "actual_drafts_with_revision_required": 5,
   "additional_fully_accepted": 0,
   "additional_integrated": 0,
@@ -13154,6 +13154,633 @@
       "actual_scope": "93/93 actual native family (38/38 and55/55), 84 actual indexed joints,756 samples,140 original table support points. True seam, actual distinct cavities/openings, no operation claim.",
       "source_provenance": "Exact existing original Wood092 Sella source and Linton original real tabletop receiver, no stock duplication.",
       "final_gate_status": "HELD: actual final visual/independent full rubric and applicable receiver/performance/functional gates.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "B-MAILBOX-002",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "96bbb854892c58f5505473b73567bf15e7cc7ec0",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/02/B-MAILBOX-002/r1-firstpass/production/Map001/Props/B-MAILBOX-002/B-MAILBOX-002.tscn",
+          "sha": "2620764812fdb568fc5cd0d360a2059dfa2ec20b",
+          "bytes": 1320
+        },
+        {
+          "path": "work/map001/assets/02/B-MAILBOX-002/r1-firstpass/production/Map001/Props/B-MAILBOX-002/meshes/SM_BramwickFreestandingCivicDropCabinet_Far.obj",
+          "sha": "91e226d49381fb8be297e0f2be7e11504f082b33",
+          "bytes": 121809
+        },
+        {
+          "path": "work/map001/assets/02/B-MAILBOX-002/r1-firstpass/production/Map001/Props/B-MAILBOX-002/meshes/SM_BramwickFreestandingCivicDropCabinet_Far.obj.import",
+          "sha": "4ccb89500d8b3897c7c62cc81b38f71b85e0b4d9",
+          "bytes": 908
+        },
+        {
+          "path": "work/map001/assets/02/B-MAILBOX-002/r1-firstpass/production/Map001/Props/B-MAILBOX-002/meshes/SM_BramwickFreestandingCivicDropCabinet_Near.obj",
+          "sha": "f62ca4915eeab36821cad091d4b331cf062ca88f",
+          "bytes": 209282
+        },
+        {
+          "path": "work/map001/assets/02/B-MAILBOX-002/r1-firstpass/production/Map001/Props/B-MAILBOX-002/meshes/SM_BramwickFreestandingCivicDropCabinet_Near.obj.import",
+          "sha": "64953680e86b0ca8ce71477c34584496990a35e9",
+          "bytes": 913
+        },
+        {
+          "path": "work/map001/assets/02/B-MAILBOX-002/r1-firstpass/USAGE.md",
+          "sha": "12aa690908243b0d5f6ced01dbcf4d568adc5263",
+          "bytes": 2317
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/author.py",
+          "sha": "c87c6418a25cbbd45928d366faf2333040d268b5",
+          "bytes": 16359
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/verify_actual_parts.py",
+          "sha": "4ee5934ebc44e83fab421c6d26047766abf68d1a",
+          "bytes": 2855
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/shared-existing-stock-lock.json",
+          "sha": "f3e80ae87c6cb80a7b60a61bf9e2198f7e2ebd5e",
+          "bytes": 11986
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/source-geometry-checks.json",
+          "sha": "71b2c2a676db3a1c82afa672964e963f96177d37",
+          "bytes": 287200
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/actual-source-parts-proof.json",
+          "sha": "c8d44795b8756c5d03acb9db57f63331ac4816d6",
+          "bytes": 145527
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/source-print-guard-proof.json",
+          "sha": "d9e31d955cf5c3286be030787a7e5e46210f9db4",
+          "bytes": 556
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/host/project.godot",
+          "sha": "30bb71cabdce3bfc625695d54e806ac6879a5f5e",
+          "bytes": 203
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/host/native_cfg.json",
+          "sha": "ac0150d15556e089c26c387e818fa8802cad86c2",
+          "bytes": 7147
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/host/verify_civic_fixtures.gd",
+          "sha": "4b1c83e5e5c7107adbf91ae77cdd750501d3e75c",
+          "bytes": 13928
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/native-receipt.json",
+          "sha": "0323e212f451f39ff23739e2ea6e42ec9c448cfd",
+          "bytes": 44500
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/cold-native-cache-exact.json",
+          "sha": "1df28312b297e491f96537a740b0e1cea81b0d84",
+          "bytes": 3221
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/family-firstpass-disposition.json",
+          "sha": "f9d7e0e1b8178e2037e3f4376044eb58628668f4",
+          "bytes": 37341
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/pre-envelope-correction-author.py",
+          "sha": "06bfd7fe21d4eb73d32c8b97dd5497f645070321",
+          "bytes": 16357
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/pre-envelope-correction-source-geometry-checks.json",
+          "sha": "b04bbd814f78dde205e470a2a1f21a01991bf176",
+          "bytes": 287209
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/pre-envelope-correction-parts-proof.json",
+          "sha": "4c1f3884e2617720584a8d52167d2a56b8ab077c",
+          "bytes": 145561
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/pre-envelope-correction-limited-native-receipt.json",
+          "sha": "eddd63fd1fcd13e3898aa999d3d36bf6f0d5b778",
+          "bytes": 42950
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/pre-envelope-correction-verify.gd",
+          "sha": "f87c84b1a35f1be43d65c5b04f93cdeec7ea68c5",
+          "bytes": 12689
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/rejected-first-envelope-author.py",
+          "sha": "a4abd3e643c9ea9ccd74889415d3f2cc17216ae6",
+          "bytes": 16358
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/rejected-first-envelope-source-geometry-checks.json",
+          "sha": "7b56518c5a34e34eaaabebbbacf48e6a26746514",
+          "bytes": 287201
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/rejected-first-envelope-native-receipt.json",
+          "sha": "6ca8bb4bd74809878097515bb538a5556e8a4bff",
+          "bytes": 45322
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/textures/TEX_URB_Concrete_Cast_001_AO.png.import",
+          "sha": "d5942fa28bb7a8db457d4f2784501a01bf621986",
+          "bytes": 1102
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/textures/TEX_URB_Concrete_Cast_001_BaseColor.png.import",
+          "sha": "26df3bd85e98f98d81ab5b0dca787ba845d957e8",
+          "bytes": 1123
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/textures/TEX_URB_Concrete_Cast_001_NormalGL.png.import",
+          "sha": "947ab52b249f764d1b9ca9d29d91f0d3515c2be8",
+          "bytes": 1120
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/textures/TEX_URB_Concrete_Cast_001_Roughness.png.import",
+          "sha": "388b6d54cc792914780ee9449ee03ef8133587fd",
+          "bytes": 1122
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/textures/TEX_URB_Curb_Limestone_001_AO.png.import",
+          "sha": "91531e5f61c53d21d239ebefeac2ccbaf38a1579",
+          "bytes": 1105
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/textures/TEX_URB_Curb_Limestone_001_Base.png.import",
+          "sha": "526ada7e4e9947bbae134db7d907a059c0fe14f2",
+          "bytes": 1111
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/textures/TEX_URB_Curb_Limestone_001_NormalGL.png.import",
+          "sha": "f413ad6d1867fa74650c96630c00c4907f68f5b6",
+          "bytes": 1122
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/textures/TEX_URB_Curb_Limestone_001_Roughness.png.import",
+          "sha": "f492a1b6acf4feceb4ba2d8e93e02ca2e5f7063a",
+          "bytes": 1126
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/assets/map001/architecture/A-WALL-007/SM_URB_RidgemerePiercedRenderedShell_007.obj.import",
+          "sha": "c25861166ac0627b1f2d9734e9d0f5c5dd99ed9c",
+          "bytes": 898
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/receiver/threshold/shopfront_threshold.gd.uid",
+          "sha": "796efc503e2df8c1df560522ceb79ca9ee3c0931",
+          "bytes": 20
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/02/B-MAILBOX-002/r1-firstpass/production/Map001/Props/B-MAILBOX-002/B-MAILBOX-002.tscn",
+        "work/map001/assets/02/B-MAILBOX-002/r1-firstpass/production/Map001/Props/B-MAILBOX-002/meshes/SM_BramwickFreestandingCivicDropCabinet_Far.obj",
+        "work/map001/assets/02/B-MAILBOX-002/r1-firstpass/production/Map001/Props/B-MAILBOX-002/meshes/SM_BramwickFreestandingCivicDropCabinet_Near.obj",
+        "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/author.py",
+        "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/shared-existing-stock-lock.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/02/B-MAILBOX-002/r1-firstpass/production/Map001/Props/B-MAILBOX-002/B-MAILBOX-002.tscn",
+        "work/map001/assets/02/B-MAILBOX-002/r1-firstpass/production/Map001/Props/B-MAILBOX-002/meshes/SM_BramwickFreestandingCivicDropCabinet_Far.obj",
+        "work/map001/assets/02/B-MAILBOX-002/r1-firstpass/production/Map001/Props/B-MAILBOX-002/meshes/SM_BramwickFreestandingCivicDropCabinet_Near.obj"
+      ],
+      "validation_proof": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/native-receipt.json",
+      "actual_scope": "91/91 actual native twice, 326 actual source joins, 244 closed component records; initial pad-only test missed rear edges, expanded 87/91 true interference retained, corrected by physical rear lip source geometry. Specific actual D-SIDEWALK003 and Ridgemere source placements only; inert decorative prop.",
+      "source_provenance": "Exact original authored Fenside material body roles and original ground/wall source, no donor copy.",
+      "final_gate_status": "HELD: actual visual/whole quality/profile/full receiver and final acceptance; no functional equipment.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "B-MAILBOX-003",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "96bbb854892c58f5505473b73567bf15e7cc7ec0",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/02/B-MAILBOX-003/r1-firstpass/production/Map001/Props/B-MAILBOX-003/B-MAILBOX-003.tscn",
+          "sha": "9e4d70ffb2464ad25fdc04b3686636826b854562",
+          "bytes": 1291
+        },
+        {
+          "path": "work/map001/assets/02/B-MAILBOX-003/r1-firstpass/production/Map001/Props/B-MAILBOX-003/meshes/SM_HavenwickSixTenantMailBank_Far.obj",
+          "sha": "0054e4e99c5a4bce19795f5eac765e74f95e8b91",
+          "bytes": 384071
+        },
+        {
+          "path": "work/map001/assets/02/B-MAILBOX-003/r1-firstpass/production/Map001/Props/B-MAILBOX-003/meshes/SM_HavenwickSixTenantMailBank_Far.obj.import",
+          "sha": "d9371d1796dd43f8d6a7b63b6c817968768eff50",
+          "bytes": 858
+        },
+        {
+          "path": "work/map001/assets/02/B-MAILBOX-003/r1-firstpass/production/Map001/Props/B-MAILBOX-003/meshes/SM_HavenwickSixTenantMailBank_Near.obj",
+          "sha": "374d522e48e6a8d0babb11f39fe514848773976c",
+          "bytes": 667344
+        },
+        {
+          "path": "work/map001/assets/02/B-MAILBOX-003/r1-firstpass/production/Map001/Props/B-MAILBOX-003/meshes/SM_HavenwickSixTenantMailBank_Near.obj.import",
+          "sha": "a047c340e1f91fd7db203779cb06ef0ab75cd038",
+          "bytes": 863
+        },
+        {
+          "path": "work/map001/assets/02/B-MAILBOX-003/r1-firstpass/USAGE.md",
+          "sha": "b28c7313a155ce5f75118bae56943110ff5e291e",
+          "bytes": 2291
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/author.py",
+          "sha": "c87c6418a25cbbd45928d366faf2333040d268b5",
+          "bytes": 16359
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/verify_actual_parts.py",
+          "sha": "4ee5934ebc44e83fab421c6d26047766abf68d1a",
+          "bytes": 2855
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/shared-existing-stock-lock.json",
+          "sha": "f3e80ae87c6cb80a7b60a61bf9e2198f7e2ebd5e",
+          "bytes": 11986
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/source-geometry-checks.json",
+          "sha": "71b2c2a676db3a1c82afa672964e963f96177d37",
+          "bytes": 287200
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/actual-source-parts-proof.json",
+          "sha": "c8d44795b8756c5d03acb9db57f63331ac4816d6",
+          "bytes": 145527
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/source-print-guard-proof.json",
+          "sha": "d9e31d955cf5c3286be030787a7e5e46210f9db4",
+          "bytes": 556
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/host/project.godot",
+          "sha": "30bb71cabdce3bfc625695d54e806ac6879a5f5e",
+          "bytes": 203
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/host/native_cfg.json",
+          "sha": "ac0150d15556e089c26c387e818fa8802cad86c2",
+          "bytes": 7147
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/host/verify_civic_fixtures.gd",
+          "sha": "4b1c83e5e5c7107adbf91ae77cdd750501d3e75c",
+          "bytes": 13928
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/native-receipt.json",
+          "sha": "0323e212f451f39ff23739e2ea6e42ec9c448cfd",
+          "bytes": 44500
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/cold-native-cache-exact.json",
+          "sha": "1df28312b297e491f96537a740b0e1cea81b0d84",
+          "bytes": 3221
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/family-firstpass-disposition.json",
+          "sha": "f9d7e0e1b8178e2037e3f4376044eb58628668f4",
+          "bytes": 37341
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/pre-envelope-correction-author.py",
+          "sha": "06bfd7fe21d4eb73d32c8b97dd5497f645070321",
+          "bytes": 16357
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/pre-envelope-correction-source-geometry-checks.json",
+          "sha": "b04bbd814f78dde205e470a2a1f21a01991bf176",
+          "bytes": 287209
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/pre-envelope-correction-parts-proof.json",
+          "sha": "4c1f3884e2617720584a8d52167d2a56b8ab077c",
+          "bytes": 145561
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/pre-envelope-correction-limited-native-receipt.json",
+          "sha": "eddd63fd1fcd13e3898aa999d3d36bf6f0d5b778",
+          "bytes": 42950
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/pre-envelope-correction-verify.gd",
+          "sha": "f87c84b1a35f1be43d65c5b04f93cdeec7ea68c5",
+          "bytes": 12689
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/rejected-first-envelope-author.py",
+          "sha": "a4abd3e643c9ea9ccd74889415d3f2cc17216ae6",
+          "bytes": 16358
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/rejected-first-envelope-source-geometry-checks.json",
+          "sha": "7b56518c5a34e34eaaabebbbacf48e6a26746514",
+          "bytes": 287201
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/rejected-first-envelope-native-receipt.json",
+          "sha": "6ca8bb4bd74809878097515bb538a5556e8a4bff",
+          "bytes": 45322
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/textures/TEX_URB_Concrete_Cast_001_AO.png.import",
+          "sha": "d5942fa28bb7a8db457d4f2784501a01bf621986",
+          "bytes": 1102
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/textures/TEX_URB_Concrete_Cast_001_BaseColor.png.import",
+          "sha": "26df3bd85e98f98d81ab5b0dca787ba845d957e8",
+          "bytes": 1123
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/textures/TEX_URB_Concrete_Cast_001_NormalGL.png.import",
+          "sha": "947ab52b249f764d1b9ca9d29d91f0d3515c2be8",
+          "bytes": 1120
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/textures/TEX_URB_Concrete_Cast_001_Roughness.png.import",
+          "sha": "388b6d54cc792914780ee9449ee03ef8133587fd",
+          "bytes": 1122
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/textures/TEX_URB_Curb_Limestone_001_AO.png.import",
+          "sha": "91531e5f61c53d21d239ebefeac2ccbaf38a1579",
+          "bytes": 1105
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/textures/TEX_URB_Curb_Limestone_001_Base.png.import",
+          "sha": "526ada7e4e9947bbae134db7d907a059c0fe14f2",
+          "bytes": 1111
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/textures/TEX_URB_Curb_Limestone_001_NormalGL.png.import",
+          "sha": "f413ad6d1867fa74650c96630c00c4907f68f5b6",
+          "bytes": 1122
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/textures/TEX_URB_Curb_Limestone_001_Roughness.png.import",
+          "sha": "f492a1b6acf4feceb4ba2d8e93e02ca2e5f7063a",
+          "bytes": 1126
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/assets/map001/architecture/A-WALL-007/SM_URB_RidgemerePiercedRenderedShell_007.obj.import",
+          "sha": "c25861166ac0627b1f2d9734e9d0f5c5dd99ed9c",
+          "bytes": 898
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/receiver/threshold/shopfront_threshold.gd.uid",
+          "sha": "796efc503e2df8c1df560522ceb79ca9ee3c0931",
+          "bytes": 20
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/02/B-MAILBOX-003/r1-firstpass/production/Map001/Props/B-MAILBOX-003/B-MAILBOX-003.tscn",
+        "work/map001/assets/02/B-MAILBOX-003/r1-firstpass/production/Map001/Props/B-MAILBOX-003/meshes/SM_HavenwickSixTenantMailBank_Far.obj",
+        "work/map001/assets/02/B-MAILBOX-003/r1-firstpass/production/Map001/Props/B-MAILBOX-003/meshes/SM_HavenwickSixTenantMailBank_Near.obj",
+        "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/author.py",
+        "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/shared-existing-stock-lock.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/02/B-MAILBOX-003/r1-firstpass/production/Map001/Props/B-MAILBOX-003/B-MAILBOX-003.tscn",
+        "work/map001/assets/02/B-MAILBOX-003/r1-firstpass/production/Map001/Props/B-MAILBOX-003/meshes/SM_HavenwickSixTenantMailBank_Far.obj",
+        "work/map001/assets/02/B-MAILBOX-003/r1-firstpass/production/Map001/Props/B-MAILBOX-003/meshes/SM_HavenwickSixTenantMailBank_Near.obj"
+      ],
+      "validation_proof": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/native-receipt.json",
+      "actual_scope": "91/91 actual native twice, 326 actual source joins, 244 closed component records; initial pad-only test missed rear edges, expanded 87/91 true interference retained, corrected by physical rear lip source geometry. Specific actual D-SIDEWALK003 and Ridgemere source placements only; inert decorative prop.",
+      "source_provenance": "Exact original authored Fenside material body roles and original ground/wall source, no donor copy.",
+      "final_gate_status": "HELD: actual visual/whole quality/profile/full receiver and final acceptance; no functional equipment.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "B-ELECTRICAL_BOX-001",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "96bbb854892c58f5505473b73567bf15e7cc7ec0",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/02/B-ELECTRICAL_BOX-001/r1-firstpass/production/Map001/Props/B-ELECTRICAL_BOX-001/B-ELECTRICAL_BOX-001.tscn",
+          "sha": "b9936d617204e204b028367682d6d6cf374b2584",
+          "bytes": 1309
+        },
+        {
+          "path": "work/map001/assets/02/B-ELECTRICAL_BOX-001/r1-firstpass/production/Map001/Props/B-ELECTRICAL_BOX-001/meshes/SM_MerefordSealedServiceEnclosure_Far.obj",
+          "sha": "42aa6d1f4d3c21521db27928f9df8b20e59b6a3e",
+          "bytes": 140656
+        },
+        {
+          "path": "work/map001/assets/02/B-ELECTRICAL_BOX-001/r1-firstpass/production/Map001/Props/B-ELECTRICAL_BOX-001/meshes/SM_MerefordSealedServiceEnclosure_Far.obj.import",
+          "sha": "cab92a7b546b90f0c7488ec85cc05c5fdeb98619",
+          "bytes": 884
+        },
+        {
+          "path": "work/map001/assets/02/B-ELECTRICAL_BOX-001/r1-firstpass/production/Map001/Props/B-ELECTRICAL_BOX-001/meshes/SM_MerefordSealedServiceEnclosure_Near.obj",
+          "sha": "0366d320f0bebade7caaa3e5f0560625da196a8f",
+          "bytes": 246652
+        },
+        {
+          "path": "work/map001/assets/02/B-ELECTRICAL_BOX-001/r1-firstpass/production/Map001/Props/B-ELECTRICAL_BOX-001/meshes/SM_MerefordSealedServiceEnclosure_Near.obj.import",
+          "sha": "c24ded46b900b1420200051a5cdb1d6996aae116",
+          "bytes": 890
+        },
+        {
+          "path": "work/map001/assets/02/B-ELECTRICAL_BOX-001/r1-firstpass/USAGE.md",
+          "sha": "1663b1c6aeec13d8ee66905b00fc872ef4b70033",
+          "bytes": 2341
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/author.py",
+          "sha": "c87c6418a25cbbd45928d366faf2333040d268b5",
+          "bytes": 16359
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/verify_actual_parts.py",
+          "sha": "4ee5934ebc44e83fab421c6d26047766abf68d1a",
+          "bytes": 2855
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/shared-existing-stock-lock.json",
+          "sha": "f3e80ae87c6cb80a7b60a61bf9e2198f7e2ebd5e",
+          "bytes": 11986
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/source-geometry-checks.json",
+          "sha": "71b2c2a676db3a1c82afa672964e963f96177d37",
+          "bytes": 287200
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/actual-source-parts-proof.json",
+          "sha": "c8d44795b8756c5d03acb9db57f63331ac4816d6",
+          "bytes": 145527
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/source-print-guard-proof.json",
+          "sha": "d9e31d955cf5c3286be030787a7e5e46210f9db4",
+          "bytes": 556
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/host/project.godot",
+          "sha": "30bb71cabdce3bfc625695d54e806ac6879a5f5e",
+          "bytes": 203
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/host/native_cfg.json",
+          "sha": "ac0150d15556e089c26c387e818fa8802cad86c2",
+          "bytes": 7147
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/host/verify_civic_fixtures.gd",
+          "sha": "4b1c83e5e5c7107adbf91ae77cdd750501d3e75c",
+          "bytes": 13928
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/native-receipt.json",
+          "sha": "0323e212f451f39ff23739e2ea6e42ec9c448cfd",
+          "bytes": 44500
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/cold-native-cache-exact.json",
+          "sha": "1df28312b297e491f96537a740b0e1cea81b0d84",
+          "bytes": 3221
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/family-firstpass-disposition.json",
+          "sha": "f9d7e0e1b8178e2037e3f4376044eb58628668f4",
+          "bytes": 37341
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/pre-envelope-correction-author.py",
+          "sha": "06bfd7fe21d4eb73d32c8b97dd5497f645070321",
+          "bytes": 16357
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/pre-envelope-correction-source-geometry-checks.json",
+          "sha": "b04bbd814f78dde205e470a2a1f21a01991bf176",
+          "bytes": 287209
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/pre-envelope-correction-parts-proof.json",
+          "sha": "4c1f3884e2617720584a8d52167d2a56b8ab077c",
+          "bytes": 145561
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/pre-envelope-correction-limited-native-receipt.json",
+          "sha": "eddd63fd1fcd13e3898aa999d3d36bf6f0d5b778",
+          "bytes": 42950
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/pre-envelope-correction-verify.gd",
+          "sha": "f87c84b1a35f1be43d65c5b04f93cdeec7ea68c5",
+          "bytes": 12689
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/rejected-first-envelope-author.py",
+          "sha": "a4abd3e643c9ea9ccd74889415d3f2cc17216ae6",
+          "bytes": 16358
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/rejected-first-envelope-source-geometry-checks.json",
+          "sha": "7b56518c5a34e34eaaabebbbacf48e6a26746514",
+          "bytes": 287201
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/rejected-first-envelope-native-receipt.json",
+          "sha": "6ca8bb4bd74809878097515bb538a5556e8a4bff",
+          "bytes": 45322
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/textures/TEX_URB_Concrete_Cast_001_AO.png.import",
+          "sha": "d5942fa28bb7a8db457d4f2784501a01bf621986",
+          "bytes": 1102
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/textures/TEX_URB_Concrete_Cast_001_BaseColor.png.import",
+          "sha": "26df3bd85e98f98d81ab5b0dca787ba845d957e8",
+          "bytes": 1123
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/textures/TEX_URB_Concrete_Cast_001_NormalGL.png.import",
+          "sha": "947ab52b249f764d1b9ca9d29d91f0d3515c2be8",
+          "bytes": 1120
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/textures/TEX_URB_Concrete_Cast_001_Roughness.png.import",
+          "sha": "388b6d54cc792914780ee9449ee03ef8133587fd",
+          "bytes": 1122
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/textures/TEX_URB_Curb_Limestone_001_AO.png.import",
+          "sha": "91531e5f61c53d21d239ebefeac2ccbaf38a1579",
+          "bytes": 1105
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/textures/TEX_URB_Curb_Limestone_001_Base.png.import",
+          "sha": "526ada7e4e9947bbae134db7d907a059c0fe14f2",
+          "bytes": 1111
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/textures/TEX_URB_Curb_Limestone_001_NormalGL.png.import",
+          "sha": "f413ad6d1867fa74650c96630c00c4907f68f5b6",
+          "bytes": 1122
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/textures/TEX_URB_Curb_Limestone_001_Roughness.png.import",
+          "sha": "f492a1b6acf4feceb4ba2d8e93e02ca2e5f7063a",
+          "bytes": 1126
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/assets/map001/architecture/A-WALL-007/SM_URB_RidgemerePiercedRenderedShell_007.obj.import",
+          "sha": "c25861166ac0627b1f2d9734e9d0f5c5dd99ed9c",
+          "bytes": 898
+        },
+        {
+          "path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/fixtures/receiver-import-policy/receiver/threshold/shopfront_threshold.gd.uid",
+          "sha": "796efc503e2df8c1df560522ceb79ca9ee3c0931",
+          "bytes": 20
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/02/B-ELECTRICAL_BOX-001/r1-firstpass/production/Map001/Props/B-ELECTRICAL_BOX-001/B-ELECTRICAL_BOX-001.tscn",
+        "work/map001/assets/02/B-ELECTRICAL_BOX-001/r1-firstpass/production/Map001/Props/B-ELECTRICAL_BOX-001/meshes/SM_MerefordSealedServiceEnclosure_Far.obj",
+        "work/map001/assets/02/B-ELECTRICAL_BOX-001/r1-firstpass/production/Map001/Props/B-ELECTRICAL_BOX-001/meshes/SM_MerefordSealedServiceEnclosure_Near.obj",
+        "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/author.py",
+        "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/shared-existing-stock-lock.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/02/B-ELECTRICAL_BOX-001/r1-firstpass/production/Map001/Props/B-ELECTRICAL_BOX-001/B-ELECTRICAL_BOX-001.tscn",
+        "work/map001/assets/02/B-ELECTRICAL_BOX-001/r1-firstpass/production/Map001/Props/B-ELECTRICAL_BOX-001/meshes/SM_MerefordSealedServiceEnclosure_Far.obj",
+        "work/map001/assets/02/B-ELECTRICAL_BOX-001/r1-firstpass/production/Map001/Props/B-ELECTRICAL_BOX-001/meshes/SM_MerefordSealedServiceEnclosure_Near.obj"
+      ],
+      "validation_proof": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/proof/native-receipt.json",
+      "actual_scope": "91/91 actual native twice, 326 actual source joins, 244 closed component records; initial pad-only test missed rear edges, expanded 87/91 true interference retained, corrected by physical rear lip source geometry. Specific actual D-SIDEWALK003 and Ridgemere source placements only; inert decorative prop.",
+      "source_provenance": "Exact original authored Fenside material body roles and original ground/wall source, no donor copy.",
+      "final_gate_status": "HELD: actual visual/whole quality/profile/full receiver and final acceptance; no functional equipment.",
       "visual_quality_score": null,
       "preview_paths": [],
       "integrated": false
