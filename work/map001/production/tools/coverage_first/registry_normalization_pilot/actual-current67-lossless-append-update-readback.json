@@ -1,0 +1,61 @@
+{
+  "scope": "Actual current 67-draft registry exact byte roundtrip, actual 59\u219267 metadata append/update from existing normalized shard state, no canonical or source/approval changes; logical bytes only.",
+  "base_ref": "b7914cb9ff7396b548f789001b3c80f269943d5b",
+  "target_ref": "913c071bc844ad63f3fe7d2e2c51d882f379bfe3",
+  "latest_registry_source_identity": {
+    "sha256": "aa5b6fb8f12bae602eef497907fdd4ee0dac1264d448e4ede797fd8d33ebcda5",
+    "git_blob": "3819757908fc73276d4f47ae55c391454cba0316",
+    "bytes": 523933,
+    "serialization": {
+      "indent": 2,
+      "ascii": false,
+      "newline": "\n"
+    }
+  },
+  "latest_disk_exact_roundtrip": true,
+  "direct_pack_equals_patch_applied_all_shard_bytes": true,
+  "latest_normalized_total_bytes": 273681,
+  "latest_normalized_file_count": 223,
+  "latest_counts": {
+    "assets": 67,
+    "families": 27,
+    "unique_paths": 774,
+    "unique_receipts": 768,
+    "expanded_receipt_occurrences": 1546
+  },
+  "actual_patch_bytes": 54544,
+  "actual_patch_updates_count": 8,
+  "actual_patch_new_asset_count": 8,
+  "actual_update_plan_logical_bytes": 164930,
+  "actual_update_plan_changed_shards": 110,
+  "actual_unchanged_shards": 113,
+  "actual_retired_shards": [],
+  "original_expanded_write_bytes": 523933,
+  "negative_controls": [
+    {
+      "control": "stale exact base pin",
+      "rejected": true,
+      "observed": "stale patch base"
+    },
+    {
+      "control": "omit one actual appended row",
+      "rejected": true,
+      "observed": "append/update asset set mismatch"
+    },
+    {
+      "control": "tamper real target record status in scratch",
+      "rejected": true,
+      "observed": "patch target byte identity mismatch"
+    },
+    {
+      "control": "try remove old asset in scratch",
+      "rejected": true,
+      "observed": "append/update asset set mismatch"
+    }
+  ],
+  "no_expanded_canonical_snapshot_modified": true,
+  "reader_compatibility_hold": "Existing manifest index points to draft-coverage-registry.json. Do not throttle or replace expanded snapshot until root documents all consumers (including external/reporting/scheduled readers) and routes them through exact unpack compatibility; direct category manifest compiler and original asset registry unrelated. Keep both synchronized now.",
+  "latest_logical_size_saving_percent": 47.76412251184789,
+  "actual_logical_write_byte_saving_percent": 68.52078414606449,
+  "patch_sha256": "f7162abcca0268b909f846584f2535f0b2053689094307bcfb25a7f083cbfdf4"
+}

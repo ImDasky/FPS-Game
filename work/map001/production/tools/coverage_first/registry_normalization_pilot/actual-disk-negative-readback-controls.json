@@ -1,0 +1,15 @@
+{
+  "scope": "Actual deliberately incomplete/corrupted independent scratch metadata copies; no original file altered or deleted.",
+  "controls": [
+    {
+      "control": "disk missing actual receipt bucket",
+      "actual_disk_negative_rejected": true,
+      "observed_error": "[Errno 2] No such file or directory: '<isolated_metadata_scratch>/negative-0/receipts/00.json'"
+    },
+    {
+      "control": "disk corrupted exact source hash",
+      "actual_disk_negative_rejected": true,
+      "observed_error": "expanded byte identity mismatch"
+    }
+  ]
+}
