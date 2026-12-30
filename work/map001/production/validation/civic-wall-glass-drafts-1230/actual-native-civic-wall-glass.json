@@ -1,0 +1,408 @@
+{
+	"checks": [
+		{
+			"check": "glass actual ShaderMaterial, original control and fixture present",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "glass authored IOR/thickness/absorption/roughness resource params",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "glass original constant alpha control unchanged",
+			"observed": [
+				1,
+				0.159999996423721
+			],
+			"pass": true
+		},
+		{
+			"check": "glass actual original analytical shader source loaded",
+			"observed": "res://work/map001/assets/03/K-GLASS-001/draft01/native/SH_URB_ClearGlassAngularProxy_001.gdshader",
+			"pass": true
+		},
+		{
+			"check": "glass actual three original pane fixture nodes",
+			"observed": 3,
+			"pass": true
+		},
+		{
+			"check": "glass Left exact original mesh identity, material bound, transform unchanged",
+			"observed": "res://work/map001/assets/01/A-WALL-006/r1/native/SM_URB_RibbonGlass_Left_006.obj",
+			"pass": true
+		},
+		{
+			"check": "glass Left actual native 7mm thickness",
+			"observed": [
+				0.71699994802475,
+				1.05299997329712,
+				0.00699999928474426
+			],
+			"pass": true
+		},
+		{
+			"check": "glass Wide exact original mesh identity, material bound, transform unchanged",
+			"observed": "res://work/map001/assets/01/A-WALL-006/r1/native/SM_URB_RibbonGlass_Wide_006.obj",
+			"pass": true
+		},
+		{
+			"check": "glass Wide actual native 7mm thickness",
+			"observed": [
+				1.65500009059906,
+				1.05299997329712,
+				0.00699999928474426
+			],
+			"pass": true
+		},
+		{
+			"check": "glass Right exact original mesh identity, material bound, transform unchanged",
+			"observed": "res://work/map001/assets/01/A-WALL-006/r1/native/SM_URB_RibbonGlass_Right_006.obj",
+			"pass": true
+		},
+		{
+			"check": "glass Right actual native 7mm thickness",
+			"observed": [
+				0.76200008392334,
+				1.05299997329712,
+				0.00699999928474426
+			],
+			"pass": true
+		},
+		{
+			"check": "glass no collision introduced",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "glass deliberate missing new material bind detected and restored",
+			"observed": 2,
+			"pass": true
+		},
+		{
+			"check": "original actual Tavernell source fixture and material",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "original wall control 8 native source meshes and no collision fixture",
+			"observed": 8,
+			"pass": true
+		},
+		{
+			"check": "original exact channel roles reference",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "shared real wall native exact stock RGB mip0 base_color",
+			"observed": {
+				"decoded_all_bytes": 16777215,
+				"mips": 11,
+				"sha256": "734929d0aec3ff837c1cbad33ea63f26f5bc413ed09202eb60960064f8c04999",
+				"size": [
+					2048,
+					2048
+				],
+				"valid": true
+			},
+			"pass": true
+		},
+		{
+			"check": "shared real wall native exact stock RGB mip0 base_normal",
+			"observed": {
+				"decoded_all_bytes": 16777215,
+				"mips": 11,
+				"sha256": "dbf56a4f6b0ac0f2ceba466b3d66c07d4b0d3ea2392943e9228f0dfe784d7404",
+				"size": [
+					2048,
+					2048
+				],
+				"valid": true
+			},
+			"pass": true
+		},
+		{
+			"check": "shared real wall native exact stock RGB mip0 base_orm",
+			"observed": {
+				"decoded_all_bytes": 16777215,
+				"mips": 11,
+				"sha256": "b135593660ea1168c62487fd79ecd72c0aa149f6fd45e0ea98533a8a0015634e",
+				"size": [
+					2048,
+					2048
+				],
+				"valid": true
+			},
+			"pass": true
+		},
+		{
+			"check": "L-ORIGINAL_GRAFFITI-001 actual shader material and packed native fixture resource",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "L-ORIGINAL_GRAFFITI-001 exact distinct native coating/metric placement",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "L-ORIGINAL_GRAFFITI-001 exact shared original texture resource base_color",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "L-ORIGINAL_GRAFFITI-001 exact shared original texture resource base_normal",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "L-ORIGINAL_GRAFFITI-001 exact shared original texture resource base_orm",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "L-ORIGINAL_GRAFFITI-001 actual distinct native original SVG texture resource",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "L-ORIGINAL_GRAFFITI-001 actual native direct SVG versus imported mip0 exact RGBA, lossless mips",
+			"observed": {
+				"direct": {
+					"alpha_nonzero": 29320,
+					"corner_alpha": [
+						0,
+						0,
+						0,
+						0
+					],
+					"coverage": 0.186989795918367,
+					"n": 156800,
+					"opaque": 25677,
+					"partial_alpha": 3643,
+					"rgba_hash": "b2ef37b3e543b4cb0c647dbc9714eaf1c3833f2419aecc68c494eba156f5e853"
+				},
+				"flags": true,
+				"mips": 9,
+				"native": {
+					"alpha_nonzero": 29320,
+					"corner_alpha": [
+						0,
+						0,
+						0,
+						0
+					],
+					"coverage": 0.186989795918367,
+					"n": 156800,
+					"opaque": 25677,
+					"partial_alpha": 3643,
+					"rgba_hash": "b2ef37b3e543b4cb0c647dbc9714eaf1c3833f2419aecc68c494eba156f5e853"
+				}
+			},
+			"pass": true
+		},
+		{
+			"check": "L-ORIGINAL_GRAFFITI-001 actual source alpha distinct occupancy and clear corners",
+			"observed": {
+				"alpha_nonzero": 29320,
+				"corner_alpha": [
+					0,
+					0,
+					0,
+					0
+				],
+				"coverage": 0.186989795918367,
+				"n": 156800,
+				"opaque": 25677,
+				"partial_alpha": 3643,
+				"rgba_hash": "b2ef37b3e543b4cb0c647dbc9714eaf1c3833f2419aecc68c494eba156f5e853"
+			},
+			"pass": true
+		},
+		{
+			"check": "L-ORIGINAL_GRAFFITI-001 actual original 8 wall mesh resource/transform/LOD preserved",
+			"observed": [
+				8,
+				8
+			],
+			"pass": true
+		},
+		{
+			"check": "L-ORIGINAL_GRAFFITI-001 actual native material binds all 8, original untouched",
+			"observed": [
+				8,
+				8
+			],
+			"pass": true
+		},
+		{
+			"check": "L-ORIGINAL_GRAFFITI-001 no collision added to original surface fixture",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "L-ORIGINAL_GRAFFITI-001 deliberate material bind omission detected and restored",
+			"observed": 7,
+			"pass": true
+		},
+		{
+			"check": "L-ORIGINAL_POSTER-001 actual shader material and packed native fixture resource",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "L-ORIGINAL_POSTER-001 exact distinct native coating/metric placement",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "L-ORIGINAL_POSTER-001 exact shared original texture resource base_color",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "L-ORIGINAL_POSTER-001 exact shared original texture resource base_normal",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "L-ORIGINAL_POSTER-001 exact shared original texture resource base_orm",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "L-ORIGINAL_POSTER-001 actual distinct native original SVG texture resource",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "L-ORIGINAL_POSTER-001 actual native direct SVG versus imported mip0 exact RGBA, lossless mips",
+			"observed": {
+				"direct": {
+					"alpha_nonzero": 340775,
+					"corner_alpha": [
+						0,
+						0,
+						0,
+						0
+					],
+					"coverage": 0.86663564046224,
+					"n": 393216,
+					"opaque": 338413,
+					"partial_alpha": 2362,
+					"rgba_hash": "3dc23711bd3c5b1cddc213e1ed09603cf894b73e770129f37926e0359af74fda"
+				},
+				"flags": true,
+				"mips": 9,
+				"native": {
+					"alpha_nonzero": 340775,
+					"corner_alpha": [
+						0,
+						0,
+						0,
+						0
+					],
+					"coverage": 0.86663564046224,
+					"n": 393216,
+					"opaque": 338413,
+					"partial_alpha": 2362,
+					"rgba_hash": "3dc23711bd3c5b1cddc213e1ed09603cf894b73e770129f37926e0359af74fda"
+				}
+			},
+			"pass": true
+		},
+		{
+			"check": "L-ORIGINAL_POSTER-001 actual source alpha distinct occupancy and clear corners",
+			"observed": {
+				"alpha_nonzero": 340775,
+				"corner_alpha": [
+					0,
+					0,
+					0,
+					0
+				],
+				"coverage": 0.86663564046224,
+				"n": 393216,
+				"opaque": 338413,
+				"partial_alpha": 2362,
+				"rgba_hash": "3dc23711bd3c5b1cddc213e1ed09603cf894b73e770129f37926e0359af74fda"
+			},
+			"pass": true
+		},
+		{
+			"check": "L-ORIGINAL_POSTER-001 actual original 8 wall mesh resource/transform/LOD preserved",
+			"observed": [
+				8,
+				8
+			],
+			"pass": true
+		},
+		{
+			"check": "L-ORIGINAL_POSTER-001 actual native material binds all 8, original untouched",
+			"observed": [
+				8,
+				8
+			],
+			"pass": true
+		},
+		{
+			"check": "L-ORIGINAL_POSTER-001 no collision added to original surface fixture",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "L-ORIGINAL_POSTER-001 deliberate material bind omission detected and restored",
+			"observed": 7,
+			"pass": true
+		},
+		{
+			"check": "two distinct original art native resources, shared shader separate film roles",
+			"observed": null,
+			"pass": true
+		}
+	],
+	"count": 44,
+	"engine": {
+		"build": "official",
+		"hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+		"hex": 264192,
+		"major": 4,
+		"minor": 8,
+		"patch": 0,
+		"status": "stable",
+		"string": "4.8-stable (official)",
+		"timestamp": 0
+	},
+	"info": {
+		"actual_pane_dimensions_m": [
+			{
+				"role": "Left",
+				"size": [
+					0.71699994802475,
+					1.05299997329712,
+					0.00699999928474426
+				]
+			},
+			{
+				"role": "Wide",
+				"size": [
+					1.65500009059906,
+					1.05299997329712,
+					0.00699999928474426
+				]
+			},
+			{
+				"role": "Right",
+				"size": [
+					0.76200008392334,
+					1.05299997329712,
+					0.00699999928474426
+				]
+			}
+		]
+	},
+	"pass_count": 44,
+	"scope": "Actual Godot native resources and imported artwork code readback, original native mesh identity/fixture bindings, no GPU shader execution or optical approval"
+}

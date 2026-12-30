@@ -1,0 +1,45 @@
+[gd_scene load_steps=9 format=3]
+[ext_resource type="ArrayMesh" path="meshes/SM_AverwickDeepBath_Near.obj" id="n"]
+[ext_resource type="ArrayMesh" path="meshes/SM_AverwickDeepBath_Far.obj" id="f"]
+[ext_resource type="Material" path="../C-BATHROOM_FIXTURE-001/FenCivicCeramic.tres" id="m"]
+[sub_resource type="BoxShape3D" id="Floor"]
+size = Vector3(0.5,0.12,1.17)
+[sub_resource type="BoxShape3D" id="Left"]
+size = Vector3(0.052,0.558,1.3)
+[sub_resource type="BoxShape3D" id="Right"]
+size = Vector3(0.052,0.558,1.3)
+[sub_resource type="BoxShape3D" id="EndA"]
+size = Vector3(0.59,0.556,0.08)
+[sub_resource type="BoxShape3D" id="EndB"]
+size = Vector3(0.59,0.556,0.08)
+[node name="AverwickDeepBath" type="Node3D"]
+metadata/asset_id = "C-BATHROOM_FIXTURE-003"
+metadata/placement = "Static decorative bathroom fixture, y0 floor seat. Coarse explicit static source-bounded proxies only, no operational hardware."
+metadata/approval = "Source-first draft held. Independent full optics and actual receiver/performance not yet available."
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("n")
+material_override = ExtResource("m")
+visibility_range_end = 6.5
+[node name="Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("f")
+material_override = ExtResource("m")
+visibility_range_begin = 6.5
+visibility_range_end = 32.0
+[node name="StaticFixtureEnvelope" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="Floor" type="CollisionShape3D" parent="StaticFixtureEnvelope"]
+position = Vector3(0,0.06,0)
+shape = SubResource("Floor")
+[node name="Left" type="CollisionShape3D" parent="StaticFixtureEnvelope"]
+position = Vector3(-0.331,0.279,0)
+shape = SubResource("Left")
+[node name="Right" type="CollisionShape3D" parent="StaticFixtureEnvelope"]
+position = Vector3(0.331,0.279,0)
+shape = SubResource("Right")
+[node name="EndA" type="CollisionShape3D" parent="StaticFixtureEnvelope"]
+position = Vector3(0,0.278,-0.73)
+shape = SubResource("EndA")
+[node name="EndB" type="CollisionShape3D" parent="StaticFixtureEnvelope"]
+position = Vector3(0,0.278,0.73)
+shape = SubResource("EndB")
