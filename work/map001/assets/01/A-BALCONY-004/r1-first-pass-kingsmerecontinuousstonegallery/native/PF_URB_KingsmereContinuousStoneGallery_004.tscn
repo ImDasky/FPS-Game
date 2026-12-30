@@ -1,0 +1,45 @@
+[gd_scene format=3]
+[ext_resource type="Mesh" path="SM_URB_KingsmereContinuousStoneGalleryNear_004.obj" id="Near"]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="MNear"]
+[ext_resource type="Mesh" path="SM_URB_KingsmereContinuousStoneGalleryFar_004.obj" id="Far"]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="MFar"]
+[ext_resource type="Mesh" path="SM_URB_KingsmereContinuousStoneGalleryFascia_004.obj" id="Fascia"]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="MFascia"]
+[ext_resource type="Mesh" path="SM_URB_KingsmereContinuousStoneGalleryParapet_004.obj" id="Parapet"]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="MParapet"]
+[ext_resource type="Shape3D" path="COL_URB_KingsmereContinuousStoneGalleryParapet_004.tres" id="CParapet"]
+[ext_resource type="Mesh" path="SM_URB_KingsmereContinuousStoneGalleryStone_004.obj" id="Stone"]
+[ext_resource type="Material" path="res://MAT_URB_Stone_Plinth_001.tres" id="MStone"]
+[ext_resource type="Shape3D" path="COL_URB_KingsmereContinuousStoneGalleryStone_004.tres" id="CStone"]
+[sub_resource type="BoxShape3D" id="NominalDeck"]
+size = Vector3(4.0,0.15,1.5)
+[node name="KingsmereContinuousStoneGallery" type="Node3D"]
+metadata/id = "A-BALCONY-004"
+metadata/role = "Static architectural balcony artwork, not real structural/guard safety claims. Nominal collision grade Y0."
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near")
+material_override = ExtResource("MNear")
+visibility_range_end = 10.0
+[node name="Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far")
+material_override = ExtResource("MFar")
+visibility_range_begin = 10.0
+[node name="Fascia" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Fascia")
+material_override = ExtResource("MFascia")
+[node name="Parapet" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Parapet")
+material_override = ExtResource("MParapet")
+[node name="Stone" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Stone")
+material_override = ExtResource("MStone")
+[node name="ActualStaticCollision" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="NominalDeck" type="CollisionShape3D" parent="ActualStaticCollision"]
+position = Vector3(2.0,-0.075,0.75)
+shape = SubResource("NominalDeck")
+[node name="Parapet" type="CollisionShape3D" parent="ActualStaticCollision"]
+shape = ExtResource("CParapet")
+[node name="Stone" type="CollisionShape3D" parent="ActualStaticCollision"]
+shape = ExtResource("CStone")

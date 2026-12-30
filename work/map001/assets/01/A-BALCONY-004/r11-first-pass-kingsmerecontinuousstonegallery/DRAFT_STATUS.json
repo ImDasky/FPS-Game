@@ -1,0 +1,451 @@
+{
+  "id": "A-BALCONY-004",
+  "active_revision": "r11-first-pass-kingsmerecontinuousstonegallery",
+  "runtime_source_path": "assets/map001/architecture/A-BALCONY-004/KingsmereContinuousStoneGalleryR11",
+  "status": "VALIDATING_NATIVE_PHYSICAL_SCOPE_PASS_FINAL_VISUAL_HOLD",
+  "source_geometry": {
+    "recipe": {
+      "id": "A-BALCONY-004",
+      "name": "KingsmereContinuousStoneGallery",
+      "kind": "gallery",
+      "x": 0.0,
+      "width": 4.0,
+      "depth": 1.5,
+      "description": "Continuous full-width modular gallery, real masonry parapet with physical stone segments and molded coping. Exact x connection with matching modules; optional separate end-return closure prefab included, no hidden phantom end guard."
+    },
+    "roles": {
+      "Near": {
+        "file": "SM_URB_KingsmereContinuousStoneGalleryNear_004.obj",
+        "sha256": "715875d500d688ef1f2557ec322bce6a1c009199bdc8fd94baba32893152b257",
+        "triangles": 2172,
+        "vertices": 1088,
+        "components": [
+          {
+            "name": "true_closed_source_sampled_cast_deck",
+            "triangles": 2172,
+            "vertices": 1088,
+            "volume_m3": 0.8996856048064182,
+            "bounds_m": [
+              [
+                0.0,
+                -0.15,
+                0.0
+              ],
+              [
+                4.0,
+                0.0002410722807771567,
+                1.5
+              ]
+            ]
+          }
+        ],
+        "material": "cast",
+        "collision": false
+      },
+      "Far": {
+        "file": "SM_URB_KingsmereContinuousStoneGalleryFar_004.obj",
+        "sha256": "cf339daf09eef19790a06c5ce6de5da67c4dc8e94f122fb5049577f45e5400e4",
+        "triangles": 536,
+        "vertices": 270,
+        "components": [
+          {
+            "name": "reduced_closed_exact_mating_deck",
+            "triangles": 536,
+            "vertices": 270,
+            "volume_m3": 0.8997800000000001,
+            "bounds_m": [
+              [
+                0.0,
+                -0.15,
+                0.0
+              ],
+              [
+                4.0,
+                -0.0,
+                1.5
+              ]
+            ]
+          }
+        ],
+        "material": "cast",
+        "collision": false
+      },
+      "Fascia": {
+        "file": "SM_URB_KingsmereContinuousStoneGalleryFascia_004.obj",
+        "sha256": "daf999582354e53119fd6e7021abc3158a10f76467c19431ce416c057ac683f4",
+        "triangles": 100,
+        "vertices": 60,
+        "components": [
+          {
+            "name": "real_underdeck_front_cast_profile",
+            "triangles": 20,
+            "vertices": 12,
+            "volume_m3": 0.022799399999999994,
+            "bounds_m": [
+              [
+                0.025,
+                -0.197,
+                1.35
+              ],
+              [
+                3.975,
+                -0.148,
+                1.498
+              ]
+            ]
+          },
+          {
+            "name": "physical_underside_reveal_rib_0.3",
+            "triangles": 20,
+            "vertices": 12,
+            "volume_m3": 0.006945,
+            "bounds_m": [
+              [
+                0.24,
+                -0.24,
+                0.06
+              ],
+              [
+                0.36,
+                -0.15,
+                1.29
+              ]
+            ]
+          },
+          {
+            "name": "physical_underside_reveal_rib_1.35",
+            "triangles": 20,
+            "vertices": 12,
+            "volume_m3": 0.006945000000000002,
+            "bounds_m": [
+              [
+                1.29,
+                -0.24,
+                0.06
+              ],
+              [
+                1.4100000000000001,
+                -0.15,
+                1.29
+              ]
+            ]
+          },
+          {
+            "name": "physical_underside_reveal_rib_2.65",
+            "triangles": 20,
+            "vertices": 12,
+            "volume_m3": 0.006945000000000018,
+            "bounds_m": [
+              [
+                2.59,
+                -0.24,
+                0.06
+              ],
+              [
+                2.71,
+                -0.15,
+                1.29
+              ]
+            ]
+          },
+          {
+            "name": "physical_underside_reveal_rib_3.7",
+            "triangles": 20,
+            "vertices": 12,
+            "volume_m3": 0.006945000000000039,
+            "bounds_m": [
+              [
+                3.64,
+                -0.24,
+                0.06
+              ],
+              [
+                3.7600000000000002,
+                -0.15,
+                1.29
+              ]
+            ]
+          }
+        ],
+        "material": "cast",
+        "collision": false
+      },
+      "Parapet": {
+        "file": "SM_URB_KingsmereContinuousStoneGalleryParapet_004.obj",
+        "sha256": "8a31dac18bdc2a7b01d2789a9251ffc3c0040a21fcb2d527a7bcd3de7227dc75",
+        "triangles": 20,
+        "vertices": 12,
+        "components": [
+          {
+            "name": "actual_continuous_cast_parapet",
+            "triangles": 20,
+            "vertices": 12,
+            "volume_m3": 0.6168199999999996,
+            "bounds_m": [
+              [
+                0.0,
+                0.0,
+                1.33
+              ],
+              [
+                4.0,
+                0.91,
+                1.5
+              ]
+            ]
+          }
+        ],
+        "material": "cast",
+        "collision": true
+      },
+      "Stone": {
+        "file": "SM_URB_KingsmereContinuousStoneGalleryStone_004.obj",
+        "sha256": "6edc2f593a64a625b45505325ae6006971ffa5901099c54fb9d329eaf9edb261",
+        "triangles": 116,
+        "vertices": 76,
+        "components": [
+          {
+            "name": "actual_stone_coping_profile",
+            "triangles": 20,
+            "vertices": 12,
+            "volume_m3": 0.05340999999999998,
+            "bounds_m": [
+              [
+                0.0,
+                0.9,
+                1.305
+              ],
+              [
+                4.0,
+                0.97,
+                1.509
+              ]
+            ]
+          },
+          {
+            "name": "separate_stone_parapet_face_0",
+            "triangles": 12,
+            "vertices": 8,
+            "volume_m3": 0.00250991999999998,
+            "bounds_m": [
+              [
+                0.0,
+                0.17,
+                1.499
+              ],
+              [
+                0.498,
+                0.81,
+                1.507
+              ]
+            ]
+          },
+          {
+            "name": "separate_stone_parapet_face_1",
+            "triangles": 12,
+            "vertices": 8,
+            "volume_m3": 0.0024998399999998553,
+            "bounds_m": [
+              [
+                0.502,
+                0.17,
+                1.499
+              ],
+              [
+                0.998,
+                0.81,
+                1.507
+              ]
+            ]
+          },
+          {
+            "name": "separate_stone_parapet_face_2",
+            "triangles": 12,
+            "vertices": 8,
+            "volume_m3": 0.0024998399999998275,
+            "bounds_m": [
+              [
+                1.002,
+                0.17,
+                1.499
+              ],
+              [
+                1.498,
+                0.81,
+                1.507
+              ]
+            ]
+          },
+          {
+            "name": "separate_stone_parapet_face_3",
+            "triangles": 12,
+            "vertices": 8,
+            "volume_m3": 0.0024998399999998644,
+            "bounds_m": [
+              [
+                1.502,
+                0.17,
+                1.499
+              ],
+              [
+                1.998,
+                0.81,
+                1.507
+              ]
+            ]
+          },
+          {
+            "name": "separate_stone_parapet_face_4",
+            "triangles": 12,
+            "vertices": 8,
+            "volume_m3": 0.0024998399999997165,
+            "bounds_m": [
+              [
+                2.002,
+                0.17,
+                1.499
+              ],
+              [
+                2.498,
+                0.81,
+                1.507
+              ]
+            ]
+          },
+          {
+            "name": "separate_stone_parapet_face_5",
+            "triangles": 12,
+            "vertices": 8,
+            "volume_m3": 0.0024998399999995036,
+            "bounds_m": [
+              [
+                2.502,
+                0.17,
+                1.499
+              ],
+              [
+                2.998,
+                0.81,
+                1.507
+              ]
+            ]
+          },
+          {
+            "name": "separate_stone_parapet_face_6",
+            "triangles": 12,
+            "vertices": 8,
+            "volume_m3": 0.0024998400000001606,
+            "bounds_m": [
+              [
+                3.002,
+                0.17,
+                1.499
+              ],
+              [
+                3.498,
+                0.81,
+                1.507
+              ]
+            ]
+          },
+          {
+            "name": "separate_stone_parapet_face_7",
+            "triangles": 12,
+            "vertices": 8,
+            "volume_m3": 0.0025099199999998136,
+            "bounds_m": [
+              [
+                3.502,
+                0.17,
+                1.499
+              ],
+              [
+                4.0,
+                0.81,
+                1.507
+              ]
+            ]
+          }
+        ],
+        "material": "stone",
+        "collision": true
+      }
+    },
+    "prefab": "PF_URB_KingsmereContinuousStoneGallery_004.tscn",
+    "prefab_sha256": "4a86b79c038859ccf3d1e9f0026010f95377fb231e13b7beea8759e668a5b9d3",
+    "collision_outputs": {
+      "Parapet": "COL_URB_KingsmereContinuousStoneGalleryParapet_004.tres",
+      "Stone": "COL_URB_KingsmereContinuousStoneGalleryStone_004.tres"
+    },
+    "generation_seconds": 0.048760429010144435,
+    "terminal": {
+      "roles": {
+        "Terminal": {
+          "file": "SM_URB_KingsmereContinuousStoneGalleryTerminal_004.obj",
+          "sha256": "69b4fe96a0d662d8c6309fcc4b896f2c6aa16cf84c72aa439043a99df998091d",
+          "triangles": 20,
+          "vertices": 12,
+          "components": [
+            {
+              "name": "separate_optional_cast_terminal_return",
+              "triangles": 20,
+              "vertices": 12,
+              "volume_m3": 0.19690649999999998,
+              "bounds_m": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.16,
+                  0.93,
+                  1.33
+                ]
+              ]
+            }
+          ],
+          "material": "cast",
+          "collision": true
+        },
+        "TerminalCap": {
+          "file": "SM_URB_KingsmereContinuousStoneGalleryTerminalCap_004.obj",
+          "sha256": "74b6742385057e4dbf2a53be03140e780e7deefa114bcb24b738a34512fbd903",
+          "triangles": 20,
+          "vertices": 12,
+          "components": [
+            {
+              "name": "actual_end_return_stone_coping_true_mating_inner_profile",
+              "triangles": 20,
+              "vertices": 12,
+              "volume_m3": 0.016085579999999985,
+              "bounds_m": [
+                [
+                  -0.012,
+                  0.9,
+                  0.0
+                ],
+                [
+                  0.172,
+                  0.97,
+                  1.323
+                ]
+              ]
+            }
+          ],
+          "material": "stone",
+          "collision": true
+        }
+      },
+      "prefab": "PF_URB_KingsmereContinuousStoneGalleryTerminal_004.tscn",
+      "prefab_sha256": "f9de4119b089e853fb55ec4554d1d82d61763438deacb72d1397e4d2af328a28",
+      "collision_outputs": {
+        "Terminal": "COL_URB_KingsmereContinuousStoneGalleryTerminal_004.tres",
+        "TerminalCap": "COL_URB_KingsmereContinuousStoneGalleryTerminalCap_004.tres"
+      }
+    },
+    "runtime_name": "KingsmereContinuousStoneGalleryR11"
+  },
+  "actual_final_native_receipt": "work/map001/supplemental/architecture/balcony-family-pilot-001/checks/r11-native-axis-family-a.json",
+  "art": "Native GPU, final visuals/quality, game integration not approved. Static fictional art only."
+}

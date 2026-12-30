@@ -1,0 +1,37 @@
+[gd_scene format=3]
+[ext_resource type="Mesh" path="SM_URB_WestmereProjectedPocketBalconyNear_003.obj" id="Near"]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="MNear"]
+[ext_resource type="Mesh" path="SM_URB_WestmereProjectedPocketBalconyFar_003.obj" id="Far"]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="MFar"]
+[ext_resource type="Mesh" path="SM_URB_WestmereProjectedPocketBalconyFascia_003.obj" id="Fascia"]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="MFascia"]
+[ext_resource type="Mesh" path="SM_URB_WestmereProjectedPocketBalconyRail_003.obj" id="Rail"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Powder.tres" id="MRail"]
+[ext_resource type="Shape3D" path="COL_URB_WestmereProjectedPocketBalconyRail_003.tres" id="CRail"]
+[sub_resource type="BoxShape3D" id="NominalDeck"]
+size = Vector3(2.0,0.15,1.2)
+[node name="WestmereProjectedPocketBalcony" type="Node3D"]
+metadata/id = "A-BALCONY-003"
+metadata/role = "Static architectural balcony artwork, not real structural/guard safety claims. Nominal collision grade Y0."
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near")
+material_override = ExtResource("MNear")
+visibility_range_end = 10.0
+[node name="Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far")
+material_override = ExtResource("MFar")
+visibility_range_begin = 10.0
+[node name="Fascia" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Fascia")
+material_override = ExtResource("MFascia")
+[node name="Rail" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Rail")
+material_override = ExtResource("MRail")
+[node name="ActualStaticCollision" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="NominalDeck" type="CollisionShape3D" parent="ActualStaticCollision"]
+position = Vector3(1.0,-0.075,0.6)
+shape = SubResource("NominalDeck")
+[node name="Rail" type="CollisionShape3D" parent="ActualStaticCollision"]
+shape = ExtResource("CRail")
