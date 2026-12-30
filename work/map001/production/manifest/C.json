@@ -1428,7 +1428,7 @@
     ],
     "technical_specifications": "Real metric furnishing; grounded feet/mating surfaces; tiled/atlas budget; room use.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -1447,9 +1447,36 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:17Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "157/157 actual independent cold native, 148 closed source parts/212 actual joins, initial 4 felt-only UV failures retained and corrected UV-only per pad; double, static bunk and futon genuinely distinct. Exact source checkpoint ff98e7079f30d664d02ad5301b1e8faa074e5308"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/02/C-BED_MATTRESS-002/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-002/C-BED_MATTRESS-002.tscn",
+      "work/map001/assets/02/C-BED_MATTRESS-002/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-002/meshes/SM_WestmereDoubleBedroomBed_cloth_Far.obj",
+      "work/map001/assets/02/C-BED_MATTRESS-002/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-002/meshes/SM_WestmereDoubleBedroomBed_cloth_Near.obj",
+      "work/map001/assets/02/C-BED_MATTRESS-002/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-002/meshes/SM_WestmereDoubleBedroomBed_linen_Far.obj",
+      "work/map001/assets/02/C-BED_MATTRESS-002/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-002/meshes/SM_WestmereDoubleBedroomBed_linen_Near.obj",
+      "work/map001/assets/02/C-BED_MATTRESS-002/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-002/meshes/SM_WestmereDoubleBedroomBed_wood_Far.obj",
+      "work/map001/assets/02/C-BED_MATTRESS-002/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-002/meshes/SM_WestmereDoubleBedroomBed_wood_Near.obj",
+      "work/map001/supplemental/production/linen-bedroom-family-firstpass-001/author.py",
+      "work/map001/supplemental/production/linen-bedroom-family-firstpass-001/host/verify_bedroom.gd",
+      "work/map001/supplemental/production/linen-bedroom-family-firstpass-001/proof/rejected-felt-marker-author.py",
+      "work/map001/supplemental/production/linen-bedroom-family-firstpass-001/proof/rejected-felt-marker-source-geometry.json"
+    ],
+    "production_paths": [
+      "work/map001/assets/02/C-BED_MATTRESS-002/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-002/C-BED_MATTRESS-002.tscn",
+      "work/map001/assets/02/C-BED_MATTRESS-002/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-002/meshes/SM_WestmereDoubleBedroomBed_cloth_Far.obj",
+      "work/map001/assets/02/C-BED_MATTRESS-002/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-002/meshes/SM_WestmereDoubleBedroomBed_cloth_Near.obj",
+      "work/map001/assets/02/C-BED_MATTRESS-002/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-002/meshes/SM_WestmereDoubleBedroomBed_linen_Far.obj",
+      "work/map001/assets/02/C-BED_MATTRESS-002/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-002/meshes/SM_WestmereDoubleBedroomBed_linen_Near.obj",
+      "work/map001/assets/02/C-BED_MATTRESS-002/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-002/meshes/SM_WestmereDoubleBedroomBed_wood_Far.obj",
+      "work/map001/assets/02/C-BED_MATTRESS-002/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-002/meshes/SM_WestmereDoubleBedroomBed_wood_Near.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -1460,13 +1487,20 @@
     "destruction_compatibility": null,
     "producing_agent": "02",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "ff98e7079f30d664d02ad5301b1e8faa074e5308",
+    "licensing_provenance": "Exact original Harecroft floor, Poly Haven Rough Linen CC0, Sella Wood092 and existing Idra felt.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "ff98e7079f30d664d02ad5301b1e8faa074e5308",
+      "validation_proof": "work/map001/supplemental/production/linen-bedroom-family-firstpass-001/proof/native-receipt.json",
+      "actual_scope": "157/157 actual independent cold native, 148 closed source parts/212 actual joins, initial 4 felt-only UV failures retained and corrected UV-only per pad; double, static bunk and futon genuinely distinct.",
+      "final_gate_status": "HELD: actual whole visual, independent rubric, runtime GPU and applicable full acceptance; initial genuine failures retained."
+    }
   },
   {
     "id": "C-BED_MATTRESS-003",
@@ -1484,7 +1518,7 @@
     ],
     "technical_specifications": "Real metric furnishing; grounded feet/mating surfaces; tiled/atlas budget; room use.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -1503,9 +1537,36 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:17Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "157/157 actual independent cold native, 148 closed source parts/212 actual joins, initial 4 felt-only UV failures retained and corrected UV-only per pad; double, static bunk and futon genuinely distinct. Exact source checkpoint ff98e7079f30d664d02ad5301b1e8faa074e5308"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/02/C-BED_MATTRESS-003/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-003/C-BED_MATTRESS-003.tscn",
+      "work/map001/assets/02/C-BED_MATTRESS-003/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-003/meshes/SM_HensfordStaticTwinBunk_cloth_Far.obj",
+      "work/map001/assets/02/C-BED_MATTRESS-003/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-003/meshes/SM_HensfordStaticTwinBunk_cloth_Near.obj",
+      "work/map001/assets/02/C-BED_MATTRESS-003/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-003/meshes/SM_HensfordStaticTwinBunk_linen_Far.obj",
+      "work/map001/assets/02/C-BED_MATTRESS-003/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-003/meshes/SM_HensfordStaticTwinBunk_linen_Near.obj",
+      "work/map001/assets/02/C-BED_MATTRESS-003/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-003/meshes/SM_HensfordStaticTwinBunk_wood_Far.obj",
+      "work/map001/assets/02/C-BED_MATTRESS-003/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-003/meshes/SM_HensfordStaticTwinBunk_wood_Near.obj",
+      "work/map001/supplemental/production/linen-bedroom-family-firstpass-001/author.py",
+      "work/map001/supplemental/production/linen-bedroom-family-firstpass-001/host/verify_bedroom.gd",
+      "work/map001/supplemental/production/linen-bedroom-family-firstpass-001/proof/rejected-felt-marker-author.py",
+      "work/map001/supplemental/production/linen-bedroom-family-firstpass-001/proof/rejected-felt-marker-source-geometry.json"
+    ],
+    "production_paths": [
+      "work/map001/assets/02/C-BED_MATTRESS-003/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-003/C-BED_MATTRESS-003.tscn",
+      "work/map001/assets/02/C-BED_MATTRESS-003/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-003/meshes/SM_HensfordStaticTwinBunk_cloth_Far.obj",
+      "work/map001/assets/02/C-BED_MATTRESS-003/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-003/meshes/SM_HensfordStaticTwinBunk_cloth_Near.obj",
+      "work/map001/assets/02/C-BED_MATTRESS-003/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-003/meshes/SM_HensfordStaticTwinBunk_linen_Far.obj",
+      "work/map001/assets/02/C-BED_MATTRESS-003/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-003/meshes/SM_HensfordStaticTwinBunk_linen_Near.obj",
+      "work/map001/assets/02/C-BED_MATTRESS-003/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-003/meshes/SM_HensfordStaticTwinBunk_wood_Far.obj",
+      "work/map001/assets/02/C-BED_MATTRESS-003/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-003/meshes/SM_HensfordStaticTwinBunk_wood_Near.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -1516,13 +1577,20 @@
     "destruction_compatibility": null,
     "producing_agent": "02",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "ff98e7079f30d664d02ad5301b1e8faa074e5308",
+    "licensing_provenance": "Exact original Harecroft floor, Poly Haven Rough Linen CC0, Sella Wood092 and existing Idra felt.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "ff98e7079f30d664d02ad5301b1e8faa074e5308",
+      "validation_proof": "work/map001/supplemental/production/linen-bedroom-family-firstpass-001/proof/native-receipt.json",
+      "actual_scope": "157/157 actual independent cold native, 148 closed source parts/212 actual joins, initial 4 felt-only UV failures retained and corrected UV-only per pad; double, static bunk and futon genuinely distinct.",
+      "final_gate_status": "HELD: actual whole visual, independent rubric, runtime GPU and applicable full acceptance; initial genuine failures retained."
+    }
   },
   {
     "id": "C-BED_MATTRESS-004",
@@ -1540,7 +1608,7 @@
     ],
     "technical_specifications": "Real metric furnishing; grounded feet/mating surfaces; tiled/atlas budget; room use.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -1559,9 +1627,28 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:17Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "157/157 actual independent cold native, 148 closed source parts/212 actual joins, initial 4 felt-only UV failures retained and corrected UV-only per pad; double, static bunk and futon genuinely distinct. Exact source checkpoint ff98e7079f30d664d02ad5301b1e8faa074e5308"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/02/C-BED_MATTRESS-004/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-004/C-BED_MATTRESS-004.tscn",
+      "work/map001/assets/02/C-BED_MATTRESS-004/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-004/meshes/SM_AlderfordPartFoldedGuestFuton_linen_Far.obj",
+      "work/map001/assets/02/C-BED_MATTRESS-004/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-004/meshes/SM_AlderfordPartFoldedGuestFuton_linen_Near.obj",
+      "work/map001/supplemental/production/linen-bedroom-family-firstpass-001/author.py",
+      "work/map001/supplemental/production/linen-bedroom-family-firstpass-001/host/verify_bedroom.gd",
+      "work/map001/supplemental/production/linen-bedroom-family-firstpass-001/proof/rejected-felt-marker-author.py",
+      "work/map001/supplemental/production/linen-bedroom-family-firstpass-001/proof/rejected-felt-marker-source-geometry.json"
+    ],
+    "production_paths": [
+      "work/map001/assets/02/C-BED_MATTRESS-004/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-004/C-BED_MATTRESS-004.tscn",
+      "work/map001/assets/02/C-BED_MATTRESS-004/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-004/meshes/SM_AlderfordPartFoldedGuestFuton_linen_Far.obj",
+      "work/map001/assets/02/C-BED_MATTRESS-004/r1-firstpass/production/Map001/Props/C-BED_MATTRESS-004/meshes/SM_AlderfordPartFoldedGuestFuton_linen_Near.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -1572,13 +1659,20 @@
     "destruction_compatibility": null,
     "producing_agent": "02",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "ff98e7079f30d664d02ad5301b1e8faa074e5308",
+    "licensing_provenance": "Exact original Harecroft floor, Poly Haven Rough Linen CC0, Sella Wood092 and existing Idra felt.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "ff98e7079f30d664d02ad5301b1e8faa074e5308",
+      "validation_proof": "work/map001/supplemental/production/linen-bedroom-family-firstpass-001/proof/native-receipt.json",
+      "actual_scope": "157/157 actual independent cold native, 148 closed source parts/212 actual joins, initial 4 felt-only UV failures retained and corrected UV-only per pad; double, static bunk and futon genuinely distinct.",
+      "final_gate_status": "HELD: actual whole visual, independent rubric, runtime GPU and applicable full acceptance; initial genuine failures retained."
+    }
   },
   {
     "id": "C-CABINET_WARDROBE-001",
@@ -2764,7 +2858,7 @@
     ],
     "technical_specifications": "Real metric furnishing; grounded feet/mating surfaces; tiled/atlas budget; room use.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -2783,9 +2877,36 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:17Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "149/149 final actual native,156/156 physical joints and1404/1404 actual contacts; original center groove strict failure retained, alternate +60mm whole-body receiver position verified without geometry changes. Exact source checkpoint 064f683c5c682250c6a3efa2fbbc3d61c25d0777"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/02/C-KITCHEN_COUNTER-002/r1-counter-native-draft/author/layout.json",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-002/r1-counter-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-002/C-KITCHEN_COUNTER-002.tscn",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-002/r1-counter-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-002/meshes/SM_BramwickOpenPrepIsland_laminate_Far.obj",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-002/r1-counter-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-002/meshes/SM_BramwickOpenPrepIsland_laminate_Near.obj",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-002/r1-counter-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-002/meshes/SM_BramwickOpenPrepIsland_wood_Far.obj",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-002/r1-counter-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-002/meshes/SM_BramwickOpenPrepIsland_wood_Near.obj",
+      "work/map001/supplemental/production/ashwick-kitchen-counter-siblings-001/author/build.py",
+      "work/map001/supplemental/production/ashwick-kitchen-counter-siblings-001/author/placement_probe.gd",
+      "work/map001/supplemental/production/ashwick-kitchen-counter-siblings-001/author/selected-native-receiver-placement.json",
+      "work/map001/supplemental/production/ashwick-kitchen-counter-siblings-001/author/source-pins.json",
+      "work/map001/supplemental/production/ashwick-kitchen-counter-siblings-001/author/stage_and_run.py",
+      "work/map001/supplemental/production/ashwick-kitchen-counter-siblings-001/author/verify.gd",
+      "work/map001/supplemental/production/ashwick-kitchen-counter-siblings-001/author/verify_native_joints.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/02/C-KITCHEN_COUNTER-002/r1-counter-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-002/C-KITCHEN_COUNTER-002.tscn",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-002/r1-counter-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-002/meshes/SM_BramwickOpenPrepIsland_laminate_Far.obj",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-002/r1-counter-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-002/meshes/SM_BramwickOpenPrepIsland_laminate_Near.obj",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-002/r1-counter-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-002/meshes/SM_BramwickOpenPrepIsland_wood_Far.obj",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-002/r1-counter-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-002/meshes/SM_BramwickOpenPrepIsland_wood_Near.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -2794,15 +2915,22 @@
     "collision": null,
     "lod": null,
     "destruction_compatibility": null,
-    "producing_agent": "02",
+    "producing_agent": "04",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "064f683c5c682250c6a3efa2fbbc3d61c25d0777",
+    "licensing_provenance": "Exact Sella wood, Linton laminate, Harecroft original receiver; current Elsen normal sidecar kept and 3 absent mip policies not silently changed.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "064f683c5c682250c6a3efa2fbbc3d61c25d0777",
+      "validation_proof": "work/map001/supplemental/production/ashwick-kitchen-counter-siblings-001/proof/actual-native-counter-family-validation.json",
+      "actual_scope": "149/149 final actual native,156/156 physical joints and1404/1404 actual contacts; original center groove strict failure retained, alternate +60mm whole-body receiver position verified without geometry changes.",
+      "final_gate_status": "HELD: actual whole visual, independent rubric, runtime GPU and applicable full acceptance; initial genuine failures retained."
+    }
   },
   {
     "id": "C-KITCHEN_COUNTER-003",
@@ -2820,7 +2948,7 @@
     ],
     "technical_specifications": "Real metric furnishing; grounded feet/mating surfaces; tiled/atlas budget; room use.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -2839,9 +2967,36 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:17Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "149/149 final actual native,156/156 physical joints and1404/1404 actual contacts; original center groove strict failure retained, alternate +60mm whole-body receiver position verified without geometry changes. Exact source checkpoint 064f683c5c682250c6a3efa2fbbc3d61c25d0777"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/02/C-KITCHEN_COUNTER-003/r1-counter-native-draft/author/layout.json",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-003/r1-counter-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-003/C-KITCHEN_COUNTER-003.tscn",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-003/r1-counter-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-003/meshes/SM_CairnwickJointedLReturn_laminate_Far.obj",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-003/r1-counter-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-003/meshes/SM_CairnwickJointedLReturn_laminate_Near.obj",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-003/r1-counter-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-003/meshes/SM_CairnwickJointedLReturn_wood_Far.obj",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-003/r1-counter-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-003/meshes/SM_CairnwickJointedLReturn_wood_Near.obj",
+      "work/map001/supplemental/production/ashwick-kitchen-counter-siblings-001/author/build.py",
+      "work/map001/supplemental/production/ashwick-kitchen-counter-siblings-001/author/placement_probe.gd",
+      "work/map001/supplemental/production/ashwick-kitchen-counter-siblings-001/author/selected-native-receiver-placement.json",
+      "work/map001/supplemental/production/ashwick-kitchen-counter-siblings-001/author/source-pins.json",
+      "work/map001/supplemental/production/ashwick-kitchen-counter-siblings-001/author/stage_and_run.py",
+      "work/map001/supplemental/production/ashwick-kitchen-counter-siblings-001/author/verify.gd",
+      "work/map001/supplemental/production/ashwick-kitchen-counter-siblings-001/author/verify_native_joints.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/02/C-KITCHEN_COUNTER-003/r1-counter-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-003/C-KITCHEN_COUNTER-003.tscn",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-003/r1-counter-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-003/meshes/SM_CairnwickJointedLReturn_laminate_Far.obj",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-003/r1-counter-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-003/meshes/SM_CairnwickJointedLReturn_laminate_Near.obj",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-003/r1-counter-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-003/meshes/SM_CairnwickJointedLReturn_wood_Far.obj",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-003/r1-counter-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-003/meshes/SM_CairnwickJointedLReturn_wood_Near.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -2850,15 +3005,22 @@
     "collision": null,
     "lod": null,
     "destruction_compatibility": null,
-    "producing_agent": "02",
+    "producing_agent": "04",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "064f683c5c682250c6a3efa2fbbc3d61c25d0777",
+    "licensing_provenance": "Exact Sella wood, Linton laminate, Harecroft original receiver; current Elsen normal sidecar kept and 3 absent mip policies not silently changed.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "064f683c5c682250c6a3efa2fbbc3d61c25d0777",
+      "validation_proof": "work/map001/supplemental/production/ashwick-kitchen-counter-siblings-001/proof/actual-native-counter-family-validation.json",
+      "actual_scope": "149/149 final actual native,156/156 physical joints and1404/1404 actual contacts; original center groove strict failure retained, alternate +60mm whole-body receiver position verified without geometry changes.",
+      "final_gate_status": "HELD: actual whole visual, independent rubric, runtime GPU and applicable full acceptance; initial genuine failures retained."
+    }
   },
   {
     "id": "C-KITCHEN_COUNTER-004",
