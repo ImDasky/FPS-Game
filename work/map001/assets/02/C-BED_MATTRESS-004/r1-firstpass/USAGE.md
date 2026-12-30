@@ -1,0 +1,13 @@
+# C-BED_MATTRESS-004 — AlderfordPartFoldedGuestFuton — held source/native draft
+
+Original low three-leaf folded linen guest futon: two physically grounded individual pads and one stacked folded pad, separate physical sewn edges and linking fabric bridge; no frame, no operation or moving hinge. Original passive contemporary environment furnishing. No operating furniture mechanism, real construction strength/safety rating, interactive bunk climbing, deployment or gameplay mechanics.
+
+## Source and usage
+Metric Godot Y up; +Z front, ground datum Y=0. Actual 7 closed authored components/tier, Near/Far 3,520/1,616 actual triangles; 1 actual shared source role material surfaces each tier. Trial LOD 6.4m, Far cull 38m; actual static separate coarse collision boxes. Physically shaped rounded mattress solids, actual closed sewn ring profile where relevant, real domed subdivided crown for pillows/foot throw, actual separate timber joins. No extra donor or copied existing source geometry. Original shared Poly Haven Rough Linen (CC0 actual .270708/.271300m source), exact Sella authentic Wood092 CC0 wood face & original endcut, original Idra felt-only original authored shader branch where applicable. Native level-zero source maps and mip chain exact; actual original linen UV metric and marker roles checked. Source evidence is not a native player-eye optical test.
+
+Reproduce via `work/map001/supplemental/production/linen-bedroom-family-firstpass-001`, exact earlier Idra/Sella source helpers and original stock metadata paths locked in shared stock. Source + native held draft and actual prior first failed felt marker test preserved. Correction only local UV per felt sole; original geometry/normal source/index data exact, all unaffected linen/wood source unchanged. No direct repository mutation from producing lane.
+
+Exact original Harecroft A-FLOOR-002 original native fixture chosen x,z=[0.03, 0.95], actual source/grade data. Actual contact samples per tier [126, 126], ranges [-0.000173177111681189, 0.00040052918912707]m, actual full body footprint samples [115, 115]; futon broad coverage [126, 126] (framed items use localized sole contact). Actual +5mm wrong-lift rejection. Specific detached station; not general map placement permission.
+
+## Gate
+Actual 148 closed part topology records and 212/212 source mating contacts across family. Final actual Godot4.8 native checks 157/157 twice independent same source/receipts. No grade or integration; actual visual/GPU, material usage/LOD appearance, target map placement/assembly and complete performance/independent review still required.

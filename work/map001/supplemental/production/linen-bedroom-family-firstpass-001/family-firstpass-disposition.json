@@ -1,0 +1,331 @@
+{
+  "family_id": "MAP001_PROP_LINEN_BEDROOM_01",
+  "baseline_new_candidates": 3,
+  "original_manifest_pin": {
+    "ref": "ea03f56b5b20f4516cd6baca32317bd87134e33d",
+    "path": "work/map001/production/manifest/C.json",
+    "git_blob": "ca97b485d6c13ff38481fa417d1a3b62d19c9e97"
+  },
+  "nonduplicate": "Existing 001 is single residential bed. These genuine unused 002\u2013004 distinct double bedroom assembly, twin bunk two actual mattress tiers, folded three pad guest futon. No copied existing model or duplicate donor.",
+  "source_stock_lock": "shared-existing-stock-lock.json",
+  "prior_source_helpers": [
+    {
+      "local_alias": "author.py",
+      "canonical_path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/author.py",
+      "git_blob": "63dafeef8ed784afa34f7e2133e431b6ff17572b",
+      "sha256": "a17727600e6f2fa703824665a3e8e52d6a1395dbbcd67dcf27b9d04921dc7620"
+    },
+    {
+      "local_alias": "exact_prior_sella_author.py",
+      "canonical_path": "work/map001/supplemental/production/sella-storage-furniture-family-firstpass-001/author.py",
+      "git_blob": "9b6f2e34780fb35d5ccfe6739a438d2fa3381276",
+      "sha256": "60904f783e2501109b1d073bf35f8c18434437c5a3886ec58a4ea0e6474bed8c"
+    },
+    {
+      "local_alias": "verify_actual_parts.py",
+      "canonical_path": "work/map001/supplemental/production/sella-storage-furniture-family-firstpass-001/verify_actual_parts.py",
+      "git_blob": "4ee5934ebc44e83fab421c6d26047766abf68d1a",
+      "sha256": "6331ea19be049563c902fc5379e5430822ad6f499c1fbbae06828bb933ebc1b5"
+    }
+  ],
+  "source_verification": {
+    "closed_source_solids": 148,
+    "actual_measured_contacts": 212,
+    "first_source_contacts_failed": 0,
+    "first_generation_s": 2.250025295012165,
+    "corrected_generation_s": 2.4617313030030346
+  },
+  "initial_failed_native": "First cold 153/157: 4 felt-only cases wrong source marker because long global Z \u00b1.905/0.066 offset pushed below original >74 threshold, 480/224 Near/Far per framed model native triangles erroneously selected corded not felt. Corrected only UV local per component origin, preserved earlier deterministic source/current geometry proof/failed native receipt. Actual four source bodies reviewed source vertex/normal and v/vn face indices exact; unchanged linen/wood source. No lowered gate.",
+  "native_final": {
+    "checks": 157,
+    "failed": 0,
+    "two_final_independent_cold_receipts_exact": true,
+    "receipt_sha256": "e27cff08dccb8f11c89b507aa9981f4d3845890cdc3a9e90428a72b542f3ec34",
+    "actual_editable_bodies_exact": 17,
+    "native_cache_bodies_exact": 14,
+    "native_cache_bytes": 1845052,
+    "linen_max_relative_chart_error_actual": 0.00027859618421644,
+    "framed_sole_samples_each_tier": [
+      20,
+      20
+    ],
+    "broad_futon_contact_support_each_tier": [
+      126,
+      126
+    ],
+    "bunk_actual_physical_tier_empty_gap_verified": true,
+    "actual_metric_source_repeat_m": [
+      0.270708139,
+      0.271299988
+    ]
+  },
+  "final_gate": "No actual visual preview due platform cap, no bypass. Source/technical candidate only. Whole material, GPU, visual, target map, performance and independent rubric gate remain held. No integrated count.",
+  "assets": [
+    {
+      "asset_id": "C-BED_MATTRESS-002",
+      "original_distinct_name": "WestmereDoubleBedroomBed",
+      "description": "Original wide double bed with separate timber rails, individually framed head panels, actual thick mattress seam, two domed pillows and a raised folded foot throw; distinct from 001 small single bed.",
+      "original_manifest_status": "BACKLOG",
+      "source_producer_state": "VALIDATING / SOURCE_AND_SCOPED_NATIVE_PASS_FULL_VISUAL_HOLD",
+      "source_closed_parts_each_tier": 28,
+      "triangle_totals": {
+        "Near": 8608,
+        "Far": 4432
+      },
+      "actual_source_roles": [
+        "cloth",
+        "linen",
+        "wood"
+      ],
+      "scene_runtime": "Map001/Props/C-BED_MATTRESS-002/C-BED_MATTRESS-002.tscn",
+      "source_bodies": [
+        {
+          "role": "cloth",
+          "lod": "Near",
+          "file": "Map001/Props/C-BED_MATTRESS-002/meshes/SM_WestmereDoubleBedroomBed_cloth_Near.obj",
+          "triangles": 1792,
+          "bytes": 106063,
+          "sha256": "30eb13564a9de15ee05b5c41985869b2981df6193269cef54bd0557459fc92f1"
+        },
+        {
+          "role": "linen",
+          "lod": "Near",
+          "file": "Map001/Props/C-BED_MATTRESS-002/meshes/SM_WestmereDoubleBedroomBed_linen_Near.obj",
+          "triangles": 4096,
+          "bytes": 326102,
+          "sha256": "59b7b4d0460a2466650f57fb76372611d7bb0b2ee58a2b5747e0a3a98474936e"
+        },
+        {
+          "role": "wood",
+          "lod": "Near",
+          "file": "Map001/Props/C-BED_MATTRESS-002/meshes/SM_WestmereDoubleBedroomBed_wood_Near.obj",
+          "triangles": 2720,
+          "bytes": 183631,
+          "sha256": "d3b483f86e58d696c3cf124d2faacc132bff929f3e451866497031a91edb9443"
+        },
+        {
+          "role": "cloth",
+          "lod": "Far",
+          "file": "Map001/Props/C-BED_MATTRESS-002/meshes/SM_WestmereDoubleBedroomBed_cloth_Far.obj",
+          "triangles": 896,
+          "bytes": 51373,
+          "sha256": "78b2a71dba46a5a60589dc6d82925f23e4b9f41b398bacb5c7cd665a0efc00b7"
+        },
+        {
+          "role": "linen",
+          "lod": "Far",
+          "file": "Map001/Props/C-BED_MATTRESS-002/meshes/SM_WestmereDoubleBedroomBed_linen_Far.obj",
+          "triangles": 1904,
+          "bytes": 147924,
+          "sha256": "0719ba489c71beca27d5b4b674c6327263f0cb7e20da3b0728138afa0941bf82"
+        },
+        {
+          "role": "wood",
+          "lod": "Far",
+          "file": "Map001/Props/C-BED_MATTRESS-002/meshes/SM_WestmereDoubleBedroomBed_wood_Far.obj",
+          "triangles": 1632,
+          "bytes": 104993,
+          "sha256": "3c754c1b960877512b464dae81addbe82eca3e171eccf3ffd783f2a93fd2defb"
+        }
+      ],
+      "selected_original_receiver": {
+        "source": "Exact two original Harecroft A-FLOOR-002 actual Near+JointFill and native grade, specific detached source fixture only",
+        "position_xz": [
+          0.0,
+          0.07
+        ],
+        "mode": "feet",
+        "sample_counts_each_tier": [
+          20,
+          20
+        ],
+        "actual_contact_gap_range_m": [
+          -4.67928872360969e-05,
+          0.000369604331978238
+        ],
+        "actual_broad_support_each_tier": [
+          0,
+          0
+        ],
+        "whole_body_samples_each_tier": [
+          121,
+          121
+        ],
+        "min_whole_body_gap_m": 0.201366634578873
+      },
+      "visual_score": null,
+      "integrated": false,
+      "holds": [
+        "No actual visual output due observed platform cap; no bypass. Required beauty/alternate/neutral/clay/topology/first person evidence missing.",
+        "Physical geometry/source texture role/native import verified only. Optical linen grain/crown/piping and timber color/quality, original real GPU response/LOD appearance, performance and actual target map placement unverified.",
+        "Bunk is inert decorative furniture; no climb functionality, real engineering rating/safety claim or gameplay system. Futon folded static geometry only. Independent >=90/no critical whole gate remains."
+      ]
+    },
+    {
+      "asset_id": "C-BED_MATTRESS-003",
+      "original_distinct_name": "HensfordStaticTwinBunk",
+      "description": "Two physically separated elevated mattress tiers in fixed timber bunks with separate carriers, solid open side compartment, upper safety-appearance guards and static end crosspieces. Non-operable decorative asset; no climb function or real load rating.",
+      "original_manifest_status": "BACKLOG",
+      "source_producer_state": "VALIDATING / SOURCE_AND_SCOPED_NATIVE_PASS_FULL_VISUAL_HOLD",
+      "source_closed_parts_each_tier": 39,
+      "triangle_totals": {
+        "Near": 10592,
+        "Far": 5536
+      },
+      "actual_source_roles": [
+        "cloth",
+        "linen",
+        "wood"
+      ],
+      "scene_runtime": "Map001/Props/C-BED_MATTRESS-003/C-BED_MATTRESS-003.tscn",
+      "source_bodies": [
+        {
+          "role": "cloth",
+          "lod": "Near",
+          "file": "Map001/Props/C-BED_MATTRESS-003/meshes/SM_HensfordStaticTwinBunk_cloth_Near.obj",
+          "triangles": 1792,
+          "bytes": 106069,
+          "sha256": "2ce4acff7cc1c4b3093c0506eb1f232273174cd5d9560b66abe11272d8266232"
+        },
+        {
+          "role": "linen",
+          "lod": "Near",
+          "file": "Map001/Props/C-BED_MATTRESS-003/meshes/SM_HensfordStaticTwinBunk_linen_Near.obj",
+          "triangles": 4480,
+          "bytes": 352489,
+          "sha256": "ff7a85abad0b171c105b659975c746af786a6360306cdb53d613d9dc4d659b47"
+        },
+        {
+          "role": "wood",
+          "lod": "Near",
+          "file": "Map001/Props/C-BED_MATTRESS-003/meshes/SM_HensfordStaticTwinBunk_wood_Near.obj",
+          "triangles": 4320,
+          "bytes": 287194,
+          "sha256": "a028424d4ed91d04ab8ea5792ba0c3b4851f3fe7a4aaa2951d145d3f9f37f3b7"
+        },
+        {
+          "role": "cloth",
+          "lod": "Far",
+          "file": "Map001/Props/C-BED_MATTRESS-003/meshes/SM_HensfordStaticTwinBunk_cloth_Far.obj",
+          "triangles": 896,
+          "bytes": 51465,
+          "sha256": "6042e849e84023b7b21907c72b2d78d15341f639a12d5ad5dad14a232b6db4d7"
+        },
+        {
+          "role": "linen",
+          "lod": "Far",
+          "file": "Map001/Props/C-BED_MATTRESS-003/meshes/SM_HensfordStaticTwinBunk_linen_Far.obj",
+          "triangles": 2048,
+          "bytes": 156553,
+          "sha256": "bcc24e04bbf5bb6f56bab0e48eb91a098b1009ce17db904e844940bd966e3f65"
+        },
+        {
+          "role": "wood",
+          "lod": "Far",
+          "file": "Map001/Props/C-BED_MATTRESS-003/meshes/SM_HensfordStaticTwinBunk_wood_Far.obj",
+          "triangles": 2592,
+          "bytes": 162410,
+          "sha256": "9846d379833f08083f1c2da87e46dfe451e7d923f61fc5b5bbf6a5e7451984a9"
+        }
+      ],
+      "selected_original_receiver": {
+        "source": "Exact two original Harecroft A-FLOOR-002 actual Near+JointFill and native grade, specific detached source fixture only",
+        "position_xz": [
+          0.08,
+          0.12
+        ],
+        "mode": "feet",
+        "sample_counts_each_tier": [
+          20,
+          20
+        ],
+        "actual_contact_gap_range_m": [
+          -9.94416838867012e-06,
+          0.000542120956056284
+        ],
+        "actual_broad_support_each_tier": [
+          0,
+          0
+        ],
+        "whole_body_samples_each_tier": [
+          121,
+          121
+        ],
+        "min_whole_body_gap_m": 0.00548592479301544
+      },
+      "visual_score": null,
+      "integrated": false,
+      "holds": [
+        "No actual visual output due observed platform cap; no bypass. Required beauty/alternate/neutral/clay/topology/first person evidence missing.",
+        "Physical geometry/source texture role/native import verified only. Optical linen grain/crown/piping and timber color/quality, original real GPU response/LOD appearance, performance and actual target map placement unverified.",
+        "Bunk is inert decorative furniture; no climb functionality, real engineering rating/safety claim or gameplay system. Futon folded static geometry only. Independent >=90/no critical whole gate remains."
+      ]
+    },
+    {
+      "asset_id": "C-BED_MATTRESS-004",
+      "original_distinct_name": "AlderfordPartFoldedGuestFuton",
+      "description": "Original low three-leaf folded linen guest futon: two physically grounded individual pads and one stacked folded pad, separate physical sewn edges and linking fabric bridge; no frame, no operation or moving hinge.",
+      "original_manifest_status": "BACKLOG",
+      "source_producer_state": "VALIDATING / SOURCE_AND_SCOPED_NATIVE_PASS_FULL_VISUAL_HOLD",
+      "source_closed_parts_each_tier": 7,
+      "triangle_totals": {
+        "Near": 3520,
+        "Far": 1616
+      },
+      "actual_source_roles": [
+        "linen"
+      ],
+      "scene_runtime": "Map001/Props/C-BED_MATTRESS-004/C-BED_MATTRESS-004.tscn",
+      "source_bodies": [
+        {
+          "role": "linen",
+          "lod": "Near",
+          "file": "Map001/Props/C-BED_MATTRESS-004/meshes/SM_AlderfordPartFoldedGuestFuton_linen_Near.obj",
+          "triangles": 3520,
+          "bytes": 277943,
+          "sha256": "de29e50a8f7b6c46bcae0fab1e24b3eff3660cfb132dcbccb4e32261bfedd54e"
+        },
+        {
+          "role": "linen",
+          "lod": "Far",
+          "file": "Map001/Props/C-BED_MATTRESS-004/meshes/SM_AlderfordPartFoldedGuestFuton_linen_Far.obj",
+          "triangles": 1616,
+          "bytes": 129159,
+          "sha256": "19c32de9087035dcd61fd3c5cb3694b1892cb643b7ef47397d04d443988ebbfd"
+        }
+      ],
+      "selected_original_receiver": {
+        "source": "Exact two original Harecroft A-FLOOR-002 actual Near+JointFill and native grade, specific detached source fixture only",
+        "position_xz": [
+          0.03,
+          0.95
+        ],
+        "mode": "broad",
+        "sample_counts_each_tier": [
+          126,
+          126
+        ],
+        "actual_contact_gap_range_m": [
+          -0.000173177111681189,
+          0.00040052918912707
+        ],
+        "actual_broad_support_each_tier": [
+          126,
+          126
+        ],
+        "whole_body_samples_each_tier": [
+          115,
+          115
+        ],
+        "min_whole_body_gap_m": -0.000153993230871904
+      },
+      "visual_score": null,
+      "integrated": false,
+      "holds": [
+        "No actual visual output due observed platform cap; no bypass. Required beauty/alternate/neutral/clay/topology/first person evidence missing.",
+        "Physical geometry/source texture role/native import verified only. Optical linen grain/crown/piping and timber color/quality, original real GPU response/LOD appearance, performance and actual target map placement unverified.",
+        "Bunk is inert decorative furniture; no climb functionality, real engineering rating/safety claim or gameplay system. Futon folded static geometry only. Independent >=90/no critical whole gate remains."
+      ]
+    }
+  ]
+}
