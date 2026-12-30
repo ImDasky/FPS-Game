@@ -1,0 +1,56 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="Shellmat"]
+[ext_resource type="Material" path="res://MAT_URB_Stone_Plinth_001.tres" id="Trimmat"]
+[ext_resource type="Mesh" path="SM_URB_CresswellRecessedArchShopNear_003.obj" id="Near"]
+[ext_resource type="Mesh" path="SM_URB_CresswellRecessedArchShopFar_003.obj" id="Far"]
+[ext_resource type="Mesh" path="SM_URB_CresswellRecessedArchShopRear_003.obj" id="Rear"]
+[ext_resource type="Mesh" path="SM_URB_CresswellRecessedArchShopReveal_003.obj" id="Reveal"]
+[ext_resource type="Mesh" path="SM_URB_CresswellRecessedArchShopTrim_003.obj" id="Trim"]
+[ext_resource type="Shape3D" path="COL_URB_CresswellRecessedArchShopFar_003.tres" id="CFar"]
+[ext_resource type="Shape3D" path="COL_URB_CresswellRecessedArchShopRear_003.tres" id="CRear"]
+[ext_resource type="Shape3D" path="COL_URB_CresswellRecessedArchShopTrim_003.tres" id="CTrim"]
+[ext_resource type="Shape3D" path="COL_URB_CresswellRecessedArchShopReveal_003.tres" id="CReveal"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-WINDOW_FRAME-007/CresswellArchedHeadCasing/PF_URB_CresswellArchedHeadCasing_007.tscn" id="Frame"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-WINDOW_GLASS_SHUTTER-004/CresswellArchedGlazingCassette/PF_URB_CresswellArchedGlazingCassette_004.tscn" id="Glazing"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-DOOR_FRAME-002/PF_URB_Interior_Powder_Frame_002.tscn" id="Door"]
+[node name="CresswellRecessedArchShop" type="Node3D"]
+metadata/id = "A-STOREFRONT-003"
+metadata/role = "Static original modular storefront. Intentional open entry and separate original native frames/glazing. No door mechanics/live map."
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near")
+material_override = ExtResource("Shellmat")
+visibility_range_end = 14.0
+[node name="Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far")
+material_override = ExtResource("Shellmat")
+visibility_range_begin = 14.0
+[node name="Rear" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Rear")
+material_override = ExtResource("Shellmat")
+[node name="Reveal" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Reveal")
+material_override = ExtResource("Shellmat")
+[node name="Trim" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Trim")
+material_override = ExtResource("Trimmat")
+[node name="ActualShellCollision" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="Far" type="CollisionShape3D" parent="ActualShellCollision"]
+shape = ExtResource("CFar")
+[node name="Rear" type="CollisionShape3D" parent="ActualShellCollision"]
+shape = ExtResource("CRear")
+[node name="Trim" type="CollisionShape3D" parent="ActualShellCollision"]
+shape = ExtResource("CTrim")
+[node name="Reveal" type="CollisionShape3D" parent="ActualShellCollision"]
+shape = ExtResource("CReveal")
+[node name="Window1" type="Node3D" parent="."]
+position = Vector3(0.088,0.51,0.25)
+[node name="OriginalFrame" parent="Window1" instance=ExtResource("Frame")]
+[node name="SeparateOriginalGlazing" parent="Window1" instance=ExtResource("Glazing")]
+[node name="Window2" type="Node3D" parent="."]
+position = Vector3(2.712,0.51,0.25)
+[node name="OriginalFrame" parent="Window2" instance=ExtResource("Frame")]
+[node name="SeparateOriginalGlazing" parent="Window2" instance=ExtResource("Glazing")]
+[node name="OriginalOpenDoorCasing" parent="." instance=ExtResource("Door")]
+position = Vector3(1.376,0,-0.45)

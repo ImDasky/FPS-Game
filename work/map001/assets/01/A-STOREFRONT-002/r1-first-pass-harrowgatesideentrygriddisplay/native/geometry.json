@@ -1,0 +1,192 @@
+{
+  "recipe": {
+    "id": "A-STOREFRONT-002",
+    "name": "HarrowgateSideEntryGridDisplay",
+    "kind": "grid",
+    "door": [
+      0.12,
+      1.368,
+      2.224
+    ],
+    "door_z": 0.1,
+    "windows": [
+      [
+        1.456,
+        0.52,
+        2.656,
+        1.87
+      ],
+      [
+        2.744,
+        0.52,
+        3.944,
+        1.87
+      ]
+    ],
+    "frame_asset": "A-WINDOW_FRAME-006",
+    "frame_name": "BramblegateFourLightFixedGrid",
+    "glass_asset": "A-WINDOW_GLASS_SHUTTER-003",
+    "glass_name": "BramblegateFourLightGlazingSet",
+    "trim": "coat",
+    "independent_depth_m": [
+      0,
+      0.32
+    ],
+    "description": "Asymmetrical side open entry, two genuine four-light fixed metal display cassettes, distinct formed fascia and lower plinth. Not a recolor or same symmetric layout."
+  },
+  "roles": {
+    "Near": {
+      "file": "SM_URB_HarrowgateSideEntryGridDisplayNear_002.obj",
+      "sha256": "614c6e573654fc9713ef3b2cc28d9d51701ee0f8e3ccb032e184822d608ea665",
+      "triangles": 1628,
+      "vertices": 812,
+      "components": [
+        {
+          "name": "actual_contiguous_pierced_Front_shell_with_real_open_door_and_window_notches",
+          "triangles": 1628,
+          "vertices": 812,
+          "volume_m3": 0.8973875629259848,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              0.1
+            ],
+            [
+              4.0,
+              3.0,
+              0.2502585813127546
+            ]
+          ]
+        }
+      ]
+    },
+    "Far": {
+      "file": "SM_URB_HarrowgateSideEntryGridDisplayFar_002.obj",
+      "sha256": "57bb02444905d7eb9922e49fd9864dad7a40aeb8a22f205698a12fdaeedce750",
+      "triangles": 428,
+      "vertices": 212,
+      "components": [
+        {
+          "name": "actual_contiguous_pierced_Front_shell_with_real_open_door_and_window_notches",
+          "triangles": 428,
+          "vertices": 212,
+          "volume_m3": 0.8976671999999998,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              0.1
+            ],
+            [
+              4.0,
+              3.0,
+              0.25
+            ]
+          ]
+        }
+      ]
+    },
+    "Rear": {
+      "file": "SM_URB_HarrowgateSideEntryGridDisplayRear_002.obj",
+      "sha256": "c7264edf66490307f700093f761e68445de99ff40c258cfefaeea66971191256",
+      "triangles": 428,
+      "vertices": 212,
+      "components": [
+        {
+          "name": "actual_contiguous_pierced_Rear_shell_with_real_open_door_and_window_notches",
+          "triangles": 428,
+          "vertices": 212,
+          "volume_m3": 0.5545998000000002,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              4.0,
+              3.0,
+              0.1
+            ]
+          ]
+        }
+      ]
+    },
+    "Trim": {
+      "file": "SM_URB_HarrowgateSideEntryGridDisplayTrim_002.obj",
+      "sha256": "32b4be0b4dd2d277d915b08d46566be00d72377799a664d73b8f3d38b86fb4a6",
+      "triangles": 72,
+      "vertices": 42,
+      "components": [
+        {
+          "name": "true_projected_display_plinth_0",
+          "triangles": 20,
+          "vertices": 12,
+          "volume_m3": 0.0007928700000000001,
+          "bounds_m": [
+            [
+              0.0,
+              0.08,
+              0.25
+            ],
+            [
+              0.095,
+              0.345,
+              0.284
+            ]
+          ]
+        },
+        {
+          "name": "true_projected_display_plinth_1",
+          "triangles": 20,
+          "vertices": 12,
+          "volume_m3": 0.02175802199999999,
+          "bounds_m": [
+            [
+              1.393,
+              0.08,
+              0.25
+            ],
+            [
+              4.0,
+              0.345,
+              0.284
+            ]
+          ]
+        },
+        {
+          "name": "true_dimensional_continuous_fascia_cornice",
+          "triangles": 32,
+          "vertices": 18,
+          "volume_m3": 0.06891999999999988,
+          "bounds_m": [
+            [
+              0.0,
+              2.38,
+              0.25
+            ],
+            [
+              4.0,
+              2.69,
+              0.314
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "prefab": "PF_URB_HarrowgateSideEntryGridDisplay_002.tscn",
+  "prefab_sha256": "4b200102751ed8c291388a44452da9ccc228eb5709b01244db266ab6e5102ea6",
+  "collision_outputs": {
+    "Far": "COL_URB_HarrowgateSideEntryGridDisplayFar_002.tres",
+    "Rear": "COL_URB_HarrowgateSideEntryGridDisplayRear_002.tres",
+    "Trim": "COL_URB_HarrowgateSideEntryGridDisplayTrim_002.tres"
+  },
+  "generation_seconds": 0.10168367500591557,
+  "collision_sha256": {
+    "Far": "6f0d88745b3497e2b4c084f7a1e3e3fd5ce09117d76f763ac90fb453d90e671e",
+    "Rear": "e1c546167620b90447ee07ae8ff2bb80a14e2ec0320fd14dbfd6951b3b0883d4",
+    "Trim": "2a464254eb85065ab4cf01414736a01267895e403f932907fc528e3b227a9b0e"
+  }
+}

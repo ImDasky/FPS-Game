@@ -1,0 +1,192 @@
+{
+  "recipe": {
+    "id": "A-STOREFRONT-001",
+    "name": "BramleyCenteredPictureShop",
+    "kind": "picture",
+    "door": [
+      1.376,
+      2.624,
+      2.224
+    ],
+    "door_z": 0.1,
+    "windows": [
+      [
+        0.088,
+        0.61,
+        1.288,
+        1.96
+      ],
+      [
+        2.712,
+        0.61,
+        3.912,
+        1.96
+      ]
+    ],
+    "frame_asset": "A-WINDOW_FRAME-005",
+    "frame_name": "WellingfordDeepPictureCasing",
+    "glass_asset": "A-WINDOW_GLASS_SHUTTER-002",
+    "glass_name": "WellingfordSingleGlazingCassette",
+    "trim": "stone",
+    "independent_depth_m": [
+      0,
+      0.32
+    ],
+    "description": "Centered open retail entry, two broad timber picture window cassettes, physical stone display plinth and molded cornice; actual 150mm door casing seat in stepped facade depth."
+  },
+  "roles": {
+    "Near": {
+      "file": "SM_URB_BramleyCenteredPictureShopNear_001.obj",
+      "sha256": "4a2633d85854baca6f1d519424a20ba0dc01d70caf0ea935a02ce637e22680d4",
+      "triangles": 1540,
+      "vertices": 768,
+      "components": [
+        {
+          "name": "actual_contiguous_pierced_Front_shell_with_real_open_door_and_window_notches",
+          "triangles": 1540,
+          "vertices": 768,
+          "volume_m3": 0.8974563677926671,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              0.1
+            ],
+            [
+              4.0,
+              3.0,
+              0.25031295759032773
+            ]
+          ]
+        }
+      ]
+    },
+    "Far": {
+      "file": "SM_URB_BramleyCenteredPictureShopFar_001.obj",
+      "sha256": "397c18eb96a6e7ba45b50faa86e6adf3c43e60855f28dcbc13c30a167bf1995e",
+      "triangles": 428,
+      "vertices": 212,
+      "components": [
+        {
+          "name": "actual_contiguous_pierced_Front_shell_with_real_open_door_and_window_notches",
+          "triangles": 428,
+          "vertices": 212,
+          "volume_m3": 0.8976671999999999,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              0.1
+            ],
+            [
+              4.0,
+              3.0,
+              0.25
+            ]
+          ]
+        }
+      ]
+    },
+    "Rear": {
+      "file": "SM_URB_BramleyCenteredPictureShopRear_001.obj",
+      "sha256": "c6f6b5a0da98b4b92519e10944d6158f08aabf507920919d35d1d536050637f5",
+      "triangles": 428,
+      "vertices": 212,
+      "components": [
+        {
+          "name": "actual_contiguous_pierced_Rear_shell_with_real_open_door_and_window_notches",
+          "triangles": 428,
+          "vertices": 212,
+          "volume_m3": 0.5545998000000002,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              4.0,
+              3.0,
+              0.1
+            ]
+          ]
+        }
+      ]
+    },
+    "Trim": {
+      "file": "SM_URB_BramleyCenteredPictureShopTrim_001.obj",
+      "sha256": "4bac4a8ca254af9e3f21fe31370cedc7882eb7048912089faa6b94cdf36419d2",
+      "triangles": 72,
+      "vertices": 42,
+      "components": [
+        {
+          "name": "true_projected_display_plinth_0",
+          "triangles": 20,
+          "vertices": 12,
+          "volume_m3": 0.018751880000000016,
+          "bounds_m": [
+            [
+              0.0,
+              0.075,
+              0.25
+            ],
+            [
+              1.351,
+              0.37,
+              0.301
+            ]
+          ]
+        },
+        {
+          "name": "true_projected_display_plinth_1",
+          "triangles": 20,
+          "vertices": 12,
+          "volume_m3": 0.018751880000000012,
+          "bounds_m": [
+            [
+              2.649,
+              0.075,
+              0.25
+            ],
+            [
+              4.0,
+              0.37,
+              0.301
+            ]
+          ]
+        },
+        {
+          "name": "true_dimensional_continuous_fascia_cornice",
+          "triangles": 32,
+          "vertices": 18,
+          "volume_m3": 0.037119999999999966,
+          "bounds_m": [
+            [
+              0.0,
+              2.4,
+              0.25
+            ],
+            [
+              4.0,
+              2.6,
+              0.315
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "prefab": "PF_URB_BramleyCenteredPictureShop_001.tscn",
+  "prefab_sha256": "17f8fd573acd8194a9b9bf99ff63653c39060a430f099a10174312af69568db3",
+  "collision_outputs": {
+    "Far": "COL_URB_BramleyCenteredPictureShopFar_001.tres",
+    "Rear": "COL_URB_BramleyCenteredPictureShopRear_001.tres",
+    "Trim": "COL_URB_BramleyCenteredPictureShopTrim_001.tres"
+  },
+  "generation_seconds": 0.08420677699905355,
+  "collision_sha256": {
+    "Far": "8112c07e38a129201b6a59f87e06be30c234f51e9e885ccff4f77be7e4fc9a9d",
+    "Rear": "a3cb0dd1a21dd1e6b2d2104f3378bbffe4ee580318d259462564361fd2a3269e",
+    "Trim": "a83aeeeec6a5c5bfa71950a9c96224a0b84d6d2b84a1b6bf7d2cf5c2b2cd18a7"
+  }
+}

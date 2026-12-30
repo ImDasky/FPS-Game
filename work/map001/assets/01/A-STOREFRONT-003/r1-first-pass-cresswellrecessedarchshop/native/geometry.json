@@ -1,0 +1,256 @@
+{
+  "recipe": {
+    "id": "A-STOREFRONT-003",
+    "name": "CresswellRecessedArchShop",
+    "kind": "recessed",
+    "door": [
+      1.376,
+      2.624,
+      2.224
+    ],
+    "door_z": -0.45,
+    "windows": [
+      [
+        0.088,
+        0.51,
+        1.288,
+        1.86
+      ],
+      [
+        2.712,
+        0.51,
+        3.912,
+        1.86
+      ]
+    ],
+    "frame_asset": "A-WINDOW_FRAME-007",
+    "frame_name": "CresswellArchedHeadCasing",
+    "glass_asset": "A-WINDOW_GLASS_SHUTTER-004",
+    "glass_name": "CresswellArchedGlazingCassette",
+    "trim": "stone",
+    "independent_depth_m": [
+      -0.5,
+      0.32
+    ],
+    "description": "Arched shop windows plus actual 0.45m deep recessed central open entry, closed sculpted reveal sides and header, distinct deep architecture; no fake filled aperture."
+  },
+  "roles": {
+    "Near": {
+      "file": "SM_URB_CresswellRecessedArchShopNear_003.obj",
+      "sha256": "ad7168a07f2cdd887bbf514df00a0185e59c96a47ccb303b73a3cc19f9c43c7b",
+      "triangles": 1540,
+      "vertices": 768,
+      "components": [
+        {
+          "name": "actual_contiguous_pierced_Front_shell_with_real_open_door_and_window_notches",
+          "triangles": 1540,
+          "vertices": 768,
+          "volume_m3": 0.897483348192055,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              0.1
+            ],
+            [
+              4.0,
+              3.0,
+              0.25031295759032773
+            ]
+          ]
+        }
+      ]
+    },
+    "Far": {
+      "file": "SM_URB_CresswellRecessedArchShopFar_003.obj",
+      "sha256": "7f45f647a744875257e42de7517c397cd133f40dea8007dd97a334ae240b6d42",
+      "triangles": 428,
+      "vertices": 212,
+      "components": [
+        {
+          "name": "actual_contiguous_pierced_Front_shell_with_real_open_door_and_window_notches",
+          "triangles": 428,
+          "vertices": 212,
+          "volume_m3": 0.8976672,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              0.1
+            ],
+            [
+              4.0,
+              3.0,
+              0.25
+            ]
+          ]
+        }
+      ]
+    },
+    "Rear": {
+      "file": "SM_URB_CresswellRecessedArchShopRear_003.obj",
+      "sha256": "f15ccf1f62e140cd285bee6a07d661790ba3da602f8e592774aa88630f96e812",
+      "triangles": 428,
+      "vertices": 212,
+      "components": [
+        {
+          "name": "actual_contiguous_pierced_Rear_shell_with_real_open_door_and_window_notches",
+          "triangles": 428,
+          "vertices": 212,
+          "volume_m3": 0.5984448000000001,
+          "bounds_m": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              4.0,
+              3.0,
+              0.1
+            ]
+          ]
+        }
+      ]
+    },
+    "Reveal": {
+      "file": "SM_URB_CresswellRecessedArchShopReveal_003.obj",
+      "sha256": "23722d42969993cfde5304612c4c242edd752a1681559bb6e3313a8cd4545667",
+      "triangles": 60,
+      "vertices": 36,
+      "components": [
+        {
+          "name": "actual_deep_left_door_reveal_wall",
+          "triangles": 20,
+          "vertices": 12,
+          "volume_m3": 0.12510000000000002,
+          "bounds_m": [
+            [
+              1.2559999999999998,
+              0.0,
+              -0.5
+            ],
+            [
+              1.376,
+              2.224,
+              0.0
+            ]
+          ]
+        },
+        {
+          "name": "actual_deep_right_door_reveal_wall",
+          "triangles": 20,
+          "vertices": 12,
+          "volume_m3": 0.12510000000000035,
+          "bounds_m": [
+            [
+              2.624,
+              0.0,
+              -0.5
+            ],
+            [
+              2.744,
+              2.224,
+              0.0
+            ]
+          ]
+        },
+        {
+          "name": "actual_deep_recessed_header_ceiling",
+          "triangles": 20,
+          "vertices": 12,
+          "volume_m3": 0.08072399999999973,
+          "bounds_m": [
+            [
+              1.2559999999999998,
+              2.224,
+              -0.5
+            ],
+            [
+              2.744,
+              2.34,
+              0.0
+            ]
+          ]
+        }
+      ]
+    },
+    "Trim": {
+      "file": "SM_URB_CresswellRecessedArchShopTrim_003.obj",
+      "sha256": "623ef99863e3265763d5c1d6d10a37c43d7a922622c7aec67462e1262e196218",
+      "triangles": 88,
+      "vertices": 50,
+      "components": [
+        {
+          "name": "true_projected_display_plinth_0",
+          "triangles": 24,
+          "vertices": 14,
+          "volume_m3": 0.020523041000000002,
+          "bounds_m": [
+            [
+              0.0,
+              0.06,
+              0.25
+            ],
+            [
+              1.351,
+              0.345,
+              0.312
+            ]
+          ]
+        },
+        {
+          "name": "true_projected_display_plinth_1",
+          "triangles": 24,
+          "vertices": 14,
+          "volume_m3": 0.020523041000000002,
+          "bounds_m": [
+            [
+              2.649,
+              0.06,
+              0.25
+            ],
+            [
+              4.0,
+              0.345,
+              0.312
+            ]
+          ]
+        },
+        {
+          "name": "true_dimensional_continuous_fascia_cornice",
+          "triangles": 40,
+          "vertices": 22,
+          "volume_m3": 0.05497000000000002,
+          "bounds_m": [
+            [
+              0.0,
+              2.44,
+              0.25
+            ],
+            [
+              4.0,
+              2.71,
+              0.318
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "prefab": "PF_URB_CresswellRecessedArchShop_003.tscn",
+  "prefab_sha256": "87f586b03978a72bb2ebddbb4f64258eaea3fc53efdfb29b1c8cf67ad493f38c",
+  "collision_outputs": {
+    "Far": "COL_URB_CresswellRecessedArchShopFar_003.tres",
+    "Rear": "COL_URB_CresswellRecessedArchShopRear_003.tres",
+    "Trim": "COL_URB_CresswellRecessedArchShopTrim_003.tres",
+    "Reveal": "COL_URB_CresswellRecessedArchShopReveal_003.tres"
+  },
+  "generation_seconds": 0.08266773699142504,
+  "collision_sha256": {
+    "Far": "e26e4e70923648eb6cf9b73e6e80307093e8af217e1fba8e11af1f74b958756e",
+    "Rear": "856d075759229fd8c52ecd0c5c3e3906502e0271125ed8ccf64363fd2f0c1230",
+    "Trim": "35f7619c86946b415f9db592afcebc95c307256970806b469ee3633e85d3d2a6",
+    "Reveal": "dff7142a83c16010405ca06d56998654ca13dff6c78c036e848b291fadd5fc42"
+  }
+}
