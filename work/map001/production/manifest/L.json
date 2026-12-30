@@ -439,7 +439,7 @@
     ],
     "technical_specifications": "Original decal masks with appropriate roughness and normal channels; true native bound decal or specific renderer blocker.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source and engine-compatible output where applicable",
       "real preview evidence",
@@ -455,9 +455,31 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:36Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "7/7 source,43/43 native,11/11 independent,14 generated mip levels exact,81/81 near/far actual receiver probes each; real 22.761mm photographed mineral depression with source-derived data/roughness/normal. No physical fracture; min attenuation.102 optical too-dark risk retained. Exact source checkpoint 7f6cb74a83998429b6ea818bba7c16bd3e3ef0a6"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/03/L-WALL_CRACK-001/draft01/native/MAT_MineralShortFissure_Tavernell.tres",
+      "work/map001/assets/03/L-WALL_CRACK-001/draft01/native/PF_MineralShortFissure_TavernellReceiver.tscn",
+      "work/map001/assets/03/L-WALL_CRACK-001/draft01/native/SH_MineralShortFissure_RegisteredReceiver.gdshader",
+      "work/map001/assets/03/L-WALL_CRACK-001/draft01/native/TEX_MineralShortFissure_Data.png",
+      "work/map001/assets/03/L-WALL_CRACK-001/draft01/native/TEX_MineralShortFissure_NormalGL.png",
+      "work/map001/production/validation/mineral-short-fissure-draft-1230/derive_actual_mineral_short_fissure.py",
+      "work/map001/production/validation/mineral-short-fissure-draft-1230/verify_actual_native_mineral_short_fissure.gd",
+      "work/map001/production/validation/mineral-short-fissure-draft-1230/verify_independent_mineral_short_fissure.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/03/L-WALL_CRACK-001/draft01/native/MAT_MineralShortFissure_Tavernell.tres",
+      "work/map001/assets/03/L-WALL_CRACK-001/draft01/native/PF_MineralShortFissure_TavernellReceiver.tscn",
+      "work/map001/assets/03/L-WALL_CRACK-001/draft01/native/SH_MineralShortFissure_RegisteredReceiver.gdshader",
+      "work/map001/assets/03/L-WALL_CRACK-001/draft01/native/TEX_MineralShortFissure_Data.png",
+      "work/map001/assets/03/L-WALL_CRACK-001/draft01/native/TEX_MineralShortFissure_NormalGL.png"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -468,13 +490,20 @@
     "destruction_compatibility": null,
     "producing_agent": "03",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "7f6cb74a83998429b6ea818bba7c16bd3e3ef0a6",
+    "licensing_provenance": "Exact existing CC0 Sandstone Cracks source and actual Tavernell source receiver; no changes to original dependency or geometry.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "7f6cb74a83998429b6ea818bba7c16bd3e3ef0a6",
+      "validation_proof": "work/map001/production/validation/mineral-short-fissure-draft-1230/actual-native-short-fissure.json",
+      "actual_scope": "7/7 source,43/43 native,11/11 independent,14 generated mip levels exact,81/81 near/far actual receiver probes each; real 22.761mm photographed mineral depression with source-derived data/roughness/normal. No physical fracture; min attenuation.102 optical too-dark risk retained.",
+      "final_gate_status": "HELD: actual whole visual, independent rubric, runtime GPU and applicable full acceptance; actual strict failures remain recorded."
+    }
   },
   {
     "id": "L-WALL_CRACK-002",
