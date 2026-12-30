@@ -4010,7 +4010,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -4029,9 +4029,36 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:14Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "1207/1207 actual strict native twice; original stone overrun failure 1208/1229 retained, physical corrected 16 stone slabs instead of 20. Old −14mm original receiver bond-line inherited; actual mixed joins and wrong gap controls. Actual source checkpoint b9cc0a776250522ada05cacabede1b8d85333c0f"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-FLOOR-002/r1-first-pass-harecroftscoredscreed/native/PF_URB_HarecroftScoredScreed_002.tscn",
+      "work/map001/assets/01/A-FLOOR-002/r1-first-pass-harecroftscoredscreed/native/SM_URB_HarecroftScoredScreedFar_002.obj",
+      "work/map001/assets/01/A-FLOOR-002/r1-first-pass-harecroftscoredscreed/native/SM_URB_HarecroftScoredScreedJoint_002.obj",
+      "work/map001/assets/01/A-FLOOR-002/r1-first-pass-harecroftscoredscreed/native/SM_URB_HarecroftScoredScreedNear_002.obj",
+      "work/map001/assets/01/A-FLOOR-002/r1-first-pass-harecroftscoredscreed/native/geometry.json",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/build_floor_family.py",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/build_floor_family_oriented.py",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/build_stone_footprint_r11.py",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/correct_prefab_float_literal.py",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/exact-original-stock-lock.json",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/floor-family-recipe.json",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/floor-family-stone-r11-recipe.json",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/stage_floor_family.py",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/stage_stone_r11.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-FLOOR-002/r1-first-pass-harecroftscoredscreed/native/PF_URB_HarecroftScoredScreed_002.tscn",
+      "work/map001/assets/01/A-FLOOR-002/r1-first-pass-harecroftscoredscreed/native/SM_URB_HarecroftScoredScreedFar_002.obj",
+      "work/map001/assets/01/A-FLOOR-002/r1-first-pass-harecroftscoredscreed/native/SM_URB_HarecroftScoredScreedJoint_002.obj",
+      "work/map001/assets/01/A-FLOOR-002/r1-first-pass-harecroftscoredscreed/native/SM_URB_HarecroftScoredScreedNear_002.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -4042,13 +4069,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "b9cc0a776250522ada05cacabede1b8d85333c0f",
+    "licensing_provenance": "Exact registered CC0 original concrete/wood/stone materials and original native Rowan receiver.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/floor-family-pilot-001/checks/native-r11-strict-a.json",
+      "source_commit": "b9cc0a776250522ada05cacabede1b8d85333c0f",
+      "final_gate_status": "HELD: final actual visual, independent rubric, performance and applicable full gates pending.",
+      "integrated": false
+    }
   },
   {
     "id": "A-FLOOR-003",
@@ -4066,7 +4100,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -4085,9 +4119,36 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:14Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "1207/1207 actual strict native twice; original stone overrun failure 1208/1229 retained, physical corrected 16 stone slabs instead of 20. Old −14mm original receiver bond-line inherited; actual mixed joins and wrong gap controls. Actual source checkpoint b9cc0a776250522ada05cacabede1b8d85333c0f"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-FLOOR-003/r1-first-pass-ashbournewideboardfloor/native/PF_URB_AshbourneWideBoardFloor_003.tscn",
+      "work/map001/assets/01/A-FLOOR-003/r1-first-pass-ashbournewideboardfloor/native/SM_URB_AshbourneWideBoardFloorFar_003.obj",
+      "work/map001/assets/01/A-FLOOR-003/r1-first-pass-ashbournewideboardfloor/native/SM_URB_AshbourneWideBoardFloorJoint_003.obj",
+      "work/map001/assets/01/A-FLOOR-003/r1-first-pass-ashbournewideboardfloor/native/SM_URB_AshbourneWideBoardFloorNear_003.obj",
+      "work/map001/assets/01/A-FLOOR-003/r1-first-pass-ashbournewideboardfloor/native/geometry.json",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/build_floor_family.py",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/build_floor_family_oriented.py",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/build_stone_footprint_r11.py",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/correct_prefab_float_literal.py",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/exact-original-stock-lock.json",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/floor-family-recipe.json",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/floor-family-stone-r11-recipe.json",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/stage_floor_family.py",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/stage_stone_r11.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-FLOOR-003/r1-first-pass-ashbournewideboardfloor/native/PF_URB_AshbourneWideBoardFloor_003.tscn",
+      "work/map001/assets/01/A-FLOOR-003/r1-first-pass-ashbournewideboardfloor/native/SM_URB_AshbourneWideBoardFloorFar_003.obj",
+      "work/map001/assets/01/A-FLOOR-003/r1-first-pass-ashbournewideboardfloor/native/SM_URB_AshbourneWideBoardFloorJoint_003.obj",
+      "work/map001/assets/01/A-FLOOR-003/r1-first-pass-ashbournewideboardfloor/native/SM_URB_AshbourneWideBoardFloorNear_003.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -4098,13 +4159,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "b9cc0a776250522ada05cacabede1b8d85333c0f",
+    "licensing_provenance": "Exact registered CC0 original concrete/wood/stone materials and original native Rowan receiver.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/floor-family-pilot-001/checks/native-r11-strict-a.json",
+      "source_commit": "b9cc0a776250522ada05cacabede1b8d85333c0f",
+      "final_gate_status": "HELD: final actual visual, independent rubric, performance and applicable full gates pending.",
+      "integrated": false
+    }
   },
   {
     "id": "A-FLOOR-004",
@@ -4122,7 +4190,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -4141,9 +4209,41 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:14Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "1207/1207 actual strict native twice; original stone overrun failure 1208/1229 retained, physical corrected 16 stone slabs instead of 20. Old −14mm original receiver bond-line inherited; actual mixed joins and wrong gap controls. Actual source checkpoint b9cc0a776250522ada05cacabede1b8d85333c0f"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-FLOOR-004/r1-first-pass-westerleighcutstoneslabfloor/native/PF_URB_WesterleighCutStoneSlabFloor_004.tscn",
+      "work/map001/assets/01/A-FLOOR-004/r1-first-pass-westerleighcutstoneslabfloor/native/SM_URB_WesterleighCutStoneSlabFloorFar_004.obj",
+      "work/map001/assets/01/A-FLOOR-004/r1-first-pass-westerleighcutstoneslabfloor/native/SM_URB_WesterleighCutStoneSlabFloorJoint_004.obj",
+      "work/map001/assets/01/A-FLOOR-004/r1-first-pass-westerleighcutstoneslabfloor/native/SM_URB_WesterleighCutStoneSlabFloorNear_004.obj",
+      "work/map001/assets/01/A-FLOOR-004/r1-first-pass-westerleighcutstoneslabfloor/native/geometry.json",
+      "work/map001/assets/01/A-FLOOR-004/r11-first-pass-westerleighcutstoneslabfloor/native/PF_URB_WesterleighCutStoneSlabFloor_004.tscn",
+      "work/map001/assets/01/A-FLOOR-004/r11-first-pass-westerleighcutstoneslabfloor/native/SM_URB_WesterleighCutStoneSlabFloorFar_004.obj",
+      "work/map001/assets/01/A-FLOOR-004/r11-first-pass-westerleighcutstoneslabfloor/native/SM_URB_WesterleighCutStoneSlabFloorJoint_004.obj",
+      "work/map001/assets/01/A-FLOOR-004/r11-first-pass-westerleighcutstoneslabfloor/native/SM_URB_WesterleighCutStoneSlabFloorNear_004.obj",
+      "work/map001/assets/01/A-FLOOR-004/r11-first-pass-westerleighcutstoneslabfloor/native/geometry.json",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/build_floor_family.py",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/build_floor_family_oriented.py",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/build_stone_footprint_r11.py",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/correct_prefab_float_literal.py",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/exact-original-stock-lock.json",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/floor-family-recipe.json",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/floor-family-stone-r11-recipe.json",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/stage_floor_family.py",
+      "work/map001/supplemental/architecture/floor-family-pilot-001/source/stage_stone_r11.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-FLOOR-004/r11-first-pass-westerleighcutstoneslabfloor/native/PF_URB_WesterleighCutStoneSlabFloor_004.tscn",
+      "work/map001/assets/01/A-FLOOR-004/r11-first-pass-westerleighcutstoneslabfloor/native/SM_URB_WesterleighCutStoneSlabFloorFar_004.obj",
+      "work/map001/assets/01/A-FLOOR-004/r11-first-pass-westerleighcutstoneslabfloor/native/SM_URB_WesterleighCutStoneSlabFloorJoint_004.obj",
+      "work/map001/assets/01/A-FLOOR-004/r11-first-pass-westerleighcutstoneslabfloor/native/SM_URB_WesterleighCutStoneSlabFloorNear_004.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -4154,13 +4254,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "b9cc0a776250522ada05cacabede1b8d85333c0f",
+    "licensing_provenance": "Exact registered CC0 original concrete/wood/stone materials and original native Rowan receiver.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/floor-family-pilot-001/checks/native-r11-strict-a.json",
+      "source_commit": "b9cc0a776250522ada05cacabede1b8d85333c0f",
+      "final_gate_status": "HELD: final actual visual, independent rubric, performance and applicable full gates pending.",
+      "integrated": false
+    }
   },
   {
     "id": "A-FLOOR-005",
