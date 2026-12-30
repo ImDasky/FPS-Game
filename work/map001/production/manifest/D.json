@@ -2588,7 +2588,7 @@
     ],
     "technical_specifications": "12m street cross-section (8m carriageway + two 2m sidewalks), 4m longitudinal grid; exact joins and level walkable proxy only where applicable.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -2607,9 +2607,25 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T18:46:00Z",
+        "event": "DRAFT_NATIVE_SCOPE_PASS",
+        "previous": "BACKLOG",
+        "note": "Family native 711/711 twice; existing stock seating, mixed join, 234 controller ticks. Retained initial failure; no final visual, UV2/export/GPU acceptance. Final approval unchanged; exact source verified GitHub 114c378d62d3a5249fba5ca6e48e680b1161c634; see work/map001/production/families/CivicFenceFamilyDrafts001/evidence/actual-family-native-report.json"
+      }
+    ],
+    "source_paths": [
+      "work/map001/production/families/CivicFenceFamilyDrafts001/source/exact-backlog-slot-snapshot-and-brief.json",
+      "work/map001/production/families/CivicFenceFamilyDrafts001/source/exact-existing-native-donor-pins.json",
+      "work/map001/production/families/CivicFenceFamilyDrafts001/source/fence_family_mesh.gd",
+      "work/map001/production/families/CivicFenceFamilyDrafts001/source/predeclared-draft-gates.json",
+      "work/map001/assets/05/D-METAL_FENCE-004/draft-r1/D-METAL_FENCE-004-draft-registry-candidate.json",
+      "work/map001/assets/05/D-METAL_FENCE-004/draft-r1/native/PF_URB_WillowcourtDiamondOpenwork.tscn"
+    ],
+    "production_paths": [
+      "work/map001/assets/05/D-METAL_FENCE-004/draft-r1/native/PF_URB_WillowcourtDiamondOpenwork.tscn"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -2620,13 +2636,20 @@
     "destruction_compatibility": null,
     "producing_agent": "05",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "114c378d62d3a5249fba5ca6e48e680b1161c634",
+    "licensing_provenance": "Existing exact original authored zinc PBR and stock decorative game receiver; native mesh recipe, no new donor.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/production/families/CivicFenceFamilyDrafts001/evidence/actual-family-native-report.json",
+      "source_commit": "114c378d62d3a5249fba5ca6e48e680b1161c634",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "integrated": false
+    }
   },
   {
     "id": "D-METAL_FENCE-005",
@@ -2644,7 +2667,7 @@
     ],
     "technical_specifications": "12m street cross-section (8m carriageway + two 2m sidewalks), 4m longitudinal grid; exact joins and level walkable proxy only where applicable.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -2663,9 +2686,25 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T18:46:00Z",
+        "event": "DRAFT_NATIVE_SCOPE_PASS",
+        "previous": "BACKLOG",
+        "note": "Family native 711/711 twice; existing stock seating, mixed join, 234 controller ticks. Retained initial failure; no final visual, UV2/export/GPU acceptance. Final approval unchanged; exact source verified GitHub 114c378d62d3a5249fba5ca6e48e680b1161c634; see work/map001/production/families/CivicFenceFamilyDrafts001/evidence/actual-family-native-report.json"
+      }
+    ],
+    "source_paths": [
+      "work/map001/production/families/CivicFenceFamilyDrafts001/source/exact-backlog-slot-snapshot-and-brief.json",
+      "work/map001/production/families/CivicFenceFamilyDrafts001/source/exact-existing-native-donor-pins.json",
+      "work/map001/production/families/CivicFenceFamilyDrafts001/source/fence_family_mesh.gd",
+      "work/map001/production/families/CivicFenceFamilyDrafts001/source/predeclared-draft-gates.json",
+      "work/map001/assets/05/D-METAL_FENCE-005/draft-r1/D-METAL_FENCE-005-draft-registry-candidate.json",
+      "work/map001/assets/05/D-METAL_FENCE-005/draft-r1/native/PF_URB_FerryfoldPiercedMedallions.tscn"
+    ],
+    "production_paths": [
+      "work/map001/assets/05/D-METAL_FENCE-005/draft-r1/native/PF_URB_FerryfoldPiercedMedallions.tscn"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -2676,13 +2715,20 @@
     "destruction_compatibility": null,
     "producing_agent": "05",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "114c378d62d3a5249fba5ca6e48e680b1161c634",
+    "licensing_provenance": "Existing exact original authored zinc PBR and stock decorative game receiver; native mesh recipe, no new donor.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/production/families/CivicFenceFamilyDrafts001/evidence/actual-family-native-report.json",
+      "source_commit": "114c378d62d3a5249fba5ca6e48e680b1161c634",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "integrated": false
+    }
   },
   {
     "id": "D-METAL_FENCE-006",
@@ -2700,7 +2746,7 @@
     ],
     "technical_specifications": "12m street cross-section (8m carriageway + two 2m sidewalks), 4m longitudinal grid; exact joins and level walkable proxy only where applicable.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -2719,9 +2765,25 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T18:46:00Z",
+        "event": "DRAFT_NATIVE_SCOPE_PASS",
+        "previous": "BACKLOG",
+        "note": "Family native 711/711 twice; existing stock seating, mixed join, 234 controller ticks. Retained initial failure; no final visual, UV2/export/GPU acceptance. Final approval unchanged; exact source verified GitHub 114c378d62d3a5249fba5ca6e48e680b1161c634; see work/map001/production/families/CivicFenceFamilyDrafts001/evidence/actual-family-native-report.json"
+      }
+    ],
+    "source_paths": [
+      "work/map001/production/families/CivicFenceFamilyDrafts001/source/exact-backlog-slot-snapshot-and-brief.json",
+      "work/map001/production/families/CivicFenceFamilyDrafts001/source/exact-existing-native-donor-pins.json",
+      "work/map001/production/families/CivicFenceFamilyDrafts001/source/fence_family_mesh.gd",
+      "work/map001/production/families/CivicFenceFamilyDrafts001/source/predeclared-draft-gates.json",
+      "work/map001/assets/05/D-METAL_FENCE-006/draft-r1/D-METAL_FENCE-006-draft-registry-candidate.json",
+      "work/map001/assets/05/D-METAL_FENCE-006/draft-r1/native/PF_URB_MarlinrowHorizontalVanes.tscn"
+    ],
+    "production_paths": [
+      "work/map001/assets/05/D-METAL_FENCE-006/draft-r1/native/PF_URB_MarlinrowHorizontalVanes.tscn"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -2732,13 +2794,20 @@
     "destruction_compatibility": null,
     "producing_agent": "05",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "114c378d62d3a5249fba5ca6e48e680b1161c634",
+    "licensing_provenance": "Existing exact original authored zinc PBR and stock decorative game receiver; native mesh recipe, no new donor.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/production/families/CivicFenceFamilyDrafts001/evidence/actual-family-native-report.json",
+      "source_commit": "114c378d62d3a5249fba5ca6e48e680b1161c634",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "integrated": false
+    }
   },
   {
     "id": "D-GATE-001",

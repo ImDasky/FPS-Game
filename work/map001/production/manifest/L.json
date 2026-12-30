@@ -2803,7 +2803,7 @@
     ],
     "technical_specifications": "Original decal masks with appropriate roughness and normal channels; true native bound decal or specific renderer blocker.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source and engine-compatible output where applicable",
       "real preview evidence",
@@ -2819,9 +2819,26 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T18:46:00Z",
+        "event": "DRAFT_NATIVE_SCOPE_PASS",
+        "previous": "BACKLOG",
+        "note": "Family native 45/45 and mask numeric 12/12; no raster/GPU verification. Original geometry/texture data unchanged. Final approval unchanged; exact source verified GitHub 5048c7d355486b6e37962858b4bb602a9d662d11; see work/map001/production/validation/urban-markings-first-drafts-1230/actual-native-draft-slots.json"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/03/shared-road-paint-draft01/DraftRoadReceiverBind.gd",
+      "work/map001/assets/03/shared-road-paint-draft01/SH_URB_RoadPaintBoundReceiver_Draft01.gdshader",
+      "work/map001/production/validation/urban-markings-first-drafts-1230/draft-recipes-and-frozen-gates.json",
+      "work/map001/production/validation/urban-markings-first-drafts-1230/pinned-original-native-source-closure.json",
+      "work/map001/assets/03/L-ROAD_MARKING-001/draft01/native/MAT_URB_PedestrianCrossingBars_001.tres",
+      "work/map001/assets/03/L-ROAD_MARKING-001/draft01/native/PF_URB_PedestrianCrossingBars_DraftFixture.tscn"
+    ],
+    "production_paths": [
+      "work/map001/assets/03/L-ROAD_MARKING-001/draft01/native/MAT_URB_PedestrianCrossingBars_001.tres",
+      "work/map001/assets/03/L-ROAD_MARKING-001/draft01/native/PF_URB_PedestrianCrossingBars_DraftFixture.tscn"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -2832,13 +2849,20 @@
     "destruction_compatibility": null,
     "producing_agent": "03",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "5048c7d355486b6e37962858b4bb602a9d662d11",
+    "licensing_provenance": "Exact original CC0 photographed Distressed Painted Planks and existing Halewick receiver/maps, separate authored masks.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/production/validation/urban-markings-first-drafts-1230/actual-native-draft-slots.json",
+      "source_commit": "5048c7d355486b6e37962858b4bb602a9d662d11",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "integrated": false
+    }
   },
   {
     "id": "L-ROAD_MARKING-002",
@@ -2856,7 +2880,7 @@
     ],
     "technical_specifications": "Original decal masks with appropriate roughness and normal channels; true native bound decal or specific renderer blocker.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source and engine-compatible output where applicable",
       "real preview evidence",
@@ -2872,9 +2896,26 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T18:46:00Z",
+        "event": "DRAFT_NATIVE_SCOPE_PASS",
+        "previous": "BACKLOG",
+        "note": "Family native 45/45 and mask numeric 12/12; no raster/GPU verification. Original geometry/texture data unchanged. Final approval unchanged; exact source verified GitHub 5048c7d355486b6e37962858b4bb602a9d662d11; see work/map001/production/validation/urban-markings-first-drafts-1230/actual-native-draft-slots.json"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/03/shared-road-paint-draft01/DraftRoadReceiverBind.gd",
+      "work/map001/assets/03/shared-road-paint-draft01/SH_URB_RoadPaintBoundReceiver_Draft01.gdshader",
+      "work/map001/production/validation/urban-markings-first-drafts-1230/draft-recipes-and-frozen-gates.json",
+      "work/map001/production/validation/urban-markings-first-drafts-1230/pinned-original-native-source-closure.json",
+      "work/map001/assets/03/L-ROAD_MARKING-002/draft01/native/MAT_URB_DirectionalRoadArrow_002.tres",
+      "work/map001/assets/03/L-ROAD_MARKING-002/draft01/native/PF_URB_DirectionalRoadArrow_DraftFixture.tscn"
+    ],
+    "production_paths": [
+      "work/map001/assets/03/L-ROAD_MARKING-002/draft01/native/MAT_URB_DirectionalRoadArrow_002.tres",
+      "work/map001/assets/03/L-ROAD_MARKING-002/draft01/native/PF_URB_DirectionalRoadArrow_DraftFixture.tscn"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -2885,13 +2926,20 @@
     "destruction_compatibility": null,
     "producing_agent": "03",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "5048c7d355486b6e37962858b4bb602a9d662d11",
+    "licensing_provenance": "Exact original CC0 photographed Distressed Painted Planks and existing Halewick receiver/maps, separate authored masks.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/production/validation/urban-markings-first-drafts-1230/actual-native-draft-slots.json",
+      "source_commit": "5048c7d355486b6e37962858b4bb602a9d662d11",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "integrated": false
+    }
   },
   {
     "id": "L-ROAD_MARKING-003",
