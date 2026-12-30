@@ -1,0 +1,318 @@
+{
+  "recipe": {
+    "id": "A-FLOOR-005",
+    "name": "BramleyQuarryInsetRoomFloor",
+    "kind": "tile",
+    "description": "New complete 2m structural floor module, exact measured 1.695m original photo-real quarry-finish subset in dimensioned stone perimeter, true recessed substrate, exact phase-aligned distant fallback and separate nominal walking collider. Existing texture/geometry references only, held original macro pattern not approved."
+  },
+  "roles": {
+    "Collar": {
+      "file": "SM_URB_BramleyQuarryInsetRoomFloorCollar_005.obj",
+      "sha256": "7757f315187058518436ff9cc31c8e6889fe17fe42e45b68875b19cd44b7f727",
+      "triangles": 5976,
+      "vertices": 2988,
+      "components": [
+        {
+          "name": "closed_stone_collar_exact_original_near_far_height_chain",
+          "triangles": 5976,
+          "vertices": 2988,
+          "volume_m3": 0.013343414403090626,
+          "bounds_m": [
+            [
+              0.0,
+              -0.012,
+              0.0
+            ],
+            [
+              2.0,
+              0.00098034,
+              2.0
+            ]
+          ]
+        }
+      ],
+      "material": "stone"
+    },
+    "DistantCollar": {
+      "file": "SM_URB_BramleyQuarryInsetRoomFloorDistantCollar_005.obj",
+      "sha256": "332e2a8651305fe78800fe1c0278528dfbfe5a67ab1c86c032663e7d8fe625a7",
+      "triangles": 48,
+      "vertices": 24,
+      "components": [
+        {
+          "name": "closed_distant_stone_macro_collar_shared_corner_phase",
+          "triangles": 48,
+          "vertices": 24,
+          "volume_m3": 0.013340256731119994,
+          "bounds_m": [
+            [
+              0.0,
+              -0.012,
+              0.0
+            ],
+            [
+              2.0,
+              0.0,
+              2.0
+            ]
+          ]
+        }
+      ],
+      "material": "stone"
+    },
+    "DistantTile": {
+      "file": "SM_URB_BramleyQuarryInsetRoomFloorDistantTile_005.obj",
+      "sha256": "85632f1b81ffe326a7e5b4cfce7920b92d113ac6249a7c0dacbdc0f7d27f2e2d",
+      "triangles": 16,
+      "vertices": 10,
+      "components": [
+        {
+          "name": "closed_distant_optical_tile_patch_actual_unchanged_source_UV_phase",
+          "triangles": 16,
+          "vertices": 10,
+          "volume_m3": 0.03419586402975001,
+          "bounds_m": [
+            [
+              0.1525,
+              -0.012,
+              0.1525
+            ],
+            [
+              1.8475000000000001,
+              0.0,
+              1.8475000000000001
+            ]
+          ]
+        }
+      ],
+      "material": "tile_far"
+    }
+  },
+  "reused_original_source": [
+    {
+      "node": "Tile00Near",
+      "runtime_source": "sourcekit/bramridge/SM_Bramridge_QuarryFloor_0_0_Near.obj",
+      "actual_source_sha256": "9048a4ccda89e23196f60936675dacce5bfa2379bf74357e4fb287c0e51610f5",
+      "tier": "Near",
+      "position": [
+        0.1525,
+        0,
+        0.1525
+      ],
+      "actual_repository_source": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_0_0_Near.obj"
+    },
+    {
+      "node": "Tile10Near",
+      "runtime_source": "sourcekit/bramridge/SM_Bramridge_QuarryFloor_1_0_Near.obj",
+      "actual_source_sha256": "f315848047260edd3c53632ac56f7b30765ae04829c32e5e5c5e9bbc670113c1",
+      "tier": "Near",
+      "position": [
+        0.1525,
+        0,
+        0.1525
+      ],
+      "actual_repository_source": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_1_0_Near.obj"
+    },
+    {
+      "node": "Tile20Near",
+      "runtime_source": "sourcekit/bramridge/SM_Bramridge_QuarryFloor_2_0_Near.obj",
+      "actual_source_sha256": "a8de3f3d98e28523258e144d28fe9088ec513aaad5449f4dc171ec0d768e50da",
+      "tier": "Near",
+      "position": [
+        0.1525,
+        0,
+        0.1525
+      ],
+      "actual_repository_source": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_2_0_Near.obj"
+    },
+    {
+      "node": "Tile01Near",
+      "runtime_source": "sourcekit/bramridge/SM_Bramridge_QuarryFloor_0_1_Near.obj",
+      "actual_source_sha256": "852482f85fccc0afc1b2241242d99245c063b6aa81fa1ac3dfd3b9b33f08bdb0",
+      "tier": "Near",
+      "position": [
+        0.1525,
+        0,
+        0.1525
+      ],
+      "actual_repository_source": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_0_1_Near.obj"
+    },
+    {
+      "node": "Tile11Near",
+      "runtime_source": "sourcekit/bramridge/SM_Bramridge_QuarryFloor_1_1_Near.obj",
+      "actual_source_sha256": "08afa735740261605a920210d7d98e31c12556ee57a6626637b6d9ebed66932f",
+      "tier": "Near",
+      "position": [
+        0.1525,
+        0,
+        0.1525
+      ],
+      "actual_repository_source": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_1_1_Near.obj"
+    },
+    {
+      "node": "Tile21Near",
+      "runtime_source": "sourcekit/bramridge/SM_Bramridge_QuarryFloor_2_1_Near.obj",
+      "actual_source_sha256": "ff1349855ac937ea4e8e2a24307f12d6925c061ebeef4a796d978bb2704006cb",
+      "tier": "Near",
+      "position": [
+        0.1525,
+        0,
+        0.1525
+      ],
+      "actual_repository_source": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_2_1_Near.obj"
+    },
+    {
+      "node": "Tile02Near",
+      "runtime_source": "sourcekit/bramridge/SM_Bramridge_QuarryFloor_0_2_Near.obj",
+      "actual_source_sha256": "728d7b755adaeb5fa04d96a7d51ea296e8da4f3bee9731ffe583e15080490e7f",
+      "tier": "Near",
+      "position": [
+        0.1525,
+        0,
+        0.1525
+      ],
+      "actual_repository_source": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_0_2_Near.obj"
+    },
+    {
+      "node": "Tile12Near",
+      "runtime_source": "sourcekit/bramridge/SM_Bramridge_QuarryFloor_1_2_Near.obj",
+      "actual_source_sha256": "752756181f9c13b34377fc4c0e2a936665b5fad0004d40a423623e65b91829c4",
+      "tier": "Near",
+      "position": [
+        0.1525,
+        0,
+        0.1525
+      ],
+      "actual_repository_source": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_1_2_Near.obj"
+    },
+    {
+      "node": "Tile22Near",
+      "runtime_source": "sourcekit/bramridge/SM_Bramridge_QuarryFloor_2_2_Near.obj",
+      "actual_source_sha256": "bed55f2b959ccc2b6df1939d6341669dd3cc1270d6c6cf60549b093b525c9d5d",
+      "tier": "Near",
+      "position": [
+        0.1525,
+        0,
+        0.1525
+      ],
+      "actual_repository_source": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_2_2_Near.obj"
+    },
+    {
+      "node": "Tile00Far",
+      "runtime_source": "sourcekit/bramridge/SM_Bramridge_QuarryFloor_0_0_Far.obj",
+      "actual_source_sha256": "5c751cb666e69677542654bc1b2bcaacf2550857050f5b03b98bbabd532022f8",
+      "tier": "Far",
+      "position": [
+        0.1525,
+        0,
+        0.1525
+      ],
+      "actual_repository_source": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_0_0_Far.obj"
+    },
+    {
+      "node": "Tile10Far",
+      "runtime_source": "sourcekit/bramridge/SM_Bramridge_QuarryFloor_1_0_Far.obj",
+      "actual_source_sha256": "822a8486c9601d5b0429bd9b897c809d204adf9a651c853eeae2d46bccd52018",
+      "tier": "Far",
+      "position": [
+        0.1525,
+        0,
+        0.1525
+      ],
+      "actual_repository_source": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_1_0_Far.obj"
+    },
+    {
+      "node": "Tile20Far",
+      "runtime_source": "sourcekit/bramridge/SM_Bramridge_QuarryFloor_2_0_Far.obj",
+      "actual_source_sha256": "95bece54b65507f2d0d313fba4fec92b799ce3088febd1b4c2f93a43438a0442",
+      "tier": "Far",
+      "position": [
+        0.1525,
+        0,
+        0.1525
+      ],
+      "actual_repository_source": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_2_0_Far.obj"
+    },
+    {
+      "node": "Tile01Far",
+      "runtime_source": "sourcekit/bramridge/SM_Bramridge_QuarryFloor_0_1_Far.obj",
+      "actual_source_sha256": "f6c71c91d7323a611b17867b8d209f21872a6c7d9a0657ad558552b63266d126",
+      "tier": "Far",
+      "position": [
+        0.1525,
+        0,
+        0.1525
+      ],
+      "actual_repository_source": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_0_1_Far.obj"
+    },
+    {
+      "node": "Tile11Far",
+      "runtime_source": "sourcekit/bramridge/SM_Bramridge_QuarryFloor_1_1_Far.obj",
+      "actual_source_sha256": "580331b1505429f2f09e7a5693f6c7ba28e4b68140316572cf5807e3fa30c593",
+      "tier": "Far",
+      "position": [
+        0.1525,
+        0,
+        0.1525
+      ],
+      "actual_repository_source": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_1_1_Far.obj"
+    },
+    {
+      "node": "Tile21Far",
+      "runtime_source": "sourcekit/bramridge/SM_Bramridge_QuarryFloor_2_1_Far.obj",
+      "actual_source_sha256": "169a1a6815740b44d58ff6919b83b70ed6c8f71abe71c8cab165d907576f0e1d",
+      "tier": "Far",
+      "position": [
+        0.1525,
+        0,
+        0.1525
+      ],
+      "actual_repository_source": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_2_1_Far.obj"
+    },
+    {
+      "node": "Tile02Far",
+      "runtime_source": "sourcekit/bramridge/SM_Bramridge_QuarryFloor_0_2_Far.obj",
+      "actual_source_sha256": "75681132e3ab278a2b6336769a53ff2c309d5a806dd5694ac97f79a3a3af2daa",
+      "tier": "Far",
+      "position": [
+        0.1525,
+        0,
+        0.1525
+      ],
+      "actual_repository_source": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_0_2_Far.obj"
+    },
+    {
+      "node": "Tile12Far",
+      "runtime_source": "sourcekit/bramridge/SM_Bramridge_QuarryFloor_1_2_Far.obj",
+      "actual_source_sha256": "b4221224bfcf34c6747719869d0125604c2b4a130e30c40182a44e1aa38d6317",
+      "tier": "Far",
+      "position": [
+        0.1525,
+        0,
+        0.1525
+      ],
+      "actual_repository_source": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_1_2_Far.obj"
+    },
+    {
+      "node": "Tile22Far",
+      "runtime_source": "sourcekit/bramridge/SM_Bramridge_QuarryFloor_2_2_Far.obj",
+      "actual_source_sha256": "0e1dea6d164eff2f0269a6b879639c05610ffe757095c7cba807285f1aa80f57",
+      "tier": "Far",
+      "position": [
+        0.1525,
+        0,
+        0.1525
+      ],
+      "actual_repository_source": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_2_2_Far.obj"
+    }
+  ],
+  "prefab": "PF_URB_BramleyQuarryInsetRoomFloor_005.tscn",
+  "prefab_sha256": "fe9fe6f21f89e6694837418e2bcf6beea44a04ddff7b64803f0d665d37a87476",
+  "generation_seconds": 1.8190290969941998,
+  "native_source_edge_counts": {
+    "left": 120,
+    "right": 120,
+    "back": 131,
+    "front": 131
+  }
+}

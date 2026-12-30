@@ -1,0 +1,156 @@
+[gd_scene format=3]
+[ext_resource type="Mesh" path="SM_URB_BramleyQuarryInsetRoomFloorCollar_005.obj" id="Collar"]
+[ext_resource type="Material" path="res://MAT_URB_Stone_Plinth_001.tres" id="MCollar"]
+[ext_resource type="Mesh" path="SM_URB_BramleyQuarryInsetRoomFloorDistantCollar_005.obj" id="DistantCollar"]
+[ext_resource type="Material" path="res://MAT_URB_Stone_Plinth_001.tres" id="MDistantCollar"]
+[ext_resource type="Mesh" path="SM_URB_BramleyQuarryInsetRoomFloorDistantTile_005.obj" id="DistantTile"]
+[ext_resource type="Material" path="res://sourcekit/bramridge/MAT_Bramridge_FlatFallback.tres" id="MDistantTile"]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="Cast"]
+[ext_resource type="Material" path="res://sourcekit/bramridge/MAT_Bramridge_Physical.tres" id="TileNearMat"]
+[ext_resource type="Mesh" path="res://sourcekit/bramridge/SM_Bramridge_QuarryFloor_0_0_Near.obj" id="Tile00Near"]
+[ext_resource type="Mesh" path="res://sourcekit/bramridge/SM_Bramridge_QuarryFloor_1_0_Near.obj" id="Tile10Near"]
+[ext_resource type="Mesh" path="res://sourcekit/bramridge/SM_Bramridge_QuarryFloor_2_0_Near.obj" id="Tile20Near"]
+[ext_resource type="Mesh" path="res://sourcekit/bramridge/SM_Bramridge_QuarryFloor_0_1_Near.obj" id="Tile01Near"]
+[ext_resource type="Mesh" path="res://sourcekit/bramridge/SM_Bramridge_QuarryFloor_1_1_Near.obj" id="Tile11Near"]
+[ext_resource type="Mesh" path="res://sourcekit/bramridge/SM_Bramridge_QuarryFloor_2_1_Near.obj" id="Tile21Near"]
+[ext_resource type="Mesh" path="res://sourcekit/bramridge/SM_Bramridge_QuarryFloor_0_2_Near.obj" id="Tile02Near"]
+[ext_resource type="Mesh" path="res://sourcekit/bramridge/SM_Bramridge_QuarryFloor_1_2_Near.obj" id="Tile12Near"]
+[ext_resource type="Mesh" path="res://sourcekit/bramridge/SM_Bramridge_QuarryFloor_2_2_Near.obj" id="Tile22Near"]
+[ext_resource type="Material" path="res://sourcekit/bramridge/MAT_Bramridge_FlatFallback.tres" id="TileFarMat"]
+[ext_resource type="Mesh" path="res://sourcekit/bramridge/SM_Bramridge_QuarryFloor_0_0_Far.obj" id="Tile00Far"]
+[ext_resource type="Mesh" path="res://sourcekit/bramridge/SM_Bramridge_QuarryFloor_1_0_Far.obj" id="Tile10Far"]
+[ext_resource type="Mesh" path="res://sourcekit/bramridge/SM_Bramridge_QuarryFloor_2_0_Far.obj" id="Tile20Far"]
+[ext_resource type="Mesh" path="res://sourcekit/bramridge/SM_Bramridge_QuarryFloor_0_1_Far.obj" id="Tile01Far"]
+[ext_resource type="Mesh" path="res://sourcekit/bramridge/SM_Bramridge_QuarryFloor_1_1_Far.obj" id="Tile11Far"]
+[ext_resource type="Mesh" path="res://sourcekit/bramridge/SM_Bramridge_QuarryFloor_2_1_Far.obj" id="Tile21Far"]
+[ext_resource type="Mesh" path="res://sourcekit/bramridge/SM_Bramridge_QuarryFloor_0_2_Far.obj" id="Tile02Far"]
+[ext_resource type="Mesh" path="res://sourcekit/bramridge/SM_Bramridge_QuarryFloor_1_2_Far.obj" id="Tile12Far"]
+[ext_resource type="Mesh" path="res://sourcekit/bramridge/SM_Bramridge_QuarryFloor_2_2_Far.obj" id="Tile22Far"]
+[sub_resource type="BoxMesh" id="Backing"]
+size = Vector3(2,0.138,2)
+[sub_resource type="BoxShape3D" id="Walk"]
+size = Vector3(2,0.15,2)
+[node name="BramleyQuarryInsetRoomFloor" type="Node3D"]
+metadata/id = "A-FLOOR-005"
+metadata/role = "New complete 2m structural floor module, exact measured 1.695m original photo-real quarry-finish subset in dimensioned stone perimeter, true recessed substrate, exact phase-aligned distant fallback and separate nominal walking collider. Existing texture/geometry references only, held original macro pattern not approved."
+[node name="ActualBacking" type="MeshInstance3D" parent="."]
+mesh = SubResource("Backing")
+position = Vector3(1,-0.081,1)
+material_override = ExtResource("Cast")
+[node name="FloorContact" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="NominalWalkingSurface" type="CollisionShape3D" parent="FloorContact"]
+position = Vector3(1,-0.075,1)
+shape = SubResource("Walk")
+[node name="Collar" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Collar")
+material_override = ExtResource("MCollar")
+visibility_range_end = 26.0
+[node name="DistantCollar" type="MeshInstance3D" parent="."]
+mesh = ExtResource("DistantCollar")
+material_override = ExtResource("MDistantCollar")
+visibility_range_begin = 26.0
+[node name="DistantTile" type="MeshInstance3D" parent="."]
+mesh = ExtResource("DistantTile")
+material_override = ExtResource("MDistantTile")
+visibility_range_begin = 26.0
+[node name="Tile00Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Tile00Near")
+position = Vector3(0.1525,0,0.1525)
+material_override = ExtResource("TileNearMat")
+visibility_range_end = 2.2
+[node name="Tile10Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Tile10Near")
+position = Vector3(0.1525,0,0.1525)
+material_override = ExtResource("TileNearMat")
+visibility_range_end = 2.2
+[node name="Tile20Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Tile20Near")
+position = Vector3(0.1525,0,0.1525)
+material_override = ExtResource("TileNearMat")
+visibility_range_end = 2.2
+[node name="Tile01Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Tile01Near")
+position = Vector3(0.1525,0,0.1525)
+material_override = ExtResource("TileNearMat")
+visibility_range_end = 2.2
+[node name="Tile11Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Tile11Near")
+position = Vector3(0.1525,0,0.1525)
+material_override = ExtResource("TileNearMat")
+visibility_range_end = 2.2
+[node name="Tile21Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Tile21Near")
+position = Vector3(0.1525,0,0.1525)
+material_override = ExtResource("TileNearMat")
+visibility_range_end = 2.2
+[node name="Tile02Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Tile02Near")
+position = Vector3(0.1525,0,0.1525)
+material_override = ExtResource("TileNearMat")
+visibility_range_end = 2.2
+[node name="Tile12Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Tile12Near")
+position = Vector3(0.1525,0,0.1525)
+material_override = ExtResource("TileNearMat")
+visibility_range_end = 2.2
+[node name="Tile22Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Tile22Near")
+position = Vector3(0.1525,0,0.1525)
+material_override = ExtResource("TileNearMat")
+visibility_range_end = 2.2
+[node name="Tile00Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Tile00Far")
+position = Vector3(0.1525,0,0.1525)
+material_override = ExtResource("TileFarMat")
+visibility_range_begin = 2.2
+visibility_range_end = 26.0
+[node name="Tile10Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Tile10Far")
+position = Vector3(0.1525,0,0.1525)
+material_override = ExtResource("TileFarMat")
+visibility_range_begin = 2.2
+visibility_range_end = 26.0
+[node name="Tile20Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Tile20Far")
+position = Vector3(0.1525,0,0.1525)
+material_override = ExtResource("TileFarMat")
+visibility_range_begin = 2.2
+visibility_range_end = 26.0
+[node name="Tile01Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Tile01Far")
+position = Vector3(0.1525,0,0.1525)
+material_override = ExtResource("TileFarMat")
+visibility_range_begin = 2.2
+visibility_range_end = 26.0
+[node name="Tile11Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Tile11Far")
+position = Vector3(0.1525,0,0.1525)
+material_override = ExtResource("TileFarMat")
+visibility_range_begin = 2.2
+visibility_range_end = 26.0
+[node name="Tile21Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Tile21Far")
+position = Vector3(0.1525,0,0.1525)
+material_override = ExtResource("TileFarMat")
+visibility_range_begin = 2.2
+visibility_range_end = 26.0
+[node name="Tile02Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Tile02Far")
+position = Vector3(0.1525,0,0.1525)
+material_override = ExtResource("TileFarMat")
+visibility_range_begin = 2.2
+visibility_range_end = 26.0
+[node name="Tile12Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Tile12Far")
+position = Vector3(0.1525,0,0.1525)
+material_override = ExtResource("TileFarMat")
+visibility_range_begin = 2.2
+visibility_range_end = 26.0
+[node name="Tile22Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Tile22Far")
+position = Vector3(0.1525,0,0.1525)
+material_override = ExtResource("TileFarMat")
+visibility_range_begin = 2.2
+visibility_range_end = 26.0

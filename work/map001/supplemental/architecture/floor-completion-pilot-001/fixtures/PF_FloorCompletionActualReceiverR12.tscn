@@ -1,0 +1,23 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-FLOOR-002/HarecroftScoredScreed/PF_URB_HarecroftScoredScreed_002.tscn" id="Old"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-FLOOR-005/BramleyQuarryInsetRoomFloorR12/PF_URB_BramleyQuarryInsetRoomFloor_005.tscn" id="A-FLOOR-005"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-FLOOR-006/RidgemerePressedUtilityFloorR11/PF_URB_RidgemerePressedUtilityFloor_006.tscn" id="A-FLOOR-006"]
+[node name="FloorCompletionActualReceiver" type="Node3D"]
+[node name="Test1" type="Node3D" parent="."]
+position = Vector3(0,0,0)
+[node name="OldLeft" parent="Test1" instance=ExtResource("Old")]
+position = Vector3(-2,0,0)
+[node name="Draft" parent="Test1" instance=ExtResource("A-FLOOR-005")]
+[node name="OldBack" parent="Test1" instance=ExtResource("Old")]
+position = Vector3(0,0,-2)
+[node name="SecondDraft" parent="Test1" instance=ExtResource("A-FLOOR-005")]
+position = Vector3(2,0,0)
+[node name="Test2" type="Node3D" parent="."]
+position = Vector3(8,0,0)
+[node name="OldLeft" parent="Test2" instance=ExtResource("Old")]
+position = Vector3(-2,0,0)
+[node name="Draft" parent="Test2" instance=ExtResource("A-FLOOR-006")]
+[node name="OldBack" parent="Test2" instance=ExtResource("Old")]
+position = Vector3(0,0,-2)
+[node name="SecondDraft" parent="Test2" instance=ExtResource("A-FLOOR-006")]
+position = Vector3(2,0,0)
