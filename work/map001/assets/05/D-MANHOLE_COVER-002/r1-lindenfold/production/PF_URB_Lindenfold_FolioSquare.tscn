@@ -1,0 +1,14 @@
+[gd_scene load_steps=5 format=3]
+[ext_resource type="PackedScene" path="res://D-SIDEWALK-001.tscn" id="stock"]
+[ext_resource type="PackedScene" path="res://lindenfold/Lindenfold-Near.glb" id="near"]
+[ext_resource type="PackedScene" path="res://lindenfold/Lindenfold-Far.glb" id="far"]
+[ext_resource type="Script" path="res://lindenfold/lindenfold_lod.gd" id="script"]
+[node name="LindenfoldFolioReceiver" instance=ExtResource("stock")]
+[node name="Near" parent="." index="0"]
+visible = false
+[node name="Far" parent="." index="1"]
+visible = false
+[node name="ActualFolioReceiverVisuals" type="Node3D" parent="." index="3"]
+script = ExtResource("script")
+[node name="Near" parent="ActualFolioReceiverVisuals" instance=ExtResource("near")]
+[node name="Far" parent="ActualFolioReceiverVisuals" instance=ExtResource("far")]

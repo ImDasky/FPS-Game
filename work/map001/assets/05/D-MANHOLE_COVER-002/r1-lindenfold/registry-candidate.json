@@ -1,0 +1,61 @@
+{
+  "asset_id": "D-MANHOLE_COVER-002",
+  "name": "Lindenfold Folio Square",
+  "category": "D / manhole covers",
+  "map": "Urban Conflict 001",
+  "reusability": "Reusable static native 1.8\u00d74m replacement sidewalk bay; no functional utility equipment",
+  "status": "REVISION_REQUIRED",
+  "producing_lane": "05 world",
+  "independent_review": "03 materials",
+  "input_revision": "56482f3c97d744c23a383a43cc1e727fdb9afa27",
+  "source_geometry": "source/Lindenfold-Editable.blend",
+  "source_finish": "source/Lindenfold-R11-Cast-Finishes.blend",
+  "open_current_source": "source/open_lindenfold_r11.py",
+  "native_geometry": [
+    "production/Lindenfold-Near.glb",
+    "production/Lindenfold-Far.glb"
+  ],
+  "main_prefab": "production/PF_URB_Lindenfold_FolioSquare.tscn",
+  "assembled_fixture": "production/PF_Map001_Lindenfold_ActualStockFixture.tscn",
+  "texture_dependencies": "source/shared-inputs.json; production/finish-r11/; production/finish/",
+  "dimensions_m": {
+    "replacement_sidewalk_x_z": [
+      1.8,
+      4.0
+    ],
+    "square_cut_side": 0.7
+  },
+  "triangles_including_replacement_receiver": {
+    "Near": 12678,
+    "Far": 5192
+  },
+  "lod_transition_m": 20,
+  "collision": "Original inherited D-SIDEWALK-001 box shape shared unchanged; no animated opener/destruction",
+  "texture_resolution": "Three unique revised 768\u00d7768 localized finish images, four shared concrete maps, two existing metallic/AO maps. Editable control keeps original source inputs.",
+  "source_rights": "Original game art and authored cast finish, underlying project-owned authored zinc and retained original photographic Concrete040. Source pins recorded, no commercial game assets.",
+  "visual_score": null,
+  "approval": false,
+  "integration": false,
+  "validation": [
+    "evidence/actual-source-geometry.json",
+    "evidence/native-1.json",
+    "evidence/native-2.json",
+    "evidence/source-r11-reopen.json"
+  ],
+  "preview_paths": [
+    "previews/r11/01-three-quarter.jpg",
+    "previews/r11/04-reverse-grazing.jpg",
+    "previews/03-matched-gray-clay.jpg",
+    "previews/05-topology.jpg",
+    "previews/02-player-eye.jpg",
+    "previews/08-actual-three-bay-assembly.jpg",
+    "previews/06-exact-uncut-original.jpg",
+    "previews/09-matched-open-seat-control.jpg"
+  ],
+  "history": [
+    "R1 actual cut/raised leaf geometry validates; first finish held",
+    "R1.1 same exported geometry, localized cast finish replaces halo; scoped independent PASS, whole finish held"
+  ],
+  "usage": "See README.md. Source and finished geometry retained outside Git LFS; root authorized ordinary publication only.",
+  "preview_engine": "Blender Cycles CPU re-imported deliverable GLBs. Godot 4.8 headless native validations are separate; no GPU timings."
+}

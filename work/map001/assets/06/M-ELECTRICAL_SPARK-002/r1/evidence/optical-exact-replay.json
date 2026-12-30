@@ -1,0 +1,918 @@
+{
+  "scope": "Exact retained original source PNG (prior genuine CPU render) plus actual Godot source-derived projected mesh triangle, UV and material samples. Native unshaded tint display-composited with linear sRGB approximation, not native GPU. Both full active PNG encodings reproducible byte-for-byte from existing retained original PNG plus compact exact filtered scanline differences. Disabled and near/late endpoints exactly original pixels; camera no-depth equivalence scoped, separate actual opposite wall occlusion proof.",
+  "selected_common_native_frame": 13,
+  "selection": "Maximum weaker-camera real display difference above two code values; no scene exposure edit.",
+  "cameras": {
+    "wall-player-eye": {
+      "active_sha256": "84ad11e0ef88663bf5ff860fef26b6ae786e574d6a5f0ce398ab416307da0458",
+      "active_bytes": 546667,
+      "donor_base_sha256": "7975314b47c00a084dc5b8db45942c7aa4eda7c0c367ffbe3b34f8b53251d6cf",
+      "donor_base_name": "wall-player-eye.png",
+      "delta_path": "previews/wall-player-eye-exact-camera.pngdelta.json",
+      "exact_reconstruction": true,
+      "actual_unchanged_OFF": true,
+      "actual_unchanged_start_end": true,
+      "same_visible_pixels_wrong_depth_and_correct_this_camera": true,
+      "actual_active_source_metadata": {
+        "phase": 0.276595744680851,
+        "pieces": [
+          {
+            "piece": 1,
+            "actual_mesh_ray_hits": 297,
+            "visible_samples": 297,
+            "rejected_actual_opaque_samples": 0,
+            "positive_pixels": 22,
+            "roi_bottom_origin": [
+              376,
+              251,
+              382,
+              257
+            ]
+          },
+          {
+            "piece": 0,
+            "actual_mesh_ray_hits": 565,
+            "visible_samples": 565,
+            "rejected_actual_opaque_samples": 0,
+            "positive_pixels": 42,
+            "roi_bottom_origin": [
+              368,
+              235,
+              380,
+              247
+            ]
+          }
+        ],
+        "actual_visible_pieces": 2,
+        "actual_visible_samples": 862,
+        "actual_opaque_rejected": 0,
+        "roi_bottom_origin": [
+          368,
+          235,
+          382,
+          257
+        ]
+      },
+      "raw_pixel_diffs": {
+        "pixels_changed": 64,
+        "codes_over_two_total": 6498,
+        "peak": 181
+      },
+      "actual_changed_region_xyxy": [
+        368,
+        314,
+        382,
+        335
+      ],
+      "max_display_pixel_xy": [
+        372,
+        330
+      ],
+      "donor_base_canonical_path": "work/map001/assets/02/B-STREETLIGHT-003/r1-1-cast-roughness/r11-previews/wall-player-eye.png"
+    },
+    "wall-fit-detail": {
+      "active_sha256": "864f0bb2458223f5758bd2225bc67d01550715d59fc84259747128edc80c06a5",
+      "active_bytes": 515963,
+      "donor_base_sha256": "bf221bade153bf2e185f8edae47c35ed2bd52ce2ebce144765565a1559bd4ac6",
+      "donor_base_name": "wall-fit-detail.png",
+      "delta_path": "previews/wall-fit-detail-exact-camera.pngdelta.json",
+      "exact_reconstruction": true,
+      "actual_unchanged_OFF": true,
+      "actual_unchanged_start_end": true,
+      "same_visible_pixels_wrong_depth_and_correct_this_camera": true,
+      "actual_active_source_metadata": {
+        "phase": 0.276595744680851,
+        "pieces": [
+          {
+            "piece": 0,
+            "actual_mesh_ray_hits": 3955,
+            "visible_samples": 3955,
+            "rejected_actual_opaque_samples": 0,
+            "positive_pixels": 208,
+            "roi_bottom_origin": [
+              485,
+              48,
+              512,
+              80
+            ]
+          },
+          {
+            "piece": 1,
+            "actual_mesh_ray_hits": 2176,
+            "visible_samples": 2176,
+            "rejected_actual_opaque_samples": 0,
+            "positive_pixels": 108,
+            "roi_bottom_origin": [
+              500,
+              91,
+              514,
+              106
+            ]
+          }
+        ],
+        "actual_visible_pieces": 2,
+        "actual_visible_samples": 6131,
+        "actual_opaque_rejected": 0,
+        "roi_bottom_origin": [
+          485,
+          48,
+          514,
+          106
+        ]
+      },
+      "raw_pixel_diffs": {
+        "pixels_changed": 316,
+        "codes_over_two_total": 40104,
+        "peak": 173
+      },
+      "actual_changed_region_xyxy": [
+        485,
+        404,
+        514,
+        461
+      ],
+      "max_display_pixel_xy": [
+        502,
+        441
+      ],
+      "donor_base_canonical_path": "work/map001/assets/02/B-STREETLIGHT-003/r1-1-cast-roughness/r11-previews/wall-fit-detail.png"
+    }
+  },
+  "all_real_frames_difference_stats": [
+    {
+      "wall-player-eye": {
+        "pixels_changed": 0,
+        "codes_over_two_total": 0,
+        "peak": 0
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 0,
+        "codes_over_two_total": 0,
+        "peak": 0
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 0,
+        "codes_over_two_total": 0,
+        "peak": 0
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 0,
+        "codes_over_two_total": 0,
+        "peak": 0
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 0,
+        "codes_over_two_total": 0,
+        "peak": 0
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 0,
+        "codes_over_two_total": 0,
+        "peak": 0
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 36,
+        "codes_over_two_total": 185,
+        "peak": 13
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 183,
+        "codes_over_two_total": 1281,
+        "peak": 15
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 40,
+        "codes_over_two_total": 2449,
+        "peak": 108
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 191,
+        "codes_over_two_total": 15057,
+        "peak": 116
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 40,
+        "codes_over_two_total": 3915,
+        "peak": 165
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 192,
+        "codes_over_two_total": 23989,
+        "peak": 173
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 39,
+        "codes_over_two_total": 4182,
+        "peak": 174
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 191,
+        "codes_over_two_total": 25755,
+        "peak": 183
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 40,
+        "codes_over_two_total": 4209,
+        "peak": 174
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 194,
+        "codes_over_two_total": 25880,
+        "peak": 183
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 60,
+        "codes_over_two_total": 5423,
+        "peak": 176
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 303,
+        "codes_over_two_total": 34416,
+        "peak": 183
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 58,
+        "codes_over_two_total": 6129,
+        "peak": 179
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 302,
+        "codes_over_two_total": 39625,
+        "peak": 183
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 60,
+        "codes_over_two_total": 6274,
+        "peak": 179
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 307,
+        "codes_over_two_total": 39749,
+        "peak": 182
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 61,
+        "codes_over_two_total": 6447,
+        "peak": 180
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 305,
+        "codes_over_two_total": 39625,
+        "peak": 174
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 62,
+        "codes_over_two_total": 6482,
+        "peak": 179
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 311,
+        "codes_over_two_total": 39902,
+        "peak": 173
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 64,
+        "codes_over_two_total": 6498,
+        "peak": 181
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 316,
+        "codes_over_two_total": 40104,
+        "peak": 173
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 63,
+        "codes_over_two_total": 6298,
+        "peak": 182
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 315,
+        "codes_over_two_total": 40451,
+        "peak": 172
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 61,
+        "codes_over_two_total": 6101,
+        "peak": 179
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 320,
+        "codes_over_two_total": 40731,
+        "peak": 173
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 64,
+        "codes_over_two_total": 5809,
+        "peak": 170
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 333,
+        "codes_over_two_total": 38146,
+        "peak": 168
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 63,
+        "codes_over_two_total": 4408,
+        "peak": 141
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 332,
+        "codes_over_two_total": 29327,
+        "peak": 146
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 61,
+        "codes_over_two_total": 2538,
+        "peak": 100
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 325,
+        "codes_over_two_total": 15857,
+        "peak": 106
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 42,
+        "codes_over_two_total": 1024,
+        "peak": 45
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 213,
+        "codes_over_two_total": 6023,
+        "peak": 49
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 0,
+        "codes_over_two_total": 0,
+        "peak": 0
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 0,
+        "codes_over_two_total": 0,
+        "peak": 0
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 0,
+        "codes_over_two_total": 0,
+        "peak": 0
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 0,
+        "codes_over_two_total": 0,
+        "peak": 0
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 0,
+        "codes_over_two_total": 0,
+        "peak": 0
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 0,
+        "codes_over_two_total": 0,
+        "peak": 0
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 0,
+        "codes_over_two_total": 0,
+        "peak": 0
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 0,
+        "codes_over_two_total": 0,
+        "peak": 0
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 0,
+        "codes_over_two_total": 0,
+        "peak": 0
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 0,
+        "codes_over_two_total": 0,
+        "peak": 0
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 39,
+        "codes_over_two_total": 1468,
+        "peak": 67
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 211,
+        "codes_over_two_total": 9802,
+        "peak": 69
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 43,
+        "codes_over_two_total": 3104,
+        "peak": 129
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 212,
+        "codes_over_two_total": 20303,
+        "peak": 133
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 43,
+        "codes_over_two_total": 3336,
+        "peak": 137
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 215,
+        "codes_over_two_total": 21835,
+        "peak": 144
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 39,
+        "codes_over_two_total": 3289,
+        "peak": 138
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 216,
+        "codes_over_two_total": 21945,
+        "peak": 145
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 42,
+        "codes_over_two_total": 3379,
+        "peak": 138
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 210,
+        "codes_over_two_total": 21866,
+        "peak": 142
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 61,
+        "codes_over_two_total": 3513,
+        "peak": 138
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 333,
+        "codes_over_two_total": 22534,
+        "peak": 139
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 61,
+        "codes_over_two_total": 4627,
+        "peak": 135
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 320,
+        "codes_over_two_total": 29782,
+        "peak": 138
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 58,
+        "codes_over_two_total": 5117,
+        "peak": 135
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 324,
+        "codes_over_two_total": 33903,
+        "peak": 147
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 64,
+        "codes_over_two_total": 5259,
+        "peak": 138
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 339,
+        "codes_over_two_total": 35403,
+        "peak": 139
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 66,
+        "codes_over_two_total": 5475,
+        "peak": 137
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 342,
+        "codes_over_two_total": 35955,
+        "peak": 140
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 66,
+        "codes_over_two_total": 5381,
+        "peak": 135
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 345,
+        "codes_over_two_total": 35680,
+        "peak": 137
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 65,
+        "codes_over_two_total": 4636,
+        "peak": 129
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 349,
+        "codes_over_two_total": 31379,
+        "peak": 130
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 64,
+        "codes_over_two_total": 3519,
+        "peak": 129
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 353,
+        "codes_over_two_total": 23851,
+        "peak": 131
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 59,
+        "codes_over_two_total": 2212,
+        "peak": 129
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 344,
+        "codes_over_two_total": 14958,
+        "peak": 131
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 24,
+        "codes_over_two_total": 1924,
+        "peak": 129
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 128,
+        "codes_over_two_total": 13134,
+        "peak": 131
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 26,
+        "codes_over_two_total": 1906,
+        "peak": 127
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 132,
+        "codes_over_two_total": 13288,
+        "peak": 131
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 23,
+        "codes_over_two_total": 1620,
+        "peak": 108
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 131,
+        "codes_over_two_total": 11410,
+        "peak": 113
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 26,
+        "codes_over_two_total": 995,
+        "peak": 71
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 131,
+        "codes_over_two_total": 7331,
+        "peak": 74
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 24,
+        "codes_over_two_total": 252,
+        "peak": 21
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 134,
+        "codes_over_two_total": 1995,
+        "peak": 23
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 0,
+        "codes_over_two_total": 0,
+        "peak": 0
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 0,
+        "codes_over_two_total": 0,
+        "peak": 0
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 0,
+        "codes_over_two_total": 0,
+        "peak": 0
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 0,
+        "codes_over_two_total": 0,
+        "peak": 0
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 0,
+        "codes_over_two_total": 0,
+        "peak": 0
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 0,
+        "codes_over_two_total": 0,
+        "peak": 0
+      }
+    },
+    {
+      "wall-player-eye": {
+        "pixels_changed": 0,
+        "codes_over_two_total": 0,
+        "peak": 0
+      },
+      "wall-fit-detail": {
+        "pixels_changed": 0,
+        "codes_over_two_total": 0,
+        "peak": 0
+      }
+    }
+  ],
+  "actual_source_receiver_triangles": 53848,
+  "actual_behind_wall_opaque_negatives": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "eligible_opaque": 488,
+  "blocked_opaque": 488,
+  "actual_scene_source_capture_sha256": "e994bd56db3333f3c524f5df4b0ff839e936e54e19889b3930d54f0f1fd366ce",
+  "raw_source_replay_sha256": "8e69b120ca36536cf666763eed913532d490630c39991e90ba63145e7dbf4856"
+}

@@ -1,0 +1,71 @@
+{
+  "actual_grounded_ticks": 492,
+  "actual_native_triangle_counts": {
+    "Far": {
+      "CoverFace": 116,
+      "LeafRelief": 2032,
+      "OuterCasting": 264,
+      "ReceiverCastSlab": 2580,
+      "ReceiverWalkJoint": 36,
+      "SeatCast": 164
+    },
+    "Near": {
+      "CoverFace": 276,
+      "LeafRelief": 3440,
+      "OuterCasting": 616,
+      "ReceiverCastSlab": 7922,
+      "ReceiverWalkJoint": 36,
+      "SeatCast": 388
+    }
+  },
+  "actual_original_controller": [
+    {
+      "actual_advance_m": 7.89999771118164,
+      "direction": 1.0,
+      "grounded": 123,
+      "lane": 1.1,
+      "max_lateral": 0.0000000238418578213384,
+      "ticks": 123,
+      "walls": 0
+    },
+    {
+      "actual_advance_m": 7.89999771118164,
+      "direction": -1.0,
+      "grounded": 123,
+      "lane": 1.1,
+      "max_lateral": 0.0000000238418578213384,
+      "ticks": 123,
+      "walls": 0
+    },
+    {
+      "actual_advance_m": 7.89999771118164,
+      "direction": 1.0,
+      "grounded": 123,
+      "lane": -2.0,
+      "max_lateral": 0.0,
+      "ticks": 123,
+      "walls": 0
+    },
+    {
+      "actual_advance_m": 7.89999771118164,
+      "direction": -1.0,
+      "grounded": 123,
+      "lane": -2.0,
+      "max_lateral": 0.0,
+      "ticks": 123,
+      "walls": 0
+    }
+  ],
+  "actual_original_physical_grade_stations": 891,
+  "actual_outside_negative_controls": 4,
+  "actual_physical_controller_ticks": 492,
+  "actual_raised_leaf_unchanged_controller_grade_samples": 44,
+  "actual_stock_mate_seam_pairs": 22,
+  "actual_unique_shared_PBR_maps": 9,
+  "engine": "4.8-stable (official)",
+  "failures": [],
+  "max_actual_physics_grade_error_m": 0.0000000357627868707855,
+  "passed": 1126,
+  "scope": "Actual Godot native mesh/import/physics only. Real recess, relief and mating contacts independently verified on actual emitted GLBs, original walk proxy intentionally preserved. No GPU/gameplay/performance or real equipment claim.",
+  "status": "PASS"
+}
