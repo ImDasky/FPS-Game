@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "scope": "Verified new candidate coverage only; no final acceptance",
-  "as_of": "2026-12-30T19:39Z",
-  "actual_distinct_new_drafts": 88,
+  "as_of": "2026-12-30T19:42Z",
+  "actual_distinct_new_drafts": 93,
   "actual_drafts_with_revision_required": 5,
   "additional_fully_accepted": 0,
   "additional_integrated": 0,
@@ -13781,6 +13781,1003 @@
       "actual_scope": "91/91 actual native twice, 326 actual source joins, 244 closed component records; initial pad-only test missed rear edges, expanded 87/91 true interference retained, corrected by physical rear lip source geometry. Specific actual D-SIDEWALK003 and Ridgemere source placements only; inert decorative prop.",
       "source_provenance": "Exact original authored Fenside material body roles and original ground/wall source, no donor copy.",
       "final_gate_status": "HELD: actual visual/whole quality/profile/full receiver and final acceptance; no functional equipment.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "A-STAIR_LANDING-002",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "65d9a85f3cbd79346c8330d7563707f70b7c71b5",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-002/r1-first-pass-harthfordwideexteriorstoop/native/PF_URB_HarthfordWideExteriorStoop_002.tscn",
+          "sha": "b494033695ab3009905998cd0dcc6609b7e79b97",
+          "bytes": 2479
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-002/r1-first-pass-harthfordwideexteriorstoop/native/SM_URB_HarthfordWideExteriorStoopCore_002.obj",
+          "sha": "49125543ba064a0054db152389dd33a3a43110e3",
+          "bytes": 3361
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-002/r1-first-pass-harthfordwideexteriorstoop/native/SM_URB_HarthfordWideExteriorStoopCore_002.obj.import",
+          "sha": "3be4646aa09f6161ab8cefbe61f3397e51609254",
+          "bytes": 938
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-002/r1-first-pass-harthfordwideexteriorstoop/native/SM_URB_HarthfordWideExteriorStoopFar_002.obj",
+          "sha": "87c4156aaf70a2091f5e782356d61e1926d27db7",
+          "bytes": 20334
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-002/r1-first-pass-harthfordwideexteriorstoop/native/SM_URB_HarthfordWideExteriorStoopFar_002.obj.import",
+          "sha": "6856cd3b0ba30d1b951bb023e0d2905456b0c22b",
+          "bytes": 933
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-002/r1-first-pass-harthfordwideexteriorstoop/native/SM_URB_HarthfordWideExteriorStoopNear_002.obj",
+          "sha": "c65c3b0460174df372b365a484bab296f1c63fa0",
+          "bytes": 92132
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-002/r1-first-pass-harthfordwideexteriorstoop/native/SM_URB_HarthfordWideExteriorStoopNear_002.obj.import",
+          "sha": "24d1c814dc48a32c2d2ec829141a92b6c1a23c01",
+          "bytes": 938
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-002/r1-first-pass-harthfordwideexteriorstoop/native/geometry.json",
+          "sha": "7c9eed9c233eaf62a7fc7d136d38787419bc8eb8",
+          "bytes": 9258
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/README.md",
+          "sha": "daf7ae73ec1ea24e14cd0329f5904be09b3f3210",
+          "bytes": 2387
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/actual-native-rail-collision.json",
+          "sha": "90ef17a1c6ba103b6e5d0005067d3e04f17e55a6",
+          "bytes": 804
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/actual-native-rail-collision.log",
+          "sha": "d9db3ae1f456c366fafdbfd453872d39e10f3ea8",
+          "bytes": 835
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/actual-native-source-sidecar-pins.json",
+          "sha": "cabe2cad39caa8ae729fa5d1d9586da2045825ac",
+          "bytes": 12740
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/family-draft-disposition.json",
+          "sha": "b1284cb68f1efa6f11b0d5910db1f4e656c6b4db",
+          "bytes": 24264
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/generation.log",
+          "sha": "c587d189c1737d8b22b5e63daa4c17de07d1f2f8",
+          "bytes": 610
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-family-a-timing.json",
+          "sha": "9cf784b37bc07419440added7b85fdb2239cc905",
+          "bytes": 43
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-family-a.json",
+          "sha": "c54959cefbb0a51f11c40688db7e2834614f4603",
+          "bytes": 117740
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-family-a.log",
+          "sha": "e22782ba8b66cc988ab1590c699f30600eea1f43",
+          "bytes": 101
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-family-b.log",
+          "sha": "e22782ba8b66cc988ab1590c699f30600eea1f43",
+          "bytes": 101
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-family-import-timing.json",
+          "sha": "c32cd3db452715410df6caa9c3319b785f72754a",
+          "bytes": 42
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-family-import.log",
+          "sha": "2bb991db54e9b982b2847a6c7ab8e0c5aaf95389",
+          "bytes": 4614
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-repeat-timing.json",
+          "sha": "316e1c2210db6385d116a657ff45c461e4f96084",
+          "bytes": 282
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/original-actual-floor-controller-preflight.json",
+          "sha": "b83771e66f0102b830fe2db8b1927988f9882d8b",
+          "bytes": 672
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/original-floor-cold-import.log",
+          "sha": "862c56a7ba2cb67915343a3557710ce3d2d32d43",
+          "bytes": 4098
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/fixtures/PF_StairFamilyActualFloorFixture.tscn",
+          "sha": "4efa610491aa135406780a9cbd69a759a8fe456b",
+          "bytes": 1955
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/fixtures/build_actual_rail_collision.gd",
+          "sha": "7d092e61865c29a58aa26d2ba0a8e5afbb46f61e",
+          "bytes": 818
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/fixtures/preflight_actual_floor_player.gd",
+          "sha": "f0b8ea2ca3f8d8846d69a7c17eddbb2d8cb40d06",
+          "bytes": 2249
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/fixtures/verify_stair_family.gd",
+          "sha": "f3b207042556ae01e87361cadcac9eb09eb90df0",
+          "bytes": 12173
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/source/build_stair_family.py",
+          "sha": "9bfca61fd96a9959ed19e6a34de1e6e3012fee6a",
+          "bytes": 9846
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/source/exact-original-floor-player-material-lock.json",
+          "sha": "db844e5fd940dd9b72a7f842fd2de5bc45113c7b",
+          "bytes": 3195
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/source/finalize_actual_stair_sidecars.py",
+          "sha": "ef5ae904cdcc76dac630982a159e8946c88e90f3",
+          "bytes": 1482
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/source/stage_stair_family.py",
+          "sha": "c343be839ea35776be9d46d1b99aebda0a741835",
+          "bytes": 2631
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/source/stair-family-recipe.json",
+          "sha": "8eaa86ee16abffd240d8625c81b9cc07a7202802",
+          "bytes": 2778
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/01/A-STAIR_LANDING-002/r1-first-pass-harthfordwideexteriorstoop/native/PF_URB_HarthfordWideExteriorStoop_002.tscn",
+        "work/map001/assets/01/A-STAIR_LANDING-002/r1-first-pass-harthfordwideexteriorstoop/native/SM_URB_HarthfordWideExteriorStoopCore_002.obj",
+        "work/map001/assets/01/A-STAIR_LANDING-002/r1-first-pass-harthfordwideexteriorstoop/native/SM_URB_HarthfordWideExteriorStoopFar_002.obj",
+        "work/map001/assets/01/A-STAIR_LANDING-002/r1-first-pass-harthfordwideexteriorstoop/native/SM_URB_HarthfordWideExteriorStoopNear_002.obj",
+        "work/map001/assets/01/A-STAIR_LANDING-002/r1-first-pass-harthfordwideexteriorstoop/native/geometry.json",
+        "work/map001/supplemental/architecture/stair-family-pilot-001/source/build_stair_family.py",
+        "work/map001/supplemental/architecture/stair-family-pilot-001/source/exact-original-floor-player-material-lock.json",
+        "work/map001/supplemental/architecture/stair-family-pilot-001/source/finalize_actual_stair_sidecars.py",
+        "work/map001/supplemental/architecture/stair-family-pilot-001/source/stage_stair_family.py",
+        "work/map001/supplemental/architecture/stair-family-pilot-001/source/stair-family-recipe.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/01/A-STAIR_LANDING-002/r1-first-pass-harthfordwideexteriorstoop/native/PF_URB_HarthfordWideExteriorStoop_002.tscn",
+        "work/map001/assets/01/A-STAIR_LANDING-002/r1-first-pass-harthfordwideexteriorstoop/native/SM_URB_HarthfordWideExteriorStoopCore_002.obj",
+        "work/map001/assets/01/A-STAIR_LANDING-002/r1-first-pass-harthfordwideexteriorstoop/native/SM_URB_HarthfordWideExteriorStoopFar_002.obj",
+        "work/map001/assets/01/A-STAIR_LANDING-002/r1-first-pass-harthfordwideexteriorstoop/native/SM_URB_HarthfordWideExteriorStoopNear_002.obj"
+      ],
+      "validation_proof": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-family-a.json",
+      "actual_scope": "594/594 actual native twice; unchanged original player controller eight tested legs all grounded; actual wrong direct visible riser blocked, true separate nominal walk collider vs visible source approximation max66.8mm. Scoped detached game test, no live map/multiplayer or real structural engineering.",
+      "source_provenance": "Exact original Harecroft cast floor receiver and unchanged project original controller native source; registered stock materials.",
+      "final_gate_status": "HELD: actual final visual, profiling, independent full rubric and applicable functional/game integration gates.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "A-STAIR_LANDING-003",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "65d9a85f3cbd79346c8330d7563707f70b7c71b5",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/COL_URB_BramwellStraightResidentialFlightActualDecorativeRail_003.tres",
+          "sha": "897f44b6e74d54425b81439b614e5f053e10adbd",
+          "bytes": 59404
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/PF_URB_BramwellStraightResidentialFlight_003.tscn",
+          "sha": "98a5d864b7cb92add9fc682a10c7d91aa276bf68",
+          "bytes": 3171
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/SM_URB_BramwellStraightResidentialFlightCore_003.obj",
+          "sha": "85e5630da9e77a75b8f9be0c9ac2a658b214e9d1",
+          "bytes": 10238
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/SM_URB_BramwellStraightResidentialFlightCore_003.obj.import",
+          "sha": "f51f0a55a83c1ad5ede4e6f5fcf857a3e726247c",
+          "bytes": 979
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/SM_URB_BramwellStraightResidentialFlightFar_003.obj",
+          "sha": "7f3c1077121c82b69439d14e4f2cfa3273baac55",
+          "bytes": 61844
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/SM_URB_BramwellStraightResidentialFlightFar_003.obj.import",
+          "sha": "d4ceff733904408bbc4ea0aca8a5fca6e72b9a7e",
+          "bytes": 975
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/SM_URB_BramwellStraightResidentialFlightNear_003.obj",
+          "sha": "15ba55fafcf757b89cb0fdc6bec5920797797d4d",
+          "bytes": 225557
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/SM_URB_BramwellStraightResidentialFlightNear_003.obj.import",
+          "sha": "da6661869bf60416bf3ecf9e155367711ac9bb91",
+          "bytes": 980
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/SM_URB_BramwellStraightResidentialFlightRail_003.obj",
+          "sha": "f9803f077cb63f4ece58a5f5e402d6c529744362",
+          "bytes": 32786
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/SM_URB_BramwellStraightResidentialFlightRail_003.obj.import",
+          "sha": "a598b973b9b84fa75698d96c7f34aaaddcbcc52c",
+          "bytes": 980
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/geometry.json",
+          "sha": "415f7a3e8154791a4bd775fddc7f42c390404d8d",
+          "bytes": 29590
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/README.md",
+          "sha": "daf7ae73ec1ea24e14cd0329f5904be09b3f3210",
+          "bytes": 2387
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/actual-native-rail-collision.json",
+          "sha": "90ef17a1c6ba103b6e5d0005067d3e04f17e55a6",
+          "bytes": 804
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/actual-native-rail-collision.log",
+          "sha": "d9db3ae1f456c366fafdbfd453872d39e10f3ea8",
+          "bytes": 835
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/actual-native-source-sidecar-pins.json",
+          "sha": "cabe2cad39caa8ae729fa5d1d9586da2045825ac",
+          "bytes": 12740
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/family-draft-disposition.json",
+          "sha": "b1284cb68f1efa6f11b0d5910db1f4e656c6b4db",
+          "bytes": 24264
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/generation.log",
+          "sha": "c587d189c1737d8b22b5e63daa4c17de07d1f2f8",
+          "bytes": 610
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-family-a-timing.json",
+          "sha": "9cf784b37bc07419440added7b85fdb2239cc905",
+          "bytes": 43
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-family-a.json",
+          "sha": "c54959cefbb0a51f11c40688db7e2834614f4603",
+          "bytes": 117740
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-family-a.log",
+          "sha": "e22782ba8b66cc988ab1590c699f30600eea1f43",
+          "bytes": 101
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-family-b.log",
+          "sha": "e22782ba8b66cc988ab1590c699f30600eea1f43",
+          "bytes": 101
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-family-import-timing.json",
+          "sha": "c32cd3db452715410df6caa9c3319b785f72754a",
+          "bytes": 42
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-family-import.log",
+          "sha": "2bb991db54e9b982b2847a6c7ab8e0c5aaf95389",
+          "bytes": 4614
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-repeat-timing.json",
+          "sha": "316e1c2210db6385d116a657ff45c461e4f96084",
+          "bytes": 282
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/original-actual-floor-controller-preflight.json",
+          "sha": "b83771e66f0102b830fe2db8b1927988f9882d8b",
+          "bytes": 672
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/original-floor-cold-import.log",
+          "sha": "862c56a7ba2cb67915343a3557710ce3d2d32d43",
+          "bytes": 4098
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/fixtures/PF_StairFamilyActualFloorFixture.tscn",
+          "sha": "4efa610491aa135406780a9cbd69a759a8fe456b",
+          "bytes": 1955
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/fixtures/build_actual_rail_collision.gd",
+          "sha": "7d092e61865c29a58aa26d2ba0a8e5afbb46f61e",
+          "bytes": 818
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/fixtures/preflight_actual_floor_player.gd",
+          "sha": "f0b8ea2ca3f8d8846d69a7c17eddbb2d8cb40d06",
+          "bytes": 2249
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/fixtures/verify_stair_family.gd",
+          "sha": "f3b207042556ae01e87361cadcac9eb09eb90df0",
+          "bytes": 12173
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/source/build_stair_family.py",
+          "sha": "9bfca61fd96a9959ed19e6a34de1e6e3012fee6a",
+          "bytes": 9846
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/source/exact-original-floor-player-material-lock.json",
+          "sha": "db844e5fd940dd9b72a7f842fd2de5bc45113c7b",
+          "bytes": 3195
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/source/finalize_actual_stair_sidecars.py",
+          "sha": "ef5ae904cdcc76dac630982a159e8946c88e90f3",
+          "bytes": 1482
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/source/stage_stair_family.py",
+          "sha": "c343be839ea35776be9d46d1b99aebda0a741835",
+          "bytes": 2631
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/source/stair-family-recipe.json",
+          "sha": "8eaa86ee16abffd240d8625c81b9cc07a7202802",
+          "bytes": 2778
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/COL_URB_BramwellStraightResidentialFlightActualDecorativeRail_003.tres",
+        "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/PF_URB_BramwellStraightResidentialFlight_003.tscn",
+        "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/SM_URB_BramwellStraightResidentialFlightCore_003.obj",
+        "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/SM_URB_BramwellStraightResidentialFlightFar_003.obj",
+        "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/SM_URB_BramwellStraightResidentialFlightNear_003.obj",
+        "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/SM_URB_BramwellStraightResidentialFlightRail_003.obj",
+        "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/geometry.json",
+        "work/map001/supplemental/architecture/stair-family-pilot-001/source/build_stair_family.py",
+        "work/map001/supplemental/architecture/stair-family-pilot-001/source/exact-original-floor-player-material-lock.json",
+        "work/map001/supplemental/architecture/stair-family-pilot-001/source/finalize_actual_stair_sidecars.py",
+        "work/map001/supplemental/architecture/stair-family-pilot-001/source/stage_stair_family.py",
+        "work/map001/supplemental/architecture/stair-family-pilot-001/source/stair-family-recipe.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/COL_URB_BramwellStraightResidentialFlightActualDecorativeRail_003.tres",
+        "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/PF_URB_BramwellStraightResidentialFlight_003.tscn",
+        "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/SM_URB_BramwellStraightResidentialFlightCore_003.obj",
+        "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/SM_URB_BramwellStraightResidentialFlightFar_003.obj",
+        "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/SM_URB_BramwellStraightResidentialFlightNear_003.obj",
+        "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/SM_URB_BramwellStraightResidentialFlightRail_003.obj"
+      ],
+      "validation_proof": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-family-a.json",
+      "actual_scope": "594/594 actual native twice; unchanged original player controller eight tested legs all grounded; actual wrong direct visible riser blocked, true separate nominal walk collider vs visible source approximation max66.8mm. Scoped detached game test, no live map/multiplayer or real structural engineering.",
+      "source_provenance": "Exact original Harecroft cast floor receiver and unchanged project original controller native source; registered stock materials.",
+      "final_gate_status": "HELD: actual final visual, profiling, independent full rubric and applicable functional/game integration gates.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "A-STAIR_LANDING-004",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "65d9a85f3cbd79346c8330d7563707f70b7c71b5",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/COL_URB_TernfordQuarterTurnMezzanineActualDecorativeRail_004.tres",
+          "sha": "0e7038043e85e643a97f00f43405512cf19aac9b",
+          "bytes": 98112
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/PF_URB_TernfordQuarterTurnMezzanine_004.tscn",
+          "sha": "3521f27bddac3c384754c3830dd9d04a20b17d80",
+          "bytes": 4313
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/SM_URB_TernfordQuarterTurnMezzanineCore_004.obj",
+          "sha": "0c8b6b367a3c493ab30074ba793ef12cbbf4d817",
+          "bytes": 7929
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/SM_URB_TernfordQuarterTurnMezzanineCore_004.obj.import",
+          "sha": "33e53f133ea9083ef19da5d15f41e26387f344f6",
+          "bytes": 950
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/SM_URB_TernfordQuarterTurnMezzanineFar_004.obj",
+          "sha": "484f66c6454f0a46c73d4d37156d99e95fd5c854",
+          "bytes": 48451
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/SM_URB_TernfordQuarterTurnMezzanineFar_004.obj.import",
+          "sha": "caa461083515133a748a5c85729c9ae1e4bf49af",
+          "bytes": 945
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/SM_URB_TernfordQuarterTurnMezzanineNear_004.obj",
+          "sha": "09e219cdac045dc9e4ee06f256710fbbce67b9c6",
+          "bytes": 194059
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/SM_URB_TernfordQuarterTurnMezzanineNear_004.obj.import",
+          "sha": "6c0dcc74dae88321a421f66effdcf9ac180bab34",
+          "bytes": 949
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/SM_URB_TernfordQuarterTurnMezzanineRail_004.obj",
+          "sha": "43c897a9b6ee224a4887f7f79e59492e47178458",
+          "bytes": 51272
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/SM_URB_TernfordQuarterTurnMezzanineRail_004.obj.import",
+          "sha": "7950f89b5d3e5def1467b7facb10cd5e17a10b97",
+          "bytes": 950
+        },
+        {
+          "path": "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/geometry.json",
+          "sha": "57d60d7a16151589ff0d0f08067c45655d0ed805",
+          "bytes": 30928
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/README.md",
+          "sha": "daf7ae73ec1ea24e14cd0329f5904be09b3f3210",
+          "bytes": 2387
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/actual-native-rail-collision.json",
+          "sha": "90ef17a1c6ba103b6e5d0005067d3e04f17e55a6",
+          "bytes": 804
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/actual-native-rail-collision.log",
+          "sha": "d9db3ae1f456c366fafdbfd453872d39e10f3ea8",
+          "bytes": 835
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/actual-native-source-sidecar-pins.json",
+          "sha": "cabe2cad39caa8ae729fa5d1d9586da2045825ac",
+          "bytes": 12740
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/family-draft-disposition.json",
+          "sha": "b1284cb68f1efa6f11b0d5910db1f4e656c6b4db",
+          "bytes": 24264
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/generation.log",
+          "sha": "c587d189c1737d8b22b5e63daa4c17de07d1f2f8",
+          "bytes": 610
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-family-a-timing.json",
+          "sha": "9cf784b37bc07419440added7b85fdb2239cc905",
+          "bytes": 43
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-family-a.json",
+          "sha": "c54959cefbb0a51f11c40688db7e2834614f4603",
+          "bytes": 117740
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-family-a.log",
+          "sha": "e22782ba8b66cc988ab1590c699f30600eea1f43",
+          "bytes": 101
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-family-b.log",
+          "sha": "e22782ba8b66cc988ab1590c699f30600eea1f43",
+          "bytes": 101
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-family-import-timing.json",
+          "sha": "c32cd3db452715410df6caa9c3319b785f72754a",
+          "bytes": 42
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-family-import.log",
+          "sha": "2bb991db54e9b982b2847a6c7ab8e0c5aaf95389",
+          "bytes": 4614
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-repeat-timing.json",
+          "sha": "316e1c2210db6385d116a657ff45c461e4f96084",
+          "bytes": 282
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/original-actual-floor-controller-preflight.json",
+          "sha": "b83771e66f0102b830fe2db8b1927988f9882d8b",
+          "bytes": 672
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/original-floor-cold-import.log",
+          "sha": "862c56a7ba2cb67915343a3557710ce3d2d32d43",
+          "bytes": 4098
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/fixtures/PF_StairFamilyActualFloorFixture.tscn",
+          "sha": "4efa610491aa135406780a9cbd69a759a8fe456b",
+          "bytes": 1955
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/fixtures/build_actual_rail_collision.gd",
+          "sha": "7d092e61865c29a58aa26d2ba0a8e5afbb46f61e",
+          "bytes": 818
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/fixtures/preflight_actual_floor_player.gd",
+          "sha": "f0b8ea2ca3f8d8846d69a7c17eddbb2d8cb40d06",
+          "bytes": 2249
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/fixtures/verify_stair_family.gd",
+          "sha": "f3b207042556ae01e87361cadcac9eb09eb90df0",
+          "bytes": 12173
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/source/build_stair_family.py",
+          "sha": "9bfca61fd96a9959ed19e6a34de1e6e3012fee6a",
+          "bytes": 9846
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/source/exact-original-floor-player-material-lock.json",
+          "sha": "db844e5fd940dd9b72a7f842fd2de5bc45113c7b",
+          "bytes": 3195
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/source/finalize_actual_stair_sidecars.py",
+          "sha": "ef5ae904cdcc76dac630982a159e8946c88e90f3",
+          "bytes": 1482
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/source/stage_stair_family.py",
+          "sha": "c343be839ea35776be9d46d1b99aebda0a741835",
+          "bytes": 2631
+        },
+        {
+          "path": "work/map001/supplemental/architecture/stair-family-pilot-001/source/stair-family-recipe.json",
+          "sha": "8eaa86ee16abffd240d8625c81b9cc07a7202802",
+          "bytes": 2778
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/COL_URB_TernfordQuarterTurnMezzanineActualDecorativeRail_004.tres",
+        "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/PF_URB_TernfordQuarterTurnMezzanine_004.tscn",
+        "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/SM_URB_TernfordQuarterTurnMezzanineCore_004.obj",
+        "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/SM_URB_TernfordQuarterTurnMezzanineFar_004.obj",
+        "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/SM_URB_TernfordQuarterTurnMezzanineNear_004.obj",
+        "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/SM_URB_TernfordQuarterTurnMezzanineRail_004.obj",
+        "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/geometry.json",
+        "work/map001/supplemental/architecture/stair-family-pilot-001/source/build_stair_family.py",
+        "work/map001/supplemental/architecture/stair-family-pilot-001/source/exact-original-floor-player-material-lock.json",
+        "work/map001/supplemental/architecture/stair-family-pilot-001/source/finalize_actual_stair_sidecars.py",
+        "work/map001/supplemental/architecture/stair-family-pilot-001/source/stage_stair_family.py",
+        "work/map001/supplemental/architecture/stair-family-pilot-001/source/stair-family-recipe.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/COL_URB_TernfordQuarterTurnMezzanineActualDecorativeRail_004.tres",
+        "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/PF_URB_TernfordQuarterTurnMezzanine_004.tscn",
+        "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/SM_URB_TernfordQuarterTurnMezzanineCore_004.obj",
+        "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/SM_URB_TernfordQuarterTurnMezzanineFar_004.obj",
+        "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/SM_URB_TernfordQuarterTurnMezzanineNear_004.obj",
+        "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/SM_URB_TernfordQuarterTurnMezzanineRail_004.obj"
+      ],
+      "validation_proof": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-family-a.json",
+      "actual_scope": "594/594 actual native twice; unchanged original player controller eight tested legs all grounded; actual wrong direct visible riser blocked, true separate nominal walk collider vs visible source approximation max66.8mm. Scoped detached game test, no live map/multiplayer or real structural engineering.",
+      "source_provenance": "Exact original Harecroft cast floor receiver and unchanged project original controller native source; registered stock materials.",
+      "final_gate_status": "HELD: actual final visual, profiling, independent full rubric and applicable functional/game integration gates.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "D-GATE-003",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "65d9a85f3cbd79346c8330d7563707f70b7c71b5",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/05/D-GATE-003/draft-r1/D-GATE-003-draft-registry-candidate.json",
+          "sha": "aca5077e27d7ddd3a9ab93bbcfe6930e75450025",
+          "bytes": 5235
+        },
+        {
+          "path": "work/map001/assets/05/D-GATE-003/draft-r1/native/PF_URB_WillowbankSplayedGardenWing.tscn",
+          "sha": "267147ee583ee685c9c80d3e789a38519939acfc",
+          "bytes": 240
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/README.md",
+          "sha": "53531552aa956d263ad0944b900f5640e9abceac",
+          "bytes": 3329
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/actual-initial-final-index-optimization-comparison.json",
+          "sha": "58b3631dea90dc4ba7a452d1a8cabb4f802469ec",
+          "bytes": 4737
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/actual-native-exact-compaction-witness.json",
+          "sha": "31e134756b52cf69b1d097fa135ae05c8a4153d7",
+          "bytes": 3666
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/actual-native-exact-compaction-witness.log",
+          "sha": "507e8cd681a12d47136bfa9aec714befd400a1bb",
+          "bytes": 3094
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/actual-native-index-redundancy-diagnostic.json",
+          "sha": "c6b5e2f305ccbe6c8f7a9f1d954e2c9946faa1ba",
+          "bytes": 1411
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/actual-native-index-redundancy-diagnostic.log",
+          "sha": "c523b438f688160aa3f6815e31f11d0fcd4475ff",
+          "bytes": 1337
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/actual-native-ornamental-gate-report.json",
+          "sha": "883f0a906e1e7b45ceb99762ca65e8b0dd6e947a",
+          "bytes": 9473
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/fresh-archive-native-replay-receipt.json",
+          "sha": "e8e93a64fabe2bcf20da501e3b0a149e60aa8d0e",
+          "bytes": 1017
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/native-ornamental-gate-run1.log",
+          "sha": "fe864bbf85e2964bec93f892da551d4a5f536406",
+          "bytes": 319
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/native-ornamental-gate-run2-exact-raw.log",
+          "sha": "1967405b6702223cec7a0a627893450bc1d1a64b",
+          "bytes": 132
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/native-raw-mesh-api-inspection.log",
+          "sha": "926cd99e55e6afea5deb33bff3363a288ebd3f88",
+          "bytes": 2156
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/native-raw-mesh-surface-inspection.log",
+          "sha": "1bf8117e68c13c7904ab5198b6e6f6b214050cfe",
+          "bytes": 1822
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/native-serialized-surface-inspection.log",
+          "sha": "4ff015ab7cf9d7d4fdf6529dc4f07cb2fcb23f25",
+          "bytes": 621
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/rejected-decoded-reencode-compaction-source.gd.txt",
+          "sha": "7571e8907b2207f9c3e4ba52e14a83710682ac1f",
+          "bytes": 9096
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/rejected-decoded-reencode-compaction-witness.json",
+          "sha": "74cd626f365a0cff7f757760ce45ebd79fcce1c2",
+          "bytes": 2764
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/rejected-decoded-reencode-compaction-witness.log",
+          "sha": "c1a184e4f935912153e596375450284367905b81",
+          "bytes": 1852
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/rejected-original-indexed-native-report.json",
+          "sha": "be06cfaf5e1de21e8592fa4513f422494ddfef8e",
+          "bytes": 9673
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/rejected-original-indexed-source.gd.txt",
+          "sha": "72ba331505dfed1c784dcd639410c94f71f2b638",
+          "bytes": 6082
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/unique-draft-members.json",
+          "sha": "afb45f0dffbfb2988adcad0c32158898d0cb5d21",
+          "bytes": 6094
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/production/native-install-map.json",
+          "sha": "692a960aefbdf2c82a0efd2e5caf9f5147fb9eb8",
+          "bytes": 1574
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/source/exact-existing-fence-helper-material-receiver-pins.json",
+          "sha": "504ad5b761afa5497a196e156ff7f9948c15f89d",
+          "bytes": 9142
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/source/exact-live-backlog-snapshot-and-brief.json",
+          "sha": "58cdfa89bd976614329c35c6b0f53467eb56ad91",
+          "bytes": 5907
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/source/ornamental_gate_family.gd",
+          "sha": "9d539474a46e9618fa6ff913bcad182aa27184d7",
+          "bytes": 12426
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/source/predeclared-native-ornamental-gate-draft-gates.json",
+          "sha": "a7ce498de760bb5e68c44a26a410f6e105eca116",
+          "bytes": 1398
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/tests/diagnose_exact_native_index_redundancy.gd",
+          "sha": "b1d6b39dfe4232086f438dbc3f3a5038923a408e",
+          "bytes": 1355
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/tests/inspect_native_raw_mesh_api.gd",
+          "sha": "d4361800ed6a5bf846985cf12d1d48154ab3b63d",
+          "bytes": 237
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/tests/inspect_native_raw_mesh_surface.gd",
+          "sha": "640d34e8a562b63ec5fc46be375889a39e7f6bec",
+          "bytes": 1281
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/tests/inspect_native_serialized_surface_shape.gd",
+          "sha": "f980545cc4ca0afca45046db05bb8d40243afc96",
+          "bytes": 950
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/tests/verify_exact_native_semantic_compaction.gd",
+          "sha": "68f3a3490b86b0bf672f109ffc55fe1243f4718b",
+          "bytes": 926
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/tests/verify_native_ornamental_gates.gd",
+          "sha": "7e454c7ac41184181d6c5c25cb19d37dd2a83f91",
+          "bytes": 10948
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/05/D-GATE-003/draft-r1/native/PF_URB_WillowbankSplayedGardenWing.tscn",
+        "work/map001/production/families/CivicOrnamentalGateDrafts001/source/exact-existing-fence-helper-material-receiver-pins.json",
+        "work/map001/production/families/CivicOrnamentalGateDrafts001/source/exact-live-backlog-snapshot-and-brief.json",
+        "work/map001/production/families/CivicOrnamentalGateDrafts001/source/ornamental_gate_family.gd",
+        "work/map001/production/families/CivicOrnamentalGateDrafts001/source/predeclared-native-ornamental-gate-draft-gates.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/05/D-GATE-003/draft-r1/native/PF_URB_WillowbankSplayedGardenWing.tscn"
+      ],
+      "validation_proof": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/actual-native-ornamental-gate-report.json",
+      "actual_scope": "Actual original strict698/700 memory failure retained, decoded reencode exactness failures retained. Guarded same-version actual encoded row compaction 21,888 corners byte-equivalent raw+decoded full attributes, original tests now700/700 twice; exact physical grade and original controller. Static inert decorative art.",
+      "source_provenance": "Exact prior shared native fence geometry helper,19 actual original raw source pins, original sidewalk stock. No new donor.",
+      "final_gate_status": "HELD: actual final visual, profiling, independent full rubric and applicable functional/game integration gates.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "D-GATE-004",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "65d9a85f3cbd79346c8330d7563707f70b7c71b5",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/05/D-GATE-004/draft-r1/D-GATE-004-draft-registry-candidate.json",
+          "sha": "ab389be978c88da068caab47195e8bd44cffae42",
+          "bytes": 5477
+        },
+        {
+          "path": "work/map001/assets/05/D-GATE-004/draft-r1/native/PF_URB_FarnleyDoubleArchScreen.tscn",
+          "sha": "d09fc6fa1d2d2a30dcdfcec110d0e630fa5d98be",
+          "bytes": 236
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/README.md",
+          "sha": "53531552aa956d263ad0944b900f5640e9abceac",
+          "bytes": 3329
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/actual-initial-final-index-optimization-comparison.json",
+          "sha": "58b3631dea90dc4ba7a452d1a8cabb4f802469ec",
+          "bytes": 4737
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/actual-native-exact-compaction-witness.json",
+          "sha": "31e134756b52cf69b1d097fa135ae05c8a4153d7",
+          "bytes": 3666
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/actual-native-exact-compaction-witness.log",
+          "sha": "507e8cd681a12d47136bfa9aec714befd400a1bb",
+          "bytes": 3094
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/actual-native-index-redundancy-diagnostic.json",
+          "sha": "c6b5e2f305ccbe6c8f7a9f1d954e2c9946faa1ba",
+          "bytes": 1411
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/actual-native-index-redundancy-diagnostic.log",
+          "sha": "c523b438f688160aa3f6815e31f11d0fcd4475ff",
+          "bytes": 1337
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/actual-native-ornamental-gate-report.json",
+          "sha": "883f0a906e1e7b45ceb99762ca65e8b0dd6e947a",
+          "bytes": 9473
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/fresh-archive-native-replay-receipt.json",
+          "sha": "e8e93a64fabe2bcf20da501e3b0a149e60aa8d0e",
+          "bytes": 1017
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/native-ornamental-gate-run1.log",
+          "sha": "fe864bbf85e2964bec93f892da551d4a5f536406",
+          "bytes": 319
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/native-ornamental-gate-run2-exact-raw.log",
+          "sha": "1967405b6702223cec7a0a627893450bc1d1a64b",
+          "bytes": 132
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/native-raw-mesh-api-inspection.log",
+          "sha": "926cd99e55e6afea5deb33bff3363a288ebd3f88",
+          "bytes": 2156
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/native-raw-mesh-surface-inspection.log",
+          "sha": "1bf8117e68c13c7904ab5198b6e6f6b214050cfe",
+          "bytes": 1822
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/native-serialized-surface-inspection.log",
+          "sha": "4ff015ab7cf9d7d4fdf6529dc4f07cb2fcb23f25",
+          "bytes": 621
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/rejected-decoded-reencode-compaction-source.gd.txt",
+          "sha": "7571e8907b2207f9c3e4ba52e14a83710682ac1f",
+          "bytes": 9096
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/rejected-decoded-reencode-compaction-witness.json",
+          "sha": "74cd626f365a0cff7f757760ce45ebd79fcce1c2",
+          "bytes": 2764
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/rejected-decoded-reencode-compaction-witness.log",
+          "sha": "c1a184e4f935912153e596375450284367905b81",
+          "bytes": 1852
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/rejected-original-indexed-native-report.json",
+          "sha": "be06cfaf5e1de21e8592fa4513f422494ddfef8e",
+          "bytes": 9673
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/rejected-original-indexed-source.gd.txt",
+          "sha": "72ba331505dfed1c784dcd639410c94f71f2b638",
+          "bytes": 6082
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/unique-draft-members.json",
+          "sha": "afb45f0dffbfb2988adcad0c32158898d0cb5d21",
+          "bytes": 6094
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/production/native-install-map.json",
+          "sha": "692a960aefbdf2c82a0efd2e5caf9f5147fb9eb8",
+          "bytes": 1574
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/source/exact-existing-fence-helper-material-receiver-pins.json",
+          "sha": "504ad5b761afa5497a196e156ff7f9948c15f89d",
+          "bytes": 9142
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/source/exact-live-backlog-snapshot-and-brief.json",
+          "sha": "58cdfa89bd976614329c35c6b0f53467eb56ad91",
+          "bytes": 5907
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/source/ornamental_gate_family.gd",
+          "sha": "9d539474a46e9618fa6ff913bcad182aa27184d7",
+          "bytes": 12426
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/source/predeclared-native-ornamental-gate-draft-gates.json",
+          "sha": "a7ce498de760bb5e68c44a26a410f6e105eca116",
+          "bytes": 1398
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/tests/diagnose_exact_native_index_redundancy.gd",
+          "sha": "b1d6b39dfe4232086f438dbc3f3a5038923a408e",
+          "bytes": 1355
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/tests/inspect_native_raw_mesh_api.gd",
+          "sha": "d4361800ed6a5bf846985cf12d1d48154ab3b63d",
+          "bytes": 237
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/tests/inspect_native_raw_mesh_surface.gd",
+          "sha": "640d34e8a562b63ec5fc46be375889a39e7f6bec",
+          "bytes": 1281
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/tests/inspect_native_serialized_surface_shape.gd",
+          "sha": "f980545cc4ca0afca45046db05bb8d40243afc96",
+          "bytes": 950
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/tests/verify_exact_native_semantic_compaction.gd",
+          "sha": "68f3a3490b86b0bf672f109ffc55fe1243f4718b",
+          "bytes": 926
+        },
+        {
+          "path": "work/map001/production/families/CivicOrnamentalGateDrafts001/tests/verify_native_ornamental_gates.gd",
+          "sha": "7e454c7ac41184181d6c5c25cb19d37dd2a83f91",
+          "bytes": 10948
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/05/D-GATE-004/draft-r1/native/PF_URB_FarnleyDoubleArchScreen.tscn",
+        "work/map001/production/families/CivicOrnamentalGateDrafts001/source/exact-existing-fence-helper-material-receiver-pins.json",
+        "work/map001/production/families/CivicOrnamentalGateDrafts001/source/exact-live-backlog-snapshot-and-brief.json",
+        "work/map001/production/families/CivicOrnamentalGateDrafts001/source/ornamental_gate_family.gd",
+        "work/map001/production/families/CivicOrnamentalGateDrafts001/source/predeclared-native-ornamental-gate-draft-gates.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/05/D-GATE-004/draft-r1/native/PF_URB_FarnleyDoubleArchScreen.tscn"
+      ],
+      "validation_proof": "work/map001/production/families/CivicOrnamentalGateDrafts001/evidence/actual-native-ornamental-gate-report.json",
+      "actual_scope": "Actual original strict698/700 memory failure retained, decoded reencode exactness failures retained. Guarded same-version actual encoded row compaction 21,888 corners byte-equivalent raw+decoded full attributes, original tests now700/700 twice; exact physical grade and original controller. Static inert decorative art.",
+      "source_provenance": "Exact prior shared native fence geometry helper,19 actual original raw source pins, original sidewalk stock. No new donor.",
+      "final_gate_status": "HELD: actual final visual, profiling, independent full rubric and applicable functional/game integration gates.",
       "visual_quality_score": null,
       "preview_paths": [],
       "integrated": false

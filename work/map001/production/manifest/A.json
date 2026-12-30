@@ -5642,7 +5642,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -5661,9 +5661,32 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:42Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "594/594 actual native twice; unchanged original player controller eight tested legs all grounded; actual wrong direct visible riser blocked, true separate nominal walk collider vs visible source approximation max66.8mm. Scoped detached game test, no live map/multiplayer or real structural engineering. Exact source checkpoint 65d9a85f3cbd79346c8330d7563707f70b7c71b5"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-STAIR_LANDING-002/r1-first-pass-harthfordwideexteriorstoop/native/PF_URB_HarthfordWideExteriorStoop_002.tscn",
+      "work/map001/assets/01/A-STAIR_LANDING-002/r1-first-pass-harthfordwideexteriorstoop/native/SM_URB_HarthfordWideExteriorStoopCore_002.obj",
+      "work/map001/assets/01/A-STAIR_LANDING-002/r1-first-pass-harthfordwideexteriorstoop/native/SM_URB_HarthfordWideExteriorStoopFar_002.obj",
+      "work/map001/assets/01/A-STAIR_LANDING-002/r1-first-pass-harthfordwideexteriorstoop/native/SM_URB_HarthfordWideExteriorStoopNear_002.obj",
+      "work/map001/assets/01/A-STAIR_LANDING-002/r1-first-pass-harthfordwideexteriorstoop/native/geometry.json",
+      "work/map001/supplemental/architecture/stair-family-pilot-001/source/build_stair_family.py",
+      "work/map001/supplemental/architecture/stair-family-pilot-001/source/exact-original-floor-player-material-lock.json",
+      "work/map001/supplemental/architecture/stair-family-pilot-001/source/finalize_actual_stair_sidecars.py",
+      "work/map001/supplemental/architecture/stair-family-pilot-001/source/stage_stair_family.py",
+      "work/map001/supplemental/architecture/stair-family-pilot-001/source/stair-family-recipe.json"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-STAIR_LANDING-002/r1-first-pass-harthfordwideexteriorstoop/native/PF_URB_HarthfordWideExteriorStoop_002.tscn",
+      "work/map001/assets/01/A-STAIR_LANDING-002/r1-first-pass-harthfordwideexteriorstoop/native/SM_URB_HarthfordWideExteriorStoopCore_002.obj",
+      "work/map001/assets/01/A-STAIR_LANDING-002/r1-first-pass-harthfordwideexteriorstoop/native/SM_URB_HarthfordWideExteriorStoopFar_002.obj",
+      "work/map001/assets/01/A-STAIR_LANDING-002/r1-first-pass-harthfordwideexteriorstoop/native/SM_URB_HarthfordWideExteriorStoopNear_002.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -5674,13 +5697,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "65d9a85f3cbd79346c8330d7563707f70b7c71b5",
+    "licensing_provenance": "Exact original Harecroft cast floor receiver and unchanged project original controller native source; registered stock materials.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-family-a.json",
+      "source_commit": "65d9a85f3cbd79346c8330d7563707f70b7c71b5",
+      "final_gate_status": "HELD: actual final visual, profiling, independent full rubric and applicable functional/game integration gates.",
+      "integrated": false
+    }
   },
   {
     "id": "A-STAIR_LANDING-003",
@@ -5698,7 +5728,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -5717,9 +5747,36 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:42Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "594/594 actual native twice; unchanged original player controller eight tested legs all grounded; actual wrong direct visible riser blocked, true separate nominal walk collider vs visible source approximation max66.8mm. Scoped detached game test, no live map/multiplayer or real structural engineering. Exact source checkpoint 65d9a85f3cbd79346c8330d7563707f70b7c71b5"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/COL_URB_BramwellStraightResidentialFlightActualDecorativeRail_003.tres",
+      "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/PF_URB_BramwellStraightResidentialFlight_003.tscn",
+      "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/SM_URB_BramwellStraightResidentialFlightCore_003.obj",
+      "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/SM_URB_BramwellStraightResidentialFlightFar_003.obj",
+      "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/SM_URB_BramwellStraightResidentialFlightNear_003.obj",
+      "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/SM_URB_BramwellStraightResidentialFlightRail_003.obj",
+      "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/geometry.json",
+      "work/map001/supplemental/architecture/stair-family-pilot-001/source/build_stair_family.py",
+      "work/map001/supplemental/architecture/stair-family-pilot-001/source/exact-original-floor-player-material-lock.json",
+      "work/map001/supplemental/architecture/stair-family-pilot-001/source/finalize_actual_stair_sidecars.py",
+      "work/map001/supplemental/architecture/stair-family-pilot-001/source/stage_stair_family.py",
+      "work/map001/supplemental/architecture/stair-family-pilot-001/source/stair-family-recipe.json"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/COL_URB_BramwellStraightResidentialFlightActualDecorativeRail_003.tres",
+      "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/PF_URB_BramwellStraightResidentialFlight_003.tscn",
+      "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/SM_URB_BramwellStraightResidentialFlightCore_003.obj",
+      "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/SM_URB_BramwellStraightResidentialFlightFar_003.obj",
+      "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/SM_URB_BramwellStraightResidentialFlightNear_003.obj",
+      "work/map001/assets/01/A-STAIR_LANDING-003/r1-first-pass-bramwellstraightresidentialflight/native/SM_URB_BramwellStraightResidentialFlightRail_003.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -5730,13 +5787,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "65d9a85f3cbd79346c8330d7563707f70b7c71b5",
+    "licensing_provenance": "Exact original Harecroft cast floor receiver and unchanged project original controller native source; registered stock materials.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-family-a.json",
+      "source_commit": "65d9a85f3cbd79346c8330d7563707f70b7c71b5",
+      "final_gate_status": "HELD: actual final visual, profiling, independent full rubric and applicable functional/game integration gates.",
+      "integrated": false
+    }
   },
   {
     "id": "A-STAIR_LANDING-004",
@@ -5754,7 +5818,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -5773,9 +5837,36 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:42Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "594/594 actual native twice; unchanged original player controller eight tested legs all grounded; actual wrong direct visible riser blocked, true separate nominal walk collider vs visible source approximation max66.8mm. Scoped detached game test, no live map/multiplayer or real structural engineering. Exact source checkpoint 65d9a85f3cbd79346c8330d7563707f70b7c71b5"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/COL_URB_TernfordQuarterTurnMezzanineActualDecorativeRail_004.tres",
+      "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/PF_URB_TernfordQuarterTurnMezzanine_004.tscn",
+      "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/SM_URB_TernfordQuarterTurnMezzanineCore_004.obj",
+      "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/SM_URB_TernfordQuarterTurnMezzanineFar_004.obj",
+      "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/SM_URB_TernfordQuarterTurnMezzanineNear_004.obj",
+      "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/SM_URB_TernfordQuarterTurnMezzanineRail_004.obj",
+      "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/geometry.json",
+      "work/map001/supplemental/architecture/stair-family-pilot-001/source/build_stair_family.py",
+      "work/map001/supplemental/architecture/stair-family-pilot-001/source/exact-original-floor-player-material-lock.json",
+      "work/map001/supplemental/architecture/stair-family-pilot-001/source/finalize_actual_stair_sidecars.py",
+      "work/map001/supplemental/architecture/stair-family-pilot-001/source/stage_stair_family.py",
+      "work/map001/supplemental/architecture/stair-family-pilot-001/source/stair-family-recipe.json"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/COL_URB_TernfordQuarterTurnMezzanineActualDecorativeRail_004.tres",
+      "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/PF_URB_TernfordQuarterTurnMezzanine_004.tscn",
+      "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/SM_URB_TernfordQuarterTurnMezzanineCore_004.obj",
+      "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/SM_URB_TernfordQuarterTurnMezzanineFar_004.obj",
+      "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/SM_URB_TernfordQuarterTurnMezzanineNear_004.obj",
+      "work/map001/assets/01/A-STAIR_LANDING-004/r1-first-pass-ternfordquarterturnmezzanine/native/SM_URB_TernfordQuarterTurnMezzanineRail_004.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -5786,13 +5877,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "65d9a85f3cbd79346c8330d7563707f70b7c71b5",
+    "licensing_provenance": "Exact original Harecroft cast floor receiver and unchanged project original controller native source; registered stock materials.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/stair-family-pilot-001/checks/native-family-a.json",
+      "source_commit": "65d9a85f3cbd79346c8330d7563707f70b7c71b5",
+      "final_gate_status": "HELD: actual final visual, profiling, independent full rubric and applicable functional/game integration gates.",
+      "integrated": false
+    }
   },
   {
     "id": "A-STAIR_LANDING-005",
