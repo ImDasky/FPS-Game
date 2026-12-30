@@ -1,0 +1,88 @@
+{
+  "scope": "Frozen before candidate creation. Exact resource sharing for original four distant nonplayable decorative scenery only; no appearance/runtime GPU or game functionality claim. Original source remains unchanged.",
+  "actual_source_pins": {
+    "civic-skyline-landmark-drafts/skyline_landmark_family.gd": {
+      "sha256": "2530e8b48eea2ea9d195c5047eba0bbcad9d26827d49386de975b22f7522ebea",
+      "bytes": 10992
+    },
+    "civic-skyline-landmark-drafts/PF_URB_BelfordClockTower.tscn": {
+      "sha256": "9a098f58468ea55ce5e8cb71c16baff3491d9d5a396f2035e24098668a04ae75",
+      "bytes": 231
+    },
+    "civic-skyline-landmark-drafts/PF_URB_AlderlineSteppedTower.tscn": {
+      "sha256": "809fa82efff5a8b77d0b0a1ca0d384c7024d7923b99d972d12e00f94ee1ccb9c",
+      "bytes": 235
+    },
+    "civic-distant-building-drafts/distant_building_family.gd": {
+      "sha256": "38ee0174347d7612084a5459f9431f597ddf60cbf9199cdee8e54ba9ab304a7f",
+      "bytes": 6516
+    },
+    "civic-distant-building-drafts/PF_URB_WeldmereGabledTerrace.tscn": {
+      "sha256": "cdd141ca863cf8a269a341a6ee3457577bb77dddc01d5abd1c7f06e0b37dbe5b",
+      "bytes": 240
+    },
+    "civic-distant-building-drafts/PF_URB_CairnwickSawtoothHall.tscn": {
+      "sha256": "c5b3b943eba8fae27549074c9750e788f764467070e4e62ea7080a7bc63e4911",
+      "bytes": 240
+    },
+    "D-SIDEWALK-001.tscn": {
+      "sha256": "b6fde944320761accd1a1b9e2eb8d62f45d06b6025eb2a306e646f0aa896c2f3",
+      "bytes": 730
+    },
+    "D-SIDEWALK-001-Near.glb": {
+      "sha256": "412bb670a4c22031628e0ada59b80142c8d0cfca89e2319d23be06cf88eb6e66",
+      "bytes": 282472
+    },
+    "D-SIDEWALK-001-Far.glb": {
+      "sha256": "b910a0ce5a396cbe7cde9d10caa74a661e115c63825852fb8f23ca10a838ab75",
+      "bytes": 99820
+    },
+    "MAT_URB_Stone_Plinth_001.tres": {
+      "sha256": "2ff4efe6b2ea05cae915e59c245e41b5994aaa45f7da2334d634340921284fc8",
+      "bytes": 780
+    },
+    "MAT_URB_Concrete_Cast_001.tres": {
+      "sha256": "159433deb628f69d17aed961e008c7e8cdbf0363b1ca5fed6f20bb3da5701927",
+      "bytes": 784
+    },
+    "MAT_URB_Zinc_Weathered_001.tres": {
+      "sha256": "4357c0e5cbd25a7a6752c4b37112a5ff2fde9e9dfb556e2e12a3af541c9edf66",
+      "bytes": 968
+    },
+    "MAT_URB_Plaster_Painted_001.tres": {
+      "sha256": "26d578b455fe25fac66845f48184ff9fc1feebe3e50d87ef43a67c023fd3e631",
+      "bytes": 792
+    },
+    "project.godot": {
+      "sha256": "8a8886c70dcf25fa9dc67dc08a45975b7ce4bc379adea16d5a803e5e2d4be612",
+      "bytes": 193
+    }
+  },
+  "original_host": "world-recovery-3/work/civic-frontage-interior-native-first",
+  "original_native_gate_receipts": {
+    "skyline_count": 2238,
+    "distant_count": 3060,
+    "receiver_original_near_far_m": [
+      4.0,
+      4.0
+    ]
+  },
+  "strict_invariants": [
+    "All encoded RenderingServer mesh_get_surface fields (except material RID separately same resource within process), including raw vertex/attribute/skin/index data, surface format/primitive/array lengths, AABBs, LOD/index data and UV scale: exact typed hash, zero tolerance.",
+    "All decoded complete ArrayMesh surface arrays, primitive, blend shapes, indices, faces, normals, UVs, tangents, exact; no re-encode/reindex.",
+    "All scene/tier/mesh node stored properties excluding script on root and mesh identity necessarily shared; exact transforms, AABB, GI, render range, LOD bias/fade/margins, materials and texture resource identities, resource path/roles, actual records deep copied. No functional collider/light/audio added.",
+    "Original 2238 and 3060 source native receipt complete structural equality with candidate, unchanged exact original 4m receiver scale. Test candidate true cache hits as well as first-copy cold path.",
+    "Different form or family never aliases a mesh resource. Candidate instances placed at varied transforms; setting one root transform/child visibility or per-instance records must not affect others, restores exact control. Shared Mesh must be treated immutable externally; reject unknown source/forms and current stock changes; no unsupported mutable-gameplay use.",
+    "Original repeated same-host resource duplication and elapsed setup measured separately; candidate same host 3 instances per form, first miss vs cache hits, actual CPU setup us and serialized array bytes, no FPS or GPU RAM inference. No final quality acceptance."
+  ],
+  "negative_controls": [
+    "wrong cache key/cross-form alias must reject",
+    "candidate one child visibility/transform or AABB change detected against exact original snapshot",
+    "one encoded/decoded mesh mismatch detected",
+    "stale source contract or unknown form key must reject",
+    "candidate mutable per-instance metadata isolation, no shared record mutation",
+    "candidate source untouched exact SHA readback"
+  ],
+  "comparison_tolerance": 0,
+  "no_direct_git_or_stock_writes": true
+}

@@ -1,0 +1,412 @@
+{
+  "scope": "Detached exact immutable original static scenery resource sharing candidate, no replacement geometry, no final art, no GPU/RAM/VRAM/actual game performance, no live adoption.",
+  "engine": "4.8.stable.official.6b1d9928d GL Compatibility headless native existing source host",
+  "original_frozen_scope_sha256": "41099b0d6085637e28780562096d7a2f2ee7199014fa9bb38fbd2d3378530ab6",
+  "all_frozen_source_bytes_exact_after_runs": true,
+  "additional_actual_23_raw_source_contract_exact_after_runs": true,
+  "source_contract_token": "79f1f2cd9b38605bb2fba7065d14135da57b837599aa40f68c666ab68f618579",
+  "actual_four_direct_native_candidate_scene_only_script_reference_diff": [
+    {
+      "original_native_path": "civic-skyline-landmark-drafts/PF_URB_AlderlineSteppedTower.tscn",
+      "original_sha256": "809fa82efff5a8b77d0b0a1ca0d384c7024d7923b99d972d12e00f94ee1ccb9c",
+      "candidate_relative_path": "PF_URB_AlderlineSteppedTower.tscn",
+      "candidate_sha256": "45a2e1018221d3ad362f8337054072346ac8c872288438cb20ba95704601156b",
+      "only_changed_ext_resource_script_ref": true
+    },
+    {
+      "original_native_path": "civic-skyline-landmark-drafts/PF_URB_BelfordClockTower.tscn",
+      "original_sha256": "9a098f58468ea55ce5e8cb71c16baff3491d9d5a396f2035e24098668a04ae75",
+      "candidate_relative_path": "PF_URB_BelfordClockTower.tscn",
+      "candidate_sha256": "a95885dd9f3c88f83060db554e9bff3f32e362d495aa71499e7f9ff76c780f0e",
+      "only_changed_ext_resource_script_ref": true
+    },
+    {
+      "original_native_path": "civic-distant-building-drafts/PF_URB_CairnwickSawtoothHall.tscn",
+      "original_sha256": "c5b3b943eba8fae27549074c9750e788f764467070e4e62ea7080a7bc63e4911",
+      "candidate_relative_path": "PF_URB_CairnwickSawtoothHall.tscn",
+      "candidate_sha256": "62a9288ac5c1b67304d6bd6ec14398a123b891d79dcf39516d662b956219c652",
+      "only_changed_ext_resource_script_ref": true
+    },
+    {
+      "original_native_path": "civic-distant-building-drafts/PF_URB_WeldmereGabledTerrace.tscn",
+      "original_sha256": "cdd141ca863cf8a269a341a6ee3457577bb77dddc01d5abd1c7f06e0b37dbe5b",
+      "candidate_relative_path": "PF_URB_WeldmereGabledTerrace.tscn",
+      "candidate_sha256": "28f3b6eb0c869c15015e3064eb5a0f9983372843ad7dfd6b0c52a92aed39284d",
+      "only_changed_ext_resource_script_ref": true
+    }
+  ],
+  "three_complete_223_of_223_strict_runs": [
+    {
+      "report_name": "actual-strict-native-reuse-report.json",
+      "actual_full_raw_report_sha256": "cd8c6ea53f7e53c9c8bee62106456eb201b74413b89f5ac465dac605f7993161",
+      "actual_pass_count": 223,
+      "actual_negative_or_isolation_controls": 38,
+      "actual_original_mesh_ids": 78,
+      "actual_candidate_mesh_ids": 26,
+      "same_form_complete_encoded_decoded_roles": 26,
+      "actual_original_4m_reference_near_far_m": [
+        4.0,
+        4.0
+      ],
+      "original_12_instance_ready_setup_usec_total": 924287,
+      "candidate_12_instance_ready_setup_usec_total": 297692,
+      "actual_separate_raw_source_preflight_usec": 238259,
+      "candidate_total_including_preflight_usec": 535951,
+      "observed_aggregate_original_divided_candidate_including_preflight": 1.724573701700342,
+      "min_max_actual_cache_hit_usec": [
+        449,
+        773
+      ],
+      "actual_per_form_setup_usec": [
+        {
+          "asset_id": "J-SKYLINE_LANDMARK-001",
+          "original": [
+            53572,
+            32642,
+            67470
+          ],
+          "cache_miss_then_two_hits": [
+            34471,
+            668,
+            545
+          ],
+          "actual_same_form_role_count": 8,
+          "one_form_decoded_serialized_array_bytes": 2255072
+        },
+        {
+          "asset_id": "J-SKYLINE_LANDMARK-002",
+          "original": [
+            84229,
+            71039,
+            79538
+          ],
+          "cache_miss_then_two_hits": [
+            79383,
+            567,
+            564
+          ],
+          "actual_same_form_role_count": 6,
+          "one_form_decoded_serialized_array_bytes": 4765128
+        },
+        {
+          "asset_id": "J-DISTANT_BUILDING-002",
+          "original": [
+            122858,
+            119226,
+            123901
+          ],
+          "cache_miss_then_two_hits": [
+            122042,
+            621,
+            773
+          ],
+          "actual_same_form_role_count": 6,
+          "one_form_decoded_serialized_array_bytes": 5752848
+        },
+        {
+          "asset_id": "J-DISTANT_BUILDING-003",
+          "original": [
+            56663,
+            55280,
+            57869
+          ],
+          "cache_miss_then_two_hits": [
+            57145,
+            449,
+            464
+          ],
+          "actual_same_form_role_count": 6,
+          "one_form_decoded_serialized_array_bytes": 2740704
+        }
+      ]
+    },
+    {
+      "report_name": "actual-strict-native-reuse-repeat-report.json",
+      "actual_full_raw_report_sha256": "5c67e66acdf34e16b212074fab9742f1adc293d7c6159a2ef72e542a77b9eacd",
+      "actual_pass_count": 223,
+      "actual_negative_or_isolation_controls": 38,
+      "actual_original_mesh_ids": 78,
+      "actual_candidate_mesh_ids": 26,
+      "same_form_complete_encoded_decoded_roles": 26,
+      "actual_original_4m_reference_near_far_m": [
+        4.0,
+        4.0
+      ],
+      "original_12_instance_ready_setup_usec_total": 1148921,
+      "candidate_12_instance_ready_setup_usec_total": 344999,
+      "actual_separate_raw_source_preflight_usec": 223925,
+      "candidate_total_including_preflight_usec": 568924,
+      "observed_aggregate_original_divided_candidate_including_preflight": 2.019463056576977,
+      "min_max_actual_cache_hit_usec": [
+        431,
+        741
+      ],
+      "actual_per_form_setup_usec": [
+        {
+          "asset_id": "J-SKYLINE_LANDMARK-001",
+          "original": [
+            35616,
+            33855,
+            36475
+          ],
+          "cache_miss_then_two_hits": [
+            35074,
+            431,
+            453
+          ],
+          "actual_same_form_role_count": 8,
+          "one_form_decoded_serialized_array_bytes": 2255072
+        },
+        {
+          "asset_id": "J-SKYLINE_LANDMARK-002",
+          "original": [
+            89816,
+            108660,
+            125102
+          ],
+          "cache_miss_then_two_hits": [
+            91928,
+            741,
+            534
+          ],
+          "actual_same_form_role_count": 6,
+          "one_form_decoded_serialized_array_bytes": 4765128
+        },
+        {
+          "asset_id": "J-DISTANT_BUILDING-002",
+          "original": [
+            173984,
+            160013,
+            172500
+          ],
+          "cache_miss_then_two_hits": [
+            148628,
+            654,
+            645
+          ],
+          "actual_same_form_role_count": 6,
+          "one_form_decoded_serialized_array_bytes": 5752848
+        },
+        {
+          "asset_id": "J-DISTANT_BUILDING-003",
+          "original": [
+            58973,
+            67806,
+            86121
+          ],
+          "cache_miss_then_two_hits": [
+            64963,
+            474,
+            474
+          ],
+          "actual_same_form_role_count": 6,
+          "one_form_decoded_serialized_array_bytes": 2740704
+        }
+      ]
+    },
+    {
+      "report_name": "actual-direct-native-scene-reuse-report.json",
+      "actual_full_raw_report_sha256": "729a116cc7cf6d9f2b2c59fbb59a5922654484ba253aaa2dbd7ffac11e013c86",
+      "actual_pass_count": 223,
+      "actual_negative_or_isolation_controls": 38,
+      "actual_original_mesh_ids": 78,
+      "actual_candidate_mesh_ids": 26,
+      "same_form_complete_encoded_decoded_roles": 26,
+      "actual_original_4m_reference_near_far_m": [
+        4.0,
+        4.0
+      ],
+      "original_12_instance_ready_setup_usec_total": 904660,
+      "candidate_12_instance_ready_setup_usec_total": 296534,
+      "actual_separate_raw_source_preflight_usec": 274032,
+      "candidate_total_including_preflight_usec": 570566,
+      "observed_aggregate_original_divided_candidate_including_preflight": 1.5855483852875916,
+      "min_max_actual_cache_hit_usec": [
+        443,
+        645
+      ],
+      "actual_per_form_setup_usec": [
+        {
+          "asset_id": "J-SKYLINE_LANDMARK-001",
+          "original": [
+            37182,
+            34519,
+            44656
+          ],
+          "cache_miss_then_two_hits": [
+            38311,
+            454,
+            468
+          ],
+          "actual_same_form_role_count": 8,
+          "one_form_decoded_serialized_array_bytes": 2255072
+        },
+        {
+          "asset_id": "J-SKYLINE_LANDMARK-002",
+          "original": [
+            82640,
+            79105,
+            79747
+          ],
+          "cache_miss_then_two_hits": [
+            80488,
+            636,
+            603
+          ],
+          "actual_same_form_role_count": 6,
+          "one_form_decoded_serialized_array_bytes": 4765128
+        },
+        {
+          "asset_id": "J-DISTANT_BUILDING-002",
+          "original": [
+            134400,
+            115339,
+            117875
+          ],
+          "cache_miss_then_two_hits": [
+            117293,
+            623,
+            645
+          ],
+          "actual_same_form_role_count": 6,
+          "one_form_decoded_serialized_array_bytes": 5752848
+        },
+        {
+          "asset_id": "J-DISTANT_BUILDING-003",
+          "original": [
+            65468,
+            56706,
+            57023
+          ],
+          "cache_miss_then_two_hits": [
+            56091,
+            443,
+            479
+          ],
+          "actual_same_form_role_count": 6,
+          "one_form_decoded_serialized_array_bytes": 2740704
+        }
+      ]
+    }
+  ],
+  "all_encoded_decoded_complete_geometry_report_fields_across_three_processes_equal_excluding_material_resource_identity_checked_same_process": true,
+  "exact_original_78_mesh_ids_vs_26_cached_candidate_ids_each_test": true,
+  "one_of_each_form_decoded_serialized_array_bytes": 15513752,
+  "scope_note": "Array serialization counts are not actual allocation size. Only 12-instance native ready setup duration measured; includes per-process separately measured source preflight for aggregate comparison. No frame, draw, runtime memory, GPU or export claim.",
+  "actual_original_specialized_full_native_receipts": [
+    {
+      "family": "skyline",
+      "exact_preexisting_prior_report": "world-recovery-3/assemblies/civic-skyline-landmark-drafts-001/evidence/actual-native-skyline-report.json",
+      "actual_native_pass_count_each": 2238,
+      "original_receiver_4m_near_far_exact": true,
+      "records": [
+        {
+          "mode": "original",
+          "actual_report_sha256": "c0f51caf9d3dfeadfe42c7bf67ac141c2c8e2ff3743d7273391dbb3403bdfa97",
+          "raw_report_bytes": 11106,
+          "actual_log_sha256": "5f3a64cece4c0e934a6410b05fd095606cbc43549d5edc9919b2c3f1b39dd7e3",
+          "actual_log_console": "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org\n\nSKYLINE_DRAFT_ACTUAL 2238 failures [] total_failed 0",
+          "all_raw_report_bytes_equal_previously_saved_original": true
+        },
+        {
+          "mode": "cold-wrapper",
+          "actual_report_sha256": "c0f51caf9d3dfeadfe42c7bf67ac141c2c8e2ff3743d7273391dbb3403bdfa97",
+          "raw_report_bytes": 11106,
+          "actual_log_sha256": "5f3a64cece4c0e934a6410b05fd095606cbc43549d5edc9919b2c3f1b39dd7e3",
+          "actual_log_console": "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org\n\nSKYLINE_DRAFT_ACTUAL 2238 failures [] total_failed 0",
+          "all_raw_report_bytes_equal_previously_saved_original": true
+        },
+        {
+          "mode": "warm-wrapper",
+          "actual_report_sha256": "c0f51caf9d3dfeadfe42c7bf67ac141c2c8e2ff3743d7273391dbb3403bdfa97",
+          "raw_report_bytes": 11106,
+          "actual_log_sha256": "5f3a64cece4c0e934a6410b05fd095606cbc43549d5edc9919b2c3f1b39dd7e3",
+          "actual_log_console": "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org\n\nSKYLINE_DRAFT_ACTUAL 2238 failures [] total_failed 0",
+          "all_raw_report_bytes_equal_previously_saved_original": true
+        },
+        {
+          "mode": "direct-warm",
+          "actual_report_sha256": "c0f51caf9d3dfeadfe42c7bf67ac141c2c8e2ff3743d7273391dbb3403bdfa97",
+          "raw_report_bytes": 11106,
+          "actual_log_sha256": "5f3a64cece4c0e934a6410b05fd095606cbc43549d5edc9919b2c3f1b39dd7e3",
+          "actual_log_console": "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org\n\nSKYLINE_DRAFT_ACTUAL 2238 failures [] total_failed 0",
+          "all_raw_report_bytes_equal_previously_saved_original": true
+        }
+      ],
+      "derived_wrapper_test_receipt": {
+        "exact_original_sha256": "3eed4b678b207d0cdaf504ed1e62ed0e027fe17df1d5d9309fa6aa977c3be1de",
+        "derived_replay_sha256": "f59f951f752f4da09d5bbf45a9bd65babc5ca159bbd3afd673ee843dfa47ea31",
+        "only_variant_attachment_and_warm_control": true
+      },
+      "derived_direct_warm_test_receipt": {
+        "actual_original_test_sha256": "3eed4b678b207d0cdaf504ed1e62ed0e027fe17df1d5d9309fa6aa977c3be1de",
+        "derived_direct_cache_hit_test_sha256": "f2f708c43f11df0c1d9aa0797fee6528eee2e6a01cd442bd2867dcbab8126280",
+        "only_candidate_path_redirect_and_warm_identity_control": true
+      }
+    },
+    {
+      "family": "distant",
+      "exact_preexisting_prior_report": "world-recovery-3/assemblies/civic-distant-building-drafts-001/evidence/actual-native-distant-building-report.json",
+      "actual_native_pass_count_each": 3060,
+      "original_receiver_4m_near_far_exact": true,
+      "records": [
+        {
+          "mode": "original",
+          "actual_report_sha256": "2104d1d3ca17373de97fa90005110b4de5ddaef0b9383a0d1820294272ae6ebc",
+          "raw_report_bytes": 13417,
+          "actual_log_sha256": "cf87269a64a5c7ded93393795ce8743af3630b14dfde166ac5ec1e695395a403",
+          "actual_log_console": "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org\n\nDISTANT_BUILDING_DRAFT_ACTUAL 3060 failure count 0 []",
+          "all_raw_report_bytes_equal_previously_saved_original": true
+        },
+        {
+          "mode": "cold-wrapper",
+          "actual_report_sha256": "2104d1d3ca17373de97fa90005110b4de5ddaef0b9383a0d1820294272ae6ebc",
+          "raw_report_bytes": 13417,
+          "actual_log_sha256": "cf87269a64a5c7ded93393795ce8743af3630b14dfde166ac5ec1e695395a403",
+          "actual_log_console": "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org\n\nDISTANT_BUILDING_DRAFT_ACTUAL 3060 failure count 0 []",
+          "all_raw_report_bytes_equal_previously_saved_original": true
+        },
+        {
+          "mode": "warm-wrapper",
+          "actual_report_sha256": "2104d1d3ca17373de97fa90005110b4de5ddaef0b9383a0d1820294272ae6ebc",
+          "raw_report_bytes": 13417,
+          "actual_log_sha256": "cf87269a64a5c7ded93393795ce8743af3630b14dfde166ac5ec1e695395a403",
+          "actual_log_console": "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org\n\nDISTANT_BUILDING_DRAFT_ACTUAL 3060 failure count 0 []",
+          "all_raw_report_bytes_equal_previously_saved_original": true
+        },
+        {
+          "mode": "direct-warm",
+          "actual_report_sha256": "2104d1d3ca17373de97fa90005110b4de5ddaef0b9383a0d1820294272ae6ebc",
+          "raw_report_bytes": 13417,
+          "actual_log_sha256": "cf87269a64a5c7ded93393795ce8743af3630b14dfde166ac5ec1e695395a403",
+          "actual_log_console": "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org\n\nDISTANT_BUILDING_DRAFT_ACTUAL 3060 failure count 0 []",
+          "all_raw_report_bytes_equal_previously_saved_original": true
+        }
+      ],
+      "derived_wrapper_test_receipt": {
+        "exact_original_sha256": "7860e36ad77538cde0bd1236d812ec14dc5eee68a959cb1daed9080f507f2ccf",
+        "derived_replay_sha256": "6af86e259e32585dfd26cb407d86434e98a9b10ee060329aa21676ac3ea2b34a",
+        "only_variant_attachment_and_warm_control": true
+      },
+      "derived_direct_warm_test_receipt": {
+        "actual_original_test_sha256": "7860e36ad77538cde0bd1236d812ec14dc5eee68a959cb1daed9080f507f2ccf",
+        "derived_direct_cache_hit_test_sha256": "5ae48ef78fd8384c59a6101f3e4c23f41d19228caeea5b33d702b7c9a4b4e4c2",
+        "only_candidate_path_redirect_and_warm_identity_control": true
+      }
+    }
+  ],
+  "all_eight_native_reports_raw_exact_equal_originals": true,
+  "initial_replay_harness_adapter_issue": "Original distant verifier combines instantiate+add_child on one semicolon line; first instrumentation refused, no source scene/test ran. Adapter corrected to split equivalent two statements, all original checks unchanged. Original source verifier untouched.",
+  "exact_full_native_evidence_bundle": {
+    "sha256": "3f7aec0a3734720ec9ae3c82e2cb3f9878a50167017590e2f4c1e03887aab094",
+    "ordinary_text_bytes": 95503,
+    "three_full_uncompressed_raw_report_bytes": 1270835,
+    "byte_exact_readback_verified": true
+  },
+  "known_limitations": [
+    "Candidate has no new baseline asset count or accepted registry state. Existing optical and final production holds unchanged.",
+    "Static cache assumes immutable original loaded geometry/material and no hot reload; engine does not enforce resource immutability. Separate clone any resource before intentional mutating consumer. Not for live mutable assets.",
+    "Source raw file contract preflight tested only detached editor/native project; no packed/exported build support validated. Static cache layer retains references until clear/end; no measured memory, streaming or lifetime adoption approval.",
+    "World agent separately experimenting on new shape/indexed geometry; no adoption/rewrite of those source changes. Candidate only exact previously observed four source forms."
+  ]
+}
