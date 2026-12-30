@@ -1,0 +1,254 @@
+{
+  "scope": "One genuinely distinct existing baseline L-DIRT_STAIN-002 broad dry soil-like localized original photo adaptation. Genuine distinct source premise, actual metric native data and original receiver; not final optics/chemistry/GPU/installed approval.",
+  "source_data_checks": {
+    "scope": "Real original licensed tile scan registered lowfrequency source difference, neutral attenuation adaptation to dry broad floor grime-like deposit. Unknown chemical/material identity, not photo-extracted oil/wetness. Explicit RGBA DATA (R preweighted linear transmission, G signed preweighted roughness, B reserved zero, A actual prior photo-derived mask). Do not reapply alpha. No generic noise/stock replacement.",
+    "actual_source_sha256": "f6a8277364de17e8cd1fd5f4b44640d77ecd1f3f9e06bc67593a213da6b3fb44",
+    "actual_prior_alpha_texture_sha256": "cb3942dcb36ee9d185c20b36696ecb2e533a3809a207597591aaadf1883fc445",
+    "source_scan_size_m": 2.26,
+    "source_recipient_crop_xyxy": [
+      1664,
+      988,
+      1824,
+      1160
+    ],
+    "matching_clean_crop_xyxy": [
+      1254,
+      988,
+      1414,
+      1160
+    ],
+    "size_px": [
+      160,
+      172
+    ],
+    "metric_extent_m": [
+      0.17656249999999998,
+      0.18980468749999999
+    ],
+    "actual_mask_nonzero": 14247,
+    "actual_mask_core_ge220": 4626,
+    "active_raw_rgb_brightening_count_rejected": 12110,
+    "active_neutral_luminance_ratio_range": [
+      0.5375957581292569,
+      0.9275016501835832
+    ],
+    "core_neutral_luminance_ratio_median": 0.6473161163784354,
+    "active_source_dry_roughness_delta_range": [
+      -0.016275659918718155,
+      0.06273272851917122
+    ],
+    "core_roughness_delta_median": 0.016573724064557815,
+    "actual_preweighted_trans_quantization_error": 0.001960778127004681,
+    "actual_preweighted_delta_quantization_error": 0.00031494772807347943,
+    "actual_data_texture_bytes": 12312,
+    "actual_data_texture_sha256": "4738ae1d9cfea6f73992f5fff4906e653e70f36fae047e5784a3db2289188f15",
+    "gates": {
+      "exact_prior_actual_source_alpha": true,
+      "source_neutral_luminance_darker_every_nonzero_shape_pixel": true,
+      "explicit_no_rgb_tint_transfer": true,
+      "roughness_original_signed_difference_within_encoding_range": true,
+      "exact_neutral_inactive_data_codes": true,
+      "linear_transmittance_quantization_error_within_half_code": true,
+      "signed_roughness_delta_quantization_error_within_half_code": true
+    }
+  },
+  "native": {
+    "passed": 37,
+    "total": 37,
+    "actual_physical_receivers": [
+      {
+        "lod": "Tile00Near",
+        "native_local_height_range_m": [
+          -0.00323620358362003,
+          0.0035091047454717
+        ],
+        "physical_sample_hits": 143,
+        "triangles": 29898
+      },
+      {
+        "lod": "Tile00Far",
+        "native_local_height_range_m": [
+          -0.0031258962567042,
+          0.00299788387959686
+        ],
+        "physical_sample_hits": 143,
+        "triangles": 5098
+      }
+    ],
+    "actual_metric_source_uv_and_data_mips": [
+      {
+        "check": "Near native actual global meter source UV xz/2",
+        "max_coord_error": 0.0,
+        "pass": true,
+        "vertices": 15200
+      },
+      {
+        "check": "Far native actual global meter source UV xz/2",
+        "max_coord_error": 0.0,
+        "pass": true,
+        "vertices": 2800
+      },
+      {
+        "check": "actual data mip chain alpha-zero premult neutral within one code; B reserved exactly all levels",
+        "levels": [
+          {
+            "alpha_zero_count": 13273,
+            "alpha_zero_roughness_code_error_max": 0,
+            "alpha_zero_transmittance_code_error_max": 0,
+            "level": 0,
+            "reserved_B_max": 0,
+            "size": [
+              160,
+              172
+            ]
+          },
+          {
+            "alpha_zero_count": 3294,
+            "alpha_zero_roughness_code_error_max": 0,
+            "alpha_zero_transmittance_code_error_max": 0,
+            "level": 1,
+            "reserved_B_max": 0,
+            "size": [
+              80,
+              86
+            ]
+          },
+          {
+            "alpha_zero_count": 805,
+            "alpha_zero_roughness_code_error_max": 0,
+            "alpha_zero_transmittance_code_error_max": 0,
+            "level": 2,
+            "reserved_B_max": 0,
+            "size": [
+              40,
+              43
+            ]
+          },
+          {
+            "alpha_zero_count": 179,
+            "alpha_zero_roughness_code_error_max": 0,
+            "alpha_zero_transmittance_code_error_max": 0,
+            "level": 3,
+            "reserved_B_max": 0,
+            "size": [
+              20,
+              21
+            ]
+          },
+          {
+            "alpha_zero_count": 32,
+            "alpha_zero_roughness_code_error_max": 0,
+            "alpha_zero_transmittance_code_error_max": 0,
+            "level": 4,
+            "reserved_B_max": 0,
+            "size": [
+              10,
+              10
+            ]
+          },
+          {
+            "alpha_zero_count": 5,
+            "alpha_zero_roughness_code_error_max": 0,
+            "alpha_zero_transmittance_code_error_max": 0,
+            "level": 5,
+            "reserved_B_max": 0,
+            "size": [
+              5,
+              5
+            ]
+          },
+          {
+            "alpha_zero_count": 0,
+            "alpha_zero_roughness_code_error_max": 0,
+            "alpha_zero_transmittance_code_error_max": 0,
+            "level": 6,
+            "reserved_B_max": 0,
+            "size": [
+              2,
+              2
+            ]
+          },
+          {
+            "alpha_zero_count": 0,
+            "alpha_zero_roughness_code_error_max": 0,
+            "alpha_zero_transmittance_code_error_max": 0,
+            "level": 7,
+            "reserved_B_max": 0,
+            "size": [
+              1,
+              1
+            ]
+          }
+        ],
+        "pass": true
+      }
+    ]
+  },
+  "independent_actual_source_receiver_role_checks": {
+    "scope": "Actual stock Greystone color/roughness texture neighborhood sampled by the independently measured original native UV xz/2, actual data map; numerical domain and source-role control only, not native GPU visual proof.",
+    "checks": [
+      {
+        "check": "actual native metric UV source check from independent Godot receipt",
+        "passed": true,
+        "fact": null
+      },
+      {
+        "check": "actual all active sample neutral linear attenuation monotone no brightening",
+        "passed": true,
+        "fact": 14247
+      },
+      {
+        "check": "actual raw data preweighted alpha not double applied, code domain",
+        "passed": true,
+        "fact": 0.09219530949634758
+      },
+      {
+        "check": "actual explicit zero-alpha data exact neutral and source output pass-through",
+        "passed": true,
+        "fact": 13273
+      },
+      {
+        "check": "explicit documented renderer-domain arithmetic true common linear output",
+        "passed": true,
+        "fact": 8.326672684688674e-17
+      },
+      {
+        "check": "source renderer data sampler untagged, preweight once, unchanged normal/AO",
+        "passed": true,
+        "fact": null
+      },
+      {
+        "check": "actual source roughness remains finite physically bounded",
+        "passed": true,
+        "fact": [
+          0.6671055658483859,
+          1.0
+        ]
+      }
+    ],
+    "passed": 7,
+    "count": 7,
+    "actual_pixel_samples": 27520,
+    "actual_active_samples": 14247,
+    "core_original_rgb8_median": [
+      123.42987499999936,
+      112.66588750000017,
+      89.75004999999999
+    ],
+    "core_corrected_rgb8_median": [
+      101.53191497169135,
+      91.98370388866078,
+      73.20431236742867
+    ],
+    "core_original_roughness_median": 0.8806575490196076,
+    "core_corrected_roughness_median": 0.9004755836035215,
+    "actual_clamped_roughness_samples": 930,
+    "domain_error_max_linear": 8.326672684688674e-17
+  },
+  "source_original_31_declared_bodies_and_import_parameters_unchanged": true,
+  "source_donor_texture_duplicates": 0,
+  "new_derived_data_texture_bytes": 12312,
+  "remaining": [
+    "Actual in-engine GPU beauty/close, quality review, physical assembled receiver and gameplay/performance. Unknown actual cause/chemistry of original photographed stain and actual final visual identity."
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "actual_receivers": [
+    {
+      "lod": "Tile00Near",
+      "native_local_height_range_m": [
+        -0.00323620358362003,
+        0.0035091047454717
+      ],
+      "physical_sample_hits": 143,
+      "triangles": 29898
+    },
+    {
+      "lod": "Tile00Far",
+      "native_local_height_range_m": [
+        -0.0031258962567042,
+        0.00299788387959686
+      ],
+      "physical_sample_hits": 143,
+      "triangles": 5098
+    }
+  ],
+  "checks": [
+    {
+      "check": "actual physical Greystone exact fixture 8 source mesh nodes and new material",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "actual local metric center and source crop extent",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Tile00Near original exact native mesh local transform and LOD",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Tile00Near original receiver source material exact three texture role references",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Tile00Near actual native physical mesh continuous over original source footprint grid",
+      "observed": [
+        143,
+        998,
+        -0.00323620358362003,
+        0.0035091047454717
+      ],
+      "pass": true
+    },
+    {
+      "check": "Tile00Near actual rigid placement mesh-local footprint stable within 10um",
+      "observed": 0.0,
+      "pass": true
+    },
+    {
+      "check": "Tile00Near actual rigid placement mesh-local footprint stable within 10um",
+      "observed": 0.000000433928363463565,
+      "pass": true
+    },
+    {
+      "check": "Tile00Near actual rigid placement mesh-local footprint stable within 10um",
+      "observed": 0.000000448763245231021,
+      "pass": true
+    },
+    {
+      "check": "Tile00Far original exact native mesh local transform and LOD",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Tile00Far original receiver source material exact three texture role references",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Tile00Far actual native physical mesh continuous over original source footprint grid",
+      "observed": [
+        143,
+        155,
+        -0.0031258962567042,
+        0.00299788387959686
+      ],
+      "pass": true
+    },
+    {
+      "check": "Tile00Far actual rigid placement mesh-local footprint stable within 10um",
+      "observed": 0.0,
+      "pass": true
+    },
+    {
+      "check": "Tile00Far actual rigid placement mesh-local footprint stable within 10um",
+      "observed": 0.000000433928363463565,
+      "pass": true
+    },
+    {
+      "check": "Tile00Far actual rigid placement mesh-local footprint stable within 10um",
+      "observed": 0.000000447637717115867,
+      "pass": true
+    },
+    {
+      "check": "Tile10Near original exact native mesh local transform and LOD",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Tile10Near source material untouched",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Tile10Far original exact native mesh local transform and LOD",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Tile10Far source material untouched",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Tile01Near original exact native mesh local transform and LOD",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Tile01Near source material untouched",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Tile01Far original exact native mesh local transform and LOD",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Tile01Far source material untouched",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Tile11Near original exact native mesh local transform and LOD",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Tile11Near source material untouched",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Tile11Far original exact native mesh local transform and LOD",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Tile11Far source material untouched",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "actual source-derived RGBA data exact native mip0 and seven lower mips",
+      "observed": [
+        true,
+        "(160, 172)",
+        7
+      ],
+      "pass": true
+    },
+    {
+      "check": "actual native exact original photo-derived spatial alpha and zero border",
+      "observed": [
+        27520,
+        14247,
+        4626,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "check": "actual native invariant inactive data zero-opacity samples neutral",
+      "observed": 13273,
+      "pass": true
+    },
+    {
+      "check": "actual data import lossless, non-normal role, mipmaps, no forced alpha bleed",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "base_color actual original imported source code exact, stock mip chain present",
+      "observed": [
+        "(2048, 2048)",
+        11
+      ],
+      "pass": true
+    },
+    {
+      "check": "base_normal actual original imported source code exact, stock mip chain present",
+      "observed": [
+        "(2048, 2048)",
+        11
+      ],
+      "pass": true
+    },
+    {
+      "check": "base_orm actual original imported source code exact, stock mip chain present",
+      "observed": [
+        "(2048, 2048)",
+        11
+      ],
+      "pass": true
+    },
+    {
+      "check": "native detached physical source fixture adds no collider",
+      "observed": null,
+      "pass": true
+    }
+  ],
+  "engine": {
+    "build": "official",
+    "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+    "hex": 264192,
+    "major": 4,
+    "minor": 8,
+    "patch": 0,
+    "status": "stable",
+    "string": "4.8-stable (official)",
+    "timestamp": 0
+  },
+  "passed": 34,
+  "scope": "Actual native source geometry and data texture readback; local physical fit and rigid transform arithmetic; no actual GPU rendering or visual approval.",
+  "total": 34
+}
