@@ -1,0 +1,45 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Powder.tres" id="Bodymat"]
+[ext_resource type="Material" path="res://MAT_URB_Zinc_Weathered_001.tres" id="Pullmat"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-WALL-006/MAT_URB_SeatedCommercialGlass_006.tres" id="Glassmat"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Buffer.tres" id="Gasketsmat"]
+[ext_resource type="Mesh" path="SM_URB_RavenscourtUpperGlazedLeafNearBody1_004.obj" id="NearBody1"]
+[ext_resource type="Mesh" path="SM_URB_RavenscourtUpperGlazedLeafNearPull_004.obj" id="NearPull"]
+[ext_resource type="Mesh" path="SM_URB_RavenscourtUpperGlazedLeafFarBody1_004.obj" id="FarBody1"]
+[ext_resource type="Mesh" path="SM_URB_RavenscourtUpperGlazedLeafFarPull_004.obj" id="FarPull"]
+[ext_resource type="Mesh" path="SM_URB_RavenscourtUpperGlazedLeafGlass_004.obj" id="Glass"]
+[ext_resource type="Mesh" path="SM_URB_RavenscourtUpperGlazedLeafGaskets_004.obj" id="Gaskets"]
+[ext_resource type="Shape3D" path="COL_URB_RavenscourtUpperGlazedLeafFarBody1_004.tres" id="CFarBody1"]
+[ext_resource type="Shape3D" path="COL_URB_RavenscourtUpperGlazedLeafGlass_004.tres" id="CGlass"]
+[node name="RavenscourtUpperGlazedLeaf" type="Node3D"]
+metadata/id = "A-DOOR-004"
+metadata/role = "Static decorative fixed door art. No action, lock, live map or security function."
+[node name="ActualStaticCollision" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="NearBody1" type="MeshInstance3D" parent="."]
+mesh = ExtResource("NearBody1")
+material_override = ExtResource("Bodymat")
+visibility_range_end = 9.0
+[node name="NearPull" type="MeshInstance3D" parent="."]
+mesh = ExtResource("NearPull")
+material_override = ExtResource("Pullmat")
+visibility_range_end = 9.0
+[node name="FarBody1" type="MeshInstance3D" parent="."]
+mesh = ExtResource("FarBody1")
+material_override = ExtResource("Bodymat")
+visibility_range_begin = 9.0
+[node name="FarBody1" type="CollisionShape3D" parent="ActualStaticCollision"]
+shape = ExtResource("CFarBody1")
+[node name="FarPull" type="MeshInstance3D" parent="."]
+mesh = ExtResource("FarPull")
+material_override = ExtResource("Pullmat")
+visibility_range_begin = 9.0
+[node name="Glass" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Glass")
+material_override = ExtResource("Glassmat")
+[node name="Glass" type="CollisionShape3D" parent="ActualStaticCollision"]
+shape = ExtResource("CGlass")
+[node name="Gaskets" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Gaskets")
+material_override = ExtResource("Gasketsmat")
