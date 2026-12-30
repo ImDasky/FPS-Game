@@ -1,3 +1,5 @@
 # Map 001: Urban Conflict 001
 
-[Foundation](FOUNDATION.md) · [Manifest audit](manifest/index.json). Baseline 1,067 unique reserved deliverables; 87 extra prefab assemblies and 7 demonstration scenes; none counted approved or integrated yet. Actual results update a registry entry only on evidence. Preserve prior Relay work. Six independent Wave 0/1 owner lanes. Every work item must be safe, original fictional game-only work.
+[Foundation](FOUNDATION.md) · [Manifest audit](manifest/index.json). Baseline 1,067 unique reserved deliverables; 87 extra prefab assemblies and 7 demonstration scenes; Current accepted/integrated counts come from the live manifest, not this static README. Actual results update a registry entry only on evidence. Preserve prior Relay work. Six independent Wave 0/1 owner lanes. Every work item must be safe, original fictional game-only work.
+
+**Required for every agent:** [Map 001 agent instructions](../AGENTS.md) · [Efficiency and quality standard](EFFICIENCY_AND_QUALITY_STANDARD.md) · [Measured family-production pilot](FAMILY_PRODUCTION_PILOT.md). Reuse verified shared source, run batch import and geometry checks, retain specialized validation and genuine per-asset acceptance. Do not multiply held master-quality defects.
