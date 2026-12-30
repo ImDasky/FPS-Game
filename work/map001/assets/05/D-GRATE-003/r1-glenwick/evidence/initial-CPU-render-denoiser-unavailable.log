@@ -1,0 +1,33 @@
+Blender 4.3.2
+Fra:1 Mem:17.58M (Peak 17.58M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Plane
+Fra:1 Mem:17.58M (Peak 17.58M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Exact original adjacent sidewalk -1.001
+Fra:1 Mem:19.58M (Peak 19.58M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Exact original adjacent sidewalk -1
+Fra:1 Mem:20.47M (Peak 20.47M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ReceiverCastSlab actual Near
+Fra:1 Mem:21.87M (Peak 21.87M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ReceiverWalkJoint actual Near
+Fra:1 Mem:21.88M (Peak 21.88M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ClosedRecessPocket actual Near
+Fra:1 Mem:21.89M (Peak 21.89M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GrilleZinc actual Near
+Fra:1 Mem:23.35M (Peak 23.35M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Exact original Road-1
+Fra:1 Mem:24.01M (Peak 24.01M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Exact original Road-1.001
+Fra:1 Mem:24.64M (Peak 24.64M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Exact original Curb-1.001
+Fra:1 Mem:24.67M (Peak 24.67M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Exact original Curb-1
+Fra:1 Mem:25.56M (Peak 25.56M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:24.48M (Peak 25.56M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Failed to denoise, build has no OpenImageDenoise support
+Fra:1 Mem:24.48M (Peak 25.56M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:24.48M (Peak 25.56M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:24.48M (Peak 25.56M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:24.57M (Peak 25.56M) | Time:00:00.10 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:24.57M (Peak 25.56M) | Time:00:00.10 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Failed to denoise, build has no OpenImageDenoise support
+Traceback (most recent call last):
+  File "/workspace/scratch/2843040516df/world-recovery-3/source/D-GRATE-003/r1-glenwick/tests/render_actual_glenwick.py", line 79, in <module>
+    sc.render.filepath=str(k.out/(nm+'.jpg'));bpy.ops.render.render(write_still=True);rec.append({'filename':nm+'.jpg','mode':mode,'camera_location':pos,'aim':aim,'lens':lens,'orthographic_width_m':cam.ortho_scale if cam.type=='ORTHO'else None});print('ACTUAL GLENWICK',nm,flush=True)
+                                              ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/share/blender/scripts/modules/bpy/ops.py", line 109, in __call__
+    ret = _op_call(self.idname_py(), kw)
+RuntimeError: Error: Failed to denoise, build has no OpenImageDenoise support
+Error: Failed to denoise, build has no OpenImageDenoise support
+
+Error: Failed to denoise, build has no OpenImageDenoise support
+Error: Failed to denoise, build has no OpenImageDenoise support
+
+Blender quit

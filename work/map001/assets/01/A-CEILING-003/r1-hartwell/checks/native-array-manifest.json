@@ -1,0 +1,2007 @@
+{
+  "cameras": {
+    "AssemblyEye": {
+      "far": 50.0,
+      "near": 0.025000000372529,
+      "transform": [
+        [
+          -0.768221259117126,
+          0.0,
+          0.64018440246582
+        ],
+        [
+          -0.637300133705139,
+          0.0948178768157959,
+          -0.764760136604309
+        ],
+        [
+          -0.0607009306550026,
+          -0.995494663715363,
+          -0.072841115295887
+        ],
+        [
+          2.0,
+          -4.09999990463257,
+          2.20000004768372
+        ]
+      ],
+      "vertical_fov": 58.0
+    },
+    "JoinEye": {
+      "far": 50.0,
+      "near": 0.025000000372529,
+      "transform": [
+        [
+          -0.720701277256012,
+          0.0,
+          0.693245828151703
+        ],
+        [
+          -0.450368851423264,
+          0.76023143529892,
+          -0.46820530295372
+        ],
+        [
+          -0.527027189731598,
+          -0.649652421474457,
+          -0.547899663448334
+        ],
+        [
+          3.60999989509583,
+          -0.490000009536743,
+          1.70000004768372
+        ]
+      ],
+      "vertical_fov": 62.0
+    },
+    "PerfEye": {
+      "far": 50.0,
+      "near": 0.025000000372529,
+      "transform": [
+        [
+          0.800000011920929,
+          0.0,
+          0.600000023841858
+        ],
+        [
+          -0.488240122795105,
+          0.581238150596619,
+          0.650986790657043
+        ],
+        [
+          -0.348742932081223,
+          -0.813733518123627,
+          0.464990526437759
+        ],
+        [
+          1.0,
+          -0.340000003576279,
+          1.27999997138977
+        ]
+      ],
+      "vertical_fov": 54.0
+    },
+    "RoomEye": {
+      "far": 50.0,
+      "near": 0.025000000372529,
+      "transform": [
+        [
+          -0.996574223041534,
+          0.0,
+          0.0827033445239067
+        ],
+        [
+          -0.0425295829772949,
+          0.85764479637146,
+          -0.512480914592743
+        ],
+        [
+          -0.0709300935268402,
+          -0.514242589473724,
+          -0.854706704616547
+        ],
+        [
+          1.75,
+          -1.45000004768372,
+          0.239999994635582
+        ]
+      ],
+      "vertical_fov": 64.0
+    }
+  },
+  "engine": "4.8-stable (official)",
+  "eye_at_m": [
+    1.75,
+    -1.45000004768372,
+    0.239999994635582
+  ],
+  "materials": {
+    "2f864b6fcc647496": {
+      "albedo": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "albedo_map": "res://assets/map001/architecture/A-DOOR_FRAME-002/material/TEX_Frame_Powder_BaseColor.png",
+      "ao_channel": 0,
+      "ao_map": "",
+      "kind": "standard",
+      "metal_channel": 0,
+      "metal_map": "",
+      "metallic": 0.0,
+      "normal_map": "res://assets/map001/architecture/A-DOOR_FRAME-002/material/TEX_Frame_Powder_NormalGL.png",
+      "normal_scale": 0.125,
+      "resource": "res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Powder.tres",
+      "rough_channel": 0,
+      "rough_map": "res://assets/map001/architecture/A-DOOR_FRAME-002/material/TEX_Frame_Powder_Roughness.png",
+      "roughness": 1.0,
+      "transparent": 0,
+      "two_sided": false,
+      "uv_offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uv_scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "475ebad6050abd6d": {
+      "albedo": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "albedo_map": "res://textures/TEX_URB_Concrete_Cast_001_BaseColor.png",
+      "ao_channel": 0,
+      "ao_map": "res://textures/TEX_URB_Concrete_Cast_001_AO.png",
+      "kind": "standard",
+      "metal_channel": 0,
+      "metal_map": "",
+      "metallic": 0.0,
+      "normal_map": "res://textures/TEX_URB_Concrete_Cast_001_NormalGL.png",
+      "normal_scale": 1.0,
+      "resource": "res://MAT_URB_Concrete_Cast_001.tres",
+      "rough_channel": 0,
+      "rough_map": "res://textures/TEX_URB_Concrete_Cast_001_Roughness.png",
+      "roughness": 1.0,
+      "transparent": 0,
+      "two_sided": false,
+      "uv_offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uv_scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "8f00175c01309cac": {
+      "albedo": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "albedo_map": "res://textures/TEX_URB_Plaster_Painted_001_BaseColor.png",
+      "ao_channel": 0,
+      "ao_map": "res://textures/TEX_URB_Plaster_Painted_001_AO.png",
+      "kind": "standard",
+      "metal_channel": 0,
+      "metal_map": "",
+      "metallic": 0.0,
+      "normal_map": "res://textures/TEX_URB_Plaster_Painted_001_NormalGL.png",
+      "normal_scale": 1.0,
+      "resource": "res://MAT_URB_Plaster_Painted_001.tres",
+      "rough_channel": 0,
+      "rough_map": "res://textures/TEX_URB_Plaster_Painted_001_Roughness.png",
+      "roughness": 1.0,
+      "transparent": 0,
+      "two_sided": false,
+      "uv_offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uv_scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "meshes": {
+    "native_000": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-CEILING-003/Hartwell/SM_URB_HartwellStructuralEdge_003.obj",
+      "surface": 0,
+      "tris": 32,
+      "vertices": 75
+    },
+    "native_001": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-CEILING-003/Hartwell/SM_URB_HartwellBackingSlab_003.obj",
+      "surface": 0,
+      "tris": 12,
+      "vertices": 30
+    },
+    "native_002": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-CEILING-003/Hartwell/SM_URB_HartwellTGrid_003.obj",
+      "surface": 0,
+      "tris": 2380,
+      "vertices": 5474
+    },
+    "native_003": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-CEILING-003/Hartwell/SM_URB_HartwellPerimeterNear_003.obj",
+      "surface": 0,
+      "tris": 72,
+      "vertices": 182
+    },
+    "native_004": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-CEILING-003/Hartwell/SM_URB_HartwellSolid0Near_003.obj",
+      "surface": 0,
+      "tris": 44,
+      "vertices": 103
+    },
+    "native_005": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-CEILING-003/Hartwell/SM_URB_HartwellSolid3Near_003.obj",
+      "surface": 0,
+      "tris": 44,
+      "vertices": 103
+    },
+    "native_006": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-CEILING-003/Hartwell/SM_URB_HartwellSolid2Near_003.obj",
+      "surface": 0,
+      "tris": 44,
+      "vertices": 103
+    },
+    "native_007": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-CEILING-003/Hartwell/SM_URB_HartwellSolid1Near_003.obj",
+      "surface": 0,
+      "tris": 44,
+      "vertices": 103
+    },
+    "native_008": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-CEILING-003/Hartwell/SM_URB_HartwellPerforatedNear_003.obj",
+      "surface": 0,
+      "tris": 4048,
+      "vertices": 7989
+    },
+    "native_009": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-CEILING-002/SM_URB_ServiceCeilingSubstrate_002.obj",
+      "surface": 0,
+      "tris": 1792,
+      "vertices": 2920
+    },
+    "native_010": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-CEILING-002/SM_URB_CeilingPerimeterSeat_002.obj",
+      "surface": 0,
+      "tris": 224,
+      "vertices": 264
+    },
+    "native_011": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-CEILING-002/SM_URB_SteppedDoubleSoffitFields_002.obj",
+      "surface": 0,
+      "tris": 72,
+      "vertices": 120
+    },
+    "native_012": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-CEILING-002/SM_URB_PiercedCentralServiceCassette_002.obj",
+      "surface": 0,
+      "tris": 1200,
+      "vertices": 1608
+    },
+    "native_013": {
+      "four_buffers": [
+        ".xyz",
+        ".norm",
+        ".uv",
+        ".idx"
+      ],
+      "name": "",
+      "resource": "res://assets/map001/architecture/A-CEILING-002/SM_URB_SpunServiceSocketReturn_002.obj",
+      "surface": 0,
+      "tris": 6048,
+      "vertices": 10873
+    }
+  },
+  "objects": [
+    {
+      "parts": [
+        [
+          "native_000",
+          "475ebad6050abd6d"
+        ]
+      ],
+      "path": "Hartwell/Common/StructuralEdge",
+      "range_m_from_actual_street_eye": 2.33696150779724,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_001",
+          "475ebad6050abd6d"
+        ]
+      ],
+      "path": "Hartwell/Common/BackingSlab",
+      "range_m_from_actual_street_eye": 2.38332891464233,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_002",
+          "2f864b6fcc647496"
+        ]
+      ],
+      "path": "Hartwell/Common/TGrid",
+      "range_m_from_actual_street_eye": 2.30959963798523,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_003",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Perimeter",
+      "range_m_from_actual_street_eye": 2.30005216598511,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_004",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_1_1",
+      "range_m_from_actual_street_eye": 1.94591677188873,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.200000002980232,
+          0.0,
+          0.200000002980232
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_005",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_1_2",
+      "range_m_from_actual_street_eye": 1.62683498859406,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.800000011920929,
+          0.0,
+          0.200000002980232
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_006",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_1_3",
+      "range_m_from_actual_street_eye": 1.49217700958252,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.39999997615814,
+          0.0,
+          0.200000002980232
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_007",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_1_4",
+      "range_m_from_actual_street_eye": 1.58952581882477,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          2.0,
+          0.0,
+          0.200000002980232
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_004",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_1_5",
+      "range_m_from_actual_street_eye": 1.88323974609375,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          2.59999990463257,
+          0.0,
+          0.200000002980232
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_005",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_1_6",
+      "range_m_from_actual_street_eye": 2.29925894737244,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          3.20000004768372,
+          0.0,
+          0.200000002980232
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_007",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_2_1",
+      "range_m_from_actual_street_eye": 2.11153793334961,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.200000002980232,
+          0.0,
+          0.800000011920929
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_008",
+          "2f864b6fcc647496"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_2_2",
+      "range_m_from_actual_street_eye": 1.82008850574493,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.800000011920929,
+          0.0,
+          0.800000011920929
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_005",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_2_3",
+      "range_m_from_actual_street_eye": 1.70252525806427,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.39999997615814,
+          0.0,
+          0.800000011920929
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_006",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_2_4",
+      "range_m_from_actual_street_eye": 1.78846085071564,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          2.0,
+          0.0,
+          0.800000011920929
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_008",
+          "2f864b6fcc647496"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_2_5",
+      "range_m_from_actual_street_eye": 2.05249166488647,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          2.59999990463257,
+          0.0,
+          0.800000011920929
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_004",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_2_6",
+      "range_m_from_actual_street_eye": 2.4410228729248,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          3.20000004768372,
+          0.0,
+          0.800000011920929
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_006",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_3_1",
+      "range_m_from_actual_street_eye": 2.41879963874817,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.200000002980232,
+          0.0,
+          1.39999997615814
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_008",
+          "2f864b6fcc647496"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_3_2",
+      "range_m_from_actual_street_eye": 2.16903710365295,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.800000011920929,
+          0.0,
+          1.39999997615814
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_004",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_3_3",
+      "range_m_from_actual_street_eye": 2.07137441635132,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.39999997615814,
+          0.0,
+          1.39999997615814
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_005",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_3_4",
+      "range_m_from_actual_street_eye": 2.1425666809082,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          2.0,
+          0.0,
+          1.39999997615814
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_008",
+          "2f864b6fcc647496"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_3_5",
+      "range_m_from_actual_street_eye": 2.36742949485779,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          2.59999990463257,
+          0.0,
+          1.39999997615814
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_007",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_3_6",
+      "range_m_from_actual_street_eye": 2.71119737625122,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          3.20000004768372,
+          0.0,
+          1.39999997615814
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_005",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_4_1",
+      "range_m_from_actual_street_eye": 2.82180643081665,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.200000002980232,
+          0.0,
+          2.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_008",
+          "2f864b6fcc647496"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_4_2",
+      "range_m_from_actual_street_eye": 2.61088538169861,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.800000011920929,
+          0.0,
+          2.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_007",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_4_3",
+      "range_m_from_actual_street_eye": 2.53033447265625,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.39999997615814,
+          0.0,
+          2.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_004",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_4_4",
+      "range_m_from_actual_street_eye": 2.58893632888794,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          2.0,
+          0.0,
+          2.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_008",
+          "2f864b6fcc647496"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_4_5",
+      "range_m_from_actual_street_eye": 2.77789878845215,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          2.59999990463257,
+          0.0,
+          2.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_006",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_4_6",
+      "range_m_from_actual_street_eye": 3.07613277435303,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          3.20000004768372,
+          0.0,
+          2.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_004",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_5_1",
+      "range_m_from_actual_street_eye": 3.28551244735718,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.200000002980232,
+          0.0,
+          2.59999990463257
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_005",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_5_2",
+      "range_m_from_actual_street_eye": 3.10718393325806,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.800000011920929,
+          0.0,
+          2.59999990463257
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_006",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_5_3",
+      "range_m_from_actual_street_eye": 3.03884696960449,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.39999997615814,
+          0.0,
+          2.59999990463257
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_007",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_5_4",
+      "range_m_from_actual_street_eye": 3.08781337738037,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          2.0,
+          0.0,
+          2.59999990463257
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_004",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_5_5",
+      "range_m_from_actual_street_eye": 3.24878311157227,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          2.59999990463257,
+          0.0,
+          2.59999990463257
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_005",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_5_6",
+      "range_m_from_actual_street_eye": 3.50636458396912,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          3.20000004768372,
+          0.0,
+          2.59999990463257
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_007",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_6_1",
+      "range_m_from_actual_street_eye": 3.78768944740295,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.200000002980232,
+          0.0,
+          3.20000004768372
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_004",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_6_2",
+      "range_m_from_actual_street_eye": 3.63408756256104,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.800000011920929,
+          0.0,
+          3.20000004768372
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_005",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_6_3",
+      "range_m_from_actual_street_eye": 3.57583451271057,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.39999997615814,
+          0.0,
+          3.20000004768372
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_006",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_6_4",
+      "range_m_from_actual_street_eye": 3.61753940582275,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          2.0,
+          0.0,
+          3.20000004768372
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_007",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_6_5",
+      "range_m_from_actual_street_eye": 3.75587439537048,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          2.59999990463257,
+          0.0,
+          3.20000004768372
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_004",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "Hartwell/Near/Tile_6_6",
+      "range_m_from_actual_street_eye": 3.98077774047852,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          3.20000004768372,
+          0.0,
+          3.20000004768372
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_009",
+          "475ebad6050abd6d"
+        ]
+      ],
+      "path": "EastMerrin/Near/ServiceCeilingSubstrate",
+      "range_m_from_actual_street_eye": 4.85078954696655,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          4.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_010",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "EastMerrin/Near/CeilingPerimeterSeat",
+      "range_m_from_actual_street_eye": 4.82599639892578,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          4.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_011",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "EastMerrin/Near/SteppedDoubleSoffitFields",
+      "range_m_from_actual_street_eye": 4.8266773223877,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          4.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_012",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "EastMerrin/Near/PiercedCentralServiceCassette",
+      "range_m_from_actual_street_eye": 4.82622337341309,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          4.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_013",
+          "2f864b6fcc647496"
+        ]
+      ],
+      "path": "EastMerrin/Near/SpunServiceSocketReturn",
+      "range_m_from_actual_street_eye": 4.82584524154663,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          4.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_009",
+          "475ebad6050abd6d"
+        ]
+      ],
+      "path": "NorthMerrin/Near/ServiceCeilingSubstrate",
+      "range_m_from_actual_street_eye": 5.96742486953735,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          4.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_010",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "NorthMerrin/Near/CeilingPerimeterSeat",
+      "range_m_from_actual_street_eye": 5.94728851318359,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          4.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_011",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "NorthMerrin/Near/SteppedDoubleSoffitFields",
+      "range_m_from_actual_street_eye": 5.94784116744995,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          4.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_012",
+          "8f00175c01309cac"
+        ]
+      ],
+      "path": "NorthMerrin/Near/PiercedCentralServiceCassette",
+      "range_m_from_actual_street_eye": 5.94747257232666,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          4.0
+        ]
+      ]
+    },
+    {
+      "parts": [
+        [
+          "native_013",
+          "2f864b6fcc647496"
+        ]
+      ],
+      "path": "NorthMerrin/Near/SpunServiceSocketReturn",
+      "range_m_from_actual_street_eye": 5.94716596603394,
+      "world": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          4.0
+        ]
+      ]
+    }
+  ],
+  "reference_LOD_camera": "RoomEye",
+  "scope": "Godot 4.8 direct headless geometry/material/camera readback, genuine scene. Not game pixels. LOD selection uses actual geometry center and the named eye; fixed selected LOD for all comparison photos."
+}

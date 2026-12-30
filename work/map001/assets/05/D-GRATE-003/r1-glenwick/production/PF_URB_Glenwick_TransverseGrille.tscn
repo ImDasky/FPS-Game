@@ -1,0 +1,14 @@
+[gd_scene load_steps=5 format=3]
+[ext_resource type="PackedScene" path="res://D-SIDEWALK-001.tscn" id="stock"]
+[ext_resource type="PackedScene" path="res://glenwick/Glenwick-Near.glb" id="near"]
+[ext_resource type="PackedScene" path="res://glenwick/Glenwick-Far.glb" id="far"]
+[ext_resource type="Script" path="res://glenwick/glenwick_lod.gd" id="script"]
+[node name="GlenwickGrilleReceiver" instance=ExtResource("stock")]
+[node name="Near" parent="." index="0"]
+visible = false
+[node name="Far" parent="." index="1"]
+visible = false
+[node name="ActualGrilleReceiverVisuals" type="Node3D" parent="." index="3"]
+script = ExtResource("script")
+[node name="Near" parent="ActualGrilleReceiverVisuals" instance=ExtResource("near")]
+[node name="Far" parent="ActualGrilleReceiverVisuals" instance=ExtResource("far")]

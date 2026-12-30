@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/2843040516df/world-recovery-3/source/D-GRATE-003/r1-glenwick/source/author_glenwick.py", line 94, in <module>
+    for i,role in enumerate(['CastSlab','WalkJoint']):o,rec=cut_stock(*s[i],role,col);o.name='Receiver'+role;parts.append(o);receipts[role]=rec
+                                                            ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/2843040516df/world-recovery-3/source/D-GRATE-003/r1-glenwick/source/author_glenwick.py", line 64, in cut_stock
+    nearest,_,fi,dist=tree.find_nearest(q);index=faces[fi];a,b,c=v[index];w=nearest-np.asarray(a);u=b-a;z=c-a;vv=np.column_stack((u,z));bc=np.linalg.lstsq(vv,np.asarray(w),rcond=None)[0];weights=np.array([1-bc.sum(),bc[0],bc[1]]);normal=weights@no[index];normal/=max(np.linalg.norm(normal),1.e-15);norm.append(tuple(normal));layer.data[li].uv=weights@uv[index];source_distance.append(float(dist))
+                                                                            ~~~~~~~^~~~~~~~~~~~~~
+AttributeError: Vector subtraction: (Vector - numpy.ndarray) invalid type for this operation
+Blender 4.3.2
+
+Blender quit

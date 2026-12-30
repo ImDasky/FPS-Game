@@ -1,0 +1,17 @@
+[gd_scene load_steps=6 format=3]
+[ext_resource type="Script" path="BellmarshCloth.gd" id="1"]
+[ext_resource type="Shader" path="bellmarsh_cloth.gdshader" id="2"]
+[ext_resource type="Texture2D" path="cloth_albedo.png" id="3"]
+[ext_resource type="Texture2D" path="cloth_roughness.png" id="4"]
+[sub_resource type="ShaderMaterial" id="art"]
+shader=ExtResource("2")
+shader_parameter/cloth_albedo=ExtResource("3")
+shader_parameter/cloth_roughness=ExtResource("4")
+[node name="BellmarshSnaggedCloth003" type="Node3D"]
+script=ExtResource("1")
+[node name="Cloth" type="MeshInstance3D" parent="."]
+material_override=SubResource("art")
+cast_shadow=1
+gi_mode=0
+visibility_range_end=12.0
+visible=false

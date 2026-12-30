@@ -1,0 +1,23 @@
+[gd_scene load_steps=5 format=3]
+[ext_resource type="PackedScene" path="res://glenwick/PF_URB_Glenwick_TransverseGrille.tscn" id="insert"]
+[ext_resource type="PackedScene" path="res://D-SIDEWALK-001.tscn" id="walk"]
+[ext_resource type="PackedScene" path="res://D-ROAD-001.tscn" id="road"]
+[ext_resource type="PackedScene" path="res://D-CURB-001.tscn" id="curb"]
+[node name="GlenwickActualStockFixture" type="Node3D"]
+[node name="Replacement" parent="." instance=ExtResource("insert")]
+[node name="OriginalWalkBefore" parent="." instance=ExtResource("walk")]
+position = Vector3(0,0,4)
+[node name="OriginalWalkAfter" parent="." instance=ExtResource("walk")]
+position = Vector3(0,0,-4)
+[node name="ActualRoadBefore" parent="." instance=ExtResource("road")]
+position = Vector3(-8,0,4)
+[node name="ActualRoadCenter" parent="." instance=ExtResource("road")]
+position = Vector3(-8,0,0)
+[node name="ActualRoadAfter" parent="." instance=ExtResource("road")]
+position = Vector3(-8,0,-4)
+[node name="ActualCurbBefore" parent="." instance=ExtResource("curb")]
+position = Vector3(0,0,4)
+[node name="ActualCurbCenter" parent="." instance=ExtResource("curb")]
+position = Vector3(0,0,0)
+[node name="ActualCurbAfter" parent="." instance=ExtResource("curb")]
+position = Vector3(0,0,-4)

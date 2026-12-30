@@ -1,0 +1,121 @@
+{
+  "asset_id": "D-GRATE-003",
+  "human_readable_name": "Glenwick Transverse Service Grille",
+  "category": "D Roads and infrastructure",
+  "subcategory": "Drainage grate (static decorative game environment)",
+  "map_association": "Map 001",
+  "reusability_classification": "Reusable modular sidewalk replacement insert, one baseline asset plus supporting derivative receiver/LODs",
+  "description": "Original fictional urban two-bank straight staggered rectangular static grille, actual cut existing 1.8x4m shared sidewalk receiver. Not actual drainage engineering. No real performance/load/installation certification.",
+  "baseline_deliverables_credit": 0,
+  "status": "REVISION_REQUIRED",
+  "local_scope_source_physical_opening_and_seating": "PASS",
+  "native_validation": "PASS",
+  "visual_approval": "HELD; no whole grade",
+  "source_file_paths": [
+    "source/Glenwick-Editable.blend",
+    "source/author_glenwick.py",
+    "source/shared-dependency-register.json"
+  ],
+  "production_asset_paths": [
+    "production/Glenwick-Near.glb",
+    "production/Glenwick-Far.glb",
+    "production/PF_URB_Glenwick_TransverseGrille.tscn",
+    "production/PF_Map001_Glenwick_ActualStockFixture.tscn"
+  ],
+  "actual_asset_source_private_archive": {
+    "library_file_id": "libfile_c3d7b61105588191ba2de621454a027b",
+    "bytes": 840223,
+    "sha256": "538b129ccaa848cfd3b6c3aa26e9e1e77178f69991714205df62e81720d87c58",
+    "crc_members": 35,
+    "exact_member_bytes_and_sha": true
+  },
+  "texture_dependencies": {
+    "TEX_URB_Concrete_Cast_001_BaseColor.png": {
+      "sha256": "36a1a1ae05b7f6f7021b89a6a5f89d990e6eb395e922ce9d076397b55e15e142"
+    },
+    "TEX_URB_Concrete_Cast_001_NormalGL.png": {
+      "sha256": "9248761505af800b948f4c654246a432711903379d24e096d244ce3a4b791bab"
+    },
+    "TEX_URB_Concrete_Cast_001_Roughness.png": {
+      "sha256": "997f26f4e6ac9ae580ba6e517f9dd4989f1fc52d955fd48b5b2f910f9b6f36a5"
+    },
+    "TEX_URB_Concrete_Cast_001_AO.png": {
+      "sha256": "ef97602421c7ab47d15be5c9e80586b927c69b8800ff098e42aea3da88885b25"
+    },
+    "TEX_URB_Zinc_Weathered_001_BaseColor.png": {
+      "sha256": "1f4f245104a92f60714652eafdcc1287fe85859e6c6cee49e8955367896eba82"
+    },
+    "TEX_URB_Zinc_Weathered_001_NormalGL.png": {
+      "sha256": "c9bf5a3ecfa788cd016196281aeaa66bc562531b5bde5d07b928859f9e306940"
+    },
+    "TEX_URB_Zinc_Weathered_001_Roughness.png": {
+      "sha256": "86f98558f1d11e6cb71c577717f6f2b6d84230496044511ef9dcaf73050266bf"
+    },
+    "TEX_URB_Zinc_Weathered_001_AO.png": {
+      "sha256": "169bca061bc03a0f28be7e8e32b8d15aff2daa5def3ce38bf5e27569eb0356b9"
+    },
+    "TEX_URB_Zinc_Weathered_001_Metallic.png": {
+      "sha256": "bf6e8e136545c8d85d661fa11989a21a4b17fcbf7093d8fd31453295e02afecf"
+    }
+  },
+  "material_dependencies": [
+    "res://MAT_URB_Sidewalk_ConcreteShared.tres",
+    "res://MAT_URB_Sidewalk_Joint.tres",
+    "res://MAT_URB_Zinc_Weathered_001.tres"
+  ],
+  "actual_grille_receiver_cavity_rectangle_m": [
+    1.16,
+    0.48
+  ],
+  "actual_visual_cavity_depth_m": 0.125,
+  "actual_receiver_dimensions_m": [
+    1.8,
+    0.131,
+    4.0
+  ],
+  "actual_native_triangle_count": {
+    "Near": 11604,
+    "Far": 4196
+  },
+  "collision_information": "Exact actual shared existing D-SIDEWALK-001 inherited BoxShape3D walk proxy; no new collider; visual slots physically open independently verified; not real structural/installation engineering. Original uncut visual stock hidden.",
+  "LODs": "Actual native exclusive 20m near/far; actual 24 ribs and open cavity in both tiers, separate retained native mesh bodies",
+  "destruction_compatibility": "None authored, inert environment asset only",
+  "producing_agent": "05 World",
+  "reviewing_agent": "03 Materials, scoped actual optical openness/seat only",
+  "validation_status": "Technical native+actual source PASS, scope optical physical opening passes; whole art HELD",
+  "visual_quality_score": null,
+  "git_commit_reference": null,
+  "licensing_provenance": "Original geometry; existing verified authored K-METAL-001 zinc texture set, not photo scan; existing Concrete040 photographic shared source and exact original stock mesh receiver derivative. No new external or commercial-game asset.",
+  "usage_instructions": "Use actual scene as replacement for one exact 1.8x4m D-SIDEWALK-001 stock visual instance, not overlay on additional solid sidewalk. Original game-only walk proxy inherited, grate and cavity visual static. Keep res paths and shared exact materials.",
+  "revision_history": [
+    {
+      "revision": "R1",
+      "initial_failures": "Raw actual UV0 source chart failures in two recorded previous attempts; final original-source face chart preservation + five tiny true near cut-face fallback metric charts, no actual geometry positions modified; final proof passed. Original native receiver and material identity preserved.",
+      "whole_art_hold": "Bright uniform silver/white outer metal edge and overly regular transitions read pristine rather than aged zinc; broad surrounding actual stock slab appears flat; no complete visual grade."
+    }
+  ],
+  "actual_primary_preview": {
+    "library_file_id": "libfile_c19d848791a881918e6cb29a94c57473",
+    "bytes": 437976,
+    "sha256": "066ed79097fe26b338cb144ef5ae2d9dce54ce9a77bb6f90d54e64582e362e0d"
+  },
+  "actual_unique_optical_archive": {
+    "library_file_id": "libfile_80c3c0edec3481919893091273704eb6",
+    "bytes": 1596284,
+    "sha256": "81be2a8a8e2525caed0e50e62ba380b2c713cd0fef12ec2d302097c0bb0c4ec6",
+    "crc_members": 17,
+    "exact_member_body_sha_and_bytes": true
+  },
+  "preview_paths": [
+    "01-actual-three-quarter.jpg",
+    "02-actual-player-eye.jpg",
+    "03-actual-close-grazing.jpg",
+    "04-matched-true-gray-no-maps.jpg",
+    "05-actual-native-topology.jpg",
+    "06-actual-opposite-angle.jpg",
+    "07-actual-matched-far.jpg",
+    "08-actual-original-uncut-stock-negative.jpg",
+    "09-actual-modular-stock-connected-overhead.jpg"
+  ],
+  "additional_actual_all_26_open_slot_positive_and_original_uncut_negative_per_tier": true
+}
