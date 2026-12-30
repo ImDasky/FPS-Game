@@ -1,0 +1,53 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Material" path="../../../F-DAMAGED_CARDBOARD-002/r4/production/materials/Inner.tres" id="liner"]
+[ext_resource type="Material" path="../../../F-DAMAGED_CARDBOARD-002/r4/production/materials/Core.tres" id="core"]
+[ext_resource type="ArrayMesh" path="meshes/Near_Top.obj" id="Near_Top"]
+[ext_resource type="ArrayMesh" path="meshes/Near_Bottom.obj" id="Near_Bottom"]
+[ext_resource type="ArrayMesh" path="meshes/Near_Core.obj" id="Near_Core"]
+[ext_resource type="ArrayMesh" path="meshes/Far_Top.obj" id="Far_Top"]
+[ext_resource type="ArrayMesh" path="meshes/Far_Bottom.obj" id="Far_Bottom"]
+[ext_resource type="ArrayMesh" path="meshes/Far_Core.obj" id="Far_Core"]
+
+[node name="Maplebank_split_corrugated_divider" type="Node3D"]
+metadata/asset_id = "F-DAMAGED_CARDBOARD-004"
+metadata/baseline_candidate_only = true
+metadata/integrated = false
+metadata/scene_material_import = "BLOCKED_EXACT_SOURCE_IMAGE_LOCAL_MATERIALIZATION"
+metadata/use = "Passive original nonblocking detached cardboard scrap; physical paper liner and corrugated core layers. No gameplay."
+
+[node name="Near_Top" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near_Top")
+material_override = ExtResource("liner")
+visibility_range_begin = 0.0
+visibility_range_end = 2.3
+
+[node name="Near_Bottom" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near_Bottom")
+material_override = ExtResource("liner")
+visibility_range_begin = 0.0
+visibility_range_end = 2.3
+
+[node name="Near_Core" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near_Core")
+material_override = ExtResource("core")
+visibility_range_begin = 0.0
+visibility_range_end = 2.3
+
+[node name="Far_Top" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far_Top")
+material_override = ExtResource("liner")
+visibility_range_begin = 2.3
+visibility_range_end = 12.0
+
+[node name="Far_Bottom" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far_Bottom")
+material_override = ExtResource("liner")
+visibility_range_begin = 2.3
+visibility_range_end = 12.0
+
+[node name="Far_Core" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far_Core")
+material_override = ExtResource("core")
+visibility_range_begin = 2.3
+visibility_range_end = 12.0
