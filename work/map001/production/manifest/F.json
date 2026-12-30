@@ -2134,6 +2134,12 @@
         "previous": "READY",
         "event": "REVISION_REQUIRED",
         "note": "635/635 four cold native runs, 28 closed positive/control shapes zero overlap; actual source optical scoped transparency and geometry pass, chalky edge/noise held; native GPU unknown."
+      },
+      {
+        "at": "2026-12-30T15:59Z",
+        "event": "REVISION_REQUIRED",
+        "previous": "REVISION_REQUIRED",
+        "note": "Harthfen 2540 native, real glass thickness; chalky edges held. No native GPU or full AAA approval."
       }
     ],
     "source_paths": [
@@ -2185,7 +2191,7 @@
     "destruction_compatibility": null,
     "producing_agent": "04",
     "reviewing_agent": null,
-    "validation_status": "635/635 four cold native runs, 28 closed positive/control shapes zero overlap; actual source optical scoped transparency and geometry pass, chalky edge/noise held; native GPU unknown.",
+    "validation_status": "NATIVE_SOURCE_CHECKPOINT_WHOLE_ART_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
     "git_commit": "ef508edd5b06779d981d005db3ab9ef019a03603",
@@ -2968,6 +2974,12 @@
         "previous": "IN_PROGRESS",
         "event": "REVISION_REQUIRED",
         "note": "731/731 four runs, 51-view LOD and physical fold pass; whole look rubbery and jagged creases held."
+      },
+      {
+        "at": "2026-12-30T15:59Z",
+        "event": "REVISION_REQUIRED",
+        "previous": "REVISION_REQUIRED",
+        "note": "Brindle 731x4 native; rubber-like folds held. No native GPU or full AAA approval."
       }
     ],
     "source_paths": [],
@@ -2982,7 +2994,7 @@
     "destruction_compatibility": null,
     "producing_agent": "04",
     "reviewing_agent": null,
-    "validation_status": "731/731 four runs, 51-view LOD and physical fold pass; whole look rubbery and jagged creases held.",
+    "validation_status": "NATIVE_SOURCE_CHECKPOINT_WHOLE_ART_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
     "git_commit": "e07eb279fa006bbdb32a24f81826d339d09847f5",
@@ -3372,7 +3384,7 @@
     ],
     "technical_specifications": "Original fictional debris with genuine thickness/fracture, bounded physics only where applicable; no live world placement.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "VALIDATING",
+    "current_status": "REVISION_REQUIRED",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -3403,6 +3415,12 @@
         "previous": "READY",
         "event": "VALIDATING",
         "note": "436/436 four, actual thin modeled wall and open cavity; optical correction of frosted look underway."
+      },
+      {
+        "at": "2026-12-30T15:59Z",
+        "event": "REVISION_REQUIRED",
+        "previous": "VALIDATING",
+        "note": "Dunmere PET 438x4 native; material frosted, held. No native GPU or full AAA approval."
       }
     ],
     "source_paths": [],
@@ -3417,7 +3435,7 @@
     "destruction_compatibility": null,
     "producing_agent": "04",
     "reviewing_agent": null,
-    "validation_status": "436/436 four, actual thin modeled wall and open cavity; optical correction of frosted look underway.",
+    "validation_status": "NATIVE_SOURCE_CHECKPOINT_WHOLE_ART_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
     "git_commit": null,
@@ -3441,7 +3459,7 @@
     ],
     "technical_specifications": "Original fictional debris with genuine thickness/fracture, bounded physics only where applicable; no live world placement.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "REVISION_REQUIRED",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -3460,7 +3478,14 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T15:59Z",
+        "event": "REVISION_REQUIRED",
+        "previous": "BACKLOG",
+        "note": "Alderkin R1 preferred, R1.1 optical rejected; physical flattened tin held. No native GPU or full AAA approval."
+      }
+    ],
     "source_paths": [],
     "production_paths": [],
     "texture_dependencies": [],
@@ -3473,7 +3498,7 @@
     "destruction_compatibility": null,
     "producing_agent": "04",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "NATIVE_SOURCE_CHECKPOINT_WHOLE_ART_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
     "git_commit": null,
@@ -4013,7 +4038,7 @@
     ],
     "technical_specifications": "Original fictional debris with genuine thickness/fracture, bounded physics only where applicable; no live world placement.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "IN_PROGRESS",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -4032,7 +4057,13 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T15:59Z",
+        "event": "IN_PROGRESS",
+        "note": "Actual new bounded source-first assignment after live manifest check."
+      }
+    ],
     "source_paths": [],
     "production_paths": [],
     "texture_dependencies": [],
@@ -4439,6 +4470,12 @@
         "at": "2026-12-23T20:52Z",
         "event": "REVISION_REQUIRED",
         "note": "Exact local archive29,879,420B SHAfd492a144121ce5b4c2d32e26980ffe5d2016a97ddbfd8f0d0f7e4f6913a8fee, all8 actual56 spp + native15; stiff tent fold and widely spaced thick fray reads artificial. Hold pending independent visual, no integration."
+      },
+      {
+        "at": "2026-12-30T15:59Z",
+        "event": "REVISION_REQUIRED",
+        "previous": "REVISION_REQUIRED",
+        "note": "Larkwell R2 861x4 native; genuine folds, grazing diagnostic discrepancies and finish held. No native GPU or full AAA approval."
       }
     ],
     "source_paths": [],
@@ -4453,7 +4490,7 @@
     "destruction_compatibility": null,
     "producing_agent": "04",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "NATIVE_SOURCE_CHECKPOINT_WHOLE_ART_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
     "git_commit": null,
@@ -4668,7 +4705,7 @@
     ],
     "technical_specifications": "Original fictional debris with genuine thickness/fracture, bounded physics only where applicable; no live world placement.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "REVISION_REQUIRED",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -4687,7 +4724,14 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T15:59Z",
+        "event": "REVISION_REQUIRED",
+        "previous": "BACKLOG",
+        "note": "Ternwick 862x4 native; actual authored weave, rigid look held. No native GPU or full AAA approval."
+      }
+    ],
     "source_paths": [],
     "production_paths": [],
     "texture_dependencies": [],
@@ -4700,7 +4744,7 @@
     "destruction_compatibility": null,
     "producing_agent": "04",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "NATIVE_SOURCE_CHECKPOINT_WHOLE_ART_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
     "git_commit": null,
@@ -4724,7 +4768,7 @@
     ],
     "technical_specifications": "Original fictional debris with genuine thickness/fracture, bounded physics only where applicable; no live world placement.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "REVISION_REQUIRED",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -4743,7 +4787,14 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T15:59Z",
+        "event": "REVISION_REQUIRED",
+        "previous": "BACKLOG",
+        "note": "Hedgemill R1.1 724x4 native, 51 moving controls; original components remain held. No native GPU or full AAA approval."
+      }
+    ],
     "source_paths": [],
     "production_paths": [],
     "texture_dependencies": [],
@@ -4756,7 +4807,7 @@
     "destruction_compatibility": null,
     "producing_agent": "04",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "NATIVE_SOURCE_CHECKPOINT_WHOLE_ART_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
     "git_commit": null,
