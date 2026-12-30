@@ -1,0 +1,2804 @@
+{
+  "scope": "Actual imported native triangle membership/physical butt joints across two independent original static stool and wall-worktop drafts, both source material roles and LODs. No optical, performance, game or integration claim.",
+  "native_arrays_sha256": "91bfe99e70094536adfb337819165b77fb227726e875d397890f3c8f673f5506",
+  "assets": {
+    "C-CHAIR-006": {
+      "Near": {
+        "sources": [
+          {
+            "role": "wood",
+            "source_triangles": 1632,
+            "native_triangles": 1632,
+            "exact_native_triangle_multiset": true,
+            "native_to_source_max_m": 2.5749206988834317e-08,
+            "source_to_native_max_m": 2.5749206988834317e-08
+          }
+        ],
+        "actual_component_count": 9,
+        "actual_component_groups": {
+          "CarvedDishSeat": {
+            "role": "wood",
+            "actual_native_triangles": 864,
+            "actual_native_bounds_m": [
+              [
+                -0.193000003695488,
+                0.716000020503998,
+                -0.193000003695488
+              ],
+              [
+                0.193000003695488,
+                0.763000011444092,
+                0.193000003695488
+              ]
+            ]
+          },
+          "LegLB": {
+            "role": "wood",
+            "actual_native_triangles": 160,
+            "actual_native_bounds_m": [
+              [
+                -0.200834095478058,
+                0.0,
+                -0.200834095478058
+              ],
+              [
+                -0.0541759990155697,
+                0.716000020503998,
+                -0.0541759990155697
+              ]
+            ]
+          },
+          "LegLF": {
+            "role": "wood",
+            "actual_native_triangles": 160,
+            "actual_native_bounds_m": [
+              [
+                -0.200834095478058,
+                0.0,
+                0.0541759990155697
+              ],
+              [
+                -0.0541759990155697,
+                0.716000020503998,
+                0.200834095478058
+              ]
+            ]
+          },
+          "LegRB": {
+            "role": "wood",
+            "actual_native_triangles": 160,
+            "actual_native_bounds_m": [
+              [
+                0.0541759990155697,
+                0.0,
+                -0.200834095478058
+              ],
+              [
+                0.200834095478058,
+                0.716000020503998,
+                -0.0541759990155697
+              ]
+            ]
+          },
+          "LegRF": {
+            "role": "wood",
+            "actual_native_triangles": 160,
+            "actual_native_bounds_m": [
+              [
+                0.0541759990155697,
+                0.0,
+                0.0541759990155697
+              ],
+              [
+                0.200834095478058,
+                0.716000020503998,
+                0.200834095478058
+              ]
+            ]
+          },
+          "LongFootRailB": {
+            "role": "wood",
+            "actual_native_triangles": 32,
+            "actual_native_bounds_m": [
+              [
+                -0.128203898668289,
+                0.209999993443489,
+                -0.162234604358673
+              ],
+              [
+                0.128203898668289,
+                0.25,
+                -0.13223460316658
+              ]
+            ]
+          },
+          "LongFootRailF": {
+            "role": "wood",
+            "actual_native_triangles": 32,
+            "actual_native_bounds_m": [
+              [
+                -0.128203898668289,
+                0.209999993443489,
+                0.13223460316658
+              ],
+              [
+                0.128203898668289,
+                0.25,
+                0.162234604358673
+              ]
+            ]
+          },
+          "CrossFootRailL": {
+            "role": "wood",
+            "actual_native_triangles": 32,
+            "actual_native_bounds_m": [
+              [
+                -0.153687193989754,
+                0.270000010728836,
+                -0.119405001401901
+              ],
+              [
+                -0.123687200248241,
+                0.310000002384186,
+                0.119405001401901
+              ]
+            ]
+          },
+          "CrossFootRailR": {
+            "role": "wood",
+            "actual_native_triangles": 32,
+            "actual_native_bounds_m": [
+              [
+                0.123687200248241,
+                0.270000010728836,
+                -0.119405001401901
+              ],
+              [
+                0.153687193989754,
+                0.310000002384186,
+                0.119405001401901
+              ]
+            ]
+          }
+        },
+        "joint_count": 12,
+        "joint_failures": [
+          {
+            "a": "LegLB",
+            "b": "CarvedDishSeat",
+            "expected_butt_axis": 1
+          },
+          {
+            "a": "LegLF",
+            "b": "CarvedDishSeat",
+            "expected_butt_axis": 1
+          },
+          {
+            "a": "LegRB",
+            "b": "CarvedDishSeat",
+            "expected_butt_axis": 1
+          },
+          {
+            "a": "LegRF",
+            "b": "CarvedDishSeat",
+            "expected_butt_axis": 1
+          }
+        ],
+        "actual_joint_rows": [
+          {
+            "parts": [
+              "LegLB",
+              "CarvedDishSeat"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              null,
+              null,
+              null,
+              null,
+              163.56518370467543,
+              156.41868186519105,
+              null,
+              156.41868240628165,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              0.1388240046799183,
+              0.1388240046799183
+            ],
+            "actual_center_gap_mm": 163.56518370467543,
+            "pass": false,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              null,
+              null,
+              null,
+              null,
+              166.56518370467543,
+              159.41868186519105,
+              null,
+              159.41868240628165,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "LegLF",
+              "CarvedDishSeat"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              null,
+              null,
+              null,
+              156.41868240628165,
+              163.56518370467543,
+              null,
+              0.0,
+              156.41868186519105,
+              null
+            ],
+            "actual_overlap_span_m": [
+              0.1388240046799183,
+              0.1388240046799183
+            ],
+            "actual_center_gap_mm": 163.56518370467543,
+            "pass": false,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              null,
+              null,
+              null,
+              159.41868240628165,
+              166.56518370467543,
+              null,
+              3.0000000000000027,
+              159.41868186519105,
+              null
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "LegRB",
+              "CarvedDishSeat"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              null,
+              156.41868186519105,
+              0.0,
+              null,
+              163.56518370467543,
+              156.41868240628165,
+              null,
+              null,
+              null
+            ],
+            "actual_overlap_span_m": [
+              0.1388240046799183,
+              0.1388240046799183
+            ],
+            "actual_center_gap_mm": 163.56518370467543,
+            "pass": false,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              null,
+              159.41868186519105,
+              3.0000000000000027,
+              null,
+              166.56518370467543,
+              159.41868240628165,
+              null,
+              null,
+              null
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "LegRF",
+              "CarvedDishSeat"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              0.0,
+              156.41868240628165,
+              null,
+              156.41868186519105,
+              163.56518370467532,
+              null,
+              null,
+              null,
+              null
+            ],
+            "actual_overlap_span_m": [
+              0.1388240046799183,
+              0.1388240046799183
+            ],
+            "actual_center_gap_mm": 163.56518370467532,
+            "pass": false,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              159.41868240628165,
+              null,
+              159.41868186519105,
+              166.56518370467532,
+              null,
+              null,
+              null,
+              null
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "LegLB",
+              "LongFootRailB"
+            ],
+            "axis": 0,
+            "actual_contact_samples_mm": [
+              -3.513923707565425e-06,
+              -3.513923707565425e-06,
+              -3.513923707565425e-06,
+              -8.116204930352922e-06,
+              -8.116204930352922e-06,
+              -8.116204902597346e-06,
+              -1.271848613926263e-05,
+              -1.2718486111507055e-05,
+              -1.2718486111507055e-05
+            ],
+            "actual_overlap_span_m": [
+              0.04000000655651101,
+              0.030000001192093007
+            ],
+            "actual_center_gap_mm": -8.116204930352922e-06,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              2.999996486076295,
+              2.999996486076295,
+              2.999996486076295,
+              2.999991883795086,
+              2.999991883795086,
+              2.999991883795086,
+              2.9999872815138633,
+              2.999987281513877,
+              2.9999872815138913
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "LongFootRailB",
+              "LegRB"
+            ],
+            "axis": 0,
+            "actual_contact_samples_mm": [
+              -3.513923707565425e-06,
+              -3.5139237353210007e-06,
+              -3.513923707565425e-06,
+              -8.116204930352922e-06,
+              -8.116204930352922e-06,
+              -8.116204930352922e-06,
+              -1.2718486125384842e-05,
+              -1.2718486125384842e-05,
+              -1.271848613926263e-05
+            ],
+            "actual_overlap_span_m": [
+              0.04000000655651101,
+              0.030000001192093007
+            ],
+            "actual_center_gap_mm": -8.116204930352922e-06,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              2.999996486076295,
+              2.9999964860762676,
+              2.999996486076295,
+              2.9999918837950723,
+              2.9999918837950723,
+              2.9999918837950723,
+              2.999987281513877,
+              2.999987281513877,
+              2.999987281513877
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "LegLF",
+              "LongFootRailF"
+            ],
+            "axis": 0,
+            "actual_contact_samples_mm": [
+              -3.513923707565425e-06,
+              -3.513923707565425e-06,
+              -3.513923707565425e-06,
+              -8.116204930352922e-06,
+              -8.116204930352922e-06,
+              -8.116204902597346e-06,
+              -1.271848613926263e-05,
+              -1.2718486125384842e-05,
+              -1.2718486111507055e-05
+            ],
+            "actual_overlap_span_m": [
+              0.04000000655651101,
+              0.030000001192093007
+            ],
+            "actual_center_gap_mm": -8.116204930352922e-06,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              2.999996486076295,
+              2.999996486076295,
+              2.9999964860762813,
+              2.999991883795086,
+              2.999991883795086,
+              2.999991883795086,
+              2.9999872815138633,
+              2.9999872815138913,
+              2.999987281513877
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "LongFootRailF",
+              "LegRF"
+            ],
+            "axis": 0,
+            "actual_contact_samples_mm": [
+              -3.513923707565425e-06,
+              -3.513923707565425e-06,
+              -3.513923707565425e-06,
+              -8.116204930352922e-06,
+              -8.116204930352922e-06,
+              -8.116204930352922e-06,
+              -1.2718486125384842e-05,
+              -1.2718486125384842e-05,
+              -1.2718486125384842e-05
+            ],
+            "actual_overlap_span_m": [
+              0.04000000655651101,
+              0.030000001192093007
+            ],
+            "actual_center_gap_mm": -8.116204930352922e-06,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              2.999996486076295,
+              2.999996486076295,
+              2.999996486076295,
+              2.9999918837950723,
+              2.9999918837950723,
+              2.9999918837950723,
+              2.999987281513877,
+              2.999987281513877,
+              2.9999872815138913
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "LegLB",
+              "CrossFootRailL"
+            ],
+            "axis": 2,
+            "actual_contact_samples_mm": [
+              1.3029566245381652e-05,
+              8.973591328342856e-06,
+              4.91761641130406e-06,
+              1.302956625925944e-05,
+              8.973591328342856e-06,
+              4.91761641130406e-06,
+              1.3029566245381652e-05,
+              8.973591328342856e-06,
+              4.917616397426272e-06
+            ],
+            "actual_overlap_span_m": [
+              0.029999993741513006,
+              0.03999999165535001
+            ],
+            "actual_center_gap_mm": 8.973591328342856e-06,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.000013029566248,
+              3.000008973591331,
+              3.000004917616414,
+              3.000013029566262,
+              3.000008973591331,
+              3.000004917616414,
+              3.000013029566248,
+              3.000008973591331,
+              3.0000049176164003
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "CrossFootRailL",
+              "LegLF"
+            ],
+            "axis": 2,
+            "actual_contact_samples_mm": [
+              1.3029566245381652e-05,
+              8.973591328342856e-06,
+              4.91761641130406e-06,
+              1.3029566245381652e-05,
+              8.973591328342856e-06,
+              4.917616397426272e-06,
+              1.302956625925944e-05,
+              8.973591342220644e-06,
+              4.91761641130406e-06
+            ],
+            "actual_overlap_span_m": [
+              0.029999993741513006,
+              0.03999999165535001
+            ],
+            "actual_center_gap_mm": 8.973591328342856e-06,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.000013029566248,
+              3.000008973591331,
+              3.000004917616414,
+              3.000013029566248,
+              3.000008973591331,
+              3.0000049176164003,
+              3.000013029566262,
+              3.0000089735913447,
+              3.000004917616414
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "LegRB",
+              "CrossFootRailR"
+            ],
+            "axis": 2,
+            "actual_contact_samples_mm": [
+              1.3029566245381652e-05,
+              8.973591328342856e-06,
+              4.91761641130406e-06,
+              1.3029566245381652e-05,
+              8.973591328342856e-06,
+              4.91761641130406e-06,
+              1.302956625925944e-05,
+              8.973591342220644e-06,
+              4.91761641130406e-06
+            ],
+            "actual_overlap_span_m": [
+              0.029999993741513006,
+              0.03999999165535001
+            ],
+            "actual_center_gap_mm": 8.973591328342856e-06,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.000013029566248,
+              3.000008973591331,
+              3.000004917616414,
+              3.000013029566248,
+              3.000008973591331,
+              3.000004917616414,
+              3.000013029566262,
+              3.0000089735913447,
+              3.000004917616414
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "CrossFootRailR",
+              "LegRF"
+            ],
+            "axis": 2,
+            "actual_contact_samples_mm": [
+              1.3029566245381652e-05,
+              8.973591328342856e-06,
+              4.91761641130406e-06,
+              1.3029566245381652e-05,
+              8.973591328342856e-06,
+              4.91761641130406e-06,
+              1.3029566245381652e-05,
+              8.973591328342856e-06,
+              4.917616397426272e-06
+            ],
+            "actual_overlap_span_m": [
+              0.029999993741513006,
+              0.03999999165535001
+            ],
+            "actual_center_gap_mm": 8.973591328342856e-06,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.000013029566248,
+              3.000008973591331,
+              3.000004917616414,
+              3.000013029566248,
+              3.000008973591331,
+              3.000004917616414,
+              3.000013029566248,
+              3.000008973591331,
+              3.0000049176164003
+            ],
+            "negative_control_pass": true
+          }
+        ],
+        "threshold_mm": 0.1
+      },
+      "Far": {
+        "sources": [
+          {
+            "role": "wood",
+            "source_triangles": 944,
+            "native_triangles": 944,
+            "exact_native_triangle_multiset": true,
+            "native_to_source_max_m": 2.5749206988834317e-08,
+            "source_to_native_max_m": 2.5749206988834317e-08
+          }
+        ],
+        "actual_component_count": 9,
+        "actual_component_groups": {
+          "CarvedDishSeat": {
+            "role": "wood",
+            "actual_native_triangles": 432,
+            "actual_native_bounds_m": [
+              [
+                -0.193000003695488,
+                0.716000020503998,
+                -0.193000003695488
+              ],
+              [
+                0.193000003695488,
+                0.763000011444092,
+                0.193000003695488
+              ]
+            ]
+          },
+          "LegLB": {
+            "role": "wood",
+            "actual_native_triangles": 96,
+            "actual_native_bounds_m": [
+              [
+                -0.200834095478058,
+                0.0,
+                -0.200834095478058
+              ],
+              [
+                -0.0541759990155697,
+                0.716000020503998,
+                -0.0541759990155697
+              ]
+            ]
+          },
+          "LegLF": {
+            "role": "wood",
+            "actual_native_triangles": 96,
+            "actual_native_bounds_m": [
+              [
+                -0.200834095478058,
+                0.0,
+                0.0541759990155697
+              ],
+              [
+                -0.0541759990155697,
+                0.716000020503998,
+                0.200834095478058
+              ]
+            ]
+          },
+          "LegRB": {
+            "role": "wood",
+            "actual_native_triangles": 96,
+            "actual_native_bounds_m": [
+              [
+                0.0541759990155697,
+                0.0,
+                -0.200834095478058
+              ],
+              [
+                0.200834095478058,
+                0.716000020503998,
+                -0.0541759990155697
+              ]
+            ]
+          },
+          "LegRF": {
+            "role": "wood",
+            "actual_native_triangles": 96,
+            "actual_native_bounds_m": [
+              [
+                0.0541759990155697,
+                0.0,
+                0.0541759990155697
+              ],
+              [
+                0.200834095478058,
+                0.716000020503998,
+                0.200834095478058
+              ]
+            ]
+          },
+          "LongFootRailB": {
+            "role": "wood",
+            "actual_native_triangles": 32,
+            "actual_native_bounds_m": [
+              [
+                -0.128203898668289,
+                0.209999993443489,
+                -0.162234604358673
+              ],
+              [
+                0.128203898668289,
+                0.25,
+                -0.13223460316658
+              ]
+            ]
+          },
+          "LongFootRailF": {
+            "role": "wood",
+            "actual_native_triangles": 32,
+            "actual_native_bounds_m": [
+              [
+                -0.128203898668289,
+                0.209999993443489,
+                0.13223460316658
+              ],
+              [
+                0.128203898668289,
+                0.25,
+                0.162234604358673
+              ]
+            ]
+          },
+          "CrossFootRailL": {
+            "role": "wood",
+            "actual_native_triangles": 32,
+            "actual_native_bounds_m": [
+              [
+                -0.153687193989754,
+                0.270000010728836,
+                -0.119405001401901
+              ],
+              [
+                -0.123687200248241,
+                0.310000002384186,
+                0.119405001401901
+              ]
+            ]
+          },
+          "CrossFootRailR": {
+            "role": "wood",
+            "actual_native_triangles": 32,
+            "actual_native_bounds_m": [
+              [
+                0.123687200248241,
+                0.270000010728836,
+                -0.119405001401901
+              ],
+              [
+                0.153687193989754,
+                0.310000002384186,
+                0.119405001401901
+              ]
+            ]
+          }
+        },
+        "joint_count": 12,
+        "joint_failures": [
+          {
+            "a": "LegLB",
+            "b": "CarvedDishSeat",
+            "expected_butt_axis": 1
+          },
+          {
+            "a": "LegLF",
+            "b": "CarvedDishSeat",
+            "expected_butt_axis": 1
+          },
+          {
+            "a": "LegRB",
+            "b": "CarvedDishSeat",
+            "expected_butt_axis": 1
+          },
+          {
+            "a": "LegRF",
+            "b": "CarvedDishSeat",
+            "expected_butt_axis": 1
+          }
+        ],
+        "actual_joint_rows": [
+          {
+            "parts": [
+              "LegLB",
+              "CarvedDishSeat"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              null,
+              null,
+              null,
+              null,
+              163.56518370467543,
+              156.45727741716453,
+              null,
+              156.4572782771897,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              0.1388240046799183,
+              0.1388240046799183
+            ],
+            "actual_center_gap_mm": 163.56518370467543,
+            "pass": false,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              null,
+              null,
+              null,
+              null,
+              166.56518370467543,
+              159.45727741716453,
+              null,
+              159.4572782771897,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "LegLF",
+              "CarvedDishSeat"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              null,
+              null,
+              null,
+              156.4572782771897,
+              163.56518370467543,
+              null,
+              0.0,
+              156.45727741716453,
+              null
+            ],
+            "actual_overlap_span_m": [
+              0.1388240046799183,
+              0.1388240046799183
+            ],
+            "actual_center_gap_mm": 163.56518370467543,
+            "pass": false,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              null,
+              null,
+              null,
+              159.4572782771897,
+              166.56518370467543,
+              null,
+              3.0000000000000027,
+              159.45727741716453,
+              null
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "LegRB",
+              "CarvedDishSeat"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              null,
+              156.45727741716453,
+              0.0,
+              null,
+              163.56518370467543,
+              156.4572782771897,
+              null,
+              null,
+              null
+            ],
+            "actual_overlap_span_m": [
+              0.1388240046799183,
+              0.1388240046799183
+            ],
+            "actual_center_gap_mm": 163.56518370467543,
+            "pass": false,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              null,
+              159.45727741716453,
+              3.0000000000000027,
+              null,
+              166.56518370467543,
+              159.4572782771897,
+              null,
+              null,
+              null
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "LegRF",
+              "CarvedDishSeat"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              0.0,
+              156.4572782771897,
+              null,
+              156.45727741716453,
+              163.56518370467532,
+              null,
+              null,
+              null,
+              null
+            ],
+            "actual_overlap_span_m": [
+              0.1388240046799183,
+              0.1388240046799183
+            ],
+            "actual_center_gap_mm": 163.56518370467532,
+            "pass": false,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              159.4572782771897,
+              null,
+              159.45727741716453,
+              166.56518370467532,
+              null,
+              null,
+              null,
+              null
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "LegLB",
+              "LongFootRailB"
+            ],
+            "axis": 0,
+            "actual_contact_samples_mm": [
+              -3.513923707565425e-06,
+              -3.513923707565425e-06,
+              -3.513923707565425e-06,
+              -8.116204930352922e-06,
+              -8.116204930352922e-06,
+              -8.116204902597346e-06,
+              -1.271848613926263e-05,
+              -1.2718486111507055e-05,
+              -1.2718486111507055e-05
+            ],
+            "actual_overlap_span_m": [
+              0.04000000655651101,
+              0.030000001192093007
+            ],
+            "actual_center_gap_mm": -8.116204930352922e-06,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              2.999996486076295,
+              2.999996486076295,
+              2.999996486076295,
+              2.999991883795086,
+              2.999991883795086,
+              2.999991883795086,
+              2.9999872815138633,
+              2.999987281513877,
+              2.9999872815138913
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "LongFootRailB",
+              "LegRB"
+            ],
+            "axis": 0,
+            "actual_contact_samples_mm": [
+              -3.513923707565425e-06,
+              -3.5139237353210007e-06,
+              -3.513923707565425e-06,
+              -8.116204930352922e-06,
+              -8.116204930352922e-06,
+              -8.116204930352922e-06,
+              -1.2718486125384842e-05,
+              -1.2718486125384842e-05,
+              -1.271848613926263e-05
+            ],
+            "actual_overlap_span_m": [
+              0.04000000655651101,
+              0.030000001192093007
+            ],
+            "actual_center_gap_mm": -8.116204930352922e-06,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              2.999996486076295,
+              2.9999964860762676,
+              2.999996486076295,
+              2.9999918837950723,
+              2.9999918837950723,
+              2.9999918837950723,
+              2.999987281513877,
+              2.999987281513877,
+              2.999987281513877
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "LegLF",
+              "LongFootRailF"
+            ],
+            "axis": 0,
+            "actual_contact_samples_mm": [
+              -3.513923707565425e-06,
+              -3.513923707565425e-06,
+              -3.513923707565425e-06,
+              -8.116204930352922e-06,
+              -8.116204930352922e-06,
+              -8.116204902597346e-06,
+              -1.271848613926263e-05,
+              -1.2718486125384842e-05,
+              -1.2718486111507055e-05
+            ],
+            "actual_overlap_span_m": [
+              0.04000000655651101,
+              0.030000001192093007
+            ],
+            "actual_center_gap_mm": -8.116204930352922e-06,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              2.999996486076295,
+              2.999996486076295,
+              2.9999964860762813,
+              2.999991883795086,
+              2.999991883795086,
+              2.999991883795086,
+              2.9999872815138633,
+              2.9999872815138913,
+              2.999987281513877
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "LongFootRailF",
+              "LegRF"
+            ],
+            "axis": 0,
+            "actual_contact_samples_mm": [
+              -3.513923707565425e-06,
+              -3.513923707565425e-06,
+              -3.513923707565425e-06,
+              -8.116204930352922e-06,
+              -8.116204930352922e-06,
+              -8.116204930352922e-06,
+              -1.2718486125384842e-05,
+              -1.2718486125384842e-05,
+              -1.2718486125384842e-05
+            ],
+            "actual_overlap_span_m": [
+              0.04000000655651101,
+              0.030000001192093007
+            ],
+            "actual_center_gap_mm": -8.116204930352922e-06,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              2.999996486076295,
+              2.999996486076295,
+              2.999996486076295,
+              2.9999918837950723,
+              2.9999918837950723,
+              2.9999918837950723,
+              2.999987281513877,
+              2.999987281513877,
+              2.9999872815138913
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "LegLB",
+              "CrossFootRailL"
+            ],
+            "axis": 2,
+            "actual_contact_samples_mm": [
+              1.3029566245381652e-05,
+              8.973591328342856e-06,
+              4.91761641130406e-06,
+              1.302956625925944e-05,
+              8.973591328342856e-06,
+              4.91761641130406e-06,
+              1.3029566245381652e-05,
+              8.973591328342856e-06,
+              4.917616397426272e-06
+            ],
+            "actual_overlap_span_m": [
+              0.029999993741513006,
+              0.03999999165535001
+            ],
+            "actual_center_gap_mm": 8.973591328342856e-06,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.000013029566248,
+              3.000008973591331,
+              3.000004917616414,
+              3.000013029566262,
+              3.000008973591331,
+              3.000004917616414,
+              3.000013029566248,
+              3.000008973591331,
+              3.0000049176164003
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "CrossFootRailL",
+              "LegLF"
+            ],
+            "axis": 2,
+            "actual_contact_samples_mm": [
+              1.3029566245381652e-05,
+              8.973591328342856e-06,
+              4.91761641130406e-06,
+              1.3029566245381652e-05,
+              8.973591328342856e-06,
+              4.917616397426272e-06,
+              1.302956625925944e-05,
+              8.973591342220644e-06,
+              4.91761641130406e-06
+            ],
+            "actual_overlap_span_m": [
+              0.029999993741513006,
+              0.03999999165535001
+            ],
+            "actual_center_gap_mm": 8.973591328342856e-06,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.000013029566248,
+              3.000008973591331,
+              3.000004917616414,
+              3.000013029566248,
+              3.000008973591331,
+              3.0000049176164003,
+              3.000013029566262,
+              3.0000089735913447,
+              3.000004917616414
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "LegRB",
+              "CrossFootRailR"
+            ],
+            "axis": 2,
+            "actual_contact_samples_mm": [
+              1.3029566245381652e-05,
+              8.973591328342856e-06,
+              4.91761641130406e-06,
+              1.3029566245381652e-05,
+              8.973591328342856e-06,
+              4.91761641130406e-06,
+              1.302956625925944e-05,
+              8.973591342220644e-06,
+              4.91761641130406e-06
+            ],
+            "actual_overlap_span_m": [
+              0.029999993741513006,
+              0.03999999165535001
+            ],
+            "actual_center_gap_mm": 8.973591328342856e-06,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.000013029566248,
+              3.000008973591331,
+              3.000004917616414,
+              3.000013029566248,
+              3.000008973591331,
+              3.000004917616414,
+              3.000013029566262,
+              3.0000089735913447,
+              3.000004917616414
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "CrossFootRailR",
+              "LegRF"
+            ],
+            "axis": 2,
+            "actual_contact_samples_mm": [
+              1.3029566245381652e-05,
+              8.973591328342856e-06,
+              4.91761641130406e-06,
+              1.3029566245381652e-05,
+              8.973591328342856e-06,
+              4.91761641130406e-06,
+              1.3029566245381652e-05,
+              8.973591328342856e-06,
+              4.917616397426272e-06
+            ],
+            "actual_overlap_span_m": [
+              0.029999993741513006,
+              0.03999999165535001
+            ],
+            "actual_center_gap_mm": 8.973591328342856e-06,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.000013029566248,
+              3.000008973591331,
+              3.000004917616414,
+              3.000013029566248,
+              3.000008973591331,
+              3.000004917616414,
+              3.000013029566248,
+              3.000008973591331,
+              3.0000049176164003
+            ],
+            "negative_control_pass": true
+          }
+        ],
+        "threshold_mm": 0.1
+      }
+    },
+    "C-KITCHEN_COUNTER-004": {
+      "Near": {
+        "sources": [
+          {
+            "role": "wood",
+            "source_triangles": 1080,
+            "native_triangles": 1080,
+            "exact_native_triangle_multiset": true,
+            "native_to_source_max_m": 3.711051023635934e-08,
+            "source_to_native_max_m": 3.711051023635934e-08
+          },
+          {
+            "role": "laminate",
+            "source_triangles": 320,
+            "native_triangles": 320,
+            "exact_native_triangle_multiset": true,
+            "native_to_source_max_m": 3.686581885903181e-08,
+            "source_to_native_max_m": 3.686581885903181e-08
+          }
+        ],
+        "actual_component_count": 11,
+        "actual_component_groups": {
+          "WallPadL": {
+            "role": "wood",
+            "actual_native_triangles": 160,
+            "actual_native_bounds_m": [
+              [
+                -0.457500010728836,
+                0.550000011920929,
+                0.0
+              ],
+              [
+                -0.382499992847443,
+                0.819999992847443,
+                0.0359999984502792
+              ]
+            ]
+          },
+          "FormedCorbelL": {
+            "role": "wood",
+            "actual_native_triangles": 40,
+            "actual_native_bounds_m": [
+              [
+                -0.444000005722046,
+                0.569999992847443,
+                0.0359999984502792
+              ],
+              [
+                -0.395999997854233,
+                0.860000014305115,
+                0.455000013113022
+              ]
+            ]
+          },
+          "WallPadM": {
+            "role": "wood",
+            "actual_native_triangles": 160,
+            "actual_native_bounds_m": [
+              [
+                -0.0375000014901161,
+                0.550000011920929,
+                0.0
+              ],
+              [
+                0.0375000014901161,
+                0.819999992847443,
+                0.0359999984502792
+              ]
+            ]
+          },
+          "FormedCorbelM": {
+            "role": "wood",
+            "actual_native_triangles": 40,
+            "actual_native_bounds_m": [
+              [
+                -0.0240000002086163,
+                0.569999992847443,
+                0.0359999984502792
+              ],
+              [
+                0.0240000002086163,
+                0.860000014305115,
+                0.455000013113022
+              ]
+            ]
+          },
+          "WallPadR": {
+            "role": "wood",
+            "actual_native_triangles": 160,
+            "actual_native_bounds_m": [
+              [
+                0.382499992847443,
+                0.550000011920929,
+                0.0
+              ],
+              [
+                0.457500010728836,
+                0.819999992847443,
+                0.0359999984502792
+              ]
+            ]
+          },
+          "FormedCorbelR": {
+            "role": "wood",
+            "actual_native_triangles": 40,
+            "actual_native_bounds_m": [
+              [
+                0.395999997854233,
+                0.569999992847443,
+                0.0359999984502792
+              ],
+              [
+                0.444000005722046,
+                0.860000014305115,
+                0.455000013113022
+              ]
+            ]
+          },
+          "RearLedger": {
+            "role": "wood",
+            "actual_native_triangles": 160,
+            "actual_native_bounds_m": [
+              [
+                -0.540000021457672,
+                0.819999992847443,
+                0.0
+              ],
+              [
+                0.540000021457672,
+                0.860000014305115,
+                0.0359999984502792
+              ]
+            ]
+          },
+          "SlabSubstrate": {
+            "role": "wood",
+            "actual_native_triangles": 160,
+            "actual_native_bounds_m": [
+              [
+                -0.560000002384186,
+                0.860000014305115,
+                0.0
+              ],
+              [
+                0.560000002384186,
+                0.899999976158142,
+                0.490000009536743
+              ]
+            ]
+          },
+          "RearUpstandWood": {
+            "role": "wood",
+            "actual_native_triangles": 160,
+            "actual_native_bounds_m": [
+              [
+                -0.552999973297119,
+                0.902999997138977,
+                0.0
+              ],
+              [
+                0.552999973297119,
+                0.949000000953674,
+                0.025000000372529
+              ]
+            ]
+          },
+          "SlabLaminate": {
+            "role": "laminate",
+            "actual_native_triangles": 160,
+            "actual_native_bounds_m": [
+              [
+                -0.560000002384186,
+                0.899999976158142,
+                0.0
+              ],
+              [
+                0.560000002384186,
+                0.902999997138977,
+                0.490000009536743
+              ]
+            ]
+          },
+          "RearUpstandLaminate": {
+            "role": "laminate",
+            "actual_native_triangles": 160,
+            "actual_native_bounds_m": [
+              [
+                -0.552999973297119,
+                0.949000000953674,
+                0.0
+              ],
+              [
+                0.552999973297119,
+                0.952000021934509,
+                0.025000000372529
+              ]
+            ]
+          }
+        },
+        "joint_count": 16,
+        "joint_failures": [],
+        "actual_joint_rows": [
+          {
+            "parts": [
+              "WallPadL",
+              "FormedCorbelL"
+            ],
+            "axis": 2,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              0.048000007867813,
+              0.25
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "WallPadM",
+              "FormedCorbelM"
+            ],
+            "axis": 2,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              0.0480000004172326,
+              0.25
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "WallPadR",
+              "FormedCorbelR"
+            ],
+            "axis": 2,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              0.048000007867813,
+              0.25
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "WallPadL",
+              "RearLedger"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              0.07500001788139299,
+              0.0359999984502792
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "RearLedger",
+              "FormedCorbelL"
+            ],
+            "axis": 2,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              0.048000007867813,
+              0.04000002145767201
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "WallPadM",
+              "RearLedger"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              0.0750000029802322,
+              0.0359999984502792
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "RearLedger",
+              "FormedCorbelM"
+            ],
+            "axis": 2,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              0.0480000004172326,
+              0.04000002145767201
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "WallPadR",
+              "RearLedger"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              0.07500001788139299,
+              0.0359999984502792
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "RearLedger",
+              "FormedCorbelR"
+            ],
+            "axis": 2,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              0.048000007867813,
+              0.04000002145767201
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "RearLedger",
+              "SlabSubstrate"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              1.080000042915344,
+              0.0359999984502792
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "FormedCorbelL",
+              "SlabSubstrate"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              0.048000007867813,
+              0.41900001466274284
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "FormedCorbelM",
+              "SlabSubstrate"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              0.0480000004172326,
+              0.41900001466274284
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "FormedCorbelR",
+              "SlabSubstrate"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              0.048000007867813,
+              0.41900001466274284
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "SlabSubstrate",
+              "SlabLaminate"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              1.120000004768372,
+              0.490000009536743
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "SlabLaminate",
+              "RearUpstandWood"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              1.105999946594238,
+              0.025000000372529
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "RearUpstandWood",
+              "RearUpstandLaminate"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              1.105999946594238,
+              0.025000000372529
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          }
+        ],
+        "threshold_mm": 0.1
+      },
+      "Far": {
+        "sources": [
+          {
+            "role": "wood",
+            "source_triangles": 696,
+            "native_triangles": 696,
+            "exact_native_triangle_multiset": true,
+            "native_to_source_max_m": 3.711051023635934e-08,
+            "source_to_native_max_m": 3.711051023635934e-08
+          },
+          {
+            "role": "laminate",
+            "source_triangles": 192,
+            "native_triangles": 192,
+            "exact_native_triangle_multiset": true,
+            "native_to_source_max_m": 3.310563971230738e-08,
+            "source_to_native_max_m": 3.310563971230738e-08
+          }
+        ],
+        "actual_component_count": 11,
+        "actual_component_groups": {
+          "WallPadL": {
+            "role": "wood",
+            "actual_native_triangles": 96,
+            "actual_native_bounds_m": [
+              [
+                -0.457500010728836,
+                0.550000011920929,
+                0.0
+              ],
+              [
+                -0.382499992847443,
+                0.819999992847443,
+                0.0359999984502792
+              ]
+            ]
+          },
+          "FormedCorbelL": {
+            "role": "wood",
+            "actual_native_triangles": 40,
+            "actual_native_bounds_m": [
+              [
+                -0.444000005722046,
+                0.569999992847443,
+                0.0359999984502792
+              ],
+              [
+                -0.395999997854233,
+                0.860000014305115,
+                0.455000013113022
+              ]
+            ]
+          },
+          "WallPadM": {
+            "role": "wood",
+            "actual_native_triangles": 96,
+            "actual_native_bounds_m": [
+              [
+                -0.0375000014901161,
+                0.550000011920929,
+                0.0
+              ],
+              [
+                0.0375000014901161,
+                0.819999992847443,
+                0.0359999984502792
+              ]
+            ]
+          },
+          "FormedCorbelM": {
+            "role": "wood",
+            "actual_native_triangles": 40,
+            "actual_native_bounds_m": [
+              [
+                -0.0240000002086163,
+                0.569999992847443,
+                0.0359999984502792
+              ],
+              [
+                0.0240000002086163,
+                0.860000014305115,
+                0.455000013113022
+              ]
+            ]
+          },
+          "WallPadR": {
+            "role": "wood",
+            "actual_native_triangles": 96,
+            "actual_native_bounds_m": [
+              [
+                0.382499992847443,
+                0.550000011920929,
+                0.0
+              ],
+              [
+                0.457500010728836,
+                0.819999992847443,
+                0.0359999984502792
+              ]
+            ]
+          },
+          "FormedCorbelR": {
+            "role": "wood",
+            "actual_native_triangles": 40,
+            "actual_native_bounds_m": [
+              [
+                0.395999997854233,
+                0.569999992847443,
+                0.0359999984502792
+              ],
+              [
+                0.444000005722046,
+                0.860000014305115,
+                0.455000013113022
+              ]
+            ]
+          },
+          "RearLedger": {
+            "role": "wood",
+            "actual_native_triangles": 96,
+            "actual_native_bounds_m": [
+              [
+                -0.540000021457672,
+                0.819999992847443,
+                0.0
+              ],
+              [
+                0.540000021457672,
+                0.860000014305115,
+                0.0359999984502792
+              ]
+            ]
+          },
+          "SlabSubstrate": {
+            "role": "wood",
+            "actual_native_triangles": 96,
+            "actual_native_bounds_m": [
+              [
+                -0.560000002384186,
+                0.860000014305115,
+                0.0
+              ],
+              [
+                0.560000002384186,
+                0.899999976158142,
+                0.490000009536743
+              ]
+            ]
+          },
+          "RearUpstandWood": {
+            "role": "wood",
+            "actual_native_triangles": 96,
+            "actual_native_bounds_m": [
+              [
+                -0.552999973297119,
+                0.902999997138977,
+                0.0
+              ],
+              [
+                0.552999973297119,
+                0.949000000953674,
+                0.025000000372529
+              ]
+            ]
+          },
+          "SlabLaminate": {
+            "role": "laminate",
+            "actual_native_triangles": 96,
+            "actual_native_bounds_m": [
+              [
+                -0.560000002384186,
+                0.899999976158142,
+                0.0
+              ],
+              [
+                0.560000002384186,
+                0.902999997138977,
+                0.490000009536743
+              ]
+            ]
+          },
+          "RearUpstandLaminate": {
+            "role": "laminate",
+            "actual_native_triangles": 96,
+            "actual_native_bounds_m": [
+              [
+                -0.552999973297119,
+                0.949000000953674,
+                0.0
+              ],
+              [
+                0.552999973297119,
+                0.952000021934509,
+                0.025000000372529
+              ]
+            ]
+          }
+        },
+        "joint_count": 16,
+        "joint_failures": [],
+        "actual_joint_rows": [
+          {
+            "parts": [
+              "WallPadL",
+              "FormedCorbelL"
+            ],
+            "axis": 2,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              0.048000007867813,
+              0.25
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "WallPadM",
+              "FormedCorbelM"
+            ],
+            "axis": 2,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              0.0480000004172326,
+              0.25
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "WallPadR",
+              "FormedCorbelR"
+            ],
+            "axis": 2,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              0.048000007867813,
+              0.25
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "WallPadL",
+              "RearLedger"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              0.07500001788139299,
+              0.0359999984502792
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "RearLedger",
+              "FormedCorbelL"
+            ],
+            "axis": 2,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              0.048000007867813,
+              0.04000002145767201
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "WallPadM",
+              "RearLedger"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              0.0750000029802322,
+              0.0359999984502792
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "RearLedger",
+              "FormedCorbelM"
+            ],
+            "axis": 2,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              0.0480000004172326,
+              0.04000002145767201
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "WallPadR",
+              "RearLedger"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              0.07500001788139299,
+              0.0359999984502792
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "RearLedger",
+              "FormedCorbelR"
+            ],
+            "axis": 2,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              0.048000007867813,
+              0.04000002145767201
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "RearLedger",
+              "SlabSubstrate"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              1.080000042915344,
+              0.0359999984502792
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "FormedCorbelL",
+              "SlabSubstrate"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              0.048000007867813,
+              0.41900001466274284
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "FormedCorbelM",
+              "SlabSubstrate"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              0.0480000004172326,
+              0.41900001466274284
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "FormedCorbelR",
+              "SlabSubstrate"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              0.048000007867813,
+              0.41900001466274284
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "SlabSubstrate",
+              "SlabLaminate"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              1.120000004768372,
+              0.490000009536743
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "SlabLaminate",
+              "RearUpstandWood"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              1.105999946594238,
+              0.025000000372529
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          },
+          {
+            "parts": [
+              "RearUpstandWood",
+              "RearUpstandLaminate"
+            ],
+            "axis": 1,
+            "actual_contact_samples_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "actual_overlap_span_m": [
+              1.105999946594238,
+              0.025000000372529
+            ],
+            "actual_center_gap_mm": 0.0,
+            "pass": true,
+            "actual_shifted_positive_gap_wrong_samples_mm": [
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027,
+              3.0000000000000027
+            ],
+            "negative_control_pass": true
+          }
+        ],
+        "threshold_mm": 0.1
+      }
+    }
+  }
+}

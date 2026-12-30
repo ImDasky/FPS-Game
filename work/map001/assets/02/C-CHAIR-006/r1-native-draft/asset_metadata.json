@@ -1,0 +1,70 @@
+{
+  "asset_id": "C-CHAIR-006",
+  "display_name": "Bramwick Carved High Prep Stool",
+  "category": "C",
+  "subcategory": "chair",
+  "baseline_candidate": true,
+  "current_status": "VALIDATING",
+  "integrated": false,
+  "producing_agent": "04 (Agent02 released slot, root authorized)",
+  "assignment_manifest_blob": "ca97b485d6c13ff38481fa417d1a3b62d19c9e97",
+  "description": "Original high wooden prep/bar stool: true smoothly carved concave round seat, four separate tapered/compound-splayed legs and four individually jointed foot rails at alternating levels, physically separated foot datum. Static decoration only, no sitting interaction or real furniture load design.",
+  "dimensions_m": [
+    0.401668,
+    0.763,
+    0.401668
+  ],
+  "local_native_y_bounds_m": [
+    0,
+    0.763
+  ],
+  "lod_triangles": {
+    "Near": 1632,
+    "Far": 944
+  },
+  "physical_components": 9,
+  "native_scene": "Map001/Props/C-CHAIR-006/C-CHAIR-006.tscn",
+  "material_roles": [
+    "Exact original Sella Wood092 CC0 face/endcut shader"
+  ],
+  "collision": "Actual source-derived exact Far concave dish shape and independent actual convex tapered leg/rail shapes.",
+  "source_files": [
+    "author/layout.json",
+    "work/map001/supplemental/production/bramwick-seating-and-wall-counter-001/author/build.py"
+  ],
+  "validation": {
+    "actual_native_checks": 48,
+    "actual_native_shared_checks": 16,
+    "actual_native_family_total": "124/124",
+    "actual_native_butt_joints": 24,
+    "actual_native_butt_samples": 216,
+    "actual_3mm_shifted_joint_negative_per_joint": 24,
+    "native_source_correspondence_exact": true,
+    "initial_generic_projection_failure_retained": true,
+    "actual_source_body_geometry_changed_after_test": false,
+    "original_receiver_id": "A-FLOOR-002",
+    "actual_native_receiver_samples": 72,
+    "actual_receiver_gap_mm": [
+      -0.105151,
+      0.182711
+    ],
+    "actual_whole_envelope_samples": 210,
+    "selected_detached_fixture_position": [
+      0,
+      0.61
+    ],
+    "wall_source_preflight_36_36": false,
+    "actual_native_selected_cap_dish_height_delta_m": 0.015
+  },
+  "whole_visual_status": "HOLD: no actual optical evidence, no visual score, GPU performance, final GLB, gameplay/map integration proof or operational engineering.",
+  "visual_quality_score": null,
+  "preview_paths": [],
+  "proof_paths": [
+    "work/map001/supplemental/production/bramwick-seating-and-wall-counter-001/proof/actual-original-native-wall-preflight.json",
+    "work/map001/supplemental/production/bramwick-seating-and-wall-counter-001/proof/actual-native-furniture-validation.json",
+    "work/map001/supplemental/production/bramwick-seating-and-wall-counter-001/proof/actual-native-furniture-joints.json",
+    "work/map001/supplemental/production/bramwick-seating-and-wall-counter-001/proof/initial-full-projected-AABB-joint-domain-failure.json"
+  ],
+  "provenance": "Original static art source geometry. Exact reused original Sella Wood092 (ambientCG CC0) and existing registered Linton pressed-sheet material when applicable; exact original A-INT003/Harecroft native receiver and registered original PBR locks. No commercial game asset extraction.",
+  "usage": "Original detached source-native static decorative candidate only, selected original receiver test scope. No actual structural loads, functioning plumbing/appliance or interaction."
+}
