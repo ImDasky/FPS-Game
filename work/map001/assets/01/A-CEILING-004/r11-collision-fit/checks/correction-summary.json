@@ -1,0 +1,31 @@
+{
+  "asset": "A-CEILING-004 Cairnwell",
+  "scope": "Only beam collision changed. Theater or gameplay host not modified. The underside joint collides as a continuous smooth structural ceiling, never a player portal.",
+  "actual_tests_r1": [
+    167,
+    168
+  ],
+  "actual_tests_r11_two_fresh_processes": [
+    [
+      168,
+      168
+    ],
+    [
+      168,
+      168
+    ]
+  ],
+  "beam_end_native_vertical_face_crosssection_sample_max_error_mm_before": 16.9298648834229,
+  "beam_end_native_vertical_face_crosssection_sample_max_error_mm_after": 0.04005432128906,
+  "tests_same_script_sha256": "8a0c1386eedb698ca169b2e034432ef3ef147ef6ccf91fb2bc596b89f6b6c839",
+  "editable_mesh_source_regenerated_sha256_equal": "5 of 5 from original locked heightmap and registered mesh kernel",
+  "before_after_opened_native_asset_material_camera_buffer_files": "33 of 33 byte-identical; see source-transfer-audit.json",
+  "scope_not_proven": [
+    "complete room lighting",
+    "overall art acceptance",
+    "Godot GPU/native optical parity",
+    "target-hardware runtime performance",
+    "actual match",
+    "destruction or live game behavior"
+  ]
+}

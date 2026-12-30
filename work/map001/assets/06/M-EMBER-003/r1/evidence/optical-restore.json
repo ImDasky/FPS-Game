@@ -1,0 +1,93 @@
+{
+  "scope": "Exact source/disabled/no-depth aliases and exact full original PNG reconstruction from tiny changes in filtered scanline data, verified both encoded bytes and pixels. No repeat private upload of the original stock cameras.",
+  "aliases": {
+    "previews/crossing-clear.png": {
+      "source": "work/map001/assets/06/M-FLOATING_DUST-005/r1/previews/crossing-clear.png",
+      "bytes": 707633,
+      "sha256": "59f394cb8e75dd3773589c2b1ea7ac63c6822f1f952a8c1501584c1b5532f9f3"
+    },
+    "previews/crossing-disabled.png": {
+      "source": "work/map001/assets/06/M-FLOATING_DUST-005/r1/previews/crossing-clear.png",
+      "bytes": 707633,
+      "sha256": "59f394cb8e75dd3773589c2b1ea7ac63c6822f1f952a8c1501584c1b5532f9f3"
+    },
+    "previews/crossing-no-depth-negative.png": {
+      "source": "previews/crossing-active.png",
+      "bytes": 707658,
+      "sha256": "6d7bd7593a3acb4d74cee4b2defd2aa7781bf1b5f59c72d475e4099fb9a8e9f9"
+    },
+    "previews/oblique-clear.png": {
+      "source": "work/map001/assets/06/M-FLOATING_DUST-005/r1/previews/oblique-clear.png",
+      "bytes": 699236,
+      "sha256": "1dff552e27cbe4f521e02ab0df25be69e0e2fc246681a34c5837922f9b6186cf"
+    },
+    "previews/oblique-disabled.png": {
+      "source": "work/map001/assets/06/M-FLOATING_DUST-005/r1/previews/oblique-clear.png",
+      "bytes": 699236,
+      "sha256": "1dff552e27cbe4f521e02ab0df25be69e0e2fc246681a34c5837922f9b6186cf"
+    },
+    "previews/oblique-no-depth-negative.png": {
+      "source": "previews/oblique-active.png",
+      "bytes": 699270,
+      "sha256": "d5bb9382d58c89cf91d05cb01430a1057d7b6c7f51342ed48746b097620d1e34"
+    }
+  },
+  "exact_camera_deltas": {
+    "previews/crossing-active.png": {
+      "base": "work/map001/assets/06/M-FLOATING_DUST-005/r1/previews/crossing-clear.png",
+      "delta": "previews/crossing-exact-camera.pngdelta.json",
+      "exact_encoded_active_png_sha256": "6d7bd7593a3acb4d74cee4b2defd2aa7781bf1b5f59c72d475e4099fb9a8e9f9",
+      "exact_RGB_sha256": "8a03f75d7671453c9666eb49e5767fb3fc39dc2133e7de648cb27751c51e1dcc",
+      "delta_bytes": 1823,
+      "reconstructed_byte_identical": true
+    },
+    "previews/oblique-active.png": {
+      "base": "work/map001/assets/06/M-FLOATING_DUST-005/r1/previews/oblique-clear.png",
+      "delta": "previews/oblique-exact-camera.pngdelta.json",
+      "exact_encoded_active_png_sha256": "d5bb9382d58c89cf91d05cb01430a1057d7b6c7f51342ed48746b097620d1e34",
+      "exact_RGB_sha256": "38f46dc975339994fa571e676e670df55b69de76698319c07f3f505a8046c173",
+      "delta_bytes": 2149,
+      "reconstructed_byte_identical": true
+    }
+  },
+  "actual_visible_pixels": {
+    "crossing": {
+      "changed_pixels": 24,
+      "pixels_over_two_codes": 24,
+      "native_raster": [
+        790,
+        474
+      ],
+      "strongest_difference_pixel_xy": [
+        194,
+        235
+      ],
+      "peak_channel_difference": 116,
+      "range_xyxy": [
+        193,
+        232,
+        330,
+        286
+      ]
+    },
+    "oblique": {
+      "changed_pixels": 57,
+      "pixels_over_two_codes": 54,
+      "native_raster": [
+        790,
+        474
+      ],
+      "strongest_difference_pixel_xy": [
+        297,
+        339
+      ],
+      "peak_channel_difference": 79,
+      "range_xyxy": [
+        295,
+        302,
+        444,
+        344
+      ]
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "F-MIXED_GARBAGE-001",
+  "name": "Hedgemill curbside return",
+  "revision": "r1",
+  "producer": "04",
+  "status": "REVISION_REQUIRED",
+  "reviewer": null,
+  "quality_score": null,
+  "integrated": false,
+  "map": "Map_001",
+  "independent_reviewer_pending": true,
+  "visual_gate": "held: Dunmere PET and Alderkin tin appearance remain held; transfer R4 scoped review only; native GPU and assembled runtime cost untested",
+  "dimensions_conservative_xyz_m": [
+    0.32406235,
+    0.048,
+    0.45457566
+  ],
+  "source": [
+    "author/layout.json",
+    "author/build_scene.py",
+    "production/F-MIXED_GARBAGE-001.tscn"
+  ],
+  "native_instances": 3,
+  "new_production_meshes": 0,
+  "new_materials": 0,
+  "new_texture_bytes": 0,
+  "original_production_triangles": {
+    "near": 54282,
+    "far": 18282
+  },
+  "collision": "Inherited nonblocking decorative inputs. Original host collider referenced in verification only; no duplicate.",
+  "native_technical_gate": {
+    "canonical-neutral": {
+      "all": 724,
+      "failed": []
+    },
+    "canonical-receiver": {
+      "all": 724,
+      "failed": []
+    },
+    "relocated-neutral": {
+      "all": 724,
+      "failed": []
+    },
+    "relocated-receiver": {
+      "all": 724,
+      "failed": []
+    }
+  },
+  "projected_body_separation_mm": {
+    "CrushedPET / FlattenedTin": {
+      "co_located_negative_signed_mm": -90.5109643936157,
+      "first_hull_corners": 32,
+      "second_hull_corners": 80,
+      "separating_axis_lower_bound_mm": 143.636524677277
+    },
+    "CrushedPET / TransitTransfer": {
+      "co_located_negative_signed_mm": -69.1210031509399,
+      "first_hull_corners": 32,
+      "second_hull_corners": 23,
+      "separating_axis_lower_bound_mm": 126.428306102753
+    },
+    "FlattenedTin / TransitTransfer": {
+      "co_located_negative_signed_mm": -58.0570697784424,
+      "first_hull_corners": 80,
+      "second_hull_corners": 23,
+      "separating_axis_lower_bound_mm": 130.241870880127
+    }
+  },
+  "source_attribution": "Project-original assembly of exact existing assets. See original metadata/author records and dependency-pins.json for material stock and notice provenance.",
+  "branch_scene_reconciliation": {
+    "verified_date_utc": "2026-12-30",
+    "mode": "GitHub connector live production branch",
+    "manifest_F_blob": "0031fd9c6495ae35ae36e22f33e6ff28dab12f49",
+    "scene_blob_ids": {
+      "transfer_r4": "997fe49557544bc041e558811fb0bbf7fa581879",
+      "Dunmere_r11": "c097604fcf8b85a0a50112141233b7aa1cf5e6b7",
+      "Alderkin_r1": "26977067a290a62fda8a96ce6870581cfa3c26e9",
+      "sidewalk_003": "abb9a3c4568395d8191ec7bdc9623da9c6f1f11c"
+    }
+  }
+}

@@ -1,0 +1,537 @@
+{
+  "asset": "A-CEILING-004 Cairnwell",
+  "scope": "Original 4m exposed concrete beam/soffit with two backed physical recessed longitudinal slab construction joints, true cut 2mm mouth bevel and dimensional beam edge, unique versus suspended grid and round service throat. Concrete040 CC0 photo source exact height-derived relief, not scanned beam metrology. No gameplay or map changes.",
+  "nominal_grid_m": [
+    4,
+    0.16,
+    4
+  ],
+  "actual_envelope_y_m": [
+    -0.181,
+    0.16
+  ],
+  "panel_z_m": [
+    0,
+    4
+  ],
+  "actual_beam_profile_xy_m": [
+    [
+      1.76,
+      0.022
+    ],
+    [
+      1.76,
+      0
+    ],
+    [
+      1.78,
+      -0.02
+    ],
+    [
+      1.78,
+      -0.169
+    ],
+    [
+      1.792,
+      -0.181
+    ],
+    [
+      2.208,
+      -0.181
+    ],
+    [
+      2.22,
+      -0.169
+    ],
+    [
+      2.22,
+      -0.02
+    ],
+    [
+      2.24,
+      0
+    ],
+    [
+      2.24,
+      0.022
+    ]
+  ],
+  "actual_beam_z_m": [
+    0,
+    4
+  ],
+  "joint_center_x_m": [
+    1.08,
+    2.86
+  ],
+  "joint_mouth_m": 0.014,
+  "joint_throat_m": 0.01,
+  "joint_backing_depth_m": 0.022,
+  "overlay_ends": "x 0/4 exact y=0 slab socket with original Merrin; z 0/4 exact same-kit full beam continuation; no displacement at physical seam edges.",
+  "source_height_sha256": "e93659ccd1f648c4afeafbae32bfcba553b0d14c4d21da4e40d34277e6e39508",
+  "source_height_gain_m_per_unit": 0.009,
+  "source_height_median": 0.6226291294728008,
+  "material_tile_real_m": 1.4,
+  "roles": {
+    "SlabNear": {
+      "file": "SM_URB_CairnwellSlabNear_004.obj",
+      "sha256": "c18bfa9b201d7bad28ef92bdef358b7ce62c93b983156631b0eae168912fa044",
+      "triangles": 20194,
+      "vertices": 10105,
+      "components": [
+        {
+          "name": "WestOuter",
+          "triangles": 5890,
+          "vertices": 2947,
+          "volume_m3": 0.09416065514486875,
+          "bounds_m": [
+            [
+              0.0,
+              -0.0014841551481695743,
+              0.0
+            ],
+            [
+              1.075,
+              0.022,
+              4.0
+            ]
+          ]
+        },
+        {
+          "name": "WestInner",
+          "triangles": 4108,
+          "vertices": 2056,
+          "volume_m3": 0.05920828425860208,
+          "bounds_m": [
+            [
+              1.085,
+              -0.0009574061308139286,
+              0.0
+            ],
+            [
+              1.76,
+              0.022,
+              4.0
+            ]
+          ]
+        },
+        {
+          "name": "EastInner",
+          "triangles": 3910,
+          "vertices": 1957,
+          "volume_m3": 0.05390989303246235,
+          "bounds_m": [
+            [
+              2.24,
+              -0.000855283899557822,
+              0.0
+            ],
+            [
+              2.855,
+              0.022,
+              4.0
+            ]
+          ]
+        },
+        {
+          "name": "EastOuter",
+          "triangles": 6286,
+          "vertices": 3145,
+          "volume_m3": 0.09938328457641925,
+          "bounds_m": [
+            [
+              2.865,
+              -0.0008521013666271241,
+              0.0
+            ],
+            [
+              4.0,
+              0.022,
+              4.0
+            ]
+          ]
+        }
+      ]
+    },
+    "BeamNear": {
+      "file": "SM_URB_CairnwellBeamNear_004.obj",
+      "sha256": "74b4549c53db19149824693b5886154720b74fc0b8dc7b096da739b6cd0f2cae",
+      "triangles": 18354,
+      "vertices": 9179,
+      "components": [
+        {
+          "name": "closed_chamfered_concrete_beam",
+          "triangles": 18354,
+          "vertices": 9179,
+          "volume_m3": 0.36141686101437576,
+          "bounds_m": [
+            [
+              1.76,
+              -0.1820058908786,
+              0.0
+            ],
+            [
+              2.24,
+              0.022663672586378008,
+              4.0
+            ]
+          ]
+        }
+      ]
+    },
+    "SlabFar": {
+      "file": "SM_URB_CairnwellSlabFar_004.obj",
+      "sha256": "7c371438162168fd872090f413e8e35d57d866af4a5601a6144fad5d883924f3",
+      "triangles": 3778,
+      "vertices": 1897,
+      "components": [
+        {
+          "name": "WestOuter",
+          "triangles": 1042,
+          "vertices": 523,
+          "volume_m3": 0.09422205403119753,
+          "bounds_m": [
+            [
+              0.0,
+              -0.0007793162696327524,
+              0.0
+            ],
+            [
+              1.075,
+              0.022,
+              4.0
+            ]
+          ]
+        },
+        {
+          "name": "WestInner",
+          "triangles": 808,
+          "vertices": 406,
+          "volume_m3": 0.05920207850686144,
+          "bounds_m": [
+            [
+              1.085,
+              -0.0008461896462862746,
+              0.0
+            ],
+            [
+              1.76,
+              0.022,
+              4.0
+            ]
+          ]
+        },
+        {
+          "name": "EastInner",
+          "triangles": 808,
+          "vertices": 406,
+          "volume_m3": 0.053988843246561974,
+          "bounds_m": [
+            [
+              2.24,
+              -0.0008665588354798072,
+              0.0
+            ],
+            [
+              2.855,
+              0.022,
+              4.0
+            ]
+          ]
+        },
+        {
+          "name": "EastOuter",
+          "triangles": 1120,
+          "vertices": 562,
+          "volume_m3": 0.09937951369127496,
+          "bounds_m": [
+            [
+              2.865,
+              -0.0008063087457177394,
+              0.0
+            ],
+            [
+              4.0,
+              0.022,
+              4.0
+            ]
+          ]
+        }
+      ]
+    },
+    "BeamFar": {
+      "file": "SM_URB_CairnwellBeamFar_004.obj",
+      "sha256": "a4d935f033e516e5d4ac60724138fd16805854c064e66a1c23b0b4c28bfefe26",
+      "triangles": 2200,
+      "vertices": 1102,
+      "components": [
+        {
+          "name": "closed_chamfered_concrete_beam",
+          "triangles": 2200,
+          "vertices": 1102,
+          "volume_m3": 0.36141743899950796,
+          "bounds_m": [
+            [
+              1.76,
+              -0.1815672860738217,
+              0.0
+            ],
+            [
+              2.24,
+              0.0224672660330622,
+              4.0
+            ]
+          ]
+        }
+      ]
+    },
+    "Backing": {
+      "file": "SM_URB_CairnwellBacking_004.obj",
+      "sha256": "9b142b5de9e225c9577fd511c18bb06d6b7fbcec5f9fdc67d52b7cf4959bd9c8",
+      "triangles": 12,
+      "vertices": 8,
+      "components": [
+        {
+          "name": "full_continuous_backing_slab",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 2.208,
+          "bounds_m": [
+            [
+              0.0,
+              0.022,
+              0.0
+            ],
+            [
+              4.0,
+              0.16,
+              4.0
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "physical_relief": {
+    "SlabNear": [
+      {
+        "stations": 2470,
+        "actual_signed_y_mm_min": -1.4841551481695743,
+        "actual_signed_y_mm_max": 2.483284550093744,
+        "physical_y_p05_p95_mm": [
+          -0.00032680472615643504,
+          0.0008068411194449329
+        ],
+        "original_source_uv_metres_per_tile": 1.4,
+        "joint_edges_left_right": [
+          false,
+          true
+        ]
+      },
+      {
+        "stations": 1615,
+        "actual_signed_y_mm_min": -0.9574061308139287,
+        "actual_signed_y_mm_max": 2.108855356522704,
+        "physical_y_p05_p95_mm": [
+          -0.00038541268077876297,
+          0.0007430611321237272
+        ],
+        "original_source_uv_metres_per_tile": 1.4,
+        "joint_edges_left_right": [
+          true,
+          false
+        ]
+      },
+      {
+        "stations": 1520,
+        "actual_signed_y_mm_min": -0.855283899557822,
+        "actual_signed_y_mm_max": 3.275535113420546,
+        "physical_y_p05_p95_mm": [
+          -0.00036344660399991325,
+          0.0007451572799005322
+        ],
+        "original_source_uv_metres_per_tile": 1.4,
+        "joint_edges_left_right": [
+          false,
+          true
+        ]
+      },
+      {
+        "stations": 2660,
+        "actual_signed_y_mm_min": -0.8521013666271241,
+        "actual_signed_y_mm_max": 3.2624012204433357,
+        "physical_y_p05_p95_mm": [
+          -0.00034384807249531705,
+          0.0008519711981367315
+        ],
+        "original_source_uv_metres_per_tile": 1.4,
+        "joint_edges_left_right": [
+          true,
+          false
+        ]
+      }
+    ],
+    "BeamNear": {
+      "physical_source_relief_stations": 9177,
+      "signed_outwards_relief_mm_min_max": [
+        -2.4154484369883384,
+        1.0058908786000147
+      ],
+      "end_profile_points_exact": [
+        [
+          1.76,
+          0.022
+        ],
+        [
+          1.76,
+          0
+        ],
+        [
+          1.78,
+          -0.02
+        ],
+        [
+          1.78,
+          -0.169
+        ],
+        [
+          1.792,
+          -0.181
+        ],
+        [
+          2.208,
+          -0.181
+        ],
+        [
+          2.22,
+          -0.169
+        ],
+        [
+          2.22,
+          -0.02
+        ],
+        [
+          2.24,
+          0
+        ],
+        [
+          2.24,
+          0.022
+        ]
+      ],
+      "profile_vertex_count": 57,
+      "z_stations": 161
+    },
+    "SlabFar": [
+      {
+        "stations": 350,
+        "actual_signed_y_mm_min": -0.7793162696327524,
+        "actual_signed_y_mm_max": 1.6789436196087575,
+        "physical_y_p05_p95_mm": [
+          -0.0003027943017346581,
+          0.0007139083073923275
+        ],
+        "original_source_uv_metres_per_tile": 1.4,
+        "joint_edges_left_right": [
+          false,
+          true
+        ]
+      },
+      {
+        "stations": 245,
+        "actual_signed_y_mm_min": -0.8461896462862746,
+        "actual_signed_y_mm_max": 2.1636926376524435,
+        "physical_y_p05_p95_mm": [
+          -0.00037854201420848226,
+          0.0007826520121383148
+        ],
+        "original_source_uv_metres_per_tile": 1.4,
+        "joint_edges_left_right": [
+          true,
+          false
+        ]
+      },
+      {
+        "stations": 245,
+        "actual_signed_y_mm_min": -0.8665588354798072,
+        "actual_signed_y_mm_max": 1.3141759943795726,
+        "physical_y_p05_p95_mm": [
+          -0.000354653177073404,
+          0.0005704895169361427
+        ],
+        "original_source_uv_metres_per_tile": 1.4,
+        "joint_edges_left_right": [
+          false,
+          true
+        ]
+      },
+      {
+        "stations": 385,
+        "actual_signed_y_mm_min": -0.8063087457177395,
+        "actual_signed_y_mm_max": 1.8126922629042181,
+        "physical_y_p05_p95_mm": [
+          -0.00031326565573759906,
+          0.0007502283934558715
+        ],
+        "original_source_uv_metres_per_tile": 1.4,
+        "joint_edges_left_right": [
+          true,
+          false
+        ]
+      }
+    ],
+    "BeamFar": {
+      "physical_source_relief_stations": 1100,
+      "signed_outwards_relief_mm_min_max": [
+        -1.839764859546307,
+        0.5672860738216999
+      ],
+      "end_profile_points_exact": [
+        [
+          1.76,
+          0.022
+        ],
+        [
+          1.76,
+          0
+        ],
+        [
+          1.78,
+          -0.02
+        ],
+        [
+          1.78,
+          -0.169
+        ],
+        [
+          1.792,
+          -0.181
+        ],
+        [
+          2.208,
+          -0.181
+        ],
+        [
+          2.22,
+          -0.169
+        ],
+        [
+          2.22,
+          -0.02
+        ],
+        [
+          2.24,
+          0
+        ],
+        [
+          2.24,
+          0.022
+        ]
+      ],
+      "profile_vertex_count": 22,
+      "z_stations": 50
+    }
+  },
+  "visible_near_triangles": 38560,
+  "visible_far_triangles": 5990
+}
