@@ -4037,7 +4037,7 @@
     ],
     "technical_specifications": "Real metric furnishing; grounded feet/mating surfaces; tiled/atlas budget; room use.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -4056,9 +4056,36 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:25Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "178/178 actual native independently twice;60 closed source parts/66 actual contacts; real shade thickness/cavity and negative inserted cap; initial checker 170/178 inherited cull mismatch preserved, corrected explicit authored32m scene cull only. Distinct passive floor, tabletop, wall forms, no illumination or wiring. Exact source checkpoint a75e82982c03707a3564a4cd5d15e37a4d930f24"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/02/C-LAMP_FIXTURE-001/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-001/C-LAMP_FIXTURE-001.tscn",
+      "work/map001/assets/02/C-LAMP_FIXTURE-001/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-001/meshes/SM_WestfieldTripodFloorLampArt_linen_Far.obj",
+      "work/map001/assets/02/C-LAMP_FIXTURE-001/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-001/meshes/SM_WestfieldTripodFloorLampArt_linen_Near.obj",
+      "work/map001/assets/02/C-LAMP_FIXTURE-001/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-001/meshes/SM_WestfieldTripodFloorLampArt_metal_Far.obj",
+      "work/map001/assets/02/C-LAMP_FIXTURE-001/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-001/meshes/SM_WestfieldTripodFloorLampArt_metal_Near.obj",
+      "work/map001/assets/02/C-LAMP_FIXTURE-001/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-001/meshes/SM_WestfieldTripodFloorLampArt_wood_Far.obj",
+      "work/map001/assets/02/C-LAMP_FIXTURE-001/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-001/meshes/SM_WestfieldTripodFloorLampArt_wood_Near.obj",
+      "work/map001/supplemental/production/linen-passive-lamps-family-firstpass-001/author.py",
+      "work/map001/supplemental/production/linen-passive-lamps-family-firstpass-001/host/verify_lamps.gd",
+      "work/map001/supplemental/production/linen-passive-lamps-family-firstpass-001/proof/rejected-inherited-cull-checker.gd",
+      "work/map001/supplemental/production/linen-passive-lamps-family-firstpass-001/proof/original-authored-32m-source.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/02/C-LAMP_FIXTURE-001/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-001/C-LAMP_FIXTURE-001.tscn",
+      "work/map001/assets/02/C-LAMP_FIXTURE-001/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-001/meshes/SM_WestfieldTripodFloorLampArt_linen_Far.obj",
+      "work/map001/assets/02/C-LAMP_FIXTURE-001/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-001/meshes/SM_WestfieldTripodFloorLampArt_linen_Near.obj",
+      "work/map001/assets/02/C-LAMP_FIXTURE-001/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-001/meshes/SM_WestfieldTripodFloorLampArt_metal_Far.obj",
+      "work/map001/assets/02/C-LAMP_FIXTURE-001/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-001/meshes/SM_WestfieldTripodFloorLampArt_metal_Near.obj",
+      "work/map001/assets/02/C-LAMP_FIXTURE-001/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-001/meshes/SM_WestfieldTripodFloorLampArt_wood_Far.obj",
+      "work/map001/assets/02/C-LAMP_FIXTURE-001/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-001/meshes/SM_WestfieldTripodFloorLampArt_wood_Near.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -4069,13 +4096,20 @@
     "destruction_compatibility": null,
     "producing_agent": "02",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "a75e82982c03707a3564a4cd5d15e37a4d930f24",
+    "licensing_provenance": "Exact existing authentic linens, Sella, Linton, ceramic and original actual Harecroft/Linton/Briarwell receivers; restored importer metadata separately exact.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "a75e82982c03707a3564a4cd5d15e37a4d930f24",
+      "validation_proof": "work/map001/supplemental/production/linen-passive-lamps-family-firstpass-001/proof/native-receipt.json",
+      "actual_scope": "178/178 actual native independently twice;60 closed source parts/66 actual contacts; real shade thickness/cavity and negative inserted cap; initial checker 170/178 inherited cull mismatch preserved, corrected explicit authored32m scene cull only. Distinct passive floor, tabletop, wall forms, no illumination or wiring.",
+      "final_gate_status": "HELD: actual whole visual, independent rubric, runtime GPU and applicable full acceptance; initial genuine failures retained."
+    }
   },
   {
     "id": "C-LAMP_FIXTURE-002",
@@ -4093,7 +4127,7 @@
     ],
     "technical_specifications": "Real metric furnishing; grounded feet/mating surfaces; tiled/atlas budget; room use.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -4112,9 +4146,36 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:25Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "178/178 actual native independently twice;60 closed source parts/66 actual contacts; real shade thickness/cavity and negative inserted cap; initial checker 170/178 inherited cull mismatch preserved, corrected explicit authored32m scene cull only. Distinct passive floor, tabletop, wall forms, no illumination or wiring. Exact source checkpoint a75e82982c03707a3564a4cd5d15e37a4d930f24"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/02/C-LAMP_FIXTURE-002/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-002/C-LAMP_FIXTURE-002.tscn",
+      "work/map001/assets/02/C-LAMP_FIXTURE-002/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-002/meshes/SM_CeladonBedsideLampArt_ceramic_Far.obj",
+      "work/map001/assets/02/C-LAMP_FIXTURE-002/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-002/meshes/SM_CeladonBedsideLampArt_ceramic_Near.obj",
+      "work/map001/assets/02/C-LAMP_FIXTURE-002/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-002/meshes/SM_CeladonBedsideLampArt_linen_Far.obj",
+      "work/map001/assets/02/C-LAMP_FIXTURE-002/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-002/meshes/SM_CeladonBedsideLampArt_linen_Near.obj",
+      "work/map001/assets/02/C-LAMP_FIXTURE-002/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-002/meshes/SM_CeladonBedsideLampArt_metal_Far.obj",
+      "work/map001/assets/02/C-LAMP_FIXTURE-002/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-002/meshes/SM_CeladonBedsideLampArt_metal_Near.obj",
+      "work/map001/supplemental/production/linen-passive-lamps-family-firstpass-001/author.py",
+      "work/map001/supplemental/production/linen-passive-lamps-family-firstpass-001/host/verify_lamps.gd",
+      "work/map001/supplemental/production/linen-passive-lamps-family-firstpass-001/proof/rejected-inherited-cull-checker.gd",
+      "work/map001/supplemental/production/linen-passive-lamps-family-firstpass-001/proof/original-authored-32m-source.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/02/C-LAMP_FIXTURE-002/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-002/C-LAMP_FIXTURE-002.tscn",
+      "work/map001/assets/02/C-LAMP_FIXTURE-002/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-002/meshes/SM_CeladonBedsideLampArt_ceramic_Far.obj",
+      "work/map001/assets/02/C-LAMP_FIXTURE-002/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-002/meshes/SM_CeladonBedsideLampArt_ceramic_Near.obj",
+      "work/map001/assets/02/C-LAMP_FIXTURE-002/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-002/meshes/SM_CeladonBedsideLampArt_linen_Far.obj",
+      "work/map001/assets/02/C-LAMP_FIXTURE-002/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-002/meshes/SM_CeladonBedsideLampArt_linen_Near.obj",
+      "work/map001/assets/02/C-LAMP_FIXTURE-002/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-002/meshes/SM_CeladonBedsideLampArt_metal_Far.obj",
+      "work/map001/assets/02/C-LAMP_FIXTURE-002/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-002/meshes/SM_CeladonBedsideLampArt_metal_Near.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -4125,13 +4186,20 @@
     "destruction_compatibility": null,
     "producing_agent": "02",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "a75e82982c03707a3564a4cd5d15e37a4d930f24",
+    "licensing_provenance": "Exact existing authentic linens, Sella, Linton, ceramic and original actual Harecroft/Linton/Briarwell receivers; restored importer metadata separately exact.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "a75e82982c03707a3564a4cd5d15e37a4d930f24",
+      "validation_proof": "work/map001/supplemental/production/linen-passive-lamps-family-firstpass-001/proof/native-receipt.json",
+      "actual_scope": "178/178 actual native independently twice;60 closed source parts/66 actual contacts; real shade thickness/cavity and negative inserted cap; initial checker 170/178 inherited cull mismatch preserved, corrected explicit authored32m scene cull only. Distinct passive floor, tabletop, wall forms, no illumination or wiring.",
+      "final_gate_status": "HELD: actual whole visual, independent rubric, runtime GPU and applicable full acceptance; initial genuine failures retained."
+    }
   },
   {
     "id": "C-LAMP_FIXTURE-003",
@@ -4149,7 +4217,7 @@
     ],
     "technical_specifications": "Real metric furnishing; grounded feet/mating surfaces; tiled/atlas budget; room use.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -4168,9 +4236,32 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:25Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "178/178 actual native independently twice;60 closed source parts/66 actual contacts; real shade thickness/cavity and negative inserted cap; initial checker 170/178 inherited cull mismatch preserved, corrected explicit authored32m scene cull only. Distinct passive floor, tabletop, wall forms, no illumination or wiring. Exact source checkpoint a75e82982c03707a3564a4cd5d15e37a4d930f24"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/02/C-LAMP_FIXTURE-003/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-003/C-LAMP_FIXTURE-003.tscn",
+      "work/map001/assets/02/C-LAMP_FIXTURE-003/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-003/meshes/SM_BriarfordUpliftWallSconceArt_linen_Far.obj",
+      "work/map001/assets/02/C-LAMP_FIXTURE-003/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-003/meshes/SM_BriarfordUpliftWallSconceArt_linen_Near.obj",
+      "work/map001/assets/02/C-LAMP_FIXTURE-003/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-003/meshes/SM_BriarfordUpliftWallSconceArt_metal_Far.obj",
+      "work/map001/assets/02/C-LAMP_FIXTURE-003/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-003/meshes/SM_BriarfordUpliftWallSconceArt_metal_Near.obj",
+      "work/map001/supplemental/production/linen-passive-lamps-family-firstpass-001/author.py",
+      "work/map001/supplemental/production/linen-passive-lamps-family-firstpass-001/host/verify_lamps.gd",
+      "work/map001/supplemental/production/linen-passive-lamps-family-firstpass-001/proof/rejected-inherited-cull-checker.gd",
+      "work/map001/supplemental/production/linen-passive-lamps-family-firstpass-001/proof/original-authored-32m-source.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/02/C-LAMP_FIXTURE-003/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-003/C-LAMP_FIXTURE-003.tscn",
+      "work/map001/assets/02/C-LAMP_FIXTURE-003/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-003/meshes/SM_BriarfordUpliftWallSconceArt_linen_Far.obj",
+      "work/map001/assets/02/C-LAMP_FIXTURE-003/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-003/meshes/SM_BriarfordUpliftWallSconceArt_linen_Near.obj",
+      "work/map001/assets/02/C-LAMP_FIXTURE-003/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-003/meshes/SM_BriarfordUpliftWallSconceArt_metal_Far.obj",
+      "work/map001/assets/02/C-LAMP_FIXTURE-003/r1-firstpass/production/Map001/Props/C-LAMP_FIXTURE-003/meshes/SM_BriarfordUpliftWallSconceArt_metal_Near.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -4181,13 +4272,20 @@
     "destruction_compatibility": null,
     "producing_agent": "02",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "a75e82982c03707a3564a4cd5d15e37a4d930f24",
+    "licensing_provenance": "Exact existing authentic linens, Sella, Linton, ceramic and original actual Harecroft/Linton/Briarwell receivers; restored importer metadata separately exact.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "a75e82982c03707a3564a4cd5d15e37a4d930f24",
+      "validation_proof": "work/map001/supplemental/production/linen-passive-lamps-family-firstpass-001/proof/native-receipt.json",
+      "actual_scope": "178/178 actual native independently twice;60 closed source parts/66 actual contacts; real shade thickness/cavity and negative inserted cap; initial checker 170/178 inherited cull mismatch preserved, corrected explicit authored32m scene cull only. Distinct passive floor, tabletop, wall forms, no illumination or wiring.",
+      "final_gate_status": "HELD: actual whole visual, independent rubric, runtime GPU and applicable full acceptance; initial genuine failures retained."
+    }
   },
   {
     "id": "C-LAMP_FIXTURE-004",

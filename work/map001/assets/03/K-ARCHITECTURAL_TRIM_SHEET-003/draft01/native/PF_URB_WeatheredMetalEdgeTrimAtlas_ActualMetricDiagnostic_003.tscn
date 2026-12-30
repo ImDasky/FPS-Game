@@ -1,0 +1,13 @@
+[gd_scene load_steps=5 format=3]
+[ext_resource type="ArrayMesh" path="res://work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-003/draft01/native/SM_URB_WeatheredMetalEdgeTrimAtlas_Near_Diagnostic.obj" id="near"]
+[ext_resource type="ArrayMesh" path="res://work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-003/draft01/native/SM_URB_WeatheredMetalEdgeTrimAtlas_Raw_Diagnostic.obj" id="raw"]
+[ext_resource type="Material" path="res://work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-003/draft01/native/MAT_URB_WeatheredMetalEdgeTrimAtlas_Near_003.tres" id="nm"]
+[ext_resource type="Material" path="res://work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-003/draft01/native/MAT_URB_WeatheredMetalEdgeTrimAtlas_Raw_003.tres" id="rm"]
+[node name="WeatheredMetalEdgeTrimMetricDiagnostic" type="Node3D"]
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh=ExtResource("near")
+material_override=ExtResource("nm")
+[node name="RawControl" type="MeshInstance3D" parent="."]
+position=Vector3(0.15,0,0)
+mesh=ExtResource("raw")
+material_override=ExtResource("rm")

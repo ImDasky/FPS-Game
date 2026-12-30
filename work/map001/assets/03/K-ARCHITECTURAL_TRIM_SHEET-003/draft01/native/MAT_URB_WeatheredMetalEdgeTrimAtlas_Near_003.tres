@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" load_steps=5 format=3]
+[ext_resource type="Shader" path="res://work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-003/draft01/native/SH_URB_WeatheredMetalEdgeTrimAtlas_ExplicitMipGuard_003.gdshader" id="s"]
+[ext_resource type="Texture2D" path="res://work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-003/draft01/native/TEX_URB_WeatheredMetalEdgeTrimAtlas_Color_003.png" id="c"]
+[ext_resource type="Texture2D" path="res://work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-003/draft01/native/TEX_URB_WeatheredMetalEdgeTrimAtlas_ResidualNormalGL_003.png" id="n"]
+[ext_resource type="Texture2D" path="res://work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-003/draft01/native/TEX_URB_WeatheredMetalEdgeTrimAtlas_ORM_003.png" id="o"]
+[resource]
+shader=ExtResource("s")
+shader_parameter/atlas_color=ExtResource("c")
+shader_parameter/atlas_normal=ExtResource("n")
+shader_parameter/atlas_orm=ExtResource("o")
+shader_parameter/guarded_max_lod=4.0
