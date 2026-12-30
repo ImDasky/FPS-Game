@@ -1,0 +1,51 @@
+{
+  "support_id": "MAP001-SUPPORT-CLUTTER-NATIVE-RESOURCE-PROFILE-001",
+  "inventory_delta": 0,
+  "integrated": false,
+  "inherited_art_dispositions": "All four original R1.1 candidate assets remain held. Source-only technical result. No new visual evidence or visual acceptance.",
+  "actual_native_positive_fixtures": 2,
+  "passed_per_fixture": 3362,
+  "actual_instantiated_nodes_per_fixture": 256,
+  "registered_candidate_revisions": [
+    "F-LOOSE_CABLE-003",
+    "F-TILE-004",
+    "F-TWISTED_METAL-005",
+    "F-CONCRETE-007"
+  ],
+  "source_dependency_files": 34,
+  "exact_source_dependency_bytes": 36771986,
+  "measured_import_cache_fixture_bytes": 48724180,
+  "decoded_unique_native_mesh_element_payload_bytes": 1917216,
+  "decoded_unique_native_texture_data_including_mips_bytes": 100153477,
+  "decoded_texture_payload_analytical_without_cross_material_sharing_bytes": 133707907,
+  "decoded_texture_payload_analytical_savings_from_exact_shared_base_color_bytes": 33554430,
+  "source_test_import": "Lossless (compress/mode=0), mipmaps generated, original textures untouched. Actual imported image format and byte payload only. Not game target GPU texture residency or measured renderer performance.",
+  "unique_native_resource_paths": {
+    "material_unique_count": 4,
+    "mesh_instance_ids": 8,
+    "mesh_unique_instance_ids": 8,
+    "texture_unique_count": 14
+  },
+  "native_nonzero_rid_path_counts": {
+    "material_nonzero": 4,
+    "mesh_nonzero": 8,
+    "texture_nonzero": 14
+  },
+  "exact_decoded_resource_reports_identical_after_relocation": true,
+  "actual_duplicate_material_negative": {
+    "actual_duplicate_detected": true,
+    "restored": true,
+    "shallow_copy_preserves_texture_objects": true
+  },
+  "near_triangle_total_if_all_256_select_near": 2126848,
+  "far_triangle_total_if_all_256_select_far": 1006592,
+  "potential_far_triangle_reduction_percent": 52.67212325469427,
+  "gpu_draw_calls_frame_time_render_culling_or_target_vram_measured": false,
+  "both_lod_resources_are_referenced_simultaneously": "Each imported scene has two MeshInstance3D children; distance visibility can select one modeled tier, not unload either resource. This test validates authored intervals only, not actual graphical distance culling.",
+  "original_mesh_or_texture_copies_in_support_bundle": 0,
+  "source_registry": "author/source-pins.json",
+  "evidence": {
+    "canonical": "94463790b18e7f7b06edfff43cd9d2db7c7c2a978dec0526d924ade63dc39bac",
+    "relocated": "da13c982c7f40fff735998fcac70fb94aaf0561a53ce11724aa435757d2f694b"
+  }
+}

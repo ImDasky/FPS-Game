@@ -1,0 +1,650 @@
+{
+  "asset_id": "D-CURB-001",
+  "candidate": "R4 interior mortar-only source study; original R3 and external ports retained",
+  "original_source_custody": "libfile_a74b42a8ce9c819182c1f110b5b732a4",
+  "existing_R3_custody": "libfile_2177cf0152ec819196601f48cafbb38f",
+  "existing_R3_register_sha256": "6159755906bce53f46cee04c690ef8da5289f7d6bb1f3e063a0cdbcdcdbcd9c2",
+  "existing_R3_exact_delta_sha256": {
+    "Near": "ce83a276846aa64db4e88d143cdab43afba72d60c7dc093ada5f6c193adea8b5",
+    "Far": "760080bc6914ff5a802a20e70c61dcc49b864e8bc6bdd8338a88371adfbf71c5"
+  },
+  "actual_native": {
+    "Near": {
+      "original_stock_sha256": "90b63bee409d679dc0d2730d2d004ef04f9820d6a22785b297a5ec9495a3c23d",
+      "exact_R3_input_sha256": "6e6f04c14c87b636fe062b02c9593c51b49acb80d2d3b01ff76524cc829ef795",
+      "R4_corrected_native_sha256": "4c3ff98c9436dd98e3e32658e49887fb3be7d4a2260a94fd6eeb2e306d09708e",
+      "bytes": 193080,
+      "changed_bytes_vs_R3": 872,
+      "changed_bytes_vs_original": 1308,
+      "new_target_joints": {
+        "-1.0": {
+          "actual_triangle_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "isolated_actual_vertex_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41
+          ],
+          "actual_mapped_profile": [
+            {
+              "old_x_y": [
+                0.0,
+                0.0
+              ],
+              "new_x_y": [
+                0.0,
+                0.059
+              ],
+              "actual_vertex_copies": 6,
+              "actual_indices": [
+                3,
+                4,
+                5,
+                24,
+                25,
+                26
+              ]
+            },
+            {
+              "old_x_y": [
+                0.007,
+                0.0
+              ],
+              "new_x_y": [
+                0.001,
+                0.069
+              ],
+              "actual_vertex_copies": 6,
+              "actual_indices": [
+                6,
+                7,
+                8,
+                27,
+                28,
+                29
+              ]
+            },
+            {
+              "old_x_y": [
+                0.007,
+                0.069
+              ],
+              "new_x_y": [
+                0.006,
+                0.08
+              ],
+              "actual_vertex_copies": 6,
+              "actual_indices": [
+                9,
+                10,
+                11,
+                30,
+                31,
+                32
+              ]
+            },
+            {
+              "old_x_y": [
+                0.029,
+                0.093
+              ],
+              "new_x_y": [
+                0.027,
+                0.093
+              ],
+              "actual_vertex_copies": 6,
+              "actual_indices": [
+                12,
+                13,
+                14,
+                33,
+                34,
+                35
+              ]
+            }
+          ],
+          "central_closed_welded_verts": 14,
+          "triangles": 24,
+          "minimum_triangle_double_area": 6.029966300970303e-05
+        },
+        "-3.0": {
+          "actual_triangle_ids": [
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71
+          ],
+          "isolated_actual_vertex_ids": [
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125
+          ],
+          "actual_mapped_profile": [
+            {
+              "old_x_y": [
+                0.0,
+                0.0
+              ],
+              "new_x_y": [
+                0.0,
+                0.059
+              ],
+              "actual_vertex_copies": 6,
+              "actual_indices": [
+                87,
+                88,
+                89,
+                108,
+                109,
+                110
+              ]
+            },
+            {
+              "old_x_y": [
+                0.007,
+                0.0
+              ],
+              "new_x_y": [
+                0.001,
+                0.069
+              ],
+              "actual_vertex_copies": 6,
+              "actual_indices": [
+                90,
+                91,
+                92,
+                111,
+                112,
+                113
+              ]
+            },
+            {
+              "old_x_y": [
+                0.007,
+                0.069
+              ],
+              "new_x_y": [
+                0.006,
+                0.08
+              ],
+              "actual_vertex_copies": 6,
+              "actual_indices": [
+                93,
+                94,
+                95,
+                114,
+                115,
+                116
+              ]
+            },
+            {
+              "old_x_y": [
+                0.029,
+                0.093
+              ],
+              "new_x_y": [
+                0.027,
+                0.093
+              ],
+              "actual_vertex_copies": 6,
+              "actual_indices": [
+                96,
+                97,
+                98,
+                117,
+                118,
+                119
+              ]
+            }
+          ],
+          "central_closed_welded_verts": 14,
+          "triangles": 24,
+          "minimum_triangle_double_area": 6.029966300970303e-05
+        }
+      },
+      "all_R3_center_and_external_original_bytes_exact": true,
+      "all_original_indices_and_uv_exact": true
+    },
+    "Far": {
+      "original_stock_sha256": "6e24ed9f51ead7c26187c18f67013d031be60261a2c8a11cd4d1d2b490f0cd4a",
+      "exact_R3_input_sha256": "54fbc2c63fd53aca0ba54431f4b714d80686f20cb2f985a64ca6d141d62ed243",
+      "R4_corrected_native_sha256": "0460896c26e613ed3c9e136fb941f88b6afb861a8f7e7b0c8e97ce361bcb10a1",
+      "bytes": 69036,
+      "changed_bytes_vs_R3": 872,
+      "changed_bytes_vs_original": 1308,
+      "new_target_joints": {
+        "-1.0": {
+          "actual_triangle_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "isolated_actual_vertex_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41
+          ],
+          "actual_mapped_profile": [
+            {
+              "old_x_y": [
+                0.0,
+                0.0
+              ],
+              "new_x_y": [
+                0.0,
+                0.059
+              ],
+              "actual_vertex_copies": 6,
+              "actual_indices": [
+                3,
+                4,
+                5,
+                24,
+                25,
+                26
+              ]
+            },
+            {
+              "old_x_y": [
+                0.007,
+                0.0
+              ],
+              "new_x_y": [
+                0.001,
+                0.069
+              ],
+              "actual_vertex_copies": 6,
+              "actual_indices": [
+                6,
+                7,
+                8,
+                27,
+                28,
+                29
+              ]
+            },
+            {
+              "old_x_y": [
+                0.007,
+                0.069
+              ],
+              "new_x_y": [
+                0.006,
+                0.08
+              ],
+              "actual_vertex_copies": 6,
+              "actual_indices": [
+                9,
+                10,
+                11,
+                30,
+                31,
+                32
+              ]
+            },
+            {
+              "old_x_y": [
+                0.029,
+                0.093
+              ],
+              "new_x_y": [
+                0.027,
+                0.093
+              ],
+              "actual_vertex_copies": 6,
+              "actual_indices": [
+                12,
+                13,
+                14,
+                33,
+                34,
+                35
+              ]
+            }
+          ],
+          "central_closed_welded_verts": 14,
+          "triangles": 24,
+          "minimum_triangle_double_area": 6.029966300970303e-05
+        },
+        "-3.0": {
+          "actual_triangle_ids": [
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71
+          ],
+          "isolated_actual_vertex_ids": [
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125
+          ],
+          "actual_mapped_profile": [
+            {
+              "old_x_y": [
+                0.0,
+                0.0
+              ],
+              "new_x_y": [
+                0.0,
+                0.059
+              ],
+              "actual_vertex_copies": 6,
+              "actual_indices": [
+                87,
+                88,
+                89,
+                108,
+                109,
+                110
+              ]
+            },
+            {
+              "old_x_y": [
+                0.007,
+                0.0
+              ],
+              "new_x_y": [
+                0.001,
+                0.069
+              ],
+              "actual_vertex_copies": 6,
+              "actual_indices": [
+                90,
+                91,
+                92,
+                111,
+                112,
+                113
+              ]
+            },
+            {
+              "old_x_y": [
+                0.007,
+                0.069
+              ],
+              "new_x_y": [
+                0.006,
+                0.08
+              ],
+              "actual_vertex_copies": 6,
+              "actual_indices": [
+                93,
+                94,
+                95,
+                114,
+                115,
+                116
+              ]
+            },
+            {
+              "old_x_y": [
+                0.029,
+                0.093
+              ],
+              "new_x_y": [
+                0.027,
+                0.093
+              ],
+              "actual_vertex_copies": 6,
+              "actual_indices": [
+                96,
+                97,
+                98,
+                117,
+                118,
+                119
+              ]
+            }
+          ],
+          "central_closed_welded_verts": 14,
+          "triangles": 24,
+          "minimum_triangle_double_area": 6.029966300970303e-05
+        }
+      },
+      "all_R3_center_and_external_original_bytes_exact": true,
+      "all_original_indices_and_uv_exact": true
+    }
+  },
+  "scope": "New -1 and -3 interior visual components only; previous exact R3 center retained, original external terminal half joints unmodified, no physics/controller change or real engineering."
+}

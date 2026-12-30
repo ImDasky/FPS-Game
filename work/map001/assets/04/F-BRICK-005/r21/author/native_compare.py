@@ -1,0 +1,39 @@
+"""Single candidate actual native array comparisons at original sample lattices. Reuse exact prior numerical correspondence functions and source charts, no image output."""
+from pathlib import Path
+import os,json,ast,hashlib,numpy as np
+from scipy.spatial import cKDTree
+P=Path(__file__).resolve().parents[1];W=P.parents[2];profile=W/'assemblies/masonry-native-lod-error-001';prior=profile/'author/analyse.py';prior_source=prior.read_text();scratch=Path(os.environ['KILNMERE_R21_SCRATCH']);sha=lambda b:hashlib.sha256(b).hexdigest()
+# Reuse function definitions only (no earlier task execution); exact known source and archived chart profile evidence.
+module=ast.parse(prior_source);funcs=[n for n in module.body if isinstance(n,ast.FunctionDef)];ast.fix_missing_locations(module);exec(compile(ast.Module(body=funcs,type_ignores=[]),str(prior),'exec'),globals())
+old_source=json.loads((profile/'proof/native-source-import.json').read_text());old_scratch=Path(os.environ['MASONRY_LOD_SCRATCH']);native=json.loads((P/'proof/native-actual-import.json').read_text());old_raw=(old_scratch/'canonical-native-arrays.json').read_bytes();assert sha(old_raw)==old_source['fixture_native_exports']['canonical']['sha256'];old_original=json.loads(old_raw)['assets']['Kilnmere'];report={'prior_profile_function_source_sha256':sha(prior_source.encode()),'source_scope':'Actual original and candidate native arrays, same UV correspondences; prior exact source chart definitions. No renderer visual approval. All original exact Near and material native resource object identities separately tested.','fixtures':{},'candidate_pass':False}
+for label,gridxy,offset,proof_file in [('canonical',(64,48),(.377,.619),'chart-lod-error.json'),('relocated',(80,61),(.211,.783),'chart-lod-error-relocated-sensitivity.json')]:
+ prior0=json.loads((profile/'proof'/proof_file).read_text())['assets']['Kilnmere'];charts=prior0['original_source_chart_bounds'];b=(scratch/f'{label}-native-arrays.json').read_bytes();assert sha(b)==native['native_fixtures'][label]['actual_native_array_export_sha256'];d=json.loads(b.decode().replace('res://independent/moved/assets/','res://work/map001/assets/'))['arrays']
+ for tier,old in [('Near','Near'),('OldFar','Far')]:
+  for k in ['positions','uv','normals','indices']:assert d[tier][k]==old_original[old][k],(tier,k)
+ geometry={k:geom(r,True)for k,r in d.items()};mapped={k:{c:choose_chart(g,rect)for c,rect in charts.items()}for k,g in geometry.items()}
+ for k,g in geometry.items():ids=np.concatenate(list(mapped[k].values()));assert len(ids)==len(np.unique(ids))==len(g['f'])
+ output={}; result={};checks=[]
+ def check(label,ok):checks.append({'name':label,'pass':bool(ok)})
+ for chart,(x0,y0,x1,y1) in charts.items():
+  nx,ny=gridxy;uu,vv=np.meshgrid((np.arange(nx)+offset[0])/nx,(np.arange(ny)+offset[1])/ny);q=np.column_stack([x0+(x1-x0)*uu.ravel(),y0+(y1-y0)*vv.ravel()]);rr={}
+  for k,g in geometry.items():rr[k]=interp(get_chart_data(g,mapped[k][chart]),q)
+  np0,nn,nj,nfi,_,ntie=rr['Near'];op,on,oj,ofi,_,otie=rr['OldFar'];cp,cn,cj,cfi,_,ctie=rr['CandidateFar'];w=nj*(x1-x0)*(y1-y0)/len(q)*1e6
+  dist=lambda a,b:np.linalg.norm(a-b,axis=1)*1000
+  ang=lambda a,b:np.rad2deg(np.arccos(np.clip(np.einsum('ij,ij->i',a,b),-1,1)))
+  oldd=dist(np0,op);newd=dist(np0,cp);delta=dist(op,cp);olda=ang(nn,on);newa=ang(nn,cn);changea=ang(on,cn);oldps=w_quant(oldd,w);newps=w_quant(newd,w);oldas=w_quant(olda,w);newas=w_quant(newa,w)
+  assert abs(oldps['weighted_p95']-prior0['charts'][chart]['area_weighted_position_error_mm']['weighted_p95'])<1e-8 and abs(oldas['weighted_p95']-prior0['charts'][chart]['area_weighted_normal_error_degrees']['weighted_p95'])<1e-8
+  k=int(np.argmax(newd));k2=int(np.argmax(newa));output[chart]={'actual_correspondence_query_count':len(q),'actual_old_far_chart_triangles':len(mapped['OldFar'][chart]),'candidate_far_chart_triangles':len(mapped['CandidateFar'][chart]),'old_near_positional_error_mm':oldps,'candidate_near_positional_error_mm':newps,'old_near_normal_error_deg':oldas,'candidate_near_normal_error_deg':newas,'same_uv_old_vs_candidate_far_max_position_change_mm':float(delta.max()),'same_uv_old_vs_candidate_far_max_normal_change_deg':float(changea.max()),'old_to_candidate_max_actual_position_change_mm':float(newd.max()),'candidate_worst_position_sample':{'source_chart_uv':q[k].tolist(),'near_triangle_id':int(nfi[k]),'candidate_far_triangle_id':int(cfi[k]),'distance_mm':float(newd[k])},'candidate_worst_normal_sample':{'source_chart_uv':q[k2].tolist(),'near_triangle_id':int(nfi[k2]),'candidate_far_triangle_id':int(cfi[k2]),'normal_angle_deg':float(newa[k2])}}
+  if chart!='back':check(chart+' actual original Far same-UV unchanged within .01mm/.25deg',delta.max()<=.01 and changea.max()<=.25)
+  else:
+   check('back area weighted positional p95 improved at least 40%',newps['weighted_p95']<=.60*oldps['weighted_p95']);check('back area weighted shading normal p95 improved at least 50%',newas['weighted_p95']<=.50*oldas['weighted_p95']);check('back worst sampled normal error decreases',newas['max']<oldas['max']);check('back worst sampled positional error does not grow >.1mm',newps['max']<oldps['max']+.1)
+   ### at previously observed worst sample, quantify exact old/new geometric face normal comparison.
+   oldq=np.asarray([prior0['charts']['back']['worst_native_normal_sample']['source_chart_uv']]);p0,n0,_,i0,_,_=interp(get_chart_data(geometry['Near'],mapped['Near']['back']),oldq);p1,n1,_,i1,_,_=interp(get_chart_data(geometry['OldFar'],mapped['OldFar']['back']),oldq);p2,n2,_,i2,_,_=interp(get_chart_data(geometry['CandidateFar'],mapped['CandidateFar']['back']),oldq)
+   ns=[]
+   for tier,i in [('Near',i0[0]),('OldFar',i1[0]),('CandidateFar',i2[0])]:
+    gg=geometry[tier];t=gg['p'][gg['f'][i]];normal=np.cross(t[1]-t[0],t[2]-t[0]);ns.append((normal/np.linalg.norm(normal))[None,:])
+   result['known_worst_back_source_uv']={'chart_uv':oldq[0].tolist(),'old_actual_face_angle_deg':float(ang(ns[0],ns[1])[0]),'candidate_actual_face_angle_deg':float(ang(ns[0],ns[2])[0]),'old_actual_shading_angle_deg':float(ang(n0,n1)[0]),'candidate_actual_shading_angle_deg':float(ang(n0,n2)[0]),'old_pos_mm':float(dist(p0,p1)[0]),'candidate_pos_mm':float(dist(p0,p2)[0])};check('known old pathological back geometric facet corrected by >=50%',result['known_worst_back_source_uv']['candidate_actual_face_angle_deg']<=.5*result['known_worst_back_source_uv']['old_actual_face_angle_deg'])
+ contact=[]
+ for t in [.01,.05,.1,.25,.5,1.]:
+  o=bottom_contact(geometry['OldFar'],mapped['OldFar']['bottom'],t);c=bottom_contact(geometry['CandidateFar'],mapped['CandidateFar']['bottom'],t);diff=c['height_clipped_projected_bottom_triangle_area_sum_mm2']-o['height_clipped_projected_bottom_triangle_area_sum_mm2'];contact.append({'grade_tolerance_mm':t,'original_far_bottom_area_mm2':o['height_clipped_projected_bottom_triangle_area_sum_mm2'],'candidate_far_bottom_area_mm2':c['height_clipped_projected_bottom_triangle_area_sum_mm2'],'delta_mm2':diff});check('actual native clipped original Far support unchanged '+str(t),abs(diff)<.5)
+ result.update({'actual_old_native_arrays_match_prior':True,'sample_grid_xy':list(gridxy),'chart_metrics':output,'original_candidate_far_clipped_contact_area':contact,'registered_checks':checks,'checks_pass':all(x['pass']for x in checks)});report['fixtures'][label]=result;back=output['back'];print(label,'back p95 mm',back['old_near_positional_error_mm']['weighted_p95'],back['candidate_near_positional_error_mm']['weighted_p95'],'normal p95',back['old_near_normal_error_deg']['weighted_p95'],back['candidate_near_normal_error_deg']['weighted_p95'],'known defect',result['known_worst_back_source_uv'],'failed',[x['name']for x in checks if not x['pass']],flush=True)
+report['candidate_pass']=all(x['checks_pass']for x in report['fixtures'].values());(P/'proof/native-correspondence.json').write_text(json.dumps(report,indent=2)+'\n');assert report['candidate_pass']

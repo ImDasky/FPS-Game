@@ -1,0 +1,39 @@
+{
+  "asset_id": "D-CURB-001",
+  "name": "Original stock curb R3 central mortar lip candidate",
+  "revision": "r3-center-lip-study",
+  "same_inventory_slot": true,
+  "new_baseline_deliverables": 0,
+  "status": "REVISION_REQUIRED",
+  "scoped_central_lip_fix": "PASS source/native/matched actual CPU optical, whole art HOLD",
+  "original_r2_and_source_unchanged": true,
+  "actual_editable_isolated_component": "source/CurbLip-R3-Editable-Isolated-Component.blend",
+  "actual_reconstructible_corrected_native_glb_paths": [
+    "production/D-CURB-001-R3Candidate-Near.glb",
+    "production/D-CURB-001-R3Candidate-Far.glb"
+  ],
+  "native_full_reconstruction_inputs": [
+    "source/CurbLipR3-Near.byte-delta.json",
+    "source/CurbLipR3-Far.byte-delta.json",
+    "source/restore_candidate.py",
+    "existing original source stock receipt: libfile_a74b42a8ce9c819182c1f110b5b732a4"
+  ],
+  "source_actual_checks": 4116,
+  "full_existing_source_assembly_replay_checks": 6732,
+  "actual_native_checks_per_host": 1002,
+  "native_hosts_validated": 4,
+  "same_original_stock_collider": true,
+  "existing_native_controller_unchanged": true,
+  "whole_art_visual_score": null,
+  "integrated": false,
+  "actual_evidence": [
+    "evidence/actual-source-proof.json",
+    "evidence/actual-source-interface-report.json",
+    "evidence/host-1.json",
+    "evidence/host-2.json",
+    "previews/camera-register.json",
+    "evidence/final-review.md"
+  ],
+  "other_joint_and_external_interfaces_unchanged": true,
+  "scope": "Only center original mortar lip. No actual protective or construction engineering. No new baseline or whole curb approval."
+}

@@ -1,0 +1,110 @@
+{
+  "scope": "Exact original source static work counts plus actual native resource geometry. No hardware speed, actual fragment counts, texture GPU memory or draw calls claimed. Original project rendering target/configuration is not hardware acceptance.",
+  "current_exact_repo_commit": "a4380b3abe8096c96a0a4f50086d9f8b44a98917",
+  "native_headless_report_checks": 86,
+  "renderer_config_reported": "gl_compatibility",
+  "actual_headless_display": "headless",
+  "current_reported_driver": "opengl3",
+  "actual_rendering_device_available": false,
+  "actual_rows": [
+    {
+      "asset": "M-FLOATING_DUST-005/R1 Quaymere",
+      "shader_actual_source_readback_sha256": "90e17e1c281bc42b672b651a2c944b7e90ae8b9e2dfd3971bf999743219b7948",
+      "actual_native_geometry": {
+        "base_native_triangles": 12,
+        "base_native_vertex_entries": 24,
+        "mesh_resource_class": "BoxMesh",
+        "native_blend_shape_count": 0,
+        "native_cast_shadow_mode": 0,
+        "native_gi_mode": 0,
+        "native_local_scaled_bounds_size_m": [
+          1.60000002384186,
+          0.319999992847443,
+          1.1599999666214
+        ],
+        "native_render_range_end_m": 14.0,
+        "surface_count": 1
+      },
+      "initial_visible": false,
+      "registered_resource_shared": true,
+      "per_instance_material_distinct": true,
+      "source_candidate_fragment_cost": "one source depth lookup (textureLod), up to eight analytic patch subexpressions; loop and ordinary fragment falloffs, compiler/runtime behavior unmeasured",
+      "source_optical_depth_path": "GL branch reconstructs depth from dep*2-1; actual GPU branch execution, depth, transparent sorting, color not observed",
+      "source_explicit_GL_color_transfer": false,
+      "observed_source_risk": "GL depth branch but no explicit color conversion unlike Marshbank. Potential tonal inconsistency only; compare on supported native renderer at same inputs. Fade is applied after patch evaluations; no actual overdraw or GPU time measured."
+    },
+    {
+      "asset": "M-HAZE-002/R2 Marshbank",
+      "shader_actual_source_readback_sha256": "939e66b884ae21cbcfee6fbde9cfee3e94df454ff513340f18b02ab1fb0e379b",
+      "actual_native_geometry": {
+        "base_native_triangles": 12,
+        "base_native_vertex_entries": 24,
+        "mesh_resource_class": "BoxMesh",
+        "native_blend_shape_count": 0,
+        "native_cast_shadow_mode": 0,
+        "native_gi_mode": 0,
+        "native_local_scaled_bounds_size_m": [
+          10.6599998474121,
+          1.10000002384186,
+          6.90000009536743
+        ],
+        "native_render_range_end_m": 33.0,
+        "surface_count": 1
+      },
+      "initial_visible": true,
+      "registered_resource_shared": true,
+      "per_instance_material_distinct": true,
+      "source_candidate_fragment_cost": "one source depth lookup, up to four by two authored radiance-density subexpressions, fade applied afterward; unmeasured compiler/runtime behavior",
+      "source_optical_depth_path": "explicit GL depth and color branches. Native GPU optical and transparency mixing unverified",
+      "source_explicit_GL_color_transfer": true,
+      "observed_source_risk": "Default visibility true (confirmed native). Largest declared proxy may occupy much screen area when near, and manual opaque depth requires in-engine test against existing transparent art."
+    },
+    {
+      "asset": "M-WINDBLOWN_LITTER-003/R1 Bellmarsh",
+      "shader_actual_source_readback_sha256": "3893b00dba2e335cf68d842b034259e20803c124dba98cfd12120489c4fbe847",
+      "actual_native_geometry": {
+        "base_native_triangles": 284,
+        "base_native_vertex_entries": 852,
+        "mesh_resource_class": "ArrayMesh",
+        "native_blend_shape_count": 2,
+        "native_cast_shadow_mode": 1,
+        "native_gi_mode": 0,
+        "native_local_scaled_bounds_size_m": [
+          0.24038527905941,
+          0.178724497556686,
+          0.0559756234288216
+        ],
+        "native_render_range_end_m": 12.0,
+        "surface_count": 1
+      },
+      "initial_visible": false,
+      "registered_resource_shared": true,
+      "per_instance_material_distinct": true,
+      "source_candidate_fragment_cost": "two declared 2D texture sample expressions for non-discarded fragment; declared alpha depth prepass and shadow contribution; actual passes, GPU time, overdraw unverified",
+      "observed_source_risk": "Alpha/depth-prepass/shadow behavior and animated blend surfaces need native graphical validation.",
+      "actual_bound_texture_resources": [
+        {
+          "binding": "cloth_albedo",
+          "height": 256,
+          "resource": "res://work/map001/assets/06/M-WINDBLOWN_LITTER-003/r1/production/cloth_albedo.png",
+          "shared_with_second_instance": true,
+          "texture_resource_class": "CompressedTexture2D",
+          "width": 256
+        },
+        {
+          "binding": "cloth_roughness",
+          "height": 256,
+          "resource": "res://work/map001/assets/06/M-WINDBLOWN_LITTER-003/r1/production/cloth_roughness.png",
+          "shared_with_second_instance": true,
+          "texture_resource_class": "CompressedTexture2D",
+          "width": 256
+        }
+      ]
+    }
+  ],
+  "hardware_targets_unconfirmed": true,
+  "must_hold": [
+    "Native GL raster/sRGB comparison at fixed camera and exposure; transparent/opaque depth occlusion and alpha ordering; actual GPU timings, frame-time, shader passes, texture memory and representative overlap; no measured hardware approval."
+  ],
+  "recommendation": "No speculative correction from headless-only observations. Leave original held donors untouched."
+}

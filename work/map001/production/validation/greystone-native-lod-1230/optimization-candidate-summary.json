@@ -1,0 +1,45 @@
+{
+  "asset": "K-CONCRETE-004 Greystone R1",
+  "pinned_source": "66da0f27a98a391d52d3b6826bf6bc6be39903f7",
+  "source_samples": 131072,
+  "near_triangles_per_section": 29898,
+  "far_triangles_per_section": 5098,
+  "mixed_section_arithmetic": [
+    {
+      "near_sections": 0,
+      "far_sections": 4,
+      "triangle_budget": 20392,
+      "reduction_vs_all_near": 0.829486922202154
+    },
+    {
+      "near_sections": 1,
+      "far_sections": 3,
+      "triangle_budget": 45192,
+      "reduction_vs_all_near": 0.6221151916516154
+    },
+    {
+      "near_sections": 2,
+      "far_sections": 2,
+      "triangle_budget": 69992,
+      "reduction_vs_all_near": 0.41474346110107696
+    },
+    {
+      "near_sections": 3,
+      "far_sections": 1,
+      "triangle_budget": 94792,
+      "reduction_vs_all_near": 0.20737173055053848
+    },
+    {
+      "near_sections": 4,
+      "far_sections": 0,
+      "triangle_budget": 119592,
+      "reduction_vs_all_near": 0.0
+    }
+  ],
+  "existing_range_near_end_m": 2.70000004768372,
+  "actual_native_margin_m": 0,
+  "actual_native_fade_mode": 0,
+  "candidate": "Preserve current Near and exact border-aware Far geometry; prefer covered actual Far regions outside close inspection, without changing runtime thresholds. Evaluate mixed section occupancy and GPU transition in real representative installed map before selecting quality policy. This is a computed candidate budget, not measured visible frames.",
+  "key_tradeoff": "83% triangle saving in all-Far but source crowns/troughs attenuate: existing native Far geometry P95 source error 1.601mm vs Near .534mm; 5.004mm max point difference on switching, no true edge gap. Keep minimum real relief where close inspection or grazing shadows matter.",
+  "native_gpu_visual_gate": "HELD; no threshold/mesh/material edits, image output capacity reached earlier."
+}

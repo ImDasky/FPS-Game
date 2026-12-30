@@ -1,0 +1,151 @@
+{
+  "actual_node_resource_checks": 80,
+  "configured_mobile_renderer": "gl_compatibility",
+  "configured_renderer": "gl_compatibility",
+  "display_server": "headless",
+  "driver_reported_by_native_API": "opengl3",
+  "failure_count": 0,
+  "failures": [],
+  "godot_version": "4.8-stable (official)",
+  "rendering_device_available": false,
+  "rendering_method_reported_by_native_API": "gl_compatibility",
+  "rows": [
+    {
+      "actual_native_geometry": {
+        "base_native_triangles": 12,
+        "base_native_vertex_entries": 24,
+        "mesh_resource_class": "BoxMesh",
+        "native_blend_shape_count": 0,
+        "native_cast_shadow_mode": 0,
+        "native_gi_mode": 0,
+        "native_local_scaled_bounds_size_m": [
+          1.60000002384186,
+          0.319999992847443,
+          1.1599999666214
+        ],
+        "native_render_range_end_m": 14.0,
+        "surface_count": 1
+      },
+      "actual_resource_dependencies": {
+        "res://work/map001/assets/06/M-FLOATING_DUST-005/r1/production/PF_URB_QuaymereCrossingDrift_005.tscn": [
+          "res://work/map001/assets/06/M-FLOATING_DUST-005/r1/production/Quaymere.gd",
+          "res://work/map001/assets/06/M-FLOATING_DUST-005/r1/production/quaymere_crossing_drift.gdshader"
+        ],
+        "res://work/map001/assets/06/M-FLOATING_DUST-005/r1/production/Quaymere.gd": [],
+        "res://work/map001/assets/06/M-FLOATING_DUST-005/r1/production/quaymere_crossing_drift.gdshader": []
+      },
+      "actual_shader_resource_path": "res://work/map001/assets/06/M-FLOATING_DUST-005/r1/production/quaymere_crossing_drift.gdshader",
+      "actual_shader_source_sha256": "90e17e1c281bc42b672b651a2c944b7e90ae8b9e2dfd3971bf999743219b7948",
+      "after_test_both_disabled": true,
+      "asset": "M-FLOATING_DUST-005/R1 Quaymere",
+      "initial_processing": false,
+      "initial_visible": false,
+      "kind": "analytic local dust",
+      "mesh_resource_shared": true,
+      "shader_material_instances_distinct": true,
+      "shader_resource_shared": true,
+      "source_declares_manual_depth_test_disable": true,
+      "source_declares_opaque_depth_texture": true,
+      "source_draws_alpha": true,
+      "source_has_GL_depth_NDC_branch": true,
+      "source_has_GL_srgb_transfer": false
+    },
+    {
+      "actual_native_geometry": {
+        "base_native_triangles": 12,
+        "base_native_vertex_entries": 24,
+        "mesh_resource_class": "BoxMesh",
+        "native_blend_shape_count": 0,
+        "native_cast_shadow_mode": 0,
+        "native_gi_mode": 0,
+        "native_local_scaled_bounds_size_m": [
+          10.6599998474121,
+          1.10000002384186,
+          6.90000009536743
+        ],
+        "native_render_range_end_m": 33.0,
+        "surface_count": 1
+      },
+      "actual_resource_dependencies": {
+        "res://work/map001/assets/06/M-HAZE-002/r1/production/Marshpool.gd": [],
+        "res://work/map001/assets/06/M-HAZE-002/r1/production/PF_URB_MarshbankCourtInversion_002.tscn": [
+          "res://work/map001/assets/06/M-HAZE-002/r1/production/Marshpool.gd",
+          "res://work/map001/assets/06/M-HAZE-002/r1/production/marsh_db_coldpool.gdshader"
+        ],
+        "res://work/map001/assets/06/M-HAZE-002/r1/production/marsh_db_coldpool.gdshader": [],
+        "res://work/map001/assets/06/M-HAZE-002/r2/production/MAT_URB_MarshbankCourtRadiance_002_R2.tres": [
+          "res://work/map001/assets/06/M-HAZE-002/r2/production/marshbank_source_transport.gdshader"
+        ],
+        "res://work/map001/assets/06/M-HAZE-002/r2/production/PF_URB_MarshbankCourtInversion_002.tscn": [
+          "res://work/map001/assets/06/M-HAZE-002/r1/production/PF_URB_MarshbankCourtInversion_002.tscn",
+          "res://work/map001/assets/06/M-HAZE-002/r2/production/MAT_URB_MarshbankCourtRadiance_002_R2.tres"
+        ],
+        "res://work/map001/assets/06/M-HAZE-002/r2/production/marshbank_source_transport.gdshader": []
+      },
+      "actual_shader_resource_path": "res://work/map001/assets/06/M-HAZE-002/r2/production/marshbank_source_transport.gdshader",
+      "actual_shader_source_sha256": "939e66b884ae21cbcfee6fbde9cfee3e94df454ff513340f18b02ab1fb0e379b",
+      "after_test_both_disabled": true,
+      "asset": "M-HAZE-002/R2 Marshbank",
+      "initial_processing": false,
+      "initial_visible": true,
+      "kind": "local atmospheric layer",
+      "mesh_resource_shared": true,
+      "shader_material_instances_distinct": true,
+      "shader_resource_shared": true,
+      "source_declares_manual_depth_test_disable": true,
+      "source_declares_opaque_depth_texture": true,
+      "source_draws_alpha": true,
+      "source_has_GL_depth_NDC_branch": true,
+      "source_has_GL_srgb_transfer": true
+    },
+    {
+      "actual_bound_textures": [
+        {
+          "binding": "cloth_albedo",
+          "height": 256,
+          "resource": "res://work/map001/assets/06/M-WINDBLOWN_LITTER-003/r1/production/cloth_albedo.png",
+          "shared_with_second_instance": true,
+          "texture_resource_class": "CompressedTexture2D",
+          "width": 256
+        },
+        {
+          "binding": "cloth_roughness",
+          "height": 256,
+          "resource": "res://work/map001/assets/06/M-WINDBLOWN_LITTER-003/r1/production/cloth_roughness.png",
+          "shared_with_second_instance": true,
+          "texture_resource_class": "CompressedTexture2D",
+          "width": 256
+        }
+      ],
+      "actual_native_geometry": {},
+      "actual_resource_dependencies": {
+        "res://work/map001/assets/06/M-WINDBLOWN_LITTER-003/r1/production/BellmarshCloth.gd": [],
+        "res://work/map001/assets/06/M-WINDBLOWN_LITTER-003/r1/production/PF_URB_BellmarshSnaggedCloth_003.tscn": [
+          "res://work/map001/assets/06/M-WINDBLOWN_LITTER-003/r1/production/BellmarshCloth.gd",
+          "res://work/map001/assets/06/M-WINDBLOWN_LITTER-003/r1/production/bellmarsh_cloth.gdshader",
+          "res://work/map001/assets/06/M-WINDBLOWN_LITTER-003/r1/production/cloth_albedo.png",
+          "res://work/map001/assets/06/M-WINDBLOWN_LITTER-003/r1/production/cloth_roughness.png"
+        ],
+        "res://work/map001/assets/06/M-WINDBLOWN_LITTER-003/r1/production/bellmarsh_cloth.gdshader": [],
+        "res://work/map001/assets/06/M-WINDBLOWN_LITTER-003/r1/production/cloth_albedo.png": [],
+        "res://work/map001/assets/06/M-WINDBLOWN_LITTER-003/r1/production/cloth_roughness.png": []
+      },
+      "actual_shader_resource_path": "res://work/map001/assets/06/M-WINDBLOWN_LITTER-003/r1/production/bellmarsh_cloth.gdshader",
+      "actual_shader_source_sha256": "3893b00dba2e335cf68d842b034259e20803c124dba98cfd12120489c4fbe847",
+      "after_test_both_disabled": true,
+      "asset": "M-WINDBLOWN_LITTER-003/R1 Bellmarsh",
+      "initial_processing": false,
+      "initial_visible": false,
+      "kind": "decorative cloth pose",
+      "mesh_resource_shared": true,
+      "shader_material_instances_distinct": true,
+      "shader_resource_shared": true,
+      "source_declares_manual_depth_test_disable": false,
+      "source_declares_opaque_depth_texture": false,
+      "source_draws_alpha": true,
+      "source_has_GL_depth_NDC_branch": false,
+      "source_has_GL_srgb_transfer": false
+    }
+  ],
+  "scope": "Exact original published passive FX resources in standalone copy of actual Godot 4.8 GL Compatibility project configuration, standard native headless node/resource/mesh API. No actual graphical render, shader compile/execution, screen-depth readback, fragment throughput, game map or GPU timing. The live pilot scene was not opened."
+}

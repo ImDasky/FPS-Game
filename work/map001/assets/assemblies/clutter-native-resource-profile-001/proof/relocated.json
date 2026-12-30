@@ -1,0 +1,1048 @@
+{
+  "assets": {
+    "F-CONCRETE-007": {
+      "cpu_lod_meshes_retained_together": true,
+      "far": {
+        "begin_m": 2.5,
+        "begin_margin_m": 0.0,
+        "end_m": 13.0,
+        "end_margin_m": 0.0,
+        "fade_mode": 0,
+        "resource_path": "res://cold/another/assets/04/F-CONCRETE-007/r1/production/meshes/SM_URB_Eldermere_Far.obj"
+      },
+      "far_triangles": 3520,
+      "material": "res://cold/another/assets/04/F-CONCRETE-007/r11/production/materials/MAT_Eldermere_Tactile.tres",
+      "material_shared_near_far": true,
+      "near": {
+        "begin_m": 0.0,
+        "begin_margin_m": 0.0,
+        "end_m": 2.5,
+        "end_margin_m": 0.0,
+        "fade_mode": 0,
+        "resource_path": "res://cold/another/assets/04/F-CONCRETE-007/r1/production/meshes/SM_URB_Eldermere_Near.obj"
+      },
+      "near_triangles": 9088,
+      "nodes_per_instance": 2
+    },
+    "F-LOOSE_CABLE-003": {
+      "cpu_lod_meshes_retained_together": true,
+      "far": {
+        "begin_m": 2.5,
+        "begin_margin_m": 0.0,
+        "end_m": 12.0,
+        "end_margin_m": 0.0,
+        "fade_mode": 0,
+        "resource_path": "res://cold/another/assets/04/F-LOOSE_CABLE-003/r11/production/meshes/SM_URB_Ormsgate_Far.obj"
+      },
+      "far_triangles": 6480,
+      "material": "res://cold/another/assets/04/F-LOOSE_CABLE-003/r1/production/materials/MAT_URB_Ormsgate_Surface.tres",
+      "material_shared_near_far": true,
+      "near": {
+        "begin_m": 0.0,
+        "begin_margin_m": 0.0,
+        "end_m": 2.5,
+        "end_margin_m": 0.0,
+        "fade_mode": 0,
+        "resource_path": "res://cold/another/assets/04/F-LOOSE_CABLE-003/r11/production/meshes/SM_URB_Ormsgate_Near.obj"
+      },
+      "near_triangles": 12880,
+      "nodes_per_instance": 2
+    },
+    "F-TILE-004": {
+      "cpu_lod_meshes_retained_together": true,
+      "far": {
+        "begin_m": 2.40000009536743,
+        "begin_margin_m": 0.0,
+        "end_m": 12.0,
+        "end_margin_m": 0.0,
+        "fade_mode": 0,
+        "resource_path": "res://cold/another/assets/04/F-TILE-004/r11/production/meshes/SM_URB_Farthill_Far.obj"
+      },
+      "far_triangles": 1536,
+      "material": "res://cold/another/assets/04/F-TILE-004/r11/production/materials/MAT_Farthill_QuarryCove.tres",
+      "material_shared_near_far": true,
+      "near": {
+        "begin_m": 0.0,
+        "begin_margin_m": 0.0,
+        "end_m": 2.40000009536743,
+        "end_margin_m": 0.0,
+        "fade_mode": 0,
+        "resource_path": "res://cold/another/assets/04/F-TILE-004/r11/production/meshes/SM_URB_Farthill_Near.obj"
+      },
+      "near_triangles": 4832,
+      "nodes_per_instance": 2
+    },
+    "F-TWISTED_METAL-005": {
+      "cpu_lod_meshes_retained_together": true,
+      "far": {
+        "begin_m": 2.59999990463257,
+        "begin_margin_m": 0.0,
+        "end_m": 14.0,
+        "end_margin_m": 0.0,
+        "fade_mode": 0,
+        "resource_path": "res://cold/another/assets/04/F-TWISTED_METAL-005/r11/production/meshes/SM_URB_Karswell_Far.obj"
+      },
+      "far_triangles": 4192,
+      "material": "res://cold/another/assets/04/F-TWISTED_METAL-005/r11/production/materials/MAT_Karswell_WornPanel.tres",
+      "material_shared_near_far": true,
+      "near": {
+        "begin_m": 0.0,
+        "begin_margin_m": 0.0,
+        "end_m": 2.59999990463257,
+        "end_margin_m": 0.0,
+        "fade_mode": 0,
+        "resource_path": "res://cold/another/assets/04/F-TWISTED_METAL-005/r1/production/meshes/SM_URB_Karswell_Near.obj"
+      },
+      "near_triangles": 6432,
+      "nodes_per_instance": 2
+    }
+  },
+  "check_count": 3362,
+  "checks": [
+    {
+      "label": "F-LOOSE_CABLE-003 scene loads",
+      "pass": true
+    },
+    {
+      "label": "F-LOOSE_CABLE-003 contiguous authored no-fade LOD range contract",
+      "pass": true
+    },
+    {
+      "label": "F-LOOSE_CABLE-003 material same across near/far",
+      "pass": true
+    },
+    {
+      "label": "F-LOOSE_CABLE-003 far triangle reduction",
+      "pass": true
+    },
+    {
+      "label": "F-TILE-004 scene loads",
+      "pass": true
+    },
+    {
+      "label": "F-TILE-004 contiguous authored no-fade LOD range contract",
+      "pass": true
+    },
+    {
+      "label": "F-TILE-004 material same across near/far",
+      "pass": true
+    },
+    {
+      "label": "F-TILE-004 far triangle reduction",
+      "pass": true
+    },
+    {
+      "label": "F-TWISTED_METAL-005 scene loads",
+      "pass": true
+    },
+    {
+      "label": "F-TWISTED_METAL-005 contiguous authored no-fade LOD range contract",
+      "pass": true
+    },
+    {
+      "label": "F-TWISTED_METAL-005 material same across near/far",
+      "pass": true
+    },
+    {
+      "label": "F-TWISTED_METAL-005 far triangle reduction",
+      "pass": true
+    },
+    {
+      "label": "F-CONCRETE-007 scene loads",
+      "pass": true
+    },
+    {
+      "label": "F-CONCRETE-007 contiguous authored no-fade LOD range contract",
+      "pass": true
+    },
+    {
+      "label": "F-CONCRETE-007 material same across near/far",
+      "pass": true
+    },
+    {
+      "label": "F-CONCRETE-007 far triangle reduction",
+      "pass": true
+    },
+    {
+      "label": "decoded texture res://cold/another/assets/03/K-PLASTIC-004/r3/production/TEX_URB_RibbedGraphite_004_BaseColor.png",
+      "pass": true
+    },
+    {
+      "label": "decoded texture res://cold/another/assets/03/K-PLASTIC-004/r3/production/TEX_URB_RibbedGraphite_004_NormalGL_Micro.png",
+      "pass": true
+    },
+    {
+      "label": "decoded texture res://cold/another/assets/03/K-PLASTIC-003/production/TEX_URB_MouldLay_003_Roughness.png",
+      "pass": true
+    },
+    {
+      "label": "decoded texture res://cold/another/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_BaseColor.png",
+      "pass": true
+    },
+    {
+      "label": "decoded texture res://cold/another/assets/03/K-CERAMIC_TILE-002/r1/production/dirty_tiles_diff_2k.jpg",
+      "pass": true
+    },
+    {
+      "label": "decoded texture res://cold/another/assets/03/K-CERAMIC_TILE-002/r1/production/dirty_tiles_arm_2k.jpg",
+      "pass": true
+    },
+    {
+      "label": "decoded texture res://cold/another/assets/03/K-CERAMIC_TILE-002/r1/production/dirty_tiles_nor_gl_2k.jpg",
+      "pass": true
+    },
+    {
+      "label": "decoded texture res://cold/another/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_Color.png",
+      "pass": true
+    },
+    {
+      "label": "decoded texture res://cold/another/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_Roughness.png",
+      "pass": true
+    },
+    {
+      "label": "decoded texture res://cold/another/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_Metalness.png",
+      "pass": true
+    },
+    {
+      "label": "decoded texture res://cold/another/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_NormalGL.png",
+      "pass": true
+    },
+    {
+      "label": "decoded texture res://cold/another/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_NormalGL.png",
+      "pass": true
+    },
+    {
+      "label": "decoded texture res://cold/another/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_Roughness.png",
+      "pass": true
+    },
+    {
+      "label": "decoded texture res://cold/another/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_AO.png",
+      "pass": true
+    },
+    {
+      "label": "concrete base exactly one loaded path referenced by three distinct materials",
+      "pass": true
+    },
+    {
+      "label": "actual deliberate material duplicate detected",
+      "pass": true
+    },
+    {
+      "label": "shallow duplicate still shares exact texture resources",
+      "pass": true
+    },
+    {
+      "label": "actual material original restored",
+      "pass": true
+    }
+  ],
+  "engine": "4.8-stable (official)",
+  "failures": [],
+  "fixture_root_prefix": "cold/another/assets",
+  "instances_per_asset": 64,
+  "native_resource_identity_counts": {
+    "material_unique_count": 4,
+    "mesh_instance_ids": 8,
+    "mesh_unique_instance_ids": 8,
+    "texture_unique_count": 14
+  },
+  "negative_controls": {
+    "actual_duplicate_detected": true,
+    "restored": true,
+    "shallow_copy_preserves_texture_objects": true
+  },
+  "no_gpu_claim": true,
+  "rid_exposure": {
+    "material_nonzero": 4,
+    "mesh_nonzero": 8,
+    "texture_nonzero": 14
+  },
+  "shared_concrete_base_material_count": 3,
+  "total_instances": 256,
+  "unique_materials": {
+    "res://cold/another/assets/04/F-CONCRETE-007/r11/production/materials/MAT_Eldermere_Tactile.tres": {
+      "resource_path": "res://cold/another/assets/04/F-CONCRETE-007/r11/production/materials/MAT_Eldermere_Tactile.tres",
+      "shader": "res://cold/another/assets/04/F-CONCRETE-007/r11/production/materials/Eldermere_Tactile.gdshader",
+      "texture_parameters": {
+        "original_ao": "res://cold/another/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_AO.png",
+        "original_color": "res://cold/another/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_BaseColor.png",
+        "original_normal": "res://cold/another/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_NormalGL.png",
+        "original_rough": "res://cold/another/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_Roughness.png"
+      }
+    },
+    "res://cold/another/assets/04/F-LOOSE_CABLE-003/r1/production/materials/MAT_URB_Ormsgate_Surface.tres": {
+      "resource_path": "res://cold/another/assets/04/F-LOOSE_CABLE-003/r1/production/materials/MAT_URB_Ormsgate_Surface.tres",
+      "shader": "res://cold/another/assets/04/F-LOOSE_CABLE-003/r1/production/materials/Ormsgate_Surface.gdshader",
+      "texture_parameters": {
+        "floor_dust": "res://cold/another/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_BaseColor.png",
+        "graphite": "res://cold/another/assets/03/K-PLASTIC-004/r3/production/TEX_URB_RibbedGraphite_004_BaseColor.png",
+        "micro_skin": "res://cold/another/assets/03/K-PLASTIC-004/r3/production/TEX_URB_RibbedGraphite_004_NormalGL_Micro.png",
+        "mould_rough": "res://cold/another/assets/03/K-PLASTIC-003/production/TEX_URB_MouldLay_003_Roughness.png"
+      }
+    },
+    "res://cold/another/assets/04/F-TILE-004/r11/production/materials/MAT_Farthill_QuarryCove.tres": {
+      "resource_path": "res://cold/another/assets/04/F-TILE-004/r11/production/materials/MAT_Farthill_QuarryCove.tres",
+      "shader": "res://cold/another/assets/04/F-TILE-004/r11/production/materials/Farthill_QuarryCove.gdshader",
+      "texture_parameters": {
+        "original_arm": "res://cold/another/assets/03/K-CERAMIC_TILE-002/r1/production/dirty_tiles_arm_2k.jpg",
+        "original_color": "res://cold/another/assets/03/K-CERAMIC_TILE-002/r1/production/dirty_tiles_diff_2k.jpg",
+        "original_normal": "res://cold/another/assets/03/K-CERAMIC_TILE-002/r1/production/dirty_tiles_nor_gl_2k.jpg"
+      }
+    },
+    "res://cold/another/assets/04/F-TWISTED_METAL-005/r11/production/materials/MAT_Karswell_WornPanel.tres": {
+      "resource_path": "res://cold/another/assets/04/F-TWISTED_METAL-005/r11/production/materials/MAT_Karswell_WornPanel.tres",
+      "shader": "res://cold/another/assets/04/F-TWISTED_METAL-005/r11/production/materials/Karswell_WornPanel.gdshader",
+      "texture_parameters": {
+        "ground_dust": "res://cold/another/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_BaseColor.png",
+        "stock_color": "res://cold/another/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_Color.png",
+        "stock_metal": "res://cold/another/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_Metalness.png",
+        "stock_normal": "res://cold/another/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_NormalGL.png",
+        "stock_rough": "res://cold/another/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_Roughness.png"
+      }
+    }
+  },
+  "unique_meshes": {
+    "res://cold/another/assets/04/F-CONCRETE-007/r1/production/meshes/SM_URB_Eldermere_Far.obj": {
+      "decoded_element_payload_bytes": 137040,
+      "resource_path": "res://cold/another/assets/04/F-CONCRETE-007/r1/production/meshes/SM_URB_Eldermere_Far.obj",
+      "surface_count": 1,
+      "surfaces": [
+        {
+          "decoded_element_payload_bytes_by_array_slot": [
+            23700,
+            23700,
+            31600,
+            0,
+            15800,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            42240
+          ],
+          "indices": 10560,
+          "mesh_surface_format": 34896613399,
+          "primitive": 3,
+          "triangles": 3520,
+          "vertices": 1975
+        }
+      ],
+      "triangles": 3520
+    },
+    "res://cold/another/assets/04/F-CONCRETE-007/r1/production/meshes/SM_URB_Eldermere_Near.obj": {
+      "decoded_element_payload_bytes": 344400,
+      "resource_path": "res://cold/another/assets/04/F-CONCRETE-007/r1/production/meshes/SM_URB_Eldermere_Near.obj",
+      "surface_count": 1,
+      "surfaces": [
+        {
+          "decoded_element_payload_bytes_by_array_slot": [
+            58836,
+            58836,
+            78448,
+            0,
+            39224,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            109056
+          ],
+          "indices": 27264,
+          "mesh_surface_format": 34896613399,
+          "primitive": 3,
+          "triangles": 9088,
+          "vertices": 4903
+        }
+      ],
+      "triangles": 9088
+    },
+    "res://cold/another/assets/04/F-LOOSE_CABLE-003/r11/production/meshes/SM_URB_Ormsgate_Far.obj": {
+      "decoded_element_payload_bytes": 244080,
+      "resource_path": "res://cold/another/assets/04/F-LOOSE_CABLE-003/r11/production/meshes/SM_URB_Ormsgate_Far.obj",
+      "surface_count": 1,
+      "surfaces": [
+        {
+          "decoded_element_payload_bytes_by_array_slot": [
+            41580,
+            41580,
+            55440,
+            0,
+            27720,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            77760
+          ],
+          "indices": 19440,
+          "mesh_surface_format": 34896613399,
+          "primitive": 3,
+          "triangles": 6480,
+          "vertices": 3465
+        }
+      ],
+      "triangles": 6480
+    },
+    "res://cold/another/assets/04/F-LOOSE_CABLE-003/r11/production/meshes/SM_URB_Ormsgate_Near.obj": {
+      "decoded_element_payload_bytes": 482160,
+      "resource_path": "res://cold/another/assets/04/F-LOOSE_CABLE-003/r11/production/meshes/SM_URB_Ormsgate_Near.obj",
+      "surface_count": 1,
+      "surfaces": [
+        {
+          "decoded_element_payload_bytes_by_array_slot": [
+            81900,
+            81900,
+            109200,
+            0,
+            54600,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            154560
+          ],
+          "indices": 38640,
+          "mesh_surface_format": 34896613399,
+          "primitive": 3,
+          "triangles": 12880,
+          "vertices": 6825
+        }
+      ],
+      "triangles": 12880
+    },
+    "res://cold/another/assets/04/F-TILE-004/r11/production/meshes/SM_URB_Farthill_Far.obj": {
+      "decoded_element_payload_bytes": 61776,
+      "resource_path": "res://cold/another/assets/04/F-TILE-004/r11/production/meshes/SM_URB_Farthill_Far.obj",
+      "surface_count": 1,
+      "surfaces": [
+        {
+          "decoded_element_payload_bytes_by_array_slot": [
+            10836,
+            10836,
+            14448,
+            0,
+            7224,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            18432
+          ],
+          "indices": 4608,
+          "mesh_surface_format": 34896613399,
+          "primitive": 3,
+          "triangles": 1536,
+          "vertices": 903
+        }
+      ],
+      "triangles": 1536
+    },
+    "res://cold/another/assets/04/F-TILE-004/r11/production/meshes/SM_URB_Farthill_Near.obj": {
+      "decoded_element_payload_bytes": 186192,
+      "resource_path": "res://cold/another/assets/04/F-TILE-004/r11/production/meshes/SM_URB_Farthill_Near.obj",
+      "surface_count": 1,
+      "surfaces": [
+        {
+          "decoded_element_payload_bytes_by_array_slot": [
+            32052,
+            32052,
+            42736,
+            0,
+            21368,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            57984
+          ],
+          "indices": 14496,
+          "mesh_surface_format": 34896613399,
+          "primitive": 3,
+          "triangles": 4832,
+          "vertices": 2671
+        }
+      ],
+      "triangles": 4832
+    },
+    "res://cold/another/assets/04/F-TWISTED_METAL-005/r1/production/meshes/SM_URB_Karswell_Near.obj": {
+      "decoded_element_payload_bytes": 271104,
+      "resource_path": "res://cold/another/assets/04/F-TWISTED_METAL-005/r1/production/meshes/SM_URB_Karswell_Near.obj",
+      "surface_count": 1,
+      "surfaces": [
+        {
+          "decoded_element_payload_bytes_by_array_slot": [
+            48480,
+            48480,
+            64640,
+            0,
+            32320,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            77184
+          ],
+          "indices": 19296,
+          "mesh_surface_format": 34359742487,
+          "primitive": 3,
+          "triangles": 6432,
+          "vertices": 4040
+        }
+      ],
+      "triangles": 6432
+    },
+    "res://cold/another/assets/04/F-TWISTED_METAL-005/r11/production/meshes/SM_URB_Karswell_Far.obj": {
+      "decoded_element_payload_bytes": 190464,
+      "resource_path": "res://cold/another/assets/04/F-TWISTED_METAL-005/r11/production/meshes/SM_URB_Karswell_Far.obj",
+      "surface_count": 1,
+      "surfaces": [
+        {
+          "decoded_element_payload_bytes_by_array_slot": [
+            35040,
+            35040,
+            46720,
+            0,
+            23360,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            50304
+          ],
+          "indices": 12576,
+          "mesh_surface_format": 34359742487,
+          "primitive": 3,
+          "triangles": 4192,
+          "vertices": 2920
+        }
+      ],
+      "triangles": 4192
+    }
+  },
+  "unique_textures": {
+    "res://cold/another/assets/03/K-CERAMIC_TILE-002/r1/production/dirty_tiles_arm_2k.jpg": {
+      "decoded_image_data_bytes": 16777215,
+      "decoded_image_data_sha256": "1d7ae4a9fdc257a244b181a294f186e8e6160ff27eb531ee10f67c535543d634",
+      "format": 4,
+      "has_mipmaps": true,
+      "height": 2048,
+      "image_loaded": true,
+      "is_compressed": false,
+      "mipmap_count": 11,
+      "resource_path": "res://cold/another/assets/03/K-CERAMIC_TILE-002/r1/production/dirty_tiles_arm_2k.jpg",
+      "width": 2048
+    },
+    "res://cold/another/assets/03/K-CERAMIC_TILE-002/r1/production/dirty_tiles_diff_2k.jpg": {
+      "decoded_image_data_bytes": 16777215,
+      "decoded_image_data_sha256": "a5de8642a79e18c5bf4d539b7a97e9be5417541dfb976ee0fe3cd25f82be702a",
+      "format": 4,
+      "has_mipmaps": true,
+      "height": 2048,
+      "image_loaded": true,
+      "is_compressed": false,
+      "mipmap_count": 11,
+      "resource_path": "res://cold/another/assets/03/K-CERAMIC_TILE-002/r1/production/dirty_tiles_diff_2k.jpg",
+      "width": 2048
+    },
+    "res://cold/another/assets/03/K-CERAMIC_TILE-002/r1/production/dirty_tiles_nor_gl_2k.jpg": {
+      "decoded_image_data_bytes": 16777215,
+      "decoded_image_data_sha256": "c35c19c8474015b18c6a292fb6287043b9c898a5a947fca2c189aefd437cd68a",
+      "format": 4,
+      "has_mipmaps": true,
+      "height": 2048,
+      "image_loaded": true,
+      "is_compressed": false,
+      "mipmap_count": 11,
+      "resource_path": "res://cold/another/assets/03/K-CERAMIC_TILE-002/r1/production/dirty_tiles_nor_gl_2k.jpg",
+      "width": 2048
+    },
+    "res://cold/another/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_AO.png": {
+      "decoded_image_data_bytes": 5592405,
+      "decoded_image_data_sha256": "7c939111efbdd387edd5c7540addd9fe42e88e1efccf40dd8e8047ea5885b9a2",
+      "format": 0,
+      "has_mipmaps": true,
+      "height": 2048,
+      "image_loaded": true,
+      "is_compressed": false,
+      "mipmap_count": 11,
+      "resource_path": "res://cold/another/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_AO.png",
+      "width": 2048
+    },
+    "res://cold/another/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_BaseColor.png": {
+      "decoded_image_data_bytes": 16777215,
+      "decoded_image_data_sha256": "1069f379ecc0c79885254181ab2a1acbc144a1a58d55f5c29451f71e34ac2a16",
+      "format": 4,
+      "has_mipmaps": true,
+      "height": 2048,
+      "image_loaded": true,
+      "is_compressed": false,
+      "mipmap_count": 11,
+      "resource_path": "res://cold/another/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_BaseColor.png",
+      "width": 2048
+    },
+    "res://cold/another/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_NormalGL.png": {
+      "decoded_image_data_bytes": 16777215,
+      "decoded_image_data_sha256": "9b85a9fe3d605b5cee2bce8879f624c8032a6f60ef94ba85d653854da609e09a",
+      "format": 4,
+      "has_mipmaps": true,
+      "height": 2048,
+      "image_loaded": true,
+      "is_compressed": false,
+      "mipmap_count": 11,
+      "resource_path": "res://cold/another/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_NormalGL.png",
+      "width": 2048
+    },
+    "res://cold/another/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_Roughness.png": {
+      "decoded_image_data_bytes": 5592405,
+      "decoded_image_data_sha256": "1c6ca94aa1ca70c58f290b6d36d13663e3b631dcfda98ba26f6712552c5f621f",
+      "format": 0,
+      "has_mipmaps": true,
+      "height": 2048,
+      "image_loaded": true,
+      "is_compressed": false,
+      "mipmap_count": 11,
+      "resource_path": "res://cold/another/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_Roughness.png",
+      "width": 2048
+    },
+    "res://cold/another/assets/03/K-PLASTIC-003/production/TEX_URB_MouldLay_003_Roughness.png": {
+      "decoded_image_data_bytes": 1048575,
+      "decoded_image_data_sha256": "83438f1b89a9a42e6a5a40a828a5eebbd4c2bc184ba53d0d59488f5f10687962",
+      "format": 0,
+      "has_mipmaps": true,
+      "height": 768,
+      "image_loaded": true,
+      "is_compressed": false,
+      "mipmap_count": 10,
+      "resource_path": "res://cold/another/assets/03/K-PLASTIC-003/production/TEX_URB_MouldLay_003_Roughness.png",
+      "width": 1024
+    },
+    "res://cold/another/assets/03/K-PLASTIC-004/r3/production/TEX_URB_RibbedGraphite_004_BaseColor.png": {
+      "decoded_image_data_bytes": 221175,
+      "decoded_image_data_sha256": "9724eb3be72e62832aaf5a1a1aa6d160c0c37239177e7aae2b2b117c1259daa5",
+      "format": 4,
+      "has_mipmaps": true,
+      "height": 192,
+      "image_loaded": true,
+      "is_compressed": false,
+      "mipmap_count": 8,
+      "resource_path": "res://cold/another/assets/03/K-PLASTIC-004/r3/production/TEX_URB_RibbedGraphite_004_BaseColor.png",
+      "width": 288
+    },
+    "res://cold/another/assets/03/K-PLASTIC-004/r3/production/TEX_URB_RibbedGraphite_004_NormalGL_Micro.png": {
+      "decoded_image_data_bytes": 442362,
+      "decoded_image_data_sha256": "a6a3378c7b410e833cc381c6cacd933df80e2ac68c97d26652db8714f02245bb",
+      "format": 4,
+      "has_mipmaps": true,
+      "height": 96,
+      "image_loaded": true,
+      "is_compressed": false,
+      "mipmap_count": 10,
+      "resource_path": "res://cold/another/assets/03/K-PLASTIC-004/r3/production/TEX_URB_RibbedGraphite_004_NormalGL_Micro.png",
+      "width": 1152
+    },
+    "res://cold/another/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_Color.png": {
+      "decoded_image_data_bytes": 1263930,
+      "decoded_image_data_sha256": "7d95e3d684c747dba4b83c779fd0f59440cd6bf83b583bc32f0bd7caa063e122",
+      "format": 4,
+      "has_mipmaps": true,
+      "height": 326,
+      "image_loaded": true,
+      "is_compressed": false,
+      "mipmap_count": 9,
+      "resource_path": "res://cold/another/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_Color.png",
+      "width": 970
+    },
+    "res://cold/another/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_Metalness.png": {
+      "decoded_image_data_bytes": 421310,
+      "decoded_image_data_sha256": "3cfef2d88a147de0e91de43612e336fe502c3a03ff58968ac9b3767c09eed73b",
+      "format": 0,
+      "has_mipmaps": true,
+      "height": 326,
+      "image_loaded": true,
+      "is_compressed": false,
+      "mipmap_count": 9,
+      "resource_path": "res://cold/another/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_Metalness.png",
+      "width": 970
+    },
+    "res://cold/another/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_NormalGL.png": {
+      "decoded_image_data_bytes": 1263930,
+      "decoded_image_data_sha256": "9a82f7160b1e38a90605abfca0c2620cfc3abf0b3df6a37d915a930c8abffbbb",
+      "format": 4,
+      "has_mipmaps": true,
+      "height": 326,
+      "image_loaded": true,
+      "is_compressed": false,
+      "mipmap_count": 9,
+      "resource_path": "res://cold/another/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_NormalGL.png",
+      "width": 970
+    },
+    "res://cold/another/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_Roughness.png": {
+      "decoded_image_data_bytes": 421310,
+      "decoded_image_data_sha256": "e0d0cdab4db09f8a6bb8ca78192d09165d8d0fc8c645fa3a534d9fec63b6f964",
+      "format": 0,
+      "has_mipmaps": true,
+      "height": 326,
+      "image_loaded": true,
+      "is_compressed": false,
+      "mipmap_count": 9,
+      "resource_path": "res://cold/another/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_Roughness.png",
+      "width": 970
+    }
+  },
+  "imported_payloads": [
+    {
+      "repository_destination": "work/map001/assets/04/F-LOOSE_CABLE-003/r11/production/F-LOOSE_CABLE-003.tscn",
+      "raw_source_bytes": 990,
+      "imported_cache": []
+    },
+    {
+      "repository_destination": "work/map001/assets/04/F-TILE-004/r11/production/F-TILE-004.tscn",
+      "raw_source_bytes": 932,
+      "imported_cache": []
+    },
+    {
+      "repository_destination": "work/map001/assets/04/F-TWISTED_METAL-005/r11/production/F-TWISTED_METAL-005.tscn",
+      "raw_source_bytes": 996,
+      "imported_cache": []
+    },
+    {
+      "repository_destination": "work/map001/assets/04/F-CONCRETE-007/r11/production/F-CONCRETE-007.tscn",
+      "raw_source_bytes": 1029,
+      "imported_cache": []
+    },
+    {
+      "repository_destination": "work/map001/assets/04/F-LOOSE_CABLE-003/r11/production/meshes/SM_URB_Ormsgate_Near.obj",
+      "raw_source_bytes": 1110685,
+      "imported_cache": [
+        {
+          "cache_file": ".godot/imported/SM_URB_Ormsgate_Near.obj-4f4fb16e7da4eb10393c9a189afe7450.mesh",
+          "bytes": 470831,
+          "sha256": "615007e0872274a99bb2f400aac96d7455c76f6e8661c376a54b4e8ea8ac9007"
+        }
+      ]
+    },
+    {
+      "repository_destination": "work/map001/assets/04/F-LOOSE_CABLE-003/r11/production/meshes/SM_URB_Ormsgate_Far.obj",
+      "raw_source_bytes": 546520,
+      "imported_cache": [
+        {
+          "cache_file": ".godot/imported/SM_URB_Ormsgate_Far.obj-89daba204955c98cc0046714f21fe77a.mesh",
+          "bytes": 237869,
+          "sha256": "f9ef7b96c3af9d0fe08bfebfbda28235787e2e4c58a2a55b4bcfb014ca1c5e06"
+        }
+      ]
+    },
+    {
+      "repository_destination": "work/map001/assets/04/F-LOOSE_CABLE-003/r1/production/materials/MAT_URB_Ormsgate_Surface.tres",
+      "raw_source_bytes": 884,
+      "imported_cache": []
+    },
+    {
+      "repository_destination": "work/map001/assets/04/F-TILE-004/r11/production/meshes/SM_URB_Farthill_Near.obj",
+      "raw_source_bytes": 448399,
+      "imported_cache": [
+        {
+          "cache_file": ".godot/imported/SM_URB_Farthill_Near.obj-3ad6d30bd9185355291a268064593533.mesh",
+          "bytes": 179247,
+          "sha256": "8c8eea102f03a33b2acb00be195afc6493c25c320dc8bcbada9fa5b321809c17"
+        }
+      ]
+    },
+    {
+      "repository_destination": "work/map001/assets/04/F-TILE-004/r11/production/meshes/SM_URB_Farthill_Far.obj",
+      "raw_source_bytes": 136055,
+      "imported_cache": [
+        {
+          "cache_file": ".godot/imported/SM_URB_Farthill_Far.obj-00d82539235acafd94e0aba6add66e72.mesh",
+          "bytes": 58757,
+          "sha256": "7114307f09274c60807e7843e1751ee0030f4cbe10f07534c76f265f445b0597"
+        }
+      ]
+    },
+    {
+      "repository_destination": "work/map001/assets/04/F-TILE-004/r11/production/materials/MAT_Farthill_QuarryCove.tres",
+      "raw_source_bytes": 683,
+      "imported_cache": []
+    },
+    {
+      "repository_destination": "work/map001/assets/04/F-TWISTED_METAL-005/r1/production/meshes/SM_URB_Karswell_Near.obj",
+      "raw_source_bytes": 621667,
+      "imported_cache": [
+        {
+          "cache_file": ".godot/imported/SM_URB_Karswell_Near.obj-d7cf55cbfe6e1fb2a9f65a1eda686c03.mesh",
+          "bytes": 306169,
+          "sha256": "a4f8ba546f6129f4e775c7873d4983830d86d4d5c757d52c5eaa37e1db1fc706"
+        }
+      ]
+    },
+    {
+      "repository_destination": "work/map001/assets/04/F-TWISTED_METAL-005/r11/production/meshes/SM_URB_Karswell_Far.obj",
+      "raw_source_bytes": 412541,
+      "imported_cache": [
+        {
+          "cache_file": ".godot/imported/SM_URB_Karswell_Far.obj-1be499d211f469ff6a5583ca3dd46421.mesh",
+          "bytes": 207191,
+          "sha256": "49f02d306b9f39fca8d94a80e676859d1875c7de5b595fb1b99359f2aab117ea"
+        }
+      ]
+    },
+    {
+      "repository_destination": "work/map001/assets/04/F-TWISTED_METAL-005/r11/production/materials/MAT_Karswell_WornPanel.tres",
+      "raw_source_bytes": 1014,
+      "imported_cache": []
+    },
+    {
+      "repository_destination": "work/map001/assets/04/F-CONCRETE-007/r1/production/meshes/SM_URB_Eldermere_Near.obj",
+      "raw_source_bytes": 851512,
+      "imported_cache": [
+        {
+          "cache_file": ".godot/imported/SM_URB_Eldermere_Near.obj-4402d42d9c9cf147b09bdae2a2e0cab2.mesh",
+          "bytes": 334203,
+          "sha256": "0d3d4299135885ac93ecc581789643097bddccbbbc44d904ad8d52a31b599c8a"
+        }
+      ]
+    },
+    {
+      "repository_destination": "work/map001/assets/04/F-CONCRETE-007/r1/production/meshes/SM_URB_Eldermere_Far.obj",
+      "raw_source_bytes": 322774,
+      "imported_cache": [
+        {
+          "cache_file": ".godot/imported/SM_URB_Eldermere_Far.obj-c2e8387b7773316309fa74db86f8cac4.mesh",
+          "bytes": 131337,
+          "sha256": "2ba5c75fbebb4137e5233f6147df3e0d8df8ddcb5d5e1390b3fca48477845e1c"
+        }
+      ]
+    },
+    {
+      "repository_destination": "work/map001/assets/04/F-CONCRETE-007/r11/production/materials/MAT_Eldermere_Tactile.tres",
+      "raw_source_bytes": 941,
+      "imported_cache": []
+    },
+    {
+      "repository_destination": "work/map001/assets/04/F-LOOSE_CABLE-003/r1/production/materials/Ormsgate_Surface.gdshader",
+      "raw_source_bytes": 1218,
+      "imported_cache": []
+    },
+    {
+      "repository_destination": "work/map001/assets/03/K-PLASTIC-004/r3/production/TEX_URB_RibbedGraphite_004_BaseColor.png",
+      "raw_source_bytes": 1270,
+      "imported_cache": [
+        {
+          "cache_file": ".godot/imported/TEX_URB_RibbedGraphite_004_BaseColor.png-3c46db9eb7609ee0b48d304b1580210e.ctex",
+          "bytes": 1570,
+          "sha256": "1f9b5de3fb709cbc6ba2b920abb0e14c40c8905decf88b771189e3f0539870a7"
+        }
+      ]
+    },
+    {
+      "repository_destination": "work/map001/assets/03/K-PLASTIC-004/r3/production/TEX_URB_RibbedGraphite_004_NormalGL_Micro.png",
+      "raw_source_bytes": 31202,
+      "imported_cache": [
+        {
+          "cache_file": ".godot/imported/TEX_URB_RibbedGraphite_004_NormalGL_Micro.png-654d88c83e3f2ac119a2e3101ed2f529.ctex",
+          "bytes": 74428,
+          "sha256": "8dd14c42d788a5575cca8ea4bf76078cffcfac848d673d6fdf7e515edb2e2a9f"
+        }
+      ]
+    },
+    {
+      "repository_destination": "work/map001/assets/03/K-PLASTIC-003/production/TEX_URB_MouldLay_003_Roughness.png",
+      "raw_source_bytes": 29286,
+      "imported_cache": [
+        {
+          "cache_file": ".godot/imported/TEX_URB_MouldLay_003_Roughness.png-6c6f95bb702d240e59f4a054738acd1a.ctex",
+          "bytes": 34840,
+          "sha256": "8b4697493ef99074f7baba0a4369acd1e65d113d798bf13ef47811d32afc241b"
+        }
+      ]
+    },
+    {
+      "repository_destination": "work/map001/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_BaseColor.png",
+      "raw_source_bytes": 9022503,
+      "imported_cache": [
+        {
+          "cache_file": ".godot/imported/TEX_URB_Concrete_Cast_001_BaseColor.png-ef6868fa0021bef513c6f8cba1611bb1.ctex",
+          "bytes": 8943250,
+          "sha256": "f7357cfaa5b2edcfe2f5cb79f2a2e8ddb1008e7b390c153c8d02f74d31d5c705"
+        }
+      ]
+    },
+    {
+      "repository_destination": "work/map001/assets/04/F-TILE-004/r11/production/materials/Farthill_QuarryCove.gdshader",
+      "raw_source_bytes": 1257,
+      "imported_cache": []
+    },
+    {
+      "repository_destination": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/dirty_tiles_diff_2k.jpg",
+      "raw_source_bytes": 2480535,
+      "imported_cache": [
+        {
+          "cache_file": ".godot/imported/dirty_tiles_diff_2k.jpg-f38716350c71bcf5f4889edba3616449.ctex",
+          "bytes": 5931274,
+          "sha256": "28b54a92e840f2bb334e5dc66d93b4db1d386d167c61ead1d4f2ad66c3f2b304"
+        }
+      ]
+    },
+    {
+      "repository_destination": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/dirty_tiles_arm_2k.jpg",
+      "raw_source_bytes": 2563784,
+      "imported_cache": [
+        {
+          "cache_file": ".godot/imported/dirty_tiles_arm_2k.jpg-9a7370d2f58109cbe741729d8f5e8496.ctex",
+          "bytes": 6196118,
+          "sha256": "58a5b71f6beb9d3382f646cc119ef929ccab7848d26047cd595f46ada53b6668"
+        }
+      ]
+    },
+    {
+      "repository_destination": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/dirty_tiles_nor_gl_2k.jpg",
+      "raw_source_bytes": 2687646,
+      "imported_cache": [
+        {
+          "cache_file": ".godot/imported/dirty_tiles_nor_gl_2k.jpg-63721eeee77586ab01c9fb802cfea2a3.ctex",
+          "bytes": 6609056,
+          "sha256": "6a5df215de9185cd5d881d16ebac84a3b98b80401e094cb0cf56409e869358b4"
+        }
+      ]
+    },
+    {
+      "repository_destination": "work/map001/assets/04/F-TWISTED_METAL-005/r11/production/materials/Karswell_WornPanel.gdshader",
+      "raw_source_bytes": 2284,
+      "imported_cache": []
+    },
+    {
+      "repository_destination": "work/map001/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_Color.png",
+      "raw_source_bytes": 258897,
+      "imported_cache": [
+        {
+          "cache_file": ".godot/imported/aluminum_0_Color.png-94d80e6babe729ba3323397a922e0428.ctex",
+          "bytes": 218656,
+          "sha256": "1c56cacf67d9c878fb321302c16f17b3046d9587f22931640f098eb6155a2013"
+        }
+      ]
+    },
+    {
+      "repository_destination": "work/map001/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_Roughness.png",
+      "raw_source_bytes": 181681,
+      "imported_cache": [
+        {
+          "cache_file": ".godot/imported/aluminum_0_Roughness.png-d4e797ea6b35695b45408dd8d5b09251.ctex",
+          "bytes": 236070,
+          "sha256": "4cc1dd47e3e5545403466f5caf55188c93498d67a1d6074cb89206c858e7e183"
+        }
+      ]
+    },
+    {
+      "repository_destination": "work/map001/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_Metalness.png",
+      "raw_source_bytes": 6031,
+      "imported_cache": [
+        {
+          "cache_file": ".godot/imported/aluminum_0_Metalness.png-a0488dc59c6efcb5da016d08c7962579.ctex",
+          "bytes": 5746,
+          "sha256": "1cf0a1c0649799d7cc03b2d6f86c3d10a47e2b7e7a5c810a4803d1528e0ca012"
+        }
+      ]
+    },
+    {
+      "repository_destination": "work/map001/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_NormalGL.png",
+      "raw_source_bytes": 191766,
+      "imported_cache": [
+        {
+          "cache_file": ".godot/imported/aluminum_0_NormalGL.png-c18e7cae303c6f184ed861ded29183f0.ctex",
+          "bytes": 182128,
+          "sha256": "9d636674b109641ff70d40ccfa7925865bffa2e2e78b65050fbc0a7df8a8f499"
+        }
+      ]
+    },
+    {
+      "repository_destination": "work/map001/assets/04/F-CONCRETE-007/r11/production/materials/Eldermere_Tactile.gdshader",
+      "raw_source_bytes": 1865,
+      "imported_cache": []
+    },
+    {
+      "repository_destination": "work/map001/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_NormalGL.png",
+      "raw_source_bytes": 9460920,
+      "imported_cache": [
+        {
+          "cache_file": ".godot/imported/TEX_URB_Concrete_Cast_001_NormalGL.png-65ec772bc5da7d6da25bb6fbc3093675.ctex",
+          "bytes": 11118106,
+          "sha256": "8030420357f2276bcc49d470a1464a373862f9228df968be828a8384849c2cc6"
+        }
+      ]
+    },
+    {
+      "repository_destination": "work/map001/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_Roughness.png",
+      "raw_source_bytes": 2604952,
+      "imported_cache": [
+        {
+          "cache_file": ".godot/imported/TEX_URB_Concrete_Cast_001_Roughness.png-a7c57567abcfccd340da3310d59b35dc.ctex",
+          "bytes": 3457228,
+          "sha256": "5f5d7b3832b054bf87534cb1e687df27fcd4da80ad1bf06e019ea869fd2bf9e7"
+        }
+      ]
+    },
+    {
+      "repository_destination": "work/map001/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_AO.png",
+      "raw_source_bytes": 2787267,
+      "imported_cache": [
+        {
+          "cache_file": ".godot/imported/TEX_URB_Concrete_Cast_001_AO.png-a548a54c0f68757f044ca18bbf2333d8.ctex",
+          "bytes": 3790106,
+          "sha256": "ec6c83fcf10f1eda63ef64775f41ce3045904debab64d9070a73106f4e7dcde9"
+        }
+      ]
+    }
+  ],
+  "scope": "Cold exact source bodies, Godot 4.8 headless with lossless import mode 0 and mipmaps as existing source fixtures. Measured decoded array element payload and image data sizes only; actual GPU residency, VRAM, frames, culling, draw calls and production import policy not measured.",
+  "total_source_dependency_bytes": 36771986,
+  "actual_imported_cache_total_bytes": 48724180,
+  "unique_decoded_mesh_array_element_bytes": 1917216,
+  "unique_decoded_image_payload_bytes": 100153477,
+  "isolated_no_texture_sharing_one_of_each_candidate_raw_image_bytes": 133707907,
+  "per_asset_geometric_Lod_budgets": {
+    "F-CONCRETE-007": {
+      "near_triangle_count_x64": 581632,
+      "far_triangle_count_x64": 225280,
+      "note": "Potential selected-tier triangle totals; no actual draw or visibility capture."
+    },
+    "F-LOOSE_CABLE-003": {
+      "near_triangle_count_x64": 824320,
+      "far_triangle_count_x64": 414720,
+      "note": "Potential selected-tier triangle totals; no actual draw or visibility capture."
+    },
+    "F-TILE-004": {
+      "near_triangle_count_x64": 309248,
+      "far_triangle_count_x64": 98304,
+      "note": "Potential selected-tier triangle totals; no actual draw or visibility capture."
+    },
+    "F-TWISTED_METAL-005": {
+      "near_triangle_count_x64": 411648,
+      "far_triangle_count_x64": 268288,
+      "note": "Potential selected-tier triangle totals; no actual draw or visibility capture."
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "asset_id": "D-CURB-001",
+  "name": "Original stock curb R4 three interior mortar visual returns",
+  "revision": "r4-interior-mortar-study",
+  "same_inventory_slot": true,
+  "new_baseline_deliverables": 0,
+  "status": "REVISION_REQUIRED",
+  "scoped_interior_fix": "PASS actual source/native and matched actual visual; whole curb hold",
+  "original_R3_center_byte_exact_preserved": true,
+  "original_external_ports_byte_exact_preserved": true,
+  "external_ports_known_original_visual_native_gap_mm": 67.9922550916672,
+  "actual_native_paths": [
+    "production/D-CURB-001-R4InteriorCandidate-Near.glb",
+    "production/D-CURB-001-R4InteriorCandidate-Far.glb"
+  ],
+  "actual_reconstructible_sources": [
+    "source/CurbLipR4-Near.from-R3.byte-delta.json",
+    "source/CurbLipR4-Far.from-R3.byte-delta.json",
+    "source/restore_r4.py",
+    "exact original donor libfile_a74b42a8ce9c819182c1f110b5b732a4",
+    "exact retained R3 source libfile_2177cf0152ec819196601f48cafbb38f"
+  ],
+  "actual_isolated_editable_components": "source/CurbLipR4-Editable-New-Interior-Components.blend",
+  "source_checks": 10859,
+  "full_civic_source_checks": 6732,
+  "native_checks_each": 1158,
+  "actual_native_hosts": 4,
+  "source_external_original_neighbor_exact_pairs": 648,
+  "source_external_neighbor_grade_difference_mm": 0.0,
+  "direct_imported_visual_vs_original_native_collider_interior_mm": [
+    6.98728777991477,
+    9.41338134179276
+  ],
+  "original_native_collider_and_route_unchanged": true,
+  "whole_visual_grade": null,
+  "integrated": false,
+  "scope": "Only all three interior mortar returns; R3 center and two original external terminal half joints preserved, remaining original external visual/collider mismatch explicitly held. No real infrastructure or performance claim."
+}

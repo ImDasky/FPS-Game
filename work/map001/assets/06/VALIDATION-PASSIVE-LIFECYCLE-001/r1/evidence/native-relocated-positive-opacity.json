@@ -1,0 +1,202 @@
+{
+  "actual_bellmarsh_controlled_cpu_method_cost": [
+    {
+      "batch_total_us_sorted": [
+        257,
+        259,
+        262,
+        266,
+        267,
+        273,
+        303,
+        316,
+        325
+      ],
+      "explicit_native_method_calls_per_batch": 300,
+      "instances": 1,
+      "median_batch_total_us": 267,
+      "median_us_per_method_call": 0.89,
+      "scope": "GDScript direct call + actual positive-opacity source pose math and native dummy render parameter setters. No GPU, no frame budget; non-isolated host scheduling."
+    },
+    {
+      "batch_total_us_sorted": [
+        1047,
+        1053,
+        1057,
+        1058,
+        1061,
+        1065,
+        1072,
+        1088,
+        1127
+      ],
+      "explicit_native_method_calls_per_batch": 1200,
+      "instances": 4,
+      "median_batch_total_us": 1061,
+      "median_us_per_method_call": 0.884166666666667,
+      "scope": "GDScript direct call + actual positive-opacity source pose math and native dummy render parameter setters. No GPU, no frame budget; non-isolated host scheduling."
+    },
+    {
+      "batch_total_us_sorted": [
+        2070,
+        2086,
+        2095,
+        2099,
+        2101,
+        2122,
+        2136,
+        2143,
+        2258
+      ],
+      "explicit_native_method_calls_per_batch": 2400,
+      "instances": 8,
+      "median_batch_total_us": 2101,
+      "median_us_per_method_call": 0.875416666666667,
+      "scope": "GDScript direct call + actual positive-opacity source pose math and native dummy render parameter setters. No GPU, no frame budget; non-isolated host scheduling."
+    }
+  ],
+  "actual_native_process_counters": {
+    "cycle_0_active_native_counters": {
+      "native_node_count": 66,
+      "native_object_count": 1638,
+      "native_orphan_node_count": 0,
+      "native_process_static_memory_bytes": 51792495,
+      "native_reported_draw_calls_at_headless_frame": 0,
+      "native_resource_count": 21
+    },
+    "cycle_0_released_native_counters": {
+      "native_node_count": 2,
+      "native_object_count": 1552,
+      "native_orphan_node_count": 0,
+      "native_process_static_memory_bytes": 51592159,
+      "native_reported_draw_calls_at_headless_frame": 0,
+      "native_resource_count": 21
+    },
+    "cycle_1_active_native_counters": {
+      "native_node_count": 66,
+      "native_object_count": 1638,
+      "native_orphan_node_count": 0,
+      "native_process_static_memory_bytes": 51799575,
+      "native_reported_draw_calls_at_headless_frame": 0,
+      "native_resource_count": 21
+    },
+    "cycle_1_released_native_counters": {
+      "native_node_count": 2,
+      "native_object_count": 1552,
+      "native_orphan_node_count": 0,
+      "native_process_static_memory_bytes": 51599275,
+      "native_reported_draw_calls_at_headless_frame": 0,
+      "native_resource_count": 21
+    },
+    "final_native_counters": {
+      "native_node_count": 2,
+      "native_object_count": 1550,
+      "native_orphan_node_count": 0,
+      "native_process_static_memory_bytes": 51600247,
+      "native_reported_draw_calls_at_headless_frame": 0,
+      "native_resource_count": 21
+    },
+    "warm_native_counters": {
+      "native_node_count": 2,
+      "native_object_count": 1552,
+      "native_orphan_node_count": 0,
+      "native_process_static_memory_bytes": 51582539,
+      "native_reported_draw_calls_at_headless_frame": 0,
+      "native_resource_count": 21
+    }
+  },
+  "structural": {
+    "all_test_root_children_released": true,
+    "checks": 310,
+    "display": "headless",
+    "failure_count": 0,
+    "failures": [],
+    "godot_version": "4.8-stable (official)",
+    "rows": [
+      {
+        "actual_initial_modes": {
+          "cloth_hidden_reduced_motion": 2,
+          "cloth_visible_dynamic": 4,
+          "cloth_visible_fixed": 2,
+          "native_marshbank_timer_running": 8,
+          "native_quaymare_timer_running": 8
+        },
+        "actual_observed_expiry": {
+          "Bellmarsh_dynamic": 4,
+          "Bellmarsh_fixed_retained": 2,
+          "Bellmarsh_reduced_hidden": 2,
+          "Marshbank": 8,
+          "Quaymere": 8
+        },
+        "actual_root_nodes_released": 24,
+        "actual_source_sharing": {
+          "Bellmarsh": {
+            "unique_cloth_albedo_resources": 1,
+            "unique_cloth_roughness_resources": 1,
+            "unique_distinct_material_overrides": 8,
+            "unique_mesh_resources": 1,
+            "unique_shader_resources": 1
+          },
+          "Marshbank": {
+            "unique_cloth_albedo_resources": 0,
+            "unique_cloth_roughness_resources": 0,
+            "unique_distinct_material_overrides": 8,
+            "unique_mesh_resources": 1,
+            "unique_shader_resources": 1
+          },
+          "Quaymere": {
+            "unique_cloth_albedo_resources": 0,
+            "unique_cloth_roughness_resources": 0,
+            "unique_distinct_material_overrides": 8,
+            "unique_mesh_resources": 1,
+            "unique_shader_resources": 1
+          }
+        },
+        "cycle": 0
+      },
+      {
+        "actual_initial_modes": {
+          "cloth_hidden_reduced_motion": 2,
+          "cloth_visible_dynamic": 4,
+          "cloth_visible_fixed": 2,
+          "native_marshbank_timer_running": 8,
+          "native_quaymare_timer_running": 8
+        },
+        "actual_observed_expiry": {
+          "Bellmarsh_dynamic": 4,
+          "Bellmarsh_fixed_retained": 2,
+          "Bellmarsh_reduced_hidden": 2,
+          "Marshbank": 8,
+          "Quaymere": 8
+        },
+        "actual_root_nodes_released": 24,
+        "actual_source_sharing": {
+          "Bellmarsh": {
+            "unique_cloth_albedo_resources": 1,
+            "unique_cloth_roughness_resources": 1,
+            "unique_distinct_material_overrides": 8,
+            "unique_mesh_resources": 1,
+            "unique_shader_resources": 1
+          },
+          "Marshbank": {
+            "unique_cloth_albedo_resources": 0,
+            "unique_cloth_roughness_resources": 0,
+            "unique_distinct_material_overrides": 8,
+            "unique_mesh_resources": 1,
+            "unique_shader_resources": 1
+          },
+          "Quaymere": {
+            "unique_cloth_albedo_resources": 0,
+            "unique_cloth_roughness_resources": 0,
+            "unique_distinct_material_overrides": 8,
+            "unique_mesh_resources": 1,
+            "unique_shader_resources": 1
+          }
+        },
+        "cycle": 1
+      }
+    ],
+    "scope": "Actual repeated large detached native passive art instance lifecycle, source resource sharing, release and two rounds of real authored timers. Not game map, GPU, global renderer, original geometry or new production asset.",
+    "source_config": "gl_compatibility"
+  }
+}

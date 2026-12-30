@@ -1,0 +1,25 @@
+{
+  "asset_id": "F-BRICK-005",
+  "revision": "R2.1_FarBackFacetExperiment",
+  "status": "REVISION_REQUIRED",
+  "integrated": false,
+  "baseline_delta": 0,
+  "original_R2_preserved": true,
+  "original_near_material_and_height_sources_unchanged": true,
+  "candidate_production_scene": "production/F-BRICK-005.tscn",
+  "candidate_far_editable_obj": "production/meshes/SM_URB_Kilnmere_Far_BackFacetR21.obj",
+  "original_near_triangle_count": 12384,
+  "original_far_triangle_count": 3856,
+  "candidate_far_triangle_count": 5228,
+  "scoped_average_improvement": "Actual source/native back p95 substantially improves and prior pathological face angles corrected, non-back/outer outline/contact within explicit gates.",
+  "critical_hold": "Maximum sampled shading angular error worsens in both independent actual native grids due upper perimeter transition facets. Failed gate preserved; single candidate, no retry.",
+  "whole_visual": "Original R2 held, no candidate actual visual evidence produced or inspected, no art score.",
+  "proofs": [
+    "proof/source-revision.json",
+    "proof/actual-bvh-topology.json",
+    "proof/numerical-lod-outline.json",
+    "proof/native-actual-import.json",
+    "proof/native-correspondence.json",
+    "proof/held-perimeter-diagnosis.json"
+  ]
+}

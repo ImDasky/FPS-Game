@@ -1,0 +1,884 @@
+{
+  "revision": "66da0f27a98a391d52d3b6826bf6bc6be39903f7",
+  "prior_snapshot": "a4380b3abe8096c96a0a4f50086d9f8b44a98917",
+  "restored_greystone_originals_verified": [
+    {
+      "name": "TEX_Greystone_FullNormalGL.jpg",
+      "bytes": 3667106,
+      "sha256": "9b7d4504104561d82e527b677d32f696433084a953aa3ba8bb119101b33d84b4",
+      "git_blob": "2e4fc0d84ef6eca97beb9eac36bb7ebdfd730caf"
+    },
+    {
+      "name": "TEX_Greystone_SignedHeight16.png",
+      "bytes": 6581665,
+      "sha256": "07a83902dc46272e60ed61b32856f05c68b3c55b3b585c7b96a5b4194fce5191",
+      "git_blob": "e46f9d3ec9a27dfd5c18d4b1068f5b117e8aa2ce"
+    },
+    {
+      "name": "TEX_Greystone_SourceHeight16.png",
+      "bytes": 6307596,
+      "sha256": "8a5ecfd6233140c1a052aadcd4ebcdbbde37c271f9b92417d4df8a2811c588b2",
+      "git_blob": "48e69e86612035dcef29047ce1bae2e089fec2c7"
+    }
+  ],
+  "assets": [
+    {
+      "asset": "K-CONCRETE-007",
+      "local_dir": "narrow-seam-r1/production",
+      "canonical_files": [
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/MAT_Tavernell_FlatFallback.tres",
+          "bytes": 721,
+          "sha256": "8b3b5ea63ba931eaed162314138d368662d847cdec95d831ecf6d7257fdf8d71",
+          "git_blob": "eb99842c98a4c73c2d874da7d509a45f82ace567"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/MAT_Tavernell_Physical.tres",
+          "bytes": 721,
+          "sha256": "ce84ee7941a9020edf6f01b3eb5c88521c69093a99d3327a628c40386268b6da",
+          "git_blob": "48bab499f8459a30590eb8099ec0f0d35387f06f"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/PF_Tavernell_PhysicalSurfacePeriod.tscn",
+          "bytes": 2303,
+          "sha256": "f10e1935723bc7baceae0c3dd9be9aaf19799177adfddf9d86de9a655c3bff2a",
+          "git_blob": "d70761cf4d646dbe501145e21713539248e432f2"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/SM_Tavernell_CastPanel_0_0_Far.obj",
+          "bytes": 522938,
+          "sha256": "b000ebfd1f411f68d43b2344cf653369d2feae459204434eb9c6a7af2f96a9da",
+          "git_blob": "399f267f74fcd6518d78d641d3ebd929beefe392"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/SM_Tavernell_CastPanel_0_0_Far.obj.import",
+          "bytes": 829,
+          "sha256": "2c707345f81c1b59868eaf138711d8b5d51566ab8525bed55a089390a0352f21",
+          "git_blob": "5439bbb9404bf202dd21dff6c375f6003104e65e"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/SM_Tavernell_CastPanel_0_0_Near.obj",
+          "bytes": 2286085,
+          "sha256": "84f34b1cadbdbb8b009e4e1f33e259e56921473274fe7f7867e544e6442f775a",
+          "git_blob": "32db70dc1cc351ae96c5df37920fd9e8fc51305b"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/SM_Tavernell_CastPanel_0_0_Near.obj.import",
+          "bytes": 834,
+          "sha256": "531fcfefccc5e6e5cfd846dd94d2edf883f0409f7caf2c8d9564e4433e3aa147",
+          "git_blob": "25b94c3288880ac60f9f9ffcaae03c3339e06c9b"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/SM_Tavernell_CastPanel_0_1_Far.obj",
+          "bytes": 529663,
+          "sha256": "fa04e2192b1ea95975a2048b77b050c1f7c4f70573305a765f84d820ff64f8e0",
+          "git_blob": "6c1622efb21064f138a0950a87539d3c7011934d"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/SM_Tavernell_CastPanel_0_1_Far.obj.import",
+          "bytes": 829,
+          "sha256": "f0715f9ed22708cb7367d438f6d897fe6dd8c250b13fd1d58485bd079352961d",
+          "git_blob": "a4380e7f37bf113257f5d0cdee74e1d4e50ae8cd"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/SM_Tavernell_CastPanel_0_1_Near.obj",
+          "bytes": 2286451,
+          "sha256": "dc7e4793024c358760fba927103fadf0b7df5b2ba5f53a84f32f6309d740242f",
+          "git_blob": "5283280871a6993304515a8c81a95cc7424a2595"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/SM_Tavernell_CastPanel_0_1_Near.obj.import",
+          "bytes": 834,
+          "sha256": "2629c7cb98b1402ee380e3845f7c189a5edc69fc9ba9c1226e6dbdabc5900bc9",
+          "git_blob": "631be814be727b710ce5a743fdaf37dc8ce98e52"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/SM_Tavernell_CastPanel_1_0_Far.obj",
+          "bytes": 338105,
+          "sha256": "a6571f0adee11a6a0af859eb60b0fe92c0e0208b9883ee1e076322c35739b110",
+          "git_blob": "1faba79b7be411385c62618db4aefc7d99f60a3b"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/SM_Tavernell_CastPanel_1_0_Far.obj.import",
+          "bytes": 829,
+          "sha256": "c5f96f5d61d541bb089cad5e6818932c25fba9589fa9d52973da1618b7256e28",
+          "git_blob": "e1dccc1883d25ad0bf10e23da68eb3e4b1cabe0e"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/SM_Tavernell_CastPanel_1_0_Near.obj",
+          "bytes": 1469719,
+          "sha256": "1aadb68b7bc869bda543bc25ecb4bcc127edf0f44f6bf3191e7ed26b6f0cbd53",
+          "git_blob": "51e8ab7168f28a3c5d2f14cdd332daefdba8d757"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/SM_Tavernell_CastPanel_1_0_Near.obj.import",
+          "bytes": 834,
+          "sha256": "6378385b37f9cc40900b266e55c46aebe35eeaeec9f628f2c2012ffdce6e62e1",
+          "git_blob": "9b58bf54716da36f0dd1acd2ed24aaccf484da74"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/SM_Tavernell_CastPanel_1_1_Far.obj",
+          "bytes": 523095,
+          "sha256": "61a79bf376f9a9914ec255c23a8d23fc91e7d0051d4808c779dbdc9d6f929560",
+          "git_blob": "a10e701889eaf54da957adc7bd2718c44498e8ec"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/SM_Tavernell_CastPanel_1_1_Far.obj.import",
+          "bytes": 829,
+          "sha256": "b4ca968e142804c264b4581b521fa74e3e5a1ba54c02dc517fcd6b1dccec9975",
+          "git_blob": "e6a566a8821a9acbd922c3e234e56f63131c8410"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/SM_Tavernell_CastPanel_1_1_Near.obj",
+          "bytes": 2289468,
+          "sha256": "f5d03f77501fa576300f9e9bfbac0b1c9bd6babafaa8c291c164a8419fb2466f",
+          "git_blob": "24ba890b63cf08ff3feab53933b5acbe9b062268"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/SM_Tavernell_CastPanel_1_1_Near.obj.import",
+          "bytes": 833,
+          "sha256": "f5afb4d464c2ed0decdf7a5f1d4e4d935b17aae938d1133d6663077010ce02ce",
+          "git_blob": "7ac9476d7a59a1b1245156ca70b5a34b047ecc08"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/TEX_Tavernell_CastPanelAlbedo.jpg",
+          "bytes": 2424125,
+          "sha256": "2ee81d2e6e08888a7790ee7dc32460e26b68542c95b762aaf4a7f16030178268",
+          "git_blob": "01e151e12e8cfc765fd6d6ada5b97c242f811887"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/TEX_Tavernell_CastPanelAlbedo.jpg.import",
+          "bytes": 1114,
+          "sha256": "288a97e5a711436648fcf0126069d81895b0f3e13a67e24f32155b83017e2b02",
+          "git_blob": "8ac5dc7b535dd1e0c6e2e39a273f001276c11c88"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/TEX_Tavernell_FullNormalGL.jpg",
+          "bytes": 2653379,
+          "sha256": "4d9d1a69acea36c79e90be6eda32abb962a1ccbb947afd54d72a0dd7c36d08d2",
+          "git_blob": "abd2db9e9b42a2c206303ad38ea5cb705a6e759c"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/TEX_Tavernell_FullNormalGL.jpg.import",
+          "bytes": 1105,
+          "sha256": "358b44efdfe000ab351467d516927c2b464d5577b8fedf203704c1e747443763",
+          "git_blob": "4b26171e99ad427c3510caa27253544c2d430436"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/TEX_Tavernell_ORM.png",
+          "bytes": 4338476,
+          "sha256": "7b7dfdfdc9d117d6d1283176a49fe4f7a3e50729ad4f11403a248e2449d799df",
+          "git_blob": "eedb852ac2e58de6e40e838e74a309e463b8f683"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/TEX_Tavernell_ORM.png.import",
+          "bytes": 1079,
+          "sha256": "f562cec065615c76d4cf70d6b1a6ec9a8f2fa1837bccd3cc294949b589b04dfa",
+          "git_blob": "83d39c4f53bedb36455f2633d11f82957d27bc3b"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/TEX_Tavernell_ResidualNormalGL.png",
+          "bytes": 5232104,
+          "sha256": "984c90807a17dc2b54c34a2be4d823059e27ac3075d55057f7d17dacbddbd541",
+          "git_blob": "9d4adb549bb0533496e10b0a7d3a545dcff8b21f"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/TEX_Tavernell_ResidualNormalGL.png.import",
+          "bytes": 1117,
+          "sha256": "d06937b2d09f0422a59fe26a79f42f2561e28dcb988c8942c3c527834bdedad3",
+          "git_blob": "33ccf7efdf557257cf6dd35e2b516f281f763a9e"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/TEX_Tavernell_SignedHeight16.png",
+          "bytes": 3856395,
+          "sha256": "bc1cf819d77d55f7100c8959e56983bd4809a13b492ef03525e52466806def2e",
+          "git_blob": "fb20da7217446e80771b2d7c1ef3454dd6053dd0"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/TEX_Tavernell_SignedHeight16.png.import",
+          "bytes": 1112,
+          "sha256": "f82bda295d50746dc21bec97e98ff5294bbbc7b6d1acfcfdbd65fc16952fd254",
+          "git_blob": "51a281bf5387552f0d2e48d139045cb012cf9aac"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/TEX_Tavernell_SourceHeight16.png",
+          "bytes": 4840007,
+          "sha256": "fa590d7edb905b98647e98115a7ec74dc9c0d85e7d2f68882847fa319449e7d5",
+          "git_blob": "8adc367ebf3059f2fdea374a1c33de22b2269fd5"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-007/r1/production/TEX_Tavernell_SourceHeight16.png.import",
+          "bytes": 1112,
+          "sha256": "08ca8fbef43b3d08f4000f77bd8cbf13004018f6e9038f75df09e36599200eeb",
+          "git_blob": "1aa83822fb4a34786fae6f932b2c11e74c8222ea"
+        }
+      ]
+    },
+    {
+      "asset": "K-CERAMIC_TILE-002",
+      "local_dir": "terracotta-r1/production",
+      "canonical_files": [
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/MAT_Bramridge_FlatFallback.tres",
+          "bytes": 671,
+          "sha256": "8fb7cd50afe7f80f4932188e583954f55c401e6d29c50e023fd71a55d8b25315",
+          "git_blob": "26cb8c36fe5e3bab7cf6a86018cdccbb2887d03d"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/MAT_Bramridge_Physical.tres",
+          "bytes": 688,
+          "sha256": "4e2a748f8cf7b1963ff9968830c899aae87717f74bdd9d4f1b8a5aecda6444fd",
+          "git_blob": "400a0f74ac84b6119fee9c16e0db0e560a55c290"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/PF_Bramridge_OpticalTierFloorPeriod.tscn",
+          "bytes": 1888,
+          "sha256": "ffaf1d24516aaab0ac643b67ca18a7964482efced1542617ace85833f09cc0fd",
+          "git_blob": "da0fdaed05070c8f03f754bd69dc181c71cba33e"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/PF_Bramridge_PhysicalQuarryFloorPeriod.tscn",
+          "bytes": 8174,
+          "sha256": "171ecaa9444027e31ffcf1a18168ed18c25f245abd5fc06efa73e5656869aafb",
+          "git_blob": "0cf2f64946af5e7b5440ab02a7b11d49f979aa2b"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_0_0_Far.obj",
+          "bytes": 75022,
+          "sha256": "5c751cb666e69677542654bc1b2bcaacf2550857050f5b03b98bbabd532022f8",
+          "git_blob": "8d8b4b89424bea7cc191ad8bd094bf35dbab0f60"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_0_0_Far.obj.import",
+          "bytes": 839,
+          "sha256": "925a745e34aad02cac2dcceb8c03fdf8bd09cea3397272471da624b4e2b7b874",
+          "git_blob": "f3bfec8b5306ab0e6ba4eb48618b17f1110ad2d1"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_0_0_Near.obj",
+          "bytes": 347676,
+          "sha256": "9048a4ccda89e23196f60936675dacce5bfa2379bf74357e4fb287c0e51610f5",
+          "git_blob": "ec431e5d25e77fb83484ce14d7ca85e4e465c7bb"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_0_0_Near.obj.import",
+          "bytes": 844,
+          "sha256": "7a339b57c0f1c23151927180568693a34912f8c9e589a67f668937c7bf0b9bdf",
+          "git_blob": "324f0374c4c1a4f69d3374f4a3ab6befa1877be5"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_0_1_Far.obj",
+          "bytes": 80084,
+          "sha256": "f6c71c91d7323a611b17867b8d209f21872a6c7d9a0657ad558552b63266d126",
+          "git_blob": "6c6aa45149763d817d3326bcc8e0c5bce0bf7ff7"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_0_1_Far.obj.import",
+          "bytes": 839,
+          "sha256": "aa05d75d2cfda602873a221da0ad81e080d0e2e67d725d92f412f0e3bfa9c5ca",
+          "git_blob": "9ea488266b76d3427d395009e9cfb0988140df91"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_0_1_Near.obj",
+          "bytes": 404390,
+          "sha256": "852482f85fccc0afc1b2241242d99245c063b6aa81fa1ac3dfd3b9b33f08bdb0",
+          "git_blob": "1f638ace8d6467ae7f577c65d71e3375c3399633"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_0_1_Near.obj.import",
+          "bytes": 844,
+          "sha256": "503e40988765de81c8fee1c8295b02f3f0f491951ff0bf55409ccb21202f81ab",
+          "git_blob": "a78c7e0c4ece3d6f68ce0c5c763faa6cb0936371"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_0_2_Far.obj",
+          "bytes": 71203,
+          "sha256": "75681132e3ab278a2b6336769a53ff2c309d5a806dd5694ac97f79a3a3af2daa",
+          "git_blob": "5e93a2eae935f8bb70517a6c2a546022f30f4fc4"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_0_2_Far.obj.import",
+          "bytes": 839,
+          "sha256": "3730d56b2ca95726d1c3a212e3c242103e8c126a76901fcf6676f86739636dd1",
+          "git_blob": "202dc9df80c4b0af0b8de6fcb8804950f74cae76"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_0_2_Near.obj",
+          "bytes": 337946,
+          "sha256": "728d7b755adaeb5fa04d96a7d51ea296e8da4f3bee9731ffe583e15080490e7f",
+          "git_blob": "bfc769d59d8e21352c8f66b277b3ab3a0cd403ef"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_0_2_Near.obj.import",
+          "bytes": 844,
+          "sha256": "770a367c18179f1d4ed8e8f120e71c7674dfbf899bf80cabbf5c3b2c8f7e2e17",
+          "git_blob": "116bb9573e0009d4426c0fffe20c60c16d1fcc6b"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_0_3_Far.obj",
+          "bytes": 83625,
+          "sha256": "3b222ca6c3fb79002cd070833a67e9c953dcb1aa926f5bfee1542d442a4b8c37",
+          "git_blob": "54888bc01d7f0bc4759691fa31565e3327c2dd31"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_0_3_Far.obj.import",
+          "bytes": 839,
+          "sha256": "7dc0806d87eb005cbd0a5cdc6ce3d667388e66d5f1b32c71ea676519353320a6",
+          "git_blob": "50cbdbf85e4251131fc8a8e04f9e8f411f36c206"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_0_3_Near.obj",
+          "bytes": 404722,
+          "sha256": "e4873bc1d107dc99689a0ebf9eaabe90eb14b652adf6e1b1bd16d68f43865b19",
+          "git_blob": "4be7c2c87f1fe5e3a7d1d44451ced383f6e56c5c"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_0_3_Near.obj.import",
+          "bytes": 844,
+          "sha256": "bec5ed6a4e5e8998d13a7211c476ae83f0995c8a674ccf640387917749ba9416",
+          "git_blob": "faf87c5b9a422b9dd66b66039664ada697398308"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_1_0_Far.obj",
+          "bytes": 68123,
+          "sha256": "822a8486c9601d5b0429bd9b897c809d204adf9a651c853eeae2d46bccd52018",
+          "git_blob": "0b0c6ca012ae0c89bb97a8e8d1b618749733316a"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_1_0_Far.obj.import",
+          "bytes": 839,
+          "sha256": "ff8d977a475fe63863c2f2c840273b29be197d0326f404a67dba8b0e3902672e",
+          "git_blob": "d72f2a73f9dac60af70d619b66775912d41cfa96"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_1_0_Near.obj",
+          "bytes": 302949,
+          "sha256": "f315848047260edd3c53632ac56f7b30765ae04829c32e5e5c5e9bbc670113c1",
+          "git_blob": "48b890ecb12c8e293d8beae2ddf0b97cd0021823"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_1_0_Near.obj.import",
+          "bytes": 843,
+          "sha256": "e10cdc64210dfcfa692ef02454bf768621b3bac0d149087ac67f8d54b4f79a31",
+          "git_blob": "873e53e46825b1a84b76e26dfe30da9056c08240"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_1_1_Far.obj",
+          "bytes": 72773,
+          "sha256": "580331b1505429f2f09e7a5693f6c7ba28e4b68140316572cf5807e3fa30c593",
+          "git_blob": "6bc21ba575fd581f3634f34e34fee7c73bc8c126"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_1_1_Far.obj.import",
+          "bytes": 839,
+          "sha256": "7a7cf9d72068c58802a0d2562d27fe811bdc21ae451f304d22bd49ed2721062a",
+          "git_blob": "43c5a39ede0acc772d2be912e66af530b6769f4e"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_1_1_Near.obj",
+          "bytes": 352310,
+          "sha256": "08afa735740261605a920210d7d98e31c12556ee57a6626637b6d9ebed66932f",
+          "git_blob": "dc30b662794272b663c4f9b5c594d8da9db39e49"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_1_1_Near.obj.import",
+          "bytes": 844,
+          "sha256": "b7a6eca71c7a693f4d2ebf0fd63b11331cb13ef92ee8b11e1dae1b28130beccc",
+          "git_blob": "19a7c032b55db58912d48ecb82b9212863c16a23"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_1_2_Far.obj",
+          "bytes": 64601,
+          "sha256": "b4221224bfcf34c6747719869d0125604c2b4a130e30c40182a44e1aa38d6317",
+          "git_blob": "2bbe822a07e1300cf109a0ee7f6574b619e95660"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_1_2_Far.obj.import",
+          "bytes": 839,
+          "sha256": "fe6a1b7c60009eb88181d6441f5b82d14819c758265d17b9e876f5cc38ec4873",
+          "git_blob": "096f612c9705192765a4bd9c8e2bf994846cd925"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_1_2_Near.obj",
+          "bytes": 293984,
+          "sha256": "752756181f9c13b34377fc4c0e2a936665b5fad0004d40a423623e65b91829c4",
+          "git_blob": "568a23b76b9c1df8d95c81b8171184dbdf490d4e"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_1_2_Near.obj.import",
+          "bytes": 844,
+          "sha256": "ecaa89dc747e64ddfe75419b605f11a1425646649d0d6eb61879101032abc945",
+          "git_blob": "fdc6728097f2e91a4e4da924c25a83f7b81d5907"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_1_3_Far.obj",
+          "bytes": 76046,
+          "sha256": "302b56927bb18d947a7796c981ce02bbdd905ec35352aa2a06793346674771bd",
+          "git_blob": "52cd4c55efae3f438023436e3e7d88351ffc956c"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_1_3_Far.obj.import",
+          "bytes": 838,
+          "sha256": "6d9d5c245cb00ca4b30abb4ac5b652bff5fb5edb30f6c5cb0d6cf88a601aaf2c",
+          "git_blob": "26533c6d5d82e954165532f3b51e4473ecfa9d01"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_1_3_Near.obj",
+          "bytes": 353113,
+          "sha256": "5accc4b80d9a4f85585b9720a95eb9db7aa80501e3703a3b107003159c97b14f",
+          "git_blob": "220dd08a826afed2a333e347c9df735d8d5103b8"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_1_3_Near.obj.import",
+          "bytes": 844,
+          "sha256": "1f4cc283af8427565932311574effb20dcd643b954cb1836cb97515228338b75",
+          "git_blob": "9f16129deb3822e3480de781c7fb32effe21e255"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_2_0_Far.obj",
+          "bytes": 56392,
+          "sha256": "95bece54b65507f2d0d313fba4fec92b799ce3088febd1b4c2f93a43438a0442",
+          "git_blob": "798f67851a6453f21252f8ea51406a7b22cd3288"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_2_0_Far.obj.import",
+          "bytes": 839,
+          "sha256": "ccb52a0e0bf62c4f8e040efbc679ae0f3d00118d2098a4ddb928400d97ab4201",
+          "git_blob": "ff53e29aba11be78c18706c4b0766d73488d3c2b"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_2_0_Near.obj",
+          "bytes": 265675,
+          "sha256": "a8de3f3d98e28523258e144d28fe9088ec513aaad5449f4dc171ec0d768e50da",
+          "git_blob": "af94073bd82671cefa9f68dcfdb0077cb6325dbb"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_2_0_Near.obj.import",
+          "bytes": 844,
+          "sha256": "a5ebd69dc12b62b6978759710c957da1cba95cf1249595fe7fcf09bd2bb7ddc2",
+          "git_blob": "70e73178df7b370b0afc773955bb650631677c17"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_2_1_Far.obj",
+          "bytes": 60349,
+          "sha256": "169a1a6815740b44d58ff6919b83b70ed6c8f71abe71c8cab165d907576f0e1d",
+          "git_blob": "2540ff74fee51ca45f3c37eeb66a2fbcc15a5569"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_2_1_Far.obj.import",
+          "bytes": 839,
+          "sha256": "1c76b3ea5a8c028dbc53f58de28e41a31681a3eb406377f59de31378abfb164d",
+          "git_blob": "3cc9a32a6e25bbd773b3b8ff61800122cd71e97b"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_2_1_Near.obj",
+          "bytes": 309476,
+          "sha256": "ff1349855ac937ea4e8e2a24307f12d6925c061ebeef4a796d978bb2704006cb",
+          "git_blob": "047784d3c22c68a7b12eddaad937dcb20a01e01d"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_2_1_Near.obj.import",
+          "bytes": 843,
+          "sha256": "8c11bfbac9dd53f6d607bc1c9a9ef9971286b40c71a9d9f5b73f3a73e457645c",
+          "git_blob": "e88c2b860aad7945f79b5c8c5306e4842b804b1f"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_2_2_Far.obj",
+          "bytes": 53538,
+          "sha256": "0e1dea6d164eff2f0269a6b879639c05610ffe757095c7cba807285f1aa80f57",
+          "git_blob": "f4269398dcd37152ae2fa6c3147a697a2c3f3af3"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_2_2_Far.obj.import",
+          "bytes": 839,
+          "sha256": "3bd7116eb7ca637678ff105a3c8f022ed279563f50fe8d02236273e3eabdba07",
+          "git_blob": "2a150baddca80e1295d9cfc2ef661403d3a782d7"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_2_2_Near.obj",
+          "bytes": 257613,
+          "sha256": "bed55f2b959ccc2b6df1939d6341669dd3cc1270d6c6cf60549b093b525c9d5d",
+          "git_blob": "c97ddeb0ef2f3ea78bc10e07775ad8067d80c952"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_2_2_Near.obj.import",
+          "bytes": 844,
+          "sha256": "d68687f28b323ccbd4be46eddfcde3f9d3486bb8f08c546f4a3d54d557e8585b",
+          "git_blob": "ac37afb34f176b1642b4a569c2b98a111535cd8f"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_2_3_Far.obj",
+          "bytes": 62934,
+          "sha256": "8215adec3d5e2d1cff9cf6ad23f5aa6a6316f04de1e8e09f50f5921dcd2154ec",
+          "git_blob": "3d8eae4d988ca30934ec9900afd2a02390976548"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_2_3_Far.obj.import",
+          "bytes": 839,
+          "sha256": "76d7daab91138b5989e42071b5ce7efd93c7964d951aebc964db665edf24fd02",
+          "git_blob": "6f9b0192938c7e7121be8a92ae188bfff304fafd"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_2_3_Near.obj",
+          "bytes": 310288,
+          "sha256": "22612cfd19873af2f13ed5bd83a19024f73929a6a0fa2c0e68178672c08de226",
+          "git_blob": "646d5e49bd5c19e440b545dbe25150d25b964426"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_2_3_Near.obj.import",
+          "bytes": 844,
+          "sha256": "1eef309687d1652c9f013bfab50a12c50c921ed0b8ca5e4b878f5407afb58f09",
+          "git_blob": "39b44bd777012b620eeb8fefaf46d61505e48aed"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_3_0_Far.obj",
+          "bytes": 70299,
+          "sha256": "b1253d58d1ecf577ef704884ad86e76523f491cec8ef65f4324833770f7453cd",
+          "git_blob": "94f535dfec84e2b87cecba6cccd3501fec0e8b45"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_3_0_Far.obj.import",
+          "bytes": 839,
+          "sha256": "dee1e2b9b4b020badbce762d5fbc499dfa9d1729fe03cdc6a37eae1e76d6bc63",
+          "git_blob": "6a898b8c35d8e81b73899207e4f33dae1ac14129"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_3_0_Near.obj",
+          "bytes": 362192,
+          "sha256": "9a7b1d45934bfbacbbe1e53a1b272253bbfc94520c8c7702bd173cfd027fb317",
+          "git_blob": "66265845c4e8f7ae01400171b318f75310ed680f"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_3_0_Near.obj.import",
+          "bytes": 844,
+          "sha256": "a218848b82e24d600988be28451c82df162cd0db4e3d5c07191cbe5a7aca71c7",
+          "git_blob": "bf236f40a0c1a634de3137c267028a564ceb41c8"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_3_1_Far.obj",
+          "bytes": 74917,
+          "sha256": "c429804197319de66c5c181aa47e0591f8d1b34034ae3c09280b6331ba8fe9bc",
+          "git_blob": "420d5c5cc9cee468f003d34eccbaa74c7a55b783"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_3_1_Far.obj.import",
+          "bytes": 839,
+          "sha256": "bacbdc6962ebc53db14f7dd9b86b09cab6728555b00c666e906b11b625ab6274",
+          "git_blob": "c39ac2606a46dfe26dfa1f398db5a4ec335cc8f4"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_3_1_Near.obj",
+          "bytes": 420617,
+          "sha256": "f5483ae89c15d162b93d1273e476e1d004e21448d7c52ad0661f324a8e77667e",
+          "git_blob": "f616558e3084f6b6688ef204c7254242f26ac579"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_3_1_Near.obj.import",
+          "bytes": 844,
+          "sha256": "02ef271ad8165998fecaae0b4a8998112575024f7e27cc3ac4ffa1c1caac8162",
+          "git_blob": "459321b59a937d92734f6fcee5f44ac976790588"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_3_2_Far.obj",
+          "bytes": 66720,
+          "sha256": "9b3d849d1cb1bb96caba29f1d1ec38c884454443744ec1ac69ee675f245daa9d",
+          "git_blob": "f48344a77d0443873aa3c70ccd6f7c6673462037"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_3_2_Far.obj.import",
+          "bytes": 839,
+          "sha256": "99d1cdf28e918c00df197c740ca4eb6951ea6b247758fd6176ef677a10ddee7b",
+          "git_blob": "c182a76fd8327aa41a109836bf7d5791bdbe056c"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_3_2_Near.obj",
+          "bytes": 351370,
+          "sha256": "00bbb6caf51c2578613b50d737aaef1d5adf3fc88aa5dbb16f7826b903ce8d7f",
+          "git_blob": "8dfcfa671c44bbdd8eb86c874133f1fd2760e4a6"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_3_2_Near.obj.import",
+          "bytes": 844,
+          "sha256": "27c72d165bea1619af855aa463557748ceabf6a1deb380ba0b1cf69db9f87f30",
+          "git_blob": "3f5b0efadf498f050a4df2d93525dbec9c99373c"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_3_3_Far.obj",
+          "bytes": 78270,
+          "sha256": "e70312a42f3e211922f94b71dc7a11ada15e8c5e38e5fc3ddb30bce07ed91f7d",
+          "git_blob": "955370278b4d633563ea20ce576068248d42df8a"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_3_3_Far.obj.import",
+          "bytes": 839,
+          "sha256": "1f8fcdbb5a4643c80b0f2283d20b10da4993aa90b2b18ad7e05b10ea39777acb",
+          "git_blob": "d76f24887c1b804e45c5ae9175cee0502b77c034"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_3_3_Near.obj",
+          "bytes": 421502,
+          "sha256": "ee068fc3cd23c884deb9c1d3a76fbb6be62b375981e5e706203843e42b9a48b6",
+          "git_blob": "cafa3b8664d2cc94f77267a605f3909d03a2e360"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/SM_Bramridge_QuarryFloor_3_3_Near.obj.import",
+          "bytes": 843,
+          "sha256": "c6dbecbf735a410df82877e91b48219e774c5709f150d5f71bf8589890f4c606",
+          "git_blob": "4c686751bf530d82de17692906ef5c6f8cf39d1d"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/TEX_Bramridge_TrueGeometryResidualNormalGL.png",
+          "bytes": 5104200,
+          "sha256": "a423cf24d0034fd520016f77ce5e698b89fcb0a38254648fcf589db51cadc8ae",
+          "git_blob": "88c0b3ee1a6b0651864a14ce256ee3f4b88a1030"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/TEX_Bramridge_TrueGeometryResidualNormalGL.png.import",
+          "bytes": 1153,
+          "sha256": "6bc511faadd89de76cec46a31a338bb9abb83370ba63b41f98e25bf975e0665d",
+          "git_blob": "ac95443a4aa648ac6872805801028b905c257f2c"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/dirty_tiles_arm_2k.jpg",
+          "bytes": 2563784,
+          "sha256": "fa2a9c934c2a200da88296b1e96720660a929d8e96ebdb8cb89c36421e40dcab",
+          "git_blob": "678e5b8cbaa0dfe485b68ea70c92724cdd21b9e3"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/dirty_tiles_arm_2k.jpg.import",
+          "bytes": 1082,
+          "sha256": "732437f347202a8e0a33b91d0a0a1ea1f503ae1d9e2c5fb89dc2fd0301e7bb88",
+          "git_blob": "a04569361557f92908832e4a09084ae7774db238"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/dirty_tiles_diff_2k.jpg",
+          "bytes": 2480535,
+          "sha256": "f6a8277364de17e8cd1fd5f4b44640d77ecd1f3f9e06bc67593a213da6b3fb44",
+          "git_blob": "b7eb74dc3efc939948f34aa2c5cf56b26dcb18de"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/dirty_tiles_diff_2k.jpg.import",
+          "bytes": 1085,
+          "sha256": "5f3fcb751c26179df06caf391df4ef4b6081d47df228cf884c7aa398922a9ed9",
+          "git_blob": "9f21e7a332702ab9bf5a20c3e1dd37d9c8fb6aba"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/dirty_tiles_disp_2k.png",
+          "bytes": 5639813,
+          "sha256": "844e50328f3a59561143152699cbca30526cd3ea0f6f06fbc442282f3bbada73",
+          "git_blob": "4ef59c84174e3056387cc1c0e9415ddf570d4020"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/dirty_tiles_disp_2k.png.import",
+          "bytes": 1085,
+          "sha256": "4eecdfd6fad43ddde01df6fe6b942c6c887838ac2c5833743b6cb5d895616dd9",
+          "git_blob": "f384c6bd40e1d4ce86b7ae1663677ca0c5a89655"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/dirty_tiles_nor_gl_2k.jpg",
+          "bytes": 2687646,
+          "sha256": "85dc33ec888d8ce529bc49eaf8c704dbf8b39d86eaba6c691d56f5a663af2273",
+          "git_blob": "372309b6e4afa2b806393d9006d23d66b94e26c9"
+        },
+        {
+          "path": "work/map001/assets/03/K-CERAMIC_TILE-002/r1/production/dirty_tiles_nor_gl_2k.jpg.import",
+          "bytes": 1091,
+          "sha256": "448d2905f519686edd3ab467ec103f06396b826ee8193879da4bd9d1445c9c47",
+          "git_blob": "f87f030fd9f202bf77e5f9a2748215075d653e47"
+        }
+      ]
+    },
+    {
+      "asset": "K-CONCRETE-004",
+      "local_dir": "greystone-r1/production",
+      "canonical_files": [
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/MAT_Greystone_FlatFallback.tres",
+          "bytes": 686,
+          "sha256": "48670f4c20863f6eb5f490fcf9e240671325405af7eeb7a6763a871207d20cf3",
+          "git_blob": "7186ae9a743744883ecb6bada2f4e0aea073eebb"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/MAT_Greystone_Physical.tres",
+          "bytes": 686,
+          "sha256": "ec0a58f1aea797013633afe379c0a629d83c4acf835ebd98b927e176859e5060",
+          "git_blob": "c42b741415df23843d9bc506cb24b70a8d2acb17"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/PF_Greystone_PhysicalSurface2m.tscn",
+          "bytes": 2219,
+          "sha256": "80791867c7f77db95683858b9ac4506d9f1a363f89e0a7e3f88578aa8aa1ea7a",
+          "git_blob": "f1e2e465b7c916fe0be7873bb3a4f905398147b2"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/SM_Greystone_Aggregate_0_0_Far.obj",
+          "bytes": 495904,
+          "sha256": "3a7ec7281637b21aa5d52d5fa578edc24831a99b2ad0cf73725f740919cbfa53",
+          "git_blob": "acffd709c56e0fb40d6a6d6be9958b0a043803b3"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/SM_Greystone_Aggregate_0_0_Far.obj.import",
+          "bytes": 829,
+          "sha256": "701e5581b4ee3dbe7a01f11d1ee5b3f607dd0e0781ab2e157a08fb01e4c22b37",
+          "git_blob": "bac950b4c46b8d53404365610b43a99d0a9ddef9"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/SM_Greystone_Aggregate_0_0_Near.obj",
+          "bytes": 2962581,
+          "sha256": "d7cf67c3f6c4ffaa6a240e70d03084e8acf6a0f5a83017a95a6510c53753c40c",
+          "git_blob": "12d4f6e0113e0a4a2acd4038c4865641eec54734"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/SM_Greystone_Aggregate_0_0_Near.obj.import",
+          "bytes": 834,
+          "sha256": "3e2887086d288de4e06e60830f3f8a69193c779563aca62befc2d6e15143873e",
+          "git_blob": "24ed57c8bc3ee4460376201e05777d8d67dbf58b"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/SM_Greystone_Aggregate_0_1_Far.obj",
+          "bytes": 496007,
+          "sha256": "8a686761d0a0a8658a8dd49355339bd7860e5830a9b403e91e5256f166e44494",
+          "git_blob": "6b7566238ee509a233eaf6f1b3d6b8db0e2b665b"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/SM_Greystone_Aggregate_0_1_Far.obj.import",
+          "bytes": 827,
+          "sha256": "a2317b993500632b32582b9a9fd6e823fcbf70f57383b2b92fb7accf7fc75973",
+          "git_blob": "9bdd1bec9bf3bcda01592b33a566301cc6677501"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/SM_Greystone_Aggregate_0_1_Near.obj",
+          "bytes": 2962905,
+          "sha256": "8c4bdc4cb28920af3ba1f886c24d12a837f3e31ae98cf11ab3dc98ac0b6e25c0",
+          "git_blob": "92efec51bf5ed68908c6bb28dfea43393264f7cc"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/SM_Greystone_Aggregate_0_1_Near.obj.import",
+          "bytes": 834,
+          "sha256": "790a12e245dc2c9a9bae8a3045f9c25c58a3bbebc601e05fe41dd54a88f6e19e",
+          "git_blob": "d0eb987d85185ffe3625836ca020ececbfa9b0df"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/SM_Greystone_Aggregate_1_0_Far.obj",
+          "bytes": 495979,
+          "sha256": "5e127c444a1958c0a33437fed6b05b3dc5b76036091a5ad87347d8468b92a0f2",
+          "git_blob": "d3e92f3a8c2f3d3017a402715fe924c3e0bf9896"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/SM_Greystone_Aggregate_1_0_Far.obj.import",
+          "bytes": 829,
+          "sha256": "a0e3a80f13e68e4043b5aa3ea11ac158c1805482cf6fff7d76ee3cc986d1554f",
+          "git_blob": "e87113160ffdba2b11eeda6e7dcdcabb86d2bcf6"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/SM_Greystone_Aggregate_1_0_Near.obj",
+          "bytes": 2962306,
+          "sha256": "857297b23caae11cf00f2c7f69a147569e1c4e8734fdb8bc51f2775d4be49f21",
+          "git_blob": "8fd2c3b127b3463589a939c5a2bb72cc96332268"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/SM_Greystone_Aggregate_1_0_Near.obj.import",
+          "bytes": 834,
+          "sha256": "5418ea4e38898df52e7ef7b0cc90fdd3d196c6a391f6ba09039c997ce4cd4ae3",
+          "git_blob": "9fa2ded6ff5b91e949fa874c06bd4cec16302ca3"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/SM_Greystone_Aggregate_1_1_Far.obj",
+          "bytes": 496115,
+          "sha256": "4651de2f221e0208269b96d3048d393e9e53ae06ffaa11bf975016dd9035537e",
+          "git_blob": "7af93a08c4d4e8d4905aae526b8feec22e1af5e8"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/SM_Greystone_Aggregate_1_1_Far.obj.import",
+          "bytes": 829,
+          "sha256": "8fb826c8057cd81430f0fc08a1e5ba484fd5c00c1edc701a540ba23ffb08de98",
+          "git_blob": "21a03249095287571aa66afe76e8fe9d34ff336c"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/SM_Greystone_Aggregate_1_1_Near.obj",
+          "bytes": 2962678,
+          "sha256": "40fa6f31ddfc76bd2ccb52b10b7a1693e65fe8d53bb82399701a6c6c6b0a096f",
+          "git_blob": "aa3d38d2e2938c4d008c5484b214d6dfa350af25"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/SM_Greystone_Aggregate_1_1_Near.obj.import",
+          "bytes": 833,
+          "sha256": "2d55e42f6987e18af067620377ed15b111e2a79af9964ef2d72b574ba988fc17",
+          "git_blob": "a7bc14945dab279911b57aedd44ef1a349c8012a"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/TEX_Greystone_AggregateAlbedo.jpg",
+          "bytes": 3060966,
+          "sha256": "b19d6897feb2f9eea05eb6476b9d4343338a548fcb7177118dd791c71f3fba85",
+          "git_blob": "61b3da4d4c7017ac81c1a50cf20c1806940a6b66"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/TEX_Greystone_AggregateAlbedo.jpg.import",
+          "bytes": 1115,
+          "sha256": "76f187a74d4e6d0f7b877acfa44cdd048323c4a78c4992670871ad3c517cd7cf",
+          "git_blob": "390da0e3fe9e54dc6d7ac2e32d888d7a1419bb07"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/TEX_Greystone_FullNormalGL.jpg",
+          "bytes": 3667106,
+          "sha256": "9b7d4504104561d82e527b677d32f696433084a953aa3ba8bb119101b33d84b4",
+          "git_blob": "2e4fc0d84ef6eca97beb9eac36bb7ebdfd730caf"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/TEX_Greystone_FullNormalGL.jpg.import",
+          "bytes": 1106,
+          "sha256": "5a4d0e8a434035122d2510cad10f725a815754d5d2913170e9dd1a88d69ffa70",
+          "git_blob": "55bdae7970489e428f2bb2109e53ecbc789d5ff6"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/TEX_Greystone_ORM.png",
+          "bytes": 4762133,
+          "sha256": "8f5c56a865a831159e83f34dcd0a5fa3c047418786c757767778ca4056ff6927",
+          "git_blob": "442347ddaf053faf037cda1f5b78c65b6155cb65"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/TEX_Greystone_ORM.png.import",
+          "bytes": 1079,
+          "sha256": "9e12984ac4f20dcdd623e8da9fb8f87f51618d3b53502d3a243110bac1a2dda2",
+          "git_blob": "cbc682278f11dd5bc93045d32ace779eca8695ba"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/TEX_Greystone_ResidualNormalGL.png",
+          "bytes": 6388556,
+          "sha256": "f05a7bac178cd48fcf0834ac68b9119479a3c2ddf64578f406b828be4c0eb7d2",
+          "git_blob": "fe0548041c106136b43587328b90778b738affc5"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/TEX_Greystone_ResidualNormalGL.png.import",
+          "bytes": 1117,
+          "sha256": "0d4613a9af59174d03fd6d8e7bf0f4c0c7d977a3a6287c6c3b3522b64184d650",
+          "git_blob": "d984ae94188f98ee4d16f8baf2678479a07b8e55"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/TEX_Greystone_SignedHeight16.png",
+          "bytes": 6581665,
+          "sha256": "07a83902dc46272e60ed61b32856f05c68b3c55b3b585c7b96a5b4194fce5191",
+          "git_blob": "e46f9d3ec9a27dfd5c18d4b1068f5b117e8aa2ce"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/TEX_Greystone_SignedHeight16.png.import",
+          "bytes": 1112,
+          "sha256": "acafb5b721855151e2ed42ffede6195c3a268478b0f374c6fb145fe1c952454b",
+          "git_blob": "90109a132d14cf17508fdb80d71ad339caff38c4"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/TEX_Greystone_SourceHeight16.png",
+          "bytes": 6307596,
+          "sha256": "8a5ecfd6233140c1a052aadcd4ebcdbbde37c271f9b92417d4df8a2811c588b2",
+          "git_blob": "48e69e86612035dcef29047ce1bae2e089fec2c7"
+        },
+        {
+          "path": "work/map001/assets/03/K-CONCRETE-004/r1/production/TEX_Greystone_SourceHeight16.png.import",
+          "bytes": 1112,
+          "sha256": "f217db7fe9d29a17f261b1a5d593225bba0c041e0ae28138398283086da07881",
+          "git_blob": "4eded3f7fadc2a2292c148bedea58ee8ec789bf9"
+        }
+      ]
+    }
+  ]
+}
