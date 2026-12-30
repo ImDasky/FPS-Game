@@ -3410,7 +3410,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -3429,9 +3429,34 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:04Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "Actual new profile-aware native 637/637 twice and direct 90/90 physical seat; original hard 307/607 assumption failure retained, native ray misses retained; original candidate arrays exact. No final acceptance. Source checkpoint 9056fa69c5b8c48a44715b174875cc3cfd8d08cf"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-DOOR-001/r1-first-pass-wrenfordveneerleaf/native/PF_URB_WrenfordVeneerLeaf_001.tscn",
+      "work/map001/assets/01/A-DOOR-001/r1-first-pass-wrenfordveneerleaf/native/SM_URB_WrenfordVeneerLeafFarBody_001.obj",
+      "work/map001/assets/01/A-DOOR-001/r1-first-pass-wrenfordveneerleaf/native/SM_URB_WrenfordVeneerLeafFarPull_001.obj",
+      "work/map001/assets/01/A-DOOR-001/r1-first-pass-wrenfordveneerleaf/native/SM_URB_WrenfordVeneerLeafNearBody_001.obj",
+      "work/map001/assets/01/A-DOOR-001/r1-first-pass-wrenfordveneerleaf/native/SM_URB_WrenfordVeneerLeafNearPull_001.obj",
+      "work/map001/assets/01/A-DOOR-001/r1-first-pass-wrenfordveneerleaf/native/geometry.json",
+      "work/map001/supplemental/architecture/door-family-pilot-001/source/build_door_family.py",
+      "work/map001/supplemental/architecture/door-family-pilot-001/source/door-family-recipe.json",
+      "work/map001/supplemental/architecture/door-family-pilot-001/source/exact-original-stock-lock.json",
+      "work/map001/supplemental/architecture/door-family-pilot-001/source/prove_actual_buffer_seat.py",
+      "work/map001/supplemental/architecture/door-family-pilot-001/source/stage_door_family.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-DOOR-001/r1-first-pass-wrenfordveneerleaf/native/PF_URB_WrenfordVeneerLeaf_001.tscn",
+      "work/map001/assets/01/A-DOOR-001/r1-first-pass-wrenfordveneerleaf/native/SM_URB_WrenfordVeneerLeafFarBody_001.obj",
+      "work/map001/assets/01/A-DOOR-001/r1-first-pass-wrenfordveneerleaf/native/SM_URB_WrenfordVeneerLeafFarPull_001.obj",
+      "work/map001/assets/01/A-DOOR-001/r1-first-pass-wrenfordveneerleaf/native/SM_URB_WrenfordVeneerLeafNearBody_001.obj",
+      "work/map001/assets/01/A-DOOR-001/r1-first-pass-wrenfordveneerleaf/native/SM_URB_WrenfordVeneerLeafNearPull_001.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -3442,13 +3467,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "9056fa69c5b8c48a44715b174875cc3cfd8d08cf",
+    "licensing_provenance": "Exact original door frame, original wood/coating/zinc, native receiver lock.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/door-family-pilot-001/checks/native-family-b.json",
+      "source_commit": "9056fa69c5b8c48a44715b174875cc3cfd8d08cf",
+      "final_gate_status": "HELD: original profile and ray anomalies, visual/full technical functional/optimization gates; static only.",
+      "integrated": false
+    }
   },
   {
     "id": "A-DOOR-002",
@@ -3466,7 +3498,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -3485,9 +3517,34 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:04Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "Actual new profile-aware native 637/637 twice and direct 90/90 physical seat; original hard 307/607 assumption failure retained, native ray misses retained; original candidate arrays exact. No final acceptance. Source checkpoint 9056fa69c5b8c48a44715b174875cc3cfd8d08cf"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-DOOR-002/r1-first-pass-lindmerepanelleaf/native/PF_URB_LindmerePanelLeaf_002.tscn",
+      "work/map001/assets/01/A-DOOR-002/r1-first-pass-lindmerepanelleaf/native/SM_URB_LindmerePanelLeafFarBody_002.obj",
+      "work/map001/assets/01/A-DOOR-002/r1-first-pass-lindmerepanelleaf/native/SM_URB_LindmerePanelLeafFarPull_002.obj",
+      "work/map001/assets/01/A-DOOR-002/r1-first-pass-lindmerepanelleaf/native/SM_URB_LindmerePanelLeafNearBody_002.obj",
+      "work/map001/assets/01/A-DOOR-002/r1-first-pass-lindmerepanelleaf/native/SM_URB_LindmerePanelLeafNearPull_002.obj",
+      "work/map001/assets/01/A-DOOR-002/r1-first-pass-lindmerepanelleaf/native/geometry.json",
+      "work/map001/supplemental/architecture/door-family-pilot-001/source/build_door_family.py",
+      "work/map001/supplemental/architecture/door-family-pilot-001/source/door-family-recipe.json",
+      "work/map001/supplemental/architecture/door-family-pilot-001/source/exact-original-stock-lock.json",
+      "work/map001/supplemental/architecture/door-family-pilot-001/source/prove_actual_buffer_seat.py",
+      "work/map001/supplemental/architecture/door-family-pilot-001/source/stage_door_family.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-DOOR-002/r1-first-pass-lindmerepanelleaf/native/PF_URB_LindmerePanelLeaf_002.tscn",
+      "work/map001/assets/01/A-DOOR-002/r1-first-pass-lindmerepanelleaf/native/SM_URB_LindmerePanelLeafFarBody_002.obj",
+      "work/map001/assets/01/A-DOOR-002/r1-first-pass-lindmerepanelleaf/native/SM_URB_LindmerePanelLeafFarPull_002.obj",
+      "work/map001/assets/01/A-DOOR-002/r1-first-pass-lindmerepanelleaf/native/SM_URB_LindmerePanelLeafNearBody_002.obj",
+      "work/map001/assets/01/A-DOOR-002/r1-first-pass-lindmerepanelleaf/native/SM_URB_LindmerePanelLeafNearPull_002.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -3498,13 +3555,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "9056fa69c5b8c48a44715b174875cc3cfd8d08cf",
+    "licensing_provenance": "Exact original door frame, original wood/coating/zinc, native receiver lock.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/door-family-pilot-001/checks/native-family-b.json",
+      "source_commit": "9056fa69c5b8c48a44715b174875cc3cfd8d08cf",
+      "final_gate_status": "HELD: original profile and ray anomalies, visual/full technical functional/optimization gates; static only.",
+      "integrated": false
+    }
   },
   {
     "id": "A-DOOR-003",
@@ -3522,7 +3586,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -3541,9 +3605,34 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:04Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "Actual new profile-aware native 637/637 twice and direct 90/90 physical seat; original hard 307/607 assumption failure retained, native ray misses retained; original candidate arrays exact. No final acceptance. Source checkpoint 9056fa69c5b8c48a44715b174875cc3cfd8d08cf"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-DOOR-003/r1-first-pass-alderfellpressedserviceleaf/native/PF_URB_AlderfellPressedServiceLeaf_003.tscn",
+      "work/map001/assets/01/A-DOOR-003/r1-first-pass-alderfellpressedserviceleaf/native/SM_URB_AlderfellPressedServiceLeafFarBody_003.obj",
+      "work/map001/assets/01/A-DOOR-003/r1-first-pass-alderfellpressedserviceleaf/native/SM_URB_AlderfellPressedServiceLeafFarPull_003.obj",
+      "work/map001/assets/01/A-DOOR-003/r1-first-pass-alderfellpressedserviceleaf/native/SM_URB_AlderfellPressedServiceLeafNearBody_003.obj",
+      "work/map001/assets/01/A-DOOR-003/r1-first-pass-alderfellpressedserviceleaf/native/SM_URB_AlderfellPressedServiceLeafNearPull_003.obj",
+      "work/map001/assets/01/A-DOOR-003/r1-first-pass-alderfellpressedserviceleaf/native/geometry.json",
+      "work/map001/supplemental/architecture/door-family-pilot-001/source/build_door_family.py",
+      "work/map001/supplemental/architecture/door-family-pilot-001/source/door-family-recipe.json",
+      "work/map001/supplemental/architecture/door-family-pilot-001/source/exact-original-stock-lock.json",
+      "work/map001/supplemental/architecture/door-family-pilot-001/source/prove_actual_buffer_seat.py",
+      "work/map001/supplemental/architecture/door-family-pilot-001/source/stage_door_family.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-DOOR-003/r1-first-pass-alderfellpressedserviceleaf/native/PF_URB_AlderfellPressedServiceLeaf_003.tscn",
+      "work/map001/assets/01/A-DOOR-003/r1-first-pass-alderfellpressedserviceleaf/native/SM_URB_AlderfellPressedServiceLeafFarBody_003.obj",
+      "work/map001/assets/01/A-DOOR-003/r1-first-pass-alderfellpressedserviceleaf/native/SM_URB_AlderfellPressedServiceLeafFarPull_003.obj",
+      "work/map001/assets/01/A-DOOR-003/r1-first-pass-alderfellpressedserviceleaf/native/SM_URB_AlderfellPressedServiceLeafNearBody_003.obj",
+      "work/map001/assets/01/A-DOOR-003/r1-first-pass-alderfellpressedserviceleaf/native/SM_URB_AlderfellPressedServiceLeafNearPull_003.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -3554,13 +3643,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "9056fa69c5b8c48a44715b174875cc3cfd8d08cf",
+    "licensing_provenance": "Exact original door frame, original wood/coating/zinc, native receiver lock.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/door-family-pilot-001/checks/native-family-b.json",
+      "source_commit": "9056fa69c5b8c48a44715b174875cc3cfd8d08cf",
+      "final_gate_status": "HELD: original profile and ray anomalies, visual/full technical functional/optimization gates; static only.",
+      "integrated": false
+    }
   },
   {
     "id": "A-DOOR-004",

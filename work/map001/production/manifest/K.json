@@ -3135,7 +3135,7 @@
     ],
     "technical_specifications": "2K target standard shared materials; separate applicable physical channels and right/provenance; neutral/bright/low, flat sphere close and tiling.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source and engine-compatible output where applicable",
       "real preview evidence",
@@ -3151,9 +3151,24 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:04Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "46/46 native, 6/6 analytic. Real two SVG cache refresh, old 44/46 failure retained, nine mips and actual source paths, no GPU semantic confirmation. Source checkpoint 9056fa69c5b8c48a44715b174875cc3cfd8d08cf"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/03/K-GLASS-002/draft01/native/MAT_URB_BackPaintedSpandrel_002.tres",
+      "work/map001/assets/03/K-GLASS-002/draft01/native/PF_URB_BackPaintedSpandrel_DraftFixture.tscn",
+      "work/map001/production/validation/civic-wall-graphics-spandrel-drafts-1230/author_original_second_wall_graphics.py",
+      "work/map001/production/validation/civic-wall-graphics-spandrel-drafts-1230/draft-recipes-and-frozen-gates.json"
+    ],
+    "production_paths": [
+      "work/map001/assets/03/K-GLASS-002/draft01/native/MAT_URB_BackPaintedSpandrel_002.tres",
+      "work/map001/assets/03/K-GLASS-002/draft01/native/PF_URB_BackPaintedSpandrel_DraftFixture.tscn"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -3164,13 +3179,20 @@
     "destruction_compatibility": null,
     "producing_agent": "03",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "9056fa69c5b8c48a44715b174875cc3cfd8d08cf",
+    "licensing_provenance": "Exact 34 canonical unchanged source dependencies and registered fonts; actual original unique editable SVG artwork.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/production/validation/civic-wall-graphics-spandrel-drafts-1230/actual-native-spandrel-graphics.json",
+      "source_commit": "9056fa69c5b8c48a44715b174875cc3cfd8d08cf",
+      "final_gate_status": "HELD: final graphical optics, physical appearance and independent review; no true refraction/clearcoat GPU claim.",
+      "integrated": false
+    }
   },
   {
     "id": "K-GLASS-003",
