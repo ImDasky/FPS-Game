@@ -1,0 +1,32 @@
+[gd_scene load_steps=7 format=3]
+[ext_resource type="PackedScene" path="res://D-ROAD-001.tscn" id="R"]
+[ext_resource type="PackedScene" path="res://D-CURB-001.tscn" id="C"]
+[ext_resource type="PackedScene" path="res://D-SIDEWALK-001.tscn" id="S"]
+[ext_resource type="PackedScene" path="res://wickmarsh-settled/PF_URB_Wickmarsh_Settled_Gutter.tscn" id="W"]
+[ext_resource type="PackedScene" path="res://glenwick/PF_URB_Glenwick_TransverseGrille.tscn" id="G"]
+[ext_resource type="PackedScene" path="res://marshfold/PF_URB_MarshfoldCurvedCivicEdging.tscn" id="M"]
+[node name="CivicStreetMixed001" type="Node3D"]
+metadata/scope="Non-baseline physical interoperability fixture of exact existing fictional art and original native stock. Not production layout or real infrastructure installation."
+[node name="RoadBefore" parent="." instance=ExtResource("R")]
+position=Vector3(-8,0,4)
+[node name="WickmarshCenter" parent="." instance=ExtResource("W")]
+position=Vector3(0,0,-4)
+rotation=Vector3(0,3.1415926536,0)
+[node name="RoadAfter" parent="." instance=ExtResource("R")]
+position=Vector3(-8,0,-4)
+[node name="CurbBefore" parent="." instance=ExtResource("C")]
+position=Vector3(0,0,4)
+[node name="CurbCenter" parent="." instance=ExtResource("C")]
+[node name="CurbAfter" parent="." instance=ExtResource("C")]
+position=Vector3(0,0,-4)
+[node name="WalkBefore" parent="." instance=ExtResource("S")]
+position=Vector3(0,0,4)
+[node name="WalkCenter" parent="." instance=ExtResource("S")]
+[node name="GlenwickAfter" parent="." instance=ExtResource("G")]
+position=Vector3(0,0,-4)
+[node name="Marshfold0" parent="." instance=ExtResource("M")]
+position=Vector3(0.82,0.099,-1)
+rotation=Vector3(0,1.5707963268,0)
+[node name="Marshfold1" parent="." instance=ExtResource("M")]
+position=Vector3(0.82,0.099,-1)
+rotation=Vector3(0,3.1415926536,0)

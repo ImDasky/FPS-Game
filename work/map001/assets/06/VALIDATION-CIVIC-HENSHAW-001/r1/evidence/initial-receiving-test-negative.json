@@ -1,0 +1,27 @@
+{
+  "scope": "Initial fixture check correctly failed because proposed sample points x\u00b10.14m were outside original marker FOOT flange (only x\u00b10.117m), even though full sign silhouette width is \u00b10.212m. Native Nil from actual mesh underside was real, not a passed fit. Corrected test sample positions to \u00b10.085m within actual original foot polygon, explicitly not altering original geometry, collider, props or assembly positions. Retain original failure log and use corrected actual native audit.",
+  "actual_raw_logs": {
+    "primary": {
+      "actual_original_raw_native_failure_log_sha256": "587586b4642a94e8d21a8f68a3f94fa6a6a65824122e0d71c8b576c0bf96b91e",
+      "actual_original_raw_log": "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org\n\nERROR: Actual true native stock surface and true modeled foot underside\n   at: push_error (core/variant/variant_utility.cpp:1024)\n   GDScript backtrace (most recent call first):\n       [0] req (res://verify_civic_group_receiving.gd:4)\n       [1] go (res://verify_civic_group_receiving.gd:86)\nSCRIPT ERROR: Assertion failed: Actual true native stock surface and true modeled foot underside\n          at: req (res://verify_civic_group_receiving.gd:4)\n          GDScript backtrace (most recent call first):\n              [0] req (res://verify_civic_group_receiving.gd:4)\n              [1] go (res://verify_civic_group_receiving.gd:86)\nSCRIPT ERROR: Invalid operands 'Nil' and 'float' in operator '-'.\n          at: go (res://verify_civic_group_receiving.gd:87)\n          GDScript backtrace (most recent call first):\n              [0] go (res://verify_civic_group_receiving.gd:87)\n"
+    },
+    "relocated": {
+      "actual_original_raw_native_failure_log_sha256": "587586b4642a94e8d21a8f68a3f94fa6a6a65824122e0d71c8b576c0bf96b91e",
+      "actual_original_raw_log": "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org\n\nERROR: Actual true native stock surface and true modeled foot underside\n   at: push_error (core/variant/variant_utility.cpp:1024)\n   GDScript backtrace (most recent call first):\n       [0] req (res://verify_civic_group_receiving.gd:4)\n       [1] go (res://verify_civic_group_receiving.gd:86)\nSCRIPT ERROR: Assertion failed: Actual true native stock surface and true modeled foot underside\n          at: req (res://verify_civic_group_receiving.gd:4)\n          GDScript backtrace (most recent call first):\n              [0] req (res://verify_civic_group_receiving.gd:4)\n              [1] go (res://verify_civic_group_receiving.gd:86)\nSCRIPT ERROR: Invalid operands 'Nil' and 'float' in operator '-'.\n          at: go (res://verify_civic_group_receiving.gd:87)\n          GDScript backtrace (most recent call first):\n              [0] go (res://verify_civic_group_receiving.gd:87)\n"
+    }
+  },
+  "original_actual_marker_source_foot_x_extent_m": [
+    -0.117,
+    0.117
+  ],
+  "old_sample_offsets_m": [
+    -0.14,
+    0,
+    0.14
+  ],
+  "corrected_inside_foot_sample_offsets_m": [
+    -0.085,
+    0,
+    0.085
+  ]
+}

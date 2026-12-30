@@ -1,0 +1,48 @@
+{
+  "assembly_source": {
+    "name": "Map001-CivicStreetMixed001-Unique-Assembly-Source-and-Evidence.zip",
+    "library_file_id": "libfile_9b13e87a0ae08191a87129251e7e931e",
+    "bytes": 207616,
+    "sha256": "31990287b24d639dcaed457030ff823104c7220c9a04f3b0a3153d8f5415e88c",
+    "fresh_exact_readback_verified": true,
+    "member_count": 30,
+    "all_archived_member_hashes_and_crc_verified": true
+  },
+  "actual_review_image": {
+    "name": "CivicStreetMixed001-Actual-Source-Assembled-Review.jpg",
+    "library_file_id": "libfile_401b0f6fe3008191bf04857cf42a7e14",
+    "bytes": 159262,
+    "sha256": "f671f4a87f5ceb65c764fd71123bfbac682fcb759a822d8b173367888b75d8a9",
+    "fresh_exact_readback_verified": true
+  },
+  "late_log_append_exact": [
+    {
+      "path": "evidence/native-results.log",
+      "archived_initial_snapshot_bytes": 510,
+      "archived_sha256": "cccb1131547d85381f0dd894c8bfef619ff06c2bae9eda742075000d7f3e41e9",
+      "later_initial_failed_process_timeout_log_bytes": 2339,
+      "later_sha256": "0b84e2d07620c848b7bcf63990e7efd783c4cf94e74bf6fc8f859908e43cff4b",
+      "resolution": "Late diagnostic log append only, no source body mutation; later full log retained as current ordinary evidence."
+    }
+  ],
+  "scope": "Only new fixture source/validation/render evidence in archive. No previous stock or candidate body copy. All authored source and proof body digests match; one late diagnostic log append is independently recorded and preserved rather than discarded.",
+  "fresh_restored_replay": {
+    "source_checks": 6732,
+    "passed": 6728,
+    "exact_four_original_exceptions_reproduced": true,
+    "source_report_sha256": "f287acfabfd3fd6175f464bf43d18ce627bf5a7aeca1faffc4d33134b771dc91",
+    "original_curb_profile_sha256": "c02a7403a6a9f57f39a285c9fc6959da7a5b0e36b6be3b7b209a08b683d7680d",
+    "two_independent_native_hosts": [
+      {
+        "checks": 900,
+        "sha256": "c20aa571a3a0705a924085a1ed378cb40b7346df666339e038f39d8b5cc7a729",
+        "original_controller_ticks_grounded": 492
+      },
+      {
+        "checks": 900,
+        "sha256": "c20aa571a3a0705a924085a1ed378cb40b7346df666339e038f39d8b5cc7a729",
+        "original_controller_ticks_grounded": 492
+      }
+    ]
+  }
+}

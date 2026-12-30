@@ -1,0 +1,409 @@
+{
+  "scope": "Existing exact source bodies only, no donor copies or source modifications. Staging links ephemeral and not archived. Original stock, two candidate units, existing controlled gutter and original controller.",
+  "source_count": 67,
+  "all_original_sha_verified": true,
+  "existing_input_pins": {
+    "D-ROAD-001-Near.glb": {
+      "relative_source": "work/glenwick-cold-native/short/D-ROAD-001-Near.glb",
+      "sha256": "a4320230e323d5580c97fc4167abca3a55bd941282fc0f79c97b864aa2b2e98c",
+      "bytes": 344216,
+      "existing_custody_ref": "libfile_a74b42a8ce9c819182c1f110b5b732a4 exact stock .glb"
+    },
+    "D-ROAD-001-Far.glb": {
+      "relative_source": "work/glenwick-cold-native/short/D-ROAD-001-Far.glb",
+      "sha256": "7532b0021cd550c4bd0a33b5c48a186ce62def0fc7c45edf245a9330195ffcf6",
+      "bytes": 52024,
+      "existing_custody_ref": "libfile_a74b42a8ce9c819182c1f110b5b732a4 exact stock .glb"
+    },
+    "D-CURB-001-Near.glb": {
+      "relative_source": "work/glenwick-cold-native/short/D-CURB-001-Near.glb",
+      "sha256": "90b63bee409d679dc0d2730d2d004ef04f9820d6a22785b297a5ec9495a3c23d",
+      "bytes": 193080,
+      "existing_custody_ref": "libfile_a74b42a8ce9c819182c1f110b5b732a4 exact stock .glb"
+    },
+    "D-CURB-001-Far.glb": {
+      "relative_source": "work/glenwick-cold-native/short/D-CURB-001-Far.glb",
+      "sha256": "6e24ed9f51ead7c26187c18f67013d031be60261a2c8a11cd4d1d2b490f0cd4a",
+      "bytes": 69036,
+      "existing_custody_ref": "libfile_a74b42a8ce9c819182c1f110b5b732a4 exact stock .glb"
+    },
+    "D-SIDEWALK-001-Near.glb": {
+      "relative_source": "work/glenwick-cold-native/short/D-SIDEWALK-001-Near.glb",
+      "sha256": "412bb670a4c22031628e0ada59b80142c8d0cfca89e2319d23be06cf88eb6e66",
+      "bytes": 282472,
+      "existing_custody_ref": "libfile_a74b42a8ce9c819182c1f110b5b732a4 exact stock .glb"
+    },
+    "D-SIDEWALK-001-Far.glb": {
+      "relative_source": "work/glenwick-cold-native/short/D-SIDEWALK-001-Far.glb",
+      "sha256": "b910a0ce5a396cbe7cde9d10caa74a661e115c63825852fb8f23ca10a838ab75",
+      "bytes": 99820,
+      "existing_custody_ref": "libfile_a74b42a8ce9c819182c1f110b5b732a4 exact stock .glb"
+    },
+    "D-CURB-001.tscn": {
+      "relative_source": "work/glenwick-cold-native/short/D-CURB-001.tscn",
+      "sha256": "5368585b69040e204015b23909a0e52c1a756a38ae0fedfb5348e64d9802f446",
+      "bytes": 974,
+      "existing_custody_ref": "Glenwick existing original exact native register"
+    },
+    "MAT_URB_Curb_Joint.tres": {
+      "relative_source": "work/glenwick-cold-native/short/MAT_URB_Curb_Joint.tres",
+      "sha256": "9524a987da4843106e2bbecbe86b78bb963c167c95899c6db1d682b246a8a443",
+      "bytes": 897,
+      "existing_custody_ref": "Glenwick existing original exact native register"
+    },
+    "MAT_URB_Curb_Limestone.tres": {
+      "relative_source": "work/glenwick-cold-native/short/MAT_URB_Curb_Limestone.tres",
+      "sha256": "3c3b57b17e7b5e964e17575efd0b0192e3e26b55a9ce83c7a5e222166b1925c4",
+      "bytes": 801,
+      "existing_custody_ref": "Glenwick existing original exact native register"
+    },
+    "curb_lod.gd": {
+      "relative_source": "work/glenwick-cold-native/short/curb_lod.gd",
+      "sha256": "5c5a7324c8e13ba08ea6e072d48739db83ea28626be974bc24f291afc4b7ea27",
+      "bytes": 725,
+      "existing_custody_ref": "Glenwick existing original exact native register"
+    },
+    "MAT_URB_Sidewalk_ConcreteShared.tres": {
+      "relative_source": "work/glenwick-cold-native/short/MAT_URB_Sidewalk_ConcreteShared.tres",
+      "sha256": "9835969d68e3fa06de4c43123b7a828e0b1b072c078f2640fd0b9203097b5a2f",
+      "bytes": 855,
+      "existing_custody_ref": "Glenwick existing original exact native register"
+    },
+    "MAT_URB_Sidewalk_Joint.tres": {
+      "relative_source": "work/glenwick-cold-native/short/MAT_URB_Sidewalk_Joint.tres",
+      "sha256": "9524a987da4843106e2bbecbe86b78bb963c167c95899c6db1d682b246a8a443",
+      "bytes": 897,
+      "existing_custody_ref": "Glenwick existing original exact native register"
+    },
+    "D-SIDEWALK-001.tscn": {
+      "relative_source": "work/glenwick-cold-native/short/D-SIDEWALK-001.tscn",
+      "sha256": "b6fde944320761accd1a1b9e2eb8d62f45d06b6025eb2a306e646f0aa896c2f3",
+      "bytes": 730,
+      "existing_custody_ref": "Glenwick existing original exact native register"
+    },
+    "sidewalk_lod.gd": {
+      "relative_source": "work/glenwick-cold-native/short/sidewalk_lod.gd",
+      "sha256": "5a5e06add2821226697581cafc0d42da927a6945f8e9cff8119ec01f2d7ea059",
+      "bytes": 737,
+      "existing_custody_ref": "Glenwick existing original exact native register"
+    },
+    "D-ROAD-001.tscn": {
+      "relative_source": "work/glenwick-cold-native/short/D-ROAD-001.tscn",
+      "sha256": "09352760738ee8603858671c1b20de4440c5e6ad8bd45a3f9dad5bf62fc280ea",
+      "bytes": 715,
+      "existing_custody_ref": "Glenwick existing original exact native register"
+    },
+    "road_lod.gd": {
+      "relative_source": "work/glenwick-cold-native/short/road_lod.gd",
+      "sha256": "70309a0c634102b3cdd5e5237bfb34370dbcfba24e8ed130f3e5f2fec5cb483a",
+      "bytes": 694,
+      "existing_custody_ref": "Glenwick existing original exact native register"
+    },
+    "MAT_URB_AsphaltDetail.tres": {
+      "relative_source": "work/glenwick-cold-native/short/MAT_URB_AsphaltDetail.tres",
+      "sha256": "3f1c54b32a0bd674415de8730b95cb1e3f0bbaf89362bfb37ffc0b37448f9d94",
+      "bytes": 833,
+      "existing_custody_ref": "Glenwick existing original exact native register"
+    },
+    "MAT_URB_Asphalt033.tres": {
+      "relative_source": "work/glenwick-cold-native/short/MAT_URB_Asphalt033.tres",
+      "sha256": "3f1c54b32a0bd674415de8730b95cb1e3f0bbaf89362bfb37ffc0b37448f9d94",
+      "bytes": 833,
+      "existing_custody_ref": "Glenwick existing original exact native register"
+    },
+    "player/relay_player.gd": {
+      "relative_source": "work/glenwick-cold-native/short/player/relay_player.gd",
+      "sha256": "1e9cf7240105b5e26e66c9f25085c4ce7c3d62346eeb66f25f28e2be5f035f7a",
+      "bytes": 4463,
+      "existing_custody_ref": "Glenwick existing original exact native register"
+    },
+    "player/relay_player.tscn": {
+      "relative_source": "work/glenwick-cold-native/short/player/relay_player.tscn",
+      "sha256": "6692fda46f00568f8713e1bd462920eadb1478a6a3f5be14ee8d08fcf0d875e6",
+      "bytes": 653,
+      "existing_custody_ref": "Glenwick existing original exact native register"
+    },
+    "textures/Asphalt033_2K-PNG_AmbientOcclusion.png": {
+      "relative_source": "work/glenwick-cold-native/short/textures/Asphalt033_2K-PNG_AmbientOcclusion.png",
+      "sha256": "d8acd79ba0620dc0f74e13c0078a33b470778a67239b760fcebb4074dcd59f67",
+      "bytes": 3684588,
+      "existing_custody_ref": "Existing exact licensed or authored source material register"
+    },
+    "textures/Asphalt033_2K-PNG_Color.png": {
+      "relative_source": "work/glenwick-cold-native/short/textures/Asphalt033_2K-PNG_Color.png",
+      "sha256": "4d7a3c3b07e55cff9c781ea3b14a8990483d71377a7eb83ed4bb1ad837e3e34c",
+      "bytes": 7813662,
+      "existing_custody_ref": "Existing exact licensed or authored source material register"
+    },
+    "textures/Asphalt033_2K-PNG_NormalGL.png": {
+      "relative_source": "work/glenwick-cold-native/short/textures/Asphalt033_2K-PNG_NormalGL.png",
+      "sha256": "5b506a72ea48367339b124b374293942d8b2b86e88ff63c5ddcb38c15a8d8280",
+      "bytes": 11719275,
+      "existing_custody_ref": "Existing exact licensed or authored source material register"
+    },
+    "textures/Asphalt033_2K-PNG_Roughness.png": {
+      "relative_source": "work/glenwick-cold-native/short/textures/Asphalt033_2K-PNG_Roughness.png",
+      "sha256": "a0a68a23e5c3fd86d608ccb710bdd7ca6c1054c6f10290168d1e704fde45b618",
+      "bytes": 2710076,
+      "existing_custody_ref": "Existing exact licensed or authored source material register"
+    },
+    "textures/TEX_URB_Asphalt_Dry_001_HeightSource16.png": {
+      "relative_source": "work/glenwick-cold-native/short/textures/TEX_URB_Asphalt_Dry_001_HeightSource16.png",
+      "sha256": "0c673522c950ee4ef34dc472587f2396ffcee02b2fd5ba7e2a0f3d8a7169cab7",
+      "bytes": 7377071,
+      "existing_custody_ref": "Existing exact licensed or authored source material register"
+    },
+    "textures/TEX_URB_Concrete_Cast_001_AO.png": {
+      "relative_source": "work/glenwick-cold-native/short/textures/TEX_URB_Concrete_Cast_001_AO.png",
+      "sha256": "ef97602421c7ab47d15be5c9e80586b927c69b8800ff098e42aea3da88885b25",
+      "bytes": 2787267,
+      "existing_custody_ref": "Existing exact licensed or authored source material register"
+    },
+    "textures/TEX_URB_Concrete_Cast_001_BaseColor.png": {
+      "relative_source": "work/glenwick-cold-native/short/textures/TEX_URB_Concrete_Cast_001_BaseColor.png",
+      "sha256": "36a1a1ae05b7f6f7021b89a6a5f89d990e6eb395e922ce9d076397b55e15e142",
+      "bytes": 9022503,
+      "existing_custody_ref": "Existing exact licensed or authored source material register"
+    },
+    "textures/TEX_URB_Concrete_Cast_001_NormalGL.png": {
+      "relative_source": "work/glenwick-cold-native/short/textures/TEX_URB_Concrete_Cast_001_NormalGL.png",
+      "sha256": "9248761505af800b948f4c654246a432711903379d24e096d244ce3a4b791bab",
+      "bytes": 9460920,
+      "existing_custody_ref": "Existing exact licensed or authored source material register"
+    },
+    "textures/TEX_URB_Concrete_Cast_001_Roughness.png": {
+      "relative_source": "work/glenwick-cold-native/short/textures/TEX_URB_Concrete_Cast_001_Roughness.png",
+      "sha256": "997f26f4e6ac9ae580ba6e517f9dd4989f1fc52d955fd48b5b2f910f9b6f36a5",
+      "bytes": 2604952,
+      "existing_custody_ref": "Existing exact licensed or authored source material register"
+    },
+    "textures/TEX_URB_Curb_Limestone_001_AO.png": {
+      "relative_source": "work/glenwick-cold-native/short/textures/TEX_URB_Curb_Limestone_001_AO.png",
+      "sha256": "4089e5d21d6f1f821f8cb283ee5dd20608c9524d865e20c1333201a2d367dc3e",
+      "bytes": 505415,
+      "existing_custody_ref": "Existing exact licensed or authored source material register"
+    },
+    "textures/TEX_URB_Curb_Limestone_001_Base.png": {
+      "relative_source": "work/glenwick-cold-native/short/textures/TEX_URB_Curb_Limestone_001_Base.png",
+      "sha256": "91d71147d14beb6b22f33ce7f65ed8c99edc5fdb8711f1ca262c827e2441802c",
+      "bytes": 1676932,
+      "existing_custody_ref": "Existing exact licensed or authored source material register"
+    },
+    "textures/TEX_URB_Curb_Limestone_001_NormalGL.png": {
+      "relative_source": "work/glenwick-cold-native/short/textures/TEX_URB_Curb_Limestone_001_NormalGL.png",
+      "sha256": "319d738681a03daa2f0202decd999946f4248ed8eaf5261173367beec5ac233e",
+      "bytes": 1557687,
+      "existing_custody_ref": "Existing exact licensed or authored source material register"
+    },
+    "textures/TEX_URB_Curb_Limestone_001_Roughness.png": {
+      "relative_source": "work/glenwick-cold-native/short/textures/TEX_URB_Curb_Limestone_001_Roughness.png",
+      "sha256": "4f105e8253502925ff3cea1e7a778734c2e3126b58f4f6ccae49433ba759dcb5",
+      "bytes": 344157,
+      "existing_custody_ref": "Existing exact licensed or authored source material register"
+    },
+    "textures/TEX_URB_Zinc_Weathered_001_AO.png": {
+      "relative_source": "work/glenwick-cold-native/short/textures/TEX_URB_Zinc_Weathered_001_AO.png",
+      "sha256": "169bca061bc03a0f28be7e8e32b8d15aff2daa5def3ce38bf5e27569eb0356b9",
+      "bytes": 8533,
+      "existing_custody_ref": "Existing exact licensed or authored source material register"
+    },
+    "textures/TEX_URB_Zinc_Weathered_001_BaseColor.png": {
+      "relative_source": "work/glenwick-cold-native/short/textures/TEX_URB_Zinc_Weathered_001_BaseColor.png",
+      "sha256": "1f4f245104a92f60714652eafdcc1287fe85859e6c6cee49e8955367896eba82",
+      "bytes": 1851571,
+      "existing_custody_ref": "Existing exact licensed or authored source material register"
+    },
+    "textures/TEX_URB_Zinc_Weathered_001_HeightSource16.png": {
+      "relative_source": "work/glenwick-cold-native/short/textures/TEX_URB_Zinc_Weathered_001_HeightSource16.png",
+      "sha256": "1aeee6d634d7c82ddc8d3ee45bcdaf1d22c16356d5906c3de179c53135e6c4b7",
+      "bytes": 7418611,
+      "existing_custody_ref": "Existing exact licensed or authored source material register"
+    },
+    "textures/TEX_URB_Zinc_Weathered_001_Metallic.png": {
+      "relative_source": "work/glenwick-cold-native/short/textures/TEX_URB_Zinc_Weathered_001_Metallic.png",
+      "sha256": "bf6e8e136545c8d85d661fa11989a21a4b17fcbf7093d8fd31453295e02afecf",
+      "bytes": 16030,
+      "existing_custody_ref": "Existing exact licensed or authored source material register"
+    },
+    "textures/TEX_URB_Zinc_Weathered_001_NormalGL.png": {
+      "relative_source": "work/glenwick-cold-native/short/textures/TEX_URB_Zinc_Weathered_001_NormalGL.png",
+      "sha256": "c9bf5a3ecfa788cd016196281aeaa66bc562531b5bde5d07b928859f9e306940",
+      "bytes": 1015678,
+      "existing_custody_ref": "Existing exact licensed or authored source material register"
+    },
+    "textures/TEX_URB_Zinc_Weathered_001_Roughness.png": {
+      "relative_source": "work/glenwick-cold-native/short/textures/TEX_URB_Zinc_Weathered_001_Roughness.png",
+      "sha256": "86f98558f1d11e6cb71c577717f6f2b6d84230496044511ef9dcaf73050266bf",
+      "bytes": 1198429,
+      "existing_custody_ref": "Existing exact licensed or authored source material register"
+    },
+    "MAT_URB_Zinc_Weathered_001.tres": {
+      "relative_source": "work/glenwick-cold-native/short/MAT_URB_Zinc_Weathered_001.tres",
+      "sha256": "4357c0e5cbd25a7a6752c4b37112a5ff2fde9e9dfb556e2e12a3af541c9edf66",
+      "bytes": 968,
+      "existing_custody_ref": "Existing exact ordinary zinc material Git blob 6602e54fb531d61cc74016aa72f548403a191221"
+    },
+    "wickmarsh/MAT_URB_WickmarshCastFace.tres": {
+      "relative_source": "source/D-ROAD-005/recovery-r1/production/MAT_URB_WickmarshCastFace.tres",
+      "sha256": "dd47f98af700e56843a5862930d866abc2ee23c6bf6c9b059b7de3d29845d2c6",
+      "bytes": 772,
+      "existing_custody_ref": "libfile_902a9d726840819197093110e6fe4045 R1"
+    },
+    "wickmarsh/MAT_URB_WickmarshDarkBed.tres": {
+      "relative_source": "source/D-ROAD-005/recovery-r1/production/MAT_URB_WickmarshDarkBed.tres",
+      "sha256": "3f1b80a33e5916c6fe66e63591f0ad9aa7cbfcdac23c20dbe496475f8e36de41",
+      "bytes": 792,
+      "existing_custody_ref": "libfile_902a9d726840819197093110e6fe4045 R1"
+    },
+    "wickmarsh/PF_URB_Wickmarsh_Street_Gutter.tscn": {
+      "relative_source": "source/D-ROAD-005/recovery-r1/production/PF_URB_Wickmarsh_Street_Gutter.tscn",
+      "sha256": "8935b354460149e666ca806f91decac85ad1a6129d1f62627fd9c33891804d2d",
+      "bytes": 94294,
+      "existing_custody_ref": "libfile_902a9d726840819197093110e6fe4045 R1"
+    },
+    "wickmarsh/Wickmarsh-Far.glb": {
+      "relative_source": "source/D-ROAD-005/recovery-r1/production/Wickmarsh-Far.glb",
+      "sha256": "d26d5086395e0d5a4233c091833526cdf9632e522fb79f6568ec314ca59d33df",
+      "bytes": 304520,
+      "existing_custody_ref": "libfile_902a9d726840819197093110e6fe4045 R1"
+    },
+    "wickmarsh/Wickmarsh-Near.glb": {
+      "relative_source": "source/D-ROAD-005/recovery-r1/production/Wickmarsh-Near.glb",
+      "sha256": "e3c7ec3bc9e2380367f7bf10f7b93fbdeef015ce0ca962f67c109b658dc67fa1",
+      "bytes": 1193584,
+      "existing_custody_ref": "libfile_902a9d726840819197093110e6fe4045 R1"
+    },
+    "wickmarsh/Wickmarsh.gd": {
+      "relative_source": "source/D-ROAD-005/recovery-r1/production/Wickmarsh.gd",
+      "sha256": "5f6f889bf2051c3b3cdbd542b4067688a259c1abd16a1e0d2c70b3f6d378b215",
+      "bytes": 1166,
+      "existing_custody_ref": "libfile_902a9d726840819197093110e6fe4045 R1"
+    },
+    "wickmarsh/physical-source-register.json": {
+      "relative_source": "source/D-ROAD-005/recovery-r1/production/physical-source-register.json",
+      "sha256": "5d2f5edd437f891e9032f7ad5259ef26b09355a8a4ce6fab80ba08394363d198",
+      "bytes": 2096,
+      "existing_custody_ref": "libfile_902a9d726840819197093110e6fe4045 R1"
+    },
+    "wickmarsh/physics-registration.json": {
+      "relative_source": "source/D-ROAD-005/recovery-r1/production/physics-registration.json",
+      "sha256": "91db61cb9934597c27f095663763e1555a426de3f3288098a7a355b9b75b1924",
+      "bytes": 44628,
+      "existing_custody_ref": "libfile_902a9d726840819197093110e6fe4045 R1"
+    },
+    "wickmarsh-settled/Far-wetted-reference-triangle-ids.json": {
+      "relative_source": "source/D-ROAD-005/r2-primary-dish/production/Far-wetted-reference-triangle-ids.json",
+      "sha256": "179bbaae71c957a203c03250526fb98ad1d4a81284392c4b150a610e7f940e6f",
+      "bytes": 484,
+      "existing_custody_ref": "Wickmarsh R2 exact held source custody"
+    },
+    "wickmarsh-settled/MAT_URB_WickmarshRetainedFilm.tres": {
+      "relative_source": "source/D-ROAD-005/r2-primary-dish/production/MAT_URB_WickmarshRetainedFilm.tres",
+      "sha256": "86f0d6bdbede6354af2a9482a9e47715bb5c552517d8678bd0e152f4116a7396",
+      "bytes": 193,
+      "existing_custody_ref": "Wickmarsh R2 exact held source custody"
+    },
+    "wickmarsh-settled/Near-wetted-reference-triangle-ids.json": {
+      "relative_source": "source/D-ROAD-005/r2-primary-dish/production/Near-wetted-reference-triangle-ids.json",
+      "sha256": "8883452d4ae37f7b5f7a926537bfd63826ff0b05cc8a6d8e5540eb2e4f8a08fe",
+      "bytes": 2793,
+      "existing_custody_ref": "Wickmarsh R2 exact held source custody"
+    },
+    "wickmarsh-settled/PF_URB_Wickmarsh_Settled_Gutter.tscn": {
+      "relative_source": "source/D-ROAD-005/r2-primary-dish/production/PF_URB_Wickmarsh_Settled_Gutter.tscn",
+      "sha256": "7524347395f11e7e87d33f00fc704ed7ef575f7f5d831d3747971a58f9c57862",
+      "bytes": 310,
+      "existing_custody_ref": "Wickmarsh R2 exact held source custody"
+    },
+    "wickmarsh-settled/R2-basin-registration.json": {
+      "relative_source": "source/D-ROAD-005/r2-primary-dish/production/R2-basin-registration.json",
+      "sha256": "64f3d15f0c1e97dce9a0128d6180ac05ba82305588af4044d0a6445abae4137f",
+      "bytes": 2256,
+      "existing_custody_ref": "Wickmarsh R2 exact held source custody"
+    },
+    "wickmarsh-settled/WickmarshRecoveryBasin-Far.glb": {
+      "relative_source": "source/D-ROAD-005/r2-primary-dish/production/WickmarshRecoveryBasin-Far.glb",
+      "sha256": "d901f491b38f734d56474f1033c35f01633d318626afb6d948069a83b2645d71",
+      "bytes": 61092,
+      "existing_custody_ref": "Wickmarsh R2 exact held source custody"
+    },
+    "wickmarsh-settled/WickmarshRecoveryBasin-Near.glb": {
+      "relative_source": "source/D-ROAD-005/r2-primary-dish/production/WickmarshRecoveryBasin-Near.glb",
+      "sha256": "ca6f94b19eb255184227791358ec7c6cf32009cb3e9020ea9b40c4c75a4993f8",
+      "bytes": 209364,
+      "existing_custody_ref": "Wickmarsh R2 exact held source custody"
+    },
+    "wickmarsh-settled/WickmarshRetained.gd": {
+      "relative_source": "source/D-ROAD-005/r2-primary-dish/production/WickmarshRetained.gd",
+      "sha256": "37b6c5a7134fb36f5b4d9670e6b2b1da036b7a398e94e469b2fd8b772d300e48",
+      "bytes": 1978,
+      "existing_custody_ref": "Wickmarsh R2 exact held source custody"
+    },
+    "glenwick/Glenwick-Far.glb": {
+      "relative_source": "source/D-GRATE-003/r1-glenwick/production/Glenwick-Far.glb",
+      "sha256": "2a7d5dcaa45cb6bd45eb98df3b25dc89db108346acfcf2b89d70354327a9659e",
+      "bytes": 321972,
+      "existing_custody_ref": "libfile_c3d7b61105588191ba2de621454a027b / exact Glenwick receipt"
+    },
+    "glenwick/Glenwick-Near.glb": {
+      "relative_source": "source/D-GRATE-003/r1-glenwick/production/Glenwick-Near.glb",
+      "sha256": "bc1b042c5af047dd21e807f1334e71aff26d72e3682fa1ad97f4d41278eb1bbb",
+      "bytes": 838984,
+      "existing_custody_ref": "libfile_c3d7b61105588191ba2de621454a027b / exact Glenwick receipt"
+    },
+    "glenwick/Glenwick-physical-register.json": {
+      "relative_source": "source/D-GRATE-003/r1-glenwick/production/Glenwick-physical-register.json",
+      "sha256": "87699087a180aabe30f22a937fee958eaed14659f89ca84939ace70d9d229449",
+      "bytes": 14721,
+      "existing_custody_ref": "libfile_c3d7b61105588191ba2de621454a027b / exact Glenwick receipt"
+    },
+    "glenwick/PF_URB_Glenwick_TransverseGrille.tscn": {
+      "relative_source": "source/D-GRATE-003/r1-glenwick/production/PF_URB_Glenwick_TransverseGrille.tscn",
+      "sha256": "eca9a35acfa0b32e59d2329c73db97b5503882b466adb4c7995de07a1cd835cc",
+      "bytes": 810,
+      "existing_custody_ref": "libfile_c3d7b61105588191ba2de621454a027b / exact Glenwick receipt"
+    },
+    "glenwick/glenwick_lod.gd": {
+      "relative_source": "source/D-GRATE-003/r1-glenwick/production/glenwick_lod.gd",
+      "sha256": "dc840a686f37edda7c36977acbcc073ae37f855ab67b69864661da981397225a",
+      "bytes": 760,
+      "existing_custody_ref": "libfile_c3d7b61105588191ba2de621454a027b / exact Glenwick receipt"
+    },
+    "marshfold/Marshfold-Far.glb": {
+      "relative_source": "source/D-CONCRETE_BARRIER-003/r1-marshfold/production/Marshfold-Far.glb",
+      "sha256": "c57690384c581e6fae74d6fc974d3aff9c706a86c719df00c2a873289175f217",
+      "bytes": 53952,
+      "existing_custody_ref": "libfile_0bec91672098819192aa5dc2ac4980d5 exact Marshfold source"
+    },
+    "marshfold/Marshfold-Near.glb": {
+      "relative_source": "source/D-CONCRETE_BARRIER-003/r1-marshfold/production/Marshfold-Near.glb",
+      "sha256": "fdbb68ce8ef7a42d74b1a7bd3370159cc6f001f2aa7d2704912467edeb694ba5",
+      "bytes": 116760,
+      "existing_custody_ref": "libfile_0bec91672098819192aa5dc2ac4980d5 exact Marshfold source"
+    },
+    "marshfold/Marshfold-physical-register.json": {
+      "relative_source": "source/D-CONCRETE_BARRIER-003/r1-marshfold/production/Marshfold-physical-register.json",
+      "sha256": "90d39cdf0c7e998332dc3082cc5048f27a4f0734f844d4762b992acc16def4ff",
+      "bytes": 3479,
+      "existing_custody_ref": "libfile_0bec91672098819192aa5dc2ac4980d5 exact Marshfold source"
+    },
+    "marshfold/Marshfold_Concrete_Local.tres": {
+      "relative_source": "source/D-CONCRETE_BARRIER-003/r1-marshfold/production/Marshfold_Concrete_Local.tres",
+      "sha256": "fecadc538b77aac8f1d69019e0b2cac314335a0656871e602df604a5c2634d90",
+      "bytes": 754,
+      "existing_custody_ref": "libfile_0bec91672098819192aa5dc2ac4980d5 exact Marshfold source"
+    },
+    "marshfold/PF_URB_MarshfoldCurvedCivicEdging.tscn": {
+      "relative_source": "source/D-CONCRETE_BARRIER-003/r1-marshfold/production/PF_URB_MarshfoldCurvedCivicEdging.tscn",
+      "sha256": "e4a9666a747c554e5a7a3af10e22e58fd2e8d0db6773ee08e00c8371c29679fd",
+      "bytes": 709,
+      "existing_custody_ref": "libfile_0bec91672098819192aa5dc2ac4980d5 exact Marshfold source"
+    },
+    "marshfold/marshfold_lod.gd": {
+      "relative_source": "source/D-CONCRETE_BARRIER-003/r1-marshfold/production/marshfold_lod.gd",
+      "sha256": "f5003ad2865798d3b419e975bcd4795233dcaf4ccfd6bfbb88db7d262c7da759",
+      "bytes": 723,
+      "existing_custody_ref": "libfile_0bec91672098819192aa5dc2ac4980d5 exact Marshfold source"
+    }
+  }
+}

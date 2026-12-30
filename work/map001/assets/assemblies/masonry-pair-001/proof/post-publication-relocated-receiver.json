@@ -1,0 +1,601 @@
+{
+  "actual_mixed_lod_pairs": {
+    "Far/Far": {
+      "before_polygon_intersections": 0,
+      "moved_polygon_intersections": 1,
+      "restored_polygon_intersections": 0,
+      "separation_lower_bound_mm": 21.7284560203552
+    },
+    "Far/Near": {
+      "before_polygon_intersections": 0,
+      "moved_polygon_intersections": 1,
+      "restored_polygon_intersections": 0,
+      "separation_lower_bound_mm": 21.7285752296448
+    },
+    "Near/Far": {
+      "before_polygon_intersections": 0,
+      "moved_polygon_intersections": 1,
+      "restored_polygon_intersections": 0,
+      "separation_lower_bound_mm": 21.6564536094666
+    },
+    "Near/Near": {
+      "before_polygon_intersections": 0,
+      "moved_polygon_intersections": 1,
+      "restored_polygon_intersections": 0,
+      "separation_lower_bound_mm": 21.6565728187561
+    }
+  },
+  "checks": [
+    {
+      "name": "actual original PackedScene loads",
+      "pass": true
+    },
+    {
+      "name": "actual support fixture contains exactly two nonblocking original components and explicitly no baseline count",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner original source scene exact native path",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner true authored transform/rotation and unit scale",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner original native two LOD no collider",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner exact original material path and bindings",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner BaseColor actual original native texture binding",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner BaseColor decoded native exact original texture pixel bytes",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner NormalGL actual original native texture binding",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner NormalGL decoded native exact original texture pixel bytes",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner Roughness actual original native texture binding",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner Roughness decoded native exact original texture pixel bytes",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner AO actual original native texture binding",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner AO decoded native exact original texture pixel bytes",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner Near original actual triangle body path and count",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner Near original native LOD thresholds",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner Near actual UV/normal arrays complete",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner Near original imported actual finite unit normals and UV",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner Near all actual geometry vertices safely supported by grade, no missing floor or penetration",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner Near actual moved native physical contact classification 0.0mm",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner Near actual moved native physical contact classification 4.0mm",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner Near actual moved native physical contact classification -2.0mm",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner Near actual moved native physical contact classification 0.0mm",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner Far original actual triangle body path and count",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner Far original native LOD thresholds",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner Far actual UV/normal arrays complete",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner Far original imported actual finite unit normals and UV",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner Far all actual geometry vertices safely supported by grade, no missing floor or penetration",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner Far actual moved native physical contact classification 0.0mm",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner Far actual moved native physical contact classification 4.0mm",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner Far actual moved native physical contact classification -2.0mm",
+      "pass": true
+    },
+    {
+      "name": "PrecastCorner Far actual moved native physical contact classification 0.0mm",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner original source scene exact native path",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner true authored transform/rotation and unit scale",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner original native two LOD no collider",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner exact original material path and bindings",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner BaseColor actual original native texture binding",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner BaseColor decoded native exact original texture pixel bytes",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner NormalGL actual original native texture binding",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner NormalGL decoded native exact original texture pixel bytes",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner Roughness actual original native texture binding",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner Roughness decoded native exact original texture pixel bytes",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner AO actual original native texture binding",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner AO decoded native exact original texture pixel bytes",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner Near original actual triangle body path and count",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner Near original native LOD thresholds",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner Near actual UV/normal arrays complete",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner Near original imported actual finite unit normals and UV",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner Near all actual geometry vertices safely supported by grade, no missing floor or penetration",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner Near actual moved native physical contact classification 0.0mm",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner Near actual moved native physical contact classification 4.0mm",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner Near actual moved native physical contact classification -2.0mm",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner Near actual moved native physical contact classification 0.0mm",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner Far original actual triangle body path and count",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner Far original native LOD thresholds",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner Far actual UV/normal arrays complete",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner Far original imported actual finite unit normals and UV",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner Far all actual geometry vertices safely supported by grade, no missing floor or penetration",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner Far actual moved native physical contact classification 0.0mm",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner Far actual moved native physical contact classification 4.0mm",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner Far actual moved native physical contact classification -2.0mm",
+      "pass": true
+    },
+    {
+      "name": "ClayCorner Far actual moved native physical contact classification 0.0mm",
+      "pass": true
+    },
+    {
+      "name": "Near/Near actual mixed LOD projected original mesh bodies separated",
+      "pass": true
+    },
+    {
+      "name": "Near/Near physically moved original subtree gives overlap wrong control",
+      "pass": true
+    },
+    {
+      "name": "Near/Near restored original mixed LOD source separated",
+      "pass": true
+    },
+    {
+      "name": "Near/Far actual mixed LOD projected original mesh bodies separated",
+      "pass": true
+    },
+    {
+      "name": "Near/Far physically moved original subtree gives overlap wrong control",
+      "pass": true
+    },
+    {
+      "name": "Near/Far restored original mixed LOD source separated",
+      "pass": true
+    },
+    {
+      "name": "Far/Near actual mixed LOD projected original mesh bodies separated",
+      "pass": true
+    },
+    {
+      "name": "Far/Near physically moved original subtree gives overlap wrong control",
+      "pass": true
+    },
+    {
+      "name": "Far/Near restored original mixed LOD source separated",
+      "pass": true
+    },
+    {
+      "name": "Far/Far actual mixed LOD projected original mesh bodies separated",
+      "pass": true
+    },
+    {
+      "name": "Far/Far physically moved original subtree gives overlap wrong control",
+      "pass": true
+    },
+    {
+      "name": "Far/Far restored original mixed LOD source separated",
+      "pass": true
+    }
+  ],
+  "count": 74,
+  "engine": "4.8-stable (official)",
+  "failed": [],
+  "new_baseline_count": 0,
+  "original_native_components": {
+    "ClayCorner": {
+      "actual_meshes": {
+        "Far": {
+          "actual_foot_vertices": 171,
+          "actual_native_move_control": [
+            {
+              "lifted": 0,
+              "miss": 0,
+              "offset_mm": 0.0,
+              "sunk": 0,
+              "supported": 171
+            },
+            {
+              "lifted": 171,
+              "miss": 0,
+              "offset_mm": 4.0,
+              "sunk": 0,
+              "supported": 0
+            },
+            {
+              "lifted": 0,
+              "miss": 0,
+              "offset_mm": -2.0,
+              "sunk": 171,
+              "supported": 0
+            },
+            {
+              "lifted": 0,
+              "miss": 0,
+              "offset_mm": 0.0,
+              "sunk": 0,
+              "supported": 171
+            }
+          ],
+          "actual_unique_vertices": 1930,
+          "floor_clearance_range_mm": [
+            -7.45058059692383e-06,
+            25.9000062942505
+          ],
+          "grade_misses": 0,
+          "triangles": 3856,
+          "under": 0
+        },
+        "Near": {
+          "actual_foot_vertices": 664,
+          "actual_native_move_control": [
+            {
+              "lifted": 0,
+              "miss": 0,
+              "offset_mm": 0.0,
+              "sunk": 0,
+              "supported": 664
+            },
+            {
+              "lifted": 664,
+              "miss": 0,
+              "offset_mm": 4.0,
+              "sunk": 0,
+              "supported": 0
+            },
+            {
+              "lifted": 0,
+              "miss": 0,
+              "offset_mm": -2.0,
+              "sunk": 664,
+              "supported": 0
+            },
+            {
+              "lifted": 0,
+              "miss": 0,
+              "offset_mm": 0.0,
+              "sunk": 0,
+              "supported": 664
+            }
+          ],
+          "actual_unique_vertices": 6194,
+          "floor_clearance_range_mm": [
+            -7.45058059692383e-06,
+            25.9000062942505
+          ],
+          "grade_misses": 0,
+          "triangles": 12384,
+          "under": 0
+        }
+      },
+      "actual_original_imported_PBR_texture_body_pixels": {
+        "AO": {
+          "exact_rgba8": true,
+          "height": 1024,
+          "imported_rgba8_sha256": "6df7e2c923f745eafc9e2f8f625a63b4cc159bf0f55d3ed7665d2d7a7c8e00fa",
+          "raw_rgba8_sha256": "6df7e2c923f745eafc9e2f8f625a63b4cc159bf0f55d3ed7665d2d7a7c8e00fa",
+          "width": 1024
+        },
+        "BaseColor": {
+          "exact_rgba8": true,
+          "height": 1024,
+          "imported_rgba8_sha256": "f23de029f9201af04fe64c929b3c8f5fa076611ef98130cc6382a132bfe3b158",
+          "raw_rgba8_sha256": "f23de029f9201af04fe64c929b3c8f5fa076611ef98130cc6382a132bfe3b158",
+          "width": 1024
+        },
+        "NormalGL": {
+          "exact_rgba8": true,
+          "height": 1024,
+          "imported_rgba8_sha256": "164b9df12a9aa3407ad2692f18475bc80efb73f5564e49f8077c24ceb596986c",
+          "raw_rgba8_sha256": "164b9df12a9aa3407ad2692f18475bc80efb73f5564e49f8077c24ceb596986c",
+          "width": 1024
+        },
+        "Roughness": {
+          "exact_rgba8": true,
+          "height": 1024,
+          "imported_rgba8_sha256": "822f9676e39cc1361968bd4ea13a60439dd7c8a5f3a26516446e55de47620518",
+          "raw_rgba8_sha256": "822f9676e39cc1361968bd4ea13a60439dd7c8a5f3a26516446e55de47620518",
+          "width": 1024
+        }
+      },
+      "native_material_path": "res://independent/moved/hierarchy/assets/04/F-BRICK-005/r2/production/materials/MAT_URB_Kilnmere_Clay.tres"
+    },
+    "PrecastCorner": {
+      "actual_meshes": {
+        "Far": {
+          "actual_foot_vertices": 253,
+          "actual_native_move_control": [
+            {
+              "lifted": 0,
+              "miss": 0,
+              "offset_mm": 0.0,
+              "sunk": 0,
+              "supported": 253
+            },
+            {
+              "lifted": 253,
+              "miss": 0,
+              "offset_mm": 4.0,
+              "sunk": 0,
+              "supported": 0
+            },
+            {
+              "lifted": 0,
+              "miss": 0,
+              "offset_mm": -2.0,
+              "sunk": 253,
+              "supported": 0
+            },
+            {
+              "lifted": 0,
+              "miss": 0,
+              "offset_mm": 0.0,
+              "sunk": 0,
+              "supported": 253
+            }
+          ],
+          "actual_unique_vertices": 1930,
+          "floor_clearance_range_mm": [
+            -7.45058059692383e-06,
+            36.14541888237
+          ],
+          "grade_misses": 0,
+          "triangles": 3856,
+          "under": 0
+        },
+        "Near": {
+          "actual_foot_vertices": 945,
+          "actual_native_move_control": [
+            {
+              "lifted": 0,
+              "miss": 0,
+              "offset_mm": 0.0,
+              "sunk": 0,
+              "supported": 945
+            },
+            {
+              "lifted": 945,
+              "miss": 0,
+              "offset_mm": 4.0,
+              "sunk": 0,
+              "supported": 0
+            },
+            {
+              "lifted": 0,
+              "miss": 0,
+              "offset_mm": -2.0,
+              "sunk": 945,
+              "supported": 0
+            },
+            {
+              "lifted": 0,
+              "miss": 0,
+              "offset_mm": 0.0,
+              "sunk": 0,
+              "supported": 945
+            }
+          ],
+          "actual_unique_vertices": 6194,
+          "floor_clearance_range_mm": [
+            -7.45058059692383e-06,
+            36.1524969339371
+          ],
+          "grade_misses": 0,
+          "triangles": 12384,
+          "under": 0
+        }
+      },
+      "actual_original_imported_PBR_texture_body_pixels": {
+        "AO": {
+          "exact_rgba8": true,
+          "height": 1024,
+          "imported_rgba8_sha256": "4572468d8f379e498a84a8779fe2e2c060e4727e317857b468ca6f7cce290683",
+          "raw_rgba8_sha256": "4572468d8f379e498a84a8779fe2e2c060e4727e317857b468ca6f7cce290683",
+          "width": 1024
+        },
+        "BaseColor": {
+          "exact_rgba8": true,
+          "height": 1024,
+          "imported_rgba8_sha256": "72128cb7d2575858a4be15d0c2de59e604b0aa3a7bfa097091d7738b9106a26b",
+          "raw_rgba8_sha256": "72128cb7d2575858a4be15d0c2de59e604b0aa3a7bfa097091d7738b9106a26b",
+          "width": 1024
+        },
+        "NormalGL": {
+          "exact_rgba8": true,
+          "height": 1024,
+          "imported_rgba8_sha256": "cc73f5285a7fa286a6e550f3de999685285c5bb0d9119e51b60ed5f386488e7a",
+          "raw_rgba8_sha256": "cc73f5285a7fa286a6e550f3de999685285c5bb0d9119e51b60ed5f386488e7a",
+          "width": 1024
+        },
+        "Roughness": {
+          "exact_rgba8": true,
+          "height": 1024,
+          "imported_rgba8_sha256": "3460f2c3408109b1026a8ac30e0b14e714b713a9bffd7548bd74cce55a4ca9dd",
+          "raw_rgba8_sha256": "3460f2c3408109b1026a8ac30e0b14e714b713a9bffd7548bd74cce55a4ca9dd",
+          "width": 1024
+        }
+      },
+      "native_material_path": "res://independent/moved/hierarchy/assets/04/F-CONCRETE-004/r3/production/materials/MAT_URB_Veynor_Precast.tres"
+    }
+  },
+  "original_receiver": true,
+  "source": "Exact original archived bytes, actual native headless Godot 4.8 source texture+mesh import, original real sidewalk or grade reference and explicit negative controls. No graphical performance or art approval.",
+  "support_id": "MAP001-SUPPORT-MASONRY-PAIR-001",
+  "world_aabb_m": {
+    "max": [
+      1.7600177526474,
+      0.136152505874634,
+      -1.43757200241089
+    ],
+    "min": [
+      1.52597630023956,
+      0.100000001490116,
+      -1.63660562038422
+    ]
+  },
+  "staged_original_source_runtime_bodies_sha256": {
+    "work/map001/assets/04/F-CONCRETE-004/r3/production/F-CONCRETE-004.tscn": "571875c23c869a16eeebdf2db4ed68a1308f67c007fdca05f3f780c53a5557b1",
+    "work/map001/assets/04/F-CONCRETE-004/r3/production/maps/Veynor_AO.png": "f1568cef3559d1ff81ac14e735b2b8de4b33f0c6ac25ec8db2bff32dee588443",
+    "work/map001/assets/04/F-CONCRETE-004/r3/production/maps/Veynor_BaseColor.png": "7fed1b9e7cf49520e94e1eceed7462ffd2de0cc1f6e0f8f6837f0f13f4b2573c",
+    "work/map001/assets/04/F-CONCRETE-004/r3/production/maps/Veynor_NormalGL.png": "c140410bc7c7a2fe7e08c9d039a884acf2210a1e7e6bd553b9be2e284f15d6b6",
+    "work/map001/assets/04/F-CONCRETE-004/r3/production/maps/Veynor_Roughness.png": "2ae18b0e44741c1d9fafcaadaba507cb7e06d97fa9ad33fce4d091c9485dc55f",
+    "work/map001/assets/04/F-CONCRETE-004/r3/production/materials/MAT_URB_Veynor_Precast.tres": "02ecf9d6da6d96a914fffdb446a13c06f5672f8f2c4dc33e513cb41acfc8f0b0",
+    "work/map001/assets/04/F-CONCRETE-004/r3/production/meshes/SM_URB_Veynor_Far.obj": "5a7f56062d2ed081964556279927d9fd21e6131200b906ba672e6be52de38b8c",
+    "work/map001/assets/04/F-CONCRETE-004/r3/production/meshes/SM_URB_Veynor_Near.obj": "06e7c1a2869f52729cb2d243280a80c70a72e030e3d8bb5df30f843dbc31f5e5",
+    "work/map001/assets/04/F-BRICK-005/r2/production/F-BRICK-005.tscn": "f2718a6b3cbb433360f3ffd8277f39202c4092ee60f1d465b984d98f1df86b73",
+    "work/map001/assets/04/F-BRICK-005/r2/production/maps/Kilnmere_AO.png": "cdc0476fd5493e771741af89bad521adc3efb22dffc064715892edd276c5cd31",
+    "work/map001/assets/04/F-BRICK-005/r2/production/maps/Kilnmere_BaseColor.png": "78c678d6509ae0a87c627984f2c7c59af60afd2f7c2f73e40f4f82a394539a05",
+    "work/map001/assets/04/F-BRICK-005/r2/production/maps/Kilnmere_NormalGL.png": "26d54eb3d1fb552e0c3359348bd53a469b303210f027ba3bfc03a83f2d8e49c1",
+    "work/map001/assets/04/F-BRICK-005/r2/production/maps/Kilnmere_Roughness.png": "df4a9504c0e5fe1b8e58c85a207dfe24799339ac4b6b9bc9be698a8befd7c1b7",
+    "work/map001/assets/04/F-BRICK-005/r2/production/materials/MAT_URB_Kilnmere_Clay.tres": "64a136089abca7fcc033c09663f58855c94e579a4b67fdbb684ec8070c0884a1",
+    "work/map001/assets/04/F-BRICK-005/r2/production/meshes/SM_URB_Kilnmere_Far.obj": "d606cbc9ff95f70013caf5a7c70b097df8bcc484a5fea5c74f307c5d13fe30df",
+    "work/map001/assets/04/F-BRICK-005/r2/production/meshes/SM_URB_Kilnmere_Near.obj": "c80544aedfb80e844c8eccfde380c74e141e7dbe848ed4ff125bc143099f9311"
+  },
+  "post_publication_snapshot": "900092202ec0fa20e7a3eb1abed85dad6cb6ef4d",
+  "source_scope": "Actual published matching 26 original bodies only; authoring HeightSource16 PNGs deliberately absent; this proves runtime closure, not private-source/editor reconstruction availability."
+}

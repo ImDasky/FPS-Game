@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="../../../04/F-CONCRETE-004/r3/production/F-CONCRETE-004.tscn" id="1"]
+
+[ext_resource type="PackedScene" path="../../../04/F-BRICK-005/r2/production/F-BRICK-005.tscn" id="2"]
+
+[node name="Map001SupplementaryMasonryPair" type="Node3D"]
+
+metadata/support_id = "MAP001-SUPPORT-MASONRY-PAIR-001"
+
+metadata/counts_toward_baseline = false
+
+metadata/use = "Original archived held source pair; only reusable decoration placement fixture, grade pivot zero; no new mesh, texture, collider, or gameplay. Not integrated."
+
+[node name="PrecastCorner" parent="." instance=ExtResource("1")]
+
+transform = Transform3D(0.9510565163, 0.0000000000, 0.3090169944, 0.0000000000, 1.0000000000, 0.0000000000, -0.3090169944, 0.0000000000, 0.9510565163, -0.0250000000, 0.0000000000, -0.0250000000)
+
+[node name="ClayCorner" parent="." instance=ExtResource("2")]
+
+transform = Transform3D(0.7880107536, 0.0000000000, -0.6156614753, 0.0000000000, 1.0000000000, 0.0000000000, 0.6156614753, 0.0000000000, 0.7880107536, 0.0520000000, 0.0000000000, 0.0640000000)
