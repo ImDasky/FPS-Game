@@ -3690,7 +3690,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "REVISION_REQUIRED",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -3709,9 +3709,52 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:46Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "454/454 primary native twice,24/24 direct indexed contacts after actual A007 pull moved50mm off recessed seam. Original two real stem gaps preserved. Strict secondary native ray16/36 remains unresolved across family; primary result not sufficient. A007 explicitly active r11, others r1. Original controller routes grounded and static closed leaf negatives. Exact source checkpoint 6bbb6ef61f4bb9f7b4a75635a75b53411fc91344"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-DOOR_FRAME-006/r1-first-pass-alderfordtransomedcommercialportal/native/COL_URB_AlderfordTransomedCommercialPortalFrame_006.tres",
+      "work/map001/assets/01/A-DOOR_FRAME-006/r1-first-pass-alderfordtransomedcommercialportal/native/COL_URB_AlderfordTransomedCommercialPortalGlass_006.tres",
+      "work/map001/assets/01/A-DOOR_FRAME-006/r1-first-pass-alderfordtransomedcommercialportal/native/COL_URB_AlderfordTransomedCommercialPortalTransom_006.tres",
+      "work/map001/assets/01/A-DOOR_FRAME-006/r1-first-pass-alderfordtransomedcommercialportal/native/PF_URB_AlderfordTransomedCommercialPortal_006.tscn",
+      "work/map001/assets/01/A-DOOR_FRAME-006/r1-first-pass-alderfordtransomedcommercialportal/native/SM_URB_AlderfordTransomedCommercialPortalFrame_006.obj",
+      "work/map001/assets/01/A-DOOR_FRAME-006/r1-first-pass-alderfordtransomedcommercialportal/native/SM_URB_AlderfordTransomedCommercialPortalGaskets_006.obj",
+      "work/map001/assets/01/A-DOOR_FRAME-006/r1-first-pass-alderfordtransomedcommercialportal/native/SM_URB_AlderfordTransomedCommercialPortalGlass_006.obj",
+      "work/map001/assets/01/A-DOOR_FRAME-006/r1-first-pass-alderfordtransomedcommercialportal/native/SM_URB_AlderfordTransomedCommercialPortalTransom_006.obj",
+      "work/map001/assets/01/A-DOOR_FRAME-006/r1-first-pass-alderfordtransomedcommercialportal/native/geometry.json",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/fixtures/PF_DoorCompletionActualReceiver.tscn",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/fixtures/PF_DoorCompletionActualReceiverR11.tscn",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/fixtures/build_native_collision.gd",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/fixtures/export_actual_door_contact_triangles.gd",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/fixtures/probe_actual_glazing_and_pull_seats.gd",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/fixtures/probe_actual_r11_glazing_and_pull_seats.gd",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/fixtures/verify_door_completion_native.gd",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/fixtures/verify_door_completion_r11_native.gd",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/build_door_completion.py",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/direct_actual_contact_proof.py",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/door-completion-recipe.json",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/exact-existing-source-lock.json",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/finalize_door_completion.py",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/protect_initial_and_correct_pull_placement.py",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/set_door_completion_exact_importer.py",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/set_door_r11_exact_importer.py",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/stage_door_completion.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-DOOR_FRAME-006/r1-first-pass-alderfordtransomedcommercialportal/native/COL_URB_AlderfordTransomedCommercialPortalFrame_006.tres",
+      "work/map001/assets/01/A-DOOR_FRAME-006/r1-first-pass-alderfordtransomedcommercialportal/native/COL_URB_AlderfordTransomedCommercialPortalGlass_006.tres",
+      "work/map001/assets/01/A-DOOR_FRAME-006/r1-first-pass-alderfordtransomedcommercialportal/native/COL_URB_AlderfordTransomedCommercialPortalTransom_006.tres",
+      "work/map001/assets/01/A-DOOR_FRAME-006/r1-first-pass-alderfordtransomedcommercialportal/native/PF_URB_AlderfordTransomedCommercialPortal_006.tscn",
+      "work/map001/assets/01/A-DOOR_FRAME-006/r1-first-pass-alderfordtransomedcommercialportal/native/SM_URB_AlderfordTransomedCommercialPortalFrame_006.obj",
+      "work/map001/assets/01/A-DOOR_FRAME-006/r1-first-pass-alderfordtransomedcommercialportal/native/SM_URB_AlderfordTransomedCommercialPortalGaskets_006.obj",
+      "work/map001/assets/01/A-DOOR_FRAME-006/r1-first-pass-alderfordtransomedcommercialportal/native/SM_URB_AlderfordTransomedCommercialPortalGlass_006.obj",
+      "work/map001/assets/01/A-DOOR_FRAME-006/r1-first-pass-alderfordtransomedcommercialportal/native/SM_URB_AlderfordTransomedCommercialPortalTransom_006.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -3722,13 +3765,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_STRICT_FAILURE_RETAINED",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "6bbb6ef61f4bb9f7b4a75635a75b53411fc91344",
+    "licensing_provenance": "Exact original receiver, original decorative pull source, authentic stock role; distinct transom frame, beveled board leaf and glazed kick leaf.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "6bbb6ef61f4bb9f7b4a75635a75b53411fc91344",
+      "validation_proof": "work/map001/supplemental/architecture/door-completion-pilot-001/checks/native-family-a.json",
+      "actual_scope": "454/454 primary native twice,24/24 direct indexed contacts after actual A007 pull moved50mm off recessed seam. Original two real stem gaps preserved. Strict secondary native ray16/36 remains unresolved across family; primary result not sufficient. A007 explicitly active r11, others r1. Original controller routes grounded and static closed leaf negatives.",
+      "final_gate_status": "HELD: actual whole visual, independent rubric, runtime GPU and applicable full acceptance; actual strict failures remain recorded."
+    }
   },
   {
     "id": "A-DOOR-001",
@@ -4302,7 +4352,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "REVISION_REQUIRED",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -4321,9 +4371,46 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:46Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "454/454 primary native twice,24/24 direct indexed contacts after actual A007 pull moved50mm off recessed seam. Original two real stem gaps preserved. Strict secondary native ray16/36 remains unresolved across family; primary result not sufficient. A007 explicitly active r11, others r1. Original controller routes grounded and static closed leaf negatives. Exact source checkpoint 6bbb6ef61f4bb9f7b4a75635a75b53411fc91344"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-DOOR-007/r1-first-pass-wickhurstverticalboardleaf/native/PF_URB_WickhurstVerticalBoardLeaf_007.tscn",
+      "work/map001/assets/01/A-DOOR-007/r1-first-pass-wickhurstverticalboardleaf/native/SM_URB_WickhurstVerticalBoardLeafBoards_007.obj",
+      "work/map001/assets/01/A-DOOR-007/r1-first-pass-wickhurstverticalboardleaf/native/SM_URB_WickhurstVerticalBoardLeafCore_007.obj",
+      "work/map001/assets/01/A-DOOR-007/r1-first-pass-wickhurstverticalboardleaf/native/geometry.json",
+      "work/map001/assets/01/A-DOOR-007/r11-first-pass-wickhurstverticalboardleaf/native/PF_URB_WickhurstVerticalBoardLeaf_007.tscn",
+      "work/map001/assets/01/A-DOOR-007/r11-first-pass-wickhurstverticalboardleaf/native/SM_URB_WickhurstVerticalBoardLeafBoards_007.obj",
+      "work/map001/assets/01/A-DOOR-007/r11-first-pass-wickhurstverticalboardleaf/native/SM_URB_WickhurstVerticalBoardLeafCore_007.obj",
+      "work/map001/assets/01/A-DOOR-007/r11-first-pass-wickhurstverticalboardleaf/native/geometry.json",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/fixtures/PF_DoorCompletionActualReceiver.tscn",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/fixtures/PF_DoorCompletionActualReceiverR11.tscn",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/fixtures/build_native_collision.gd",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/fixtures/export_actual_door_contact_triangles.gd",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/fixtures/probe_actual_glazing_and_pull_seats.gd",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/fixtures/probe_actual_r11_glazing_and_pull_seats.gd",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/fixtures/verify_door_completion_native.gd",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/fixtures/verify_door_completion_r11_native.gd",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/build_door_completion.py",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/direct_actual_contact_proof.py",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/door-completion-recipe.json",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/exact-existing-source-lock.json",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/finalize_door_completion.py",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/protect_initial_and_correct_pull_placement.py",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/set_door_completion_exact_importer.py",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/set_door_r11_exact_importer.py",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/stage_door_completion.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-DOOR-007/r11-first-pass-wickhurstverticalboardleaf/native/PF_URB_WickhurstVerticalBoardLeaf_007.tscn",
+      "work/map001/assets/01/A-DOOR-007/r11-first-pass-wickhurstverticalboardleaf/native/SM_URB_WickhurstVerticalBoardLeafBoards_007.obj",
+      "work/map001/assets/01/A-DOOR-007/r11-first-pass-wickhurstverticalboardleaf/native/SM_URB_WickhurstVerticalBoardLeafCore_007.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -4334,13 +4421,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_STRICT_FAILURE_RETAINED",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "6bbb6ef61f4bb9f7b4a75635a75b53411fc91344",
+    "licensing_provenance": "Exact original receiver, original decorative pull source, authentic stock role; distinct transom frame, beveled board leaf and glazed kick leaf.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "6bbb6ef61f4bb9f7b4a75635a75b53411fc91344",
+      "validation_proof": "work/map001/supplemental/architecture/door-completion-pilot-001/checks/native-family-a.json",
+      "actual_scope": "454/454 primary native twice,24/24 direct indexed contacts after actual A007 pull moved50mm off recessed seam. Original two real stem gaps preserved. Strict secondary native ray16/36 remains unresolved across family; primary result not sufficient. A007 explicitly active r11, others r1. Original controller routes grounded and static closed leaf negatives.",
+      "final_gate_status": "HELD: actual whole visual, independent rubric, runtime GPU and applicable full acceptance; actual strict failures remain recorded."
+    }
   },
   {
     "id": "A-DOOR-008",
@@ -4358,7 +4452,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "REVISION_REQUIRED",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -4377,9 +4471,48 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:46Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "454/454 primary native twice,24/24 direct indexed contacts after actual A007 pull moved50mm off recessed seam. Original two real stem gaps preserved. Strict secondary native ray16/36 remains unresolved across family; primary result not sufficient. A007 explicitly active r11, others r1. Original controller routes grounded and static closed leaf negatives. Exact source checkpoint 6bbb6ef61f4bb9f7b4a75635a75b53411fc91344"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-DOOR-008/r1-first-pass-alderfordfullglazedkickleaf/native/COL_URB_AlderfordFullGlazedKickLeafBody_008.tres",
+      "work/map001/assets/01/A-DOOR-008/r1-first-pass-alderfordfullglazedkickleaf/native/COL_URB_AlderfordFullGlazedKickLeafGlass_008.tres",
+      "work/map001/assets/01/A-DOOR-008/r1-first-pass-alderfordfullglazedkickleaf/native/PF_URB_AlderfordFullGlazedKickLeaf_008.tscn",
+      "work/map001/assets/01/A-DOOR-008/r1-first-pass-alderfordfullglazedkickleaf/native/SM_URB_AlderfordFullGlazedKickLeafBody_008.obj",
+      "work/map001/assets/01/A-DOOR-008/r1-first-pass-alderfordfullglazedkickleaf/native/SM_URB_AlderfordFullGlazedKickLeafGaskets_008.obj",
+      "work/map001/assets/01/A-DOOR-008/r1-first-pass-alderfordfullglazedkickleaf/native/SM_URB_AlderfordFullGlazedKickLeafGlass_008.obj",
+      "work/map001/assets/01/A-DOOR-008/r1-first-pass-alderfordfullglazedkickleaf/native/geometry.json",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/fixtures/PF_DoorCompletionActualReceiver.tscn",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/fixtures/PF_DoorCompletionActualReceiverR11.tscn",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/fixtures/build_native_collision.gd",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/fixtures/export_actual_door_contact_triangles.gd",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/fixtures/probe_actual_glazing_and_pull_seats.gd",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/fixtures/probe_actual_r11_glazing_and_pull_seats.gd",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/fixtures/verify_door_completion_native.gd",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/fixtures/verify_door_completion_r11_native.gd",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/build_door_completion.py",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/direct_actual_contact_proof.py",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/door-completion-recipe.json",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/exact-existing-source-lock.json",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/finalize_door_completion.py",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/protect_initial_and_correct_pull_placement.py",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/set_door_completion_exact_importer.py",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/set_door_r11_exact_importer.py",
+      "work/map001/supplemental/architecture/door-completion-pilot-001/source/stage_door_completion.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-DOOR-008/r1-first-pass-alderfordfullglazedkickleaf/native/COL_URB_AlderfordFullGlazedKickLeafBody_008.tres",
+      "work/map001/assets/01/A-DOOR-008/r1-first-pass-alderfordfullglazedkickleaf/native/COL_URB_AlderfordFullGlazedKickLeafGlass_008.tres",
+      "work/map001/assets/01/A-DOOR-008/r1-first-pass-alderfordfullglazedkickleaf/native/PF_URB_AlderfordFullGlazedKickLeaf_008.tscn",
+      "work/map001/assets/01/A-DOOR-008/r1-first-pass-alderfordfullglazedkickleaf/native/SM_URB_AlderfordFullGlazedKickLeafBody_008.obj",
+      "work/map001/assets/01/A-DOOR-008/r1-first-pass-alderfordfullglazedkickleaf/native/SM_URB_AlderfordFullGlazedKickLeafGaskets_008.obj",
+      "work/map001/assets/01/A-DOOR-008/r1-first-pass-alderfordfullglazedkickleaf/native/SM_URB_AlderfordFullGlazedKickLeafGlass_008.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -4390,13 +4523,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_STRICT_FAILURE_RETAINED",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "6bbb6ef61f4bb9f7b4a75635a75b53411fc91344",
+    "licensing_provenance": "Exact original receiver, original decorative pull source, authentic stock role; distinct transom frame, beveled board leaf and glazed kick leaf.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "6bbb6ef61f4bb9f7b4a75635a75b53411fc91344",
+      "validation_proof": "work/map001/supplemental/architecture/door-completion-pilot-001/checks/native-family-a.json",
+      "actual_scope": "454/454 primary native twice,24/24 direct indexed contacts after actual A007 pull moved50mm off recessed seam. Original two real stem gaps preserved. Strict secondary native ray16/36 remains unresolved across family; primary result not sufficient. A007 explicitly active r11, others r1. Original controller routes grounded and static closed leaf negatives.",
+      "final_gate_status": "HELD: actual whole visual, independent rubric, runtime GPU and applicable full acceptance; actual strict failures remain recorded."
+    }
   },
   {
     "id": "A-FLOOR-001",

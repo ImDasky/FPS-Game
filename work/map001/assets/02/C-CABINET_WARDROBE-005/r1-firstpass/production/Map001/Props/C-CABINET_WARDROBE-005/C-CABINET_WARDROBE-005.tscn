@@ -1,0 +1,41 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-WALL-006/MAT_URB_SeatedCommercialGlass_006.tres" id="m_glass"]
+[ext_resource type="ArrayMesh" path="meshes/SM_MereholtGlazedDisplayCabinet_glass_Near.obj" id="Near_glass"]
+[ext_resource type="ArrayMesh" path="meshes/SM_MereholtGlazedDisplayCabinet_glass_Far.obj" id="Far_glass"]
+[ext_resource type="Material" path="../C-TABLE-003/MAT_SellaWood.tres" id="m_wood"]
+[ext_resource type="ArrayMesh" path="meshes/SM_MereholtGlazedDisplayCabinet_wood_Near.obj" id="Near_wood"]
+[ext_resource type="ArrayMesh" path="meshes/SM_MereholtGlazedDisplayCabinet_wood_Far.obj" id="Far_wood"]
+[sub_resource type="BoxShape3D" id="CaseEnvelope"]
+size = Vector3(0.744000,1.514000,0.358000)
+[sub_resource type="BoxShape3D" id="ShortSoleEnvelope"]
+size = Vector3(0.660000,0.140000,0.330000)
+[node name="MereholtGlazedDisplayCabinet" type="Node3D"]
+metadata/asset_id = "C-CABINET_WARDROBE-005"
+metadata/status = "Original static fixed cupboard art; no working mechanisms; source-first held, not visual/AAA approved."
+[node name="Near_glass" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near_glass")
+material_override = ExtResource("m_glass")
+visibility_range_end = 6.5
+[node name="Near_wood" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near_wood")
+material_override = ExtResource("m_wood")
+visibility_range_end = 6.5
+[node name="Far_glass" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far_glass")
+material_override = ExtResource("m_glass")
+visibility_range_end = 38.0
+visibility_range_begin = 6.5
+[node name="Far_wood" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far_wood")
+material_override = ExtResource("m_wood")
+visibility_range_end = 38.0
+visibility_range_begin = 6.5
+[node name="StaticFurnitureProxy" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="CaseEnvelope" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.000000,0.901000,0.000000)
+shape = SubResource("CaseEnvelope")
+[node name="ShortSoleEnvelope" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.000000,0.070000,0.000000)
+shape = SubResource("ShortSoleEnvelope")

@@ -5449,7 +5449,7 @@
     ],
     "technical_specifications": "Real metric prop; stable source/pivot; physical support and believable construction.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -5468,9 +5468,27 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:46Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "30438/30438 native twice, seven actual hollow vessels and separate annular cradles, true physical depth and floor collision not filled hull. Actual original grade48 mixed and24 native,234 grounded controller frames. 25.15% actual encoded reduction exact source semantics. Exact source checkpoint dc8f29689dcde3dbe8292fbafde5f32f3feae1f1"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/02/B-MARKET_STALL-004/draft-r1/native/PF_URB_FairhavenOpenFloristDisplay.tscn",
+      "work/map001/production/families/CivicFloristStallDraft001/production/native-install-map.json",
+      "work/map001/production/families/CivicFloristStallDraft001/source/exact-live-owner-release-and-brief.json",
+      "work/map001/production/families/CivicFloristStallDraft001/source/exact-source-stock-role-lock.json",
+      "work/map001/production/families/CivicFloristStallDraft001/source/florist_display_stall.gd",
+      "work/map001/production/families/CivicFloristStallDraft001/source/predeclared-native-florist-stall-gates.json",
+      "work/map001/production/families/CivicFloristStallDraft001/tests/probe_actual_florist_grade.gd",
+      "work/map001/production/families/CivicFloristStallDraft001/tests/verify_native_florist_stall.gd"
+    ],
+    "production_paths": [
+      "work/map001/assets/02/B-MARKET_STALL-004/draft-r1/native/PF_URB_FairhavenOpenFloristDisplay.tscn"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -5479,15 +5497,22 @@
     "collision": null,
     "lod": null,
     "destruction_compatibility": null,
-    "producing_agent": "02",
+    "producing_agent": "05",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "dc8f29689dcde3dbe8292fbafde5f32f3feae1f1",
+    "licensing_provenance": "Exact original Zinc/Cast stock and native receiver; source private archive verified, Agent02 released Agent05.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "dc8f29689dcde3dbe8292fbafde5f32f3feae1f1",
+      "validation_proof": "work/map001/production/families/CivicFloristStallDraft001/evidence/actual-native-florist-stall-report.json",
+      "actual_scope": "30438/30438 native twice, seven actual hollow vessels and separate annular cradles, true physical depth and floor collision not filled hull. Actual original grade48 mixed and24 native,234 grounded controller frames. 25.15% actual encoded reduction exact source semantics.",
+      "final_gate_status": "HELD: actual whole visual, independent rubric, runtime GPU and applicable full acceptance; actual strict failures remain recorded."
+    }
   },
   {
     "id": "B-SHOPPING_CART_BICYCLE-001",

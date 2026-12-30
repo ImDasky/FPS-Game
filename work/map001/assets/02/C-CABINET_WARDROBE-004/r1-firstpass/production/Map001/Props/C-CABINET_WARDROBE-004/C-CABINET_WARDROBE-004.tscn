@@ -1,0 +1,29 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="../C-TABLE-003/MAT_SellaWood.tres" id="m_wood"]
+[ext_resource type="ArrayMesh" path="meshes/SM_AlderfoldSlattedSideboard_wood_Near.obj" id="Near_wood"]
+[ext_resource type="ArrayMesh" path="meshes/SM_AlderfoldSlattedSideboard_wood_Far.obj" id="Far_wood"]
+[sub_resource type="BoxShape3D" id="Envelope"]
+size = Vector3(1.130000,0.650000,0.400000)
+[sub_resource type="BoxShape3D" id="PlinthEnvelope"]
+size = Vector3(1.060000,0.130000,0.340000)
+[node name="AlderfoldSlattedSideboard" type="Node3D"]
+metadata/asset_id = "C-CABINET_WARDROBE-004"
+metadata/status = "Original static fixed cupboard art; no working mechanisms; source-first held, not visual/AAA approved."
+[node name="Near_wood" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near_wood")
+material_override = ExtResource("m_wood")
+visibility_range_end = 6.5
+[node name="Far_wood" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far_wood")
+material_override = ExtResource("m_wood")
+visibility_range_end = 38.0
+visibility_range_begin = 6.5
+[node name="StaticFurnitureProxy" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="Envelope" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.000000,0.447000,0.000000)
+shape = SubResource("Envelope")
+[node name="PlinthEnvelope" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.000000,0.065000,0.000000)
+shape = SubResource("PlinthEnvelope")

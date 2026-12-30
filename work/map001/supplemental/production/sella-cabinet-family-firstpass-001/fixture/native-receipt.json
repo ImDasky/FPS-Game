@@ -1,0 +1,2368 @@
+{
+  "checks": [
+    {
+      "name": "Actual exact existing original Sella wood shader",
+      "observed": "res://Map001/Props/C-TABLE-003/MAT_SellaWood.tres",
+      "pass": true
+    },
+    {
+      "name": "Exact existing native texture face_color",
+      "observed": [
+        "res://Map001/Props/C-TABLE-003/textures/Wood092_Color.png",
+        1024,
+        1024,
+        10,
+        3145728,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "name": "Exact existing native texture face_normal",
+      "observed": [
+        "res://Map001/Props/C-TABLE-003/textures/Wood092_NormalGL.png",
+        1024,
+        1024,
+        10,
+        3145728,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "name": "Exact existing native texture face_rough",
+      "observed": [
+        "res://Map001/Props/C-TABLE-003/textures/Wood092_Roughness.png",
+        1024,
+        1024,
+        10,
+        3145728,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "name": "Exact existing native texture end_color",
+      "observed": [
+        "res://Map001/Props/C-TABLE-003/textures/Sella_original_endcut.png",
+        256,
+        256,
+        8,
+        196608,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "name": "Actual exact original clear storefront glass material; no optical quality assertion",
+      "observed": [
+        "res://assets/map001/architecture/A-WALL-006/MAT_URB_SeatedCommercialGlass_006.tres",
+        0.159999996423721,
+        0.0949999988079071
+      ],
+      "pass": true
+    },
+    {
+      "name": "Exact existing original full native Briarwell wall source prefab",
+      "observed": "res://assets/map001/architecture/A-INT-008/Briarwell/PF_URB_BriarwellWainscotPartition_008.tscn",
+      "pass": true
+    },
+    {
+      "name": "Actual native original Briarwell body plaster near indexed faces, actual 2m x3m renderer mesh",
+      "observed": [
+        "res://assets/map001/architecture/A-INT-008/Briarwell/SM_URB_BriarwellPlasterNear_008.obj",
+        21480,
+        "[P: (0.0, 0.0, -0.001387), S: (2.0, 3.0, 0.152708)]"
+      ],
+      "pass": true
+    },
+    {
+      "name": "Actual original full Briarwell static core wall collision retained for receiver",
+      "observed": [
+        "(2.0, 3.0, 0.15)",
+        "(1.0, 1.5, 0.075)"
+      ],
+      "pass": true
+    },
+    {
+      "name": "Actual exact original Harecroft floor native original Near+JointFill and grade -2.0",
+      "observed": 1516,
+      "pass": true
+    },
+    {
+      "name": "Actual exact original Harecroft floor native original Near+JointFill and grade 0.0",
+      "observed": 1516,
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004 actual source native fixed cabinet prefab",
+      "observed": "res://Map001/Props/C-CABINET_WARDROBE-004/C-CABINET_WARDROBE-004.tscn",
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004 no operating scripts, animation or active hardware",
+      "observed": 3,
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004 actual authored static proxy source and transforms",
+      "observed": [
+        0,
+        2
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Near/wood actual one native mesh surface with exact original material",
+      "observed": [
+        1,
+        "res://Map001/Props/C-TABLE-003/MAT_SellaWood.tres"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Near/wood actual source triangles exactly imported",
+      "observed": 4960,
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Near/wood native finite complete vertex UV normal tangent arrays",
+      "observed": [
+        0,
+        0,
+        6354
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Near/wood native triangle geometry and UV nondegenerate",
+      "observed": [
+        0,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Near/wood exact actual wood grain/endcut branches or metric glass chart",
+      "observed": {
+        "actual": {
+          "endcut": 1487,
+          "wood": 3473
+        },
+        "expected": {
+          "endcut": 1487,
+          "wood": 3473
+        },
+        "metric_error": 0.0,
+        "unmapped": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Near/wood actual authored LOD range",
+      "observed": [
+        0.0,
+        6.5
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Near/ actual local foot or wall mounting datum/actual original source and Jolt receiver",
+      "observed": [
+        0,
+        0,
+        0,
+        20
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Near/ exact selected original native source physical contact",
+      "observed": {
+        "actual_gap_m": [
+          -0.000102504094720794,
+          -0.000138762125946515,
+          -0.0000662460529995244,
+          -0.0000797610215836522,
+          -0.000125247174989951,
+          0.0000276987802220201,
+          0.0000213252706530536,
+          0.0000340722910593752,
+          0.0000231431572217115,
+          0.0000322544046509294,
+          0.0000786863488875489,
+          0.0000889458775081289,
+          0.0000684268172971608,
+          0.0000704356154745955,
+          0.0000869370823005023,
+          -0.0000548751105859454,
+          -0.0000708475314071326,
+          -0.0000389026865860957,
+          -0.0000353604046778789,
+          -0.0000743898164940119
+        ],
+        "receiver_actual_hits": [
+          0.000102504094720794,
+          0.000138762125946515,
+          0.0000662460529995244,
+          0.0000797610215836522,
+          0.000125247174989951,
+          -0.0000276987802220201,
+          -0.0000213252706530536,
+          -0.0000340722910593752,
+          -0.0000231431572217115,
+          -0.0000322544046509294,
+          -0.0000786863488875489,
+          -0.0000889458775081289,
+          -0.0000684268172971608,
+          -0.0000704356154745955,
+          -0.0000869370823005023,
+          0.0000548751105859454,
+          0.0000708475314071326,
+          0.0000389026865860957,
+          0.0000353604046778789,
+          0.0000743898164940119
+        ],
+        "selected_datum": 0.0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Near/ deliberate real +5mm raised/away source contact negative",
+      "observed": [
+        0.0048974957935205,
+        0.00486123776229478,
+        0.00493375383524177,
+        0.00492023886665764,
+        0.00487475271325134,
+        0.00502769866846331,
+        0.00502132515889434,
+        0.00503407217930067,
+        0.005023143045463,
+        0.00503225429289222,
+        0.00507868623712884,
+        0.00508894576574942,
+        0.00506842670553845,
+        0.00507043550371589,
+        0.00508693697054179,
+        0.00494512477765535,
+        0.00492915235683416,
+        0.0049610972016552,
+        0.00496463948356341,
+        0.00492561007174728
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Near/ whole actual native asset does not extend below/behind local datum",
+      "observed": "(-0.59, 0.0, -0.219)",
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Near/ whole original selected source native envelope nonpenetration across visual body",
+      "observed": [
+        110,
+        0,
+        0,
+        -0.000121832269771208,
+        0.751307744282503
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Near/ actual top cap height",
+      "observed": [
+        0.111000001430511,
+        0.14300000667572,
+        0.750999987125397,
+        0.787000000476837
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Near/ actual physical fixed front panel at declared section",
+      "observed": [
+        -0.203999996185303,
+        -0.184000000357628,
+        0.174500003457069,
+        0.189999997615814,
+        0.193499997258186,
+        0.206000000238419
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Near/ actual physical fixed front panel at declared section",
+      "observed": [
+        -0.203999996185303,
+        -0.184000000357628,
+        0.174500003457069,
+        0.189999997615814,
+        0.193499997258186,
+        0.206000000238419
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Near/ actual open deep compartment with rear physical body",
+      "observed": [
+        -0.203999996185303,
+        -0.184000000357628
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Near/ inserted physical front patch rejects open cavity",
+      "observed": [
+        -0.203999996185303,
+        -0.184000000357628,
+        0.200000002980232
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Near/ actual open deep compartment with rear physical body",
+      "observed": [
+        -0.203999996185303,
+        -0.184000000357628
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Near/ inserted physical front patch rejects open cavity",
+      "observed": [
+        -0.203999996185303,
+        -0.184000000357628,
+        0.200000002980232
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Near/ actual raised slat relief and recessed backing between slats",
+      "observed": {
+        "gap": [
+          -0.203999996185303,
+          -0.184000000357628,
+          0.174500003457069,
+          0.193499997258186
+        ],
+        "slat": [
+          -0.203999996185303,
+          -0.184000000357628,
+          0.174500003457069,
+          0.189999997615814,
+          0.193499997258186,
+          0.206000000238419
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Far/wood actual one native mesh surface with exact original material",
+      "observed": [
+        1,
+        "res://Map001/Props/C-TABLE-003/MAT_SellaWood.tres"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Far/wood actual source triangles exactly imported",
+      "observed": 2976,
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Far/wood native finite complete vertex UV normal tangent arrays",
+      "observed": [
+        0,
+        0,
+        4056
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Far/wood native triangle geometry and UV nondegenerate",
+      "observed": [
+        0,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Far/wood exact actual wood grain/endcut branches or metric glass chart",
+      "observed": {
+        "actual": {
+          "endcut": 956,
+          "wood": 2020
+        },
+        "expected": {
+          "endcut": 956,
+          "wood": 2020
+        },
+        "metric_error": 0.0,
+        "unmapped": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Far/wood actual authored LOD range",
+      "observed": [
+        6.5,
+        38.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Far/ actual local foot or wall mounting datum/actual original source and Jolt receiver",
+      "observed": [
+        0,
+        0,
+        0,
+        20
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Far/ exact selected original native source physical contact",
+      "observed": {
+        "actual_gap_m": [
+          -0.000102504094720794,
+          -0.000138762125946515,
+          -0.0000662460529995244,
+          -0.0000797610215836522,
+          -0.000125247174989951,
+          0.0000276987802220201,
+          0.0000213252706530536,
+          0.0000340722910593752,
+          0.0000231431572217115,
+          0.0000322544046509294,
+          0.0000786863488875489,
+          0.0000889458775081289,
+          0.0000684268172971608,
+          0.0000704356154745955,
+          0.0000869370823005023,
+          -0.0000548751105859454,
+          -0.0000708475314071326,
+          -0.0000389026865860957,
+          -0.0000353604046778789,
+          -0.0000743898164940119
+        ],
+        "receiver_actual_hits": [
+          0.000102504094720794,
+          0.000138762125946515,
+          0.0000662460529995244,
+          0.0000797610215836522,
+          0.000125247174989951,
+          -0.0000276987802220201,
+          -0.0000213252706530536,
+          -0.0000340722910593752,
+          -0.0000231431572217115,
+          -0.0000322544046509294,
+          -0.0000786863488875489,
+          -0.0000889458775081289,
+          -0.0000684268172971608,
+          -0.0000704356154745955,
+          -0.0000869370823005023,
+          0.0000548751105859454,
+          0.0000708475314071326,
+          0.0000389026865860957,
+          0.0000353604046778789,
+          0.0000743898164940119
+        ],
+        "selected_datum": 0.0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Far/ deliberate real +5mm raised/away source contact negative",
+      "observed": [
+        0.0048974957935205,
+        0.00486123776229478,
+        0.00493375383524177,
+        0.00492023886665764,
+        0.00487475271325134,
+        0.00502769866846331,
+        0.00502132515889434,
+        0.00503407217930067,
+        0.005023143045463,
+        0.00503225429289222,
+        0.00507868623712884,
+        0.00508894576574942,
+        0.00506842670553845,
+        0.00507043550371589,
+        0.00508693697054179,
+        0.00494512477765535,
+        0.00492915235683416,
+        0.0049610972016552,
+        0.00496463948356341,
+        0.00492561007174728
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Far/ whole actual native asset does not extend below/behind local datum",
+      "observed": "(-0.59, 0.0, -0.219)",
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Far/ whole original selected source native envelope nonpenetration across visual body",
+      "observed": [
+        110,
+        0,
+        0,
+        -0.000121832269771208,
+        0.751307744282503
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Far/ actual top cap height",
+      "observed": [
+        0.111000001430511,
+        0.14300000667572,
+        0.750999987125397,
+        0.787000000476837
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Far/ actual physical fixed front panel at declared section",
+      "observed": [
+        -0.203999996185303,
+        -0.184000000357628,
+        0.174500003457069,
+        0.189999997615814,
+        0.193499997258186,
+        0.206000000238419
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Far/ actual physical fixed front panel at declared section",
+      "observed": [
+        -0.203999996185303,
+        -0.184000000357628,
+        0.174500003457069,
+        0.189999997615814,
+        0.193499997258186,
+        0.206000000238419
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Far/ actual open deep compartment with rear physical body",
+      "observed": [
+        -0.203999996185303,
+        -0.184000000357628
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Far/ inserted physical front patch rejects open cavity",
+      "observed": [
+        -0.203999996185303,
+        -0.184000000357628,
+        0.200000002980232
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Far/ actual open deep compartment with rear physical body",
+      "observed": [
+        -0.203999996185303,
+        -0.184000000357628
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Far/ inserted physical front patch rejects open cavity",
+      "observed": [
+        -0.203999996185303,
+        -0.184000000357628,
+        0.200000002980232
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004/Far/ actual raised slat relief and recessed backing between slats",
+      "observed": {
+        "gap": [
+          -0.203999996185303,
+          -0.184000000357628,
+          0.174500003457069,
+          0.193499997258186
+        ],
+        "slat": [
+          -0.203999996185303,
+          -0.184000000357628,
+          0.174500003457069,
+          0.189999997615814,
+          0.193499997258186,
+          0.206000000238419
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-004 actual static Jolt body native front proxy",
+      "observed": "(0.03, 0.38, -0.35)",
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005 actual source native fixed cabinet prefab",
+      "observed": "res://Map001/Props/C-CABINET_WARDROBE-005/C-CABINET_WARDROBE-005.tscn",
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005 no operating scripts, animation or active hardware",
+      "observed": 5,
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005 actual authored static proxy source and transforms",
+      "observed": [
+        0,
+        2
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Near/glass actual one native mesh surface with exact original material",
+      "observed": [
+        1,
+        "res://assets/map001/architecture/A-WALL-006/MAT_URB_SeatedCommercialGlass_006.tres"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Near/glass actual source triangles exactly imported",
+      "observed": 160,
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Near/glass native finite complete vertex UV normal tangent arrays",
+      "observed": [
+        0,
+        0,
+        202
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Near/glass native triangle geometry and UV nondegenerate",
+      "observed": [
+        0,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Near/glass exact actual wood grain/endcut branches or metric glass chart",
+      "observed": {
+        "actual": {
+          "endcut": 0,
+          "wood": 0
+        },
+        "expected": {
+          "endcut": 0,
+          "wood": 0
+        },
+        "metric_error": 0.000000119209289550781,
+        "unmapped": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Near/glass actual authored LOD range",
+      "observed": [
+        0.0,
+        6.5
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Near/wood actual one native mesh surface with exact original material",
+      "observed": [
+        1,
+        "res://Map001/Props/C-TABLE-003/MAT_SellaWood.tres"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Near/wood actual source triangles exactly imported",
+      "observed": 2880,
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Near/wood native finite complete vertex UV normal tangent arrays",
+      "observed": [
+        0,
+        0,
+        3556
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Near/wood native triangle geometry and UV nondegenerate",
+      "observed": [
+        0,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Near/wood exact actual wood grain/endcut branches or metric glass chart",
+      "observed": {
+        "actual": {
+          "endcut": 872,
+          "wood": 2008
+        },
+        "expected": {
+          "endcut": 872,
+          "wood": 2008
+        },
+        "metric_error": 0.0,
+        "unmapped": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Near/wood actual authored LOD range",
+      "observed": [
+        0.0,
+        6.5
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Near/ actual local foot or wall mounting datum/actual original source and Jolt receiver",
+      "observed": [
+        0,
+        0,
+        0,
+        20
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Near/ exact selected original native source physical contact",
+      "observed": {
+        "actual_gap_m": [
+          0.000337354589870346,
+          0.000365766671516627,
+          0.000284813417131517,
+          0.000298361136918983,
+          0.000359091526321379,
+          -0.000031084802700097,
+          -0.00003975089875674,
+          -0.0000224187078977333,
+          -0.0000317305482584642,
+          -0.0000304390571417297,
+          0.000201418465606112,
+          0.000253415844843161,
+          0.000149421086369063,
+          0.000221865742498424,
+          0.000180971175889656,
+          0.0000261158046841517,
+          0.0000603919507398457,
+          -0.00000816034881293175,
+          0.00000688812574156001,
+          0.0000453434896563573
+        ],
+        "receiver_actual_hits": [
+          -0.000337354589870346,
+          -0.000365766671516627,
+          -0.000284813417131517,
+          -0.000298361136918983,
+          -0.000359091526321379,
+          0.000031084802700097,
+          0.00003975089875674,
+          0.0000224187078977333,
+          0.0000317305482584642,
+          0.0000304390571417297,
+          -0.000201418465606112,
+          -0.000253415844843161,
+          -0.000149421086369063,
+          -0.000221865742498424,
+          -0.000180971175889656,
+          -0.0000261158046841517,
+          -0.0000603919507398457,
+          0.00000816034881293175,
+          -0.00000688812574156001,
+          -0.0000453434896563573
+        ],
+        "selected_datum": 0.0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Near/ deliberate real +5mm raised/away source contact negative",
+      "observed": [
+        0.00533735447811164,
+        0.00536576655975792,
+        0.00528481330537281,
+        0.00529836102516027,
+        0.00535909141456267,
+        0.00496891508554119,
+        0.00496024898948455,
+        0.00497758118034356,
+        0.00496826933998283,
+        0.00496956083109956,
+        0.0052014183538474,
+        0.00525341573308445,
+        0.00514942097461035,
+        0.00522186563073971,
+        0.00518097106413095,
+        0.00502611569292544,
+        0.00506039183898114,
+        0.00499183953942836,
+        0.00500688801398285,
+        0.00504534337789765
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Near/ whole actual native asset does not extend below/behind local datum",
+      "observed": "(-0.393, 0.0, -0.196)",
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Near/ whole original selected source native envelope nonpenetration across visual body",
+      "observed": [
+        121,
+        0,
+        0,
+        -0.0000355091005260646,
+        1.65054789993688
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Near/ actual top cap height",
+      "observed": [
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.505999982357025,
+        0.53600001335144,
+        0.746500015258789,
+        0.769500017166138,
+        1.02349996566772,
+        1.04649996757507,
+        1.30350005626678,
+        1.32650005817413,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Near/ actual physical fixed front panel at declared section",
+      "observed": [
+        -0.179499998688698,
+        -0.156499996781349,
+        0.150999993085861,
+        0.179000005125999
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Near/ separate physical thick clear pane and recessed internal body",
+      "observed": {
+        "all": [
+          -0.179499998688698,
+          -0.156499996781349,
+          0.16075000166893,
+          0.167250007390976
+        ],
+        "glass": [
+          0.16075000166893,
+          0.167250007390976
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Near/ separate physical thick clear pane and recessed internal body",
+      "observed": {
+        "all": [
+          -0.179499998688698,
+          -0.156499996781349,
+          0.16075000166893,
+          0.167250007390976
+        ],
+        "glass": [
+          0.16075000166893,
+          0.167250007390976
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Near/ separate physical thick clear pane and recessed internal body",
+      "observed": {
+        "all": [
+          -0.179499998688698,
+          -0.156499996781349,
+          0.16075000166893,
+          0.167250007390976
+        ],
+        "glass": [
+          0.16075000166893,
+          0.167250007390976
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Near/ actual distinct physical recessed shelf top",
+      "observed": {
+        "actual": [
+          0.112000003457069,
+          0.145999997854233,
+          0.505999982357025,
+          0.53600001335144,
+          0.746500015258789,
+          0.769500017166138,
+          1.02349996566772,
+          1.04649996757507,
+          1.30350005626678,
+          1.32650005817413,
+          1.64999997615814,
+          1.69000005722046
+        ],
+        "nominal": 0.7695
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Near/ actual distinct physical recessed shelf top",
+      "observed": {
+        "actual": [
+          0.112000003457069,
+          0.145999997854233,
+          0.505999982357025,
+          0.53600001335144,
+          0.746500015258789,
+          0.769500017166138,
+          1.02349996566772,
+          1.04649996757507,
+          1.30350005626678,
+          1.32650005817413,
+          1.64999997615814,
+          1.69000005722046
+        ],
+        "nominal": 1.0465
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Near/ actual distinct physical recessed shelf top",
+      "observed": {
+        "actual": [
+          0.112000003457069,
+          0.145999997854233,
+          0.505999982357025,
+          0.53600001335144,
+          0.746500015258789,
+          0.769500017166138,
+          1.02349996566772,
+          1.04649996757507,
+          1.30350005626678,
+          1.32650005817413,
+          1.64999997615814,
+          1.69000005722046
+        ],
+        "nominal": 1.3265
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Far/glass actual one native mesh surface with exact original material",
+      "observed": [
+        1,
+        "res://assets/map001/architecture/A-WALL-006/MAT_URB_SeatedCommercialGlass_006.tres"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Far/glass actual source triangles exactly imported",
+      "observed": 96,
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Far/glass native finite complete vertex UV normal tangent arrays",
+      "observed": [
+        0,
+        0,
+        122
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Far/glass native triangle geometry and UV nondegenerate",
+      "observed": [
+        0,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Far/glass exact actual wood grain/endcut branches or metric glass chart",
+      "observed": {
+        "actual": {
+          "endcut": 0,
+          "wood": 0
+        },
+        "expected": {
+          "endcut": 0,
+          "wood": 0
+        },
+        "metric_error": 0.0000000596046447753906,
+        "unmapped": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Far/glass actual authored LOD range",
+      "observed": [
+        6.5,
+        38.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Far/wood actual one native mesh surface with exact original material",
+      "observed": [
+        1,
+        "res://Map001/Props/C-TABLE-003/MAT_SellaWood.tres"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Far/wood actual source triangles exactly imported",
+      "observed": 1728,
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Far/wood native finite complete vertex UV normal tangent arrays",
+      "observed": [
+        0,
+        0,
+        2288
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Far/wood native triangle geometry and UV nondegenerate",
+      "observed": [
+        0,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Far/wood exact actual wood grain/endcut branches or metric glass chart",
+      "observed": {
+        "actual": {
+          "endcut": 638,
+          "wood": 1090
+        },
+        "expected": {
+          "endcut": 638,
+          "wood": 1090
+        },
+        "metric_error": 0.0,
+        "unmapped": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Far/wood actual authored LOD range",
+      "observed": [
+        6.5,
+        38.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Far/ actual local foot or wall mounting datum/actual original source and Jolt receiver",
+      "observed": [
+        0,
+        0,
+        0,
+        20
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Far/ exact selected original native source physical contact",
+      "observed": {
+        "actual_gap_m": [
+          0.000337354589870346,
+          0.000365766671516627,
+          0.000284813417131517,
+          0.000298361136918983,
+          0.000359091526321379,
+          -0.000031084802700097,
+          -0.00003975089875674,
+          -0.0000224187078977333,
+          -0.0000317305482584642,
+          -0.0000304390571417297,
+          0.000201418465606112,
+          0.000253415844843161,
+          0.000149421086369063,
+          0.000221865742498424,
+          0.000180971175889656,
+          0.0000261158046841517,
+          0.0000603919507398457,
+          -0.00000816034881293175,
+          0.00000688812574156001,
+          0.0000453434896563573
+        ],
+        "receiver_actual_hits": [
+          -0.000337354589870346,
+          -0.000365766671516627,
+          -0.000284813417131517,
+          -0.000298361136918983,
+          -0.000359091526321379,
+          0.000031084802700097,
+          0.00003975089875674,
+          0.0000224187078977333,
+          0.0000317305482584642,
+          0.0000304390571417297,
+          -0.000201418465606112,
+          -0.000253415844843161,
+          -0.000149421086369063,
+          -0.000221865742498424,
+          -0.000180971175889656,
+          -0.0000261158046841517,
+          -0.0000603919507398457,
+          0.00000816034881293175,
+          -0.00000688812574156001,
+          -0.0000453434896563573
+        ],
+        "selected_datum": 0.0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Far/ deliberate real +5mm raised/away source contact negative",
+      "observed": [
+        0.00533735447811164,
+        0.00536576655975792,
+        0.00528481330537281,
+        0.00529836102516027,
+        0.00535909141456267,
+        0.00496891508554119,
+        0.00496024898948455,
+        0.00497758118034356,
+        0.00496826933998283,
+        0.00496956083109956,
+        0.0052014183538474,
+        0.00525341573308445,
+        0.00514942097461035,
+        0.00522186563073971,
+        0.00518097106413095,
+        0.00502611569292544,
+        0.00506039183898114,
+        0.00499183953942836,
+        0.00500688801398285,
+        0.00504534337789765
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Far/ whole actual native asset does not extend below/behind local datum",
+      "observed": "(-0.393, 0.0, -0.196)",
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Far/ whole original selected source native envelope nonpenetration across visual body",
+      "observed": [
+        121,
+        0,
+        0,
+        -0.0000355091005260646,
+        1.65054789993688
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Far/ actual top cap height",
+      "observed": [
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.112000003457069,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.145999997854233,
+        0.505999982357025,
+        0.53600001335144,
+        0.746500015258789,
+        0.769500017166138,
+        1.02349996566772,
+        1.04649996757507,
+        1.30350005626678,
+        1.32650005817413,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.64999997615814,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046,
+        1.69000005722046
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Far/ actual physical fixed front panel at declared section",
+      "observed": [
+        -0.179499998688698,
+        -0.156499996781349,
+        0.150999993085861,
+        0.179000005125999
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Far/ separate physical thick clear pane and recessed internal body",
+      "observed": {
+        "all": [
+          -0.179499998688698,
+          -0.156499996781349,
+          0.16075000166893,
+          0.167250007390976
+        ],
+        "glass": [
+          0.16075000166893,
+          0.167250007390976
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Far/ separate physical thick clear pane and recessed internal body",
+      "observed": {
+        "all": [
+          -0.179499998688698,
+          -0.156499996781349,
+          0.16075000166893,
+          0.167250007390976
+        ],
+        "glass": [
+          0.16075000166893,
+          0.167250007390976
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Far/ separate physical thick clear pane and recessed internal body",
+      "observed": {
+        "all": [
+          -0.179499998688698,
+          -0.156499996781349,
+          0.16075000166893,
+          0.167250007390976
+        ],
+        "glass": [
+          0.16075000166893,
+          0.167250007390976
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Far/ actual distinct physical recessed shelf top",
+      "observed": {
+        "actual": [
+          0.112000003457069,
+          0.145999997854233,
+          0.505999982357025,
+          0.53600001335144,
+          0.746500015258789,
+          0.769500017166138,
+          1.02349996566772,
+          1.04649996757507,
+          1.30350005626678,
+          1.32650005817413,
+          1.64999997615814,
+          1.69000005722046
+        ],
+        "nominal": 0.7695
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Far/ actual distinct physical recessed shelf top",
+      "observed": {
+        "actual": [
+          0.112000003457069,
+          0.145999997854233,
+          0.505999982357025,
+          0.53600001335144,
+          0.746500015258789,
+          0.769500017166138,
+          1.02349996566772,
+          1.04649996757507,
+          1.30350005626678,
+          1.32650005817413,
+          1.64999997615814,
+          1.69000005722046
+        ],
+        "nominal": 1.0465
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005/Far/ actual distinct physical recessed shelf top",
+      "observed": {
+        "actual": [
+          0.112000003457069,
+          0.145999997854233,
+          0.505999982357025,
+          0.53600001335144,
+          0.746500015258789,
+          0.769500017166138,
+          1.02349996566772,
+          1.04649996757507,
+          1.30350005626678,
+          1.32650005817413,
+          1.64999997615814,
+          1.69000005722046
+        ],
+        "nominal": 1.3265
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-005 actual static Jolt body native front proxy",
+      "observed": "(0.1, 0.38, 0.869)",
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006 actual source native fixed cabinet prefab",
+      "observed": "res://Map001/Props/C-CABINET_WARDROBE-006/C-CABINET_WARDROBE-006.tscn",
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006 no operating scripts, animation or active hardware",
+      "observed": 3,
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006 actual authored static proxy source and transforms",
+      "observed": [
+        0,
+        8
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Near/wood actual one native mesh surface with exact original material",
+      "observed": [
+        1,
+        "res://Map001/Props/C-TABLE-003/MAT_SellaWood.tres"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Near/wood actual source triangles exactly imported",
+      "observed": 2880,
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Near/wood native finite complete vertex UV normal tangent arrays",
+      "observed": [
+        0,
+        0,
+        3624
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Near/wood native triangle geometry and UV nondegenerate",
+      "observed": [
+        0,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Near/wood exact actual wood grain/endcut branches or metric glass chart",
+      "observed": {
+        "actual": {
+          "endcut": 839,
+          "wood": 2041
+        },
+        "expected": {
+          "endcut": 839,
+          "wood": 2041
+        },
+        "metric_error": 0.0,
+        "unmapped": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Near/wood actual authored LOD range",
+      "observed": [
+        0.0,
+        5.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Near/ actual local foot or wall mounting datum/actual original source and Jolt receiver",
+      "observed": [
+        0,
+        0,
+        0,
+        20
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Near/ exact selected original native source physical contact",
+      "observed": {
+        "actual_gap_m": [
+          0.000103942856283901,
+          0.0000753055880816367,
+          0.0000518368556157167,
+          0.0000816884383789407,
+          0.000073485777520671,
+          0.0000593986994183171,
+          0.0000567092377098399,
+          0.0000918506091428795,
+          0.0000593986994183171,
+          0.0000709689713782879,
+          0.0000286330094236287,
+          0.0000332223472531701,
+          0.0000504125585180093,
+          0.0000632162502206823,
+          -0.00000000402637254093285,
+          0.0000914860670128415,
+          0.0000762818323552794,
+          0.000129662986110279,
+          0.0000914860670128415,
+          0.0000659608314210747
+        ],
+        "receiver_actual_hits": [
+          0.151012994542627,
+          0.151041631810829,
+          0.151065100543295,
+          0.151035248960532,
+          0.15104345162139,
+          0.151057538699492,
+          0.151060228161201,
+          0.151025086789768,
+          0.151057538699492,
+          0.151045968427532,
+          0.151088304389487,
+          0.151083715051657,
+          0.151066524840393,
+          0.15105372114869,
+          0.151116941425283,
+          0.151025451331898,
+          0.151040655566555,
+          0.1509872744128,
+          0.151025451331898,
+          0.151050976567489
+        ],
+        "selected_datum": 0.151116941425283
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Near/ deliberate real +5mm raised/away source contact negative",
+      "observed": [
+        0.00510395298907351,
+        0.00507531572087125,
+        0.00505184698840533,
+        0.00508169857116855,
+        0.00507349591031028,
+        0.00505940883220793,
+        0.00505671937049945,
+        0.00509186074193249,
+        0.00505940883220793,
+        0.0050709791041679,
+        0.00502864314221324,
+        0.00503323248004278,
+        0.00505042269130762,
+        0.00506322638301029,
+        0.00500000610641707,
+        0.00509149619980245,
+        0.00507629196514489,
+        0.00512967311889989,
+        0.00509149619980245,
+        0.00506597096421069
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Near/ whole actual native asset does not extend below/behind local datum",
+      "observed": "(-0.448, 0.0, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Near/ whole original selected source native envelope nonpenetration across visual body",
+      "observed": [
+        101,
+        0,
+        0,
+        0.0000310695292047025,
+        0.0176268253429232
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Near/ actual top cap height",
+      "observed": [
+        0.0,
+        0.0399999991059303,
+        0.291999995708466,
+        0.317999988794327,
+        0.592999994754791,
+        0.629000008106232
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Near/ actual physical fixed front panel at declared section",
+      "observed": [
+        0.00999999977648258,
+        0.0299999993294477,
+        0.259999990463257,
+        0.28150001168251,
+        0.28600001335144,
+        0.290499985218048
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Near/ actual open deep compartment with rear physical body",
+      "observed": [
+        0.00999999977648258,
+        0.0299999993294477
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Near/ inserted physical front patch rejects open cavity",
+      "observed": [
+        0.00999999977648258,
+        0.0299999993294477,
+        0.28999999165535
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Near/ actual open deep compartment with rear physical body",
+      "observed": [
+        0.00999999977648258,
+        0.0299999993294477
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Near/ inserted physical front patch rejects open cavity",
+      "observed": [
+        0.00999999977648258,
+        0.0299999993294477,
+        0.28999999165535
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Far/wood actual one native mesh surface with exact original material",
+      "observed": [
+        1,
+        "res://Map001/Props/C-TABLE-003/MAT_SellaWood.tres"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Far/wood actual source triangles exactly imported",
+      "observed": 1728,
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Far/wood native finite complete vertex UV normal tangent arrays",
+      "observed": [
+        0,
+        0,
+        2406
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Far/wood native triangle geometry and UV nondegenerate",
+      "observed": [
+        0,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Far/wood exact actual wood grain/endcut branches or metric glass chart",
+      "observed": {
+        "actual": {
+          "endcut": 491,
+          "wood": 1237
+        },
+        "expected": {
+          "endcut": 491,
+          "wood": 1237
+        },
+        "metric_error": 0.0,
+        "unmapped": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Far/wood actual authored LOD range",
+      "observed": [
+        5.0,
+        38.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Far/ actual local foot or wall mounting datum/actual original source and Jolt receiver",
+      "observed": [
+        0,
+        0,
+        0,
+        20
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Far/ exact selected original native source physical contact",
+      "observed": {
+        "actual_gap_m": [
+          0.000103942856283901,
+          0.0000753055880816367,
+          0.0000518368556157167,
+          0.0000816884383789407,
+          0.000073485777520671,
+          0.0000593986994183171,
+          0.0000567092377098399,
+          0.0000918506091428795,
+          0.0000593986994183171,
+          0.0000709689713782879,
+          0.0000286330094236287,
+          0.0000332223472531701,
+          0.0000504125585180093,
+          0.0000632162502206823,
+          -0.00000000402637254093285,
+          0.0000914860670128415,
+          0.0000762818323552794,
+          0.000129662986110279,
+          0.0000914860670128415,
+          0.0000659608314210747
+        ],
+        "receiver_actual_hits": [
+          0.151012994542627,
+          0.151041631810829,
+          0.151065100543295,
+          0.151035248960532,
+          0.15104345162139,
+          0.151057538699492,
+          0.151060228161201,
+          0.151025086789768,
+          0.151057538699492,
+          0.151045968427532,
+          0.151088304389487,
+          0.151083715051657,
+          0.151066524840393,
+          0.15105372114869,
+          0.151116941425283,
+          0.151025451331898,
+          0.151040655566555,
+          0.1509872744128,
+          0.151025451331898,
+          0.151050976567489
+        ],
+        "selected_datum": 0.151116941425283
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Far/ deliberate real +5mm raised/away source contact negative",
+      "observed": [
+        0.00510395298907351,
+        0.00507531572087125,
+        0.00505184698840533,
+        0.00508169857116855,
+        0.00507349591031028,
+        0.00505940883220793,
+        0.00505671937049945,
+        0.00509186074193249,
+        0.00505940883220793,
+        0.0050709791041679,
+        0.00502864314221324,
+        0.00503323248004278,
+        0.00505042269130762,
+        0.00506322638301029,
+        0.00500000610641707,
+        0.00509149619980245,
+        0.00507629196514489,
+        0.00512967311889989,
+        0.00509149619980245,
+        0.00506597096421069
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Far/ whole actual native asset does not extend below/behind local datum",
+      "observed": "(-0.448, 0.0, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Far/ whole original selected source native envelope nonpenetration across visual body",
+      "observed": [
+        101,
+        0,
+        0,
+        0.0000310695292047025,
+        0.0176268253429232
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Far/ actual top cap height",
+      "observed": [
+        0.0,
+        0.0399999991059303,
+        0.291999995708466,
+        0.317999988794327,
+        0.592999994754791,
+        0.629000008106232
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Far/ actual physical fixed front panel at declared section",
+      "observed": [
+        0.00999999977648258,
+        0.0299999993294477,
+        0.259999990463257,
+        0.28150001168251,
+        0.28600001335144,
+        0.290499985218048
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Far/ actual open deep compartment with rear physical body",
+      "observed": [
+        0.00999999977648258,
+        0.0299999993294477
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Far/ inserted physical front patch rejects open cavity",
+      "observed": [
+        0.00999999977648258,
+        0.0299999993294477,
+        0.28999999165535
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Far/ actual open deep compartment with rear physical body",
+      "observed": [
+        0.00999999977648258,
+        0.0299999993294477
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006/Far/ inserted physical front patch rejects open cavity",
+      "observed": [
+        0.00999999977648258,
+        0.0299999993294477,
+        0.28999999165535
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006 actual static Jolt body native front proxy",
+      "observed": "(1.18, 1.58, 0.437117)",
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-006 actual coarse Jolt collider leaves open cubby until recessed rear",
+      "observed": "(0.77, 1.54, 0.181117)",
+      "pass": true
+    }
+  ],
+  "checks_failed": 0,
+  "checks_total": 146,
+  "engine": "4.8-stable (official)",
+  "predeclared_policy": {
+    "floor_or_table_gap_m": 0.0008,
+    "floor_or_table_max_penetration_m": 0.0004,
+    "glass_chart_max_error": 0.0004,
+    "local_zero_m": 0.00015,
+    "max_selected_wall_pad_gap_m": 0.0012,
+    "max_wall_body_penetration_m": 0.0003,
+    "minimum_sampled_footprint": 20,
+    "wrong_away_m": 0.005
+  },
+  "receiver_records": [
+    {
+      "actual_contact_gaps": [
+        -0.000102504094720794,
+        -0.000138762125946515,
+        -0.0000662460529995244,
+        -0.0000797610215836522,
+        -0.000125247174989951,
+        0.0000276987802220201,
+        0.0000213252706530536,
+        0.0000340722910593752,
+        0.0000231431572217115,
+        0.0000322544046509294,
+        0.0000786863488875489,
+        0.0000889458775081289,
+        0.0000684268172971608,
+        0.0000704356154745955,
+        0.0000869370823005023,
+        -0.0000548751105859454,
+        -0.0000708475314071326,
+        -0.0000389026865860957,
+        -0.0000353604046778789,
+        -0.0000743898164940119
+      ],
+      "actual_wrong_gaps": [
+        0.0048974957935205,
+        0.00486123776229478,
+        0.00493375383524177,
+        0.00492023886665764,
+        0.00487475271325134,
+        0.00502769866846331,
+        0.00502132515889434,
+        0.00503407217930067,
+        0.005023143045463,
+        0.00503225429289222,
+        0.00507868623712884,
+        0.00508894576574942,
+        0.00506842670553845,
+        0.00507043550371589,
+        0.00508693697054179,
+        0.00494512477765535,
+        0.00492915235683416,
+        0.0049610972016552,
+        0.00496463948356341,
+        0.00492561007174728
+      ],
+      "id": "C-CABINET_WARDROBE-004",
+      "lod": "Near",
+      "receiver_mode": "floor",
+      "selected_position": "(0.03, 0.0, -0.55)",
+      "whole_max_gap_m": 0.751307744282503,
+      "whole_min_gap_m": -0.000121832269771208,
+      "whole_sample_count": 110
+    },
+    {
+      "actual_contact_gaps": [
+        -0.000102504094720794,
+        -0.000138762125946515,
+        -0.0000662460529995244,
+        -0.0000797610215836522,
+        -0.000125247174989951,
+        0.0000276987802220201,
+        0.0000213252706530536,
+        0.0000340722910593752,
+        0.0000231431572217115,
+        0.0000322544046509294,
+        0.0000786863488875489,
+        0.0000889458775081289,
+        0.0000684268172971608,
+        0.0000704356154745955,
+        0.0000869370823005023,
+        -0.0000548751105859454,
+        -0.0000708475314071326,
+        -0.0000389026865860957,
+        -0.0000353604046778789,
+        -0.0000743898164940119
+      ],
+      "actual_wrong_gaps": [
+        0.0048974957935205,
+        0.00486123776229478,
+        0.00493375383524177,
+        0.00492023886665764,
+        0.00487475271325134,
+        0.00502769866846331,
+        0.00502132515889434,
+        0.00503407217930067,
+        0.005023143045463,
+        0.00503225429289222,
+        0.00507868623712884,
+        0.00508894576574942,
+        0.00506842670553845,
+        0.00507043550371589,
+        0.00508693697054179,
+        0.00494512477765535,
+        0.00492915235683416,
+        0.0049610972016552,
+        0.00496463948356341,
+        0.00492561007174728
+      ],
+      "id": "C-CABINET_WARDROBE-004",
+      "lod": "Far",
+      "receiver_mode": "floor",
+      "selected_position": "(0.03, 0.0, -0.55)",
+      "whole_max_gap_m": 0.751307744282503,
+      "whole_min_gap_m": -0.000121832269771208,
+      "whole_sample_count": 110
+    },
+    {
+      "actual_contact_gaps": [
+        0.000337354589870346,
+        0.000365766671516627,
+        0.000284813417131517,
+        0.000298361136918983,
+        0.000359091526321379,
+        -0.000031084802700097,
+        -0.00003975089875674,
+        -0.0000224187078977333,
+        -0.0000317305482584642,
+        -0.0000304390571417297,
+        0.000201418465606112,
+        0.000253415844843161,
+        0.000149421086369063,
+        0.000221865742498424,
+        0.000180971175889656,
+        0.0000261158046841517,
+        0.0000603919507398457,
+        -0.00000816034881293175,
+        0.00000688812574156001,
+        0.0000453434896563573
+      ],
+      "actual_wrong_gaps": [
+        0.00533735447811164,
+        0.00536576655975792,
+        0.00528481330537281,
+        0.00529836102516027,
+        0.00535909141456267,
+        0.00496891508554119,
+        0.00496024898948455,
+        0.00497758118034356,
+        0.00496826933998283,
+        0.00496956083109956,
+        0.0052014183538474,
+        0.00525341573308445,
+        0.00514942097461035,
+        0.00522186563073971,
+        0.00518097106413095,
+        0.00502611569292544,
+        0.00506039183898114,
+        0.00499183953942836,
+        0.00500688801398285,
+        0.00504534337789765
+      ],
+      "id": "C-CABINET_WARDROBE-005",
+      "lod": "Near",
+      "receiver_mode": "floor",
+      "selected_position": "(0.1, 0.0, 0.69)",
+      "whole_max_gap_m": 1.65054789993688,
+      "whole_min_gap_m": -0.0000355091005260646,
+      "whole_sample_count": 121
+    },
+    {
+      "actual_contact_gaps": [
+        0.000337354589870346,
+        0.000365766671516627,
+        0.000284813417131517,
+        0.000298361136918983,
+        0.000359091526321379,
+        -0.000031084802700097,
+        -0.00003975089875674,
+        -0.0000224187078977333,
+        -0.0000317305482584642,
+        -0.0000304390571417297,
+        0.000201418465606112,
+        0.000253415844843161,
+        0.000149421086369063,
+        0.000221865742498424,
+        0.000180971175889656,
+        0.0000261158046841517,
+        0.0000603919507398457,
+        -0.00000816034881293175,
+        0.00000688812574156001,
+        0.0000453434896563573
+      ],
+      "actual_wrong_gaps": [
+        0.00533735447811164,
+        0.00536576655975792,
+        0.00528481330537281,
+        0.00529836102516027,
+        0.00535909141456267,
+        0.00496891508554119,
+        0.00496024898948455,
+        0.00497758118034356,
+        0.00496826933998283,
+        0.00496956083109956,
+        0.0052014183538474,
+        0.00525341573308445,
+        0.00514942097461035,
+        0.00522186563073971,
+        0.00518097106413095,
+        0.00502611569292544,
+        0.00506039183898114,
+        0.00499183953942836,
+        0.00500688801398285,
+        0.00504534337789765
+      ],
+      "id": "C-CABINET_WARDROBE-005",
+      "lod": "Far",
+      "receiver_mode": "floor",
+      "selected_position": "(0.1, 0.0, 0.69)",
+      "whole_max_gap_m": 1.65054789993688,
+      "whole_min_gap_m": -0.0000355091005260646,
+      "whole_sample_count": 121
+    },
+    {
+      "actual_contact_gaps": [
+        0.000103942856283901,
+        0.0000753055880816367,
+        0.0000518368556157167,
+        0.0000816884383789407,
+        0.000073485777520671,
+        0.0000593986994183171,
+        0.0000567092377098399,
+        0.0000918506091428795,
+        0.0000593986994183171,
+        0.0000709689713782879,
+        0.0000286330094236287,
+        0.0000332223472531701,
+        0.0000504125585180093,
+        0.0000632162502206823,
+        -0.00000000402637254093285,
+        0.0000914860670128415,
+        0.0000762818323552794,
+        0.000129662986110279,
+        0.0000914860670128415,
+        0.0000659608314210747
+      ],
+      "actual_wrong_gaps": [
+        0.00510395298907351,
+        0.00507531572087125,
+        0.00505184698840533,
+        0.00508169857116855,
+        0.00507349591031028,
+        0.00505940883220793,
+        0.00505671937049945,
+        0.00509186074193249,
+        0.00505940883220793,
+        0.0050709791041679,
+        0.00502864314221324,
+        0.00503323248004278,
+        0.00505042269130762,
+        0.00506322638301029,
+        0.00500000610641707,
+        0.00509149619980245,
+        0.00507629196514489,
+        0.00512967311889989,
+        0.00509149619980245,
+        0.00506597096421069
+      ],
+      "id": "C-CABINET_WARDROBE-006",
+      "lod": "Near",
+      "receiver_mode": "wall",
+      "selected_position": "(1.03, 1.36, 0.151117)",
+      "whole_max_gap_m": 0.0176268253429232,
+      "whole_min_gap_m": 0.0000310695292047025,
+      "whole_sample_count": 101
+    },
+    {
+      "actual_contact_gaps": [
+        0.000103942856283901,
+        0.0000753055880816367,
+        0.0000518368556157167,
+        0.0000816884383789407,
+        0.000073485777520671,
+        0.0000593986994183171,
+        0.0000567092377098399,
+        0.0000918506091428795,
+        0.0000593986994183171,
+        0.0000709689713782879,
+        0.0000286330094236287,
+        0.0000332223472531701,
+        0.0000504125585180093,
+        0.0000632162502206823,
+        -0.00000000402637254093285,
+        0.0000914860670128415,
+        0.0000762818323552794,
+        0.000129662986110279,
+        0.0000914860670128415,
+        0.0000659608314210747
+      ],
+      "actual_wrong_gaps": [
+        0.00510395298907351,
+        0.00507531572087125,
+        0.00505184698840533,
+        0.00508169857116855,
+        0.00507349591031028,
+        0.00505940883220793,
+        0.00505671937049945,
+        0.00509186074193249,
+        0.00505940883220793,
+        0.0050709791041679,
+        0.00502864314221324,
+        0.00503323248004278,
+        0.00505042269130762,
+        0.00506322638301029,
+        0.00500000610641707,
+        0.00509149619980245,
+        0.00507629196514489,
+        0.00512967311889989,
+        0.00509149619980245,
+        0.00506597096421069
+      ],
+      "id": "C-CABINET_WARDROBE-006",
+      "lod": "Far",
+      "receiver_mode": "wall",
+      "selected_position": "(1.03, 1.36, 0.151117)",
+      "whole_max_gap_m": 0.0176268253429232,
+      "whole_min_gap_m": 0.0000310695292047025,
+      "whole_sample_count": 101
+    }
+  ],
+  "results": [
+    {
+      "actual_role_counts": {
+        "endcut": 1487,
+        "wood": 3473
+      },
+      "actual_triangles": 4960,
+      "actual_vertices": 6354,
+      "bounds": [
+        "(-0.59, 0.0, -0.219)",
+        "(0.59, 0.787, 0.254)"
+      ],
+      "id": "C-CABINET_WARDROBE-004",
+      "lod": "Near",
+      "role": "wood"
+    },
+    {
+      "actual_role_counts": {
+        "endcut": 956,
+        "wood": 2020
+      },
+      "actual_triangles": 2976,
+      "actual_vertices": 4056,
+      "bounds": [
+        "(-0.59, 0.0, -0.219)",
+        "(0.59, 0.787, 0.254)"
+      ],
+      "id": "C-CABINET_WARDROBE-004",
+      "lod": "Far",
+      "role": "wood"
+    },
+    {
+      "actual_role_counts": {
+        "endcut": 0,
+        "wood": 0
+      },
+      "actual_triangles": 160,
+      "actual_vertices": 202,
+      "bounds": [
+        "(-0.302, 0.5695, 0.16075)",
+        "(0.302, 1.6045, 0.16725)"
+      ],
+      "id": "C-CABINET_WARDROBE-005",
+      "lod": "Near",
+      "role": "glass"
+    },
+    {
+      "actual_role_counts": {
+        "endcut": 872,
+        "wood": 2008
+      },
+      "actual_triangles": 2880,
+      "actual_vertices": 3556,
+      "bounds": [
+        "(-0.393, 0.0, -0.196)",
+        "(0.393, 1.69, 0.196)"
+      ],
+      "id": "C-CABINET_WARDROBE-005",
+      "lod": "Near",
+      "role": "wood"
+    },
+    {
+      "actual_role_counts": {
+        "endcut": 0,
+        "wood": 0
+      },
+      "actual_triangles": 96,
+      "actual_vertices": 122,
+      "bounds": [
+        "(-0.302, 0.5695, 0.16075)",
+        "(0.302, 1.6045, 0.16725)"
+      ],
+      "id": "C-CABINET_WARDROBE-005",
+      "lod": "Far",
+      "role": "glass"
+    },
+    {
+      "actual_role_counts": {
+        "endcut": 638,
+        "wood": 1090
+      },
+      "actual_triangles": 1728,
+      "actual_vertices": 2288,
+      "bounds": [
+        "(-0.393, 0.0, -0.196)",
+        "(0.393, 1.69, 0.196)"
+      ],
+      "id": "C-CABINET_WARDROBE-005",
+      "lod": "Far",
+      "role": "wood"
+    },
+    {
+      "actual_role_counts": {
+        "endcut": 839,
+        "wood": 2041
+      },
+      "actual_triangles": 2880,
+      "actual_vertices": 3624,
+      "bounds": [
+        "(-0.448, 0.0, 0.0)",
+        "(0.448, 0.629, 0.332)"
+      ],
+      "id": "C-CABINET_WARDROBE-006",
+      "lod": "Near",
+      "role": "wood"
+    },
+    {
+      "actual_role_counts": {
+        "endcut": 491,
+        "wood": 1237
+      },
+      "actual_triangles": 1728,
+      "actual_vertices": 2406,
+      "bounds": [
+        "(-0.448, 0.0, 0.0)",
+        "(0.448, 0.629, 0.332)"
+      ],
+      "id": "C-CABINET_WARDROBE-006",
+      "lod": "Far",
+      "role": "wood"
+    }
+  ],
+  "scope": "Actual original passive cabinet native source, existing material/fixtures, real physical cavity, relief, pane/shelves, sampled selected receiver and static collision; no optical, target map, operative mechanism or AAA approval."
+}
