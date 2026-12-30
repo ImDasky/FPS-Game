@@ -1,0 +1,144 @@
+{
+  "asset_id": "A-WINDOW_GLASS_SHUTTER-001",
+  "revision": "r2-exterior-coating-master",
+  "scope": "Registered source dependency audit only; no new variant, no new donor intake, no geometry/material edit, no new native/render evidence.",
+  "status": "REVISION_REQUIRED: HOLD_MASTER_SCALE_AUTHENTIC_SOURCE_AND_NATIVE_GRAPHICS",
+  "register": {
+    "repository": "ImDasky/FPS-Game",
+    "ref": "production/map001/integration",
+    "path": "work/map001/production/manifest/K.json",
+    "observed_git_blob": "c23bd884f7b7680c97b600db11c836229608f251",
+    "wood_slots": 6,
+    "painted_surface_slots": 5
+  },
+  "available_exact_current_wood092": {
+    "Wood092_Color.png": {
+      "sha256": "bd68ea79908d3c5d96fe6c2fb11d74aec5dd12b82051e1f33a2bfb8a07e923c2",
+      "bytes": 1092692
+    },
+    "Wood092_NormalGL.png": {
+      "sha256": "d9213b2897c705dc3a9d754efe76a248721286e7663497563ea3cdcdb2e1dad9",
+      "bytes": 4723016
+    },
+    "Wood092_Roughness.png": {
+      "sha256": "eb7eda8a72254bec750a355e4d06f1605eddc7bd6806c006d29f3a2a7799d555",
+      "bytes": 424973
+    }
+  },
+  "recognized_candidates": [
+    {
+      "asset_id": "K-WOOD-001",
+      "status": "REVIEW_PENDING",
+      "provider": "Poly Haven Wooden Planks CC0 / only 2m utility plank wood, not documented as photo-captured aged painted timber",
+      "intake_blob": "2d1313973821b2df741f785baa6fc372e95d897e",
+      "coupon_blob": "439cd62377fde1ce4b99d0c78cad786bd59185f6",
+      "original_diffuse_sha256": "628f30103801869f63ee9bb49fb7e0b87befb6ed09cfea6da2325170f65656bd",
+      "actual_declared_finite_valley_geometry_mm": [
+        -13.6120023727417,
+        0.3942946195602417
+      ],
+      "decision": "Reject for this optical paint film; source describes unpainted utility plank faces, real plank joints are not weathered paint microdetail. No donor transfer or new crop."
+    },
+    {
+      "asset_id": "K-WOOD-002",
+      "status": "REVIEW_PENDING",
+      "provider": "Poly Haven Lacquered Cherry Wood CC0",
+      "scope": "Historic bounded <=1m smooth varnished cabinet/joinery only; actual source repeated knots constrain reuse. Exact current original body not independently recovered in this audit.",
+      "decision": "Not exterior aged opaque paint."
+    },
+    {
+      "asset_id": "K-WOOD-003",
+      "status": "VALIDATING",
+      "provider": "Existing ambientCG Wood092 CC0, veneer/ply authored construction",
+      "decision": "Exact original Wood092 underlying Aldwych already in R1.1/R2; again tinting it cannot supply authentic coating cracks or age."
+    },
+    {
+      "asset_ids": [
+        "K-WOOD-004",
+        "K-WOOD-005",
+        "K-WOOD-006"
+      ],
+      "status": "BACKLOG",
+      "decision": "No exact registered material bodies shown by manifest."
+    },
+    {
+      "asset_id": "K-PAINTED_SURFACE-001",
+      "status": "REVISION_REQUIRED",
+      "decision": "Blue metal plate source repeated scuffs held; metal-specific weathering not timber."
+    },
+    {
+      "asset_id": "K-PAINTED_SURFACE-002",
+      "status": "BLOCKED",
+      "decision": "Bounded authored mineral paint, old R3 scratch absent; inappropriate material."
+    },
+    {
+      "asset_id": "K-PAINTED_SURFACE-003",
+      "status": "REVISION_REQUIRED",
+      "decision": "Authored roller-applied architectural enamel; not photographed degraded paint on grain."
+    },
+    {
+      "asset_id": "K-PAINTED_SURFACE-004",
+      "status": "VALIDATING",
+      "decision": "Authored powder film on metal, parameter field only; not aged painted timber capture."
+    },
+    {
+      "asset_id": "K-PAINTED_SURFACE-005",
+      "status": "REVISION_REQUIRED",
+      "decision": "Authored oxide resin on exact asphalt stock; not timber."
+    }
+  ],
+  "local_archive_central_directory_screen": {
+    "readable_archive_paths_including_retained_duplicates": 829,
+    "matching_image_basename_count": 38,
+    "matching_image_basenames": [
+      "Alden_SatinPaint_RegisteredRoughness.png",
+      "Alden_SlateGreen_RegisteredMetalPaint_BaseColor.png",
+      "Avenwood_Color.png",
+      "Avenwood_NormalGL.png",
+      "Avenwood_Roughness.png",
+      "Branwick_CastPaint_Registered_Roughness.png",
+      "Branwick_WeatheredCharcoalCastPaint_BaseColor.png",
+      "Brookmere_CastPaint_DirectionalBiasCorrected_Roughness.png",
+      "Brookmere_DeepWarmGraphite_RegisteredCastPaint_BaseColor.png",
+      "Brookmere_WeatheredSatinCast_Registered_Roughness.png",
+      "CanalWalk_CastPaint_NoBrushedBias_Roughness.png",
+      "CanalWalk_DarkWeatheredCastPaint_BaseColor.png",
+      "Kinsley_WeatheredSlatePetrol_PunchedPaint_BaseColor.png",
+      "Larkwell_DarkGraphite_RegisteredMetalPaint_BaseColor.png",
+      "Larkwell_GraphitePaint_MaterialRoughness.png",
+      "Larkwell_MutedCastPaint_BaseColor.png",
+      "Larkwell_MutedWeatheredZinc_BaseColor.png",
+      "Linton_CharcoalGreen_RegisteredMetalPaint_BaseColor.png",
+      "Meregate_RegisteredCastPaint_Roughness.png",
+      "Orchard_Weathered_CastPaint_Roughness.png",
+      "Orchard_Weathered_Charcoal_Olive_BaseColor.png",
+      "TEX_URB_Plaster_Painted_001_AO.png",
+      "TEX_URB_Plaster_Painted_001_BaseColor.png",
+      "TEX_URB_Plaster_Painted_001_HeightSource16.png",
+      "TEX_URB_Plaster_Painted_001_NormalGL.png",
+      "TEX_URB_Plaster_Painted_001_Roughness.png",
+      "TEX_URB_Zinc_Weathered_001_BaseColor.png",
+      "TEX_URB_Zinc_Weathered_001_Metallic.png",
+      "Vellwick_DarkSlate_PaintedBacking_BaseColor.png",
+      "Vellwick_PaintedSteel_RegisteredResidual_Roughness.png",
+      "Vellwick_Row_Print_and_Paint_Roughness.png",
+      "Wood092_1K-PNG_Color.png",
+      "Wood092_1K-PNG_Displacement.png",
+      "Wood092_1K-PNG_NormalGL.png",
+      "Wood092_1K-PNG_Roughness.png",
+      "Wood092_Color.png",
+      "Wood092_NormalGL.png",
+      "Wood092_Roughness.png"
+    ],
+    "limit": "Filename and ZIP member metadata screen; not exhaustive proof of arbitrary unnamed contents, nor a new archive byte transfer."
+  },
+  "materials_specialist_confirmation": "Agent03 independently reported no verified registered photographic weathered painted timber donor in audited source groups; no new intake authorized.",
+  "decision": "No genuine high-impact source-derived optical correction is supportable without a material-appropriate exact licensed existing donor. Preserve R2 physical peel and all earlier proof, do not stamp unrelated metal/mineral coating or authored random detail. The actual source candidate and independent art held remain.",
+  "resume_requirements": [
+    "Verified already-held or expressly authorized authentic photographed exterior weathered painted timber source with original licensed attribution, metric scale, registered albedo, matching normal and roughness, preferably true height/paint crack information without broad seams or repeated motifs at actual shutter width.",
+    "Use the unchanged Aldwych original wood substrate, genuine separate paint geometry and original receiver/collision/UV/grain. Reverify exact underlying and paint/native arrays for any optical-only material change.",
+    "Actual matched prior/new Eye and macro PBR, gray/control unchanged. Independent reviewer before production scale. No claim native GPU, AAA, performance, or whole map approval."
+  ],
+  "new_production_asset_count": 0,
+  "new_preview_count": 0
+}

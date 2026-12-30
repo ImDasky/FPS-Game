@@ -1,0 +1,394 @@
+{
+  "rule_sha256": "fe2de4ac1b20abdb0296e87b27e2176849903e22c262c0d2be940b12c2f3648a",
+  "rule_file": "/workspace/scratch/2843040516df/materials-recovered/meregate-enamel-edge-independent-qa-1230/predeclared-physical-equivalence-rule.json",
+  "source_native_pinned_prior_strict_failure_preserved": true,
+  "actual_native_material_and_collision": {
+    "actual_unchanged_collision_shapes": 8,
+    "actual_unchanged_mesh_roles": 8,
+    "tiers": {
+      "Far": {
+        "actual_same_albedo": "res://Map001/Props/B-STREET_SIGN-003/textures/Meregate_Original_DistrictEmblem_BaseColor.png",
+        "actual_same_material": "res://Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_face.tres",
+        "actual_same_normal": "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png",
+        "actual_same_roughness": "res://Map001/Props/B-STREET_SIGN-003/textures/Meregate_Original_Print_and_Enamel_Roughness.png",
+        "actual_same_transform_and_lod": true,
+        "candidate": {
+          "finite_tangent_values": 1336,
+          "native_material_derived_arrays": true,
+          "native_vertices": 334,
+          "tangent_values": 1336,
+          "triangles": 320
+        },
+        "original": {
+          "finite_tangent_values": 1176,
+          "native_material_derived_arrays": true,
+          "native_vertices": 294,
+          "tangent_values": 1176,
+          "triangles": 320
+        }
+      },
+      "Near": {
+        "actual_same_albedo": "res://Map001/Props/B-STREET_SIGN-003/textures/Meregate_Original_DistrictEmblem_BaseColor.png",
+        "actual_same_material": "res://Map001/Props/B-STREET_SIGN-003/materials/MAT_Meregate_face.tres",
+        "actual_same_normal": "res://Map001/Props/B-TRASH_CAN_DUMPSTER-002/textures/Fenwick_ReturnedZinc_NormalGL.png",
+        "actual_same_roughness": "res://Map001/Props/B-STREET_SIGN-003/textures/Meregate_Original_Print_and_Enamel_Roughness.png",
+        "actual_same_transform_and_lod": true,
+        "candidate": {
+          "finite_tangent_values": 2616,
+          "native_material_derived_arrays": true,
+          "native_vertices": 654,
+          "tangent_values": 2616,
+          "triangles": 640
+        },
+        "original": {
+          "finite_tangent_values": 2296,
+          "native_material_derived_arrays": true,
+          "native_vertices": 574,
+          "tangent_values": 2296,
+          "triangles": 640
+        }
+      }
+    }
+  },
+  "candidate_exact_bytes": [
+    {
+      "path": "Map001/Props/B-STREET_SIGN-003/revisions/r1_1/PF_MeregateFictionalCivicSeal_R1_1.tscn",
+      "sha256": "4f2cc06e38a89baf644d366065983e91f3e471502442be89bad2d67c18917fcc",
+      "bytes": 651
+    },
+    {
+      "path": "Map001/Props/B-STREET_SIGN-003/revisions/r1_1/meshes/SM_Meregate_face_Far_R1_1.obj",
+      "sha256": "63ebafb814a47013d1304c822b49d50a1fb000cf286f335b877f9d5eb1c60d30",
+      "bytes": 69842
+    },
+    {
+      "path": "Map001/Props/B-STREET_SIGN-003/revisions/r1_1/meshes/SM_Meregate_face_Near_R1_1.obj.import",
+      "sha256": "c04203437ac3462be483a48576091232cecf05b43dbb94497f059646164454fc",
+      "bytes": 841
+    },
+    {
+      "path": "Map001/Props/B-STREET_SIGN-003/revisions/r1_1/meshes/SM_Meregate_face_Near_R1_1.obj",
+      "sha256": "84cb99ff167e94185fcbf70fe4a2c3bb55a59506cae080b2c30a37d53ddfbfb3",
+      "bytes": 142178
+    },
+    {
+      "path": "Map001/Props/B-STREET_SIGN-003/revisions/r1_1/meshes/SM_Meregate_face_Far_R1_1.obj.import",
+      "sha256": "82e702e606fbf8f900900f492cfaeb5efb945de7be7ae7409f180271ef49b0f8",
+      "bytes": 837
+    }
+  ],
+  "tiers": {
+    "Near": {
+      "frozen_gates": [
+        {
+          "gate": "observed old native .1mm XY lattice precondition",
+          "pass": false,
+          "observed": {
+            "original_xy_lattice_residual_mm": 0.049394965171813965,
+            "observed_integer_step_gcd": 1,
+            "observed_xy_lattice_mm": 0.1
+          }
+        },
+        {
+          "gate": "one-to-one unambiguous exact authored source triangle correspondence",
+          "pass": true,
+          "observed": {
+            "original": {
+              "source_triangles": 640,
+              "native_triangles": 640,
+              "unique_one_to_one": true,
+              "minimum_centroid_correspondence_margin_mm": 3.5897179934842156,
+              "max_centroid_distance_mm": 6.708583436153235e-06
+            },
+            "candidate": {
+              "source_triangles": 640,
+              "native_triangles": 640,
+              "unique_one_to_one": true,
+              "minimum_centroid_correspondence_margin_mm": 3.5806384113807748,
+              "max_centroid_distance_mm": 0.007566672002025508
+            }
+          }
+        },
+        {
+          "gate": "original native to exact source envelope",
+          "pass": true,
+          "observed": {
+            "min": 4.1723251242853365e-07,
+            "p95": 7.433470802487776e-06,
+            "max": 8.02126671550371e-06
+          }
+        },
+        {
+          "gate": "candidate native to exact source envelope",
+          "pass": true,
+          "observed": {
+            "min": 0.0006970751619301119,
+            "p95": 0.00768089479896954,
+            "max": 0.008753068422490852
+          }
+        },
+        {
+          "gate": "native pair physical envelope",
+          "pass": true,
+          "observed": {
+            "min": 0.0007011863279152344,
+            "p95": 0.0076804329146205295,
+            "max": 0.008746908637795116
+          }
+        },
+        {
+          "gate": "native depth fixed",
+          "pass": true,
+          "observed": 0.0
+        },
+        {
+          "gate": "native bounds exact within precision",
+          "pass": true,
+          "observed": 0.0
+        },
+        {
+          "gate": "native source-corresponded winding 100%",
+          "pass": true,
+          "observed": 1.0
+        },
+        {
+          "gate": "untargeted actual native UV vectors unchanged within project seam tolerance",
+          "pass": true,
+          "observed": {
+            "min": 1.7701676374575492e-06,
+            "p95": 1.7789964584981786e-05,
+            "max": 1.978794537586475e-05
+          }
+        },
+        {
+          "gate": "all actual native normal unit vectors unchanged within project seam tolerance",
+          "pass": false,
+          "observed": {
+            "min": 3.3384117084067666e-06,
+            "p95": 0.00013967318439693518,
+            "max": 0.003120104772265605
+          }
+        },
+        {
+          "gate": "native corrected UV nondegenerate and finite tangent + source print guard",
+          "pass": true,
+          "observed": {
+            "minimum_uv_area2": 0.0001785043848123169,
+            "source_print_guard_px": 37.40244144874711,
+            "finite_tangent_values": 2616
+          }
+        },
+        {
+          "gate": "deliberately worse local numeric shifted control rejected without AABB shift",
+          "pass": true,
+          "observed": {
+            "deliberate_local_lateral_shift_mm": 0.3,
+            "source_triangle_and_corner": [
+              240,
+              0
+            ],
+            "source_file_unchanged": true,
+            "numeric_control_max_source_error_mm": 0.2966919423054265,
+            "numeric_control_max_native_pair_error_mm": 0.2966919422149658,
+            "numeric_control_bounds_delta_mm": 0.0,
+            "source_envelope_rejects": true,
+            "native_pair_envelope_rejects": true
+          }
+        }
+      ],
+      "passed": 10,
+      "total": 12,
+      "prior_strict_native_signature": "FAILED (separate, not relabeled)",
+      "max_native_pair_position_mm": 0.008746908637795116,
+      "untargeted_native_uv_delta": {
+        "min": 1.7701676374575492e-06,
+        "p95": 1.7789964584981786e-05,
+        "max": 1.978794537586475e-05
+      },
+      "native_corner_normal_delta": {
+        "min": 3.3384117084067666e-06,
+        "p95": 0.00013967318439693518,
+        "max": 0.003120104772265605
+      },
+      "negative_control": {
+        "deliberate_local_lateral_shift_mm": 0.3,
+        "source_triangle_and_corner": [
+          240,
+          0
+        ],
+        "source_file_unchanged": true,
+        "numeric_control_max_source_error_mm": 0.2966919423054265,
+        "numeric_control_max_native_pair_error_mm": 0.2966919422149658,
+        "numeric_control_bounds_delta_mm": 0.0,
+        "source_envelope_rejects": true,
+        "native_pair_envelope_rejects": true
+      }
+    },
+    "Far": {
+      "frozen_gates": [
+        {
+          "gate": "observed old native .1mm XY lattice precondition",
+          "pass": false,
+          "observed": {
+            "original_xy_lattice_residual_mm": 0.049394965171813965,
+            "observed_integer_step_gcd": 1,
+            "observed_xy_lattice_mm": 0.1
+          }
+        },
+        {
+          "gate": "one-to-one unambiguous exact authored source triangle correspondence",
+          "pass": true,
+          "observed": {
+            "original": {
+              "source_triangles": 320,
+              "native_triangles": 320,
+              "unique_one_to_one": true,
+              "minimum_centroid_correspondence_margin_mm": 3.5885706112878015,
+              "max_centroid_distance_mm": 7.1154611778435465e-06
+            },
+            "candidate": {
+              "source_triangles": 320,
+              "native_triangles": 320,
+              "unique_one_to_one": true,
+              "minimum_centroid_correspondence_margin_mm": 3.58007879039114,
+              "max_centroid_distance_mm": 0.007354243429744761
+            }
+          }
+        },
+        {
+          "gate": "original native to exact source envelope",
+          "pass": true,
+          "observed": {
+            "min": 4.1723251242853365e-07,
+            "p95": 7.4865115470919445e-06,
+            "max": 8.02126671550371e-06
+          }
+        },
+        {
+          "gate": "candidate native to exact source envelope",
+          "pass": true,
+          "observed": {
+            "min": 0.0006970751619301119,
+            "p95": 0.008131300346278238,
+            "max": 0.008753068422490852
+          }
+        },
+        {
+          "gate": "native pair physical envelope",
+          "pass": true,
+          "observed": {
+            "min": 0.0007011863279152344,
+            "p95": 0.008131666198772218,
+            "max": 0.008746908637795116
+          }
+        },
+        {
+          "gate": "native depth fixed",
+          "pass": true,
+          "observed": 0.0
+        },
+        {
+          "gate": "native bounds exact within precision",
+          "pass": true,
+          "observed": 0.0
+        },
+        {
+          "gate": "native source-corresponded winding 100%",
+          "pass": true,
+          "observed": 1.0
+        },
+        {
+          "gate": "untargeted actual native UV vectors unchanged within project seam tolerance",
+          "pass": true,
+          "observed": {
+            "min": 1.7701676374575492e-06,
+            "p95": 1.8491374422042138e-05,
+            "max": 1.978794537586475e-05
+          }
+        },
+        {
+          "gate": "all actual native normal unit vectors unchanged within project seam tolerance",
+          "pass": false,
+          "observed": {
+            "min": 6.1973947877169854e-06,
+            "p95": 0.00014617485029372722,
+            "max": 0.00017536981130841328
+          }
+        },
+        {
+          "gate": "native corrected UV nondegenerate and finite tangent + source print guard",
+          "pass": true,
+          "observed": {
+            "minimum_uv_area2": 0.0003559575231747436,
+            "source_print_guard_px": 36.25756892934928,
+            "finite_tangent_values": 1336
+          }
+        },
+        {
+          "gate": "deliberately worse local numeric shifted control rejected without AABB shift",
+          "pass": true,
+          "observed": {
+            "deliberate_local_lateral_shift_mm": 0.3,
+            "source_triangle_and_corner": [
+              120,
+              0
+            ],
+            "source_file_unchanged": true,
+            "numeric_control_max_source_error_mm": 0.2966919423054265,
+            "numeric_control_max_native_pair_error_mm": 0.2966919422149658,
+            "numeric_control_bounds_delta_mm": 0.0,
+            "source_envelope_rejects": true,
+            "native_pair_envelope_rejects": true
+          }
+        }
+      ],
+      "passed": 10,
+      "total": 12,
+      "prior_strict_native_signature": "FAILED (separate, not relabeled)",
+      "max_native_pair_position_mm": 0.008746908637795116,
+      "untargeted_native_uv_delta": {
+        "min": 1.7701676374575492e-06,
+        "p95": 1.8491374422042138e-05,
+        "max": 1.978794537586475e-05
+      },
+      "native_corner_normal_delta": {
+        "min": 6.1973947877169854e-06,
+        "p95": 0.00014617485029372722,
+        "max": 0.00017536981130841328
+      },
+      "negative_control": {
+        "deliberate_local_lateral_shift_mm": 0.3,
+        "source_triangle_and_corner": [
+          120,
+          0
+        ],
+        "source_file_unchanged": true,
+        "numeric_control_max_source_error_mm": 0.2966919423054265,
+        "numeric_control_max_native_pair_error_mm": 0.2966919422149658,
+        "numeric_control_bounds_delta_mm": 0.0,
+        "source_envelope_rejects": true,
+        "native_pair_envelope_rejects": true
+      }
+    }
+  },
+  "global_gates": [
+    {
+      "gate": "source exact UV-only proof and original front/back/bevel bytes exact",
+      "pass": true,
+      "observed": null
+    },
+    {
+      "gate": "actual 8 other mesh role resources and 8 collision resources equal",
+      "pass": true,
+      "observed": null
+    },
+    {
+      "gate": "exact original inherited face material unchanged",
+      "pass": true,
+      "observed": null
+    }
+  ],
+  "scoped_physical_equivalence_eligible": false,
+  "decision": "HOLD: ONE OR MORE PREDECLARED GATES FAILED; DO NOT ALTER THRESHOLDS OR SOURCE",
+  "no_visual_or_whole_approval": true
+}
