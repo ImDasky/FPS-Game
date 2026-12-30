@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" load_steps=5 format=3]
+[ext_resource type="Shader" path="res://shared/Map001/K-PAINTED_SURFACE-004/MAT_URB_Powder_MetricUV_004.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/TEX_Frame_Powder_BaseColor.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/TEX_Frame_Powder_Roughness.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/TEX_Frame_Powder_NormalGL.png" id="4"]
+[resource]
+resource_name = "Westbrook optional green-grey factory bonded powder on folded steel cassette / original K004 / 64mm"
+shader = ExtResource("1")
+shader_parameter/field_color = ExtResource("2")
+shader_parameter/field_roughness = ExtResource("3")
+shader_parameter/field_normal = ExtResource("4")
+shader_parameter/relief_scale = 1.0
+shader_parameter/roughness_offset = 0.0
+shader_parameter/metres_per_uv = Vector2(1,1)

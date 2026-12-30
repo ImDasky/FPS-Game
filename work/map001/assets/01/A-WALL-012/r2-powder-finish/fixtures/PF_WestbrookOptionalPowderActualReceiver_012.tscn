@@ -1,0 +1,48 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-WALL-012/Westbrook/OptionalPowder/PF_URB_WestbrookOptionalPowderFacade_012.tscn" id="wall"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-WALL-007/PF_URB_RidgemereTwinSashResidence_007.tscn" id="prior"]
+[node name="WestbrookPairedActualReceiver" type="Node3D"]
+[node name="Westbrook" parent="." instance=ExtResource("wall")]
+[node name="Incoming" parent="." instance=ExtResource("prior")]
+position = Vector3(-4,0,-0.25)
+[node name="Outgoing" parent="." instance=ExtResource("prior")]
+position = Vector3(4,0,-0.25)
+
+[node name="StreetEye" type="Camera3D" parent="."]
+position = Vector3(1.92,1.55,3.7)
+rotation = Vector3(0.0,-0.021502062,0)
+fov = 61
+near = 0.025
+far = 50.0
+
+[node name="JointEye" type="Camera3D" parent="."]
+position = Vector3(1.03,1.52,0.78)
+rotation = Vector3(-0.156361285,-0.244978663,0)
+fov = 52
+near = 0.025
+far = 50.0
+
+[node name="RakingEye" type="Camera3D" parent="."]
+position = Vector3(0.42,1.56,0.37)
+rotation = Vector3(-0.118660094,-1.178297905,0)
+fov = 52
+near = 0.025
+far = 50.0
+
+[node name="VentEye" type="Camera3D" parent="."]
+position = Vector3(1.55,0.72,0.76)
+rotation = Vector3(-0.325661212,-0.140101724,0)
+fov = 48
+near = 0.025
+far = 50.0
+
+[node name="AssemblyEye" type="Camera3D" parent="."]
+position = Vector3(2.78,1.55,5.8)
+rotation = Vector3(0.005117554,0.133453347,0)
+fov = 64
+near = 0.025
+far = 50.0
+
+[node name="StreetSun" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.32,0.80,0)
+shadow_enabled = true

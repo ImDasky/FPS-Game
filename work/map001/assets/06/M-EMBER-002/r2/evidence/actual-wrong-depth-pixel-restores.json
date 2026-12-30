@@ -1,0 +1,23 @@
+{
+  "scope": "Original source wrong-depth negative pixel proof deduplicated against canonical active screenshots without losing any decoded RGB pixels. Encoded full negative PNG not stored when patch sufficient; SHA and exact pixel reconstruction separately recorded.",
+  "patches": {
+    "lower": {
+      "scope": "Lossless exact decoded RGB pixel reconstruction of actual wrong-depth source camera output from new canonical active PNG and actual difference PNG patch. Original raw full encoded negative PNG not duplicated; its original SHA is recorded but reconstructed PNG encoding need not be byte-identical.",
+      "canonical_active_path": "previews/lower-active.png",
+      "canonical_active_sha256": "f283f04670250815cc76c86129b6e21c47268edafc554a1259cf838826413294",
+      "actual_wrong_depth_patch_path": "previews/lower-no-depth-pixel-patch.png",
+      "actual_patch_sha256": "a3c0914fe429961529c9ed394af8bee81ac59015d09a532bfe255bc6181bebe7",
+      "decoded_RGB_patch_box_top_origin": [
+        446,
+        210,
+        531,
+        276
+      ],
+      "actual_original_wrong_depth_decoded_RGB_sha256": "2b15b57af49f62e4526f69ddcc8625c5d77db11377b506b612e9681d3b90b3a9",
+      "original_full_negative_png_sha256": "35e700566b4709ba8a6a6d89457dff3fc8e912203bd3195a651df48ffc683220",
+      "original_full_negative_png_bytes": 571405,
+      "actual_exact_reconstructed_pixels": true,
+      "changed_pixel_count": 51
+    }
+  }
+}

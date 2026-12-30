@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-WALL-012/Westbrook/PF_URB_WestbrookVentilatedServiceFacade_012.tscn" id="1"]
+[ext_resource type="Material" path="MAT_URB_WestbrookOptionalFactoryPowder_012.tres" id="2"]
+[node name="WestbrookOptionalPowderFacade012" instance=ExtResource("1")]
+metadata/finish = "Optional real registered factory bonded green-grey powder applied to 12 intact cassette faces and returns. Original R1 authored zinc rails, baffles, grille and flashings retained. Original geometry and full depth collision unchanged; optional finish, not genuine zinc/photo."
+[node name="CassetteNear" parent="Visual" index="7"]
+material_override = ExtResource("2")
+[node name="CassetteFar" parent="Visual" index="8"]
+material_override = ExtResource("2")

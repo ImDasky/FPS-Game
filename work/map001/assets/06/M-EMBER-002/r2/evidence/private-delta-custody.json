@@ -1,0 +1,36 @@
+{
+  "native_source_first": {
+    "library_file_id": "libfile_52a80eaeee1881918c2120f0b7473fda",
+    "bytes": 84130,
+    "readback_sha256": "2d2ece17c74a3b6b60b6d20cfe0f427bc13788ac6ad0a3345819973754d469e0",
+    "actual_member_count": 19,
+    "scope": "Changed native visual source and tests, independent exact byte/CRC/SHA readback. Prior original source receiver reference, not duplicated. No main/LFS/GPU."
+  },
+  "optical_delta_and_primary_previews": [
+    {
+      "file_name": "Map001-M-EMBER-002-Corbelmere-R2-optical-evidence-delta.zip",
+      "library_file_id": "libfile_59472cc8bf1081918cd0853c986cf0e3",
+      "bytes": 1405546,
+      "readback_sha256": "c98b7456ddafd9e8406f5c43ce0f61aa09707e325dfc0660515cc2abea7ce936",
+      "exact_pixel_reconstruction_from_downloaded_archive": [
+        "lower"
+      ],
+      "exact_member_count": 14
+    },
+    {
+      "file_name": "Corbelmere-R2-lower-actual.jpg",
+      "library_file_id": "libfile_733b966e34448191b193b16bbe4f6b05",
+      "bytes": 213342,
+      "readback_sha256": "2cd0fe3ee1cc0c311106d388c518b27f1d30a77bdefe25c00b1f4c3c43f9ee3d"
+    },
+    {
+      "file_name": "Corbelmere-R2-upper-actual.jpg",
+      "library_file_id": "libfile_989a62e260e08191a95aa19ac8e22799",
+      "bytes": 218799,
+      "readback_sha256": "88e8c19f7ae2d8170f2085af22eb3f939c5a6833c4a2e618bb4c2a540c1de92c"
+    }
+  ],
+  "combined_new_archive_bytes": 1489676,
+  "combined_primary_preview_bytes": 432141,
+  "scope": "Actual exact independent fresh readbacks, CRC and SHA every archive member. Wrong-depth actual screenshot pixel patch reconstructed exact decoded RGB from actual downloaded archive; original encoded full duplicate negative PNG not separately retained. Primary JPEGs separately verified; original stock source and previous aliases exact. No LFS/main/GPU."
+}

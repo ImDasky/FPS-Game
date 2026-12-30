@@ -1,0 +1,11 @@
+{
+  "scope":"R-LIGHT-002 original urban masonry day-lighting study. Relative energy in CPU Cycles, not calibrated lux or native Godot equivalence.",
+  "world_coordinates":"Godot right-hand x-right, y-up, z-forward-to-viewer here. Source witness translated by existing exact Kingswell renderer.",
+  "common":{"camera":["WholeEye","BondEye"],"modes":["beauty","clay"],"raster":[720,455],"seed":20261229,"exposure_ev":0.0,"gamma":1.0,"view_transform":"AgX","samples_max":128,"sky_horizon_exponent":"smooth EASE","ground_horizon":"same lower ramp endpoint; no added geometry"},
+  "rigs":{
+    "overcast":{"description":"Cloud-covered broad neutral outdoor sky: brighter zenith, diffuse fill; no sharp direct sun or artificial local lighting.","sky_horizon_rgb_linear":[0.61,0.66,0.72],"sky_zenith_rgb_linear":[0.79,0.83,0.88],"sky_strength":0.82,"sun_energy":0.0,"sun_rgb":[1.0,1.0,1.0],"sun_diameter_deg":0.53,"sun_elevation_deg":15.0,"sun_azimuth_deg_from_positive_z_toward_positive_x":51.0},
+    "directional":{"description":"Late-afternoon low direct realistic daylight with neutral-cool diffuse sky, slight warm sun. Real contact shadows via physical path tracing, no drawn AO or added cards.","sky_horizon_rgb_linear":[0.65,0.73,0.82],"sky_zenith_rgb_linear":[0.30,0.46,0.68],"sky_strength":0.52,"sun_energy":2.6,"sun_rgb":[1.0,0.91,0.80],"sun_diameter_deg":0.53,"sun_elevation_deg":15.0,"sun_azimuth_deg_from_positive_z_toward_positive_x":51.0}
+  },
+  "readability_gate":"Display-referred geometry-mask p05 >= 18 and p99 <= 245 on both fixtures, at fixed exposure. Not universal competitive gameplay acceptance. Clay actual short-shadow sample statistics demonstrate real relief independently of texture.",
+  "preserve":"Exact source native visible LOD set, transforms, material channels and two source cameras, no source scene changes. Clay is intentional diagnostic override; not material performance equivalence. No real combat/layout/engine changes."
+}

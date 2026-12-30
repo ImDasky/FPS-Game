@@ -1,0 +1,19 @@
+[gd_scene load_steps=7 format=3]
+[ext_resource type="Script" path="MerecrossScrap.gd" id="1"]
+[ext_resource type="ArrayMesh" path="SM_URB_MerecrossTornLeaflet_002.obj" id="2"]
+[ext_resource type="Shader" path="merecross_scrap.gdshader" id="3"]
+[ext_resource type="Texture2D" path="paper_albedo.png" id="4"]
+[ext_resource type="Texture2D" path="paper_roughness.png" id="5"]
+[sub_resource type="ShaderMaterial" id="paper"]
+shader=ExtResource("3")
+shader_parameter/paper_albedo=ExtResource("4")
+shader_parameter/paper_roughness=ExtResource("5")
+[node name="MerecrossGroundSkimmingScrap002" type="Node3D"]
+script=ExtResource("1")
+[node name="Paper" type="MeshInstance3D" parent="."]
+mesh=ExtResource("2")
+material_override=SubResource("paper")
+visible=false
+cast_shadow=1
+gi_mode=0
+visibility_range_end=12.0

@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" load_steps=6 format=3]
+[ext_resource type="Shader" path="Ternwick_SharedDarkHopsack.gdshader" id="1"]
+[ext_resource type="Texture2D" path="../../../../../02/C-CHAIR-003/r1-native/production/Map001/Props/C-CHAIR-003/textures/Idra_Hopsack_BaseColor.png" id="2"]
+[ext_resource type="Texture2D" path="../../../../../02/C-CHAIR-003/r1-native/production/Map001/Props/C-CHAIR-003/textures/Idra_Hopsack_Roughness.png" id="3"]
+[ext_resource type="Texture2D" path="../../../../../02/C-CHAIR-003/r1-native/production/Map001/Props/C-CHAIR-003/textures/Idra_Hopsack_NormalGL.png" id="4"]
+[ext_resource type="Texture2D" path="../../../../../03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_BaseColor.png" id="5"]
+[resource]
+shader=ExtResource("1")
+shader_parameter/weave_color=ExtResource("2")
+shader_parameter/weave_rough=ExtResource("3")
+shader_parameter/weave_normal=ExtResource("4")
+shader_parameter/floor_dust=ExtResource("5")
