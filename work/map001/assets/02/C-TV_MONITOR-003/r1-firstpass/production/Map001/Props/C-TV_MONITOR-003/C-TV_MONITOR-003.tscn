@@ -1,0 +1,28 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="../B-MAILBOX-001/FensideEnamel.tres" id="m_metal"]
+[ext_resource type="ArrayMesh" path="meshes/SM_HenswickLegacyConvexDisplayArt_metal_Near.obj" id="Near_metal"]
+[ext_resource type="ArrayMesh" path="meshes/SM_HenswickLegacyConvexDisplayArt_metal_Far.obj" id="Far_metal"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-WALL-006/MAT_URB_SeatedCommercialGlass_006.tres" id="m_glass"]
+[ext_resource type="ArrayMesh" path="meshes/SM_HenswickLegacyConvexDisplayArt_glass_Near.obj" id="Near_glass"]
+[ext_resource type="ArrayMesh" path="meshes/SM_HenswickLegacyConvexDisplayArt_glass_Far.obj" id="Far_glass"]
+[node name="HenswickLegacyConvexDisplayArt" type="Node3D"]
+metadata/asset_id = "C-TV_MONITOR-003"
+metadata/status = "Static unpowered decorative blank display art; no working screen/electronics/light/content, no gameplay interaction or blocking. Source-first validation held pending visual and final."
+[node name="Near_metal" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near_metal")
+material_override = ExtResource("m_metal")
+visibility_range_end = 4.2
+[node name="Near_glass" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near_glass")
+material_override = ExtResource("m_glass")
+visibility_range_end = 4.2
+[node name="Far_metal" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far_metal")
+material_override = ExtResource("m_metal")
+visibility_range_end = 28.0
+visibility_range_begin = 4.2
+[node name="Far_glass" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far_glass")
+material_override = ExtResource("m_glass")
+visibility_range_end = 28.0
+visibility_range_begin = 4.2

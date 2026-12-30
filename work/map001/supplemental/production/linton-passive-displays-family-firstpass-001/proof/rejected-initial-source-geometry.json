@@ -1,0 +1,4193 @@
+{
+  "profiles": {
+    "C-TV_MONITOR-001": {
+      "name": "AlderwickLandscapeDisplayArt",
+      "purpose": "Original contemporary low-bezel landscape unpowered display shell with actual separate glass cover/dark blank panel, stepped rear opaque casing, two independently supported floor-facing table feet; no media or working equipment.",
+      "components": [
+        {
+          "name": "TaperedSteppedRearMetalHousing",
+          "kind": "case_loft",
+          "center": [
+            0,
+            0.33,
+            0
+          ],
+          "profile": [
+            [
+              -0.046,
+              0.704,
+              0.402,
+              0.016
+            ],
+            [
+              -0.041,
+              0.727,
+              0.42,
+              0.015
+            ],
+            [
+              -0.02,
+              0.748,
+              0.436,
+              0.016
+            ],
+            [
+              0.008,
+              0.753,
+              0.443,
+              0.014
+            ],
+            [
+              0.013,
+              0.749,
+              0.439,
+              0.013
+            ]
+          ],
+          "role": "shell",
+          "axis": 2
+        },
+        {
+          "name": "OpaqueDarkInactivePanel",
+          "kind": "rect",
+          "center": [
+            0,
+            0.33,
+            0.018
+          ],
+          "size": [
+            0.736,
+            0.414,
+            0.016
+          ],
+          "axis": 2,
+          "grain": 2,
+          "r": 0.006,
+          "bevel": 0.0012,
+          "role": "liner",
+          "rot": 0
+        },
+        {
+          "name": "SeparateFlatGlassCover",
+          "kind": "curve_panel",
+          "center": [
+            0,
+            0.33,
+            0.031
+          ],
+          "size": [
+            0.742,
+            0.42,
+            0.0068
+          ],
+          "radius": 0.01,
+          "bulge": 0.0,
+          "role": "glass",
+          "axis": 2
+        },
+        {
+          "name": "RaisedBezelL",
+          "kind": "rect",
+          "center": [
+            -0.378,
+            0.33,
+            0.017
+          ],
+          "size": [
+            0.026,
+            0.41100000000000003,
+            0.039
+          ],
+          "axis": 2,
+          "grain": 2,
+          "r": 0.007,
+          "bevel": 0.0015,
+          "role": "liner",
+          "rot": 0
+        },
+        {
+          "name": "RaisedBezelR",
+          "kind": "rect",
+          "center": [
+            0.378,
+            0.33,
+            0.017
+          ],
+          "size": [
+            0.026,
+            0.41100000000000003,
+            0.039
+          ],
+          "axis": 2,
+          "grain": 2,
+          "r": 0.007,
+          "bevel": 0.0015,
+          "role": "liner",
+          "rot": 0
+        },
+        {
+          "name": "RaisedBezelT",
+          "kind": "rect",
+          "center": [
+            0,
+            0.5465,
+            0.017
+          ],
+          "size": [
+            0.782,
+            0.026,
+            0.039
+          ],
+          "axis": 2,
+          "grain": 2,
+          "r": 0.007,
+          "bevel": 0.0015,
+          "role": "liner",
+          "rot": 0
+        },
+        {
+          "name": "RaisedBezelB",
+          "kind": "rect",
+          "center": [
+            0,
+            0.1135,
+            0.017
+          ],
+          "size": [
+            0.782,
+            0.026,
+            0.039
+          ],
+          "axis": 2,
+          "grain": 2,
+          "r": 0.007,
+          "bevel": 0.0015,
+          "role": "liner",
+          "rot": 0
+        },
+        {
+          "name": "LowSplayedFoot0Sole",
+          "kind": "rect",
+          "center": [
+            -0.286,
+            0.008,
+            0.006
+          ],
+          "size": [
+            0.103,
+            0.016,
+            0.232
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.011,
+          "bevel": 0.0018,
+          "role": "gasket",
+          "rot": 0
+        },
+        {
+          "name": "LowSplayedFoot0Stem",
+          "kind": "rect",
+          "center": [
+            -0.286,
+            0.061,
+            -0.009
+          ],
+          "size": [
+            0.048,
+            0.119,
+            0.064
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.009,
+          "bevel": 0.0018,
+          "role": "shell",
+          "rot": 0
+        },
+        {
+          "name": "LowSplayedFoot1Sole",
+          "kind": "rect",
+          "center": [
+            0.286,
+            0.008,
+            0.006
+          ],
+          "size": [
+            0.103,
+            0.016,
+            0.232
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.011,
+          "bevel": 0.0018,
+          "role": "gasket",
+          "rot": 0
+        },
+        {
+          "name": "LowSplayedFoot1Stem",
+          "kind": "rect",
+          "center": [
+            0.286,
+            0.061,
+            -0.009
+          ],
+          "size": [
+            0.048,
+            0.119,
+            0.064
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.009,
+          "bevel": 0.0018,
+          "role": "shell",
+          "rot": 0
+        }
+      ],
+      "joins": [
+        [
+          "TaperedSteppedRearMetalHousing",
+          "OpaqueDarkInactivePanel"
+        ],
+        [
+          "RaisedBezelL",
+          "TaperedSteppedRearMetalHousing"
+        ],
+        [
+          "RaisedBezelL",
+          "SeparateFlatGlassCover"
+        ],
+        [
+          "RaisedBezelR",
+          "TaperedSteppedRearMetalHousing"
+        ],
+        [
+          "RaisedBezelR",
+          "SeparateFlatGlassCover"
+        ],
+        [
+          "RaisedBezelT",
+          "TaperedSteppedRearMetalHousing"
+        ],
+        [
+          "RaisedBezelT",
+          "SeparateFlatGlassCover"
+        ],
+        [
+          "RaisedBezelB",
+          "TaperedSteppedRearMetalHousing"
+        ],
+        [
+          "RaisedBezelB",
+          "SeparateFlatGlassCover"
+        ],
+        [
+          "RaisedBezelL",
+          "RaisedBezelT"
+        ],
+        [
+          "RaisedBezelR",
+          "RaisedBezelT"
+        ],
+        [
+          "RaisedBezelL",
+          "RaisedBezelB"
+        ],
+        [
+          "RaisedBezelR",
+          "RaisedBezelB"
+        ],
+        [
+          "LowSplayedFoot0Sole",
+          "LowSplayedFoot0Stem"
+        ],
+        [
+          "LowSplayedFoot0Stem",
+          "TaperedSteppedRearMetalHousing"
+        ],
+        [
+          "LowSplayedFoot1Sole",
+          "LowSplayedFoot1Stem"
+        ],
+        [
+          "LowSplayedFoot1Stem",
+          "TaperedSteppedRearMetalHousing"
+        ]
+      ],
+      "seats": [
+        [
+          -0.286,
+          0.006
+        ],
+        [
+          -0.27399999999999997,
+          0.006
+        ],
+        [
+          -0.298,
+          0.006
+        ],
+        [
+          -0.286,
+          0.015
+        ],
+        [
+          -0.286,
+          -0.002999999999999999
+        ],
+        [
+          0.286,
+          0.006
+        ],
+        [
+          0.298,
+          0.006
+        ],
+        [
+          0.27399999999999997,
+          0.006
+        ],
+        [
+          0.286,
+          0.015
+        ],
+        [
+          0.286,
+          -0.002999999999999999
+        ]
+      ],
+      "feature": {
+        "screen_y": 0.33,
+        "screen_z_nom": 0.0344,
+        "glass_depth_min": 0.006,
+        "glass_depth_max": 0.0075,
+        "expected_screen_width": 0.742,
+        "flatness_max": 0.00035,
+        "mode": "flat",
+        "receiver": [
+          0.0,
+          0.025
+        ],
+        "screen_samples": [
+          [
+            -0.2,
+            0.33
+          ],
+          [
+            0,
+            0.33
+          ],
+          [
+            0.2,
+            0.33
+          ]
+        ],
+        "bezel_samples": [
+          [
+            0.379,
+            0.33
+          ],
+          [
+            -0.379,
+            0.33
+          ],
+          [
+            0,
+            0.548
+          ]
+        ],
+        "body_lower_min_y": 0.0
+      },
+      "lod": 4.8,
+      "far_cull": 28.0
+    },
+    "C-TV_MONITOR-002": {
+      "name": "WestwayPortraitDeskMonitorArt",
+      "purpose": "Original narrow upright portrait desk monitor form with distinct weighted low stand, central rear neck and physically separate blank screen glass and opaque backing; no electronics or operating display.",
+      "components": [
+        {
+          "name": "WideRoundedPedestalSole",
+          "kind": "rect",
+          "center": [
+            0,
+            0.009,
+            0
+          ],
+          "size": [
+            0.242,
+            0.018,
+            0.225
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.025,
+          "bevel": 0.003,
+          "role": "gasket",
+          "rot": 0
+        },
+        {
+          "name": "SculptedStaticWeightedDeskStand",
+          "kind": "rect",
+          "center": [
+            0,
+            0.026,
+            0
+          ],
+          "size": [
+            0.237,
+            0.024,
+            0.22
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.025,
+          "bevel": 0.004,
+          "role": "shell",
+          "rot": 0
+        },
+        {
+          "name": "SeparateRearStandPost",
+          "kind": "rect",
+          "center": [
+            0,
+            0.147,
+            -0.067
+          ],
+          "size": [
+            0.064,
+            0.238,
+            0.052
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.01,
+          "bevel": 0.002,
+          "role": "shell",
+          "rot": 0
+        },
+        {
+          "name": "FixedRearAttachmentBlock",
+          "kind": "rect",
+          "center": [
+            0,
+            0.251,
+            -0.041
+          ],
+          "size": [
+            0.087,
+            0.079,
+            0.084
+          ],
+          "axis": 2,
+          "grain": 2,
+          "r": 0.008,
+          "bevel": 0.002,
+          "role": "hardware",
+          "rot": 0
+        },
+        {
+          "name": "PortraitSteppedOpaqueRearFrame",
+          "kind": "case_loft",
+          "center": [
+            0,
+            0.408,
+            0
+          ],
+          "profile": [
+            [
+              -0.06,
+              0.312,
+              0.471,
+              0.016
+            ],
+            [
+              -0.048,
+              0.336,
+              0.501,
+              0.015
+            ],
+            [
+              -0.019,
+              0.346,
+              0.527,
+              0.014
+            ],
+            [
+              0.011,
+              0.347,
+              0.535,
+              0.013
+            ],
+            [
+              0.017,
+              0.339,
+              0.528,
+              0.014
+            ]
+          ],
+          "role": "shell",
+          "axis": 2
+        },
+        {
+          "name": "SeparateOpaqueInactivePortraitPanel",
+          "kind": "rect",
+          "center": [
+            0,
+            0.408,
+            0.021
+          ],
+          "size": [
+            0.323,
+            0.51,
+            0.014
+          ],
+          "axis": 2,
+          "grain": 2,
+          "r": 0.008,
+          "bevel": 0.0014,
+          "role": "liner",
+          "rot": 0
+        },
+        {
+          "name": "SeparatePortraitFlatGlassCover",
+          "kind": "curve_panel",
+          "center": [
+            0,
+            0.408,
+            0.033
+          ],
+          "size": [
+            0.327,
+            0.514,
+            0.0072
+          ],
+          "radius": 0.012,
+          "bulge": 0.0,
+          "role": "glass",
+          "axis": 2
+        },
+        {
+          "name": "RaisedBezelL",
+          "kind": "rect",
+          "center": [
+            -0.17099999999999999,
+            0.408,
+            0.02
+          ],
+          "size": [
+            0.021,
+            0.516,
+            0.041
+          ],
+          "axis": 2,
+          "grain": 2,
+          "r": 0.0056700000000000006,
+          "bevel": 0.0015,
+          "role": "liner",
+          "rot": 0
+        },
+        {
+          "name": "RaisedBezelR",
+          "kind": "rect",
+          "center": [
+            0.17099999999999999,
+            0.408,
+            0.02
+          ],
+          "size": [
+            0.021,
+            0.516,
+            0.041
+          ],
+          "axis": 2,
+          "grain": 2,
+          "r": 0.0056700000000000006,
+          "bevel": 0.0015,
+          "role": "liner",
+          "rot": 0
+        },
+        {
+          "name": "RaisedBezelT",
+          "kind": "rect",
+          "center": [
+            0,
+            0.6745000000000001,
+            0.02
+          ],
+          "size": [
+            0.363,
+            0.021,
+            0.041
+          ],
+          "axis": 2,
+          "grain": 2,
+          "r": 0.0056700000000000006,
+          "bevel": 0.0015,
+          "role": "liner",
+          "rot": 0
+        },
+        {
+          "name": "RaisedBezelB",
+          "kind": "rect",
+          "center": [
+            0,
+            0.14149999999999996,
+            0.02
+          ],
+          "size": [
+            0.363,
+            0.021,
+            0.041
+          ],
+          "axis": 2,
+          "grain": 2,
+          "r": 0.0056700000000000006,
+          "bevel": 0.0015,
+          "role": "liner",
+          "rot": 0
+        }
+      ],
+      "joins": [
+        [
+          "WideRoundedPedestalSole",
+          "SculptedStaticWeightedDeskStand"
+        ],
+        [
+          "SculptedStaticWeightedDeskStand",
+          "SeparateRearStandPost"
+        ],
+        [
+          "SeparateRearStandPost",
+          "FixedRearAttachmentBlock"
+        ],
+        [
+          "FixedRearAttachmentBlock",
+          "PortraitSteppedOpaqueRearFrame"
+        ],
+        [
+          "PortraitSteppedOpaqueRearFrame",
+          "SeparateOpaqueInactivePortraitPanel"
+        ],
+        [
+          "RaisedBezelL",
+          "PortraitSteppedOpaqueRearFrame"
+        ],
+        [
+          "RaisedBezelL",
+          "SeparatePortraitFlatGlassCover"
+        ],
+        [
+          "RaisedBezelR",
+          "PortraitSteppedOpaqueRearFrame"
+        ],
+        [
+          "RaisedBezelR",
+          "SeparatePortraitFlatGlassCover"
+        ],
+        [
+          "RaisedBezelT",
+          "PortraitSteppedOpaqueRearFrame"
+        ],
+        [
+          "RaisedBezelT",
+          "SeparatePortraitFlatGlassCover"
+        ],
+        [
+          "RaisedBezelB",
+          "PortraitSteppedOpaqueRearFrame"
+        ],
+        [
+          "RaisedBezelB",
+          "SeparatePortraitFlatGlassCover"
+        ],
+        [
+          "RaisedBezelL",
+          "RaisedBezelT"
+        ],
+        [
+          "RaisedBezelR",
+          "RaisedBezelT"
+        ],
+        [
+          "RaisedBezelL",
+          "RaisedBezelB"
+        ],
+        [
+          "RaisedBezelR",
+          "RaisedBezelB"
+        ]
+      ],
+      "seats": [
+        [
+          0,
+          0
+        ],
+        [
+          0.07,
+          0
+        ],
+        [
+          -0.07,
+          0
+        ],
+        [
+          0,
+          0.075
+        ],
+        [
+          0,
+          -0.075
+        ]
+      ],
+      "feature": {
+        "screen_y": 0.408,
+        "screen_z_nom": 0.0366,
+        "glass_depth_min": 0.0065,
+        "glass_depth_max": 0.008,
+        "expected_screen_width": 0.327,
+        "flatness_max": 0.00035,
+        "mode": "flat",
+        "receiver": [
+          0.14,
+          0.045
+        ],
+        "screen_samples": [
+          [
+            -0.09,
+            0.408
+          ],
+          [
+            0,
+            0.408
+          ],
+          [
+            0.09,
+            0.408
+          ]
+        ],
+        "bezel_samples": [
+          [
+            0.17,
+            0.408
+          ],
+          [
+            -0.17,
+            0.408
+          ],
+          [
+            0,
+            0.677
+          ]
+        ],
+        "body_lower_min_y": 0.0
+      },
+      "lod": 4.2,
+      "far_cull": 28.0
+    },
+    "C-TV_MONITOR-003": {
+      "name": "HenswickLegacyConvexDisplayArt",
+      "purpose": "Original legacy service-room bulky display housing with progressively modeled wide front/narrow rear casing, actual curved thick glass with convex front, dark curved substrate, four independent feet, inert fixed art; no circuits or functional controls.",
+      "components": [
+        {
+          "name": "DeepTaperedLegacyOpaqueHousing",
+          "kind": "case_loft",
+          "center": [
+            0,
+            0.28,
+            0
+          ],
+          "profile": [
+            [
+              -0.23,
+              0.42,
+              0.34,
+              0.034
+            ],
+            [
+              -0.222,
+              0.435,
+              0.355,
+              0.034
+            ],
+            [
+              -0.183,
+              0.454,
+              0.37,
+              0.031
+            ],
+            [
+              -0.109,
+              0.487,
+              0.395,
+              0.032
+            ],
+            [
+              -0.045,
+              0.527,
+              0.434,
+              0.03
+            ],
+            [
+              0.056,
+              0.55,
+              0.466,
+              0.027
+            ],
+            [
+              0.103,
+              0.546,
+              0.46,
+              0.026
+            ]
+          ],
+          "role": "shell",
+          "axis": 2
+        },
+        {
+          "name": "PhysicallyCurvedDarkPanelBacking",
+          "kind": "curve_panel",
+          "center": [
+            0,
+            0.28,
+            0.108
+          ],
+          "size": [
+            0.495,
+            0.392,
+            0.011
+          ],
+          "radius": 0.039,
+          "bulge": 0.023,
+          "role": "liner",
+          "axis": 2
+        },
+        {
+          "name": "SeparateConvexGlassCover",
+          "kind": "curve_panel",
+          "center": [
+            0,
+            0.28,
+            0.115
+          ],
+          "size": [
+            0.502,
+            0.399,
+            0.008
+          ],
+          "radius": 0.043,
+          "bulge": 0.024,
+          "role": "glass",
+          "axis": 2
+        },
+        {
+          "name": "RaisedBezelL",
+          "kind": "rect",
+          "center": [
+            -0.2635,
+            0.28,
+            0.112
+          ],
+          "size": [
+            0.032,
+            0.414,
+            0.052
+          ],
+          "axis": 2,
+          "grain": 2,
+          "r": 0.007,
+          "bevel": 0.0015,
+          "role": "liner",
+          "rot": 0
+        },
+        {
+          "name": "RaisedBezelR",
+          "kind": "rect",
+          "center": [
+            0.2635,
+            0.28,
+            0.112
+          ],
+          "size": [
+            0.032,
+            0.414,
+            0.052
+          ],
+          "axis": 2,
+          "grain": 2,
+          "r": 0.007,
+          "bevel": 0.0015,
+          "role": "liner",
+          "rot": 0
+        },
+        {
+          "name": "RaisedBezelT",
+          "kind": "rect",
+          "center": [
+            0,
+            0.501,
+            0.112
+          ],
+          "size": [
+            0.559,
+            0.032,
+            0.052
+          ],
+          "axis": 2,
+          "grain": 2,
+          "r": 0.007,
+          "bevel": 0.0015,
+          "role": "liner",
+          "rot": 0
+        },
+        {
+          "name": "RaisedBezelB",
+          "kind": "rect",
+          "center": [
+            0,
+            0.05900000000000004,
+            0.112
+          ],
+          "size": [
+            0.559,
+            0.032,
+            0.052
+          ],
+          "axis": 2,
+          "grain": 2,
+          "r": 0.007,
+          "bevel": 0.0015,
+          "role": "liner",
+          "rot": 0
+        },
+        {
+          "name": "ShortSeparateCabinetSole0",
+          "kind": "rect",
+          "center": [
+            -0.195,
+            0.01,
+            -0.126
+          ],
+          "size": [
+            0.066,
+            0.02,
+            0.07
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.01,
+          "bevel": 0.002,
+          "role": "gasket",
+          "rot": 0
+        },
+        {
+          "name": "ShortSeparateCabinetSole0BodySeat",
+          "kind": "rect",
+          "center": [
+            -0.195,
+            0.036,
+            -0.126
+          ],
+          "size": [
+            0.058,
+            0.038,
+            0.065
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.008,
+          "bevel": 0.002,
+          "role": "shell",
+          "rot": 0
+        },
+        {
+          "name": "ShortSeparateCabinetSole1",
+          "kind": "rect",
+          "center": [
+            0.195,
+            0.01,
+            -0.126
+          ],
+          "size": [
+            0.066,
+            0.02,
+            0.07
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.01,
+          "bevel": 0.002,
+          "role": "gasket",
+          "rot": 0
+        },
+        {
+          "name": "ShortSeparateCabinetSole1BodySeat",
+          "kind": "rect",
+          "center": [
+            0.195,
+            0.036,
+            -0.126
+          ],
+          "size": [
+            0.058,
+            0.038,
+            0.065
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.008,
+          "bevel": 0.002,
+          "role": "shell",
+          "rot": 0
+        },
+        {
+          "name": "ShortSeparateCabinetSole2",
+          "kind": "rect",
+          "center": [
+            -0.195,
+            0.01,
+            0.073
+          ],
+          "size": [
+            0.066,
+            0.02,
+            0.07
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.01,
+          "bevel": 0.002,
+          "role": "gasket",
+          "rot": 0
+        },
+        {
+          "name": "ShortSeparateCabinetSole2BodySeat",
+          "kind": "rect",
+          "center": [
+            -0.195,
+            0.036,
+            0.073
+          ],
+          "size": [
+            0.058,
+            0.038,
+            0.065
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.008,
+          "bevel": 0.002,
+          "role": "shell",
+          "rot": 0
+        },
+        {
+          "name": "ShortSeparateCabinetSole3",
+          "kind": "rect",
+          "center": [
+            0.195,
+            0.01,
+            0.073
+          ],
+          "size": [
+            0.066,
+            0.02,
+            0.07
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.01,
+          "bevel": 0.002,
+          "role": "gasket",
+          "rot": 0
+        },
+        {
+          "name": "ShortSeparateCabinetSole3BodySeat",
+          "kind": "rect",
+          "center": [
+            0.195,
+            0.036,
+            0.073
+          ],
+          "size": [
+            0.058,
+            0.038,
+            0.065
+          ],
+          "axis": 1,
+          "grain": 1,
+          "r": 0.008,
+          "bevel": 0.002,
+          "role": "shell",
+          "rot": 0
+        },
+        {
+          "name": "LowSeparateCastTrim",
+          "kind": "rect",
+          "center": [
+            0,
+            0.068,
+            0.139
+          ],
+          "size": [
+            0.333,
+            0.023,
+            0.012
+          ],
+          "axis": 2,
+          "grain": 2,
+          "r": 0.004,
+          "bevel": 0.0013,
+          "role": "shell",
+          "rot": 0
+        }
+      ],
+      "joins": [
+        [
+          "DeepTaperedLegacyOpaqueHousing",
+          "PhysicallyCurvedDarkPanelBacking"
+        ],
+        [
+          "RaisedBezelL",
+          "DeepTaperedLegacyOpaqueHousing"
+        ],
+        [
+          "RaisedBezelL",
+          "SeparateConvexGlassCover"
+        ],
+        [
+          "RaisedBezelR",
+          "DeepTaperedLegacyOpaqueHousing"
+        ],
+        [
+          "RaisedBezelR",
+          "SeparateConvexGlassCover"
+        ],
+        [
+          "RaisedBezelT",
+          "DeepTaperedLegacyOpaqueHousing"
+        ],
+        [
+          "RaisedBezelT",
+          "SeparateConvexGlassCover"
+        ],
+        [
+          "RaisedBezelB",
+          "DeepTaperedLegacyOpaqueHousing"
+        ],
+        [
+          "RaisedBezelB",
+          "SeparateConvexGlassCover"
+        ],
+        [
+          "RaisedBezelL",
+          "RaisedBezelT"
+        ],
+        [
+          "RaisedBezelR",
+          "RaisedBezelT"
+        ],
+        [
+          "RaisedBezelL",
+          "RaisedBezelB"
+        ],
+        [
+          "RaisedBezelR",
+          "RaisedBezelB"
+        ],
+        [
+          "ShortSeparateCabinetSole0",
+          "ShortSeparateCabinetSole0BodySeat"
+        ],
+        [
+          "ShortSeparateCabinetSole0BodySeat",
+          "DeepTaperedLegacyOpaqueHousing"
+        ],
+        [
+          "ShortSeparateCabinetSole1",
+          "ShortSeparateCabinetSole1BodySeat"
+        ],
+        [
+          "ShortSeparateCabinetSole1BodySeat",
+          "DeepTaperedLegacyOpaqueHousing"
+        ],
+        [
+          "ShortSeparateCabinetSole2",
+          "ShortSeparateCabinetSole2BodySeat"
+        ],
+        [
+          "ShortSeparateCabinetSole2BodySeat",
+          "DeepTaperedLegacyOpaqueHousing"
+        ],
+        [
+          "ShortSeparateCabinetSole3",
+          "ShortSeparateCabinetSole3BodySeat"
+        ],
+        [
+          "ShortSeparateCabinetSole3BodySeat",
+          "DeepTaperedLegacyOpaqueHousing"
+        ],
+        [
+          "LowSeparateCastTrim",
+          "RaisedBezelB"
+        ]
+      ],
+      "seats": [
+        [
+          -0.195,
+          -0.126
+        ],
+        [
+          -0.183,
+          -0.126
+        ],
+        [
+          -0.20700000000000002,
+          -0.126
+        ],
+        [
+          -0.195,
+          -0.117
+        ],
+        [
+          -0.195,
+          -0.135
+        ],
+        [
+          0.195,
+          -0.126
+        ],
+        [
+          0.20700000000000002,
+          -0.126
+        ],
+        [
+          0.183,
+          -0.126
+        ],
+        [
+          0.195,
+          -0.117
+        ],
+        [
+          0.195,
+          -0.135
+        ],
+        [
+          -0.195,
+          0.073
+        ],
+        [
+          -0.183,
+          0.073
+        ],
+        [
+          -0.20700000000000002,
+          0.073
+        ],
+        [
+          -0.195,
+          0.08199999999999999
+        ],
+        [
+          -0.195,
+          0.064
+        ],
+        [
+          0.195,
+          0.073
+        ],
+        [
+          0.20700000000000002,
+          0.073
+        ],
+        [
+          0.183,
+          0.073
+        ],
+        [
+          0.195,
+          0.08199999999999999
+        ],
+        [
+          0.195,
+          0.064
+        ]
+      ],
+      "feature": {
+        "screen_y": 0.28,
+        "screen_z_nom": 0.139,
+        "glass_depth_min": 0.007,
+        "glass_depth_max": 0.0095,
+        "expected_screen_width": 0.502,
+        "min_bulge_m": 0.014,
+        "mode": "curved",
+        "receiver": [
+          0.025,
+          0.045
+        ],
+        "screen_samples": [
+          [
+            -0.195,
+            0.28
+          ],
+          [
+            0,
+            0.28
+          ],
+          [
+            0.195,
+            0.28
+          ]
+        ],
+        "bezel_samples": [
+          [
+            0.265,
+            0.28
+          ],
+          [
+            -0.265,
+            0.28
+          ],
+          [
+            0,
+            0.501
+          ]
+        ],
+        "body_lower_min_y": 0.0
+      },
+      "lod": 4.2,
+      "far_cull": 28.0
+    }
+  },
+  "results": [
+    {
+      "asset_id": "C-TV_MONITOR-001",
+      "lod": "Near",
+      "file": "Map001/Props/C-TV_MONITOR-001/meshes/SM_AlderwickLandscapeDisplayArt_metal_Near.obj",
+      "triangles": 1960,
+      "components": [
+        {
+          "component": "TaperedSteppedRearMetalHousing",
+          "role": "shell",
+          "triangles": 520,
+          "vertices": 262,
+          "Euler": 2,
+          "closed_edges": 780,
+          "volume_m3": 0.01897977612987803,
+          "bounds": [
+            [
+              -0.3765,
+              0.10850000000000001,
+              -0.046
+            ],
+            [
+              0.3765,
+              0.5515,
+              0.013
+            ]
+          ],
+          "face_start": 0,
+          "face_end": 520,
+          "min_source_uv_area2": 9.809119219280322e-06,
+          "rotated_bounds": [
+            [
+              -0.3765,
+              0.10850000000000001,
+              -0.046
+            ],
+            [
+              0.3765,
+              0.5515,
+              0.013
+            ]
+          ]
+        },
+        {
+          "component": "OpaqueDarkInactivePanel",
+          "role": "liner",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.368,
+              0.12300000000000003,
+              0.009999999999999998
+            ],
+            [
+              0.368,
+              0.537,
+              0.026
+            ]
+          ],
+          "volume_m3": 0.0048714311499091605,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 520,
+          "face_end": 680,
+          "min_source_uv_area2": 1.6927773756781252e-07,
+          "rotated_bounds": [
+            [
+              -0.368,
+              0.12300000000000003,
+              0.009999999999999998
+            ],
+            [
+              0.368,
+              0.537,
+              0.026
+            ]
+          ]
+        },
+        {
+          "component": "RaisedBezelL",
+          "role": "liner",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.391,
+              0.1245,
+              -0.0024999999999999988
+            ],
+            [
+              -0.365,
+              0.5355000000000001,
+              0.036500000000000005
+            ]
+          ],
+          "volume_m3": 0.00041382661108672344,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 680,
+          "face_end": 840,
+          "min_source_uv_area2": 3.100573795073318e-06,
+          "rotated_bounds": [
+            [
+              -0.391,
+              0.1245,
+              -0.0024999999999999988
+            ],
+            [
+              -0.365,
+              0.5355000000000001,
+              0.036500000000000005
+            ]
+          ]
+        },
+        {
+          "component": "RaisedBezelR",
+          "role": "liner",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              0.365,
+              0.1245,
+              -0.0024999999999999988
+            ],
+            [
+              0.391,
+              0.5355000000000001,
+              0.036500000000000005
+            ]
+          ],
+          "volume_m3": 0.00041382661108672284,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 840,
+          "face_end": 1000,
+          "min_source_uv_area2": 3.100573795073318e-06,
+          "rotated_bounds": [
+            [
+              0.365,
+              0.1245,
+              -0.0024999999999999988
+            ],
+            [
+              0.391,
+              0.5355000000000001,
+              0.036500000000000005
+            ]
+          ]
+        },
+        {
+          "component": "RaisedBezelT",
+          "role": "liner",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.391,
+              0.5335,
+              -0.0024999999999999988
+            ],
+            [
+              0.391,
+              0.5595,
+              0.036500000000000005
+            ]
+          ],
+          "volume_m3": 0.0007883511110867245,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 1000,
+          "face_end": 1160,
+          "min_source_uv_area2": 2.444378190102779e-06,
+          "rotated_bounds": [
+            [
+              -0.391,
+              0.5335,
+              -0.0024999999999999988
+            ],
+            [
+              0.391,
+              0.5595,
+              0.036500000000000005
+            ]
+          ]
+        },
+        {
+          "component": "RaisedBezelB",
+          "role": "liner",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.391,
+              0.1005,
+              -0.0024999999999999988
+            ],
+            [
+              0.391,
+              0.1265,
+              0.036500000000000005
+            ]
+          ],
+          "volume_m3": 0.0007883511110867237,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 1160,
+          "face_end": 1320,
+          "min_source_uv_area2": 1.629585460068459e-06,
+          "rotated_bounds": [
+            [
+              -0.391,
+              0.1005,
+              -0.0024999999999999988
+            ],
+            [
+              0.391,
+              0.1265,
+              0.036500000000000005
+            ]
+          ]
+        },
+        {
+          "component": "LowSplayedFoot0Sole",
+          "role": "gasket",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.33749999999999997,
+              0.0,
+              -0.11
+            ],
+            [
+              -0.2345,
+              0.016,
+              0.12200000000000001
+            ]
+          ],
+          "volume_m3": 0.00037842700258547884,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 1320,
+          "face_end": 1480,
+          "min_source_uv_area2": 5.489655973688836e-06,
+          "rotated_bounds": [
+            [
+              -0.33749999999999997,
+              0.0,
+              -0.11
+            ],
+            [
+              -0.2345,
+              0.016,
+              0.12200000000000001
+            ]
+          ]
+        },
+        {
+          "component": "LowSplayedFoot0Stem",
+          "role": "shell",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.31,
+              0.0015000000000000013,
+              -0.041
+            ],
+            [
+              -0.26199999999999996,
+              0.1205,
+              0.023
+            ]
+          ],
+          "volume_m3": 0.00035586236303981303,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 1480,
+          "face_end": 1640,
+          "min_source_uv_area2": 0.00011083509107713511,
+          "rotated_bounds": [
+            [
+              -0.31,
+              0.0015000000000000013,
+              -0.041
+            ],
+            [
+              -0.26199999999999996,
+              0.1205,
+              0.023
+            ]
+          ]
+        },
+        {
+          "component": "LowSplayedFoot1Sole",
+          "role": "gasket",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              0.2345,
+              0.0,
+              -0.11
+            ],
+            [
+              0.33749999999999997,
+              0.016,
+              0.12200000000000001
+            ]
+          ],
+          "volume_m3": 0.0003784270025854789,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 1640,
+          "face_end": 1800,
+          "min_source_uv_area2": 5.489655973688836e-06,
+          "rotated_bounds": [
+            [
+              0.2345,
+              0.0,
+              -0.11
+            ],
+            [
+              0.33749999999999997,
+              0.016,
+              0.12200000000000001
+            ]
+          ]
+        },
+        {
+          "component": "LowSplayedFoot1Stem",
+          "role": "shell",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              0.26199999999999996,
+              0.0015000000000000013,
+              -0.041
+            ],
+            [
+              0.31,
+              0.1205,
+              0.023
+            ]
+          ],
+          "volume_m3": 0.0003558623630398126,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 1800,
+          "face_end": 1960,
+          "min_source_uv_area2": 0.00011083509107713511,
+          "rotated_bounds": [
+            [
+              0.26199999999999996,
+              0.0015000000000000013,
+              -0.041
+            ],
+            [
+              0.31,
+              0.1205,
+              0.023
+            ]
+          ]
+        }
+      ],
+      "bytes": 133390,
+      "sha256": "b71fa0584a20e00c0f6ca0c5d92a4849fef52d70fbb71bf81a5154c1b683a3c5",
+      "role": "metal"
+    },
+    {
+      "asset_id": "C-TV_MONITOR-001",
+      "lod": "Near",
+      "role": "glass",
+      "file": "Map001/Props/C-TV_MONITOR-001/meshes/SM_AlderwickLandscapeDisplayArt_glass_Near.obj",
+      "triangles": 1248,
+      "components": [
+        {
+          "component": "SeparateFlatGlassCover",
+          "role": "glass",
+          "triangles": 1248,
+          "vertices": 626,
+          "Euler": 2,
+          "closed_edges": 1872,
+          "volume_m3": 0.002118562187457032,
+          "bounds": [
+            [
+              -0.371,
+              0.12000000000000002,
+              0.0276
+            ],
+            [
+              0.371,
+              0.54,
+              0.0344
+            ]
+          ],
+          "face_start": 0,
+          "face_end": 1248,
+          "min_source_uv_area2": 2.674993579236864e-05
+        }
+      ],
+      "bytes": 67912,
+      "sha256": "4d7126fa9e970b0648c4c4245730e84bb313857e63a37380a9a665daefc58cae"
+    },
+    {
+      "asset_id": "C-TV_MONITOR-001",
+      "lod": "Far",
+      "file": "Map001/Props/C-TV_MONITOR-001/meshes/SM_AlderwickLandscapeDisplayArt_metal_Far.obj",
+      "triangles": 1144,
+      "components": [
+        {
+          "component": "TaperedSteppedRearMetalHousing",
+          "role": "shell",
+          "triangles": 280,
+          "vertices": 142,
+          "Euler": 2,
+          "closed_edges": 420,
+          "volume_m3": 0.018979415141840858,
+          "bounds": [
+            [
+              -0.3765,
+              0.10850000000000001,
+              -0.046
+            ],
+            [
+              0.3765,
+              0.5515,
+              0.013
+            ]
+          ],
+          "face_start": 0,
+          "face_end": 280,
+          "min_source_uv_area2": 2.108729047053522e-05,
+          "rotated_bounds": [
+            [
+              -0.3765,
+              0.10850000000000001,
+              -0.046
+            ],
+            [
+              0.3765,
+              0.5515,
+              0.013
+            ]
+          ]
+        },
+        {
+          "component": "OpaqueDarkInactivePanel",
+          "role": "liner",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.368,
+              0.12300000000000003,
+              0.009999999999999998
+            ],
+            [
+              0.368,
+              0.537,
+              0.026
+            ]
+          ],
+          "volume_m3": 0.004871300677151185,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 280,
+          "face_end": 376,
+          "min_source_uv_area2": 3.1278447409756073e-07,
+          "rotated_bounds": [
+            [
+              -0.368,
+              0.12300000000000003,
+              0.009999999999999998
+            ],
+            [
+              0.368,
+              0.537,
+              0.026
+            ]
+          ]
+        },
+        {
+          "component": "RaisedBezelL",
+          "role": "liner",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.391,
+              0.1245,
+              -0.0024999999999999988
+            ],
+            [
+              -0.365,
+              0.5355000000000001,
+              0.036500000000000005
+            ]
+          ],
+          "volume_m3": 0.0004135857848749835,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 376,
+          "face_end": 472,
+          "min_source_uv_area2": 5.729113336619618e-06,
+          "rotated_bounds": [
+            [
+              -0.391,
+              0.1245,
+              -0.0024999999999999988
+            ],
+            [
+              -0.365,
+              0.5355000000000001,
+              0.036500000000000005
+            ]
+          ]
+        },
+        {
+          "component": "RaisedBezelR",
+          "role": "liner",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              0.365,
+              0.1245,
+              -0.0024999999999999988
+            ],
+            [
+              0.391,
+              0.5355000000000001,
+              0.036500000000000005
+            ]
+          ],
+          "volume_m3": 0.00041358578487498375,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 472,
+          "face_end": 568,
+          "min_source_uv_area2": 5.729113336619618e-06,
+          "rotated_bounds": [
+            [
+              0.365,
+              0.1245,
+              -0.0024999999999999988
+            ],
+            [
+              0.391,
+              0.5355000000000001,
+              0.036500000000000005
+            ]
+          ]
+        },
+        {
+          "component": "RaisedBezelT",
+          "role": "liner",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.391,
+              0.5335,
+              -0.0024999999999999988
+            ],
+            [
+              0.391,
+              0.5595,
+              0.036500000000000005
+            ]
+          ],
+          "volume_m3": 0.0007881102848749851,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 568,
+          "face_end": 664,
+          "min_source_uv_area2": 4.516621959109944e-06,
+          "rotated_bounds": [
+            [
+              -0.391,
+              0.5335,
+              -0.0024999999999999988
+            ],
+            [
+              0.391,
+              0.5595,
+              0.036500000000000005
+            ]
+          ]
+        },
+        {
+          "component": "RaisedBezelB",
+          "role": "liner",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.391,
+              0.1005,
+              -0.0024999999999999988
+            ],
+            [
+              0.391,
+              0.1265,
+              0.036500000000000005
+            ]
+          ],
+          "volume_m3": 0.0007881102848749845,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 664,
+          "face_end": 760,
+          "min_source_uv_area2": 3.0110813060731837e-06,
+          "rotated_bounds": [
+            [
+              -0.391,
+              0.1005,
+              -0.0024999999999999988
+            ],
+            [
+              0.391,
+              0.1265,
+              0.036500000000000005
+            ]
+          ]
+        },
+        {
+          "component": "LowSplayedFoot0Sole",
+          "role": "gasket",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.33749999999999997,
+              0.0,
+              -0.11
+            ],
+            [
+              -0.2345,
+              0.016,
+              0.12200000000000001
+            ]
+          ],
+          "volume_m3": 0.0003779915415527177,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 760,
+          "face_end": 856,
+          "min_source_uv_area2": 6.529917773073695e-05,
+          "rotated_bounds": [
+            [
+              -0.33749999999999997,
+              0.0,
+              -0.11
+            ],
+            [
+              -0.2345,
+              0.016,
+              0.12200000000000001
+            ]
+          ]
+        },
+        {
+          "component": "LowSplayedFoot0Stem",
+          "role": "shell",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.31,
+              0.0015000000000000013,
+              -0.041
+            ],
+            [
+              -0.26199999999999996,
+              0.1205,
+              0.023
+            ]
+          ],
+          "volume_m3": 0.00035362877211017455,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 856,
+          "face_end": 952,
+          "min_source_uv_area2": 0.0005077247659788475,
+          "rotated_bounds": [
+            [
+              -0.31,
+              0.0015000000000000013,
+              -0.041
+            ],
+            [
+              -0.26199999999999996,
+              0.1205,
+              0.023
+            ]
+          ]
+        },
+        {
+          "component": "LowSplayedFoot1Sole",
+          "role": "gasket",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              0.2345,
+              0.0,
+              -0.11
+            ],
+            [
+              0.33749999999999997,
+              0.016,
+              0.12200000000000001
+            ]
+          ],
+          "volume_m3": 0.0003779915415527176,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 952,
+          "face_end": 1048,
+          "min_source_uv_area2": 6.529917773073695e-05,
+          "rotated_bounds": [
+            [
+              0.2345,
+              0.0,
+              -0.11
+            ],
+            [
+              0.33749999999999997,
+              0.016,
+              0.12200000000000001
+            ]
+          ]
+        },
+        {
+          "component": "LowSplayedFoot1Stem",
+          "role": "shell",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              0.26199999999999996,
+              0.0015000000000000013,
+              -0.041
+            ],
+            [
+              0.31,
+              0.1205,
+              0.023
+            ]
+          ],
+          "volume_m3": 0.0003536287721101742,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 1048,
+          "face_end": 1144,
+          "min_source_uv_area2": 0.0005077247659788475,
+          "rotated_bounds": [
+            [
+              0.26199999999999996,
+              0.0015000000000000013,
+              -0.041
+            ],
+            [
+              0.31,
+              0.1205,
+              0.023
+            ]
+          ]
+        }
+      ],
+      "bytes": 76136,
+      "sha256": "044caa823cc5c0c46cfc8b1816187a09f88ffafc3768fa15c3d3aead4a615ce4",
+      "role": "metal"
+    },
+    {
+      "asset_id": "C-TV_MONITOR-001",
+      "lod": "Far",
+      "role": "glass",
+      "file": "Map001/Props/C-TV_MONITOR-001/meshes/SM_AlderwickLandscapeDisplayArt_glass_Far.obj",
+      "triangles": 448,
+      "components": [
+        {
+          "component": "SeparateFlatGlassCover",
+          "role": "glass",
+          "triangles": 448,
+          "vertices": 226,
+          "Euler": 2,
+          "closed_edges": 672,
+          "volume_m3": 0.0021185439634080374,
+          "bounds": [
+            [
+              -0.371,
+              0.12000000000000002,
+              0.0276
+            ],
+            [
+              0.371,
+              0.54,
+              0.0344
+            ]
+          ],
+          "face_start": 0,
+          "face_end": 448,
+          "min_source_uv_area2": 5.633304448274036e-05
+        }
+      ],
+      "bytes": 23527,
+      "sha256": "467d3391a81c8f983000fe9cd1d1a1bd70b35167a3f7a599d4529a5badbbb6d1"
+    },
+    {
+      "asset_id": "C-TV_MONITOR-002",
+      "lod": "Near",
+      "file": "Map001/Props/C-TV_MONITOR-002/meshes/SM_WestwayPortraitDeskMonitorArt_metal_Near.obj",
+      "triangles": 1960,
+      "components": [
+        {
+          "component": "WideRoundedPedestalSole",
+          "role": "gasket",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.121,
+              0.0,
+              -0.11249999999999999
+            ],
+            [
+              0.121,
+              0.018,
+              0.11249999999999999
+            ]
+          ],
+          "volume_m3": 0.0009631149166000774,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 0,
+          "face_end": 160,
+          "min_source_uv_area2": 8.759528886645315e-06,
+          "rotated_bounds": [
+            [
+              -0.121,
+              0.0,
+              -0.11249999999999999
+            ],
+            [
+              0.121,
+              0.018,
+              0.11249999999999999
+            ]
+          ]
+        },
+        {
+          "component": "SculptedStaticWeightedDeskStand",
+          "role": "shell",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.1185,
+              0.013999999999999999,
+              -0.10999999999999999
+            ],
+            [
+              0.1185,
+              0.038,
+              0.10999999999999999
+            ]
+          ],
+          "volume_m3": 0.0012261399648542724,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 160,
+          "face_end": 320,
+          "min_source_uv_area2": 9.623752902426026e-05,
+          "rotated_bounds": [
+            [
+              -0.1185,
+              0.013999999999999999,
+              -0.10999999999999999
+            ],
+            [
+              0.1185,
+              0.038,
+              0.10999999999999999
+            ]
+          ]
+        },
+        {
+          "component": "SeparateRearStandPost",
+          "role": "shell",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.032,
+              0.027999999999999997,
+              -0.093
+            ],
+            [
+              0.032,
+              0.266,
+              -0.041
+            ]
+          ],
+          "volume_m3": 0.0007688903359520468,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 320,
+          "face_end": 480,
+          "min_source_uv_area2": 6.841672288712001e-05,
+          "rotated_bounds": [
+            [
+              -0.032,
+              0.027999999999999997,
+              -0.093
+            ],
+            [
+              0.032,
+              0.266,
+              -0.041
+            ]
+          ]
+        },
+        {
+          "component": "FixedRearAttachmentBlock",
+          "role": "hardware",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.0435,
+              0.2115,
+              -0.083
+            ],
+            [
+              0.0435,
+              0.2905,
+              0.0010000000000000009
+            ]
+          ],
+          "volume_m3": 0.0005710348429682344,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 480,
+          "face_end": 640,
+          "min_source_uv_area2": 5.187905447628984e-05,
+          "rotated_bounds": [
+            [
+              -0.0435,
+              0.2115,
+              -0.083
+            ],
+            [
+              0.0435,
+              0.2905,
+              0.0010000000000000009
+            ]
+          ]
+        },
+        {
+          "component": "PortraitSteppedOpaqueRearFrame",
+          "role": "shell",
+          "triangles": 520,
+          "vertices": 262,
+          "Euler": 2,
+          "closed_edges": 780,
+          "volume_m3": 0.013573996732136426,
+          "bounds": [
+            [
+              -0.1735,
+              0.14049999999999996,
+              -0.06
+            ],
+            [
+              0.1735,
+              0.6755,
+              0.017
+            ]
+          ],
+          "face_start": 640,
+          "face_end": 1160,
+          "min_source_uv_area2": 8.538377755034725e-06,
+          "rotated_bounds": [
+            [
+              -0.1735,
+              0.14049999999999996,
+              -0.06
+            ],
+            [
+              0.1735,
+              0.6755,
+              0.017
+            ]
+          ]
+        },
+        {
+          "component": "SeparateOpaqueInactivePortraitPanel",
+          "role": "liner",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.1615,
+              0.15299999999999997,
+              0.014000000000000002
+            ],
+            [
+              0.1615,
+              0.663,
+              0.028
+            ]
+          ],
+          "volume_m3": 0.002302148747668153,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 1160,
+          "face_end": 1320,
+          "min_source_uv_area2": 5.022902993517377e-07,
+          "rotated_bounds": [
+            [
+              -0.1615,
+              0.15299999999999997,
+              0.014000000000000002
+            ],
+            [
+              0.1615,
+              0.663,
+              0.028
+            ]
+          ]
+        },
+        {
+          "component": "RaisedBezelL",
+          "role": "liner",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.1815,
+              0.14999999999999997,
+              -0.0005000000000000004
+            ],
+            [
+              -0.16049999999999998,
+              0.6659999999999999,
+              0.0405
+            ]
+          ],
+          "volume_m3": 0.00044120534229179854,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 1320,
+          "face_end": 1480,
+          "min_source_uv_area2": 1.7142611498005165e-06,
+          "rotated_bounds": [
+            [
+              -0.1815,
+              0.14999999999999997,
+              -0.0005000000000000004
+            ],
+            [
+              -0.16049999999999998,
+              0.6659999999999999,
+              0.0405
+            ]
+          ]
+        },
+        {
+          "component": "RaisedBezelR",
+          "role": "liner",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              0.16049999999999998,
+              0.14999999999999997,
+              -0.0005000000000000004
+            ],
+            [
+              0.1815,
+              0.6659999999999999,
+              0.0405
+            ]
+          ],
+          "volume_m3": 0.0004412053422917996,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 1480,
+          "face_end": 1640,
+          "min_source_uv_area2": 1.7142611498005165e-06,
+          "rotated_bounds": [
+            [
+              0.16049999999999998,
+              0.14999999999999997,
+              -0.0005000000000000004
+            ],
+            [
+              0.1815,
+              0.6659999999999999,
+              0.0405
+            ]
+          ]
+        },
+        {
+          "component": "RaisedBezelT",
+          "role": "liner",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.1815,
+              0.6640000000000001,
+              -0.0005000000000000004
+            ],
+            [
+              0.1815,
+              0.685,
+              0.0405
+            ]
+          ],
+          "volume_m3": 0.0003101608422917968,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 1640,
+          "face_end": 1800,
+          "min_source_uv_area2": 2.4368009732739924e-06,
+          "rotated_bounds": [
+            [
+              -0.1815,
+              0.6640000000000001,
+              -0.0005000000000000004
+            ],
+            [
+              0.1815,
+              0.685,
+              0.0405
+            ]
+          ]
+        },
+        {
+          "component": "RaisedBezelB",
+          "role": "liner",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.1815,
+              0.13099999999999995,
+              -0.0005000000000000004
+            ],
+            [
+              0.1815,
+              0.15199999999999997,
+              0.0405
+            ]
+          ],
+          "volume_m3": 0.00031016084229179927,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 1800,
+          "face_end": 1960,
+          "min_source_uv_area2": 2.4368009732739924e-06,
+          "rotated_bounds": [
+            [
+              -0.1815,
+              0.13099999999999995,
+              -0.0005000000000000004
+            ],
+            [
+              0.1815,
+              0.15199999999999997,
+              0.0405
+            ]
+          ]
+        }
+      ],
+      "bytes": 138695,
+      "sha256": "19bf41f440c5d8dff4d83d72168ab33fd9213f9457ca30dea2ca62b566a46eb3",
+      "role": "metal"
+    },
+    {
+      "asset_id": "C-TV_MONITOR-002",
+      "lod": "Near",
+      "role": "glass",
+      "file": "Map001/Props/C-TV_MONITOR-002/meshes/SM_WestwayPortraitDeskMonitorArt_glass_Near.obj",
+      "triangles": 1248,
+      "components": [
+        {
+          "component": "SeparatePortraitFlatGlassCover",
+          "role": "glass",
+          "triangles": 1248,
+          "vertices": 626,
+          "Euler": 2,
+          "closed_edges": 1872,
+          "volume_m3": 0.0012092623093462509,
+          "bounds": [
+            [
+              -0.1635,
+              0.15099999999999997,
+              0.029400000000000003
+            ],
+            [
+              0.1635,
+              0.665,
+              0.0366
+            ]
+          ],
+          "face_start": 0,
+          "face_end": 1248,
+          "min_source_uv_area2": 2.8799436461743842e-05
+        }
+      ],
+      "bytes": 67942,
+      "sha256": "2b199963401826c198fc76e509734a8e5e486398b95fdae51d315afa05bb47e0"
+    },
+    {
+      "asset_id": "C-TV_MONITOR-002",
+      "lod": "Far",
+      "file": "Map001/Props/C-TV_MONITOR-002/meshes/SM_WestwayPortraitDeskMonitorArt_metal_Far.obj",
+      "triangles": 1144,
+      "components": [
+        {
+          "component": "WideRoundedPedestalSole",
+          "role": "gasket",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.121,
+              0.0,
+              -0.11249999999999999
+            ],
+            [
+              0.121,
+              0.018,
+              0.11249999999999999
+            ]
+          ],
+          "volume_m3": 0.0009605750980871556,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 0,
+          "face_end": 96,
+          "min_source_uv_area2": 0.0002023187363203665,
+          "rotated_bounds": [
+            [
+              -0.121,
+              0.0,
+              -0.11249999999999999
+            ],
+            [
+              0.121,
+              0.018,
+              0.11249999999999999
+            ]
+          ]
+        },
+        {
+          "component": "SculptedStaticWeightedDeskStand",
+          "role": "shell",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.1185,
+              0.013999999999999999,
+              -0.10999999999999999
+            ],
+            [
+              0.1185,
+              0.038,
+              0.10999999999999999
+            ]
+          ],
+          "volume_m3": 0.0012227881214916453,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 96,
+          "face_end": 192,
+          "min_source_uv_area2": 0.00017782376664995215,
+          "rotated_bounds": [
+            [
+              -0.1185,
+              0.013999999999999999,
+              -0.10999999999999999
+            ],
+            [
+              0.1185,
+              0.038,
+              0.10999999999999999
+            ]
+          ]
+        },
+        {
+          "component": "SeparateRearStandPost",
+          "role": "shell",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.032,
+              0.027999999999999997,
+              -0.093
+            ],
+            [
+              0.032,
+              0.266,
+              -0.041
+            ]
+          ],
+          "volume_m3": 0.0007633613763436449,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 192,
+          "face_end": 288,
+          "min_source_uv_area2": 0.00012641761991381292,
+          "rotated_bounds": [
+            [
+              -0.032,
+              0.027999999999999997,
+              -0.093
+            ],
+            [
+              0.032,
+              0.266,
+              -0.041
+            ]
+          ]
+        },
+        {
+          "component": "FixedRearAttachmentBlock",
+          "role": "hardware",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.0435,
+              0.2115,
+              -0.083
+            ],
+            [
+              0.0435,
+              0.2905,
+              0.0010000000000000009
+            ]
+          ],
+          "volume_m3": 0.0005697956898313169,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 288,
+          "face_end": 384,
+          "min_source_uv_area2": 9.585999319336635e-05,
+          "rotated_bounds": [
+            [
+              -0.0435,
+              0.2115,
+              -0.083
+            ],
+            [
+              0.0435,
+              0.2905,
+              0.0010000000000000009
+            ]
+          ]
+        },
+        {
+          "component": "PortraitSteppedOpaqueRearFrame",
+          "role": "shell",
+          "triangles": 280,
+          "vertices": 142,
+          "Euler": 2,
+          "closed_edges": 420,
+          "volume_m3": 0.013573580053549533,
+          "bounds": [
+            [
+              -0.1735,
+              0.14049999999999996,
+              -0.06
+            ],
+            [
+              0.1735,
+              0.6755,
+              0.017
+            ]
+          ],
+          "face_start": 384,
+          "face_end": 664,
+          "min_source_uv_area2": 1.7493354471419397e-05,
+          "rotated_bounds": [
+            [
+              -0.1735,
+              0.14049999999999996,
+              -0.06
+            ],
+            [
+              0.1735,
+              0.6755,
+              0.017
+            ]
+          ]
+        },
+        {
+          "component": "SeparateOpaqueInactivePortraitPanel",
+          "role": "liner",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.1615,
+              0.15299999999999997,
+              0.014000000000000002
+            ],
+            [
+              0.1615,
+              0.663,
+              0.028
+            ]
+          ],
+          "volume_m3": 0.002301946825365161,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 664,
+          "face_end": 760,
+          "min_source_uv_area2": 9.281114538999441e-07,
+          "rotated_bounds": [
+            [
+              -0.1615,
+              0.15299999999999997,
+              0.014000000000000002
+            ],
+            [
+              0.1615,
+              0.663,
+              0.028
+            ]
+          ]
+        },
+        {
+          "component": "RaisedBezelL",
+          "role": "liner",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.1815,
+              0.14999999999999997,
+              -0.0005000000000000004
+            ],
+            [
+              -0.16049999999999998,
+              0.6659999999999999,
+              0.0405
+            ]
+          ],
+          "volume_m3": 0.0004410406783220745,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 760,
+          "face_end": 856,
+          "min_source_uv_area2": 3.167541579365087e-06,
+          "rotated_bounds": [
+            [
+              -0.1815,
+              0.14999999999999997,
+              -0.0005000000000000004
+            ],
+            [
+              -0.16049999999999998,
+              0.6659999999999999,
+              0.0405
+            ]
+          ]
+        },
+        {
+          "component": "RaisedBezelR",
+          "role": "liner",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              0.16049999999999998,
+              0.14999999999999997,
+              -0.0005000000000000004
+            ],
+            [
+              0.1815,
+              0.6659999999999999,
+              0.0405
+            ]
+          ],
+          "volume_m3": 0.00044104067832207534,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 856,
+          "face_end": 952,
+          "min_source_uv_area2": 3.167541579365087e-06,
+          "rotated_bounds": [
+            [
+              0.16049999999999998,
+              0.14999999999999997,
+              -0.0005000000000000004
+            ],
+            [
+              0.1815,
+              0.6659999999999999,
+              0.0405
+            ]
+          ]
+        },
+        {
+          "component": "RaisedBezelT",
+          "role": "liner",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.1815,
+              0.6640000000000001,
+              -0.0005000000000000004
+            ],
+            [
+              0.1815,
+              0.685,
+              0.0405
+            ]
+          ],
+          "volume_m3": 0.0003099961783220734,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 952,
+          "face_end": 1048,
+          "min_source_uv_area2": 4.502621088024912e-06,
+          "rotated_bounds": [
+            [
+              -0.1815,
+              0.6640000000000001,
+              -0.0005000000000000004
+            ],
+            [
+              0.1815,
+              0.685,
+              0.0405
+            ]
+          ]
+        },
+        {
+          "component": "RaisedBezelB",
+          "role": "liner",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.1815,
+              0.13099999999999995,
+              -0.0005000000000000004
+            ],
+            [
+              0.1815,
+              0.15199999999999997,
+              0.0405
+            ]
+          ],
+          "volume_m3": 0.0003099961783220749,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 1048,
+          "face_end": 1144,
+          "min_source_uv_area2": 4.502621088024912e-06,
+          "rotated_bounds": [
+            [
+              -0.1815,
+              0.13099999999999995,
+              -0.0005000000000000004
+            ],
+            [
+              0.1815,
+              0.15199999999999997,
+              0.0405
+            ]
+          ]
+        }
+      ],
+      "bytes": 77950,
+      "sha256": "ce713f4d33ffebc1acf99ade0199c81730c315530b7c70fa241aea76a90f43cc",
+      "role": "metal"
+    },
+    {
+      "asset_id": "C-TV_MONITOR-002",
+      "lod": "Far",
+      "role": "glass",
+      "file": "Map001/Props/C-TV_MONITOR-002/meshes/SM_WestwayPortraitDeskMonitorArt_glass_Far.obj",
+      "triangles": 448,
+      "components": [
+        {
+          "component": "SeparatePortraitFlatGlassCover",
+          "role": "glass",
+          "triangles": 448,
+          "vertices": 226,
+          "Euler": 2,
+          "closed_edges": 672,
+          "volume_m3": 0.0012092345230315478,
+          "bounds": [
+            [
+              -0.1635,
+              0.15099999999999997,
+              0.029400000000000003
+            ],
+            [
+              0.1635,
+              0.665,
+              0.0366
+            ]
+          ],
+          "face_start": 0,
+          "face_end": 448,
+          "min_source_uv_area2": 7.157610357806964e-05
+        }
+      ],
+      "bytes": 23805,
+      "sha256": "ede27d1aedd7688c283fccca3f42a00cc2a9748bdd5330e0b6c5a83999092100"
+    },
+    {
+      "asset_id": "C-TV_MONITOR-003",
+      "lod": "Near",
+      "file": "Map001/Props/C-TV_MONITOR-003/meshes/SM_HenswickLegacyConvexDisplayArt_metal_Near.obj",
+      "triangles": 4056,
+      "components": [
+        {
+          "component": "DeepTaperedLegacyOpaqueHousing",
+          "role": "shell",
+          "triangles": 728,
+          "vertices": 366,
+          "Euler": 2,
+          "closed_edges": 1092,
+          "volume_m3": 0.07039970275076936,
+          "bounds": [
+            [
+              -0.275,
+              0.047000000000000014,
+              -0.23
+            ],
+            [
+              0.275,
+              0.513,
+              0.103
+            ]
+          ],
+          "face_start": 0,
+          "face_end": 728,
+          "min_source_uv_area2": 2.6045999803606264e-05,
+          "rotated_bounds": [
+            [
+              -0.275,
+              0.047000000000000014,
+              -0.23
+            ],
+            [
+              0.275,
+              0.513,
+              0.103
+            ]
+          ]
+        },
+        {
+          "component": "PhysicallyCurvedDarkPanelBacking",
+          "role": "liner",
+          "triangles": 1248,
+          "vertices": 626,
+          "Euler": 2,
+          "closed_edges": 1872,
+          "volume_m3": 0.0021199280093288086,
+          "bounds": [
+            [
+              -0.2475,
+              0.08400000000000002,
+              0.1025
+            ],
+            [
+              0.2475,
+              0.47600000000000003,
+              0.1365
+            ]
+          ],
+          "face_start": 728,
+          "face_end": 1976,
+          "min_source_uv_area2": 3.2949926708527027e-06,
+          "rotated_bounds": [
+            [
+              -0.2475,
+              0.08400000000000002,
+              0.1025
+            ],
+            [
+              0.2475,
+              0.47600000000000003,
+              0.1365
+            ]
+          ]
+        },
+        {
+          "component": "RaisedBezelL",
+          "role": "liner",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.2795,
+              0.07300000000000004,
+              0.08600000000000001
+            ],
+            [
+              -0.2475,
+              0.487,
+              0.138
+            ]
+          ],
+          "volume_m3": 0.0006849239188090718,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 1976,
+          "face_end": 2136,
+          "min_source_uv_area2": 3.0573078563973275e-06,
+          "rotated_bounds": [
+            [
+              -0.2795,
+              0.07300000000000004,
+              0.08600000000000001
+            ],
+            [
+              -0.2475,
+              0.487,
+              0.138
+            ]
+          ]
+        },
+        {
+          "component": "RaisedBezelR",
+          "role": "liner",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              0.2475,
+              0.07300000000000004,
+              0.08600000000000001
+            ],
+            [
+              0.2795,
+              0.487,
+              0.138
+            ]
+          ],
+          "volume_m3": 0.0006849239188090713,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 2136,
+          "face_end": 2296,
+          "min_source_uv_area2": 3.0573078563973275e-06,
+          "rotated_bounds": [
+            [
+              0.2475,
+              0.07300000000000004,
+              0.08600000000000001
+            ],
+            [
+              0.2795,
+              0.487,
+              0.138
+            ]
+          ]
+        },
+        {
+          "component": "RaisedBezelT",
+          "role": "liner",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.2795,
+              0.485,
+              0.08600000000000001
+            ],
+            [
+              0.2795,
+              0.517,
+              0.138
+            ]
+          ],
+          "volume_m3": 0.0009255514188090704,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 2296,
+          "face_end": 2456,
+          "min_source_uv_area2": 2.2642673569702235e-06,
+          "rotated_bounds": [
+            [
+              -0.2795,
+              0.485,
+              0.08600000000000001
+            ],
+            [
+              0.2795,
+              0.517,
+              0.138
+            ]
+          ]
+        },
+        {
+          "component": "RaisedBezelB",
+          "role": "liner",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.2795,
+              0.04300000000000004,
+              0.08600000000000001
+            ],
+            [
+              0.2795,
+              0.07500000000000004,
+              0.138
+            ]
+          ],
+          "volume_m3": 0.0009255514188090705,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 2456,
+          "face_end": 2616,
+          "min_source_uv_area2": 2.2642673569702235e-06,
+          "rotated_bounds": [
+            [
+              -0.2795,
+              0.04300000000000004,
+              0.08600000000000001
+            ],
+            [
+              0.2795,
+              0.07500000000000004,
+              0.138
+            ]
+          ]
+        },
+        {
+          "component": "ShortSeparateCabinetSole0",
+          "role": "gasket",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.228,
+              0.0,
+              -0.161
+            ],
+            [
+              -0.162,
+              0.02,
+              -0.091
+            ]
+          ],
+          "volume_m3": 8.952634534757524e-05,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 2616,
+          "face_end": 2776,
+          "min_source_uv_area2": 2.7433929177339274e-05,
+          "rotated_bounds": [
+            [
+              -0.228,
+              0.0,
+              -0.161
+            ],
+            [
+              -0.162,
+              0.02,
+              -0.091
+            ]
+          ]
+        },
+        {
+          "component": "ShortSeparateCabinetSole0BodySeat",
+          "role": "shell",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.224,
+              0.016999999999999998,
+              -0.1585
+            ],
+            [
+              -0.166,
+              0.05499999999999999,
+              -0.0935
+            ]
+          ],
+          "volume_m3": 0.00014006988276917204,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 2776,
+          "face_end": 2936,
+          "min_source_uv_area2": 0.00020731900325263728,
+          "rotated_bounds": [
+            [
+              -0.224,
+              0.016999999999999998,
+              -0.1585
+            ],
+            [
+              -0.166,
+              0.05499999999999999,
+              -0.0935
+            ]
+          ]
+        },
+        {
+          "component": "ShortSeparateCabinetSole1",
+          "role": "gasket",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              0.162,
+              0.0,
+              -0.161
+            ],
+            [
+              0.228,
+              0.02,
+              -0.091
+            ]
+          ],
+          "volume_m3": 8.952634534757546e-05,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 2936,
+          "face_end": 3096,
+          "min_source_uv_area2": 2.7433929177339274e-05,
+          "rotated_bounds": [
+            [
+              0.162,
+              0.0,
+              -0.161
+            ],
+            [
+              0.228,
+              0.02,
+              -0.091
+            ]
+          ]
+        },
+        {
+          "component": "ShortSeparateCabinetSole1BodySeat",
+          "role": "shell",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              0.166,
+              0.016999999999999998,
+              -0.1585
+            ],
+            [
+              0.224,
+              0.05499999999999999,
+              -0.0935
+            ]
+          ],
+          "volume_m3": 0.00014006988276917164,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 3096,
+          "face_end": 3256,
+          "min_source_uv_area2": 0.00020731900325263728,
+          "rotated_bounds": [
+            [
+              0.166,
+              0.016999999999999998,
+              -0.1585
+            ],
+            [
+              0.224,
+              0.05499999999999999,
+              -0.0935
+            ]
+          ]
+        },
+        {
+          "component": "ShortSeparateCabinetSole2",
+          "role": "gasket",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.228,
+              0.0,
+              0.03799999999999999
+            ],
+            [
+              -0.162,
+              0.02,
+              0.108
+            ]
+          ],
+          "volume_m3": 8.95263453475754e-05,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 3256,
+          "face_end": 3416,
+          "min_source_uv_area2": 2.743392917733916e-05,
+          "rotated_bounds": [
+            [
+              -0.228,
+              0.0,
+              0.03799999999999999
+            ],
+            [
+              -0.162,
+              0.02,
+              0.108
+            ]
+          ]
+        },
+        {
+          "component": "ShortSeparateCabinetSole2BodySeat",
+          "role": "shell",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.224,
+              0.016999999999999998,
+              0.040499999999999994
+            ],
+            [
+              -0.166,
+              0.05499999999999999,
+              0.1055
+            ]
+          ],
+          "volume_m3": 0.00014006988276917193,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 3416,
+          "face_end": 3576,
+          "min_source_uv_area2": 0.00020731900325263728,
+          "rotated_bounds": [
+            [
+              -0.224,
+              0.016999999999999998,
+              0.040499999999999994
+            ],
+            [
+              -0.166,
+              0.05499999999999999,
+              0.1055
+            ]
+          ]
+        },
+        {
+          "component": "ShortSeparateCabinetSole3",
+          "role": "gasket",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              0.162,
+              0.0,
+              0.03799999999999999
+            ],
+            [
+              0.228,
+              0.02,
+              0.108
+            ]
+          ],
+          "volume_m3": 8.95263453475753e-05,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 3576,
+          "face_end": 3736,
+          "min_source_uv_area2": 2.743392917733916e-05,
+          "rotated_bounds": [
+            [
+              0.162,
+              0.0,
+              0.03799999999999999
+            ],
+            [
+              0.228,
+              0.02,
+              0.108
+            ]
+          ]
+        },
+        {
+          "component": "ShortSeparateCabinetSole3BodySeat",
+          "role": "shell",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              0.166,
+              0.016999999999999998,
+              0.040499999999999994
+            ],
+            [
+              0.224,
+              0.05499999999999999,
+              0.1055
+            ]
+          ],
+          "volume_m3": 0.00014006988276917172,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 3736,
+          "face_end": 3896,
+          "min_source_uv_area2": 0.00020731900325263728,
+          "rotated_bounds": [
+            [
+              0.166,
+              0.016999999999999998,
+              0.040499999999999994
+            ],
+            [
+              0.224,
+              0.05499999999999999,
+              0.1055
+            ]
+          ]
+        },
+        {
+          "component": "LowSeparateCastTrim",
+          "role": "shell",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.1665,
+              0.05650000000000001,
+              0.133
+            ],
+            [
+              0.1665,
+              0.0795,
+              0.14500000000000002
+            ]
+          ],
+          "volume_m3": 9.054169474140605e-05,
+          "closed_edges": 240,
+          "Euler": 2,
+          "face_start": 3896,
+          "face_end": 4056,
+          "min_source_uv_area2": 2.9849307724471903e-05,
+          "rotated_bounds": [
+            [
+              -0.1665,
+              0.05650000000000001,
+              0.133
+            ],
+            [
+              0.1665,
+              0.0795,
+              0.14500000000000002
+            ]
+          ]
+        }
+      ],
+      "bytes": 292245,
+      "sha256": "8dc1f76ef1c44cb3f124035c3824375c184f4a35f7532584075fde9e57443e54",
+      "role": "metal"
+    },
+    {
+      "asset_id": "C-TV_MONITOR-003",
+      "lod": "Near",
+      "role": "glass",
+      "file": "Map001/Props/C-TV_MONITOR-003/meshes/SM_HenswickLegacyConvexDisplayArt_glass_Near.obj",
+      "triangles": 1248,
+      "components": [
+        {
+          "component": "SeparateConvexGlassCover",
+          "role": "glass",
+          "triangles": 1248,
+          "vertices": 626,
+          "Euler": 2,
+          "closed_edges": 1872,
+          "volume_m3": 0.0015895538424476562,
+          "bounds": [
+            [
+              -0.251,
+              0.08050000000000002,
+              0.111
+            ],
+            [
+              0.251,
+              0.47950000000000004,
+              0.14300000000000002
+            ]
+          ],
+          "face_start": 0,
+          "face_end": 1248,
+          "min_source_uv_area2": 0.00012249457662282665
+        }
+      ],
+      "bytes": 97164,
+      "sha256": "bebffca19d82bb92bea71cf6970d1b2f6648cc971dc5a63e33ace0582ea6c651"
+    },
+    {
+      "asset_id": "C-TV_MONITOR-003",
+      "lod": "Far",
+      "file": "Map001/Props/C-TV_MONITOR-003/meshes/SM_HenswickLegacyConvexDisplayArt_metal_Far.obj",
+      "triangles": 2088,
+      "components": [
+        {
+          "component": "DeepTaperedLegacyOpaqueHousing",
+          "role": "shell",
+          "triangles": 392,
+          "vertices": 198,
+          "Euler": 2,
+          "closed_edges": 588,
+          "volume_m3": 0.07039164794444765,
+          "bounds": [
+            [
+              -0.275,
+              0.047000000000000014,
+              -0.23
+            ],
+            [
+              0.275,
+              0.513,
+              0.103
+            ]
+          ],
+          "face_start": 0,
+          "face_end": 392,
+          "min_source_uv_area2": 4.959757545736168e-05,
+          "rotated_bounds": [
+            [
+              -0.275,
+              0.047000000000000014,
+              -0.23
+            ],
+            [
+              0.275,
+              0.513,
+              0.103
+            ]
+          ]
+        },
+        {
+          "component": "PhysicallyCurvedDarkPanelBacking",
+          "role": "liner",
+          "triangles": 448,
+          "vertices": 226,
+          "Euler": 2,
+          "closed_edges": 672,
+          "volume_m3": 0.0021194796173233227,
+          "bounds": [
+            [
+              -0.2475,
+              0.08400000000000002,
+              0.1025
+            ],
+            [
+              0.2475,
+              0.47600000000000003,
+              0.1365
+            ]
+          ],
+          "face_start": 392,
+          "face_end": 840,
+          "min_source_uv_area2": 1.6999843469294048e-05,
+          "rotated_bounds": [
+            [
+              -0.2475,
+              0.08400000000000002,
+              0.1025
+            ],
+            [
+              0.2475,
+              0.47600000000000003,
+              0.1365
+            ]
+          ]
+        },
+        {
+          "component": "RaisedBezelL",
+          "role": "liner",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.2795,
+              0.07300000000000004,
+              0.08600000000000001
+            ],
+            [
+              -0.2475,
+              0.487,
+              0.138
+            ]
+          ],
+          "volume_m3": 0.0006844337487613787,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 840,
+          "face_end": 936,
+          "min_source_uv_area2": 5.649168306221086e-06,
+          "rotated_bounds": [
+            [
+              -0.2795,
+              0.07300000000000004,
+              0.08600000000000001
+            ],
+            [
+              -0.2475,
+              0.487,
+              0.138
+            ]
+          ]
+        },
+        {
+          "component": "RaisedBezelR",
+          "role": "liner",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              0.2475,
+              0.07300000000000004,
+              0.08600000000000001
+            ],
+            [
+              0.2795,
+              0.487,
+              0.138
+            ]
+          ],
+          "volume_m3": 0.0006844337487613763,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 936,
+          "face_end": 1032,
+          "min_source_uv_area2": 5.649168306221086e-06,
+          "rotated_bounds": [
+            [
+              0.2475,
+              0.07300000000000004,
+              0.08600000000000001
+            ],
+            [
+              0.2795,
+              0.487,
+              0.138
+            ]
+          ]
+        },
+        {
+          "component": "RaisedBezelT",
+          "role": "liner",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.2795,
+              0.485,
+              0.08600000000000001
+            ],
+            [
+              0.2795,
+              0.517,
+              0.138
+            ]
+          ],
+          "volume_m3": 0.0009250612487613791,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 1032,
+          "face_end": 1128,
+          "min_source_uv_area2": 4.183820534480766e-06,
+          "rotated_bounds": [
+            [
+              -0.2795,
+              0.485,
+              0.08600000000000001
+            ],
+            [
+              0.2795,
+              0.517,
+              0.138
+            ]
+          ]
+        },
+        {
+          "component": "RaisedBezelB",
+          "role": "liner",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.2795,
+              0.04300000000000004,
+              0.08600000000000001
+            ],
+            [
+              0.2795,
+              0.07500000000000004,
+              0.138
+            ]
+          ],
+          "volume_m3": 0.0009250612487613777,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 1128,
+          "face_end": 1224,
+          "min_source_uv_area2": 4.183820534480766e-06,
+          "rotated_bounds": [
+            [
+              -0.2795,
+              0.04300000000000004,
+              0.08600000000000001
+            ],
+            [
+              0.2795,
+              0.07500000000000004,
+              0.138
+            ]
+          ]
+        },
+        {
+          "component": "ShortSeparateCabinetSole0",
+          "role": "gasket",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.228,
+              0.0,
+              -0.161
+            ],
+            [
+              -0.162,
+              0.02,
+              -0.091
+            ]
+          ],
+          "volume_m3": 8.907766502417788e-05,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 1224,
+          "face_end": 1320,
+          "min_source_uv_area2": 5.0691291326615914e-05,
+          "rotated_bounds": [
+            [
+              -0.228,
+              0.0,
+              -0.161
+            ],
+            [
+              -0.162,
+              0.02,
+              -0.091
+            ]
+          ]
+        },
+        {
+          "component": "ShortSeparateCabinetSole0BodySeat",
+          "role": "shell",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.224,
+              0.016999999999999998,
+              -0.1585
+            ],
+            [
+              -0.166,
+              0.05499999999999999,
+              -0.0935
+            ]
+          ],
+          "volume_m3": 0.00013951680037606435,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 1320,
+          "face_end": 1416,
+          "min_source_uv_area2": 0.00038307556761151733,
+          "rotated_bounds": [
+            [
+              -0.224,
+              0.016999999999999998,
+              -0.1585
+            ],
+            [
+              -0.166,
+              0.05499999999999999,
+              -0.0935
+            ]
+          ]
+        },
+        {
+          "component": "ShortSeparateCabinetSole1",
+          "role": "gasket",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              0.162,
+              0.0,
+              -0.161
+            ],
+            [
+              0.228,
+              0.02,
+              -0.091
+            ]
+          ],
+          "volume_m3": 8.907766502417812e-05,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 1416,
+          "face_end": 1512,
+          "min_source_uv_area2": 5.0691291326615914e-05,
+          "rotated_bounds": [
+            [
+              0.162,
+              0.0,
+              -0.161
+            ],
+            [
+              0.228,
+              0.02,
+              -0.091
+            ]
+          ]
+        },
+        {
+          "component": "ShortSeparateCabinetSole1BodySeat",
+          "role": "shell",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              0.166,
+              0.016999999999999998,
+              -0.1585
+            ],
+            [
+              0.224,
+              0.05499999999999999,
+              -0.0935
+            ]
+          ],
+          "volume_m3": 0.00013951680037606407,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 1512,
+          "face_end": 1608,
+          "min_source_uv_area2": 0.00038307556761151733,
+          "rotated_bounds": [
+            [
+              0.166,
+              0.016999999999999998,
+              -0.1585
+            ],
+            [
+              0.224,
+              0.05499999999999999,
+              -0.0935
+            ]
+          ]
+        },
+        {
+          "component": "ShortSeparateCabinetSole2",
+          "role": "gasket",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.228,
+              0.0,
+              0.03799999999999999
+            ],
+            [
+              -0.162,
+              0.02,
+              0.108
+            ]
+          ],
+          "volume_m3": 8.907766502417809e-05,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 1608,
+          "face_end": 1704,
+          "min_source_uv_area2": 5.069129132661576e-05,
+          "rotated_bounds": [
+            [
+              -0.228,
+              0.0,
+              0.03799999999999999
+            ],
+            [
+              -0.162,
+              0.02,
+              0.108
+            ]
+          ]
+        },
+        {
+          "component": "ShortSeparateCabinetSole2BodySeat",
+          "role": "shell",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.224,
+              0.016999999999999998,
+              0.040499999999999994
+            ],
+            [
+              -0.166,
+              0.05499999999999999,
+              0.1055
+            ]
+          ],
+          "volume_m3": 0.0001395168003760644,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 1704,
+          "face_end": 1800,
+          "min_source_uv_area2": 0.0003830755676115117,
+          "rotated_bounds": [
+            [
+              -0.224,
+              0.016999999999999998,
+              0.040499999999999994
+            ],
+            [
+              -0.166,
+              0.05499999999999999,
+              0.1055
+            ]
+          ]
+        },
+        {
+          "component": "ShortSeparateCabinetSole3",
+          "role": "gasket",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              0.162,
+              0.0,
+              0.03799999999999999
+            ],
+            [
+              0.228,
+              0.02,
+              0.108
+            ]
+          ],
+          "volume_m3": 8.9077665024178e-05,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 1800,
+          "face_end": 1896,
+          "min_source_uv_area2": 5.069129132661576e-05,
+          "rotated_bounds": [
+            [
+              0.162,
+              0.0,
+              0.03799999999999999
+            ],
+            [
+              0.228,
+              0.02,
+              0.108
+            ]
+          ]
+        },
+        {
+          "component": "ShortSeparateCabinetSole3BodySeat",
+          "role": "shell",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              0.166,
+              0.016999999999999998,
+              0.040499999999999994
+            ],
+            [
+              0.224,
+              0.05499999999999999,
+              0.1055
+            ]
+          ],
+          "volume_m3": 0.00013951680037606413,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 1896,
+          "face_end": 1992,
+          "min_source_uv_area2": 0.0003830755676115117,
+          "rotated_bounds": [
+            [
+              0.166,
+              0.016999999999999998,
+              0.040499999999999994
+            ],
+            [
+              0.224,
+              0.05499999999999999,
+              0.1055
+            ]
+          ]
+        },
+        {
+          "component": "LowSeparateCastTrim",
+          "role": "shell",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.1665,
+              0.05650000000000001,
+              0.133
+            ],
+            [
+              0.1665,
+              0.0795,
+              0.14500000000000002
+            ]
+          ],
+          "volume_m3": 9.049976037615321e-05,
+          "closed_edges": 144,
+          "Euler": 2,
+          "face_start": 1992,
+          "face_end": 2088,
+          "min_source_uv_area2": 5.5154328932545055e-05,
+          "rotated_bounds": [
+            [
+              -0.1665,
+              0.05650000000000001,
+              0.133
+            ],
+            [
+              0.1665,
+              0.0795,
+              0.14500000000000002
+            ]
+          ]
+        }
+      ],
+      "bytes": 140629,
+      "sha256": "53115a4d9bad81542033283e1e8ffd5d017ce57bf2c3faa7b8a7b9f5d6a0e844",
+      "role": "metal"
+    },
+    {
+      "asset_id": "C-TV_MONITOR-003",
+      "lod": "Far",
+      "role": "glass",
+      "file": "Map001/Props/C-TV_MONITOR-003/meshes/SM_HenswickLegacyConvexDisplayArt_glass_Far.obj",
+      "triangles": 448,
+      "components": [
+        {
+          "component": "SeparateConvexGlassCover",
+          "role": "glass",
+          "triangles": 448,
+          "vertices": 226,
+          "Euler": 2,
+          "closed_edges": 672,
+          "volume_m3": 0.0015891574157818784,
+          "bounds": [
+            [
+              -0.251,
+              0.08050000000000002,
+              0.111
+            ],
+            [
+              0.251,
+              0.47950000000000004,
+              0.14300000000000002
+            ]
+          ],
+          "face_start": 0,
+          "face_end": 448,
+          "min_source_uv_area2": 0.00028497893091268827
+        }
+      ],
+      "bytes": 33407,
+      "sha256": "61e80c07389117cbf40c119d10769d9294b05101ac85c4ea070646367e6701de"
+    }
+  ],
+  "guarded_metal_roles": {
+    "face": [
+      0.305,
+      0.385,
+      0.685,
+      0.9
+    ],
+    "shell": [
+      0.594,
+      0.779,
+      0.04,
+      0.96
+    ],
+    "hardware": [
+      0.81,
+      0.906,
+      0.07,
+      0.93
+    ],
+    "liner": [
+      0.928,
+      0.954,
+      0.05,
+      0.95
+    ],
+    "gasket": [
+      0.969,
+      0.992,
+      0.05,
+      0.95
+    ]
+  }
+}

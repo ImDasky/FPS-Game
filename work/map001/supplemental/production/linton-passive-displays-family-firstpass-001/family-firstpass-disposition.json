@@ -1,0 +1,436 @@
+{
+  "family_id": "MAP001_PROP_LINTON_PASSIVE_DISPLAYS_01",
+  "baseline_new_candidates": 3,
+  "original_manifest_pin": {
+    "ref": "ac789d7940b4e144c3720851544829348848b37a",
+    "path": "work/map001/production/manifest/C.json",
+    "git_blob": "15c18961adc36968ee82ec194a239d6fa76e30ec"
+  },
+  "nonduplicate": "Three genuine original BACKLOG distinct usable display props modern landscape two feet, portrait single stand and legacy curved deep housing; different geometry, use, form, no copied artifact source.",
+  "stock_lock": "shared-existing-stock-lock.json",
+  "exact_stock_count": 70,
+  "existing_source_helpers": [
+    {
+      "local_alias": "fenside-air-utility-fixtures-firstpass/author.py",
+      "canonical_path": "work/map001/supplemental/production/fenside-air-utility-fixtures-family-firstpass-001/author.py",
+      "git_blob": "c1da86224562ac2a49cedecc457def3e07d9cdad",
+      "sha256": "8530ec0ec6034058f450dbc1ac4c11a06a2f1d305c37667a4c790e2289c3b92d"
+    },
+    {
+      "local_alias": "fenside-sheet-fixture-firstpass/author.py",
+      "canonical_path": "work/map001/supplemental/production/fenside-civic-sheet-family-firstpass-001/author.py",
+      "git_blob": "c87c6418a25cbbd45928d366faf2333040d268b5",
+      "sha256": "543152dd1eb2f8784dc5c66106c20e24080b774ea01146c55d0134b350130dde"
+    },
+    {
+      "local_alias": "sella-shelving-family-firstpass/author.py",
+      "canonical_path": "work/map001/supplemental/production/sella-storage-furniture-family-firstpass-001/author.py",
+      "git_blob": "9b6f2e34780fb35d5ccfe6739a438d2fa3381276",
+      "sha256": "60904f783e2501109b1d073bf35f8c18434437c5a3886ec58a4ea0e6474bed8c"
+    },
+    {
+      "local_alias": "sella-shelving-family-firstpass/verify_actual_parts.py",
+      "canonical_path": "work/map001/supplemental/production/sella-storage-furniture-family-firstpass-001/verify_actual_parts.py",
+      "git_blob": "4ee5934ebc44e83fab421c6d26047766abf68d1a",
+      "sha256": "6331ea19be049563c902fc5379e5430822ad6f499c1fbbae06828bb933ebc1b5"
+    }
+  ],
+  "source_verification": {
+    "closed_part_records": 76,
+    "physical_source_mating_contacts": 112,
+    "failed": 0,
+    "initial_failed_contacts": 8,
+    "original_failed_sample_gaps_m": [
+      0.0055000186,
+      0.0223713443
+    ],
+    "initial_source_generation_s": 1.4489461600023787,
+    "corrected_generation_s": 1.2936744780017762,
+    "correction": "Actual legacy top/bottom bezel contact gaps ~5.5mm corrected border width .032\u2192.040m; rear support gap ~22.37mm corrected rear seat y .036\u2192.049m and thickness .038\u2192.064m, feet bottom unchanged. Curved opaque backer center Z .108\u2192.106m to ensure actual separated cover, glass original source unmodified; modern and portrait components untouched."
+  },
+  "native": {
+    "actual_checks": 139,
+    "failed": 0,
+    "two_final_native_receipts_exact": true,
+    "actual_native_receipt_sha256": "86083f31bbe6e83fd388b1689386f01bbfec858c7ee0f986d33e863d8b122ca6",
+    "editable_bodies_exact": 15,
+    "native_mesh_import_and_cache_exact": 12,
+    "native_mesh_cache_bytes": 768768,
+    "timings": {
+      "import_s": 5.025,
+      "native_s": 1.566,
+      "cold-generation_s": 1.529,
+      "cold-import_s": 5.591,
+      "cold-native_s": 1.741
+    }
+  },
+  "gate": "Inert blank tabletop scene art only. Original exact glass source generic storefront cover role, not actual screen optical quality proof. No actual visual outputs or quality score due cap, no optical workaround. Final real shading/micro detail/reflection/performance/target map and independent art gate held. No integrated count.",
+  "assets": [
+    {
+      "asset_id": "C-TV_MONITOR-001",
+      "name": "AlderwickLandscapeDisplayArt",
+      "purpose": "Original contemporary low-bezel landscape unpowered display shell with actual separate glass cover/dark blank panel, stepped rear opaque casing, two independently supported floor-facing table feet; no media or working equipment.",
+      "manifest_status_at_pin": "BACKLOG",
+      "producer_state": "VALIDATING / SOURCE_AND_SCOPED_NATIVE_PASS_FULL_VISUAL_HOLD",
+      "triangles": {
+        "Near": 3208,
+        "Far": 1592
+      },
+      "closed_source_solids_per_tier": 11,
+      "roles": [
+        "metal",
+        "glass"
+      ],
+      "runtime_scene": "Map001/Props/C-TV_MONITOR-001/C-TV_MONITOR-001.tscn",
+      "source_bodies": [
+        {
+          "role": "metal",
+          "lod": "Near",
+          "file": "Map001/Props/C-TV_MONITOR-001/meshes/SM_AlderwickLandscapeDisplayArt_metal_Near.obj",
+          "triangles": 1960,
+          "bytes": 133390,
+          "sha256": "b71fa0584a20e00c0f6ca0c5d92a4849fef52d70fbb71bf81a5154c1b683a3c5"
+        },
+        {
+          "role": "glass",
+          "lod": "Near",
+          "file": "Map001/Props/C-TV_MONITOR-001/meshes/SM_AlderwickLandscapeDisplayArt_glass_Near.obj",
+          "triangles": 1248,
+          "bytes": 67912,
+          "sha256": "4d7126fa9e970b0648c4c4245730e84bb313857e63a37380a9a665daefc58cae"
+        },
+        {
+          "role": "metal",
+          "lod": "Far",
+          "file": "Map001/Props/C-TV_MONITOR-001/meshes/SM_AlderwickLandscapeDisplayArt_metal_Far.obj",
+          "triangles": 1144,
+          "bytes": 76136,
+          "sha256": "044caa823cc5c0c46cfc8b1816187a09f88ffafc3768fa15c3d3aead4a615ce4"
+        },
+        {
+          "role": "glass",
+          "lod": "Far",
+          "file": "Map001/Props/C-TV_MONITOR-001/meshes/SM_AlderwickLandscapeDisplayArt_glass_Far.obj",
+          "triangles": 448,
+          "bytes": 23527,
+          "sha256": "467d3391a81c8f983000fe9cd1d1a1bd70b35167a3f7a599d4529a5badbbb6d1"
+        }
+      ],
+      "actual_screen_geometry": {
+        "actual_separate_glass_thicknesses_m": [
+          [
+            0.00680000148713589,
+            0.00680000148713589,
+            0.00680000148713589
+          ],
+          [
+            0.00680000148713589,
+            0.00680000148713589,
+            0.00680000148713589
+          ]
+        ],
+        "actual_opaque_backer_spacing_m": [
+          [
+            0.00160024501383305,
+            0.00160024501383305,
+            0.00160024501383305
+          ],
+          [
+            0.00160024501383305,
+            0.00160024501383305,
+            0.00160024501383305
+          ]
+        ],
+        "curved_front_centre_rise_each_tier_m": [
+          0.0,
+          0.0
+        ],
+        "actual_front_bezel_position_m": [
+          [
+            0.0364996790885925,
+            0.0364996790885925,
+            0.0364996790885925
+          ],
+          [
+            0.0364996790885925,
+            0.0364996790885925,
+            0.0364996790885925
+          ]
+        ],
+        "intentional_diagnostic_gap_interference_negative_count_each_tier": 3
+      },
+      "actual_selected_receiver": {
+        "source": "Exact existing original Linton R1/r1.1 full native tabletop prefab C-TABLE-006, actual original Near laminate+edge 2000 triangles, actual original laminate native concave collider160 triangles, selected detached source fixture",
+        "local_position": [
+          "(0.0, 0.7416, 0.025)",
+          "(0.0, 0.7416, 0.025)"
+        ],
+        "contact_samples_each_tier": [
+          10,
+          10
+        ],
+        "actual_gap_range_m": [
+          0.0,
+          0.0
+        ],
+        "whole_body_samples_each_tier": [
+          54,
+          54
+        ],
+        "whole_min_gap_m": 0.0
+      },
+      "visual_score": null,
+      "integrated": false,
+      "holds": [
+        "No actual visual screenshot/render due observed visual output cap, no workaround or visual score.",
+        "Existing glass is the exact original generic clear/tinted storefront glass material used only as physical screen cover role; required realistic dark unpowered display reflectivity/transmission/roughness, material optical appearance, screen quality, actual GPU shader response and viewing distance held. No claim final screen-specific glass material.",
+        "Existing Fenside authored coating/liner source verified. Actual display props are passive opaque art with physical blank separate glass, not working electronics/UI/controls. Small tabletop decoration intentionally nonblocking.",
+        "Actual target map placement/performance, visual LOD and independent >=90 no critical gate remain held."
+      ]
+    },
+    {
+      "asset_id": "C-TV_MONITOR-002",
+      "name": "WestwayPortraitDeskMonitorArt",
+      "purpose": "Original narrow upright portrait desk monitor form with distinct weighted low stand, central rear neck and physically separate blank screen glass and opaque backing; no electronics or operating display.",
+      "manifest_status_at_pin": "BACKLOG",
+      "producer_state": "VALIDATING / SOURCE_AND_SCOPED_NATIVE_PASS_FULL_VISUAL_HOLD",
+      "triangles": {
+        "Near": 3208,
+        "Far": 1592
+      },
+      "closed_source_solids_per_tier": 11,
+      "roles": [
+        "metal",
+        "glass"
+      ],
+      "runtime_scene": "Map001/Props/C-TV_MONITOR-002/C-TV_MONITOR-002.tscn",
+      "source_bodies": [
+        {
+          "role": "metal",
+          "lod": "Near",
+          "file": "Map001/Props/C-TV_MONITOR-002/meshes/SM_WestwayPortraitDeskMonitorArt_metal_Near.obj",
+          "triangles": 1960,
+          "bytes": 138695,
+          "sha256": "19bf41f440c5d8dff4d83d72168ab33fd9213f9457ca30dea2ca62b566a46eb3"
+        },
+        {
+          "role": "glass",
+          "lod": "Near",
+          "file": "Map001/Props/C-TV_MONITOR-002/meshes/SM_WestwayPortraitDeskMonitorArt_glass_Near.obj",
+          "triangles": 1248,
+          "bytes": 67942,
+          "sha256": "2b199963401826c198fc76e509734a8e5e486398b95fdae51d315afa05bb47e0"
+        },
+        {
+          "role": "metal",
+          "lod": "Far",
+          "file": "Map001/Props/C-TV_MONITOR-002/meshes/SM_WestwayPortraitDeskMonitorArt_metal_Far.obj",
+          "triangles": 1144,
+          "bytes": 77950,
+          "sha256": "ce713f4d33ffebc1acf99ade0199c81730c315530b7c70fa241aea76a90f43cc"
+        },
+        {
+          "role": "glass",
+          "lod": "Far",
+          "file": "Map001/Props/C-TV_MONITOR-002/meshes/SM_WestwayPortraitDeskMonitorArt_glass_Far.obj",
+          "triangles": 448,
+          "bytes": 23805,
+          "sha256": "ede27d1aedd7688c283fccca3f42a00cc2a9748bdd5330e0b6c5a83999092100"
+        }
+      ],
+      "actual_screen_geometry": {
+        "actual_separate_glass_thicknesses_m": [
+          [
+            0.00720000080764294,
+            0.00720000080764294,
+            0.00720000080764294
+          ],
+          [
+            0.00720000080764294,
+            0.00720000080764294,
+            0.00720000080764294
+          ]
+        ],
+        "actual_opaque_backer_spacing_m": [
+          [
+            0.00140331126749516,
+            0.00140331126749516,
+            0.00140331126749516
+          ],
+          [
+            0.00140331126749516,
+            0.00140331126749516,
+            0.00140331126749516
+          ]
+        ],
+        "curved_front_centre_rise_each_tier_m": [
+          0.0,
+          0.0
+        ],
+        "actual_front_bezel_position_m": [
+          [
+            0.0404972583055496,
+            0.0404972583055496,
+            0.0404972583055496
+          ],
+          [
+            0.0404972583055496,
+            0.0404972583055496,
+            0.0404972583055496
+          ]
+        ],
+        "intentional_diagnostic_gap_interference_negative_count_each_tier": 3
+      },
+      "actual_selected_receiver": {
+        "source": "Exact existing original Linton R1/r1.1 full native tabletop prefab C-TABLE-006, actual original Near laminate+edge 2000 triangles, actual original laminate native concave collider160 triangles, selected detached source fixture",
+        "local_position": [
+          "(0.14, 0.7416, 0.045)",
+          "(0.14, 0.7416, 0.045)"
+        ],
+        "contact_samples_each_tier": [
+          5,
+          5
+        ],
+        "actual_gap_range_m": [
+          0.0,
+          0.0
+        ],
+        "whole_body_samples_each_tier": [
+          91,
+          91
+        ],
+        "whole_min_gap_m": 0.0
+      },
+      "visual_score": null,
+      "integrated": false,
+      "holds": [
+        "No actual visual screenshot/render due observed visual output cap, no workaround or visual score.",
+        "Existing glass is the exact original generic clear/tinted storefront glass material used only as physical screen cover role; required realistic dark unpowered display reflectivity/transmission/roughness, material optical appearance, screen quality, actual GPU shader response and viewing distance held. No claim final screen-specific glass material.",
+        "Existing Fenside authored coating/liner source verified. Actual display props are passive opaque art with physical blank separate glass, not working electronics/UI/controls. Small tabletop decoration intentionally nonblocking.",
+        "Actual target map placement/performance, visual LOD and independent >=90 no critical gate remain held."
+      ]
+    },
+    {
+      "asset_id": "C-TV_MONITOR-003",
+      "name": "HenswickLegacyConvexDisplayArt",
+      "purpose": "Original legacy service-room bulky display housing with progressively modeled wide front/narrow rear casing, actual curved thick glass with convex front, dark curved substrate, four independent feet, inert fixed art; no circuits or functional controls.",
+      "manifest_status_at_pin": "BACKLOG",
+      "producer_state": "VALIDATING / SOURCE_AND_SCOPED_NATIVE_PASS_FULL_VISUAL_HOLD",
+      "triangles": {
+        "Near": 5304,
+        "Far": 2536
+      },
+      "closed_source_solids_per_tier": 16,
+      "roles": [
+        "metal",
+        "glass"
+      ],
+      "runtime_scene": "Map001/Props/C-TV_MONITOR-003/C-TV_MONITOR-003.tscn",
+      "source_bodies": [
+        {
+          "role": "metal",
+          "lod": "Near",
+          "file": "Map001/Props/C-TV_MONITOR-003/meshes/SM_HenswickLegacyConvexDisplayArt_metal_Near.obj",
+          "triangles": 4056,
+          "bytes": 293058,
+          "sha256": "a7f38085999b55e1eed64198a9ea2ad871b53d3a0dc57f48a23e76956d0a8d2c"
+        },
+        {
+          "role": "glass",
+          "lod": "Near",
+          "file": "Map001/Props/C-TV_MONITOR-003/meshes/SM_HenswickLegacyConvexDisplayArt_glass_Near.obj",
+          "triangles": 1248,
+          "bytes": 97164,
+          "sha256": "bebffca19d82bb92bea71cf6970d1b2f6648cc971dc5a63e33ace0582ea6c651"
+        },
+        {
+          "role": "metal",
+          "lod": "Far",
+          "file": "Map001/Props/C-TV_MONITOR-003/meshes/SM_HenswickLegacyConvexDisplayArt_metal_Far.obj",
+          "triangles": 2088,
+          "bytes": 140970,
+          "sha256": "b497af37a321ee700fc6467fc98053dd8dfdf50965fd848edd0c0984c43fa662"
+        },
+        {
+          "role": "glass",
+          "lod": "Far",
+          "file": "Map001/Props/C-TV_MONITOR-003/meshes/SM_HenswickLegacyConvexDisplayArt_glass_Far.obj",
+          "triangles": 448,
+          "bytes": 33407,
+          "sha256": "61e80c07389117cbf40c119d10769d9294b05101ac85c4ea070646367e6701de"
+        }
+      ],
+      "actual_screen_geometry": {
+        "actual_separate_glass_thicknesses_m": [
+          [
+            0.00799986148833422,
+            0.00800012052059174,
+            0.00799986158059673
+          ],
+          [
+            0.00800010657191452,
+            0.00800012052059174,
+            0.00800010601916516
+          ]
+        ],
+        "actual_opaque_backer_spacing_m": [
+          [
+            0.000285537115410836,
+            0.000500056245730435,
+            0.000285634402455145
+          ],
+          [
+            0.000347066917137359,
+            0.000500091961685378,
+            0.000347218409421132
+          ]
+        ],
+        "curved_front_centre_rise_each_tier_m": [
+          0.014638804900801994,
+          0.01452175750291701
+        ],
+        "actual_front_bezel_position_m": [
+          [
+            0.137996092438698,
+            0.137996092438698,
+            0.137996092438698
+          ],
+          [
+            0.137996092438698,
+            0.137996092438698,
+            0.137996092438698
+          ]
+        ],
+        "intentional_diagnostic_gap_interference_negative_count_each_tier": 3
+      },
+      "actual_selected_receiver": {
+        "source": "Exact existing original Linton R1/r1.1 full native tabletop prefab C-TABLE-006, actual original Near laminate+edge 2000 triangles, actual original laminate native concave collider160 triangles, selected detached source fixture",
+        "local_position": [
+          "(0.025, 0.7416, 0.045)",
+          "(0.025, 0.7416, 0.045)"
+        ],
+        "contact_samples_each_tier": [
+          20,
+          20
+        ],
+        "actual_gap_range_m": [
+          0.0,
+          0.0
+        ],
+        "whole_body_samples_each_tier": [
+          107,
+          107
+        ],
+        "whole_min_gap_m": 0.0
+      },
+      "visual_score": null,
+      "integrated": false,
+      "holds": [
+        "No actual visual screenshot/render due observed visual output cap, no workaround or visual score.",
+        "Existing glass is the exact original generic clear/tinted storefront glass material used only as physical screen cover role; required realistic dark unpowered display reflectivity/transmission/roughness, material optical appearance, screen quality, actual GPU shader response and viewing distance held. No claim final screen-specific glass material.",
+        "Existing Fenside authored coating/liner source verified. Actual display props are passive opaque art with physical blank separate glass, not working electronics/UI/controls. Small tabletop decoration intentionally nonblocking.",
+        "Actual target map placement/performance, visual LOD and independent >=90 no critical gate remain held."
+      ]
+    }
+  ]
+}
