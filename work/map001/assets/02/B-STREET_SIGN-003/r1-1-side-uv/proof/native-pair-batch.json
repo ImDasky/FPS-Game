@@ -1,0 +1,353 @@
+{
+  "engine": {
+    "build": "official",
+    "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+    "hex": 264192,
+    "major": 4,
+    "minor": 8,
+    "patch": 0,
+    "status": "stable",
+    "string": "4.8-stable (official)",
+    "timestamp": 0
+  },
+  "gates": [
+    {
+      "name": "Two exact original and candidate scene instances",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Both static prop actual child counts unchanged",
+      "observed": 11,
+      "pass": true
+    },
+    {
+      "name": "Near_paint exact transform/AABB/LOD/pivot",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Near_paint unchanged exact material resource assignment",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Near_paint unchanged original actual mesh resource",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Near_zinc exact transform/AABB/LOD/pivot",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Near_zinc unchanged exact material resource assignment",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Near_zinc unchanged original actual mesh resource",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Near_seal exact transform/AABB/LOD/pivot",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Near_seal unchanged exact material resource assignment",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Near_seal unchanged original actual mesh resource",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Near_face exact transform/AABB/LOD/pivot",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Near_face unchanged exact material resource assignment",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Near changed native mesh resource alone",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Near exact original face artwork and roughness",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Near actual single surface retained",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Near actual original axial side degenerate witness",
+      "observed": {
+        "degenerate": 160,
+        "side": 160
+      },
+      "pass": true
+    },
+    {
+      "name": "Near actual corrected no UV-degenerate face triangles",
+      "observed": {
+        "bad_tangent_corners": 0,
+        "degenerate": 0,
+        "side": 160
+      },
+      "pass": true
+    },
+    {
+      "name": "Near exact actual triangle counts",
+      "observed": {
+        "corrected_vertices": 654,
+        "original_vertices": 574,
+        "triangles": 640
+      },
+      "pass": true
+    },
+    {
+      "name": "Near working corrected native tangent directions",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "Near all actual oriented position triangles retained",
+      "observed": 0,
+      "pass": false
+    },
+    {
+      "name": "Near all actual per-corner normal vectors retained",
+      "observed": 0.0,
+      "pass": true
+    },
+    {
+      "name": "Near native front/back/bevel UV loops retained",
+      "observed": 0.0,
+      "pass": true
+    },
+    {
+      "name": "Near actual side loops changed only into unprinted-margin radii",
+      "observed": {
+        "max_vertex_radius": 0.0,
+        "min_vertex_radius": 1.0,
+        "side_changed": 0
+      },
+      "pass": false
+    },
+    {
+      "name": "Near_emblem exact transform/AABB/LOD/pivot",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Near_emblem unchanged exact material resource assignment",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Near_emblem unchanged original actual mesh resource",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Far_paint exact transform/AABB/LOD/pivot",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Far_paint unchanged exact material resource assignment",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Far_paint unchanged original actual mesh resource",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Far_zinc exact transform/AABB/LOD/pivot",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Far_zinc unchanged exact material resource assignment",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Far_zinc unchanged original actual mesh resource",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Far_seal exact transform/AABB/LOD/pivot",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Far_seal unchanged exact material resource assignment",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Far_seal unchanged original actual mesh resource",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Far_face exact transform/AABB/LOD/pivot",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Far_face unchanged exact material resource assignment",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Far changed native mesh resource alone",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Far exact original face artwork and roughness",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Far actual single surface retained",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Far actual original axial side degenerate witness",
+      "observed": {
+        "degenerate": 80,
+        "side": 80
+      },
+      "pass": true
+    },
+    {
+      "name": "Far actual corrected no UV-degenerate face triangles",
+      "observed": {
+        "bad_tangent_corners": 0,
+        "degenerate": 0,
+        "side": 80
+      },
+      "pass": true
+    },
+    {
+      "name": "Far exact actual triangle counts",
+      "observed": {
+        "corrected_vertices": 334,
+        "original_vertices": 294,
+        "triangles": 320
+      },
+      "pass": true
+    },
+    {
+      "name": "Far working corrected native tangent directions",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "Far all actual oriented position triangles retained",
+      "observed": 0,
+      "pass": false
+    },
+    {
+      "name": "Far all actual per-corner normal vectors retained",
+      "observed": 0.0,
+      "pass": true
+    },
+    {
+      "name": "Far native front/back/bevel UV loops retained",
+      "observed": 0.0,
+      "pass": true
+    },
+    {
+      "name": "Far actual side loops changed only into unprinted-margin radii",
+      "observed": {
+        "max_vertex_radius": 0.0,
+        "min_vertex_radius": 1.0,
+        "side_changed": 0
+      },
+      "pass": false
+    },
+    {
+      "name": "Far_emblem exact transform/AABB/LOD/pivot",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Far_emblem unchanged exact material resource assignment",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Far_emblem unchanged original actual mesh resource",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Native collision root unchanged including layer and mask",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Exact native collision shape Shape_Wall_Contact_Pad",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Exact native collision shape Shape_Independent_Cast_Wall_Mount",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Exact native collision shape Shape_Separate_Standoff_Block_0",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Exact native collision shape Shape_Separate_Standoff_Block_1",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Exact native collision shape Shape_Circular_Pressed_Backplate",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Exact native collision shape Shape_Continuous_Cast_Bevelled_Perimeter",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Exact native collision shape Shape_Physically_Recessed_Perimeter_Gasket",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Exact native collision shape Shape_Separate_Circular_Enamel_Disk",
+      "observed": null,
+      "pass": true
+    }
+  ],
+  "passed": 57,
+  "scope": "Actual native original and inherited candidate same-batch geometry, UV, material, LOD and collision body comparison. No image, rendering or art grade.",
+  "total": 61
+}

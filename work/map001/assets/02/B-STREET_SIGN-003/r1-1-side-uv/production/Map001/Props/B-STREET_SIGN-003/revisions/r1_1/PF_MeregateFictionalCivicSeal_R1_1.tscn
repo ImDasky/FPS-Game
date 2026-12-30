@@ -1,0 +1,13 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://Map001/Props/B-STREET_SIGN-003/PF_MeregateFictionalCivicSeal.tscn" id="base"]
+[ext_resource type="ArrayMesh" path="res://Map001/Props/B-STREET_SIGN-003/revisions/r1_1/meshes/SM_Meregate_face_Near_R1_1.obj" id="near"]
+[ext_resource type="ArrayMesh" path="res://Map001/Props/B-STREET_SIGN-003/revisions/r1_1/meshes/SM_Meregate_face_Far_R1_1.obj" id="far"]
+
+[node name="MeregateFictionalCivicSealR11" instance=ExtResource("base")]
+
+[node name="Near_face" parent="." index="3"]
+mesh = ExtResource("near")
+
+[node name="Far_face" parent="." index="8"]
+mesh = ExtResource("far")

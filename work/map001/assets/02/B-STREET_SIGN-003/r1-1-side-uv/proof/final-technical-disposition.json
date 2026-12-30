@@ -1,0 +1,133 @@
+{
+  "asset_id": "B-STREET_SIGN-003",
+  "revision": "r1-1-side-uv",
+  "source_actual_status": "UV_ONLY_CORRECTION_SOURCE_AND_EDITABLE_EXACT",
+  "engine_status": "STRICT_NATIVE_INVARIANCE_FAILED_HELD",
+  "whole_art_status": "REVISION_REQUIRED",
+  "branch_at_check": "14c837c14f7239ab9cd75c9ddf9c527c1d23ca89",
+  "source_delta": {
+    "archive_name": "Map001-Meregate-R11-True-Enamel-SideUV-Unique-Source-Delta.zip",
+    "bytes": 41145,
+    "sha256": "7ea4f97aef77114b6d45a0c82ecb1330cd320a4b43fea96c490737f189e25bc1",
+    "fresh_private_readback_exact": true,
+    "indexed_members": 9,
+    "crc_entries": 10
+  },
+  "actual_source_native_summary": {
+    "source_old_zero_uv_Near_Far": [
+      160,
+      80
+    ],
+    "source_new_zero_uv_Near_Far": [
+      0,
+      0
+    ],
+    "source_changed_loop_rows_Near_Far": [
+      480,
+      240
+    ],
+    "all_original_geometry_normals_front_back_bevel_uv_and_material_textures_source_exact": true,
+    "actual_editable_reopened_15_objects_8072_tris": true,
+    "original_candidate_actual_full_producer_gate_pass": [
+      103,
+      103
+    ],
+    "original_candidate_full_producer_receipt_bytes_identical_to_original_archived_R1": true,
+    "native_pair_strict_check": [
+      57,
+      61
+    ],
+    "native_pair_correspondence_check": [
+      8,
+      14
+    ],
+    "actual_native_diagnostic_observations": {
+      "Far": {
+        "candidate_bad_side_tangent_corners": 0,
+        "candidate_barrel_side_count": 80,
+        "candidate_mesh_aabb": "[P: (-0.217, -0.217, 0.038), S: (0.434, 0.434, 0.01)]",
+        "candidate_side_uv_vertex_r_bounds": [
+          0.484158307313919,
+          0.498013347387314
+        ],
+        "candidate_triangles": 320,
+        "candidate_zero_uv": 0,
+        "max_actual_geom_normal_distance": 0.00165621656924486,
+        "max_actual_non_side_uv_delta": 1.97879453480709e-05,
+        "max_actual_vertex_normal_distance": 0.000175369816133752,
+        "max_centroid_displacement_m": 7.37402747862293e-06,
+        "max_correspondence_vertex_displacement_m": 8.74690886121243e-06,
+        "max_delta_xyz_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_delta_xyz_m": [
+          -3.22672235597565e-06,
+          -3.22672235597565e-06,
+          0.0
+        ],
+        "min_delta_xyz_m": [
+          -6.60121440887451e-06,
+          -6.60121440887451e-06,
+          0.0
+        ],
+        "one_to_one_centroid_matches": 320,
+        "original_barrel_side_count": 80,
+        "original_mesh_aabb": "[P: (-0.217, -0.217, 0.038), S: (0.434, 0.434, 0.01)]",
+        "original_triangles": 320,
+        "original_zero_uv": 80,
+        "p95_vertex_displacement_m": 8.13166661828291e-06,
+        "side_changed_loops": 240,
+        "side_classification_matches": 320,
+        "strict_native_exact_position_triangles": 0,
+        "unmatched_or_collision": 0
+      },
+      "Near": {
+        "candidate_bad_side_tangent_corners": 0,
+        "candidate_barrel_side_count": 160,
+        "candidate_mesh_aabb": "[P: (-0.217, -0.217, 0.038), S: (0.434, 0.434, 0.01)]",
+        "candidate_side_uv_vertex_r_bounds": [
+          0.484158307313919,
+          0.498014807701111
+        ],
+        "candidate_triangles": 640,
+        "candidate_zero_uv": 0,
+        "max_actual_geom_normal_distance": 0.00166233675554395,
+        "max_actual_non_side_uv_delta": 1.97879453480709e-05,
+        "max_actual_vertex_normal_distance": 0.00312010478228331,
+        "max_centroid_displacement_m": 7.57854072724515e-06,
+        "max_correspondence_vertex_displacement_m": 8.74690886121243e-06,
+        "max_delta_xyz_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_delta_xyz_m": [
+          -3.26976487485808e-06,
+          -3.26976487485808e-06,
+          0.0
+        ],
+        "min_delta_xyz_m": [
+          -6.60121440887451e-06,
+          -6.60121440887451e-06,
+          0.0
+        ],
+        "one_to_one_centroid_matches": 640,
+        "original_barrel_side_count": 160,
+        "original_mesh_aabb": "[P: (-0.217, -0.217, 0.038), S: (0.434, 0.434, 0.01)]",
+        "original_triangles": 640,
+        "original_zero_uv": 160,
+        "p95_vertex_displacement_m": 7.68043264542939e-06,
+        "side_changed_loops": 480,
+        "side_classification_matches": 640,
+        "strict_native_exact_position_triangles": 0,
+        "unmatched_or_collision": 0
+      }
+    },
+    "independent_material_lane_observation": "Separate original/candidate native import matched all oriented triangles to one another, but lateral max displacement ~0.1000017mm under identical archived actual [params]. No Z displacement or AABB change. Independent differing host result not waived/replaced by smaller observation. Engine import difference to investigate; not a source change or permission to widen strict tolerance."
+  },
+  "preserved_failure": "Native correspondence exact-position/other-UV/normal gates FAILED under same current importer policy. Do not declare master geometry exact, integrated or AAA approved; no source/shape or material edits to hide the result. Keep R1 original and small source-backed revision separate. Any future importer-specific remedy must preserve actual native arrays and both explicit native LOD contexts, be independently checked against original, and be separately authorized if changing established import pipeline.",
+  "visual": "No R1.1 rendered image or optical score; actual platform image output limitation remains, no workaround. Prior R1 visual master candidate remains held.",
+  "limits": "No new source donor, raw texture, authored artwork, collider, game system or native scene root rework; no LFS upload, direct Git write, main modification, paid storage or deletion."
+}
