@@ -1,0 +1,5 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://hawthornfold/PF_URB_HawthornfoldDecorativeCorner.tscn" id="original"]
+[ext_resource type="Script" path="res://hawthornfold_r2/hawthornfold_r2.gd" id="mat"]
+[node name="HawthornfoldR2" instance=ExtResource("original")]
+script = ExtResource("mat")

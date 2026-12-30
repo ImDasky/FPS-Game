@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/2843040516df/world-recovery-3/source/D-PIPE_CONDUIT-006/r2-steel-residual/source/link_r2_materials.py", line 40, in <module>
+    new,j=swap(r,original,'--make' in sys.argv)
+          ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/2843040516df/world-recovery-3/source/D-PIPE_CONDUIT-006/r2-steel-residual/source/link_r2_materials.py", line 31, in swap
+    i=t.image;p=Path(bpy.path.abspath(i.filepath,library=i.library));assert p.is_file()and i.packed_file is None;pname=p.name;i.reload();assert i.size[0]==768 and i.size[1]==384 and sha(p)==expected[pname]['sha256'];actual[pname]=sha(p)
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+Error: script failed, file: 'source/link_r2_materials.py', exiting.
+Blender 4.3.2
+Read blend: "/workspace/scratch/2843040516df/world-recovery-3/source/D-PIPE_CONDUIT-006/r1-hawthornfold/source/Hawthornfold-Editable.blend"
+
+Blender quit

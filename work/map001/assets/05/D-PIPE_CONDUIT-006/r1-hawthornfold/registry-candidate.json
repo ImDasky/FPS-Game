@@ -1,0 +1,51 @@
+{
+  "asset_id": "D-PIPE_CONDUIT-006",
+  "name": "Hawthornfold Corner Sweep",
+  "map": "Urban Conflict 001",
+  "category": "D",
+  "subcategory": "decorative fixed exterior conduit",
+  "status": "REVISION_REQUIRED",
+  "visual_score": null,
+  "integrated": false,
+  "producer": "Agent05 world lane",
+  "reviewer": "Agent01 architecture lane",
+  "originality": "Original sealed decorative art, distinct from -001 blind recess and -002 casing. No equipment function.",
+  "editable_source": "source/Hawthornfold-Editable.blend",
+  "native_assets": [
+    "production/Hawthornfold-Near.glb",
+    "production/Hawthornfold-Far.glb"
+  ],
+  "native_prefab": "production/PF_URB_HawthornfoldDecorativeCorner.tscn",
+  "receiver_test": "production/PF_Map001_HawthornfoldActualReceiver.tscn",
+  "reusability": "Shared appearance library; test specific to above-eye wall seating. Do not use as actual equipment or create gameplay collisions.",
+  "maps": "Three 768x384 localized new finish maps. Exact shared source pins in source/receiver-pins.json and evidence/finish-provenance.json, not copied.",
+  "LOD_triangles": [
+    4716,
+    1396
+  ],
+  "LOD_transition_m": 12,
+  "native_wall_receiver_unchanged": true,
+  "validation": [
+    "evidence/actual-editable-final-reopen.log",
+    "evidence/actual-geometry-fit.json",
+    "evidence/host-1.json",
+    "evidence/host-2.json"
+  ],
+  "preserved_failures": [
+    "evidence/rejected-actual-visual-seat-offset.json",
+    "evidence/rejected-native-float-equality.json",
+    "evidence/initial-finish-provenance-failure.txt"
+  ],
+  "review": "evidence/independent-architecture-review.txt",
+  "previews": [
+    "previews/final-fit/01-three-quarter.jpg",
+    "previews/02-matched-true-clay.jpg",
+    "previews/03-player-eye.jpg",
+    "previews/final-fit/04-reverse-grazing.jpg",
+    "previews/05-wireframe.jpg",
+    "previews/06-bare-stock-negative.jpg",
+    "previews/07-far-matched.jpg",
+    "previews/08-wrong-raised-40mm-control.jpg"
+  ],
+  "note": "Ordinary Git handoff plus separately recovered exact private source archive; no final AAA acceptance or native GPU claims."
+}

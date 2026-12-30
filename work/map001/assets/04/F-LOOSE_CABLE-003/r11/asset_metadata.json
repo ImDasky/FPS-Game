@@ -1,0 +1,123 @@
+{
+  "asset_id": "F-LOOSE_CABLE-003",
+  "name": "Ormsgate discarded outer sleeve",
+  "revision": "r11",
+  "producer": "04",
+  "status": "REVISION_REQUIRED",
+  "integrated": false,
+  "independent_whole_art_review_pending": true,
+  "quality_score": null,
+  "source": [
+    "author/revision.py",
+    "author/base-pins.json",
+    "../r1/author/build.py",
+    "production/meshes/SM_URB_Ormsgate_Near.obj",
+    "production/meshes/SM_URB_Ormsgate_Far.obj"
+  ],
+  "native_scene": "production/F-LOOSE_CABLE-003.tscn",
+  "shared_material": "../r1/production/materials/MAT_URB_Ormsgate_Surface.tres",
+  "material_provenance": "Original project-authored shared opaque polymer maps and concrete dust color; no new shared donor data duplicated. No photoscan/real equipment identity claim.",
+  "source_manifest_blob": "0031fd9c6495ae35ae36e22f33e6ff28dab12f49",
+  "distinct_asset_scope": "Static fictional decorative corrugated outer cable skin. Neither working electrical cable nor real equipment; no internal conductors, connectors or functional systems. Different from smooth offcut and desk braid.",
+  "bounds_m": [
+    [
+      -0.09851977201698359,
+      2.1168458641356025e-07,
+      -0.08462163395238036
+    ],
+    [
+      0.1182779079123587,
+      0.026324999999999994,
+      0.08041283206312942
+    ]
+  ],
+  "triangle_counts": {
+    "r1": {
+      "Near": 12880,
+      "Far": 3888
+    },
+    "r11": {
+      "Near": 12880,
+      "Far": 6480
+    }
+  },
+  "native_actual_support": {
+    "r1": {
+      "Far": 64,
+      "Near": 128
+    },
+    "r11": {
+      "Far": 16,
+      "Near": 16
+    }
+  },
+  "native_tests": {
+    "r1": {
+      "canonical-flat": {
+        "count": 26,
+        "failures": []
+      },
+      "canonical-receiver": {
+        "count": 26,
+        "failures": []
+      },
+      "relocated-flat": {
+        "count": 26,
+        "failures": []
+      },
+      "relocated-receiver": {
+        "count": 26,
+        "failures": []
+      }
+    },
+    "r11": {
+      "canonical-flat": {
+        "count": 26,
+        "failures": []
+      },
+      "canonical-receiver": {
+        "count": 26,
+        "failures": []
+      },
+      "relocated-flat": {
+        "count": 26,
+        "failures": []
+      },
+      "relocated-receiver": {
+        "count": 26,
+        "failures": []
+      }
+    }
+  },
+  "actual_geo_bore_rays": {
+    "r1": {
+      "clear": 48,
+      "lip": 64,
+      "failures": []
+    },
+    "r11": {
+      "clear": 48,
+      "lip": 80,
+      "failures": []
+    }
+  },
+  "lod": {
+    "distance_m": 2.5,
+    "views": 51,
+    "before": {
+      "min_iou": 0.9788188149985688,
+      "max_px": 8.620469824783333,
+      "passes": false
+    },
+    "after": {
+      "min_iou": 0.992147500431456,
+      "max_px": 1.0307764064044151,
+      "passes": true,
+      "negative_median": 0.32928848971272057
+    }
+  },
+  "collision": "None by deliberate decorative scope; actual original D-SIDEWALK-003 support only",
+  "preview": "work/map001/production/previews/F-LOOSE_CABLE-003/ORMSGATE-F-LOOSE-CABLE-003-R11-actual-matched-review.jpg",
+  "visual_assessment": "Scoped geometry improvement: physical annular valleys now remain visible around continuous smooth spine in matched clay and source color. Both ends open. Whole art held: rounded soft contour at some rib shoulders, finish too uniformly clean/gray/rubbery, no verified actual field wear. Native graphical material/actual scene performance gate also open. No independent AAA claim.",
+  "scope_quality_review": "Producer visual inspection only; independent approval required. R1.1 preferred for tested profile+LOD, both retained."
+}

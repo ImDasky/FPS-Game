@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="ArrayMesh" path="meshes/SM_URB_Ormsgate_Near.obj" id="near"]
+[ext_resource type="ArrayMesh" path="meshes/SM_URB_Ormsgate_Far.obj" id="far"]
+[ext_resource type="Material" path="../../r1/production/materials/MAT_URB_Ormsgate_Surface.tres" id="skin"]
+[node name="Ormsgate_DiscardedOuterSleeve" type="Node3D"]
+metadata/asset_id = "F-LOOSE_CABLE-003"
+metadata/revision = "R1.1 continuous centerline with true annular profile and exact endpoint LOD cross section"
+metadata/use = "Inert, nonfunctional, nonblocking fictional discarded protective skin visual prop; no conductor or live device. Ground origin 0. No collider."
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("near")
+material_override = ExtResource("skin")
+visibility_range_end = 2.5
+[node name="Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("far")
+material_override = ExtResource("skin")
+visibility_range_begin = 2.5
+visibility_range_end = 12.0

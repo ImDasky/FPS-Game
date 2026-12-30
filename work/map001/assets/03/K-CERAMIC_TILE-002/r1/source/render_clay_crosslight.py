@@ -1,0 +1,5 @@
+"""Show the exact same textureless modeled geometry under a shallow sun from a second azimuth. Do not fake extra relief or change depth, camera, lens or material. Keep both the first orientation and flat negative screenshots in the evidence pack."""
+import sys
+from pathlib import Path
+r=Path(sys.argv[-1]).resolve();source=(r/'source/render_bramridge.py').read_text();prior,tail=source.split('rows=[]\n',1);exec(compile(prior,str(r/'source/render_bramridge.py'),'exec'),globals());s.render.threads=1
+O=r/'previews/crosslight';O.mkdir(exist_ok=True,parents=True); old=spec[3];spec=[('12-same-gray-crosslight',*old[1:])];sun.location=(2.26-4.26*.7071067811865476,-2.26-4.26*.7071067811865476,1.141);aim(sun,(2.26,-2.26,0.));tail=tail.replace('actual-registered-quarry-floor-render.json','actual-clay-crosslight-render.json').replace('Four exact repeated',"Same 15-degree incident angle; only azimuth rotated 45 degrees relative to the baseline gray tile close-up to show both joint directions without deepening the geometry. Four exact repeated");rows=[];exec(compile(tail,str(r/'source/render_clay_crosslight.py'),'exec'),globals())

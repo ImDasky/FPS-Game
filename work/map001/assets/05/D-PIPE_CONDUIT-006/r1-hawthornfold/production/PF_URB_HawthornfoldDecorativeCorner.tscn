@@ -1,0 +1,9 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="PackedScene" path="res://hawthornfold/Hawthornfold-Near.glb" id="n"]
+[ext_resource type="PackedScene" path="res://hawthornfold/Hawthornfold-Far.glb" id="f"]
+[ext_resource type="Script" path="res://hawthornfold/hawthornfold_lod.gd" id="s"]
+[node name="HawthornfoldInertDecoration" type="Node3D"]
+script = ExtResource("s")
+metadata/scope = "Noninteractive sealed static game art. No operational features or collision for this exact high-wall placement."
+[node name="Near" parent="." instance=ExtResource("n")]
+[node name="Far" parent="." instance=ExtResource("f")]
