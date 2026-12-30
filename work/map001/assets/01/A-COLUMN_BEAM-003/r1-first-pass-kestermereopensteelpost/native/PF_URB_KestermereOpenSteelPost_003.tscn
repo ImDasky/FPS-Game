@@ -1,0 +1,43 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Powder.tres" id="mat"]
+[ext_resource type="Mesh" path="SM_URB_KestermereOpenSteelPostNear_003.obj" id="Near"]
+[ext_resource type="Mesh" path="SM_URB_KestermereOpenSteelPostFar_003.obj" id="Far"]
+[sub_resource type="BoxShape3D" id="C0"]
+size = Vector3(0.024,2.964,0.174)
+[sub_resource type="BoxShape3D" id="C1"]
+size = Vector3(0.23,2.964,0.023)
+[sub_resource type="BoxShape3D" id="C2"]
+size = Vector3(0.23,2.964,0.023)
+[sub_resource type="BoxShape3D" id="C3"]
+size = Vector3(0.32,0.018,0.32)
+[sub_resource type="BoxShape3D" id="C4"]
+size = Vector3(0.32,0.018,0.32)
+[node name="KestermereOpenSteelPost" type="Node3D"]
+metadata/id = "A-COLUMN_BEAM-003"
+metadata/role = "Static decorative game art column. No real structural engineering, no live map, no operating systems."
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near")
+material_override = ExtResource("mat")
+visibility_range_end = 10.0
+[node name="Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far")
+material_override = ExtResource("mat")
+visibility_range_begin = 10.0
+[node name="ColumnCollision" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="Web" type="CollisionShape3D" parent="ColumnCollision"]
+shape = SubResource("C0")
+position = Vector3(0,1.5,0)
+[node name="FlangeA" type="CollisionShape3D" parent="ColumnCollision"]
+shape = SubResource("C1")
+position = Vector3(0,1.5,-0.0985)
+[node name="FlangeB" type="CollisionShape3D" parent="ColumnCollision"]
+shape = SubResource("C2")
+position = Vector3(0,1.5,0.0985)
+[node name="Foot" type="CollisionShape3D" parent="ColumnCollision"]
+shape = SubResource("C3")
+position = Vector3(0,0.009,0)
+[node name="Cap" type="CollisionShape3D" parent="ColumnCollision"]
+shape = SubResource("C4")
+position = Vector3(0,2.991,0)
