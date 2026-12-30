@@ -1689,7 +1689,7 @@
     ],
     "technical_specifications": "Original decal masks with appropriate roughness and normal channels; true native bound decal or specific renderer blocker.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source and engine-compatible output where applicable",
       "real preview evidence",
@@ -1705,9 +1705,31 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:42Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "6/6 source,45/45 actual native,13/13 independent,16 actual mip arrays exact;81/81 local probes per original Near/Far. Real localized ochre source region,628 original zero ratio codes retained, explicit partial transfer clamp min0.2 linear; no normal/AO geometry change. Exact source checkpoint 7e31cc5ba0b645e28e144b8539ee87314848c950"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/03/L-RUST_STAIN-002/draft01/native/MAT_OchreContactPatina_Tavernell.tres",
+      "work/map001/assets/03/L-RUST_STAIN-002/draft01/native/PF_OchreContactPatina_TavernellReceiver.tscn",
+      "work/map001/assets/03/L-RUST_STAIN-002/draft01/native/SH_OchreContactPatina_RegisteredReceiver.gdshader",
+      "work/map001/assets/03/L-RUST_STAIN-002/draft01/native/TEX_OchreContactPatina_LinearRatioMask.png",
+      "work/map001/assets/03/L-RUST_STAIN-002/draft01/native/TEX_OchreContactPatina_RoughnessDelta.png",
+      "work/map001/production/validation/ochre-contact-patina-draft-1230/derive_actual_ochre_contact_patina.py",
+      "work/map001/production/validation/ochre-contact-patina-draft-1230/verify_actual_native_ochre_contact.gd",
+      "work/map001/production/validation/ochre-contact-patina-draft-1230/verify_independent_ochre_contact.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/03/L-RUST_STAIN-002/draft01/native/MAT_OchreContactPatina_Tavernell.tres",
+      "work/map001/assets/03/L-RUST_STAIN-002/draft01/native/PF_OchreContactPatina_TavernellReceiver.tscn",
+      "work/map001/assets/03/L-RUST_STAIN-002/draft01/native/SH_OchreContactPatina_RegisteredReceiver.gdshader",
+      "work/map001/assets/03/L-RUST_STAIN-002/draft01/native/TEX_OchreContactPatina_LinearRatioMask.png",
+      "work/map001/assets/03/L-RUST_STAIN-002/draft01/native/TEX_OchreContactPatina_RoughnessDelta.png"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -1718,13 +1740,20 @@
     "destruction_compatibility": null,
     "producing_agent": "03",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "7e31cc5ba0b645e28e144b8539ee87314848c950",
+    "licensing_provenance": "Exact existing CC0 Rusty Metal03 and actual compatible cast original receiver, no chemistry claim.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "7e31cc5ba0b645e28e144b8539ee87314848c950",
+      "validation_proof": "work/map001/production/validation/ochre-contact-patina-draft-1230/actual-native-ochre-contact.json",
+      "actual_scope": "6/6 source,45/45 actual native,13/13 independent,16 actual mip arrays exact;81/81 local probes per original Near/Far. Real localized ochre source region,628 original zero ratio codes retained, explicit partial transfer clamp min0.2 linear; no normal/AO geometry change.",
+      "final_gate_status": "HELD: actual whole visual, independent rubric, runtime GPU and applicable full acceptance; actual strict failures remain recorded."
+    }
   },
   {
     "id": "L-RUST_STAIN-003",

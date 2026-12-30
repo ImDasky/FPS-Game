@@ -3229,7 +3229,7 @@
     ],
     "technical_specifications": "Real metric prop; stable source/pivot; physical support and believable construction.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -3248,9 +3248,27 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:42Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "3237/3237 actual native twice following old Far two real leg-fit failures; restored exact omitted front contour, Far overlap 3.409→15.5mm, Near whole source unchanged. Actual48 mixed grade contacts,24 native grade,5 collider,234 grounded frames. 22.5% encoded reduction exact semantic rows. Exact source checkpoint 7e31cc5ba0b645e28e144b8539ee87314848c950"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/02/B-OUTDOOR_TABLE_CHAIR-006/draft-r1/native/PF_URB_HartwickCurvedLounge.tscn",
+      "work/map001/production/families/CivicLoungeSeatDraft001/production/native-install-map.json",
+      "work/map001/production/families/CivicLoungeSeatDraft001/source/curved_lounge_seat.gd",
+      "work/map001/production/families/CivicLoungeSeatDraft001/source/exact-live-owner-release-and-brief.json",
+      "work/map001/production/families/CivicLoungeSeatDraft001/source/exact-source-stock-role-lock.json",
+      "work/map001/production/families/CivicLoungeSeatDraft001/source/predeclared-native-lounge-gates.json",
+      "work/map001/production/families/CivicLoungeSeatDraft001/tests/probe_actual_lounge_grade.gd",
+      "work/map001/production/families/CivicLoungeSeatDraft001/tests/verify_native_lounge_seat.gd"
+    ],
+    "production_paths": [
+      "work/map001/assets/02/B-OUTDOOR_TABLE_CHAIR-006/draft-r1/native/PF_URB_HartwickCurvedLounge.tscn"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -3259,15 +3277,22 @@
     "collision": null,
     "lod": null,
     "destruction_compatibility": null,
-    "producing_agent": "02",
+    "producing_agent": "05",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "7e31cc5ba0b645e28e144b8539ee87314848c950",
+    "licensing_provenance": "Original native sidewalk and existing Cast/Zinc source; Agent02 released Agent05; private source bodies verified.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "7e31cc5ba0b645e28e144b8539ee87314848c950",
+      "validation_proof": "work/map001/production/families/CivicLoungeSeatDraft001/evidence/actual-native-lounge-seat-report.json",
+      "actual_scope": "3237/3237 actual native twice following old Far two real leg-fit failures; restored exact omitted front contour, Far overlap 3.409→15.5mm, Near whole source unchanged. Actual48 mixed grade contacts,24 native grade,5 collider,234 grounded frames. 22.5% encoded reduction exact semantic rows.",
+      "final_gate_status": "HELD: actual whole visual, independent rubric, runtime GPU and applicable full acceptance; actual strict failures remain recorded."
+    }
   },
   {
     "id": "B-PLANTER-001",
@@ -5143,7 +5168,7 @@
     ],
     "technical_specifications": "Real metric prop; stable source/pivot; physical support and believable construction.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -5162,9 +5187,41 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:42Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "181/181 actual native twice,212 closed source parts,364 contacts; original 16 source gaps corrected; original pre-roof 177/177 insufficient, actual max30.366mm protrusion corrected only supports, cloth source exact. 114 actual native support witnesses below cloth, three original distinct open produce, tier rack, closed kiosk. Exact source checkpoint 7e31cc5ba0b645e28e144b8539ee87314848c950"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/02/B-MARKET_STALL-001/r1-firstpass/production/Map001/Props/B-MARKET_STALL-001/B-MARKET_STALL-001.tscn",
+      "work/map001/assets/02/B-MARKET_STALL-001/r1-firstpass/production/Map001/Props/B-MARKET_STALL-001/meshes/SM_MerehillPitchedProduceStall_linen_Far.obj",
+      "work/map001/assets/02/B-MARKET_STALL-001/r1-firstpass/production/Map001/Props/B-MARKET_STALL-001/meshes/SM_MerehillPitchedProduceStall_linen_Near.obj",
+      "work/map001/assets/02/B-MARKET_STALL-001/r1-firstpass/production/Map001/Props/B-MARKET_STALL-001/meshes/SM_MerehillPitchedProduceStall_metal_Far.obj",
+      "work/map001/assets/02/B-MARKET_STALL-001/r1-firstpass/production/Map001/Props/B-MARKET_STALL-001/meshes/SM_MerehillPitchedProduceStall_metal_Near.obj",
+      "work/map001/assets/02/B-MARKET_STALL-001/r1-firstpass/production/Map001/Props/B-MARKET_STALL-001/meshes/SM_MerehillPitchedProduceStall_wood_Far.obj",
+      "work/map001/assets/02/B-MARKET_STALL-001/r1-firstpass/production/Map001/Props/B-MARKET_STALL-001/meshes/SM_MerehillPitchedProduceStall_wood_Near.obj",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/author.py",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/host/verify_stalls.gd",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/proof/rejected-initial-author.py",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/proof/rejected-initial-source-geometry.json",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/proof/pre-roof-seat-author.py",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/proof/pre-roof-seat-source-geometry.json",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/proof/pre-roof-seat-verifier.gd",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/proof/rejected-checker-parser.gd",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/proof/rejected-checker-config-key.gd"
+    ],
+    "production_paths": [
+      "work/map001/assets/02/B-MARKET_STALL-001/r1-firstpass/production/Map001/Props/B-MARKET_STALL-001/B-MARKET_STALL-001.tscn",
+      "work/map001/assets/02/B-MARKET_STALL-001/r1-firstpass/production/Map001/Props/B-MARKET_STALL-001/meshes/SM_MerehillPitchedProduceStall_linen_Far.obj",
+      "work/map001/assets/02/B-MARKET_STALL-001/r1-firstpass/production/Map001/Props/B-MARKET_STALL-001/meshes/SM_MerehillPitchedProduceStall_linen_Near.obj",
+      "work/map001/assets/02/B-MARKET_STALL-001/r1-firstpass/production/Map001/Props/B-MARKET_STALL-001/meshes/SM_MerehillPitchedProduceStall_metal_Far.obj",
+      "work/map001/assets/02/B-MARKET_STALL-001/r1-firstpass/production/Map001/Props/B-MARKET_STALL-001/meshes/SM_MerehillPitchedProduceStall_metal_Near.obj",
+      "work/map001/assets/02/B-MARKET_STALL-001/r1-firstpass/production/Map001/Props/B-MARKET_STALL-001/meshes/SM_MerehillPitchedProduceStall_wood_Far.obj",
+      "work/map001/assets/02/B-MARKET_STALL-001/r1-firstpass/production/Map001/Props/B-MARKET_STALL-001/meshes/SM_MerehillPitchedProduceStall_wood_Near.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -5175,13 +5232,20 @@
     "destruction_compatibility": null,
     "producing_agent": "02",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "7e31cc5ba0b645e28e144b8539ee87314848c950",
+    "licensing_provenance": "Exact existing Aldwych exterior Wood092, Fenside, Rough Linen and native D-SIDEWALK003 true source contacts.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "7e31cc5ba0b645e28e144b8539ee87314848c950",
+      "validation_proof": "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/proof/native-receipt.json",
+      "actual_scope": "181/181 actual native twice,212 closed source parts,364 contacts; original 16 source gaps corrected; original pre-roof 177/177 insufficient, actual max30.366mm protrusion corrected only supports, cloth source exact. 114 actual native support witnesses below cloth, three original distinct open produce, tier rack, closed kiosk.",
+      "final_gate_status": "HELD: actual whole visual, independent rubric, runtime GPU and applicable full acceptance; actual strict failures remain recorded."
+    }
   },
   {
     "id": "B-MARKET_STALL-002",
@@ -5199,7 +5263,7 @@
     ],
     "technical_specifications": "Real metric prop; stable source/pivot; physical support and believable construction.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -5218,9 +5282,41 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:42Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "181/181 actual native twice,212 closed source parts,364 contacts; original 16 source gaps corrected; original pre-roof 177/177 insufficient, actual max30.366mm protrusion corrected only supports, cloth source exact. 114 actual native support witnesses below cloth, three original distinct open produce, tier rack, closed kiosk. Exact source checkpoint 7e31cc5ba0b645e28e144b8539ee87314848c950"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/02/B-MARKET_STALL-002/r1-firstpass/production/Map001/Props/B-MARKET_STALL-002/B-MARKET_STALL-002.tscn",
+      "work/map001/assets/02/B-MARKET_STALL-002/r1-firstpass/production/Map001/Props/B-MARKET_STALL-002/meshes/SM_AldwickLeanToTierDisplayStall_linen_Far.obj",
+      "work/map001/assets/02/B-MARKET_STALL-002/r1-firstpass/production/Map001/Props/B-MARKET_STALL-002/meshes/SM_AldwickLeanToTierDisplayStall_linen_Near.obj",
+      "work/map001/assets/02/B-MARKET_STALL-002/r1-firstpass/production/Map001/Props/B-MARKET_STALL-002/meshes/SM_AldwickLeanToTierDisplayStall_metal_Far.obj",
+      "work/map001/assets/02/B-MARKET_STALL-002/r1-firstpass/production/Map001/Props/B-MARKET_STALL-002/meshes/SM_AldwickLeanToTierDisplayStall_metal_Near.obj",
+      "work/map001/assets/02/B-MARKET_STALL-002/r1-firstpass/production/Map001/Props/B-MARKET_STALL-002/meshes/SM_AldwickLeanToTierDisplayStall_wood_Far.obj",
+      "work/map001/assets/02/B-MARKET_STALL-002/r1-firstpass/production/Map001/Props/B-MARKET_STALL-002/meshes/SM_AldwickLeanToTierDisplayStall_wood_Near.obj",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/author.py",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/host/verify_stalls.gd",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/proof/rejected-initial-author.py",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/proof/rejected-initial-source-geometry.json",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/proof/pre-roof-seat-author.py",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/proof/pre-roof-seat-source-geometry.json",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/proof/pre-roof-seat-verifier.gd",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/proof/rejected-checker-parser.gd",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/proof/rejected-checker-config-key.gd"
+    ],
+    "production_paths": [
+      "work/map001/assets/02/B-MARKET_STALL-002/r1-firstpass/production/Map001/Props/B-MARKET_STALL-002/B-MARKET_STALL-002.tscn",
+      "work/map001/assets/02/B-MARKET_STALL-002/r1-firstpass/production/Map001/Props/B-MARKET_STALL-002/meshes/SM_AldwickLeanToTierDisplayStall_linen_Far.obj",
+      "work/map001/assets/02/B-MARKET_STALL-002/r1-firstpass/production/Map001/Props/B-MARKET_STALL-002/meshes/SM_AldwickLeanToTierDisplayStall_linen_Near.obj",
+      "work/map001/assets/02/B-MARKET_STALL-002/r1-firstpass/production/Map001/Props/B-MARKET_STALL-002/meshes/SM_AldwickLeanToTierDisplayStall_metal_Far.obj",
+      "work/map001/assets/02/B-MARKET_STALL-002/r1-firstpass/production/Map001/Props/B-MARKET_STALL-002/meshes/SM_AldwickLeanToTierDisplayStall_metal_Near.obj",
+      "work/map001/assets/02/B-MARKET_STALL-002/r1-firstpass/production/Map001/Props/B-MARKET_STALL-002/meshes/SM_AldwickLeanToTierDisplayStall_wood_Far.obj",
+      "work/map001/assets/02/B-MARKET_STALL-002/r1-firstpass/production/Map001/Props/B-MARKET_STALL-002/meshes/SM_AldwickLeanToTierDisplayStall_wood_Near.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -5231,13 +5327,20 @@
     "destruction_compatibility": null,
     "producing_agent": "02",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "7e31cc5ba0b645e28e144b8539ee87314848c950",
+    "licensing_provenance": "Exact existing Aldwych exterior Wood092, Fenside, Rough Linen and native D-SIDEWALK003 true source contacts.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "7e31cc5ba0b645e28e144b8539ee87314848c950",
+      "validation_proof": "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/proof/native-receipt.json",
+      "actual_scope": "181/181 actual native twice,212 closed source parts,364 contacts; original 16 source gaps corrected; original pre-roof 177/177 insufficient, actual max30.366mm protrusion corrected only supports, cloth source exact. 114 actual native support witnesses below cloth, three original distinct open produce, tier rack, closed kiosk.",
+      "final_gate_status": "HELD: actual whole visual, independent rubric, runtime GPU and applicable full acceptance; actual strict failures remain recorded."
+    }
   },
   {
     "id": "B-MARKET_STALL-003",
@@ -5255,7 +5358,7 @@
     ],
     "technical_specifications": "Real metric prop; stable source/pivot; physical support and believable construction.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -5274,9 +5377,37 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:42Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "181/181 actual native twice,212 closed source parts,364 contacts; original 16 source gaps corrected; original pre-roof 177/177 insufficient, actual max30.366mm protrusion corrected only supports, cloth source exact. 114 actual native support witnesses below cloth, three original distinct open produce, tier rack, closed kiosk. Exact source checkpoint 7e31cc5ba0b645e28e144b8539ee87314848c950"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/02/B-MARKET_STALL-003/r1-firstpass/production/Map001/Props/B-MARKET_STALL-003/B-MARKET_STALL-003.tscn",
+      "work/map001/assets/02/B-MARKET_STALL-003/r1-firstpass/production/Map001/Props/B-MARKET_STALL-003/meshes/SM_BriarholtClosedShutterBooth_metal_Far.obj",
+      "work/map001/assets/02/B-MARKET_STALL-003/r1-firstpass/production/Map001/Props/B-MARKET_STALL-003/meshes/SM_BriarholtClosedShutterBooth_metal_Near.obj",
+      "work/map001/assets/02/B-MARKET_STALL-003/r1-firstpass/production/Map001/Props/B-MARKET_STALL-003/meshes/SM_BriarholtClosedShutterBooth_wood_Far.obj",
+      "work/map001/assets/02/B-MARKET_STALL-003/r1-firstpass/production/Map001/Props/B-MARKET_STALL-003/meshes/SM_BriarholtClosedShutterBooth_wood_Near.obj",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/author.py",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/host/verify_stalls.gd",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/proof/rejected-initial-author.py",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/proof/rejected-initial-source-geometry.json",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/proof/pre-roof-seat-author.py",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/proof/pre-roof-seat-source-geometry.json",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/proof/pre-roof-seat-verifier.gd",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/proof/rejected-checker-parser.gd",
+      "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/proof/rejected-checker-config-key.gd"
+    ],
+    "production_paths": [
+      "work/map001/assets/02/B-MARKET_STALL-003/r1-firstpass/production/Map001/Props/B-MARKET_STALL-003/B-MARKET_STALL-003.tscn",
+      "work/map001/assets/02/B-MARKET_STALL-003/r1-firstpass/production/Map001/Props/B-MARKET_STALL-003/meshes/SM_BriarholtClosedShutterBooth_metal_Far.obj",
+      "work/map001/assets/02/B-MARKET_STALL-003/r1-firstpass/production/Map001/Props/B-MARKET_STALL-003/meshes/SM_BriarholtClosedShutterBooth_metal_Near.obj",
+      "work/map001/assets/02/B-MARKET_STALL-003/r1-firstpass/production/Map001/Props/B-MARKET_STALL-003/meshes/SM_BriarholtClosedShutterBooth_wood_Far.obj",
+      "work/map001/assets/02/B-MARKET_STALL-003/r1-firstpass/production/Map001/Props/B-MARKET_STALL-003/meshes/SM_BriarholtClosedShutterBooth_wood_Near.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -5287,13 +5418,20 @@
     "destruction_compatibility": null,
     "producing_agent": "02",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "7e31cc5ba0b645e28e144b8539ee87314848c950",
+    "licensing_provenance": "Exact existing Aldwych exterior Wood092, Fenside, Rough Linen and native D-SIDEWALK003 true source contacts.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "7e31cc5ba0b645e28e144b8539ee87314848c950",
+      "validation_proof": "work/map001/supplemental/production/aldwych-market-stalls-family-firstpass-001/proof/native-receipt.json",
+      "actual_scope": "181/181 actual native twice,212 closed source parts,364 contacts; original 16 source gaps corrected; original pre-roof 177/177 insufficient, actual max30.366mm protrusion corrected only supports, cloth source exact. 114 actual native support witnesses below cloth, three original distinct open produce, tier rack, closed kiosk.",
+      "final_gate_status": "HELD: actual whole visual, independent rubric, runtime GPU and applicable full acceptance; actual strict failures remain recorded."
+    }
   },
   {
     "id": "B-MARKET_STALL-004",
