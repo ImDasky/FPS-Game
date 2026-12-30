@@ -1,0 +1,1564 @@
+{
+  "actual_all_mixed_pair_hull_separation": {
+    "LowLens__RoundedShoulder": {
+      "Far/Far": {
+        "actual_native_separation_lower_bound_mm": 6.71243667602539,
+        "actual_negative_polygon_overlap_count": 1,
+        "actual_restored_overlap_count": 0
+      },
+      "Far/Near": {
+        "actual_native_separation_lower_bound_mm": 6.54685497283936,
+        "actual_negative_polygon_overlap_count": 1,
+        "actual_restored_overlap_count": 0
+      },
+      "Near/Far": {
+        "actual_native_separation_lower_bound_mm": 6.0495138168335,
+        "actual_negative_polygon_overlap_count": 1,
+        "actual_restored_overlap_count": 0
+      },
+      "Near/Near": {
+        "actual_native_separation_lower_bound_mm": 6.1715841293335,
+        "actual_negative_polygon_overlap_count": 1,
+        "actual_restored_overlap_count": 0
+      }
+    },
+    "LowLens__SquatRoundedPebble": {
+      "Far/Far": {
+        "actual_native_separation_lower_bound_mm": 6.97250664234161,
+        "actual_negative_polygon_overlap_count": 1,
+        "actual_restored_overlap_count": 0
+      },
+      "Far/Near": {
+        "actual_native_separation_lower_bound_mm": 6.79336488246918,
+        "actual_negative_polygon_overlap_count": 1,
+        "actual_restored_overlap_count": 0
+      },
+      "Near/Far": {
+        "actual_native_separation_lower_bound_mm": 6.13118708133698,
+        "actual_negative_polygon_overlap_count": 1,
+        "actual_restored_overlap_count": 0
+      },
+      "Near/Near": {
+        "actual_native_separation_lower_bound_mm": 6.00001215934753,
+        "actual_negative_polygon_overlap_count": 1,
+        "actual_restored_overlap_count": 0
+      }
+    },
+    "RoundedShoulder__SquatRoundedPebble": {
+      "Far/Far": {
+        "actual_native_separation_lower_bound_mm": 44.9421405792236,
+        "actual_negative_polygon_overlap_count": 1,
+        "actual_restored_overlap_count": 0
+      },
+      "Far/Near": {
+        "actual_native_separation_lower_bound_mm": 43.9449548721313,
+        "actual_negative_polygon_overlap_count": 1,
+        "actual_restored_overlap_count": 0
+      },
+      "Near/Far": {
+        "actual_native_separation_lower_bound_mm": 44.4642305374146,
+        "actual_negative_polygon_overlap_count": 1,
+        "actual_restored_overlap_count": 0
+      },
+      "Near/Near": {
+        "actual_native_separation_lower_bound_mm": 43.2204008102417,
+        "actual_negative_polygon_overlap_count": 1,
+        "actual_restored_overlap_count": 0
+      }
+    }
+  },
+  "actual_lifted_source_controls": [
+    {
+      "actual_lifted_physical_gap_mm": 24.4488683844763,
+      "stone": "LowLens"
+    },
+    {
+      "actual_lifted_physical_gap_mm": 24.6717593094595,
+      "stone": "RoundedShoulder"
+    },
+    {
+      "actual_lifted_physical_gap_mm": 24.4654463379077,
+      "stone": "SquatRoundedPebble"
+    }
+  ],
+  "actual_native_peripheral_cluster_footprint_m": [
+    0.354788541793823,
+    0.248247563838959
+  ],
+  "actual_original_receiver_native_triangles": {
+    "Far": 7644,
+    "Near": 24324
+  },
+  "actual_original_source_height_grid_digest": "8190ba355c167f493945f87e20440e145ff20346921eeb0117699e327972f63c",
+  "actual_stone_native_results": {
+    "LowLens": {
+      "actual_local_position_m": [
+        -0.10092905908823,
+        0.0,
+        -0.0640484169125557
+      ],
+      "actual_native_convex_points": 134,
+      "actual_yaw_rad": 0.180000007152557,
+      "native_static_top_m": 0.166403084993362,
+      "tiers": {
+        "Far": {
+          "actual_closed_oriented_volume_m3": 0.000566452133137811,
+          "actual_displaced_vertices": 1200,
+          "actual_fixed_sole_vertices": 120,
+          "actual_macro_height_width_ratio": 0.458872820281691,
+          "actual_matched_native_zero_height_raw_sha256": "95e7b1653c2aabf1b3b4f92a8aef0785646c72107781f60aa62d4954fa09871b",
+          "actual_native_min_dot": 0.72972971200943,
+          "actual_native_original_grade_proxy_samples_passed": 5,
+          "actual_native_original_receiver_source_seat_samples": [
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.55113012540757
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.551131943732949
+            },
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.534291449242372
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.534293889515355
+            },
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.567968801572769
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.567969984241759
+            },
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.548066043087755
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.548067979349046
+            },
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.54739934335811
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.554195908116839
+            }
+          ],
+          "actual_native_triangles": 440,
+          "actual_raw_vertices_sha256": "f46fee3e05b0238ed8e658a0da6d966f348ef5e9b0ae3f74ae263d75ef006a6c",
+          "actual_source_relief_max_mm": 1.60225399304181,
+          "actual_source_relief_mean_mm": 0.809679436850164,
+          "actual_world_source_feet_m": [
+            [
+              1.54907095432281,
+              0.100000001490116,
+              -0.314048409461975
+            ],
+            [
+              1.56284475326538,
+              0.100000001490116,
+              -0.316554814577103
+            ],
+            [
+              1.53529715538025,
+              0.100000001490116,
+              -0.311542004346848
+            ],
+            [
+              1.55157732963562,
+              0.100000001490116,
+              -0.300274610519409
+            ],
+            [
+              1.54656457901001,
+              0.100000001490116,
+              -0.327822208404541
+            ]
+          ],
+          "native_bounds_m": [
+            [
+              -0.0724359601736069,
+              0.0,
+              -0.0578593760728836
+            ],
+            [
+              0.076805979013443,
+              0.0684830695390701,
+              0.0560007989406586
+            ]
+          ]
+        },
+        "Near": {
+          "actual_closed_oriented_volume_m3": 0.000578421815548088,
+          "actual_displaced_vertices": 6912,
+          "actual_fixed_sole_vertices": 288,
+          "actual_macro_height_width_ratio": 0.453702211928977,
+          "actual_matched_native_zero_height_raw_sha256": "1cd1b39a9f1f4b94c2d7317ffcf4fd752f40b5af83890b95c8714fa24e84b891",
+          "actual_native_min_dot": 0.637883603572845,
+          "actual_native_original_grade_proxy_samples_passed": 5,
+          "actual_native_original_receiver_source_seat_samples": [
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.55113012540757
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.551131943732949
+            },
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.534291449242372
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.534293889515355
+            },
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.567968801572769
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.567969984241759
+            },
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.548066043087755
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.548067979349046
+            },
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.54739934335811
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.554195908116839
+            }
+          ],
+          "actual_native_triangles": 2400,
+          "actual_raw_vertices_sha256": "7869c3a8dda6f5da19816015414814c255b8c1ed1a97417335fcddbc7dde4e19",
+          "actual_source_relief_max_mm": 1.58457830548286,
+          "actual_source_relief_mean_mm": 0.824479103529383,
+          "actual_world_source_feet_m": [
+            [
+              1.54907095432281,
+              0.100000001490116,
+              -0.314048409461975
+            ],
+            [
+              1.56284475326538,
+              0.100000001490116,
+              -0.316554814577103
+            ],
+            [
+              1.53529715538025,
+              0.100000001490116,
+              -0.311542004346848
+            ],
+            [
+              1.55157732963562,
+              0.100000001490116,
+              -0.300274610519409
+            ],
+            [
+              1.54656457901001,
+              0.100000001490116,
+              -0.327822208404541
+            ]
+          ],
+          "native_bounds_m": [
+            [
+              -0.0735180377960205,
+              0.0,
+              -0.0582753792405128
+            ],
+            [
+              0.0774250626564026,
+              0.0684832185506821,
+              0.0569319278001785
+            ]
+          ]
+        }
+      }
+    },
+    "RoundedShoulder": {
+      "actual_local_position_m": [
+        0.0813987106084824,
+        0.0,
+        -0.0383517630398273
+      ],
+      "actual_native_convex_points": 128,
+      "actual_yaw_rad": -0.519999980926514,
+      "native_static_top_m": 0.184892058372498,
+      "tiers": {
+        "Far": {
+          "actual_closed_oriented_volume_m3": 0.00116357810698749,
+          "actual_displaced_vertices": 1182,
+          "actual_fixed_sole_vertices": 120,
+          "actual_macro_height_width_ratio": 0.416629971832481,
+          "actual_matched_native_zero_height_raw_sha256": "c357afd747905a6ada73bd6e9027366b9eb36eb513c5e5f381f342ae8de8668f",
+          "actual_native_min_dot": 0.665144801139832,
+          "actual_native_original_grade_proxy_samples_passed": 5,
+          "actual_native_original_receiver_source_seat_samples": [
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.328239200424393
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.328283044305488
+            },
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.313386313563049
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.313439233455795
+            },
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.343092088178579
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.343126858580414
+            },
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.336743430181669
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.336782076979431
+            },
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.319734972452815
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.319784011631546
+            }
+          ],
+          "actual_native_triangles": 440,
+          "actual_raw_vertices_sha256": "87f726658aa185401740fa3afe28fe3c889c0b0cbe5e9c79f922a82474bf5ab0",
+          "actual_source_relief_max_mm": 1.1668624356389,
+          "actual_source_relief_mean_mm": 0.353619462353808,
+          "actual_world_source_feet_m": [
+            [
+              1.73139870166779,
+              0.100000001490116,
+              -0.288351774215698
+            ],
+            [
+              1.74354815483093,
+              0.100000001490116,
+              -0.281395465135574
+            ],
+            [
+              1.71924924850464,
+              0.100000001490116,
+              -0.295308083295822
+            ],
+            [
+              1.72444236278534,
+              0.100000001490116,
+              -0.276202291250229
+            ],
+            [
+              1.73835504055023,
+              0.100000001490116,
+              -0.300501257181168
+            ]
+          ],
+          "native_bounds_m": [
+            [
+              -0.10603516548872,
+              0.0,
+              -0.0838096663355827
+            ],
+            [
+              0.105128176510334,
+              0.0879769772291183,
+              0.081937201321125
+            ]
+          ]
+        },
+        "Near": {
+          "actual_closed_oriented_volume_m3": 0.0011875968773154,
+          "actual_displaced_vertices": 6750,
+          "actual_fixed_sole_vertices": 288,
+          "actual_macro_height_width_ratio": 0.415902415121762,
+          "actual_matched_native_zero_height_raw_sha256": "9128f012149719d4b5e72e5b206dd6a7dc3d5482fd27fcc7f17b8e7cbb3f666c",
+          "actual_native_min_dot": 0.560354292392731,
+          "actual_native_original_grade_proxy_samples_passed": 5,
+          "actual_native_original_receiver_source_seat_samples": [
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.328239200424393
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.328283044305488
+            },
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.313386313563049
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.313439233455795
+            },
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.343092088178579
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.343126858580414
+            },
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.336743430181669
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.336782076979431
+            },
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.319734972452815
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.319784011631546
+            }
+          ],
+          "actual_native_triangles": 2400,
+          "actual_raw_vertices_sha256": "ce6168546f2096cfaa8402152d2e4a118331fcaefc76b84114a5ced4ba6a437e",
+          "actual_source_relief_max_mm": 1.199567806907,
+          "actual_source_relief_mean_mm": 0.355724963629616,
+          "actual_world_source_feet_m": [
+            [
+              1.73139870166779,
+              0.100000001490116,
+              -0.288351774215698
+            ],
+            [
+              1.74354815483093,
+              0.100000001490116,
+              -0.281395465135574
+            ],
+            [
+              1.71924924850464,
+              0.100000001490116,
+              -0.295308083295822
+            ],
+            [
+              1.72444236278534,
+              0.100000001490116,
+              -0.276202291250229
+            ],
+            [
+              1.73835504055023,
+              0.100000001490116,
+              -0.300501257181168
+            ]
+          ],
+          "native_bounds_m": [
+            [
+              -0.10603516548872,
+              0.0,
+              -0.0840534344315529
+            ],
+            [
+              0.10549882799387,
+              0.0879774987697601,
+              0.081937201321125
+            ]
+          ]
+        }
+      }
+    },
+    "SquatRoundedPebble": {
+      "actual_local_position_m": [
+        -0.087368480861187,
+        0.0,
+        0.0638845860958099
+      ],
+      "actual_native_convex_points": 164,
+      "actual_yaw_rad": 0.740000009536743,
+      "native_static_top_m": 0.161195158958435,
+      "tiers": {
+        "Far": {
+          "actual_closed_oriented_volume_m3": 0.000476173045096099,
+          "actual_displaced_vertices": 1200,
+          "actual_fixed_sole_vertices": 120,
+          "actual_macro_height_width_ratio": 0.455362896585936,
+          "actual_matched_native_zero_height_raw_sha256": "b67b14df3c456ba8cc986ea41d536f818e0c99a17a17d2504e4d530423e5d41d",
+          "actual_native_min_dot": 0.548196375370026,
+          "actual_native_original_grade_proxy_samples_passed": 5,
+          "actual_native_original_receiver_source_seat_samples": [
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.534552171976135
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.534554601143142
+            },
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.521913146221978
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.521916051366034
+            },
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.547191195944638
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.547193149206648
+            },
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.523011556078923
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.523014415815412
+            },
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.546092787873362
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.546094797609253
+            }
+          ],
+          "actual_native_triangles": 440,
+          "actual_raw_vertices_sha256": "66d349fa06f2ce02c5df1405857bcfa002ba194d20d7cc9558f34b782c54368d",
+          "actual_source_relief_max_mm": 2.72685033269227,
+          "actual_source_relief_mean_mm": 1.01722191564642,
+          "actual_world_source_feet_m": [
+            [
+              1.56263148784637,
+              0.100000001490116,
+              -0.18611541390419
+            ],
+            [
+              1.57297003269196,
+              0.100000001490116,
+              -0.195555448532104
+            ],
+            [
+              1.55229294300079,
+              0.100000001490116,
+              -0.176675379276276
+            ],
+            [
+              1.57207155227661,
+              0.100000001490116,
+              -0.175776854157448
+            ],
+            [
+              1.55319142341614,
+              0.100000001490116,
+              -0.196453973650932
+            ]
+          ],
+          "native_bounds_m": [
+            [
+              -0.0663391128182411,
+              0.0,
+              -0.0566328540444374
+            ],
+            [
+              0.0705748572945595,
+              0.0623455420136452,
+              0.0696174427866936
+            ]
+          ]
+        },
+        "Near": {
+          "actual_closed_oriented_volume_m3": 0.000485750557485194,
+          "actual_displaced_vertices": 6852,
+          "actual_fixed_sole_vertices": 288,
+          "actual_macro_height_width_ratio": 0.455367222814713,
+          "actual_matched_native_zero_height_raw_sha256": "ddfb956ab0d185f6476904265804e965ed3646e1ff6234e116660f7f5a6a0f5e",
+          "actual_native_min_dot": 0.74286675453186,
+          "actual_native_original_grade_proxy_samples_passed": 5,
+          "actual_native_original_receiver_source_seat_samples": [
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.534552171976135
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.534554601143142
+            },
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.521913146221978
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.521916051366034
+            },
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.547191195944638
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.547193149206648
+            },
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.523011556078923
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.523014415815412
+            },
+            {
+              "actual_receiver_tier": "Near",
+              "gap_mm": -0.546092787873362
+            },
+            {
+              "actual_receiver_tier": "Far",
+              "gap_mm": -0.546094797609253
+            }
+          ],
+          "actual_native_triangles": 2400,
+          "actual_raw_vertices_sha256": "d16bb29584ebfcb5f5e962fca0ce011d24e8e8ee7b1ce5fd04908458c18a5bc9",
+          "actual_source_relief_max_mm": 2.77142482809722,
+          "actual_source_relief_mean_mm": 1.0611947640123,
+          "actual_world_source_feet_m": [
+            [
+              1.56263148784637,
+              0.100000001490116,
+              -0.18611541390419
+            ],
+            [
+              1.57297003269196,
+              0.100000001490116,
+              -0.195555448532104
+            ],
+            [
+              1.55229294300079,
+              0.100000001490116,
+              -0.176675379276276
+            ],
+            [
+              1.57207155227661,
+              0.100000001490116,
+              -0.175776854157448
+            ],
+            [
+              1.55319142341614,
+              0.100000001490116,
+              -0.196453973650932
+            ]
+          ],
+          "native_bounds_m": [
+            [
+              -0.0663391128182411,
+              0.0,
+              -0.0569204092025757
+            ],
+            [
+              0.0705748572945595,
+              0.0623461343348026,
+              0.0696174502372742
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "asset_id": "I-ROCK-005",
+  "checks": [
+    {
+      "name": "actual original cluster and matched zero-source-height control",
+      "pass": true
+    },
+    {
+      "name": "actual original three native static convex shapes",
+      "pass": true
+    },
+    {
+      "name": "exact retained original real hardscape native Near",
+      "pass": true
+    },
+    {
+      "name": "exact retained original real hardscape native Far",
+      "pass": true
+    },
+    {
+      "name": "LowLens actual native convex source proxy and exact component transform",
+      "pass": true
+    },
+    {
+      "name": "LowLensNear actual matched native topology and vertex normal/UV/tangent arrays",
+      "pass": true
+    },
+    {
+      "name": "LowLensNear exact original native real PBR source texture identities",
+      "pass": true
+    },
+    {
+      "name": "LowLensNear actual adjacent authored native LOD ranges",
+      "pass": true
+    },
+    {
+      "name": "LowLensNear actual closed oriented nondegenerate independent rounded stone mesh",
+      "pass": true
+    },
+    {
+      "name": "LowLensNear genuine source-derived physical relief versus matched zero-height native mesh",
+      "pass": true
+    },
+    {
+      "name": "LowLensNear actual original grounded distinct rounded broad macro",
+      "pass": true
+    },
+    {
+      "name": "LowLensNear actual physical closed sole (0.0, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "LowLensNear/Near actual original hardscape native geometric grade (0.0, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "LowLensNear/Far actual original hardscape native geometric grade (0.0, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "LowLensNear actual original grade physics proxy (0.0, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "LowLensNear actual physical closed sole (0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "LowLensNear/Near actual original hardscape native geometric grade (0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "LowLensNear/Far actual original hardscape native geometric grade (0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "LowLensNear actual original grade physics proxy (0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "LowLensNear actual physical closed sole (-0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "LowLensNear/Near actual original hardscape native geometric grade (-0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "LowLensNear/Far actual original hardscape native geometric grade (-0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "LowLensNear actual original grade physics proxy (-0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "LowLensNear actual physical closed sole (0.0, 0.014)",
+      "pass": true
+    },
+    {
+      "name": "LowLensNear/Near actual original hardscape native geometric grade (0.0, 0.014)",
+      "pass": true
+    },
+    {
+      "name": "LowLensNear/Far actual original hardscape native geometric grade (0.0, 0.014)",
+      "pass": true
+    },
+    {
+      "name": "LowLensNear actual original grade physics proxy (0.0, 0.014)",
+      "pass": true
+    },
+    {
+      "name": "LowLensNear actual physical closed sole (0.0, -0.014)",
+      "pass": true
+    },
+    {
+      "name": "LowLensNear/Near actual original hardscape native geometric grade (0.0, -0.014)",
+      "pass": true
+    },
+    {
+      "name": "LowLensNear/Far actual original hardscape native geometric grade (0.0, -0.014)",
+      "pass": true
+    },
+    {
+      "name": "LowLensNear actual original grade physics proxy (0.0, -0.014)",
+      "pass": true
+    },
+    {
+      "name": "LowLensFar actual matched native topology and vertex normal/UV/tangent arrays",
+      "pass": true
+    },
+    {
+      "name": "LowLensFar exact original native real PBR source texture identities",
+      "pass": true
+    },
+    {
+      "name": "LowLensFar actual adjacent authored native LOD ranges",
+      "pass": true
+    },
+    {
+      "name": "LowLensFar actual closed oriented nondegenerate independent rounded stone mesh",
+      "pass": true
+    },
+    {
+      "name": "LowLensFar genuine source-derived physical relief versus matched zero-height native mesh",
+      "pass": true
+    },
+    {
+      "name": "LowLensFar actual original grounded distinct rounded broad macro",
+      "pass": true
+    },
+    {
+      "name": "LowLensFar actual physical closed sole (0.0, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "LowLensFar/Near actual original hardscape native geometric grade (0.0, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "LowLensFar/Far actual original hardscape native geometric grade (0.0, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "LowLensFar actual original grade physics proxy (0.0, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "LowLensFar actual physical closed sole (0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "LowLensFar/Near actual original hardscape native geometric grade (0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "LowLensFar/Far actual original hardscape native geometric grade (0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "LowLensFar actual original grade physics proxy (0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "LowLensFar actual physical closed sole (-0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "LowLensFar/Near actual original hardscape native geometric grade (-0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "LowLensFar/Far actual original hardscape native geometric grade (-0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "LowLensFar actual original grade physics proxy (-0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "LowLensFar actual physical closed sole (0.0, 0.014)",
+      "pass": true
+    },
+    {
+      "name": "LowLensFar/Near actual original hardscape native geometric grade (0.0, 0.014)",
+      "pass": true
+    },
+    {
+      "name": "LowLensFar/Far actual original hardscape native geometric grade (0.0, 0.014)",
+      "pass": true
+    },
+    {
+      "name": "LowLensFar actual original grade physics proxy (0.0, 0.014)",
+      "pass": true
+    },
+    {
+      "name": "LowLensFar actual physical closed sole (0.0, -0.014)",
+      "pass": true
+    },
+    {
+      "name": "LowLensFar/Near actual original hardscape native geometric grade (0.0, -0.014)",
+      "pass": true
+    },
+    {
+      "name": "LowLensFar/Far actual original hardscape native geometric grade (0.0, -0.014)",
+      "pass": true
+    },
+    {
+      "name": "LowLensFar actual original grade physics proxy (0.0, -0.014)",
+      "pass": true
+    },
+    {
+      "name": "LowLens actual lower Far mesh triangles",
+      "pass": true
+    },
+    {
+      "name": "LowLens actual native static convex positive",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulder actual native convex source proxy and exact component transform",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderNear actual matched native topology and vertex normal/UV/tangent arrays",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderNear exact original native real PBR source texture identities",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderNear actual adjacent authored native LOD ranges",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderNear actual closed oriented nondegenerate independent rounded stone mesh",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderNear genuine source-derived physical relief versus matched zero-height native mesh",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderNear actual original grounded distinct rounded broad macro",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderNear actual physical closed sole (0.0, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderNear/Near actual original hardscape native geometric grade (0.0, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderNear/Far actual original hardscape native geometric grade (0.0, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderNear actual original grade physics proxy (0.0, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderNear actual physical closed sole (0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderNear/Near actual original hardscape native geometric grade (0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderNear/Far actual original hardscape native geometric grade (0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderNear actual original grade physics proxy (0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderNear actual physical closed sole (-0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderNear/Near actual original hardscape native geometric grade (-0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderNear/Far actual original hardscape native geometric grade (-0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderNear actual original grade physics proxy (-0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderNear actual physical closed sole (0.0, 0.014)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderNear/Near actual original hardscape native geometric grade (0.0, 0.014)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderNear/Far actual original hardscape native geometric grade (0.0, 0.014)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderNear actual original grade physics proxy (0.0, 0.014)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderNear actual physical closed sole (0.0, -0.014)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderNear/Near actual original hardscape native geometric grade (0.0, -0.014)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderNear/Far actual original hardscape native geometric grade (0.0, -0.014)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderNear actual original grade physics proxy (0.0, -0.014)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderFar actual matched native topology and vertex normal/UV/tangent arrays",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderFar exact original native real PBR source texture identities",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderFar actual adjacent authored native LOD ranges",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderFar actual closed oriented nondegenerate independent rounded stone mesh",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderFar genuine source-derived physical relief versus matched zero-height native mesh",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderFar actual original grounded distinct rounded broad macro",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderFar actual physical closed sole (0.0, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderFar/Near actual original hardscape native geometric grade (0.0, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderFar/Far actual original hardscape native geometric grade (0.0, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderFar actual original grade physics proxy (0.0, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderFar actual physical closed sole (0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderFar/Near actual original hardscape native geometric grade (0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderFar/Far actual original hardscape native geometric grade (0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderFar actual original grade physics proxy (0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderFar actual physical closed sole (-0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderFar/Near actual original hardscape native geometric grade (-0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderFar/Far actual original hardscape native geometric grade (-0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderFar actual original grade physics proxy (-0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderFar actual physical closed sole (0.0, 0.014)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderFar/Near actual original hardscape native geometric grade (0.0, 0.014)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderFar/Far actual original hardscape native geometric grade (0.0, 0.014)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderFar actual original grade physics proxy (0.0, 0.014)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderFar actual physical closed sole (0.0, -0.014)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderFar/Near actual original hardscape native geometric grade (0.0, -0.014)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderFar/Far actual original hardscape native geometric grade (0.0, -0.014)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulderFar actual original grade physics proxy (0.0, -0.014)",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulder actual lower Far mesh triangles",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulder actual native static convex positive",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebble actual native convex source proxy and exact component transform",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleNear actual matched native topology and vertex normal/UV/tangent arrays",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleNear exact original native real PBR source texture identities",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleNear actual adjacent authored native LOD ranges",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleNear actual closed oriented nondegenerate independent rounded stone mesh",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleNear genuine source-derived physical relief versus matched zero-height native mesh",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleNear actual original grounded distinct rounded broad macro",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleNear actual physical closed sole (0.0, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleNear/Near actual original hardscape native geometric grade (0.0, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleNear/Far actual original hardscape native geometric grade (0.0, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleNear actual original grade physics proxy (0.0, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleNear actual physical closed sole (0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleNear/Near actual original hardscape native geometric grade (0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleNear/Far actual original hardscape native geometric grade (0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleNear actual original grade physics proxy (0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleNear actual physical closed sole (-0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleNear/Near actual original hardscape native geometric grade (-0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleNear/Far actual original hardscape native geometric grade (-0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleNear actual original grade physics proxy (-0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleNear actual physical closed sole (0.0, 0.014)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleNear/Near actual original hardscape native geometric grade (0.0, 0.014)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleNear/Far actual original hardscape native geometric grade (0.0, 0.014)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleNear actual original grade physics proxy (0.0, 0.014)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleNear actual physical closed sole (0.0, -0.014)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleNear/Near actual original hardscape native geometric grade (0.0, -0.014)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleNear/Far actual original hardscape native geometric grade (0.0, -0.014)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleNear actual original grade physics proxy (0.0, -0.014)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleFar actual matched native topology and vertex normal/UV/tangent arrays",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleFar exact original native real PBR source texture identities",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleFar actual adjacent authored native LOD ranges",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleFar actual closed oriented nondegenerate independent rounded stone mesh",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleFar genuine source-derived physical relief versus matched zero-height native mesh",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleFar actual original grounded distinct rounded broad macro",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleFar actual physical closed sole (0.0, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleFar/Near actual original hardscape native geometric grade (0.0, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleFar/Far actual original hardscape native geometric grade (0.0, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleFar actual original grade physics proxy (0.0, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleFar actual physical closed sole (0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleFar/Near actual original hardscape native geometric grade (0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleFar/Far actual original hardscape native geometric grade (0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleFar actual original grade physics proxy (0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleFar actual physical closed sole (-0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleFar/Near actual original hardscape native geometric grade (-0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleFar/Far actual original hardscape native geometric grade (-0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleFar actual original grade physics proxy (-0.014, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleFar actual physical closed sole (0.0, 0.014)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleFar/Near actual original hardscape native geometric grade (0.0, 0.014)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleFar/Far actual original hardscape native geometric grade (0.0, 0.014)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleFar actual original grade physics proxy (0.0, 0.014)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleFar actual physical closed sole (0.0, -0.014)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleFar/Near actual original hardscape native geometric grade (0.0, -0.014)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleFar/Far actual original hardscape native geometric grade (0.0, -0.014)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebbleFar actual original grade physics proxy (0.0, -0.014)",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebble actual lower Far mesh triangles",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebble actual native static convex positive",
+      "pass": true
+    },
+    {
+      "name": "actual distinct original independent low stone source arrays",
+      "pass": true
+    },
+    {
+      "name": "LowLens__RoundedShoulder Near/Near actual six mm separated native rounded source hulls",
+      "pass": true
+    },
+    {
+      "name": "LowLens__RoundedShoulder Near/Near actual deliberately moved overlapping source mesh negative",
+      "pass": true
+    },
+    {
+      "name": "LowLens__RoundedShoulder Near/Near actual restored separate source hulls",
+      "pass": true
+    },
+    {
+      "name": "LowLens__RoundedShoulder Near/Far actual six mm separated native rounded source hulls",
+      "pass": true
+    },
+    {
+      "name": "LowLens__RoundedShoulder Near/Far actual deliberately moved overlapping source mesh negative",
+      "pass": true
+    },
+    {
+      "name": "LowLens__RoundedShoulder Near/Far actual restored separate source hulls",
+      "pass": true
+    },
+    {
+      "name": "LowLens__RoundedShoulder Far/Near actual six mm separated native rounded source hulls",
+      "pass": true
+    },
+    {
+      "name": "LowLens__RoundedShoulder Far/Near actual deliberately moved overlapping source mesh negative",
+      "pass": true
+    },
+    {
+      "name": "LowLens__RoundedShoulder Far/Near actual restored separate source hulls",
+      "pass": true
+    },
+    {
+      "name": "LowLens__RoundedShoulder Far/Far actual six mm separated native rounded source hulls",
+      "pass": true
+    },
+    {
+      "name": "LowLens__RoundedShoulder Far/Far actual deliberately moved overlapping source mesh negative",
+      "pass": true
+    },
+    {
+      "name": "LowLens__RoundedShoulder Far/Far actual restored separate source hulls",
+      "pass": true
+    },
+    {
+      "name": "LowLens__SquatRoundedPebble Near/Near actual six mm separated native rounded source hulls",
+      "pass": true
+    },
+    {
+      "name": "LowLens__SquatRoundedPebble Near/Near actual deliberately moved overlapping source mesh negative",
+      "pass": true
+    },
+    {
+      "name": "LowLens__SquatRoundedPebble Near/Near actual restored separate source hulls",
+      "pass": true
+    },
+    {
+      "name": "LowLens__SquatRoundedPebble Near/Far actual six mm separated native rounded source hulls",
+      "pass": true
+    },
+    {
+      "name": "LowLens__SquatRoundedPebble Near/Far actual deliberately moved overlapping source mesh negative",
+      "pass": true
+    },
+    {
+      "name": "LowLens__SquatRoundedPebble Near/Far actual restored separate source hulls",
+      "pass": true
+    },
+    {
+      "name": "LowLens__SquatRoundedPebble Far/Near actual six mm separated native rounded source hulls",
+      "pass": true
+    },
+    {
+      "name": "LowLens__SquatRoundedPebble Far/Near actual deliberately moved overlapping source mesh negative",
+      "pass": true
+    },
+    {
+      "name": "LowLens__SquatRoundedPebble Far/Near actual restored separate source hulls",
+      "pass": true
+    },
+    {
+      "name": "LowLens__SquatRoundedPebble Far/Far actual six mm separated native rounded source hulls",
+      "pass": true
+    },
+    {
+      "name": "LowLens__SquatRoundedPebble Far/Far actual deliberately moved overlapping source mesh negative",
+      "pass": true
+    },
+    {
+      "name": "LowLens__SquatRoundedPebble Far/Far actual restored separate source hulls",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulder__SquatRoundedPebble Near/Near actual six mm separated native rounded source hulls",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulder__SquatRoundedPebble Near/Near actual deliberately moved overlapping source mesh negative",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulder__SquatRoundedPebble Near/Near actual restored separate source hulls",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulder__SquatRoundedPebble Near/Far actual six mm separated native rounded source hulls",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulder__SquatRoundedPebble Near/Far actual deliberately moved overlapping source mesh negative",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulder__SquatRoundedPebble Near/Far actual restored separate source hulls",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulder__SquatRoundedPebble Far/Near actual six mm separated native rounded source hulls",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulder__SquatRoundedPebble Far/Near actual deliberately moved overlapping source mesh negative",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulder__SquatRoundedPebble Far/Near actual restored separate source hulls",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulder__SquatRoundedPebble Far/Far actual six mm separated native rounded source hulls",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulder__SquatRoundedPebble Far/Far actual deliberately moved overlapping source mesh negative",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulder__SquatRoundedPebble Far/Far actual restored separate source hulls",
+      "pass": true
+    },
+    {
+      "name": "actual compact peripheral cluster footprint and not over receiver side",
+      "pass": true
+    },
+    {
+      "name": "actual outside peripheral cluster retains original grade proxy, no walkability claim",
+      "pass": true
+    },
+    {
+      "name": "LowLens actual source cluster raised 25 mm grade negative",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulder actual source cluster raised 25 mm grade negative",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebble actual source cluster raised 25 mm grade negative",
+      "pass": true
+    },
+    {
+      "name": "LowLens restored actual original native hardscape grade",
+      "pass": true
+    },
+    {
+      "name": "RoundedShoulder restored actual original native hardscape grade",
+      "pass": true
+    },
+    {
+      "name": "SquatRoundedPebble restored actual original native hardscape grade",
+      "pass": true
+    }
+  ],
+  "count": 214,
+  "engine": "4.8-stable (official)",
+  "failed": [],
+  "scope": "Native source-generated three distinct actual rounded stone meshes, exact original PBR material and derivative photo height, shape separation, static proxy and actual original paved receiver; no soil, walkability, visual, performance, static interchange, final art or integration claim.",
+  "actual_cold_original_source_import_seconds": 6.931947637000121,
+  "actual_native_geometry_test_seconds": 1.7593185500008985,
+  "actual_native_exit": 0,
+  "native_stderr": "",
+  "actual_original_local_exact_runtime_paths": 17,
+  "actual_original_grid_sha256": "f1f340b144e6ec3c6a0dcd26261439436e3daa708bdd3735fe114e75fa7b7779"
+}
