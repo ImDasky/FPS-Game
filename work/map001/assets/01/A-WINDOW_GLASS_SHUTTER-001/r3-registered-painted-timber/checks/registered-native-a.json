@@ -1,0 +1,121 @@
+{
+  "checks": {
+    "Far actual native finite nondegenerate crop, tangent orthogonality": true,
+    "Far actual shared native texture base codes and 11 mips ao": true,
+    "Far actual shared native texture base codes and 11 mips diff": true,
+    "Far actual shared native texture base codes and 11 mips nor": true,
+    "Far actual shared native texture base codes and 11 mips rough": true,
+    "Far exact material dielectric 4 roles, no height, untinted, no repeat": true,
+    "Far local and LOD transforms retained": true,
+    "Far old and new exact actual native oriented triangle positions": true,
+    "Far old and new exact actual native per-corner normals": false,
+    "Near actual native finite nondegenerate crop, tangent orthogonality": true,
+    "Near actual shared native texture base codes and 11 mips ao": true,
+    "Near actual shared native texture base codes and 11 mips diff": true,
+    "Near actual shared native texture base codes and 11 mips nor": true,
+    "Near actual shared native texture base codes and 11 mips rough": true,
+    "Near exact material dielectric 4 roles, no height, untinted, no repeat": true,
+    "Near local and LOD transforms retained": true,
+    "Near old and new exact actual native oriented triangle positions": true,
+    "Near old and new exact actual native per-corner normals": false
+  },
+  "failed": [
+    "Near old and new exact actual native per-corner normals",
+    "Far old and new exact actual native per-corner normals"
+  ],
+  "metrics": {
+    "Far": {
+      "actual_smallest_uv_triangle_area": 0.000000313742475555046,
+      "actual_tangent_normal_max_dot": 0.000000119209289550781,
+      "actual_texture_roles": {
+        "ao": {
+          "base_bytes": 4194304,
+          "base_sha256": "d9c92bcc0a3217ff2497acf5e0a30ef2c5b9f71be605a01e2e6f7e8dd353fdd9",
+          "format": 0,
+          "mip_count": 11,
+          "resource": "res://work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k/distressed_painted_planks_AO_2k.png"
+        },
+        "diff": {
+          "base_bytes": 12582912,
+          "base_sha256": "1e6a7e7c83ae098ebbd93094dda717687b3836c0c3028cac9786ee1e36e593e7",
+          "format": 4,
+          "mip_count": 11,
+          "resource": "res://work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k/distressed_painted_planks_basecolor_sRGB_2k.png"
+        },
+        "nor": {
+          "base_bytes": 12582912,
+          "base_sha256": "3b7b0406c14f776781a50168c9593b9603a5c54d6bf45000bb3f473fcf32721b",
+          "format": 4,
+          "mip_count": 11,
+          "resource": "res://work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k/distressed_painted_planks_normalGL_2k.png"
+        },
+        "rough": {
+          "base_bytes": 4194304,
+          "base_sha256": "dfea959d463ce0d9a232a23cca230a339151199f0e5acb8daf3bfdcee6e9d814",
+          "format": 0,
+          "mip_count": 11,
+          "resource": "res://work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k/distressed_painted_planks_roughness_2k.png"
+        }
+      },
+      "actual_uv_max": [
+        0.985625982284546,
+        0.983932256698608
+      ],
+      "actual_uv_min": [
+        0.0160677507519722,
+        0.0160524919629097
+      ],
+      "candidate_triangles": 960,
+      "candidate_vertices": 2328,
+      "old_triangles": 960,
+      "old_vertices": 2328
+    },
+    "Near": {
+      "actual_smallest_uv_triangle_area": 0.000000057768829719862,
+      "actual_tangent_normal_max_dot": 0.000000314275894197635,
+      "actual_texture_roles": {
+        "ao": {
+          "base_bytes": 4194304,
+          "base_sha256": "d9c92bcc0a3217ff2497acf5e0a30ef2c5b9f71be605a01e2e6f7e8dd353fdd9",
+          "format": 0,
+          "mip_count": 11,
+          "resource": "res://work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k/distressed_painted_planks_AO_2k.png"
+        },
+        "diff": {
+          "base_bytes": 12582912,
+          "base_sha256": "1e6a7e7c83ae098ebbd93094dda717687b3836c0c3028cac9786ee1e36e593e7",
+          "format": 4,
+          "mip_count": 11,
+          "resource": "res://work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k/distressed_painted_planks_basecolor_sRGB_2k.png"
+        },
+        "nor": {
+          "base_bytes": 12582912,
+          "base_sha256": "3b7b0406c14f776781a50168c9593b9603a5c54d6bf45000bb3f473fcf32721b",
+          "format": 4,
+          "mip_count": 11,
+          "resource": "res://work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k/distressed_painted_planks_normalGL_2k.png"
+        },
+        "rough": {
+          "base_bytes": 4194304,
+          "base_sha256": "dfea959d463ce0d9a232a23cca230a339151199f0e5acb8daf3bfdcee6e9d814",
+          "format": 0,
+          "mip_count": 11,
+          "resource": "res://work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k/distressed_painted_planks_roughness_2k.png"
+        }
+      },
+      "actual_uv_max": [
+        0.984756231307983,
+        0.983932256698608
+      ],
+      "actual_uv_min": [
+        0.0169375147670507,
+        0.0160524919629097
+      ],
+      "candidate_triangles": 2192,
+      "candidate_vertices": 5468,
+      "old_triangles": 2192,
+      "old_vertices": 5467
+    }
+  },
+  "scope": "Actual prior R2 vs R3 native film oriented world-local triangle positions and native corner normals, same LOD; new UV tangent and 4 exact shared texture base data. No native GPU or full wall/appearance approval."
+}

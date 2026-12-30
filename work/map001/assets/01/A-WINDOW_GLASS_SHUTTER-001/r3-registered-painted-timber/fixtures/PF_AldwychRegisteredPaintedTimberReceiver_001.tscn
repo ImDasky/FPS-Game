@@ -1,0 +1,44 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-WINDOW_GLASS_SHUTTER-001/Aldwych/RegisteredPaintedTimberMaster/PF_URB_AldwychRegisteredPaintedTimberMaster_001.tscn" id="new"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-WALL-007/PF_URB_RidgemereTwinSashResidence_007.tscn" id="wall"]
+[node name="AldwychActualRidgemereReceiver" type="Node3D"]
+[node name="OriginalRidgemere" parent="." instance=ExtResource("wall")]
+[node name="Aldwych" parent="." instance=ExtResource("new")]
+[node name="OriginalWestNeighbor" parent="." instance=ExtResource("wall")]
+position = Vector3(-4,0,0)
+[node name="Eye" type="Camera3D" parent="."]
+position = Vector3(1.95,1.55,2.5)
+rotation = Vector3(0.074346074,0.234352071,0)
+fov = 58
+near = 0.025
+far = 36.0
+[node name="SeatEye" type="Camera3D" parent="."]
+position = Vector3(0.83,1.22,0.72)
+rotation = Vector3(-0.087481948,-0.266252049,0)
+fov = 45
+near = 0.025
+far = 36.0
+[node name="SlatEye" type="Camera3D" parent="."]
+position = Vector3(0.8,1.61,0.57)
+rotation = Vector3(0.149943976,-0.189988288,0)
+fov = 48
+near = 0.025
+far = 36.0
+[node name="Oblique" type="Camera3D" parent="."]
+position = Vector3(2.22,1.7,1.12)
+rotation = Vector3(0.008566849,0.815691923,0)
+fov = 59
+near = 0.025
+far = 36.0
+[node name="Assembly" type="Camera3D" parent="."]
+position = Vector3(1.35,1.88,4.3)
+rotation = Vector3(-0.093612133,0.127938138,0)
+fov = 59
+near = 0.025
+far = 36.0
+[node name="PeelEye" type="Camera3D" parent="."]
+position = Vector3(0.7902,1.02328,0.538)
+rotation = Vector3(-0.089068725,0.124354995,0.0)
+fov = 41.0
+near = 0.015
+far = 12.0
