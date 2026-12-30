@@ -352,7 +352,7 @@
     ],
     "technical_specifications": "World-metre visual ground contact, true formations, coherent terrain transitions. Do not infer walkability.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -371,9 +371,25 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:44Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "214/214 real native scope, three independent source-generated rounded cobble profiles including genuine source relief, 60 native source grade/30 actual proxy contacts,12 mixed-pair separations and actual wrong-control restore. Original hardscape only, no soil integration. Exact source checkpoint 4ef5a4fc4c6b343981e8c187b0070a13af9b7bbe"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/05/I-ROCK-005/draft-r1/native/PF_URB_ThornmeadRoundedCobbleCluster.tscn",
+      "work/map001/assets/05/I-ROCK-005/draft-r1/source/rounded_cobble_cluster.gd",
+      "work/map001/assets/05/I-ROCK-005/draft-r1/source/source-pins.json",
+      "work/map001/assets/05/I-ROCK-005/draft-r1/tests/verify_native_cluster.gd"
+    ],
+    "production_paths": [
+      "work/map001/assets/05/I-ROCK-005/draft-r1/native/PF_URB_ThornmeadRoundedCobbleCluster.tscn",
+      "work/map001/assets/05/I-ROCK-005/draft-r1/source/rounded_cobble_cluster.gd",
+      "work/map001/assets/05/I-ROCK-005/draft-r1/tests/verify_native_cluster.gd"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -384,13 +400,20 @@
     "destruction_compatibility": null,
     "producing_agent": "05",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "4ef5a4fc4c6b343981e8c187b0070a13af9b7bbe",
+    "licensing_provenance": "Exact existing Poly Haven CC0 original 16-bit derived grid, shared original material source and actual hardscape receiver.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/assets/05/I-ROCK-005/draft-r1/proof/actual-native-rounded-cluster.json",
+      "source_commit": "4ef5a4fc4c6b343981e8c187b0070a13af9b7bbe",
+      "final_gate_status": "HELD: source-generated native draft, static interchange, performance, soil/visual and independent full approval pending.",
+      "integrated": false
+    }
   },
   {
     "id": "I-ROCK-006",
