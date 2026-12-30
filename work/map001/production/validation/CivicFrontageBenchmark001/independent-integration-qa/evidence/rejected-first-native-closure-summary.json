@@ -1,0 +1,681 @@
+{
+  "scope": "First actual native probe failed full original source graph, despite earlier standard editor import ending without ERROR. All first prop source graph and collision-proxy seat checks passed separately; do not treat that as whole source approval.",
+  "original_first_full_native_record_sha256": "e878d125f2af3b61bc6c872928d5cc31535ef60549fe7cf02da4988aa995a53f",
+  "original_first_probe_sha256": "91fb6f776e86f227504fa65d2594e36836becf4aae07affd0d7ca20ccae5b4c9",
+  "original_first_input_sha256": "9dd17a3a8f4f2b4261b9d4d7ba07a510e992046c13560a35743629d5d8ce79b6",
+  "actual_first_checks": 57,
+  "actual_first_failure_count": 1,
+  "actual_first_failures": [
+    "complete native source graph for actual detached fixture"
+  ],
+  "actual_first_native_dependency_errors": [
+    "native resource load failed res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Powder.tres",
+    "native resource load failed res://assets/map001/architecture/A-DOOR_FRAME-002/PF_URB_Interior_Powder_Frame_002.tscn",
+    "native resource load failed res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Powder.tres"
+  ],
+  "actual_first_native_graph_count": 174,
+  "actual_first_native_warning_original_door_node_vanished": true,
+  "actual_first_prop_graph_and_contact_records": [
+    {
+      "actual_gap_control_delta_m": 0.0249999761581421,
+      "actual_original_contact_profile": "verify_meregate.gd, central pad",
+      "actual_receiver_node_paths": [
+        "Context/WicklowEntry"
+      ],
+      "actual_scene_file_path": "res://Map001/Props/B-STREET_SIGN-003/PF_MeregateFictionalCivicSeal.tscn",
+      "actual_transform": [
+        [
+          -4.37113882867379e-08,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          -4.37113882867379e-08
+        ],
+        [
+          1.99999988079071,
+          2.79999995231628,
+          -2.0
+        ]
+      ],
+      "asset_id": "B-STREET_SIGN-003",
+      "contact_axis": "z",
+      "deliberate_25mm_gap_control": {
+        "actual_gap_along_prop_local_axis_m": 0.0249999761581421,
+        "actual_prop_collider_node": "Context/WicklowEntry/Seal/StaticCollision",
+        "actual_prop_collision_hit": true,
+        "actual_receiver_collider_node": "Context/WicklowEntry/Structure",
+        "actual_receiver_collision_hit": true,
+        "local_sample": [
+          -0.016,
+          -0.042
+        ],
+        "prop_local_contact": [
+          -0.0160000324249268,
+          -0.0420000553131104,
+          0.0
+        ],
+        "receiver_local_contact": [
+          -0.0160000324249268,
+          -0.0420000553131104,
+          -0.0249999761581421
+        ]
+      },
+      "near_contact_samples": 4,
+      "node_path": "Context/WicklowEntry/Seal",
+      "restored_known_source_sample": {
+        "actual_gap_along_prop_local_axis_m": 0.0,
+        "actual_prop_collider_node": "Context/WicklowEntry/Seal/StaticCollision",
+        "actual_prop_collision_hit": true,
+        "actual_receiver_collider_node": "Context/WicklowEntry/Structure",
+        "actual_receiver_collision_hit": true,
+        "local_sample": [
+          -0.016,
+          -0.042
+        ],
+        "prop_local_contact": [
+          -0.0160000324249268,
+          -0.0420000553131104,
+          0.0
+        ],
+        "receiver_local_contact": [
+          -0.0160000324249268,
+          -0.0420000553131104,
+          0.0
+        ]
+      },
+      "revision": "r1",
+      "samples": [
+        {
+          "actual_gap_along_prop_local_axis_m": 0.0,
+          "actual_prop_collider_node": "Context/WicklowEntry/Seal/StaticCollision",
+          "actual_prop_collision_hit": true,
+          "actual_receiver_collider_node": "Context/WicklowEntry/Structure",
+          "actual_receiver_collision_hit": true,
+          "local_sample": [
+            -0.016,
+            -0.042
+          ],
+          "prop_local_contact": [
+            -0.0160000324249268,
+            -0.0420000553131104,
+            0.0
+          ],
+          "receiver_local_contact": [
+            -0.0160000324249268,
+            -0.0420000553131104,
+            0.0
+          ]
+        },
+        {
+          "actual_gap_along_prop_local_axis_m": 0.0,
+          "actual_prop_collider_node": "Context/WicklowEntry/Seal/StaticCollision",
+          "actual_prop_collision_hit": true,
+          "actual_receiver_collider_node": "Context/WicklowEntry/Structure",
+          "actual_receiver_collision_hit": true,
+          "local_sample": [
+            0.016,
+            -0.042
+          ],
+          "prop_local_contact": [
+            0.0159997940063477,
+            -0.0420000553131104,
+            0.0
+          ],
+          "receiver_local_contact": [
+            0.0159996747970581,
+            -0.0420000553131104,
+            0.0
+          ]
+        },
+        {
+          "actual_gap_along_prop_local_axis_m": 0.0,
+          "actual_prop_collider_node": "Context/WicklowEntry/Seal/StaticCollision",
+          "actual_prop_collision_hit": true,
+          "actual_receiver_collider_node": "Context/WicklowEntry/Structure",
+          "actual_receiver_collision_hit": true,
+          "local_sample": [
+            -0.016,
+            0.043
+          ],
+          "prop_local_contact": [
+            -0.0160000324249268,
+            0.0429999828338623,
+            0.0
+          ],
+          "receiver_local_contact": [
+            -0.0160000324249268,
+            0.0429999828338623,
+            0.0
+          ]
+        },
+        {
+          "actual_gap_along_prop_local_axis_m": 0.0,
+          "actual_prop_collider_node": "Context/WicklowEntry/Seal/StaticCollision",
+          "actual_prop_collision_hit": true,
+          "actual_receiver_collider_node": "Context/WicklowEntry/Structure",
+          "actual_receiver_collision_hit": true,
+          "local_sample": [
+            0.016,
+            0.043
+          ],
+          "prop_local_contact": [
+            0.0159997940063477,
+            0.0429999828338623,
+            0.0
+          ],
+          "receiver_local_contact": [
+            0.0159996747970581,
+            0.0429999828338623,
+            0.0
+          ]
+        }
+      ],
+      "source_graph_exact_against_previous_batch": true
+    },
+    {
+      "actual_gap_control_delta_m": 0.0249998569488525,
+      "actual_original_contact_profile": "verify_brookmere_r11.gd, actual rear plate",
+      "actual_receiver_node_paths": [
+        "Context/WicklowEntry"
+      ],
+      "actual_scene_file_path": "res://Map001/Props/B-STREETLIGHT-003/revisions/r1_1/PF_BrookmereLaneWallFixture_R1_1.tscn",
+      "actual_transform": [
+        [
+          -4.37113882867379e-08,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          -4.37113882867379e-08
+        ],
+        [
+          2.0,
+          2.54999995231628,
+          -3.54999995231628
+        ]
+      ],
+      "asset_id": "B-STREETLIGHT-003",
+      "contact_axis": "z",
+      "deliberate_25mm_gap_control": {
+        "actual_gap_along_prop_local_axis_m": 0.0249998569488525,
+        "actual_prop_collider_node": "Context/WicklowEntry/Lamp/StaticCollision",
+        "actual_prop_collision_hit": true,
+        "actual_receiver_collider_node": "Context/WicklowEntry/Structure",
+        "actual_receiver_collision_hit": true,
+        "local_sample": [
+          -0.021,
+          -0.027
+        ],
+        "prop_local_contact": [
+          -0.0209999084472656,
+          -0.0269999504089355,
+          0.0
+        ],
+        "receiver_local_contact": [
+          -0.0209999084472656,
+          -0.0269999504089355,
+          -0.0249998569488525
+        ]
+      },
+      "near_contact_samples": 4,
+      "node_path": "Context/WicklowEntry/Lamp",
+      "restored_known_source_sample": {
+        "actual_gap_along_prop_local_axis_m": 0.0,
+        "actual_prop_collider_node": "Context/WicklowEntry/Lamp/StaticCollision",
+        "actual_prop_collision_hit": true,
+        "actual_receiver_collider_node": "Context/WicklowEntry/Structure",
+        "actual_receiver_collision_hit": true,
+        "local_sample": [
+          -0.021,
+          -0.027
+        ],
+        "prop_local_contact": [
+          -0.0209999084472656,
+          -0.0269999504089355,
+          0.0
+        ],
+        "receiver_local_contact": [
+          -0.0209999084472656,
+          -0.0269999504089355,
+          0.0
+        ]
+      },
+      "revision": "r1-1-cast-roughness",
+      "samples": [
+        {
+          "actual_gap_along_prop_local_axis_m": 0.0,
+          "actual_prop_collider_node": "Context/WicklowEntry/Lamp/StaticCollision",
+          "actual_prop_collision_hit": true,
+          "actual_receiver_collider_node": "Context/WicklowEntry/Structure",
+          "actual_receiver_collision_hit": true,
+          "local_sample": [
+            -0.021,
+            -0.027
+          ],
+          "prop_local_contact": [
+            -0.0209999084472656,
+            -0.0269999504089355,
+            0.0
+          ],
+          "receiver_local_contact": [
+            -0.0209999084472656,
+            -0.0269999504089355,
+            0.0
+          ]
+        },
+        {
+          "actual_gap_along_prop_local_axis_m": 0.0,
+          "actual_prop_collider_node": "Context/WicklowEntry/Lamp/StaticCollision",
+          "actual_prop_collision_hit": true,
+          "actual_receiver_collider_node": "Context/WicklowEntry/Structure",
+          "actual_receiver_collision_hit": true,
+          "local_sample": [
+            0.019,
+            -0.027
+          ],
+          "prop_local_contact": [
+            0.0190000534057617,
+            -0.0269999504089355,
+            0.0
+          ],
+          "receiver_local_contact": [
+            0.0190000534057617,
+            -0.0269999504089355,
+            0.0
+          ]
+        },
+        {
+          "actual_gap_along_prop_local_axis_m": 0.0,
+          "actual_prop_collider_node": "Context/WicklowEntry/Lamp/StaticCollision",
+          "actual_prop_collision_hit": true,
+          "actual_receiver_collider_node": "Context/WicklowEntry/Structure",
+          "actual_receiver_collision_hit": true,
+          "local_sample": [
+            -0.021,
+            0.026
+          ],
+          "prop_local_contact": [
+            -0.0209999084472656,
+            0.0260000228881836,
+            0.0
+          ],
+          "receiver_local_contact": [
+            -0.0209999084472656,
+            0.0260000228881836,
+            0.0
+          ]
+        },
+        {
+          "actual_gap_along_prop_local_axis_m": 0.0,
+          "actual_prop_collider_node": "Context/WicklowEntry/Lamp/StaticCollision",
+          "actual_prop_collision_hit": true,
+          "actual_receiver_collider_node": "Context/WicklowEntry/Structure",
+          "actual_receiver_collision_hit": true,
+          "local_sample": [
+            0.019,
+            0.026
+          ],
+          "prop_local_contact": [
+            0.0190000534057617,
+            0.0260000228881836,
+            0.0
+          ],
+          "receiver_local_contact": [
+            0.0190000534057617,
+            0.0260000228881836,
+            0.0
+          ]
+        }
+      ],
+      "source_graph_exact_against_previous_batch": true
+    },
+    {
+      "actual_gap_control_delta_m": 0.0249999910593033,
+      "actual_original_contact_profile": "verify_canalwalk.gd, actual grade-seated base",
+      "actual_receiver_node_paths": [
+        "Street/WalkCenter"
+      ],
+      "actual_scene_file_path": "res://Map001/Props/B-STREET_SIGN-002/PF_CanalWalkDistrictMarker.tscn",
+      "actual_transform": [
+        [
+          -4.37113882867379e-08,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          -4.37113882867379e-08
+        ],
+        [
+          1.71000003814697,
+          0.100000001490116,
+          -0.720000028610229
+        ]
+      ],
+      "asset_id": "B-STREET_SIGN-002",
+      "contact_axis": "y",
+      "deliberate_25mm_gap_control": {
+        "actual_gap_along_prop_local_axis_m": 0.0250000059604645,
+        "actual_prop_collider_node": "Context/Marker/StaticCollision",
+        "actual_prop_collision_hit": true,
+        "actual_receiver_collider_node": "Street/WalkCenter/WalkGrade",
+        "actual_receiver_collision_hit": true,
+        "local_sample": [
+          -0.076,
+          -0.062
+        ],
+        "prop_local_contact": [
+          -0.0759999752044678,
+          0.0,
+          -0.062000036239624
+        ],
+        "receiver_local_contact": [
+          -0.0759999752044678,
+          -0.0250000059604645,
+          -0.062000036239624
+        ]
+      },
+      "near_contact_samples": 4,
+      "node_path": "Context/Marker",
+      "restored_known_source_sample": {
+        "actual_gap_along_prop_local_axis_m": 1.49011611938477e-08,
+        "actual_prop_collider_node": "Context/Marker/StaticCollision",
+        "actual_prop_collision_hit": true,
+        "actual_receiver_collider_node": "Street/WalkCenter/WalkGrade",
+        "actual_receiver_collision_hit": true,
+        "local_sample": [
+          -0.076,
+          -0.062
+        ],
+        "prop_local_contact": [
+          -0.0759999752044678,
+          7.45058059692383e-09,
+          -0.062000036239624
+        ],
+        "receiver_local_contact": [
+          -0.0759999752044678,
+          -7.45058059692383e-09,
+          -0.062000036239624
+        ]
+      },
+      "revision": "r1",
+      "samples": [
+        {
+          "actual_gap_along_prop_local_axis_m": 1.49011611938477e-08,
+          "actual_prop_collider_node": "Context/Marker/StaticCollision",
+          "actual_prop_collision_hit": true,
+          "actual_receiver_collider_node": "Street/WalkCenter/WalkGrade",
+          "actual_receiver_collision_hit": true,
+          "local_sample": [
+            -0.076,
+            -0.062
+          ],
+          "prop_local_contact": [
+            -0.0759999752044678,
+            7.45058059692383e-09,
+            -0.062000036239624
+          ],
+          "receiver_local_contact": [
+            -0.0759999752044678,
+            -7.45058059692383e-09,
+            -0.062000036239624
+          ]
+        },
+        {
+          "actual_gap_along_prop_local_axis_m": 0.0,
+          "actual_prop_collider_node": "Context/Marker/StaticCollision",
+          "actual_prop_collision_hit": true,
+          "actual_receiver_collider_node": "Street/WalkCenter/WalkGrade",
+          "actual_receiver_collision_hit": true,
+          "local_sample": [
+            0.074,
+            0.059
+          ],
+          "prop_local_contact": [
+            0.0740000009536743,
+            -7.45058059692383e-09,
+            0.0590000152587891
+          ],
+          "receiver_local_contact": [
+            0.0740000009536743,
+            -7.45058059692383e-09,
+            0.0590000152587891
+          ]
+        },
+        {
+          "actual_gap_along_prop_local_axis_m": 0.0,
+          "actual_prop_collider_node": "Context/Marker/StaticCollision",
+          "actual_prop_collision_hit": true,
+          "actual_receiver_collider_node": "Street/WalkCenter/WalkGrade",
+          "actual_receiver_collision_hit": true,
+          "local_sample": [
+            -0.029,
+            0.059
+          ],
+          "prop_local_contact": [
+            -0.0289999842643738,
+            -7.45058059692383e-09,
+            0.0590000152587891
+          ],
+          "receiver_local_contact": [
+            -0.0290000438690186,
+            -7.45058059692383e-09,
+            0.0590000152587891
+          ]
+        },
+        {
+          "actual_gap_along_prop_local_axis_m": 1.49011611938477e-08,
+          "actual_prop_collider_node": "Context/Marker/StaticCollision",
+          "actual_prop_collision_hit": true,
+          "actual_receiver_collider_node": "Street/WalkCenter/WalkGrade",
+          "actual_receiver_collision_hit": true,
+          "local_sample": [
+            0.031,
+            -0.062
+          ],
+          "prop_local_contact": [
+            0.031000018119812,
+            7.45058059692383e-09,
+            -0.062000036239624
+          ],
+          "receiver_local_contact": [
+            0.031000018119812,
+            -7.45058059692383e-09,
+            -0.062000036239624
+          ]
+        }
+      ],
+      "source_graph_exact_against_previous_batch": true
+    },
+    {
+      "actual_gap_control_delta_m": 0.0249999910593033,
+      "actual_original_contact_profile": "verify_kinsley_r11.gd, actual slab grade plinth",
+      "actual_receiver_node_paths": [
+        "Street/WalkCenter"
+      ],
+      "actual_scene_file_path": "res://Map001/Props/B-TRASH_CAN_DUMPSTER-006/revisions/r1_1/PF_KinsleyMewsDReceptacle_R1_1.tscn",
+      "actual_transform": [
+        [
+          -4.37113882867379e-08,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          -4.37113882867379e-08
+        ],
+        [
+          1.73000001907349,
+          0.100000001490116,
+          -3.24000000953674
+        ]
+      ],
+      "asset_id": "B-TRASH_CAN_DUMPSTER-006",
+      "contact_axis": "y",
+      "deliberate_25mm_gap_control": {
+        "actual_gap_along_prop_local_axis_m": 0.0250000059604645,
+        "actual_prop_collider_node": "Context/Bin/StaticCollision",
+        "actual_prop_collision_hit": true,
+        "actual_receiver_collider_node": "Street/WalkCenter/WalkGrade",
+        "actual_receiver_collision_hit": true,
+        "local_sample": [
+          -0.133,
+          -0.058
+        ],
+        "prop_local_contact": [
+          -0.132999897003174,
+          0.0,
+          -0.0579999685287476
+        ],
+        "receiver_local_contact": [
+          -0.132999897003174,
+          -0.0250000059604645,
+          -0.0579999685287476
+        ]
+      },
+      "near_contact_samples": 4,
+      "node_path": "Context/Bin",
+      "restored_known_source_sample": {
+        "actual_gap_along_prop_local_axis_m": 1.49011611938477e-08,
+        "actual_prop_collider_node": "Context/Bin/StaticCollision",
+        "actual_prop_collision_hit": true,
+        "actual_receiver_collider_node": "Street/WalkCenter/WalkGrade",
+        "actual_receiver_collision_hit": true,
+        "local_sample": [
+          -0.133,
+          -0.058
+        ],
+        "prop_local_contact": [
+          -0.132999897003174,
+          7.45058059692383e-09,
+          -0.0579999685287476
+        ],
+        "receiver_local_contact": [
+          -0.132999897003174,
+          -7.45058059692383e-09,
+          -0.0579999685287476
+        ]
+      },
+      "revision": "r1-1-sheet-normals",
+      "samples": [
+        {
+          "actual_gap_along_prop_local_axis_m": 1.49011611938477e-08,
+          "actual_prop_collider_node": "Context/Bin/StaticCollision",
+          "actual_prop_collision_hit": true,
+          "actual_receiver_collider_node": "Street/WalkCenter/WalkGrade",
+          "actual_receiver_collision_hit": true,
+          "local_sample": [
+            -0.133,
+            -0.058
+          ],
+          "prop_local_contact": [
+            -0.132999897003174,
+            7.45058059692383e-09,
+            -0.0579999685287476
+          ],
+          "receiver_local_contact": [
+            -0.132999897003174,
+            -7.45058059692383e-09,
+            -0.0579999685287476
+          ]
+        },
+        {
+          "actual_gap_along_prop_local_axis_m": 7.45058059692383e-09,
+          "actual_prop_collider_node": "Context/Bin/StaticCollision",
+          "actual_prop_collision_hit": true,
+          "actual_receiver_collider_node": "Street/WalkCenter/WalkGrade",
+          "actual_receiver_collision_hit": true,
+          "local_sample": [
+            0.132,
+            -0.058
+          ],
+          "prop_local_contact": [
+            0.131999969482422,
+            0.0,
+            -0.0579999685287476
+          ],
+          "receiver_local_contact": [
+            0.131999969482422,
+            -7.45058059692383e-09,
+            -0.0579999685287476
+          ]
+        },
+        {
+          "actual_gap_along_prop_local_axis_m": 2.23517417907715e-08,
+          "actual_prop_collider_node": "Context/Bin/StaticCollision",
+          "actual_prop_collision_hit": true,
+          "actual_receiver_collider_node": "Street/WalkCenter/WalkGrade",
+          "actual_receiver_collision_hit": true,
+          "local_sample": [
+            -0.055,
+            0.048
+          ],
+          "prop_local_contact": [
+            -0.0550000667572021,
+            1.49011611938477e-08,
+            0.0479999780654907
+          ],
+          "receiver_local_contact": [
+            -0.0550000667572021,
+            -7.45058059692383e-09,
+            0.0479999780654907
+          ]
+        },
+        {
+          "actual_gap_along_prop_local_axis_m": 7.45058059692383e-09,
+          "actual_prop_collider_node": "Context/Bin/StaticCollision",
+          "actual_prop_collision_hit": true,
+          "actual_receiver_collider_node": "Street/WalkCenter/WalkGrade",
+          "actual_receiver_collision_hit": true,
+          "local_sample": [
+            0.063,
+            0.048
+          ],
+          "prop_local_contact": [
+            0.062999963760376,
+            0.0,
+            0.0479999780654907
+          ],
+          "receiver_local_contact": [
+            0.062999963760376,
+            -7.45058059692383e-09,
+            0.0479999780654907
+          ]
+        }
+      ],
+      "source_graph_exact_against_previous_batch": true
+    }
+  ],
+  "corrected_source_change": "World owner restored exact original source dependencies, no substitute. New eight exact paths include frame_mesh.gd, pads_mesh.gd, three original Texture2D PNGs and three ephemeral importer settings; all prior actual source transforms and contact records unchanged.",
+  "actual_corrected_record_sha256": "6223bb98f51632e3671c63393baae24a5017308ae00f1fdbd1b8f1b5b298dbcc",
+  "actual_corrected_checks": 62,
+  "actual_corrected_fails": 0,
+  "actual_corrected_all_original_prop_transform_and_contact_records_exact_vs_first": true
+}

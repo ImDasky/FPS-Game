@@ -1,0 +1,401 @@
+{
+  "diagnosis": "Macro context and vertical scale dominate remaining player-height quality gap in current detached road/curb/walk diagnostic. Actual source bodies never reach camera eye height; actual master PBR casts are broad low relief. No one meaningful high-impact compatible material/geometry correction within no new stock, fixed layout and collider/source interface scope. Further same-material microdisplacement, tint or cosmetic iteration is not justified as cure.",
+  "status": "HOLD_NO_HIGH_IMPACT_IN_SCOPE_CORRECTION; NO_NEW_ASSET; NO_FAMILY_SCALING",
+  "original_exact_source_pins_registry_sha256": "b5ed9e77198e69fc55a9e9c0650575412dfc24aea5cbf5a79f879283007e87d1",
+  "exact_current_master_scene_sha256": "995c44d814f3f393b0de0a34f6fc5bfed9e4aaafcc2d4b9ad06159b6462a2e06",
+  "actual_master_native_module_count": 11,
+  "body_records_count": 12,
+  "body_records_note": "Wickmarsh separate exact original/replaced sub-bodies: one native module represented by two source records. Non-art neutral background in render excluded.",
+  "source_geometry_world_bounds": [
+    {
+      "name": "RoadBefore",
+      "original_source": "work/glenwick-cold-native/short/D-ROAD-001-Near.glb",
+      "sha256": "a4320230e323d5580c97fc4167abca3a55bd941282fc0f79c97b864aa2b2e98c",
+      "world_position": [
+        -8,
+        0,
+        4
+      ],
+      "yaw_radians": 0,
+      "actual_world_bounds_min": [
+        -8.0,
+        -0.0032760021276772022,
+        0.0
+      ],
+      "actual_world_bounds_max": [
+        0.0,
+        0.001136363367550075,
+        4.0
+      ],
+      "excluded_replaced_mesh": null
+    },
+    {
+      "name": "RoadAfter",
+      "original_source": "work/glenwick-cold-native/short/D-ROAD-001-Near.glb",
+      "sha256": "a4320230e323d5580c97fc4167abca3a55bd941282fc0f79c97b864aa2b2e98c",
+      "world_position": [
+        -8,
+        0,
+        -4
+      ],
+      "yaw_radians": 0,
+      "actual_world_bounds_min": [
+        -8.0,
+        -0.0032760021276772022,
+        -8.0
+      ],
+      "actual_world_bounds_max": [
+        0.0,
+        0.001136363367550075,
+        -4.0
+      ],
+      "excluded_replaced_mesh": null
+    },
+    {
+      "name": "WickmarshCenter existing source minus physically replaced casting",
+      "original_source": "source/D-ROAD-005/recovery-r1/production/Wickmarsh-Near.glb",
+      "sha256": "e3c7ec3bc9e2380367f7bf10f7b93fbdeef015ce0ca962f67c109b658dc67fa1",
+      "world_position": [
+        0,
+        0,
+        -4
+      ],
+      "yaw_radians": 3.141592653589793,
+      "actual_world_bounds_min": [
+        -8.0,
+        -0.0560000017285347,
+        -4.0
+      ],
+      "actual_world_bounds_max": [
+        0.0,
+        0.001136363367550075,
+        0.0
+      ],
+      "excluded_replaced_mesh": "GutterCast03"
+    },
+    {
+      "name": "WickmarshCenter actual settled casting and finite film",
+      "original_source": "source/D-ROAD-005/r2-primary-dish/production/WickmarshRecoveryBasin-Near.glb",
+      "sha256": "ca6f94b19eb255184227791358ec7c6cf32009cb3e9020ea9b40c4c75a4993f8",
+      "world_position": [
+        0,
+        0,
+        -4
+      ],
+      "yaw_radians": 3.141592653589793,
+      "actual_world_bounds_min": [
+        -0.5860000252723694,
+        -0.0560000017285347,
+        -2.0052332878112793
+      ],
+      "actual_world_bounds_max": [
+        -0.009999999776482582,
+        -0.00042054709047079086,
+        -0.9967000484466553
+      ],
+      "excluded_replaced_mesh": null
+    },
+    {
+      "name": "CurbBefore",
+      "original_source": "source/street-foundation/D-CURB-001/r5-paired-port-study/production/D-CURB-001-R5PairedCandidate-Near.glb",
+      "sha256": "61c52426cc82e645a32851bd549d9dd26a8939c96e30db6e2ff785da8808d6a8",
+      "world_position": [
+        0,
+        0,
+        4
+      ],
+      "yaw_radians": 0,
+      "actual_world_bounds_min": [
+        0.0,
+        -0.15000000596046448,
+        0.0
+      ],
+      "actual_world_bounds_max": [
+        0.20000000298023224,
+        0.10000000149011612,
+        4.0
+      ],
+      "excluded_replaced_mesh": null
+    },
+    {
+      "name": "CurbCenter",
+      "original_source": "source/street-foundation/D-CURB-001/r5-paired-port-study/production/D-CURB-001-R5PairedCandidate-Near.glb",
+      "sha256": "61c52426cc82e645a32851bd549d9dd26a8939c96e30db6e2ff785da8808d6a8",
+      "world_position": [
+        0,
+        0,
+        0
+      ],
+      "yaw_radians": 0,
+      "actual_world_bounds_min": [
+        0.0,
+        -0.15000000596046448,
+        -4.0
+      ],
+      "actual_world_bounds_max": [
+        0.20000000298023224,
+        0.10000000149011612,
+        0.0
+      ],
+      "excluded_replaced_mesh": null
+    },
+    {
+      "name": "CurbAfter",
+      "original_source": "source/street-foundation/D-CURB-001/r5-paired-port-study/production/D-CURB-001-R5PairedCandidate-Near.glb",
+      "sha256": "61c52426cc82e645a32851bd549d9dd26a8939c96e30db6e2ff785da8808d6a8",
+      "world_position": [
+        0,
+        0,
+        -4
+      ],
+      "yaw_radians": 0,
+      "actual_world_bounds_min": [
+        0.0,
+        -0.15000000596046448,
+        -8.0
+      ],
+      "actual_world_bounds_max": [
+        0.20000000298023224,
+        0.10000000149011612,
+        -4.0
+      ],
+      "excluded_replaced_mesh": null
+    },
+    {
+      "name": "WalkBefore",
+      "original_source": "work/glenwick-cold-native/short/D-SIDEWALK-001-Near.glb",
+      "sha256": "412bb670a4c22031628e0ada59b80142c8d0cfca89e2319d23be06cf88eb6e66",
+      "world_position": [
+        0,
+        0,
+        4
+      ],
+      "yaw_radians": 0,
+      "actual_world_bounds_min": [
+        0.20000000298023224,
+        -0.029999999329447746,
+        0.0
+      ],
+      "actual_world_bounds_max": [
+        2.0,
+        0.10066423565149307,
+        4.0
+      ],
+      "excluded_replaced_mesh": null
+    },
+    {
+      "name": "WalkCenter",
+      "original_source": "work/glenwick-cold-native/short/D-SIDEWALK-001-Near.glb",
+      "sha256": "412bb670a4c22031628e0ada59b80142c8d0cfca89e2319d23be06cf88eb6e66",
+      "world_position": [
+        0,
+        0,
+        0
+      ],
+      "yaw_radians": 0,
+      "actual_world_bounds_min": [
+        0.20000000298023224,
+        -0.029999999329447746,
+        -4.0
+      ],
+      "actual_world_bounds_max": [
+        2.0,
+        0.10066423565149307,
+        0.0
+      ],
+      "excluded_replaced_mesh": null
+    },
+    {
+      "name": "GlenwickAfter actual cut original stock and grille",
+      "original_source": "source/D-GRATE-003/r1-glenwick/production/Glenwick-Near.glb",
+      "sha256": "bc1b042c5af047dd21e807f1334e71aff26d72e3682fa1ad97f4d41278eb1bbb",
+      "world_position": [
+        0,
+        0,
+        -4
+      ],
+      "yaw_radians": 0,
+      "actual_world_bounds_min": [
+        0.20000000298023224,
+        -0.029999999329447746,
+        -8.0
+      ],
+      "actual_world_bounds_max": [
+        2.0,
+        0.10099999606609344,
+        -4.0
+      ],
+      "excluded_replaced_mesh": null
+    },
+    {
+      "name": "Marshfold0",
+      "original_source": "source/D-CONCRETE_BARRIER-003/r1-marshfold/production/Marshfold-Near.glb",
+      "sha256": "fdbb68ce8ef7a42d74b1a7bd3370159cc6f001f2aa7d2704912467edeb694ba5",
+      "world_position": [
+        0.82,
+        0.099,
+        -1
+      ],
+      "yaw_radians": 1.5707963267948966,
+      "actual_world_bounds_min": [
+        0.25599998235702515,
+        0.0989999994635582,
+        -1.5640000104904175
+      ],
+      "actual_world_bounds_max": [
+        0.8199999928474426,
+        0.3195483386516571,
+        -1.0
+      ],
+      "excluded_replaced_mesh": null
+    },
+    {
+      "name": "Marshfold1",
+      "original_source": "source/D-CONCRETE_BARRIER-003/r1-marshfold/production/Marshfold-Near.glb",
+      "sha256": "fdbb68ce8ef7a42d74b1a7bd3370159cc6f001f2aa7d2704912467edeb694ba5",
+      "world_position": [
+        0.82,
+        0.099,
+        -1
+      ],
+      "yaw_radians": 3.141592653589793,
+      "actual_world_bounds_min": [
+        0.25599998235702515,
+        0.0989999994635582,
+        -1.0
+      ],
+      "actual_world_bounds_max": [
+        0.8199999928474426,
+        0.3195483386516571,
+        -0.4359999895095825
+      ],
+      "excluded_replaced_mesh": null
+    }
+  ],
+  "actual_max_authored_y_m": 0.3195483386516571,
+  "actual_player_eye_y_m": 1.65,
+  "max_authored_y_below_eye_by_m": 1.3304516613483428,
+  "actual_world_extent_min": [
+    -8.0,
+    -0.15000000596046448,
+    -8.0
+  ],
+  "actual_world_extent_max": [
+    2.0,
+    0.3195483386516571,
+    4.0
+  ],
+  "actual_master_player_eye_image_before": {
+    "path": "source/street-foundation/D-SIDEWALK-001/r2-weathered-panel-study/previews/01-original-player-eye.jpg",
+    "sha256": "ccaabc0f6a022f189a77cfe2529b8d5bf7fc5d9749eabd185c2d0e0a8027c6c1"
+  },
+  "actual_master_player_eye_image_after": {
+    "path": "source/street-foundation/D-SIDEWALK-001/r2-weathered-panel-study/previews/02-candidate-player-eye.jpg",
+    "sha256": "908c8beb66443b8a606158e5aa92c4f26f0d1b81d5392241ded0134ef1754d96"
+  },
+  "cast_core_source_geometry_diagnostic": [
+    {
+      "tier": "Near",
+      "actual_cast_core_vertices": 2592,
+      "core_height_mm_relative_to_nominal_0p1m_percentiles_0_5_25_50_75_95_100": [
+        -0.837184488773346,
+        -0.5083903670310974,
+        -0.00706501305103302,
+        0.14206022024154663,
+        0.3597438335418701,
+        0.5738787353038787,
+        0.6642341613769531
+      ],
+      "sha256": "412bb670a4c22031628e0ada59b80142c8d0cfca89e2319d23be06cf88eb6e66",
+      "selection": "Top cast vertices >95mm y and at least25mm from lateral/perimeter/2m seam; true grade and joint edge geometry not suppressed in actual source."
+    },
+    {
+      "tier": "Far",
+      "actual_cast_core_vertices": 600,
+      "core_height_mm_relative_to_nominal_0p1m_percentiles_0_5_25_50_75_95_100": [
+        -0.7516518235206604,
+        -0.500604510307312,
+        0.013783574104309082,
+        0.16549229621887207,
+        0.40566734969615936,
+        0.6036490201950071,
+        0.6721466779708862
+      ],
+      "sha256": "b910a0ce5a396cbe7cde9d10caa74a661e115c63825852fb8f23ca10a838ab75",
+      "selection": "Top cast vertices >95mm y and at least25mm from lateral/perimeter/2m seam; true grade and joint edge geometry not suppressed in actual source."
+    }
+  ],
+  "actual_same_material_prior_relief": {
+    "source_register_sha256": "3ecaf075e045e9b430aa9eaec6b34758a7844f065d2ef4c5c890040a3bf37b94",
+    "actual_geometry_proof_sha256": "e5a76e8b3a0893ace3a9ae700d12022e6f33152eedd3fd717221a3c9e5ee7e91",
+    "licensed_Concrete040_16bit_source_sha256": "e93659ccd1f648c4afeafbae32bfcba553b0d14c4d21da4e40d34277e6e39508",
+    "actual_surface_triangles_before_after": [
+      16144,
+      49884
+    ],
+    "actual_displaced_vertex_count": 16040,
+    "actual_measured_displacement_mm": [
+      -4.449243301400604,
+      2.2664819448129094
+    ],
+    "actual_matched_render_measurements": [
+      {
+        "actual_matched_render": "10-source-player-height-existing-slab.jpg",
+        "pixel_size": [
+          900,
+          590
+        ],
+        "exact_before_sha256": "d9224c95843e14a8a9e4643ebddbc499ce706d4e20a377f48bf8bbed77700fbc",
+        "exact_after_sha256": "915b20b2bb60111dfddb2799875429b072371b13d8c3ca7344646f5b466601c5",
+        "actual_before_path": "source/D-INTERSECTION-002/r5-true-slab-relief/previews/before-unmodified/10-source-player-height-existing-slab.jpg",
+        "actual_after_path": "source/D-INTERSECTION-002/r5-true-slab-relief/previews/repaired-real-relief/10-source-player-height-existing-slab.jpg",
+        "projected_patch_mask_pixels": 25552,
+        "projected_patch_percent": 4.812052730696799,
+        "mean_abs_RGB_8bit_DN_inside_patch": 2.888136863708496,
+        "p95_abs_RGB_DN_inside_patch": 9.0,
+        "mean_abs_RGB_DN_outside_patch": 0.08981998264789581,
+        "whole_rgb_mae_8bit_DN": 0.22447645664215088,
+        "note": "Non-denoised matched actual CPU source JPEGs, difference includes noise/JPEG; not a psychophysical metric or GPU proof."
+      },
+      {
+        "actual_matched_render": "11-source-scan-shallow-inspection.jpg",
+        "pixel_size": [
+          900,
+          590
+        ],
+        "exact_before_sha256": "22c91c8cf9268c3743ae8f3d06c005abc654d74379a98843e5897c7dc14b1024",
+        "exact_after_sha256": "2e90b07400e5df17c69e42eb0f5887a03de2ccc69efa86b4c7f15dc65e0fdbc0",
+        "actual_before_path": "source/D-INTERSECTION-002/r5-true-slab-relief/previews/before-unmodified/11-source-scan-shallow-inspection.jpg",
+        "actual_after_path": "source/D-INTERSECTION-002/r5-true-slab-relief/previews/repaired-real-relief/11-source-scan-shallow-inspection.jpg",
+        "projected_patch_mask_pixels": 69208,
+        "projected_patch_percent": 13.033521657250471,
+        "mean_abs_RGB_8bit_DN_inside_patch": 5.98679780960083,
+        "p95_abs_RGB_DN_inside_patch": 20.0,
+        "mean_abs_RGB_DN_outside_patch": 0.36149895191192627,
+        "whole_rgb_mae_8bit_DN": 1.0946736335754395,
+        "note": "Non-denoised matched actual CPU source JPEGs, difference includes noise/JPEG; not a psychophysical metric or GPU proof."
+      },
+      {
+        "actual_matched_render": "12-source-scan-shallow-inspection-clay.jpg",
+        "pixel_size": [
+          900,
+          590
+        ],
+        "exact_before_sha256": "a061096227f4e14dc6813517598c539375fc729c918c3cdd73a2e5c1ec529406",
+        "exact_after_sha256": "c4b03ab145c1ee696d88c86c08656d12ecbdd224a141413293d87421c692edae",
+        "actual_before_path": "source/D-INTERSECTION-002/r5-true-slab-relief/previews/before-unmodified/12-source-scan-shallow-inspection-clay.jpg",
+        "actual_after_path": "source/D-INTERSECTION-002/r5-true-slab-relief/previews/repaired-real-relief/12-source-scan-shallow-inspection-clay.jpg",
+        "projected_patch_mask_pixels": 69208,
+        "projected_patch_percent": 13.033521657250471,
+        "mean_abs_RGB_8bit_DN_inside_patch": 1.6701873540878296,
+        "p95_abs_RGB_DN_inside_patch": 6.0,
+        "mean_abs_RGB_DN_outside_patch": 0.09529615193605423,
+        "whole_rgb_mae_8bit_DN": 0.300559937953949,
+        "note": "Non-denoised matched actual CPU source JPEGs, difference includes noise/JPEG; not a psychophysical metric or GPU proof."
+      }
+    ],
+    "actual_near_clay_proof_montage_sha256": "b1f656220d2bd35d0ac2399ec63bfe46eefd885e11612fcafee309e57307d5de"
+  },
+  "quality_control": "Existing real actual Henshaw camera match shows physical relief distinctly when grazing and in true gray; small source-rendered player-eye effect despite real geometry and substantially increased source mesh complexity. Do not falsely infer invisibility of all geometry or GPU performance from this bounded sample. No new mesh or material, no new layout, no stock duplicates, no new storage archive.",
+  "next_meaningful_step": "Separate authorized compositional test using actual already authored verified architecture-to-street receiver and a supported native renderer at same camera, with measured performance; existing master and family remain held. Do not create/approve additional variants while this full quality gate remains unmet."
+}
