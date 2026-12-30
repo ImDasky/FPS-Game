@@ -1,0 +1,127 @@
+{
+  "recipe": {
+    "id": "A-WINDOW_GLASS_SHUTTER-002",
+    "name": "WellingfordSingleGlazingCassette",
+    "frame_id": "A-WINDOW_FRAME-005",
+    "frame_name": "WellingfordDeepPictureCasing",
+    "kind": "single",
+    "pane_z": [
+      -0.084,
+      -0.078
+    ],
+    "seal_z": [
+      -0.0892,
+      -0.084
+    ],
+    "rects": [
+      [
+        0.061,
+        0.061,
+        1.139,
+        1.289
+      ]
+    ],
+    "gasket_expand": 0.003,
+    "gasket_inner": 0.004,
+    "description": "Single independently replaceable broad static picture glazing with actual six-millimetre closed glass body, real beveled perimeter and separate continuous behind-pane gasket physically seated against existing frame rebate."
+  },
+  "roles": {
+    "Pane1": {
+      "file": "SM_URB_WellingfordSingleGlazingCassettePane1_002.obj",
+      "sha256": "37e7a85a78756cfb2c9fa364c1c86d9de75c825ece25039060b4e0c7a32bd701",
+      "triangles": 60,
+      "vertices": 32,
+      "components": [
+        {
+          "name": "separate_actual_closed_six_mm_Pane1",
+          "triangles": 60,
+          "vertices": 32,
+          "volume_m3": 0.00794153933507482,
+          "bounds_m": [
+            [
+              0.061,
+              0.061,
+              -0.084
+            ],
+            [
+              1.139,
+              1.289,
+              -0.078
+            ]
+          ]
+        }
+      ]
+    },
+    "Gaskets": {
+      "file": "SM_URB_WellingfordSingleGlazingCassetteGaskets_002.obj",
+      "sha256": "dae5c25c7e7c393e238375bee003169d47f0cd2619ce28e3a69011e65ce7c93f",
+      "triangles": 64,
+      "vertices": 32,
+      "components": [
+        {
+          "name": "actual_closed_gasket_for_pane_1",
+          "triangles": 64,
+          "vertices": 32,
+          "volume_m3": 0.00016771819999999193,
+          "bounds_m": [
+            [
+              0.057999999999999996,
+              0.057999999999999996,
+              -0.0892
+            ],
+            [
+              1.142,
+              1.2919999999999998,
+              -0.084
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "pane_perimeter_actual_source": {
+    "Pane1": [
+      [
+        0.062,
+        0.061
+      ],
+      [
+        1.1380000000000001,
+        0.061
+      ],
+      [
+        1.139,
+        0.062
+      ],
+      [
+        1.139,
+        1.288
+      ],
+      [
+        1.1380000000000001,
+        1.289
+      ],
+      [
+        0.062,
+        1.289
+      ],
+      [
+        0.061,
+        1.288
+      ],
+      [
+        0.061,
+        0.062
+      ]
+    ]
+  },
+  "prefab": "PF_URB_WellingfordSingleGlazingCassette_002.tscn",
+  "prefab_sha256": "6738fd1883a733872b3ca96e5a689d2d1d4a030db6d43ea13c57ebb202a00ec9",
+  "collision_outputs": {
+    "Pane1": "COL_URB_WellingfordSingleGlazingCassettePane1_002.tres"
+  },
+  "generation_seconds": 0.006368075002683327,
+  "collision_sha256": {
+    "Pane1": "e22893a1738248aa5355412d44d7ab855f9452293f540d1dd42bc3b47e25a4ca"
+  }
+}

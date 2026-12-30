@@ -1,0 +1,153 @@
+{
+  "recipe": {
+    "id": "A-WINDOW_GLASS_SHUTTER-004",
+    "name": "CresswellArchedGlazingCassette",
+    "frame_id": "A-WINDOW_FRAME-007",
+    "frame_name": "CresswellArchedHeadCasing",
+    "kind": "arch",
+    "pane_z": [
+      -0.103,
+      -0.097
+    ],
+    "seal_z": [
+      -0.106,
+      -0.103
+    ],
+    "description": "Actual curved arch-shaped separate static pane, real six-millimetre thickness, rounded edge and full shaped separate gasket. Fits behind existing real arch lip using exact actual authored profile and both measured Near/Far recesses; no flat rectangular invisible pane."
+  },
+  "roles": {
+    "Pane1": {
+      "file": "SM_URB_CresswellArchedGlazingCassettePane1_004.obj",
+      "sha256": "91af0917f240ad210098ea4820d0a25c90e4291403cca8e453a782efe45d0844",
+      "triangles": 132,
+      "vertices": 68,
+      "components": [
+        {
+          "name": "separate_actual_closed_six_mm_Pane1",
+          "triangles": 132,
+          "vertices": 68,
+          "volume_m3": 0.007047390045958602,
+          "bounds_m": [
+            [
+              0.059,
+              0.059,
+              -0.103
+            ],
+            [
+              1.141,
+              1.2400000000000002,
+              -0.097
+            ]
+          ]
+        }
+      ]
+    },
+    "Gaskets": {
+      "file": "SM_URB_CresswellArchedGlazingCassetteGaskets_004.obj",
+      "sha256": "53dab030db9b3ac96df957e127420c41a3715164ae6abd8e0b33e935d3e85696",
+      "triangles": 232,
+      "vertices": 116,
+      "components": [
+        {
+          "name": "actual_continuous_shaped_arch_gasket",
+          "triangles": 232,
+          "vertices": 116,
+          "volume_m3": 0.00011162834517364261,
+          "bounds_m": [
+            [
+              0.0538,
+              0.0538,
+              -0.106
+            ],
+            [
+              1.1462,
+              1.2452,
+              -0.103
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "pane_perimeter_actual_source": {
+    "Pane1": [
+      [
+        0.059,
+        0.059
+      ],
+      [
+        1.141,
+        0.059
+      ],
+      [
+        1.141,
+        0.8510802367636385
+      ],
+      [
+        1.136210351700003,
+        0.886247024950123
+      ],
+      [
+        1.0955328773463304,
+        0.982417101298489
+      ],
+      [
+        1.0300073153574163,
+        1.0686878598457241
+      ],
+      [
+        0.9429193910223035,
+        1.1407333245229538
+      ],
+      [
+        0.8386360565146569,
+        1.194940834895601
+      ],
+      [
+        0.7223865136759728,
+        1.2285922000427298
+      ],
+      [
+        0.6,
+        1.2400000000000002
+      ],
+      [
+        0.477613486324027,
+        1.2285922000427298
+      ],
+      [
+        0.36136394348534295,
+        1.194940834895601
+      ],
+      [
+        0.25708060897769647,
+        1.1407333245229538
+      ],
+      [
+        0.16999268464258355,
+        1.068687859845724
+      ],
+      [
+        0.10446712265366942,
+        0.9824171012984889
+      ],
+      [
+        0.06378964829999689,
+        0.8862470249501231
+      ],
+      [
+        0.059,
+        0.8510802367636392
+      ]
+    ]
+  },
+  "prefab": "PF_URB_CresswellArchedGlazingCassette_004.tscn",
+  "prefab_sha256": "46155693a071bc78ba06ef22ad4d17804cc064f59d407e3af4c364afda19bf94",
+  "collision_outputs": {
+    "Pane1": "COL_URB_CresswellArchedGlazingCassettePane1_004.tres"
+  },
+  "generation_seconds": 0.015035966993309557,
+  "collision_sha256": {
+    "Pane1": "dbf415b3e79993c24b825ee4d399a27914b509956c5a678caf3a5a1313b4cf0f"
+  }
+}

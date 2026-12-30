@@ -1,0 +1,21 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-WINDOW_FRAME-005/WellingfordDeepPictureCasing/PF_URB_WellingfordDeepPictureCasing_005.tscn" id="A-WINDOW_FRAME-005"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-WINDOW_GLASS_SHUTTER-002/WellingfordSingleGlazingCassette/PF_URB_WellingfordSingleGlazingCassette_002.tscn" id="A-WINDOW_GLASS_SHUTTER-002"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-WINDOW_FRAME-006/BramblegateFourLightFixedGrid/PF_URB_BramblegateFourLightFixedGrid_006.tscn" id="A-WINDOW_FRAME-006"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-WINDOW_GLASS_SHUTTER-003/BramblegateFourLightGlazingSet/PF_URB_BramblegateFourLightGlazingSet_003.tscn" id="A-WINDOW_GLASS_SHUTTER-003"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-WINDOW_FRAME-007/CresswellArchedHeadCasing/PF_URB_CresswellArchedHeadCasing_007.tscn" id="A-WINDOW_FRAME-007"]
+[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-WINDOW_GLASS_SHUTTER-004/CresswellArchedGlazingCassette/PF_URB_CresswellArchedGlazingCassette_004.tscn" id="A-WINDOW_GLASS_SHUTTER-004"]
+[node name="ActualGlazingFamilyExactFrameFixture" type="Node3D"]
+metadata/scope = "Detached existing exact frame and separate actual static glazing cassette. No live map, no existing frame mutation."
+[node name="Test1" type="Node3D" parent="."]
+position = Vector3(0,0,0)
+[node name="ExistingFrame" parent="Test1" instance=ExtResource("A-WINDOW_FRAME-005")]
+[node name="Glazing" parent="Test1" instance=ExtResource("A-WINDOW_GLASS_SHUTTER-002")]
+[node name="Test2" type="Node3D" parent="."]
+position = Vector3(3,0,0)
+[node name="ExistingFrame" parent="Test2" instance=ExtResource("A-WINDOW_FRAME-006")]
+[node name="Glazing" parent="Test2" instance=ExtResource("A-WINDOW_GLASS_SHUTTER-003")]
+[node name="Test3" type="Node3D" parent="."]
+position = Vector3(6,0,0)
+[node name="ExistingFrame" parent="Test3" instance=ExtResource("A-WINDOW_FRAME-007")]
+[node name="Glazing" parent="Test3" instance=ExtResource("A-WINDOW_GLASS_SHUTTER-004")]
