@@ -1,0 +1,152 @@
+{
+  "asset_id": "C-BOX_CONTAINER-003",
+  "name": "Briarholt closed fitted-lid archive case",
+  "revision": "r1-storage-native-draft",
+  "status": "DRAFT_HELD_PENDING_WHOLE_VISUAL_AND_INDEPENDENT_REVIEW",
+  "baseline_candidate_only": true,
+  "completed": false,
+  "integrated": false,
+  "owner_release": "Agent02 release to Agent04, confirmed by coordinator. Distinct verified unused original manifest slot.",
+  "use": "Original continuous solid-wall flat-bottom archival wooden case, independent fitted overhanging lid with actually recessed perimeter seam, inner support cleats and two shallow lid battens; passive decorative no lock, hinge mechanism, operation or gameplay.",
+  "actual_per_tier_source_solid_board_count": {
+    "Near": 13,
+    "Far": 13
+  },
+  "actual_independent_butt_joint_gates": 46,
+  "actual_independent_butt_joint_failures": 0,
+  "actual_native_joint_contact_samples": 414,
+  "actual_max_abs_native_joint_center_gap_mm": 0.0,
+  "actual_source_triangle_membership_exact": true,
+  "actual_max_native_source_vertex_delta_m": 1.2389721463618692e-08,
+  "actual_native_source_triangles": {
+    "Far": 1248,
+    "Near": 2080
+  },
+  "actual_native_source_pose_bounds_m": {
+    "Far": [
+      [
+        -0.219999998807907,
+        0.0,
+        -0.141000002622604
+      ],
+      [
+        0.219999998807907,
+        0.175999999046326,
+        0.149000018835068
+      ]
+    ],
+    "Near": [
+      [
+        -0.219999998807907,
+        0.0,
+        -0.141000002622604
+      ],
+      [
+        0.219999998807907,
+        0.175999999046326,
+        0.149000018835068
+      ]
+    ]
+  },
+  "actual_native_source_cut_marker_triangles": {
+    "Far": 330,
+    "Near": 428
+  },
+  "actual_native_material_source_references": {
+    "end_color": {
+      "actual_size": [
+        256,
+        256
+      ],
+      "path": "res://Map001/Props/C-TABLE-003/textures/Sella_original_endcut.png"
+    },
+    "face_color": {
+      "actual_size": [
+        1024,
+        1024
+      ],
+      "path": "res://Map001/Props/C-TABLE-003/textures/Wood092_Color.png"
+    },
+    "face_normal": {
+      "actual_size": [
+        1024,
+        1024
+      ],
+      "path": "res://Map001/Props/C-TABLE-003/textures/Wood092_NormalGL.png"
+    },
+    "face_rough": {
+      "actual_size": [
+        1024,
+        1024
+      ],
+      "path": "res://Map001/Props/C-TABLE-003/textures/Wood092_Roughness.png"
+    }
+  },
+  "actual_native_apertures_and_seams": {
+    "Far": {
+      "actual_closed_lid_y_m": 0.167999997735023,
+      "case_seam-1.0": {
+        "actual_inward_seam_support_z_m": -0.114999979734421,
+        "actual_lid_outer_z_m": -0.141000002622604,
+        "actual_wall_z_m": -0.133000001311302,
+        "native_real_recess_mm": 18.0000215768814
+      },
+      "case_seam1.0": {
+        "actual_inward_seam_support_z_m": 0.114999979734421,
+        "actual_lid_outer_z_m": 0.141000002622604,
+        "actual_wall_z_m": 0.133000001311302,
+        "native_real_recess_mm": 18.0000215768814
+      }
+    },
+    "Near": {
+      "actual_closed_lid_y_m": 0.167999997735023,
+      "case_seam-1.0": {
+        "actual_inward_seam_support_z_m": -0.114999979734421,
+        "actual_lid_outer_z_m": -0.141000002622604,
+        "actual_wall_z_m": -0.133000001311302,
+        "native_real_recess_mm": 18.0000215768814
+      },
+      "case_seam1.0": {
+        "actual_inward_seam_support_z_m": 0.114999979734421,
+        "actual_lid_outer_z_m": 0.141000002622604,
+        "actual_wall_z_m": 0.133000001311302,
+        "native_real_recess_mm": 18.0000215768814
+      }
+    }
+  },
+  "actual_source_new_OBJ_bytes": 209762,
+  "new_texture_bytes": 0,
+  "source_provenance": "ambientCG Wood092 CC0 original source, nominal .80m; exact original Sella cut-end shader and original authored fittings. All dependencies are existing source references and not duplicated in handoff. Local old shader UID lacked final newline; exact canonical existing ordinary UID retrieved and staged. No new stock.",
+  "exact_shared_source_stock_paths": 11,
+  "exact_original_table_receiver_runtime_source_paths": 30,
+  "actual_native_complete_scene_scope_passed": 38,
+  "actual_native_complete_scene_scope_total": 38,
+  "actual_original_receiver_native_scene": "res://Map001/Props/C-TABLE-006/PF_LintonShopBreakroomTable.tscn",
+  "actual_original_receiver_native_laminate_triangles": 256,
+  "actual_indexed_receiver_top_m": 0.741599977016449,
+  "actual_receiver_static_top_m": 0.741600036621094,
+  "actual_tabletop_support_points": 70,
+  "actual_native_source_receiver_seating_max_indexed_error_mm": 0.0,
+  "actual_original_receiver_test_mask_only_change": "Original Linton source static collision layer 1 \u2192 test mask 2, source shapes, pose, material and geometry unchanged to separate actual prop physics ray. Not production edit.",
+  "actual_passive_static_collision_proxy_count": 5,
+  "actual_native_physical_negative_controls": {
+    "actual_closed_static_lid_y_m": 0.909599959850311,
+    "actual_displaced_base_no_contact": true,
+    "actual_restored_base_contact": true
+  },
+  "actual_native_scene_sha256": "bf07b44606aa2dc6f624db4717591969b1e8e81d267f40aed642d77a513e8c85",
+  "source_generation_recipe": "work/map001/supplemental/production/lyndmere-storage-box-siblings-001/author/build.py",
+  "material_receiver_source_pins": "work/map001/supplemental/production/lyndmere-storage-box-siblings-001/author/source-pins.json",
+  "native_receipt": "work/map001/supplemental/production/lyndmere-storage-box-siblings-001/proof/actual-native-two-storage-boxes.json",
+  "independent_native_joint_receipt": "work/map001/supplemental/production/lyndmere-storage-box-siblings-001/proof/actual-native-board-joint-contacts.json",
+  "editable_source_and_production_paths": [
+    "author/layout.json",
+    "work/map001/assets/02/C-BOX_CONTAINER-003/r1-storage-native-draft/production/Map001/Props/C-BOX_CONTAINER-003/C-BOX_CONTAINER-003.tscn",
+    "work/map001/assets/02/C-BOX_CONTAINER-003/r1-storage-native-draft/production/Map001/Props/C-BOX_CONTAINER-003/meshes"
+  ],
+  "visual_gate": "NOT_RUN; whole art, optical/material appearance, independent review and game integration/performance held. No screenshot or AAA certification.",
+  "review_history": [
+    "Native receiver preflight measured actual original flat laminate top .7416m (full table highest outer trim .7425m), initial table-only source material dependency closure incomplete. Original seven additional existing authorized source dependencies verified exact local and current Git from previous registered table stock, staged only temporarily. Original table unchanged.",
+    "Fresh native full source batch 93/93 aggregate, individual 38/38 source/native scoped checks, actual source receiver and physical prop apertures/joints/negative controls. No claim final acceptance."
+  ]
+}

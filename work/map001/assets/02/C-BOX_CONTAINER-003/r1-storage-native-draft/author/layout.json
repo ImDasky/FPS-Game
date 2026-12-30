@@ -1,0 +1,1470 @@
+{
+  "asset_id": "C-BOX_CONTAINER-003",
+  "source_profile": {
+    "name": "BriarholtClosedArchiveCase",
+    "purpose": "Original continuous solid-wall flat-bottom archival wooden case, independent fitted overhanging lid with actually recessed perimeter seam, inner support cleats and two shallow lid battens; passive decorative no lock, hinge mechanism, operation or gameplay.",
+    "components": [
+      {
+        "name": "Bottom",
+        "kind": "rect",
+        "center": [
+          0,
+          0.009,
+          0
+        ],
+        "size": [
+          0.424,
+          0.018,
+          0.266
+        ],
+        "axis": 1,
+        "grain": 0,
+        "r": 0.003,
+        "bevel": 0.001,
+        "role": "wood"
+      },
+      {
+        "name": "WallL",
+        "kind": "rect",
+        "center": [
+          -0.203,
+          0.083,
+          0
+        ],
+        "size": [
+          0.018,
+          0.13,
+          0.266
+        ],
+        "axis": 0,
+        "grain": 2,
+        "r": 0.0026,
+        "bevel": 0.001,
+        "role": "wood"
+      },
+      {
+        "name": "WallR",
+        "kind": "rect",
+        "center": [
+          0.203,
+          0.083,
+          0
+        ],
+        "size": [
+          0.018,
+          0.13,
+          0.266
+        ],
+        "axis": 0,
+        "grain": 2,
+        "r": 0.0026,
+        "bevel": 0.001,
+        "role": "wood"
+      },
+      {
+        "name": "WallF",
+        "kind": "rect",
+        "center": [
+          0,
+          0.083,
+          0.124
+        ],
+        "size": [
+          0.388,
+          0.13,
+          0.018
+        ],
+        "axis": 2,
+        "grain": 0,
+        "r": 0.0026,
+        "bevel": 0.001,
+        "role": "wood"
+      },
+      {
+        "name": "WallB",
+        "kind": "rect",
+        "center": [
+          0,
+          0.083,
+          -0.124
+        ],
+        "size": [
+          0.388,
+          0.13,
+          0.018
+        ],
+        "axis": 2,
+        "grain": 0,
+        "r": 0.0026,
+        "bevel": 0.001,
+        "role": "wood"
+      },
+      {
+        "name": "LidSupportL",
+        "kind": "rect",
+        "center": [
+          -0.1865,
+          0.144,
+          0
+        ],
+        "size": [
+          0.015,
+          0.012,
+          0.23
+        ],
+        "axis": 1,
+        "grain": 2,
+        "r": 0.0017,
+        "bevel": 0.0006,
+        "role": "wood"
+      },
+      {
+        "name": "LidSupportR",
+        "kind": "rect",
+        "center": [
+          0.1865,
+          0.144,
+          0
+        ],
+        "size": [
+          0.015,
+          0.012,
+          0.23
+        ],
+        "axis": 1,
+        "grain": 2,
+        "r": 0.0017,
+        "bevel": 0.0006,
+        "role": "wood"
+      },
+      {
+        "name": "LidSupportF",
+        "kind": "rect",
+        "center": [
+          0,
+          0.144,
+          0.1085
+        ],
+        "size": [
+          0.358,
+          0.012,
+          0.013
+        ],
+        "axis": 1,
+        "grain": 0,
+        "r": 0.0015,
+        "bevel": 0.0006,
+        "role": "wood"
+      },
+      {
+        "name": "LidSupportB",
+        "kind": "rect",
+        "center": [
+          0,
+          0.144,
+          -0.1085
+        ],
+        "size": [
+          0.358,
+          0.012,
+          0.013
+        ],
+        "axis": 1,
+        "grain": 0,
+        "r": 0.0015,
+        "bevel": 0.0006,
+        "role": "wood"
+      },
+      {
+        "name": "FittedLid",
+        "kind": "rect",
+        "center": [
+          0,
+          0.159,
+          0
+        ],
+        "size": [
+          0.44,
+          0.018,
+          0.282
+        ],
+        "axis": 1,
+        "grain": 0,
+        "r": 0.0035,
+        "bevel": 0.0011,
+        "role": "wood"
+      },
+      {
+        "name": "LidBattenL",
+        "kind": "rect",
+        "center": [
+          -0.145,
+          0.172,
+          0
+        ],
+        "size": [
+          0.026,
+          0.008,
+          0.236
+        ],
+        "axis": 1,
+        "grain": 2,
+        "r": 0.0018,
+        "bevel": 0.00055,
+        "role": "wood"
+      },
+      {
+        "name": "LidBattenR",
+        "kind": "rect",
+        "center": [
+          0.145,
+          0.172,
+          0
+        ],
+        "size": [
+          0.026,
+          0.008,
+          0.236
+        ],
+        "axis": 1,
+        "grain": 2,
+        "r": 0.0018,
+        "bevel": 0.00055,
+        "role": "wood"
+      },
+      {
+        "name": "ProudFrontGripLip",
+        "kind": "rect",
+        "center": [
+          0,
+          0.159,
+          0.145
+        ],
+        "size": [
+          0.126,
+          0.01,
+          0.008
+        ],
+        "axis": 2,
+        "grain": 0,
+        "r": 0.0018,
+        "bevel": 0.0006,
+        "role": "wood"
+      }
+    ],
+    "joins": [
+      {
+        "a": "Bottom",
+        "b": "WallL",
+        "expected_butt_axis": 1
+      },
+      {
+        "a": "Bottom",
+        "b": "WallR",
+        "expected_butt_axis": 1
+      },
+      {
+        "a": "Bottom",
+        "b": "WallF",
+        "expected_butt_axis": 1
+      },
+      {
+        "a": "WallL",
+        "b": "WallF",
+        "expected_butt_axis": 0
+      },
+      {
+        "a": "WallR",
+        "b": "WallF",
+        "expected_butt_axis": 0
+      },
+      {
+        "a": "Bottom",
+        "b": "WallB",
+        "expected_butt_axis": 1
+      },
+      {
+        "a": "WallL",
+        "b": "WallB",
+        "expected_butt_axis": 0
+      },
+      {
+        "a": "WallR",
+        "b": "WallB",
+        "expected_butt_axis": 0
+      },
+      {
+        "a": "WallL",
+        "b": "LidSupportL",
+        "expected_butt_axis": 0
+      },
+      {
+        "a": "WallR",
+        "b": "LidSupportR",
+        "expected_butt_axis": 0
+      },
+      {
+        "a": "WallF",
+        "b": "LidSupportF",
+        "expected_butt_axis": 2
+      },
+      {
+        "a": "LidSupportL",
+        "b": "LidSupportF",
+        "expected_butt_axis": 0
+      },
+      {
+        "a": "LidSupportR",
+        "b": "LidSupportF",
+        "expected_butt_axis": 0
+      },
+      {
+        "a": "WallB",
+        "b": "LidSupportB",
+        "expected_butt_axis": 2
+      },
+      {
+        "a": "LidSupportL",
+        "b": "LidSupportB",
+        "expected_butt_axis": 0
+      },
+      {
+        "a": "LidSupportR",
+        "b": "LidSupportB",
+        "expected_butt_axis": 0
+      },
+      {
+        "a": "LidSupportL",
+        "b": "FittedLid",
+        "expected_butt_axis": 1
+      },
+      {
+        "a": "LidSupportR",
+        "b": "FittedLid",
+        "expected_butt_axis": 1
+      },
+      {
+        "a": "LidSupportF",
+        "b": "FittedLid",
+        "expected_butt_axis": 1
+      },
+      {
+        "a": "LidSupportB",
+        "b": "FittedLid",
+        "expected_butt_axis": 1
+      },
+      {
+        "a": "FittedLid",
+        "b": "LidBattenL",
+        "expected_butt_axis": 1
+      },
+      {
+        "a": "FittedLid",
+        "b": "LidBattenR",
+        "expected_butt_axis": 1
+      },
+      {
+        "a": "FittedLid",
+        "b": "ProudFrontGripLip",
+        "expected_butt_axis": 2
+      }
+    ],
+    "collision": [
+      {
+        "name": "CaseEnvelope",
+        "kind": "box",
+        "center": [
+          0,
+          0.074,
+          0
+        ],
+        "size": [
+          0.424,
+          0.148,
+          0.266
+        ]
+      },
+      {
+        "name": "FittedLidEnvelope",
+        "kind": "box",
+        "center": [
+          0,
+          0.159,
+          0
+        ],
+        "size": [
+          0.44,
+          0.018,
+          0.282
+        ]
+      },
+      {
+        "name": "BattenL",
+        "kind": "box",
+        "center": [
+          -0.145,
+          0.172,
+          0
+        ],
+        "size": [
+          0.026,
+          0.008,
+          0.236
+        ]
+      },
+      {
+        "name": "BattenR",
+        "kind": "box",
+        "center": [
+          0.145,
+          0.172,
+          0
+        ],
+        "size": [
+          0.026,
+          0.008,
+          0.236
+        ]
+      },
+      {
+        "name": "GripLip",
+        "kind": "box",
+        "center": [
+          0,
+          0.159,
+          0.145
+        ],
+        "size": [
+          0.126,
+          0.01,
+          0.008
+        ]
+      }
+    ],
+    "lod": 3.8,
+    "seat_mode": "tabletop original source; local bottom datum 0"
+  },
+  "actual_source_meshes": [
+    {
+      "asset_id": "C-BOX_CONTAINER-003",
+      "lod": "Near",
+      "role": "wood",
+      "file": "Map001/Props/C-BOX_CONTAINER-003/meshes/SM_BriarholtClosedArchiveCase_wood_Near.obj",
+      "triangles": 2080,
+      "components": [
+        {
+          "component": "Bottom",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.212,
+              0.0,
+              -0.133
+            ],
+            [
+              0.212,
+              0.018,
+              0.133
+            ]
+          ],
+          "volume_m3": 0.0020285876299018977,
+          "closed_edges": 240,
+          "Euler": 2,
+          "source_cut_end_triangles": 28,
+          "min_source_uv_area2": 1.195885726140824e-06,
+          "face_start": 0,
+          "face_end": 160
+        },
+        {
+          "component": "WallL",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.21200000000000002,
+              0.018000000000000002,
+              -0.133
+            ],
+            [
+              -0.194,
+              0.14800000000000002,
+              0.133
+            ]
+          ],
+          "volume_m3": 0.0006215407207079213,
+          "closed_edges": 240,
+          "Euler": 2,
+          "source_cut_end_triangles": 20,
+          "min_source_uv_area2": 9.567085809126398e-07,
+          "face_start": 160,
+          "face_end": 320
+        },
+        {
+          "component": "WallR",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              0.194,
+              0.018000000000000002,
+              -0.133
+            ],
+            [
+              0.21200000000000002,
+              0.14800000000000002,
+              0.133
+            ]
+          ],
+          "volume_m3": 0.000621540720707923,
+          "closed_edges": 240,
+          "Euler": 2,
+          "source_cut_end_triangles": 20,
+          "min_source_uv_area2": 9.567085809126624e-07,
+          "face_start": 320,
+          "face_end": 480
+        },
+        {
+          "component": "WallF",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.194,
+              0.018000000000000002,
+              0.115
+            ],
+            [
+              0.194,
+              0.14800000000000002,
+              0.133
+            ]
+          ],
+          "volume_m3": 0.0009067767207079211,
+          "closed_edges": 240,
+          "Euler": 2,
+          "source_cut_end_triangles": 28,
+          "min_source_uv_area2": 9.567085809125891e-07,
+          "face_start": 480,
+          "face_end": 640
+        },
+        {
+          "component": "WallB",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.194,
+              0.018000000000000002,
+              -0.133
+            ],
+            [
+              0.194,
+              0.14800000000000002,
+              -0.115
+            ]
+          ],
+          "volume_m3": 0.0009067767207079219,
+          "closed_edges": 240,
+          "Euler": 2,
+          "source_cut_end_triangles": 28,
+          "min_source_uv_area2": 9.567085809125891e-07,
+          "face_start": 640,
+          "face_end": 800
+        },
+        {
+          "component": "LidSupportL",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.194,
+              0.13799999999999998,
+              -0.115
+            ],
+            [
+              -0.179,
+              0.15,
+              0.115
+            ]
+          ],
+          "volume_m3": 4.119264130661937e-05,
+          "closed_edges": 240,
+          "Euler": 2,
+          "source_cut_end_triangles": 44,
+          "min_source_uv_area2": 3.946422896264633e-07,
+          "face_start": 800,
+          "face_end": 960
+        },
+        {
+          "component": "LidSupportR",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              0.179,
+              0.13799999999999998,
+              -0.115
+            ],
+            [
+              0.194,
+              0.15,
+              0.115
+            ]
+          ],
+          "volume_m3": 4.119264130661929e-05,
+          "closed_edges": 240,
+          "Euler": 2,
+          "source_cut_end_triangles": 44,
+          "min_source_uv_area2": 3.9464228962644385e-07,
+          "face_start": 960,
+          "face_end": 1120
+        },
+        {
+          "component": "LidSupportF",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.179,
+              0.13799999999999998,
+              0.10200000000000001
+            ],
+            [
+              0.179,
+              0.15,
+              0.11499999999999999
+            ]
+          ],
+          "volume_m3": 5.5556994087848965e-05,
+          "closed_edges": 240,
+          "Euler": 2,
+          "source_cut_end_triangles": 44,
+          "min_source_uv_area2": 3.2288914605797795e-07,
+          "face_start": 1120,
+          "face_end": 1280
+        },
+        {
+          "component": "LidSupportB",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.179,
+              0.13799999999999998,
+              -0.11499999999999999
+            ],
+            [
+              0.179,
+              0.15,
+              -0.10200000000000001
+            ]
+          ],
+          "volume_m3": 5.5556994087848864e-05,
+          "closed_edges": 240,
+          "Euler": 2,
+          "source_cut_end_triangles": 44,
+          "min_source_uv_area2": 3.2288914605794645e-07,
+          "face_start": 1280,
+          "face_end": 1440
+        },
+        {
+          "component": "FittedLid",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.22,
+              0.15,
+              -0.141
+            ],
+            [
+              0.22,
+              0.168,
+              0.141
+            ]
+          ],
+          "volume_m3": 0.002231496479487439,
+          "closed_edges": 240,
+          "Euler": 2,
+          "source_cut_end_triangles": 44,
+          "min_source_uv_area2": 1.578569158505628e-06,
+          "face_start": 1440,
+          "face_end": 1600
+        },
+        {
+          "component": "LidBattenL",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.158,
+              0.16799999999999998,
+              -0.118
+            ],
+            [
+              -0.13199999999999998,
+              0.176,
+              0.118
+            ]
+          ],
+          "volume_m3": 4.8906524866237856e-05,
+          "closed_edges": 240,
+          "Euler": 2,
+          "source_cut_end_triangles": 20,
+          "min_source_uv_area2": 4.110857183607759e-07,
+          "face_start": 1600,
+          "face_end": 1760
+        },
+        {
+          "component": "LidBattenR",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              0.13199999999999998,
+              0.16799999999999998,
+              -0.118
+            ],
+            [
+              0.158,
+              0.176,
+              0.118
+            ]
+          ],
+          "volume_m3": 4.8906524866237965e-05,
+          "closed_edges": 240,
+          "Euler": 2,
+          "source_cut_end_triangles": 20,
+          "min_source_uv_area2": 4.1108571836080505e-07,
+          "face_start": 1760,
+          "face_end": 1920
+        },
+        {
+          "component": "ProudFrontGripLip",
+          "role": "wood",
+          "triangles": 160,
+          "vertices": 82,
+          "component_bounds": [
+            [
+              -0.063,
+              0.154,
+              0.141
+            ],
+            [
+              0.063,
+              0.164,
+              0.149
+            ]
+          ],
+          "volume_m3": 9.959410426022696e-06,
+          "closed_edges": 240,
+          "Euler": 2,
+          "source_cut_end_triangles": 44,
+          "min_source_uv_area2": 4.3051886141067214e-07,
+          "face_start": 1920,
+          "face_end": 2080
+        }
+      ],
+      "bytes": 132613,
+      "sha256": "1d19da95da9c6e70b8e31d41f2e991ced0019a2213094aa2c4291d0ce8c6935c",
+      "actual_serialized_component_bounds": {
+        "Bottom": [
+          [
+            -0.212,
+            0.0,
+            -0.133
+          ],
+          [
+            0.212,
+            0.018,
+            0.133
+          ]
+        ],
+        "WallL": [
+          [
+            -0.212,
+            0.018,
+            -0.133
+          ],
+          [
+            -0.194,
+            0.148,
+            0.133
+          ]
+        ],
+        "WallR": [
+          [
+            0.194,
+            0.018,
+            -0.133
+          ],
+          [
+            0.212,
+            0.148,
+            0.133
+          ]
+        ],
+        "WallF": [
+          [
+            -0.194,
+            0.018,
+            0.115
+          ],
+          [
+            0.194,
+            0.148,
+            0.133
+          ]
+        ],
+        "WallB": [
+          [
+            -0.194,
+            0.018,
+            -0.133
+          ],
+          [
+            0.194,
+            0.148,
+            -0.115
+          ]
+        ],
+        "LidSupportL": [
+          [
+            -0.194,
+            0.138,
+            -0.115
+          ],
+          [
+            -0.179,
+            0.15,
+            0.115
+          ]
+        ],
+        "LidSupportR": [
+          [
+            0.179,
+            0.138,
+            -0.115
+          ],
+          [
+            0.194,
+            0.15,
+            0.115
+          ]
+        ],
+        "LidSupportF": [
+          [
+            -0.179,
+            0.138,
+            0.102
+          ],
+          [
+            0.179,
+            0.15,
+            0.115
+          ]
+        ],
+        "LidSupportB": [
+          [
+            -0.179,
+            0.138,
+            -0.115
+          ],
+          [
+            0.179,
+            0.15,
+            -0.102
+          ]
+        ],
+        "FittedLid": [
+          [
+            -0.22,
+            0.15,
+            -0.141
+          ],
+          [
+            0.22,
+            0.168,
+            0.141
+          ]
+        ],
+        "LidBattenL": [
+          [
+            -0.158,
+            0.168,
+            -0.118
+          ],
+          [
+            -0.132,
+            0.176,
+            0.118
+          ]
+        ],
+        "LidBattenR": [
+          [
+            0.132,
+            0.168,
+            -0.118
+          ],
+          [
+            0.158,
+            0.176,
+            0.118
+          ]
+        ],
+        "ProudFrontGripLip": [
+          [
+            -0.063,
+            0.154,
+            0.141
+          ],
+          [
+            0.063,
+            0.164,
+            0.149
+          ]
+        ]
+      },
+      "actual_serialized_complete_bounds": [
+        [
+          -0.22,
+          0.0,
+          -0.141
+        ],
+        [
+          0.22,
+          0.176,
+          0.149
+        ]
+      ],
+      "serialized_source_triangle_count": 2080,
+      "serialized_source_total_volume_m3": 0.0076179907515389915
+    },
+    {
+      "asset_id": "C-BOX_CONTAINER-003",
+      "lod": "Far",
+      "role": "wood",
+      "file": "Map001/Props/C-BOX_CONTAINER-003/meshes/SM_BriarholtClosedArchiveCase_wood_Far.obj",
+      "triangles": 1248,
+      "components": [
+        {
+          "component": "Bottom",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.212,
+              0.0,
+              -0.133
+            ],
+            [
+              0.212,
+              0.018,
+              0.133
+            ]
+          ],
+          "volume_m3": 0.0020285511202495434,
+          "closed_edges": 144,
+          "Euler": 2,
+          "source_cut_end_triangles": 12,
+          "min_source_uv_area2": 2.209708691207854e-06,
+          "face_start": 0,
+          "face_end": 96
+        },
+        {
+          "component": "WallL",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.21200000000000002,
+              0.018000000000000002,
+              -0.133
+            ],
+            [
+              -0.194,
+              0.14800000000000002,
+              0.133
+            ]
+          ],
+          "volume_m3": 0.0006215134208095745,
+          "closed_edges": 144,
+          "Euler": 2,
+          "source_cut_end_triangles": 21,
+          "min_source_uv_area2": 1.7677669529662948e-06,
+          "face_start": 96,
+          "face_end": 192
+        },
+        {
+          "component": "WallR",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              0.194,
+              0.018000000000000002,
+              -0.133
+            ],
+            [
+              0.21200000000000002,
+              0.14800000000000002,
+              0.133
+            ]
+          ],
+          "volume_m3": 0.0006215134208095744,
+          "closed_edges": 144,
+          "Euler": 2,
+          "source_cut_end_triangles": 21,
+          "min_source_uv_area2": 1.7677669529662554e-06,
+          "face_start": 192,
+          "face_end": 288
+        },
+        {
+          "component": "WallF",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.194,
+              0.018000000000000002,
+              0.115
+            ],
+            [
+              0.194,
+              0.14800000000000002,
+              0.133
+            ]
+          ],
+          "volume_m3": 0.0009067494208095736,
+          "closed_edges": 144,
+          "Euler": 2,
+          "source_cut_end_triangles": 24,
+          "min_source_uv_area2": 1.7677669529662243e-06,
+          "face_start": 288,
+          "face_end": 384
+        },
+        {
+          "component": "WallB",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.194,
+              0.018000000000000002,
+              -0.133
+            ],
+            [
+              0.194,
+              0.14800000000000002,
+              -0.115
+            ]
+          ],
+          "volume_m3": 0.0009067494208095742,
+          "closed_edges": 144,
+          "Euler": 2,
+          "source_cut_end_triangles": 24,
+          "min_source_uv_area2": 1.7677669529662243e-06,
+          "face_start": 384,
+          "face_end": 480
+        },
+        {
+          "component": "LidSupportL",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.194,
+              0.13799999999999998,
+              -0.115
+            ],
+            [
+              -0.179,
+              0.15,
+              0.115
+            ]
+          ],
+          "volume_m3": 4.118481115139062e-05,
+          "closed_edges": 144,
+          "Euler": 2,
+          "source_cut_end_triangles": 34,
+          "min_source_uv_area2": 7.292038680985849e-07,
+          "face_start": 480,
+          "face_end": 576
+        },
+        {
+          "component": "LidSupportR",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              0.179,
+              0.13799999999999998,
+              -0.115
+            ],
+            [
+              0.194,
+              0.15,
+              0.115
+            ]
+          ],
+          "volume_m3": 4.1184811151390655e-05,
+          "closed_edges": 144,
+          "Euler": 2,
+          "source_cut_end_triangles": 34,
+          "min_source_uv_area2": 7.292038680985849e-07,
+          "face_start": 576,
+          "face_end": 672
+        },
+        {
+          "component": "LidSupportF",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.179,
+              0.13799999999999998,
+              0.10200000000000001
+            ],
+            [
+              0.179,
+              0.15,
+              0.11499999999999999
+            ]
+          ],
+          "volume_m3": 5.5550920124578955e-05,
+          "closed_edges": 144,
+          "Euler": 2,
+          "source_cut_end_triangles": 36,
+          "min_source_uv_area2": 5.96621346626131e-07,
+          "face_start": 672,
+          "face_end": 768
+        },
+        {
+          "component": "LidSupportB",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.179,
+              0.13799999999999998,
+              -0.11499999999999999
+            ],
+            [
+              0.179,
+              0.15,
+              -0.10200000000000001
+            ]
+          ],
+          "volume_m3": 5.555092012457895e-05,
+          "closed_edges": 144,
+          "Euler": 2,
+          "source_cut_end_triangles": 36,
+          "min_source_uv_area2": 5.966213466260476e-07,
+          "face_start": 768,
+          "face_end": 864
+        },
+        {
+          "component": "FittedLid",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.22,
+              0.15,
+              -0.141
+            ],
+            [
+              0.22,
+              0.168,
+              0.141
+            ]
+          ],
+          "volume_m3": 0.0022314468611609275,
+          "closed_edges": 144,
+          "Euler": 2,
+          "source_cut_end_triangles": 28,
+          "min_source_uv_area2": 2.91681547239407e-06,
+          "face_start": 864,
+          "face_end": 960
+        },
+        {
+          "component": "LidBattenL",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.158,
+              0.16799999999999998,
+              -0.118
+            ],
+            [
+              -0.13199999999999998,
+              0.176,
+              0.118
+            ]
+          ],
+          "volume_m3": 4.8900712393642574e-05,
+          "closed_edges": 144,
+          "Euler": 2,
+          "source_cut_end_triangles": 12,
+          "min_source_uv_area2": 7.595873626027169e-07,
+          "face_start": 960,
+          "face_end": 1056
+        },
+        {
+          "component": "LidBattenR",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              0.13199999999999998,
+              0.16799999999999998,
+              -0.118
+            ],
+            [
+              0.158,
+              0.176,
+              0.118
+            ]
+          ],
+          "volume_m3": 4.890071239364249e-05,
+          "closed_edges": 144,
+          "Euler": 2,
+          "source_cut_end_triangles": 12,
+          "min_source_uv_area2": 7.595873626025676e-07,
+          "face_start": 1056,
+          "face_end": 1152
+        },
+        {
+          "component": "ProudFrontGripLip",
+          "role": "wood",
+          "triangles": 96,
+          "vertices": 50,
+          "component_bounds": [
+            [
+              -0.063,
+              0.154,
+              0.141
+            ],
+            [
+              0.063,
+              0.164,
+              0.149
+            ]
+          ],
+          "volume_m3": 9.953638483025529e-06,
+          "closed_edges": 144,
+          "Euler": 2,
+          "source_cut_end_triangles": 36,
+          "min_source_uv_area2": 7.954951288348412e-07,
+          "face_start": 1152,
+          "face_end": 1248
+        }
+      ],
+      "bytes": 77149,
+      "sha256": "34a95c8dd16ad78bd6b366e613df3d864e30f1825c976c329e8aca9c64d11c40",
+      "actual_serialized_component_bounds": {
+        "Bottom": [
+          [
+            -0.212,
+            0.0,
+            -0.133
+          ],
+          [
+            0.212,
+            0.018,
+            0.133
+          ]
+        ],
+        "WallL": [
+          [
+            -0.212,
+            0.018,
+            -0.133
+          ],
+          [
+            -0.194,
+            0.148,
+            0.133
+          ]
+        ],
+        "WallR": [
+          [
+            0.194,
+            0.018,
+            -0.133
+          ],
+          [
+            0.212,
+            0.148,
+            0.133
+          ]
+        ],
+        "WallF": [
+          [
+            -0.194,
+            0.018,
+            0.115
+          ],
+          [
+            0.194,
+            0.148,
+            0.133
+          ]
+        ],
+        "WallB": [
+          [
+            -0.194,
+            0.018,
+            -0.133
+          ],
+          [
+            0.194,
+            0.148,
+            -0.115
+          ]
+        ],
+        "LidSupportL": [
+          [
+            -0.194,
+            0.138,
+            -0.115
+          ],
+          [
+            -0.179,
+            0.15,
+            0.115
+          ]
+        ],
+        "LidSupportR": [
+          [
+            0.179,
+            0.138,
+            -0.115
+          ],
+          [
+            0.194,
+            0.15,
+            0.115
+          ]
+        ],
+        "LidSupportF": [
+          [
+            -0.179,
+            0.138,
+            0.102
+          ],
+          [
+            0.179,
+            0.15,
+            0.115
+          ]
+        ],
+        "LidSupportB": [
+          [
+            -0.179,
+            0.138,
+            -0.115
+          ],
+          [
+            0.179,
+            0.15,
+            -0.102
+          ]
+        ],
+        "FittedLid": [
+          [
+            -0.22,
+            0.15,
+            -0.141
+          ],
+          [
+            0.22,
+            0.168,
+            0.141
+          ]
+        ],
+        "LidBattenL": [
+          [
+            -0.158,
+            0.168,
+            -0.118
+          ],
+          [
+            -0.132,
+            0.176,
+            0.118
+          ]
+        ],
+        "LidBattenR": [
+          [
+            0.132,
+            0.168,
+            -0.118
+          ],
+          [
+            0.158,
+            0.176,
+            0.118
+          ]
+        ],
+        "ProudFrontGripLip": [
+          [
+            -0.063,
+            0.154,
+            0.141
+          ],
+          [
+            0.063,
+            0.164,
+            0.149
+          ]
+        ]
+      },
+      "actual_serialized_complete_bounds": [
+        [
+          -0.22,
+          0.0,
+          -0.141
+        ],
+        [
+          0.22,
+          0.176,
+          0.149
+        ]
+      ],
+      "serialized_source_triangle_count": 1248,
+      "serialized_source_total_volume_m3": 0.0076177502189466685
+    }
+  ],
+  "runtime_scene_path": "Map001/Props/C-BOX_CONTAINER-003/C-BOX_CONTAINER-003.tscn",
+  "canonical_scene_path": "work/map001/assets/02/C-BOX_CONTAINER-003/r1-storage-native-draft/production/Map001/Props/C-BOX_CONTAINER-003/C-BOX_CONTAINER-003.tscn",
+  "actual_scene_sha256": "bf07b44606aa2dc6f624db4717591969b1e8e81d267f40aed642d77a513e8c85",
+  "source_proxy_detail": "Closed case no operational mechanism; open organizer no hidden fill. Actual separate source-native board joint and aperture gates downstream.",
+  "receiver_source": "Exact original Linton C-TABLE-006 tabletop native visual and actual original static collision; local base grade 0, fixture on native measured original table top."
+}
