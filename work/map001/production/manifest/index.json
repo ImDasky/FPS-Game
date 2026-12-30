@@ -39,10 +39,10 @@
   "additional_assemblies": 87,
   "demo_scenes": 7,
   "baseline_status": {
-    "BACKLOG": 639,
+    "BACKLOG": 637,
     "REVIEW_PENDING": 51,
     "REVISION_REQUIRED": 184,
-    "VALIDATING": 134,
+    "VALIDATING": 136,
     "BLOCKED": 14,
     "IN_PROGRESS": 3,
     "INTEGRATED": 42
@@ -63,13 +63,17 @@
     "5": "World infrastructure vegetation",
     "6": "VFX lighting audio integration"
   },
-  "source": "57 actual new distinct native candidates; 2 source-only blocked; 9717 exact ordinary paths before next source/diagnostic; 42 prior integrated unchanged.",
+  "source": "59 actual verified new native draft candidates, 2 source-only blocked; 9755 exact ordinary paths; 42 prior integrated. Latest source checkpoint 461d71bb8cff4c4a8097699ec1d848ca5db4d746.",
   "actual_in_flight": {
     "01": {
-      "asset_id": null,
-      "execution_state": "ASSIGNED",
-      "observed": "2026-12-30T19:17Z",
-      "task": "Next genuine distinct architecture source-ready family; 15 architecture drafts saved."
+      "asset_ids": [
+        "A-WINDOW_FRAME-005",
+        "A-WINDOW_FRAME-006",
+        "A-WINDOW_FRAME-007"
+      ],
+      "execution_state": "ACTUALLY_WORKING",
+      "observed": "2026-12-30T19:18Z",
+      "task": "Three actual distinct fixed architectural frame shapes on original detached receiver, no glass optics propagation."
     },
     "02": {
       "asset_ids": [
@@ -101,12 +105,12 @@
     },
     "05": {
       "asset_ids": [
-        "J-SKYLINE_LANDMARK-001",
-        "J-SKYLINE_LANDMARK-002"
+        "J-DISTANT_BUILDING-002",
+        "J-DISTANT_BUILDING-003"
       ],
       "execution_state": "ACTUALLY_WORKING",
-      "observed": "2026-12-30T19:14Z",
-      "task": "Two distinct original non-playable skyline landmark drafts. Prior strict terrain hold retained."
+      "observed": "2026-12-30T19:21Z",
+      "task": "Two distinct original residential gable and industrial sawtooth non-playable background building shapes, real LOD profiles."
     },
     "06": {
       "asset_id": null,
@@ -115,7 +119,7 @@
       "task": "Independent actual next23 draft source/closure and distinctness QA; rejected Ternwick lossless optimization published."
     }
   },
-  "queue_note": "57 actual verified new draft candidates (53 VALIDATING, 4 REVISION_REQUIRED), 2 additional source-only blocked, 42 prior final integrated. A-FND active overlay guard required, shared road corrections independently validated, Ternwick index-order optimization rejected by frozen gate; original 862 test exact. Cobblewick two original BVH failures strict hold, independent indexed diagnosis no placement edits. Remaining backlog639 preflight.",
+  "queue_note": "59 actual new draft candidates, 55 VALIDATING/4 REVISION_REQUIRED, two source-only BLOCKED not counted, 42 prior integrated unchanged. 637 BACKLOG. Current draft role families source/geometry/optics holds and original exact negative evidence retained.",
   "execution_hold": {
     "as_of": "2026-12-30T18:42Z",
     "state": "COVERAGE_FIRST_DRAFT_PILOT",
@@ -133,13 +137,13 @@
     "requirement": "No paid storage, exact readback, no duplicate raw source, no false visual evidence, same fully independent whole acceptance."
   },
   "draft_coverage": {
-    "new_verified_editable_native_candidates": 57,
+    "new_verified_editable_native_candidates": 59,
     "new_fully_accepted": 0,
     "new_integrated": 0,
     "actual_revision_required": 4,
     "source_only_blocked": 2,
     "registry": "work/map001/production/manifest/draft-coverage-registry.json",
     "source_only_registry": "work/map001/production/manifest/source-only-draft-register.json",
-    "as_of": "2026-12-30T19:17Z"
+    "as_of": "2026-12-30T19:21Z"
   }
 }
