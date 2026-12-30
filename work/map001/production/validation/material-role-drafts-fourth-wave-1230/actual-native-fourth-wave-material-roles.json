@@ -1,0 +1,304 @@
+{
+	"checks": [
+		{
+			"check": "wood actual native StandardMaterial3D",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "wood actual metric .8m period and repeat, no tint/metal",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "wood actual direct color/roughness/normal roles no fabricated AO or height",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "wood color actual direct/import native level-zero code/mip exact",
+			"observed": {
+				"decoded_all_bytes": 4194303,
+				"dimensions": [
+					1024,
+					1024
+				],
+				"direct_format": 4,
+				"direct_rgb_sha256": "dd27416d6badbf82618ad15dcd8518df7d0b7fa79643bced7a2f14ad1fd7c1b1",
+				"exact_native_vs_direct": true,
+				"flags": true,
+				"imported_format": 4,
+				"mips": 10,
+				"native_rgb_sha256": "dd27416d6badbf82618ad15dcd8518df7d0b7fa79643bced7a2f14ad1fd7c1b1",
+				"pass": true,
+				"path": "res://work/map001/assets/02/C-TABLE-003/r2-native/production/Map001/Props/C-TABLE-003/textures/Wood092_Color.png",
+				"valid": true
+			},
+			"pass": true
+		},
+		{
+			"check": "wood normal actual direct/import native level-zero code/mip exact",
+			"observed": {
+				"decoded_all_bytes": 4194303,
+				"dimensions": [
+					1024,
+					1024
+				],
+				"direct_format": 4,
+				"direct_rgb_sha256": "160cbb114e8350b38d43c77ebeb9a2dd0eeac575f4a97419e65e17cc6b928de6",
+				"exact_native_vs_direct": true,
+				"flags": true,
+				"imported_format": 4,
+				"mips": 10,
+				"native_rgb_sha256": "160cbb114e8350b38d43c77ebeb9a2dd0eeac575f4a97419e65e17cc6b928de6",
+				"pass": true,
+				"path": "res://work/map001/assets/02/C-TABLE-003/r2-native/production/Map001/Props/C-TABLE-003/textures/Wood092_NormalGL.png",
+				"valid": true
+			},
+			"pass": true
+		},
+		{
+			"check": "wood rough actual direct/import native level-zero code/mip exact",
+			"observed": {
+				"decoded_all_bytes": 1398101,
+				"dimensions": [
+					1024,
+					1024
+				],
+				"direct_format": 0,
+				"direct_rgb_sha256": "bbcadedfc1147579852928e8f74ff7dcfd34c7273ab3c2a3b6414805f961a09e",
+				"exact_native_vs_direct": true,
+				"flags": true,
+				"imported_format": 0,
+				"mips": 10,
+				"native_rgb_sha256": "bbcadedfc1147579852928e8f74ff7dcfd34c7273ab3c2a3b6414805f961a09e",
+				"pass": true,
+				"path": "res://work/map001/assets/02/C-TABLE-003/r2-native/production/Map001/Props/C-TABLE-003/textures/Wood092_Roughness.png",
+				"valid": true
+			},
+			"pass": true
+		},
+		{
+			"check": "metal actual native StandardMaterial3D",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "metal localized no repeat and no authored fake tint/height",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "metal actual source channel and material parameters",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "metal color actual direct/import native level-zero stock crop codes and mips exact",
+			"observed": {
+				"decoded_all_bytes": 1263930,
+				"dimensions": [
+					970,
+					326
+				],
+				"direct_format": 4,
+				"direct_rgb_sha256": "9e536b202b81ac2968c3fc46daca1b5bc12942ab9d38743a9826de77a1949eed",
+				"exact_native_vs_direct": true,
+				"flags": true,
+				"imported_format": 4,
+				"mips": 9,
+				"native_rgb_sha256": "9e536b202b81ac2968c3fc46daca1b5bc12942ab9d38743a9826de77a1949eed",
+				"pass": true,
+				"path": "res://work/map001/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_Color.png",
+				"valid": true
+			},
+			"pass": true
+		},
+		{
+			"check": "metal color exact actual declared new source import role",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "metal normal actual direct/import native level-zero stock crop codes and mips exact",
+			"observed": {
+				"decoded_all_bytes": 1263930,
+				"dimensions": [
+					970,
+					326
+				],
+				"direct_format": 4,
+				"direct_rgb_sha256": "18da521f9077b423692f1905996236de9bc0d6b0a5b2eb1c62a1c2b1e1a8d9c6",
+				"exact_native_vs_direct": true,
+				"flags": true,
+				"imported_format": 4,
+				"mips": 9,
+				"native_rgb_sha256": "18da521f9077b423692f1905996236de9bc0d6b0a5b2eb1c62a1c2b1e1a8d9c6",
+				"pass": true,
+				"path": "res://work/map001/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_NormalGL.png",
+				"valid": true
+			},
+			"pass": true
+		},
+		{
+			"check": "metal normal exact actual declared new source import role",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "metal rough actual direct/import native level-zero stock crop codes and mips exact",
+			"observed": {
+				"decoded_all_bytes": 421310,
+				"dimensions": [
+					970,
+					326
+				],
+				"direct_format": 0,
+				"direct_rgb_sha256": "d093c8098a7d7d7f780b626686174966404ceb041347ca49c4a8754d49fdcf5c",
+				"exact_native_vs_direct": true,
+				"flags": true,
+				"imported_format": 0,
+				"mips": 9,
+				"native_rgb_sha256": "d093c8098a7d7d7f780b626686174966404ceb041347ca49c4a8754d49fdcf5c",
+				"pass": true,
+				"path": "res://work/map001/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_Roughness.png",
+				"valid": true
+			},
+			"pass": true
+		},
+		{
+			"check": "metal rough exact actual declared new source import role",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "metal metalness actual direct/import native level-zero stock crop codes and mips exact",
+			"observed": {
+				"decoded_all_bytes": 421310,
+				"dimensions": [
+					970,
+					326
+				],
+				"direct_format": 0,
+				"direct_rgb_sha256": "24c26f3639dcfd91c3b29519e81daa08b6f8371a0a58d13e28fc018923d9b3cc",
+				"exact_native_vs_direct": true,
+				"flags": true,
+				"imported_format": 0,
+				"mips": 9,
+				"native_rgb_sha256": "24c26f3639dcfd91c3b29519e81daa08b6f8371a0a58d13e28fc018923d9b3cc",
+				"pass": true,
+				"path": "res://work/map001/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_Metalness.png",
+				"valid": true
+			},
+			"pass": true
+		},
+		{
+			"check": "metal metalness exact actual declared new source import role",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "etched glass actual native material/fixture and existing clear/opaque controls",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "etched glass actual new dedicated source shader screen mip proxy role",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "etched glass actual parameters distinct from clear and opaque controls",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "etched glass actual two original native source panes",
+			"observed": 2,
+			"pass": true
+		},
+		{
+			"check": "etched glass pane 1 exact original mesh identity/transform/material bind",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "etched glass pane 1 original actual 6mm thickness",
+			"observed": [
+				0.44200000166893,
+				1.16399991512299,
+				0.00600000470876694
+			],
+			"pass": true
+		},
+		{
+			"check": "etched glass pane 2 exact original mesh identity/transform/material bind",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "etched glass pane 2 original actual 6mm thickness",
+			"observed": [
+				0.441999971866608,
+				1.16399991512299,
+				0.00600000470876694
+			],
+			"pass": true
+		},
+		{
+			"check": "etched glass detached fixture no collider change",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "etched glass deliberately wrong opaque material bind detected/restored",
+			"observed": 1,
+			"pass": true
+		}
+	],
+	"count": 27,
+	"engine": {
+		"build": "official",
+		"hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+		"hex": 264192,
+		"major": 4,
+		"minor": 8,
+		"patch": 0,
+		"status": "stable",
+		"string": "4.8-stable (official)",
+		"timestamp": 0
+	},
+	"facts": {
+		"actual_original_glass_panes": [
+			[
+				0.44200000166893,
+				1.16399991512299,
+				0.00600000470876694
+			],
+			[
+				0.441999971866608,
+				1.16399991512299,
+				0.00600000470876694
+			]
+		],
+		"wood_original16_actual_native_normal": {
+			"decoded_all_bytes": 4194303,
+			"dimensions": [
+				1024,
+				1024
+			],
+			"direct_format": 4,
+			"direct_rgb_sha256": "160cbb114e8350b38d43c77ebeb9a2dd0eeac575f4a97419e65e17cc6b928de6",
+			"exact_native_vs_direct": true,
+			"flags": true,
+			"imported_format": 4,
+			"mips": 10,
+			"native_rgb_sha256": "160cbb114e8350b38d43c77ebeb9a2dd0eeac575f4a97419e65e17cc6b928de6",
+			"pass": true,
+			"path": "res://work/map001/assets/02/C-TABLE-003/r2-native/production/Map001/Props/C-TABLE-003/textures/Wood092_NormalGL.png",
+			"valid": true
+		}
+	},
+	"pass_count": 27,
+	"scope": "Actual native Godot resource/material roles and source texture direct/import level-zero values, native source glass geometry identity; no GPU shader execution, actual optical approval or performance claims"
+}

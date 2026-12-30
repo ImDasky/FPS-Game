@@ -1,0 +1,374 @@
+{
+  "recipe": {
+    "id": "A-FLOOR-002",
+    "name": "HarecroftScoredScreed",
+    "finish": "concrete",
+    "joint": "grout",
+    "rows": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "spacing_m": 1.0,
+    "gap_m": 0.006,
+    "depth_m": 0.024,
+    "joint_top_m": -0.005,
+    "bevel_m": 0.002,
+    "near_step_m": 0.125,
+    "far_step_m": 0.3,
+    "description": "Four true scored cast screed fields with physical narrow recessed construction-joint fill and original scan-derived gentle cast surface relief."
+  },
+  "roles": {
+    "Near": {
+      "file": "SM_URB_HarecroftScoredScreedNear_002.obj",
+      "sha256": "4e28d7c1f2c7f629a655469ec62ffa7da120e0c5e565fa6f277f433e65fcacc0",
+      "triangles": 1408,
+      "vertices": 712,
+      "components": [
+        {
+          "name": "concrete_actual_piece_00_00",
+          "triangles": 352,
+          "vertices": 178,
+          "volume_m3": 0.023658916991587845,
+          "bounds_m": [
+            [
+              0.003,
+              -0.024,
+              0.003
+            ],
+            [
+              0.997,
+              0.00023977469211796998,
+              0.997
+            ]
+          ]
+        },
+        {
+          "name": "concrete_actual_piece_00_01",
+          "triangles": 352,
+          "vertices": 178,
+          "volume_m3": 0.02366984461884243,
+          "bounds_m": [
+            [
+              1.003,
+              -0.024,
+              0.003
+            ],
+            [
+              1.997,
+              0.00024262357616965436,
+              0.997
+            ]
+          ]
+        },
+        {
+          "name": "concrete_actual_piece_01_00",
+          "triangles": 352,
+          "vertices": 178,
+          "volume_m3": 0.023680067208659908,
+          "bounds_m": [
+            [
+              0.003,
+              -0.024,
+              1.003
+            ],
+            [
+              0.997,
+              0.00019944761641014607,
+              1.997
+            ]
+          ]
+        },
+        {
+          "name": "concrete_actual_piece_01_01",
+          "triangles": 352,
+          "vertices": 178,
+          "volume_m3": 0.023662139909354108,
+          "bounds_m": [
+            [
+              1.003,
+              -0.024,
+              1.003
+            ],
+            [
+              1.997,
+              0.00018159515740263533,
+              1.997
+            ]
+          ]
+        }
+      ]
+    },
+    "Joint": {
+      "file": "SM_URB_HarecroftScoredScreedJoint_002.obj",
+      "sha256": "83ddb0645cb690543486f90e8b3df35429c75d902b07965f6f4b7b441da1542e",
+      "triangles": 108,
+      "vertices": 72,
+      "components": [
+        {
+          "name": "horizontal_actual_joint_0",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 0.00011399999999999999,
+          "bounds_m": [
+            [
+              0.0,
+              -0.024,
+              0.0
+            ],
+            [
+              2.0,
+              -0.005,
+              0.003
+            ]
+          ]
+        },
+        {
+          "name": "horizontal_actual_joint_1",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 0.0002279999999999944,
+          "bounds_m": [
+            [
+              0.0,
+              -0.024,
+              0.997
+            ],
+            [
+              2.0,
+              -0.005,
+              1.003
+            ]
+          ]
+        },
+        {
+          "name": "horizontal_actual_joint_2",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 0.00011399999999998911,
+          "bounds_m": [
+            [
+              0.0,
+              -0.024,
+              1.997
+            ],
+            [
+              2.0,
+              -0.005,
+              2.0
+            ]
+          ]
+        },
+        {
+          "name": "vertical_actual_joint_0_0",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 5.6658000000000005e-05,
+          "bounds_m": [
+            [
+              0.0,
+              -0.024,
+              0.003
+            ],
+            [
+              0.003,
+              -0.005,
+              0.997
+            ]
+          ]
+        },
+        {
+          "name": "vertical_actual_joint_0_1",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 0.00011331599999999814,
+          "bounds_m": [
+            [
+              0.997,
+              -0.024,
+              0.003
+            ],
+            [
+              1.003,
+              -0.005,
+              0.997
+            ]
+          ]
+        },
+        {
+          "name": "vertical_actual_joint_0_2",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 5.6657999999998786e-05,
+          "bounds_m": [
+            [
+              1.997,
+              -0.024,
+              0.003
+            ],
+            [
+              2.0,
+              -0.005,
+              0.997
+            ]
+          ]
+        },
+        {
+          "name": "vertical_actual_joint_1_0",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 5.665800000000002e-05,
+          "bounds_m": [
+            [
+              0.0,
+              -0.024,
+              1.003
+            ],
+            [
+              0.003,
+              -0.005,
+              1.997
+            ]
+          ]
+        },
+        {
+          "name": "vertical_actual_joint_1_1",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 0.00011331599999999699,
+          "bounds_m": [
+            [
+              0.997,
+              -0.024,
+              1.003
+            ],
+            [
+              1.003,
+              -0.005,
+              1.997
+            ]
+          ]
+        },
+        {
+          "name": "vertical_actual_joint_1_2",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 5.6657999999998786e-05,
+          "bounds_m": [
+            [
+              1.997,
+              -0.024,
+              1.003
+            ],
+            [
+              2.0,
+              -0.005,
+              1.997
+            ]
+          ]
+        }
+      ]
+    },
+    "Far": {
+      "file": "SM_URB_HarecroftScoredScreedFar_002.obj",
+      "sha256": "b59e36755ccf49ab252a25e6958634c6b70da219f16474d4f6f11fb4fc4320c5",
+      "triangles": 448,
+      "vertices": 232,
+      "components": [
+        {
+          "name": "concrete_actual_piece_00_00",
+          "triangles": 112,
+          "vertices": 58,
+          "volume_m3": 0.023706113866666666,
+          "bounds_m": [
+            [
+              0.003,
+              -0.024,
+              0.003
+            ],
+            [
+              0.997,
+              0.0,
+              0.997
+            ]
+          ]
+        },
+        {
+          "name": "concrete_actual_piece_00_01",
+          "triangles": 112,
+          "vertices": 58,
+          "volume_m3": 0.023706113866666673,
+          "bounds_m": [
+            [
+              1.003,
+              -0.024,
+              0.003
+            ],
+            [
+              1.997,
+              0.0,
+              0.997
+            ]
+          ]
+        },
+        {
+          "name": "concrete_actual_piece_01_00",
+          "triangles": 112,
+          "vertices": 58,
+          "volume_m3": 0.02370611386666668,
+          "bounds_m": [
+            [
+              0.003,
+              -0.024,
+              1.003
+            ],
+            [
+              0.997,
+              0.0,
+              1.997
+            ]
+          ]
+        },
+        {
+          "name": "concrete_actual_piece_01_01",
+          "triangles": 112,
+          "vertices": 58,
+          "volume_m3": 0.023706113866666684,
+          "bounds_m": [
+            [
+              1.003,
+              -0.024,
+              1.003
+            ],
+            [
+              1.997,
+              0.0,
+              1.997
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "actual_source_height_relief_m": {
+    "Near": [
+      -0.001052669858576821,
+      0.00024262357616965436
+    ],
+    "Far": [
+      0.0,
+      0.0
+    ]
+  },
+  "prefab": "PF_URB_HarecroftScoredScreed_002.tscn",
+  "prefab_sha256": "892864dad8dce7afe82b128fcd7f6aa3852fea2bb9faeb8284bd6ba67b16e165",
+  "generation_seconds": 0.04105758899822831,
+  "preserved_original_failed_prefab_sha256": "75148877ac644caea634342e5f159dd8bcef319ec8d5433dbdfb9667c5f566c1"
+}

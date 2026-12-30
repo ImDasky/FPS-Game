@@ -1,0 +1,35 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="Finishmat"]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="Jointmat"]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="Slabmat"]
+[ext_resource type="Mesh" path="SM_URB_HarecroftScoredScreedNear_002.obj" id="Near"]
+[ext_resource type="Mesh" path="SM_URB_HarecroftScoredScreedFar_002.obj" id="Far"]
+[ext_resource type="Mesh" path="SM_URB_HarecroftScoredScreedJoint_002.obj" id="Joint"]
+[sub_resource type="BoxMesh" id="Slab"]
+size = Vector3(2,0.126,2)
+[sub_resource type="BoxShape3D" id="Nominal"]
+size = Vector3(2,0.15,2)
+[node name="HarecroftScoredScreed" type="Node3D"]
+metadata/id = "A-FLOOR-002"
+metadata/role = "Detached original 2m static modular floor, 0 nominal grade, .15m collision thickness. No live map change."
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near")
+material_override = ExtResource("Finishmat")
+visibility_range_end = 4.5
+[node name="Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far")
+material_override = ExtResource("Finishmat")
+visibility_range_begin = 4.5
+[node name="JointFill" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Joint")
+material_override = ExtResource("Jointmat")
+[node name="ActualSlab" type="MeshInstance3D" parent="."]
+position = Vector3(1,-0.087,1)
+mesh = SubResource("Slab")
+material_override = ExtResource("Slabmat")
+[node name="FloorContact" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="NominalWalkingSurface" type="CollisionShape3D" parent="FloorContact"]
+position = Vector3(1,-0.075,1)
+shape = SubResource("Nominal")
