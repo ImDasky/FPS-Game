@@ -66,7 +66,27 @@
       "planner": "work/map001/production/tools/coverage_first/compile_coverage.py",
       "latest_coverage_overlay": "work/map001/production/manifest/coverage-first-queue.json"
     },
-    "master_first_scope": "required before family-wide final acceptance; verified distinct provisional drafts may precede acceptance"
+    "master_first_scope": "required before family-wide final acceptance; verified distinct provisional drafts may precede acceptance",
+    "registry_normalization": {
+      "pilot": "work/map001/production/tools/coverage_first/registry_normalization_pilot/",
+      "current_expanded_authoritative": true,
+      "default_buckets": 64,
+      "actual_roundtrip_required": true,
+      "compatible_reader_modes": [
+        "expanded",
+        "verify-both",
+        "normalized-only"
+      ],
+      "normalize_only_with_pinned_exact_source": true,
+      "never_change_approval_state": true,
+      "measured_67_expanded_bytes": 523933,
+      "measured_67_normalized_bytes": 273681,
+      "measured_59_to_67_changed_shards_bytes": 164930,
+      "measured_77_expanded_bytes": 622252,
+      "measured_77_normalized_bytes": 325186,
+      "measured_67_to_77_changed_shards_bytes": 228259,
+      "adoption": "Keep expanded registry synchronized for existing readers; migrate only after current exact projection and explicit compatible readers; no net write saving claim until migration."
+    }
   },
   "storage": {
     "exact_unique_reusable_source": true,
