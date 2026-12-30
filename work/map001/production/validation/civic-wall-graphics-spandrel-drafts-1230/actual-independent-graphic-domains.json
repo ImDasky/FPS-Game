@@ -1,0 +1,51 @@
+{
+  "scope": "Registered horizontal joint/domain math + actual native importer alpha comparison, no GPU/optical or vertical rib claim",
+  "source_joint_rows_px": [
+    188,
+    480,
+    771,
+    1059,
+    1359,
+    1646,
+    1944
+  ],
+  "source_period_m": 2.1023159,
+  "domains": [
+    {
+      "slot": "L-ORIGINAL_GRAFFITI-002",
+      "actual_joint_margin_m": 0.05397821533203123,
+      "uv_domain_bounds": [
+        0.32486681854044863,
+        0.5427654405202244,
+        0.5151331814595513,
+        0.6378986219797756
+      ],
+      "exact_aspect": true,
+      "actual_distinct_alpha_pixel_changes": 37126,
+      "actual_opaque_alpha_iou_vs_prior": 0.195447467932083
+    },
+    {
+      "slot": "L-ORIGINAL_POSTER-002",
+      "actual_joint_margin_m": 0.029358868872070315,
+      "uv_domain_bounds": [
+        0.6419467274161795,
+        0.2483400129992692,
+        0.7180532725838206,
+        0.36249983075073083
+      ],
+      "exact_aspect": true,
+      "actual_distinct_alpha_pixel_changes": 21769,
+      "actual_opaque_alpha_iou_vs_prior": 0.944901006960516
+    }
+  ],
+  "checks": {
+    "L-ORIGINAL_GRAFFITI-002 horizontal joint margin >=25mm": true,
+    "L-ORIGINAL_GRAFFITI-002 metric source aspect/domain valid": true,
+    "L-ORIGINAL_GRAFFITI-002 actual imported alpha geometry differs substantially vs previous separate artwork": true,
+    "L-ORIGINAL_POSTER-002 horizontal joint margin >=25mm": true,
+    "L-ORIGINAL_POSTER-002 metric source aspect/domain valid": true,
+    "L-ORIGINAL_POSTER-002 actual imported alpha geometry differs substantially vs previous separate artwork": true
+  },
+  "pass_count": 6,
+  "count": 6
+}

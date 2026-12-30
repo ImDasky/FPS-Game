@@ -1,0 +1,936 @@
+{
+  "checks": [
+    {
+      "name": "Exact existing native Wood092 ShaderMaterial and resource shader",
+      "observed": [
+        "res://Map001/Props/C-TABLE-003/MAT_SellaWood.tres",
+        "res://Map001/Props/C-TABLE-003/MAT_SellaWood.gdshader"
+      ],
+      "pass": true
+    },
+    {
+      "name": "Actual four native wood face/cut role source links",
+      "observed": [
+        "res://Map001/Props/C-TABLE-003/textures/Wood092_Color.png",
+        "res://Map001/Props/C-TABLE-003/textures/Wood092_Roughness.png",
+        "res://Map001/Props/C-TABLE-003/textures/Wood092_NormalGL.png",
+        "res://Map001/Props/C-TABLE-003/textures/Sella_original_endcut.png"
+      ],
+      "pass": true
+    },
+    {
+      "name": "Exact original fitting native PBR atlas links",
+      "observed": "res://Map001/Props/C-TABLE-003/MAT_SellaFittings.tres",
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003 actual loaded PackedScene",
+      "observed": "res://Map001/Props/C-CABINET_WARDROBE-003/C-CABINET_WARDROBE-003.tscn",
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003 explicit native static collision layer/mask count",
+      "observed": 11,
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/FloorBase actual native box position/size",
+      "observed": [
+        "(0.0, 0.05, 0.0)",
+        "(0.88, 0.1, 0.35)"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/SideL actual native box position/size",
+      "observed": [
+        "(-0.443, 0.956, 0.0)",
+        "(0.022, 1.75, 0.35)"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/SideR actual native box position/size",
+      "observed": [
+        "(0.443, 0.956, 0.0)",
+        "(0.022, 1.75, 0.35)"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/BackPanel actual native box position/size",
+      "observed": [
+        "(0.0, 0.959, -0.171)",
+        "(0.87, 1.75, 0.016)"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Bench actual native box position/size",
+      "observed": [
+        "(0.0, 0.429, 0.009)",
+        "(0.88, 0.03, 0.36)"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Divider actual native box position/size",
+      "observed": [
+        "(0.176, 1.13, -0.002)",
+        "(0.023, 1.374, 0.34)"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Top actual native box position/size",
+      "observed": [
+        "(0.0, 1.83, 0.0)",
+        "(0.91, 0.03, 0.37)"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/HatShelf actual native box position/size",
+      "observed": [
+        "(-0.137, 1.604, 0.002)",
+        "(0.6, 0.025, 0.34)"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Cubbie0 actual native box position/size",
+      "observed": [
+        "(0.309, 0.786, 0.002)",
+        "(0.242, 0.022, 0.34)"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Cubbie1 actual native box position/size",
+      "observed": [
+        "(0.309, 1.145, 0.002)",
+        "(0.242, 0.022, 0.34)"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Cubbie2 actual native box position/size",
+      "observed": [
+        "(0.309, 1.504, 0.002)",
+        "(0.242, 0.022, 0.34)"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Near/fitting actual shared material and one role surface",
+      "observed": [
+        "res://Map001/Props/C-TABLE-003/MAT_SellaFittings.tres",
+        1
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Near/fitting exact actual source triangle count",
+      "observed": 1344,
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Near/fitting actual complete native finite UV/normal/tangent",
+      "observed": {
+        "nonfinite": 0,
+        "normal_bad": 0,
+        "tangents": 5008,
+        "verts": 1252
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Near/fitting actual mesh/UV nondegenerate",
+      "observed": {
+        "geom": 0,
+        "uv": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Near/fitting actual true original cut-end UV branch, no mixed-marker face",
+      "observed": {
+        "expected": 0,
+        "mixed": 0,
+        "observed": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Near/fitting native authored LOD switch/no extra role cull",
+      "observed": [
+        0.0,
+        6.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Near/wood actual shared material and one role surface",
+      "observed": [
+        "res://Map001/Props/C-TABLE-003/MAT_SellaWood.tres",
+        1
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Near/wood exact actual source triangle count",
+      "observed": 2240,
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Near/wood actual complete native finite UV/normal/tangent",
+      "observed": {
+        "nonfinite": 0,
+        "normal_bad": 0,
+        "tangents": 11136,
+        "verts": 2784
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Near/wood actual mesh/UV nondegenerate",
+      "observed": {
+        "geom": 0,
+        "uv": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Near/wood actual true original cut-end UV branch, no mixed-marker face",
+      "observed": {
+        "expected": 453,
+        "mixed": 0,
+        "observed": 453
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Near/wood native authored LOD switch/no extra role cull",
+      "observed": [
+        0.0,
+        6.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Near/ actual floor or wall datum ray seats",
+      "observed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Near/ actual wrong +5mm float control fails seat",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Near/ actual multiple usable shelf top surface datums",
+      "observed": [
+        0.0974999964237213,
+        0.444999992847443,
+        1.61749994754791,
+        1.84700000286102
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Near/ actual front open bay no phantom geometry",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Far/fitting actual shared material and one role surface",
+      "observed": [
+        "res://Map001/Props/C-TABLE-003/MAT_SellaFittings.tres",
+        1
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Far/fitting exact actual source triangle count",
+      "observed": 672,
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Far/fitting actual complete native finite UV/normal/tangent",
+      "observed": {
+        "nonfinite": 0,
+        "normal_bad": 0,
+        "tangents": 3192,
+        "verts": 798
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Far/fitting actual mesh/UV nondegenerate",
+      "observed": {
+        "geom": 0,
+        "uv": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Far/fitting actual true original cut-end UV branch, no mixed-marker face",
+      "observed": {
+        "expected": 0,
+        "mixed": 0,
+        "observed": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Far/fitting native authored LOD switch/no extra role cull",
+      "observed": [
+        6.0,
+        38.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Far/wood actual shared material and one role surface",
+      "observed": [
+        "res://Map001/Props/C-TABLE-003/MAT_SellaWood.tres",
+        1
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Far/wood exact actual source triangle count",
+      "observed": 1344,
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Far/wood actual complete native finite UV/normal/tangent",
+      "observed": {
+        "nonfinite": 0,
+        "normal_bad": 0,
+        "tangents": 7152,
+        "verts": 1788
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Far/wood actual mesh/UV nondegenerate",
+      "observed": {
+        "geom": 0,
+        "uv": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Far/wood actual true original cut-end UV branch, no mixed-marker face",
+      "observed": {
+        "expected": 331,
+        "mixed": 0,
+        "observed": 331
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Far/wood native authored LOD switch/no extra role cull",
+      "observed": [
+        6.0,
+        38.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Far/ actual floor or wall datum ray seats",
+      "observed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Far/ actual wrong +5mm float control fails seat",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Far/ actual multiple usable shelf top surface datums",
+      "observed": [
+        0.0974999964237213,
+        0.444999992847443,
+        1.61749994754791,
+        1.84700000286102
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003/Far/ actual front open bay no phantom geometry",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003 actual native Jolt open bay does not have solid rectangular blocker",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "name": "C-CABINET_WARDROBE-003 actual native Jolt top support proxy near authored top plane",
+      "observed": [
+        1.84500014781952,
+        1.847
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003 actual loaded PackedScene",
+      "observed": "res://Map001/Props/C-SHELVING-003/C-SHELVING-003.tscn",
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003 explicit native static collision layer/mask count",
+      "observed": 4,
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003/Tier0 actual native box position/size",
+      "observed": [
+        "(0.0, 0.23, 0.117)",
+        "(0.71, 0.025, 0.224)"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003/Tier1 actual native box position/size",
+      "observed": [
+        "(0.0, 0.61, 0.117)",
+        "(0.71, 0.025, 0.224)"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003/Rail0 actual native box position/size",
+      "observed": [
+        "(0.0, 0.186, 0.01)",
+        "(0.68, 0.084, 0.019)"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003/Rail1 actual native box position/size",
+      "observed": [
+        "(0.0, 0.566, 0.01)",
+        "(0.68, 0.084, 0.019)"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003/Near/wood actual shared material and one role surface",
+      "observed": [
+        "res://Map001/Props/C-TABLE-003/MAT_SellaWood.tres",
+        1
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003/Near/wood exact actual source triangle count",
+      "observed": 1120,
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003/Near/wood actual complete native finite UV/normal/tangent",
+      "observed": {
+        "nonfinite": 0,
+        "normal_bad": 0,
+        "tangents": 5648,
+        "verts": 1412
+      },
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003/Near/wood actual mesh/UV nondegenerate",
+      "observed": {
+        "geom": 0,
+        "uv": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003/Near/wood actual true original cut-end UV branch, no mixed-marker face",
+      "observed": {
+        "expected": 262,
+        "mixed": 0,
+        "observed": 262
+      },
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003/Near/wood native authored LOD switch/no extra role cull",
+      "observed": [
+        0.0,
+        5.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003/Near/ actual floor or wall datum ray seats",
+      "observed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003/Near/ actual wrong +5mm float control fails seat",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003/Near/ actual multiple usable shelf top surface datums",
+      "observed": [
+        0.243499994277954,
+        0.623499989509583
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003/Near/ actual front open bay no phantom geometry",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003/Far/wood actual shared material and one role surface",
+      "observed": [
+        "res://Map001/Props/C-TABLE-003/MAT_SellaWood.tres",
+        1
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003/Far/wood exact actual source triangle count",
+      "observed": 736,
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003/Far/wood actual complete native finite UV/normal/tangent",
+      "observed": {
+        "nonfinite": 0,
+        "normal_bad": 0,
+        "tangents": 4112,
+        "verts": 1028
+      },
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003/Far/wood actual mesh/UV nondegenerate",
+      "observed": {
+        "geom": 0,
+        "uv": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003/Far/wood actual true original cut-end UV branch, no mixed-marker face",
+      "observed": {
+        "expected": 214,
+        "mixed": 0,
+        "observed": 214
+      },
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003/Far/wood native authored LOD switch/no extra role cull",
+      "observed": [
+        5.0,
+        38.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003/Far/ actual floor or wall datum ray seats",
+      "observed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003/Far/ actual wrong +5mm float control fails seat",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003/Far/ actual multiple usable shelf top surface datums",
+      "observed": [
+        0.243499994277954,
+        0.623499989509583
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003/Far/ actual front open bay no phantom geometry",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003 actual native Jolt open bay does not have solid rectangular blocker",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-003 actual native Jolt top support proxy near authored top plane",
+      "observed": [
+        0.622499942779541,
+        0.6235
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004 actual loaded PackedScene",
+      "observed": "res://Map001/Props/C-SHELVING-004/C-SHELVING-004.tscn",
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004 explicit native static collision layer/mask count",
+      "observed": 7,
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/BackCornerPost actual native box position/size",
+      "observed": [
+        "(0.035, 0.796, 0.035)",
+        "(0.056, 1.59, 0.056)"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/XEdgePost actual native box position/size",
+      "observed": [
+        "(0.499, 0.796, 0.035)",
+        "(0.056, 1.59, 0.056)"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/ZEdgePost actual native box position/size",
+      "observed": [
+        "(0.035, 0.796, 0.499)",
+        "(0.056, 1.59, 0.056)"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/Fan0 actual native fan-board convex envelope points",
+      "observed": 28,
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/Fan1 actual native fan-board convex envelope points",
+      "observed": 28,
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/Fan2 actual native fan-board convex envelope points",
+      "observed": 28,
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/Fan3 actual native fan-board convex envelope points",
+      "observed": 28,
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/Near/wood actual shared material and one role surface",
+      "observed": [
+        "res://Map001/Props/C-TABLE-003/MAT_SellaWood.tres",
+        1
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/Near/wood exact actual source triangle count",
+      "observed": 2976,
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/Near/wood actual complete native finite UV/normal/tangent",
+      "observed": {
+        "nonfinite": 0,
+        "normal_bad": 0,
+        "tangents": 14392,
+        "verts": 3598
+      },
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/Near/wood actual mesh/UV nondegenerate",
+      "observed": {
+        "geom": 0,
+        "uv": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/Near/wood actual true original cut-end UV branch, no mixed-marker face",
+      "observed": {
+        "expected": 1360,
+        "mixed": 0,
+        "observed": 1360
+      },
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/Near/wood native authored LOD switch/no extra role cull",
+      "observed": [
+        0.0,
+        6.5
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/Near/ actual floor or wall datum ray seats",
+      "observed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/Near/ actual wrong +5mm float control fails seat",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/Near/ actual multiple usable shelf top surface datums",
+      "observed": [
+        0.144999995827675,
+        0.574000000953674,
+        1.00100004673004,
+        1.42799997329712
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/Near/ actual front open bay no phantom geometry",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/Far/wood actual shared material and one role surface",
+      "observed": [
+        "res://Map001/Props/C-TABLE-003/MAT_SellaWood.tres",
+        1
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/Far/wood exact actual source triangle count",
+      "observed": 1696,
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/Far/wood actual complete native finite UV/normal/tangent",
+      "observed": {
+        "nonfinite": 0,
+        "normal_bad": 0,
+        "tangents": 8720,
+        "verts": 2180
+      },
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/Far/wood actual mesh/UV nondegenerate",
+      "observed": {
+        "geom": 0,
+        "uv": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/Far/wood actual true original cut-end UV branch, no mixed-marker face",
+      "observed": {
+        "expected": 714,
+        "mixed": 0,
+        "observed": 714
+      },
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/Far/wood native authored LOD switch/no extra role cull",
+      "observed": [
+        6.5,
+        38.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/Far/ actual floor or wall datum ray seats",
+      "observed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/Far/ actual wrong +5mm float control fails seat",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/Far/ actual multiple usable shelf top surface datums",
+      "observed": [
+        0.144999995827675,
+        0.574000000953674,
+        1.00100004673004,
+        1.42799997329712
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004/Far/ actual front open bay no phantom geometry",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004 actual native Jolt open bay does not have solid rectangular blocker",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "name": "C-SHELVING-004 actual native Jolt top support proxy near authored top plane",
+      "observed": [
+        1.42700004577637,
+        1.428
+      ],
+      "pass": true
+    }
+  ],
+  "checks_failed": 0,
+  "checks_total": 109,
+  "engine": "4.8-stable (official)",
+  "results": [
+    {
+      "actual_cut_end_triangles": 0,
+      "bounds": [
+        "(-0.345, 1.333, -0.135)",
+        "(0.071, 1.359, -0.086)"
+      ],
+      "id": "C-CABINET_WARDROBE-003",
+      "lod": "Near",
+      "native_vertices": 1252,
+      "role": "fitting",
+      "source_cut_end_triangles": 0,
+      "surface_count": 1,
+      "triangles": 1344
+    },
+    {
+      "actual_cut_end_triangles": 453,
+      "bounds": [
+        "(-0.4595, 0.0, -0.1885)",
+        "(0.4595, 1.847, 0.192)"
+      ],
+      "id": "C-CABINET_WARDROBE-003",
+      "lod": "Near",
+      "native_vertices": 2784,
+      "role": "wood",
+      "source_cut_end_triangles": 453,
+      "surface_count": 1,
+      "triangles": 2240
+    },
+    {
+      "actual_cut_end_triangles": 0,
+      "bounds": [
+        "(-0.345, 1.333326, -0.135)",
+        "(0.071, 1.358674, -0.086)"
+      ],
+      "id": "C-CABINET_WARDROBE-003",
+      "lod": "Far",
+      "native_vertices": 798,
+      "role": "fitting",
+      "source_cut_end_triangles": 0,
+      "surface_count": 1,
+      "triangles": 672
+    },
+    {
+      "actual_cut_end_triangles": 331,
+      "bounds": [
+        "(-0.4595, 0.0, -0.1885)",
+        "(0.4595, 1.847, 0.192)"
+      ],
+      "id": "C-CABINET_WARDROBE-003",
+      "lod": "Far",
+      "native_vertices": 1788,
+      "role": "wood",
+      "source_cut_end_triangles": 331,
+      "surface_count": 1,
+      "triangles": 1344
+    },
+    {
+      "actual_cut_end_triangles": 262,
+      "bounds": [
+        "(-0.359, 0.05, 0.0)",
+        "(0.359, 0.637, 0.2385)"
+      ],
+      "id": "C-SHELVING-003",
+      "lod": "Near",
+      "native_vertices": 1412,
+      "role": "wood",
+      "source_cut_end_triangles": 262,
+      "surface_count": 1,
+      "triangles": 1120
+    },
+    {
+      "actual_cut_end_triangles": 214,
+      "bounds": [
+        "(-0.359, 0.05, 0.0)",
+        "(0.359, 0.637, 0.2385)"
+      ],
+      "id": "C-SHELVING-003",
+      "lod": "Far",
+      "native_vertices": 1028,
+      "role": "wood",
+      "source_cut_end_triangles": 214,
+      "surface_count": 1,
+      "triangles": 736
+    },
+    {
+      "actual_cut_end_triangles": 1360,
+      "bounds": [
+        "(0.006, 0.0, 0.006)",
+        "(0.55, 1.592, 0.55)"
+      ],
+      "id": "C-SHELVING-004",
+      "lod": "Near",
+      "native_vertices": 3598,
+      "role": "wood",
+      "source_cut_end_triangles": 1360,
+      "surface_count": 1,
+      "triangles": 2976
+    },
+    {
+      "actual_cut_end_triangles": 714,
+      "bounds": [
+        "(0.006, 0.0, 0.006)",
+        "(0.55, 1.592, 0.55)"
+      ],
+      "id": "C-SHELVING-004",
+      "lod": "Far",
+      "native_vertices": 2180,
+      "role": "wood",
+      "source_cut_end_triangles": 714,
+      "surface_count": 1,
+      "triangles": 1696
+    }
+  ],
+  "scope": "Actual Godot native source role mesh import/UV/datum/top/open bay and Jolt proxy checks only; no graphics or final visual acceptance."
+}

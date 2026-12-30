@@ -1,0 +1,87 @@
+[gd_scene load_steps=18 format=3]
+[ext_resource type="Material" path="../C-TABLE-003/MAT_SellaFittings.tres" id="m_fitting"]
+[ext_resource type="ArrayMesh" path="meshes/SM_SellaInspiredHawickHallTree_fitting_Near.obj" id="Near_fitting"]
+[ext_resource type="ArrayMesh" path="meshes/SM_SellaInspiredHawickHallTree_fitting_Far.obj" id="Far_fitting"]
+[ext_resource type="Material" path="../C-TABLE-003/MAT_SellaWood.tres" id="m_wood"]
+[ext_resource type="ArrayMesh" path="meshes/SM_SellaInspiredHawickHallTree_wood_Near.obj" id="Near_wood"]
+[ext_resource type="ArrayMesh" path="meshes/SM_SellaInspiredHawickHallTree_wood_Far.obj" id="Far_wood"]
+[sub_resource type="BoxShape3D" id="FloorBase"]
+size = Vector3(0.880000,0.100000,0.350000)
+[sub_resource type="BoxShape3D" id="SideL"]
+size = Vector3(0.022000,1.750000,0.350000)
+[sub_resource type="BoxShape3D" id="SideR"]
+size = Vector3(0.022000,1.750000,0.350000)
+[sub_resource type="BoxShape3D" id="BackPanel"]
+size = Vector3(0.870000,1.750000,0.016000)
+[sub_resource type="BoxShape3D" id="Bench"]
+size = Vector3(0.880000,0.030000,0.360000)
+[sub_resource type="BoxShape3D" id="Divider"]
+size = Vector3(0.023000,1.374000,0.340000)
+[sub_resource type="BoxShape3D" id="Top"]
+size = Vector3(0.910000,0.030000,0.370000)
+[sub_resource type="BoxShape3D" id="HatShelf"]
+size = Vector3(0.600000,0.025000,0.340000)
+[sub_resource type="BoxShape3D" id="Cubbie0"]
+size = Vector3(0.242000,0.022000,0.340000)
+[sub_resource type="BoxShape3D" id="Cubbie1"]
+size = Vector3(0.242000,0.022000,0.340000)
+[sub_resource type="BoxShape3D" id="Cubbie2"]
+size = Vector3(0.242000,0.022000,0.340000)
+[node name="SellaInspiredHawickHallTree" type="Node3D"]
+metadata/asset_id = "C-CABINET_WARDROBE-003"
+metadata/seat_mode = "floor"
+metadata/approval = "Source-first held draft; actual visuals/placement/performance and final acceptance not verified."
+[node name="Near_fitting" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near_fitting")
+material_override = ExtResource("m_fitting")
+visibility_range_end = 6.0
+[node name="Near_wood" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near_wood")
+material_override = ExtResource("m_wood")
+visibility_range_end = 6.0
+[node name="Far_fitting" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far_fitting")
+material_override = ExtResource("m_fitting")
+visibility_range_end = 38.0
+visibility_range_begin = 6.0
+[node name="Far_wood" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far_wood")
+material_override = ExtResource("m_wood")
+visibility_range_end = 38.0
+visibility_range_begin = 6.0
+[node name="StaticFurnitureProxy" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="FloorBase" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.000000,0.050000,0.000000)
+shape = SubResource("FloorBase")
+[node name="SideL" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(-0.443000,0.956000,0.000000)
+shape = SubResource("SideL")
+[node name="SideR" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.443000,0.956000,0.000000)
+shape = SubResource("SideR")
+[node name="BackPanel" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.000000,0.959000,-0.171000)
+shape = SubResource("BackPanel")
+[node name="Bench" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.000000,0.429000,0.009000)
+shape = SubResource("Bench")
+[node name="Divider" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.176000,1.130000,-0.002000)
+shape = SubResource("Divider")
+[node name="Top" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.000000,1.830000,0.000000)
+shape = SubResource("Top")
+[node name="HatShelf" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(-0.137000,1.604000,0.002000)
+shape = SubResource("HatShelf")
+[node name="Cubbie0" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.309000,0.786000,0.002000)
+shape = SubResource("Cubbie0")
+[node name="Cubbie1" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.309000,1.145000,0.002000)
+shape = SubResource("Cubbie1")
+[node name="Cubbie2" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.309000,1.504000,0.002000)
+shape = SubResource("Cubbie2")
