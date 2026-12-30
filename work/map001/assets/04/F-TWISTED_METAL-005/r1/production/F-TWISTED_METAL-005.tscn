@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="ArrayMesh" path="meshes/SM_URB_Karswell_Near.obj" id="near"]
+[ext_resource type="ArrayMesh" path="meshes/SM_URB_Karswell_Far.obj" id="far"]
+[ext_resource type="Material" path="materials/MAT_Karswell_WornPanel.tres" id="m"]
+[node name="Karswell_BowedDecorativeGrilleFragment" type="Node3D"]
+metadata/asset_id = "F-TWISTED_METAL-005"
+metadata/use = "Original fictional inert discarded architectural grille skin, no functioning vent or equipment. Static nonblocking visual-only source, no collider or gameplay."
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh=ExtResource("near")
+material_override=ExtResource("m")
+visibility_range_end=2.6
+[node name="Far" type="MeshInstance3D" parent="."]
+mesh=ExtResource("far")
+material_override=ExtResource("m")
+visibility_range_begin=2.6
+visibility_range_end=14.

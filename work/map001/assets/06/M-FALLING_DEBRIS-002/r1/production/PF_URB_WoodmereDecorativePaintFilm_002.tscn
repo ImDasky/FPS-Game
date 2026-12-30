@@ -1,0 +1,20 @@
+[gd_scene load_steps=9 format=3]
+[ext_resource type="Script" path="WoodmereFilm.gd" id="1"]
+[ext_resource type="ArrayMesh" path="SM_URB_WoodmereCurlRibbon_002.obj" id="2"]
+[ext_resource type="ArrayMesh" path="SM_URB_WoodmereTornCup_002.obj" id="3"]
+[ext_resource type="Shader" path="woodmere_matte_film.gdshader" id="4"]
+[ext_resource type="Texture2D" path="res://textures/TEX_URB_Plaster_Painted_001_BaseColor.png" id="base"]
+[ext_resource type="Texture2D" path="res://textures/TEX_URB_Plaster_Painted_001_Roughness.png" id="rough"]
+[ext_resource type="Texture2D" path="res://textures/TEX_URB_Plaster_Painted_001_NormalGL.png" id="normal"]
+[sub_resource type="ShaderMaterial" id="art"]
+shader=ExtResource("4")
+shader_parameter/plaster_base=ExtResource("base")
+shader_parameter/plaster_rough=ExtResource("rough")
+shader_parameter/plaster_normal=ExtResource("normal")
+[node name="WoodmereDecorativePaintFilm002" type="Node3D"]
+script=ExtResource("1")
+curved_mesh=ExtResource("2")
+lentil_mesh=ExtResource("3")
+art_template=SubResource("art")
+[node name="Flecks" type="Node3D" parent="."]
+visible=false

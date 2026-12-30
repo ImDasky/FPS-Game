@@ -1,0 +1,48 @@
+{
+  "scope": "Exact R1 vs R2 Far position and topology match despite coordinated donor UV changes; native collision scene bytes exactly unchanged. Near source BVH verifies same 30 actual contacts and 30 non-overlap per tier; initial original R1 angular failure remains preserved in R1 archive. More actual independent source-derived surface variation, no visual result inferred.",
+  "far_meshes": [
+    {
+      "mesh": "SM_RookeryCourt_coping_Far.obj",
+      "vertex_body_equal": true,
+      "triangle_index_equal": true,
+      "position_body_sha256": "df5af4a819cd7f8d0ecc0a39c04ebfcce934bf9f9c051ad0f27daa94aa682850",
+      "r1_file_sha256": "df042116dbfc3ef5fb9cd9f6b589193840f66511e25559467f2f6dd0b7c6852c",
+      "r2_file_sha256": "564ad55bf4eb2094a49219817d8ecc3c7bf89f9aca0c9d5b30ac22e1d6c1b1c0"
+    },
+    {
+      "mesh": "SM_RookeryCourt_mortar_Far.obj",
+      "vertex_body_equal": true,
+      "triangle_index_equal": true,
+      "position_body_sha256": "d81dc5d1533081e3ca29ecec7555763ac0c645d896d5adbafb95af6854ed4f02",
+      "r1_file_sha256": "40da689a1b818188d05e97bbd34b5929ab28eec2cb0c0fe0578932ba8271b5e3",
+      "r2_file_sha256": "40da689a1b818188d05e97bbd34b5929ab28eec2cb0c0fe0578932ba8271b5e3"
+    },
+    {
+      "mesh": "SM_RookeryCourt_stone_Far.obj",
+      "vertex_body_equal": true,
+      "triangle_index_equal": true,
+      "position_body_sha256": "4a27926d014980b843d77fa7412aead0c84d92fa826f3f9438f9875fb4caa1bd",
+      "r1_file_sha256": "9acfce1ae9f70f7cf868ff202cce7dc314e349714fa2a6fd59acd7e1bf74fd27",
+      "r2_file_sha256": "3dd53997afecc6607f5e9cdbf2a968e14a39c22d61528e42b0a21a36aad3d02b"
+    }
+  ],
+  "exact_native_scene_sha256": "bb29b9526424842245da8a26e1710df7fbf304c9982e76afb878630760e94243",
+  "native_scene_byte_identical": true,
+  "r1_source_height_geometry": {
+    "export_vertex_count": 2940,
+    "maximum_actual_source_reconstruction_error_m": 8.583891473198083e-08,
+    "vertices_displaced_more_than_10um": 1760,
+    "maximum_delta_m": 0.005802696202088877,
+    "mean_delta_m": 0.00030561902756345166
+  },
+  "r2_source_height_geometry": {
+    "export_vertex_count": 9030,
+    "maximum_actual_source_reconstruction_error_m": 8.393433837440754e-08,
+    "vertices_displaced_more_than_10um": 6902,
+    "maximum_delta_m": 0.01094359761806143,
+    "mean_delta_m": 0.001616348400585343
+  },
+  "ratio_mean_abs_delta": 5.288768874999977,
+  "status": "NATIVE_VERIFIED_OPTICS_BLOCKED_PLATFORM_OUTPUT_LIMIT",
+  "actual_visual_review": "UNPERFORMED: observed current Code Mode image output limit (image discarded); no visual review or screenshot created in R2 to route around limit."
+}

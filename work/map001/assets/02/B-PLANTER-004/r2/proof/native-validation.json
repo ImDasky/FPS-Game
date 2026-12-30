@@ -1,0 +1,762 @@
+{
+  "engine": {
+    "build": "official",
+    "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+    "hex": 264192,
+    "major": 4,
+    "minor": 8,
+    "patch": 0,
+    "status": "stable",
+    "string": "4.8-stable (official)",
+    "timestamp": 0
+  },
+  "failed": 0,
+  "gates": [
+    {
+      "name": "Actual original native prefab opens",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearstone native mesh exists",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearstone exact shared applicable PBR channels",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearstone correct native tier",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearstone exact transforms",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearstone true modeled scale bounds",
+      "observed": "[P: (-0.516133, 0.054, -0.512038), S: (1.027957, 0.317899, 1.025102)]",
+      "pass": true
+    },
+    {
+      "name": "Nearcoping native mesh exists",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearcoping exact shared applicable PBR channels",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearcoping correct native tier",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearcoping exact transforms",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearcoping true modeled scale bounds",
+      "observed": "[P: (-0.540797, 0.377, -0.53683), S: (1.076909, 0.08346, 1.07602)]",
+      "pass": true
+    },
+    {
+      "name": "Nearmortar native mesh exists",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearmortar exact shared applicable PBR channels",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearmortar correct native tier",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearmortar exact transforms",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Nearmortar true modeled scale bounds",
+      "observed": "[P: (-0.495928, 0.0, -0.495928), S: (0.991857, 0.412, 0.991857)]",
+      "pass": true
+    },
+    {
+      "name": "Farstone native mesh exists",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farstone exact shared applicable PBR channels",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farstone correct native tier",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farstone exact transforms",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farstone true modeled scale bounds",
+      "observed": "[P: (-0.513756, 0.054, -0.510926), S: (1.025076, 0.316, 1.022371)]",
+      "pass": true
+    },
+    {
+      "name": "Farcoping native mesh exists",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farcoping exact shared applicable PBR channels",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farcoping correct native tier",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farcoping exact transforms",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farcoping true modeled scale bounds",
+      "observed": "[P: (-0.537169, 0.377, -0.537752), S: (1.072667, 0.082, 1.073104)]",
+      "pass": true
+    },
+    {
+      "name": "Farmortar native mesh exists",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farmortar exact shared applicable PBR channels",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farmortar correct native tier",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farmortar exact transforms",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Farmortar true modeled scale bounds",
+      "observed": "[P: (-0.495928, 0.0, -0.494093), S: (0.991857, 0.412, 0.988186)]",
+      "pass": true
+    },
+    {
+      "name": "Exact native source triangles",
+      "observed": {
+        "Far": 3060,
+        "Near": 19348
+      },
+      "pass": true
+    },
+    {
+      "name": "Far reduction > 50%",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Three shape roles physical concave cavity",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual concave exported Far triangle shell Collision_mortar",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual concave exported Far triangle shell Collision_stone",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual concave exported Far triangle shell Collision_coping",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Static ornamental no other systems",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Visible actual empty interior floor, no hidden cap -0.19/-0.19",
+      "observed": "(-0.19, 0.082, -0.19)",
+      "pass": true
+    },
+    {
+      "name": "Visible actual empty interior floor, no hidden cap -0.19/0.0",
+      "observed": "(-0.19, 0.082, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "Visible actual empty interior floor, no hidden cap -0.19/0.19",
+      "observed": "(-0.19, 0.082, 0.19)",
+      "pass": true
+    },
+    {
+      "name": "Visible actual empty interior floor, no hidden cap 0.0/-0.19",
+      "observed": "(0.0, 0.082, -0.19)",
+      "pass": true
+    },
+    {
+      "name": "Visible actual empty interior floor, no hidden cap 0.0/0.0",
+      "observed": "(0.0, 0.082, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "Visible actual empty interior floor, no hidden cap 0.0/0.19",
+      "observed": "(0.0, 0.082, 0.19)",
+      "pass": true
+    },
+    {
+      "name": "Visible actual empty interior floor, no hidden cap 0.19/-0.19",
+      "observed": "(0.19, 0.082, -0.19)",
+      "pass": true
+    },
+    {
+      "name": "Visible actual empty interior floor, no hidden cap 0.19/0.0",
+      "observed": "(0.19, 0.082, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "Visible actual empty interior floor, no hidden cap 0.19/0.19",
+      "observed": "(0.19, 0.082, 0.19)",
+      "pass": true
+    },
+    {
+      "name": "Actual coping cap at high tier 0",
+      "observed": "(0.375543, 0.459, 0.19467)",
+      "pass": true
+    },
+    {
+      "name": "Actual individual outward stone face 0/0",
+      "observed": "(0.48524, 0.13, 0.160731)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed radial vertical joint 0/0",
+      "observed": "(0.495187, 0.13, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "Actual individual outward stone face 1/0",
+      "observed": "(0.412784, 0.29, 0.30407)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed radial vertical joint 1/0",
+      "observed": "(0.467588, 0.29, 0.157166)",
+      "pass": true
+    },
+    {
+      "name": "Actual horizontal bed joint recession 0",
+      "observed": "(0.438794, 0.212, 0.227457)",
+      "pass": true
+    },
+    {
+      "name": "Actual interior ring thickness no interior solid 0",
+      "observed": "(0.308647, 0.27, 0.159993)",
+      "pass": true
+    },
+    {
+      "name": "Outside physical planter footprint 0",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual coping cap at high tier 1",
+      "observed": "(0.192529, 0.459, 0.376645)",
+      "pass": true
+    },
+    {
+      "name": "Actual individual outward stone face 0/1",
+      "observed": "(0.300615, 0.13, 0.415664)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed radial vertical joint 0/1",
+      "observed": "(0.397692, 0.13, 0.295933)",
+      "pass": true
+    },
+    {
+      "name": "Actual individual outward stone face 1/1",
+      "observed": "(0.160386, 0.29, 0.486215)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed radial vertical joint 1/1",
+      "observed": "(0.288756, 0.29, 0.399994)",
+      "pass": true
+    },
+    {
+      "name": "Actual horizontal bed joint recession 1",
+      "observed": "(0.22508, 0.212, 0.440325)",
+      "pass": true
+    },
+    {
+      "name": "Actual interior ring thickness no interior solid 1",
+      "observed": "(0.158259, 0.27, 0.309602)",
+      "pass": true
+    },
+    {
+      "name": "Outside physical planter footprint 1",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual coping cap at high tier 2",
+      "observed": "(-0.063584, 0.459, 0.418194)",
+      "pass": true
+    },
+    {
+      "name": "Actual individual outward stone face 0/2",
+      "observed": "(0.003603, 0.13, 0.510738)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed radial vertical joint 0/2",
+      "observed": "(0.156246, 0.13, 0.46958)",
+      "pass": true
+    },
+    {
+      "name": "Actual individual outward stone face 1/2",
+      "observed": "(-0.155594, 0.29, 0.485154)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed radial vertical joint 1/2",
+      "observed": "(0.005912, 0.29, 0.493455)",
+      "pass": true
+    },
+    {
+      "name": "Actual horizontal bed joint recession 2",
+      "observed": "(-0.074361, 0.212, 0.489073)",
+      "pass": true
+    },
+    {
+      "name": "Actual interior ring thickness no interior solid 2",
+      "observed": "(-0.052226, 0.27, 0.343491)",
+      "pass": true
+    },
+    {
+      "name": "Outside physical planter footprint 2",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual coping cap at high tier 3",
+      "observed": "(-0.300636, 0.459, 0.297568)",
+      "pass": true
+    },
+    {
+      "name": "Actual individual outward stone face 0/3",
+      "observed": "(-0.300392, 0.13, 0.411565)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed radial vertical joint 0/3",
+      "observed": "(-0.149606, 0.13, 0.471737)",
+      "pass": true
+    },
+    {
+      "name": "Actual individual outward stone face 1/3",
+      "observed": "(-0.41534, 0.29, 0.297454)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed radial vertical joint 1/3",
+      "observed": "(-0.291704, 0.29, 0.397839)",
+      "pass": true
+    },
+    {
+      "name": "Actual horizontal bed joint recession 3",
+      "observed": "(-0.351312, 0.212, 0.347727)",
+      "pass": true
+    },
+    {
+      "name": "Actual interior ring thickness no interior solid 3",
+      "observed": "(-0.247011, 0.27, 0.24449)",
+      "pass": true
+    },
+    {
+      "name": "Outside physical planter footprint 3",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual coping cap at high tier 4",
+      "observed": "(-0.41799, 0.459, 0.06491)",
+      "pass": true
+    },
+    {
+      "name": "Actual individual outward stone face 0/4",
+      "observed": "(-0.487922, 0.13, 0.155463)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed radial vertical joint 0/4",
+      "observed": "(-0.404342, 0.13, 0.286779)",
+      "pass": true
+    },
+    {
+      "name": "Actual individual outward stone face 1/4",
+      "observed": "(-0.512994, 0.29, 0.000208)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed radial vertical joint 1/4",
+      "observed": "(-0.470549, 0.29, 0.148074)",
+      "pass": true
+    },
+    {
+      "name": "Actual horizontal bed joint recession 4",
+      "observed": "(-0.488515, 0.212, 0.075862)",
+      "pass": true
+    },
+    {
+      "name": "Actual interior ring thickness no interior solid 4",
+      "observed": "(-0.343627, 0.27, 0.053362)",
+      "pass": true
+    },
+    {
+      "name": "Outside physical planter footprint 4",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual coping cap at high tier 5",
+      "observed": "(-0.37823, 0.459, -0.189397)",
+      "pass": true
+    },
+    {
+      "name": "Actual individual outward stone face 0/5",
+      "observed": "(-0.488429, 0.13, -0.155624)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed radial vertical joint 0/5",
+      "observed": "(-0.495187, 0.13, 0.0)",
+      "pass": true
+    },
+    {
+      "name": "Actual individual outward stone face 1/5",
+      "observed": "(-0.415413, 0.29, -0.297664)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed radial vertical joint 1/5",
+      "observed": "(-0.470828, 0.29, -0.147742)",
+      "pass": true
+    },
+    {
+      "name": "Actual horizontal bed joint recession 5",
+      "observed": "(-0.442363, 0.212, -0.221511)",
+      "pass": true
+    },
+    {
+      "name": "Actual interior ring thickness no interior solid 5",
+      "observed": "(-0.310735, 0.27, -0.155599)",
+      "pass": true
+    },
+    {
+      "name": "Outside physical planter footprint 5",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual coping cap at high tier 6",
+      "observed": "(-0.191547, 0.459, -0.377146)",
+      "pass": true
+    },
+    {
+      "name": "Actual individual outward stone face 0/6",
+      "observed": "(-0.300625, 0.13, -0.411884)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed radial vertical joint 0/6",
+      "observed": "(-0.403531, 0.13, -0.286204)",
+      "pass": true
+    },
+    {
+      "name": "Actual individual outward stone face 1/6",
+      "observed": "(-0.155263, 0.29, -0.485213)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed radial vertical joint 1/6",
+      "observed": "(-0.291217, 0.29, -0.398269)",
+      "pass": true
+    },
+    {
+      "name": "Actual horizontal bed joint recession 6",
+      "observed": "(-0.223891, 0.212, -0.44083)",
+      "pass": true
+    },
+    {
+      "name": "Actual interior ring thickness no interior solid 6",
+      "observed": "(-0.157339, 0.27, -0.309793)",
+      "pass": true
+    },
+    {
+      "name": "Outside physical planter footprint 6",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual coping cap at high tier 7",
+      "observed": "(0.068757, 0.459, -0.417375)",
+      "pass": true
+    },
+    {
+      "name": "Actual individual outward stone face 0/7",
+      "observed": "(0.003598, 0.13, -0.510104)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed radial vertical joint 0/7",
+      "observed": "(-0.149792, 0.13, -0.472323)",
+      "pass": true
+    },
+    {
+      "name": "Actual individual outward stone face 1/7",
+      "observed": "(0.160013, 0.29, -0.486158)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed radial vertical joint 1/7",
+      "observed": "(0.00591, 0.29, -0.493254)",
+      "pass": true
+    },
+    {
+      "name": "Actual horizontal bed joint recession 7",
+      "observed": "(0.080341, 0.212, -0.487695)",
+      "pass": true
+    },
+    {
+      "name": "Actual interior ring thickness no interior solid 7",
+      "observed": "(0.056521, 0.27, -0.343101)",
+      "pass": true
+    },
+    {
+      "name": "Outside physical planter footprint 7",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual coping cap at high tier 8",
+      "observed": "(0.297568, 0.459, -0.300636)",
+      "pass": true
+    },
+    {
+      "name": "Actual individual outward stone face 0/8",
+      "observed": "(0.30048, 0.13, -0.415476)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed radial vertical joint 0/8",
+      "observed": "(0.15644, 0.13, -0.470163)",
+      "pass": true
+    },
+    {
+      "name": "Actual individual outward stone face 1/8",
+      "observed": "(0.412779, 0.29, -0.304225)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed radial vertical joint 1/8",
+      "observed": "(0.288268, 0.29, -0.400425)",
+      "pass": true
+    },
+    {
+      "name": "Actual horizontal bed joint recession 8",
+      "observed": "(0.347975, 0.212, -0.351563)",
+      "pass": true
+    },
+    {
+      "name": "Actual interior ring thickness no interior solid 8",
+      "observed": "(0.244539, 0.27, -0.247061)",
+      "pass": true
+    },
+    {
+      "name": "Outside physical planter footprint 8",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Actual coping cap at high tier 9",
+      "observed": "(0.41759, 0.459, -0.067433)",
+      "pass": true
+    },
+    {
+      "name": "Actual individual outward stone face 0/9",
+      "observed": "(0.485898, 0.13, -0.160949)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed radial vertical joint 0/9",
+      "observed": "(0.396894, 0.13, -0.295339)",
+      "pass": true
+    },
+    {
+      "name": "Actual individual outward stone face 1/9",
+      "observed": "(0.510173, 0.29, 0.000207)",
+      "pass": true
+    },
+    {
+      "name": "Actual recessed radial vertical joint 1/9",
+      "observed": "(0.467866, 0.29, -0.156837)",
+      "pass": true
+    },
+    {
+      "name": "Actual horizontal bed joint recession 9",
+      "observed": "(0.488253, 0.212, -0.078844)",
+      "pass": true
+    },
+    {
+      "name": "Actual interior ring thickness no interior solid 9",
+      "observed": "(0.342973, 0.27, -0.055384)",
+      "pass": true
+    },
+    {
+      "name": "Outside physical planter footprint 9",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Original exact D-SIDEWALK-003 script by hash",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "name": "Original threshold compiles",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "Original exact Near threshold 4700 triangles",
+      "observed": 4700,
+      "pass": true
+    },
+    {
+      "name": "Actual original grade under solid detached base 0",
+      "observed": "(0.304304, -0.0, 0.059155)",
+      "pass": true
+    },
+    {
+      "name": "Actual original grade under solid detached base 1",
+      "observed": "(0.258502, -0.0, 0.171104)",
+      "pass": true
+    },
+    {
+      "name": "Actual original grade under solid detached base 2",
+      "observed": "(0.173346, -0.0, 0.257004)",
+      "pass": true
+    },
+    {
+      "name": "Actual original grade under solid detached base 3",
+      "observed": "(0.0618, -0.0, 0.303777)",
+      "pass": true
+    },
+    {
+      "name": "Actual original grade under solid detached base 4",
+      "observed": "(-0.059155, -0.0, 0.304304)",
+      "pass": true
+    },
+    {
+      "name": "Actual original grade under solid detached base 5",
+      "observed": "(-0.171104, -0.0, 0.258502)",
+      "pass": true
+    },
+    {
+      "name": "Actual original grade under solid detached base 6",
+      "observed": "(-0.257004, -0.0, 0.173346)",
+      "pass": true
+    },
+    {
+      "name": "Actual original grade under solid detached base 7",
+      "observed": "(-0.303778, -0.0, 0.0618)",
+      "pass": true
+    },
+    {
+      "name": "Actual original grade under solid detached base 8",
+      "observed": "(-0.304304, -0.0, -0.059155)",
+      "pass": true
+    },
+    {
+      "name": "Actual original grade under solid detached base 9",
+      "observed": "(-0.258502, -0.0, -0.171104)",
+      "pass": true
+    },
+    {
+      "name": "Actual original grade under solid detached base 10",
+      "observed": "(-0.173346, -0.0, -0.257004)",
+      "pass": true
+    },
+    {
+      "name": "Actual original grade under solid detached base 11",
+      "observed": "(-0.0618, -0.0, -0.303777)",
+      "pass": true
+    },
+    {
+      "name": "Actual original grade under solid detached base 12",
+      "observed": "(0.059155, -0.0, -0.304304)",
+      "pass": true
+    },
+    {
+      "name": "Actual original grade under solid detached base 13",
+      "observed": "(0.171104, -0.0, -0.258502)",
+      "pass": true
+    },
+    {
+      "name": "Actual original grade under solid detached base 14",
+      "observed": "(0.257004, -0.0, -0.173346)",
+      "pass": true
+    },
+    {
+      "name": "Actual original grade under solid detached base 15",
+      "observed": "(0.303778, -0.0, -0.0618)",
+      "pass": true
+    },
+    {
+      "name": "Broad base receives at least twelve of 16 actual direct support samples",
+      "observed": 16,
+      "pass": true
+    },
+    {
+      "name": "Deliberately lifted 25mm original ground gap",
+      "observed": "(0.304304, -0.025, 0.059155)",
+      "pass": true
+    }
+  ],
+  "passed": 148,
+  "scope": "Original static decorative unplanted masonry ring planter; actual tier meshes, exact registered material refs, true inner cavity, physical joints, original D-SIDEWALK-003 grade by source hash. No performance/GPU claim.",
+  "total": 148
+}

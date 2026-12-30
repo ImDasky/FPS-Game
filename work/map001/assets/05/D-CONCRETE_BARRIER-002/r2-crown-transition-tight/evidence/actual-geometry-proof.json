@@ -1,0 +1,191 @@
+{
+  "scope": "Independent actual native meshes and original registered sidewalk source triangles; actual solid art, physical height delta and end seam, not real protective engineering or native GPU/performance.",
+  "status": "PASS",
+  "actual_mesh": {
+    "Near": {
+      "source_triangles": 8318,
+      "actual_welded_mesh_manifold": true,
+      "minimum_double_area_m2": 3.8500021934506634e-05,
+      "UVs": {
+        "TEXCOORD_0": [
+          1.9642989975920955e-05,
+          0
+        ],
+        "TEXCOORD_1": [
+          1.7754316644413848e-05,
+          0
+        ]
+      },
+      "terminal_pair_identical": true,
+      "actual_terminal_profile_stations": 57
+    },
+    "Far": {
+      "source_triangles": 3302,
+      "actual_welded_mesh_manifold": true,
+      "minimum_double_area_m2": 3.8500021934506634e-05,
+      "UVs": {
+        "TEXCOORD_0": [
+          1.9642989975920955e-05,
+          0
+        ],
+        "TEXCOORD_1": [
+          1.806216649047343e-05,
+          0
+        ]
+      },
+      "terminal_pair_identical": true,
+      "actual_terminal_profile_stations": 57
+    }
+  },
+  "actual_shape": {
+    "Near": {
+      "actual_fluted_side_depth_mm_minmax": [
+        20.279999999999994,
+        23.281429999999993
+      ],
+      "actual_flute_stations": 18,
+      "height_relief_ray_comparison_count_unchanged_lower_face_only": 630,
+      "physical_relief_vs_flat_control_mm_percentiles_50_95_99_max": [
+        0.7978700000000061,
+        2.012096499999999,
+        2.719589999999994,
+        3.8577799999999773
+      ]
+    },
+    "Far": {
+      "actual_fluted_side_depth_mm_minmax": [
+        20.245189999999997,
+        22.067030000000017
+      ],
+      "actual_flute_stations": 18,
+      "height_relief_ray_comparison_count_unchanged_lower_face_only": 630,
+      "physical_relief_vs_flat_control_mm_percentiles_50_95_99_max": [
+        0.2829699999999935,
+        1.1133559999999931,
+        1.338449999999991,
+        1.5842100000000026
+      ]
+    }
+  },
+  "actual_receiving_pairs": {
+    "Near_Near": {
+      "actual_stock_pose_contacts": 273,
+      "actual_signed_base_seat_mm_minmax": [
+        -1.4742520521685702,
+        -0.27583799795653785
+      ],
+      "deliberately_lifted_15mm_clearance_min_mm": 13.52574794783143
+    },
+    "Near_Far": {
+      "actual_stock_pose_contacts": 273,
+      "actual_signed_base_seat_mm_minmax": [
+        -1.4742520521685702,
+        -0.27583799795653785
+      ],
+      "deliberately_lifted_15mm_clearance_min_mm": 13.52574794783143
+    },
+    "Far_Near": {
+      "actual_stock_pose_contacts": 273,
+      "actual_signed_base_seat_mm_minmax": [
+        -1.4725522584298627,
+        -0.3009030414522912
+      ],
+      "deliberately_lifted_15mm_clearance_min_mm": 13.527447741570137
+    },
+    "Far_Far": {
+      "actual_stock_pose_contacts": 273,
+      "actual_signed_base_seat_mm_minmax": [
+        -1.4725522584298627,
+        -0.3009030414522912
+      ],
+      "deliberately_lifted_15mm_clearance_min_mm": 13.527447741570137
+    }
+  },
+  "matched_terminal_profile_count": 57,
+  "actual_macro_transition_comparison": {
+    "gated_scope": "Actual side cross-section rays through prior/revised shoulder; same geometric samples, 3mm Gaussian separates macro variation from real retained displacement. Not a visual acceptance by itself.",
+    "actual_profile_count": 6,
+    "profiles": [
+      {
+        "side": -1,
+        "longitudinal_position": -0.205,
+        "R1": {
+          "actual_macro_curvature_95": 77.91651188241025,
+          "actual_macro_gradient_change_95": 0.07479760413939544
+        },
+        "R2": {
+          "actual_macro_curvature_95": 70.71368888700385,
+          "actual_macro_gradient_change_95": 0.0724706855491661
+        }
+      },
+      {
+        "side": -1,
+        "longitudinal_position": -0.5,
+        "R1": {
+          "actual_macro_curvature_95": 79.0010651897503,
+          "actual_macro_gradient_change_95": 0.07594056854842461
+        },
+        "R2": {
+          "actual_macro_curvature_95": 99.95308238084267,
+          "actual_macro_gradient_change_95": 0.10050632589562622
+        }
+      },
+      {
+        "side": -1,
+        "longitudinal_position": -0.795,
+        "R1": {
+          "actual_macro_curvature_95": 77.19532123368103,
+          "actual_macro_gradient_change_95": 0.07236023910054283
+        },
+        "R2": {
+          "actual_macro_curvature_95": 105.92716099143456,
+          "actual_macro_gradient_change_95": 0.10551971452295415
+        }
+      },
+      {
+        "side": 1,
+        "longitudinal_position": -0.205,
+        "R1": {
+          "actual_macro_curvature_95": 86.30924427544775,
+          "actual_macro_gradient_change_95": 0.08586690656472484
+        },
+        "R2": {
+          "actual_macro_curvature_95": 71.81383715152373,
+          "actual_macro_gradient_change_95": 0.07320090867626235
+        }
+      },
+      {
+        "side": 1,
+        "longitudinal_position": -0.5,
+        "R1": {
+          "actual_macro_curvature_95": 73.88011110553089,
+          "actual_macro_gradient_change_95": 0.0738801021244079
+        },
+        "R2": {
+          "actual_macro_curvature_95": 97.23388073736307,
+          "actual_macro_gradient_change_95": 0.097896708529732
+        }
+      },
+      {
+        "side": 1,
+        "longitudinal_position": -0.795,
+        "R1": {
+          "actual_macro_curvature_95": 76.13727677726692,
+          "actual_macro_gradient_change_95": 0.07897511459770819
+        },
+        "R2": {
+          "actual_macro_curvature_95": 98.5464344488775,
+          "actual_macro_gradient_change_95": 0.10496206326180937
+        }
+      }
+    ],
+    "actual_macro_curvature_95_median_R1": 77.55591655804564,
+    "actual_macro_curvature_95_median_R2": 97.89015759312028,
+    "actual_macro_gradient_change_95_median_R1": 0.07536908634391003,
+    "actual_macro_gradient_change_95_median_R2": 0.09920151721267911,
+    "actual_R1_R2_terminal_ray_count": 236,
+    "actual_R1_R2_terminal_ray_max_difference_mm": 0.06628000000000189,
+    "actual_R1_profile_original_points_contained": 41
+  },
+  "failures": []
+}

@@ -1,0 +1,20 @@
+from pathlib import Path
+import sys,json,hashlib,zipfile
+r,p,w=map(lambda p:Path(p).resolve(),sys.argv[1:4]);sha=lambda b:hashlib.sha256(b).hexdigest();first=json.loads((w/'source-first-custody.json').read_text())
+reg={'asset_id':'D-GATE-002','name':'Alderwick Open Civic Portal','status':'REVISION_REQUIRED','map':'Urban Conflict 001','category':'D, decorative entry portal only','actual_inert_nonfunctional':True,'source_archive':first,'actual_source':'source/Alderwick-Editable.blend','native_source_exports':['production/Alderwick-Near.glb','production/Alderwick-Far.glb'],'native_triangles':[7908,2226],'native_lod_transition_m':18,'native_prefab':'production/PF_URB_AlderwickOpenCivicPortal.tscn','actual_receiver_fixture':'production/PF_Map001_AlderwickActualStockFixture.tscn','material_sources':'Existing exact Concrete040 photo concrete, true original licensed CorrugatedSteel009 steel scan residual; no measured product or real installation claim. All donor files externally pinned.','actual_source_geometry':'physically formed stationary decorative open arch and medallion, podiums planted on exact original receiver, visual aperture no doors or locks; post static collider art only.','whole_art_decision':'REVIEW HOLD: crest knot-like and dark metal wood-like directional streaks. Clear open static geometry and stock fit scope supports; no whole approval.','producer':'05 world','independent_reviewer':'01 architecture','actual_review_files':['evidence/final-review.md','evidence/independent-optical-review.txt'],'actual_native_proof':['evidence/actual-geometry-proof.json','evidence/host-1.json','evidence/host-2.json'],'previews':'previews/camera-register.json','visual_score':None,'integrated':False,'same_inventory_count':True};(r/'registry-candidate.json').write_text(json.dumps(reg,indent=2)+'\n')
+native=[]
+for f in sorted((w/'actual-restored-native-hosts').rglob('alderwick-native.json')):
+ q=json.loads(f.read_text());assert q['checks']==446 and q['status']=='PASS'and not q['failures'];native.append({'actual_native_source_report_sha256':sha(f.read_bytes()),'checks':q['checks'],'grounded_ticks':sum(x['grounded']for x in q['actual_original_controller'])})
+assert len(native)==2
+cust={'source_first':first,'actual_native_restored_hosts':native,'restored_actual_source_reopen_log_sha256':sha((w/'actual-restored-source-reopen.log').read_bytes()),'restored_actual_source_geometry_log':(w/'actual-restored-geometry.log').read_text().strip(),'original_stock_source_dependencies_unchanged':True};(r/'evidence/fresh-source-first-restoration.json').write_text(json.dumps(cust,indent=2)+'\n')
+old=set()
+with zipfile.ZipFile(p/first['name'])as z:
+ for n in z.namelist():
+  f=r/n
+  if f.is_file()and f.read_bytes()==z.read(n):old.add(n)
+files=[f for f in sorted(r.rglob('*'))if f.is_file()and not any(k in ['textures','__pycache__']for k in f.relative_to(r).parts)and f.suffix not in ['.pyc','.blend1']and f.relative_to(r).as_posix()not in old and f.name!='optical-delta-members.json'];m=r/'evidence/optical-delta-members.json';m.write_text(json.dumps({'scope':'Only unique new actual visual evidence, review and fresh source restoration proof after initial source-first backup. No duplicated geometry or donor bodies.','members':[{'path':f.relative_to(r).as_posix(),'bytes':f.stat().st_size,'sha256':sha(f.read_bytes())}for f in files]},indent=2)+'\n');files.append(m)
+zpath=p/'Map001-Alderwick-D-GATE-002-Actual-Unique-Optical-Delta.zip';pic=p/'D-GATE-002-Alderwick-R1-Actual-Source-Review.jpg'
+with zipfile.ZipFile(zpath,'w',zipfile.ZIP_LZMA)as z:
+ for f in files:z.write(f,str(f.relative_to(r)))
+with zipfile.ZipFile(zpath)as z:assert z.testzip()is None and all(z.read(str(f.relative_to(r)))==f.read_bytes()for f in files)
+print('actual total',first['bytes']+zpath.stat().st_size,'delta',zpath.stat().st_size,'preview',pic.stat().st_size,'members',len(files),sha(zpath.read_bytes()),sha(pic.read_bytes()));assert first['bytes']+zpath.stat().st_size<=1000000 and pic.stat().st_size<=350000

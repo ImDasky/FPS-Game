@@ -1,0 +1,42 @@
+{
+  "scope": "Actual native unchanged mesh/material reference comparison, identical cameras/R1 lighting/exposure in CPU. One authored color tint/roughness scalar change to original wood receiver. Fixed source crop color stats are descriptive display-encoding metrics, not photometric or art score.",
+  "images": {
+    "Eye": {
+      "same_camera_and_key_and_exposure": true,
+      "original_sha256": "be41188f4f6f1dcdfbbafa41755ead507f3eeafc82675478cba832d28feb8860",
+      "muted_sha256": "c47e5f604552d935b5ad0bc99dd1b2ce7fd9c0257756539bfb8b02e09ddd9c69",
+      "difference_gt12pixels_pct": 7.047008547008547
+    },
+    "SeatEye": {
+      "same_camera_and_key_and_exposure": true,
+      "original_sha256": "6a7179e3b4aa8ca5972a103ac7581e4d128c0035c764ad3ba712450aa7bb63d1",
+      "muted_sha256": "92479b19e6b04f0d0d7fd305631dfd42c3f921627b19ee5da90c0a62d4a6a006",
+      "difference_gt12pixels_pct": 47.03052503052503
+    },
+    "SlatEye": {
+      "same_camera_and_key_and_exposure": true,
+      "original_sha256": "63788fda7541abbb281174e5bb6334911e96f07a1f2d99b62351ad868041fde8",
+      "muted_sha256": "74644b66880068271e191fee030c3fe84203f54f6cc09e4243677f176adda2bb",
+      "difference_gt12pixels_pct": 73.52899877899878,
+      "R1_slat_roi_median_HSV_saturation": 0.6222222222222222,
+      "R1_slat_roi_median_sRGB": [
+        0.3568627450980392,
+        0.21568627450980393,
+        0.13333333333333333
+      ],
+      "R1.1_slat_roi_median_HSV_saturation": 0.4444444444444444,
+      "R1.1_slat_roi_median_sRGB": [
+        0.2823529411764706,
+        0.21568627450980393,
+        0.1568627450980392
+      ],
+      "fixed_crop_pixel_bounds_xyxy": [
+        215,
+        126,
+        465,
+        158
+      ]
+    }
+  },
+  "review": "Muter brown R1.1 preferred for restrained palette, remaining fresh/uniform finish and inherited bright old glass still held. Reverse same gray inspection R1 confirms earlier diagonal shadows physically flip sides. No whole visual pass."
+}
