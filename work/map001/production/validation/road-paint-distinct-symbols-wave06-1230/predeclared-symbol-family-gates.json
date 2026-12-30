@@ -1,0 +1,153 @@
+{
+  "scope": "Predeclared native and source analytic symbol drafts, not visuals",
+  "slot_definitions": [
+    {
+      "asset_id": "L-ROAD_MARKING-003",
+      "name": "ParkingBayCorners",
+      "kind": 2,
+      "role": "Original pair of open pavement bay end brackets. Two disconnected L corners only, not full parking bay or traffic regulation; neutral white fictional wayfinding."
+    },
+    {
+      "asset_id": "L-ROAD_MARKING-004",
+      "name": "LoadingZoneHatch",
+      "kind": 3,
+      "role": "Original boxed five diagonal hatch lines on pavement. Decorative fictional loading-area marking, no actual regulation or interactive zone."
+    },
+    {
+      "asset_id": "L-ROAD_MARKING-005",
+      "name": "CycleWaymark",
+      "kind": 4,
+      "role": "Original side silhouette bike waymark with two tire-ring outlines and connected original frame segments. Decorative fictional pedestrian/cycle orientation only."
+    }
+  ],
+  "source_conditions": [
+    "Original shared shader vertex and Old crossing/arrow math byte exact; fragment material arithmetic after shape selector byte exact; exact existing stock bodies and importer parameter sets; no live changes.",
+    "Independent 2mm lattice hard contour area, connectedness, role probes and pairwise IoU; 2mm feather occupancy retained.",
+    "3 actual rigid placements each; actual 32 stock mesh identities/LOD/relative poses and all vertex projected coords within 10um; each shape has positive and negative off-center role probes; +8m fixed-world negative and rotated asymmetric projection; scale rejects and actual original materials restore.",
+    "Actual 4 decoded source texture mip0 and Godot native maps byte match after RGB8 and 10mips; same source importer canonical parameters (normal autodetect old original)."
+  ],
+  "shape_gates": {
+    "parking": {
+      "area_m2": [
+        0.138,
+        0.143
+      ],
+      "components": 2,
+      "positive": [
+        [
+          0.95,
+          -0.55
+        ],
+        [
+          0.7,
+          -0.805
+        ],
+        [
+          -0.95,
+          -0.55
+        ],
+        [
+          -0.7,
+          -0.805
+        ]
+      ],
+      "negative": [
+        [
+          0,
+          0
+        ],
+        [
+          0.95,
+          0.55
+        ],
+        [
+          0.5,
+          -0.805
+        ]
+      ]
+    },
+    "hatch": {
+      "area_m2": [
+        0.8,
+        1.15
+      ],
+      "components": 1,
+      "positive": [
+        [
+          0,
+          0
+        ],
+        [
+          0.9,
+          0
+        ],
+        [
+          0.45,
+          0
+        ],
+        [
+          -0.45,
+          0
+        ]
+      ],
+      "negative": [
+        [
+          0.225,
+          0
+        ],
+        [
+          1.04,
+          0
+        ],
+        [
+          0,
+          1.0
+        ]
+      ]
+    },
+    "cycle": {
+      "area_m2": [
+        0.2,
+        0.5
+      ],
+      "components": 1,
+      "positive": [
+        [
+          -0.48,
+          0.06
+        ],
+        [
+          0.48,
+          -0.42
+        ],
+        [
+          -0.02,
+          -0.18
+        ],
+        [
+          -0.18,
+          0.27
+        ],
+        [
+          0.3,
+          0.39
+        ]
+      ],
+      "negative": [
+        [
+          -0.48,
+          -0.31
+        ],
+        [
+          0.48,
+          -0.31
+        ],
+        [
+          0,
+          0.65
+        ]
+      ]
+    }
+  },
+  "pairwise_max_IoU": 0.45
+}
