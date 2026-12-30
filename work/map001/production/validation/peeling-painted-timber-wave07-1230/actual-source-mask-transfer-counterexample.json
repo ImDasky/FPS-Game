@@ -1,0 +1,21 @@
+{
+  "scope": "Actual raw official-source-derived existing runtime photo crop; 8-bit grayscale data-mask quantization. Original draft01 simulated already-encoded sample negative; not actual GPU proof. Godot official docs source_color hint optional in Compatibility https://docs.godotengine.org/en/stable/tutorials/shaders/shader_reference/shading_language.html",
+  "source_sha256": "74f30e6db3a69fae44847c807763d5992c63c530555dc57bacdc44cd27f03e4a",
+  "mask_sha256": "7d12ee251e8a2c2564fabbc06b99e61f3af490f7a34719f0c6343381e51bd9ca",
+  "mask_size_bytes": 1045,
+  "reference_alpha_sum": 1061.6201365867753,
+  "old_if_linear_sample_correct_sum": 1061.620136586775,
+  "old_if_encoded_sample_wrong_sum": 0.0,
+  "old_wrong_different_pixels": 1387,
+  "reference_half_pixels": 1082,
+  "encoded_mask_half_pixels": 1084,
+  "max_abs_quantization": 0.0019607843137254832,
+  "mask_alpha_sum": 1061.6313725490195,
+  "all_source_mask_gates": {
+    "old correct-linear numeric source reference equivalent": true,
+    "wrong encoded-input manual transfer counterexample materially collapses source mask": true,
+    "actual encoded grayscale data mask nearest quantization max <= half code": true,
+    "new actual data mask raw decoded codes exact": true,
+    "source photo mask 39x98 no resize or new pattern": true
+  }
+}

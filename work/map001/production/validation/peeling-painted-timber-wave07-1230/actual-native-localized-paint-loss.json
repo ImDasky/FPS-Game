@@ -1,0 +1,307 @@
+{
+	"actual_native_receivers": [
+		{
+			"actual_back_hits": 3822,
+			"actual_front_hits": 3822,
+			"front_uv_gradients": [
+				[
+					-1.24922978878021,
+					-0.000020201663573971,
+					-0.000339071644702926,
+					-1.25002610683441
+				],
+				[
+					-1.26015293598175,
+					0.0000379570374207105,
+					0.0037238197401166,
+					-1.25004756450653
+				],
+				[
+					-1.2421418428421,
+					0.0,
+					-0.0159404277801514,
+					-1.25000631809235
+				],
+				[
+					-1.25003504753113,
+					0.0,
+					0.0,
+					-1.25003457069397
+				]
+			],
+			"front_z": "(0.33816, 0.33816)",
+			"lod": "Near",
+			"native_triangles": 2192,
+			"physical_film_separation_m": [
+				0.000180155038833618,
+				0.000180155038833618
+			],
+			"source_sample_crop_pixels": 3822
+		},
+		{
+			"actual_back_hits": 3822,
+			"actual_front_hits": 3822,
+			"front_uv_gradients": [
+				[
+					-1.25042486190796,
+					0.0,
+					0.0,
+					-1.25003600120544
+				],
+				[
+					-1.25042486190796,
+					0.0,
+					0.0,
+					-1.25003600120544
+				]
+			],
+			"front_z": "(0.33816, 0.33816)",
+			"lod": "Far",
+			"native_triangles": 960,
+			"physical_film_separation_m": [
+				0.000180155038833618,
+				0.000180155038833618
+			],
+			"source_sample_crop_pixels": 3822
+		}
+	],
+	"checks": [
+		{
+			"check": "actual shader material and fixture native load",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "base_color original source direct decoded base RGB8 exact and native mip levels",
+			"observed": {
+				"base_bytes": 3145728,
+				"exact": true,
+				"mips": 10,
+				"path": "res://work/map001/assets/02/C-TABLE-003/r2-native/production/Map001/Props/C-TABLE-003/textures/Wood092_Color.png",
+				"size": "(1024, 1024)"
+			},
+			"pass": true
+		},
+		{
+			"check": "base_normal original source direct decoded base RGB8 exact and native mip levels",
+			"observed": {
+				"base_bytes": 3145728,
+				"exact": true,
+				"mips": 10,
+				"path": "res://work/map001/assets/02/C-TABLE-003/r2-native/production/Map001/Props/C-TABLE-003/textures/Wood092_NormalGL.png",
+				"size": "(1024, 1024)"
+			},
+			"pass": true
+		},
+		{
+			"check": "base_roughness original source direct decoded base RGB8 exact and native mip levels",
+			"observed": {
+				"base_bytes": 3145728,
+				"exact": true,
+				"mips": 10,
+				"path": "res://work/map001/assets/02/C-TABLE-003/r2-native/production/Map001/Props/C-TABLE-003/textures/Wood092_Roughness.png",
+				"size": "(1024, 1024)"
+			},
+			"pass": true
+		},
+		{
+			"check": "photo_color original source direct decoded base RGB8 exact and native mip levels",
+			"observed": {
+				"base_bytes": 12582912,
+				"exact": true,
+				"mips": 11,
+				"path": "res://work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k/distressed_painted_planks_basecolor_sRGB_2k.png",
+				"size": "(2048, 2048)"
+			},
+			"pass": true
+		},
+		{
+			"check": "photo_normal original source direct decoded base RGB8 exact and native mip levels",
+			"observed": {
+				"base_bytes": 12582912,
+				"exact": true,
+				"mips": 11,
+				"path": "res://work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k/distressed_painted_planks_normalGL_2k.png",
+				"size": "(2048, 2048)"
+			},
+			"pass": true
+		},
+		{
+			"check": "photo_roughness original source direct decoded base RGB8 exact and native mip levels",
+			"observed": {
+				"base_bytes": 12582912,
+				"exact": true,
+				"mips": 11,
+				"path": "res://work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k/distressed_painted_planks_roughness_2k.png",
+				"size": "(2048, 2048)"
+			},
+			"pass": true
+		},
+		{
+			"check": "photo_ao original source direct decoded base RGB8 exact and native mip levels",
+			"observed": {
+				"base_bytes": 12582912,
+				"exact": true,
+				"mips": 11,
+				"path": "res://work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k/distressed_painted_planks_AO_2k.png",
+				"size": "(2048, 2048)"
+			},
+			"pass": true
+		},
+		{
+			"check": "actual localized crop parameter equals original donor metric 1.6m/2048",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "base authored R2 original geometry material semantics and localized opacity",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "Near actual original native mesh identity and unchanged source LOD",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "Near actual indexed native front crop full 39x98 samples",
+			"observed": [
+				3822,
+				4,
+				"(0.33816, 0.33816)"
+			],
+			"pass": true
+		},
+		{
+			"check": "Near actual original reverse side matched and excluded by front position/normal, true physical film min 0.10mm",
+			"observed": [
+				3822,
+				4,
+				0.000180155038833618,
+				0.000180155038833618
+			],
+			"pass": true
+		},
+		{
+			"check": "Near actual original native front UV signs and near-axis alignment support 1-X donor normal",
+			"observed": [
+				[
+					-1.24922978878021,
+					-0.000020201663573971,
+					-0.000339071644702926,
+					-1.25002610683441
+				],
+				[
+					-1.26015293598175,
+					0.0000379570374207105,
+					0.0037238197401166,
+					-1.25004756450653
+				],
+				[
+					-1.2421418428421,
+					0.0,
+					-0.0159404277801514,
+					-1.25000631809235
+				],
+				[
+					-1.25003504753113,
+					0.0,
+					0.0,
+					-1.25003457069397
+				]
+			],
+			"pass": true
+		},
+		{
+			"check": "Near rigid placement returns actual model-local material coordinate within 10um",
+			"observed": 0.0,
+			"pass": true
+		},
+		{
+			"check": "Near rigid placement returns actual model-local material coordinate within 10um",
+			"observed": 0.000000418295513782141,
+			"pass": true
+		},
+		{
+			"check": "Near rigid placement returns actual model-local material coordinate within 10um",
+			"observed": 0.000000378149081825541,
+			"pass": true
+		},
+		{
+			"check": "Far actual original native mesh identity and unchanged source LOD",
+			"observed": null,
+			"pass": true
+		},
+		{
+			"check": "Far actual indexed native front crop full 39x98 samples",
+			"observed": [
+				3822,
+				2,
+				"(0.33816, 0.33816)"
+			],
+			"pass": true
+		},
+		{
+			"check": "Far actual original reverse side matched and excluded by front position/normal, true physical film min 0.10mm",
+			"observed": [
+				3822,
+				2,
+				0.000180155038833618,
+				0.000180155038833618
+			],
+			"pass": true
+		},
+		{
+			"check": "Far actual original native front UV signs and near-axis alignment support 1-X donor normal",
+			"observed": [
+				[
+					-1.25042486190796,
+					0.0,
+					0.0,
+					-1.25003600120544
+				],
+				[
+					-1.25042486190796,
+					0.0,
+					0.0,
+					-1.25003600120544
+				]
+			],
+			"pass": true
+		},
+		{
+			"check": "Far rigid placement returns actual model-local material coordinate within 10um",
+			"observed": 0.0,
+			"pass": true
+		},
+		{
+			"check": "Far rigid placement returns actual model-local material coordinate within 10um",
+			"observed": 0.000000418295513782141,
+			"pass": true
+		},
+		{
+			"check": "Far rigid placement returns actual model-local material coordinate within 10um",
+			"observed": 0.000000378149081825541,
+			"pass": true
+		},
+		{
+			"check": "detached fixture introduces no collider, live map or physical displacement edits",
+			"observed": null,
+			"pass": true
+		}
+	],
+	"engine": {
+		"build": "official",
+		"hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+		"hex": 264192,
+		"major": 4,
+		"minor": 8,
+		"patch": 0,
+		"status": "stable",
+		"string": "4.8-stable (official)",
+		"timestamp": 0
+	},
+	"passed": 25,
+	"scope": "Actual native source mesh identity, decoded source textures, exact source physical film fit and local placement/UV role readback; no actual GPU graphics, no optics.",
+	"total": 25
+}
