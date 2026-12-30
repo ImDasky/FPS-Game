@@ -1,0 +1,99 @@
+{
+  "asset_id": "F-MIXED_GARBAGE-004",
+  "name": "Cobblewick maintenance offcuts",
+  "status": "VALIDATING_DRAFT_WHOLE_ART_AND_DEPENDENCIES_HELD",
+  "distinct_use": "A low bent discarded architectural grille skin, dark utility-seam textile offcut and inert empty outer sleeve create a distinct maintenance-cleanout cluster; no functional wiring or component.",
+  "receiver_pivot_m": [
+    1.42,
+    0.1,
+    -1.3
+  ],
+  "components": [
+    {
+      "name": "Karswell",
+      "asset_id": "F-TWISTED_METAL-005",
+      "source_scene": "work/map001/assets/04/F-TWISTED_METAL-005/r11/production/F-TWISTED_METAL-005.tscn",
+      "local_position_m": [
+        -0.021573744707446413,
+        0.0,
+        -0.08391361080286458
+      ],
+      "yaw_deg": 79.0,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Ternwick",
+      "asset_id": "F-FABRIC_SCRAP-004",
+      "source_scene": "work/map001/assets/04/F-FABRIC_SCRAP-004/r1/production/F-FABRIC_SCRAP-004.tscn",
+      "local_position_m": [
+        0.11675871982115932,
+        0.0,
+        -0.03835448871891761
+      ],
+      "yaw_deg": -21.0,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Ormsgate",
+      "asset_id": "F-LOOSE_CABLE-003",
+      "source_scene": "work/map001/assets/04/F-LOOSE_CABLE-003/r11/production/F-LOOSE_CABLE-003.tscn",
+      "local_position_m": [
+        -0.11052335574264952,
+        0.0,
+        0.09527819225152465
+      ],
+      "yaw_deg": -63.0,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "actual_source_plan_width_depth_m": [
+    0.40395573138310015,
+    0.41240655123781733
+  ],
+  "predicted_actual_source_convex_hull_gaps": {
+    "Karswell__Ternwick": {
+      "actual_union_hull_sep_lower_bound_mm": 5.000000000022688,
+      "mixed_tier_sep_lower_bound_mm": {
+        "Far/Far": 5.000706569601741,
+        "Far/Near": 5.000000000022688,
+        "Near/Far": 5.000706569601741,
+        "Near/Near": 5.000000000022688
+      }
+    },
+    "Karswell__Ormsgate": {
+      "actual_union_hull_sep_lower_bound_mm": 5.000000000012009,
+      "mixed_tier_sep_lower_bound_mm": {
+        "Far/Far": 5.000000000012009,
+        "Far/Near": 5.000000000012009,
+        "Near/Far": 5.000000000012009,
+        "Near/Near": 5.000000000012009
+      }
+    },
+    "Ternwick__Ormsgate": {
+      "actual_union_hull_sep_lower_bound_mm": 116.83150192230089,
+      "mixed_tier_sep_lower_bound_mm": {
+        "Far/Far": 117.10703989118534,
+        "Far/Near": 117.10703989118534,
+        "Near/Far": 116.83135308149359,
+        "Near/Near": 116.83135308149359
+      }
+    }
+  },
+  "original_source_geometry_edited": false,
+  "new_source_mesh_bytes": 0,
+  "new_texture_bytes": 0,
+  "new_collision_bytes": 0,
+  "baseline_candidate_only": true
+}

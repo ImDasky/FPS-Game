@@ -1,0 +1,99 @@
+{
+  "asset_id": "F-MIXED_GARBAGE-003",
+  "name": "Millpass repair sweepings",
+  "status": "VALIDATING_DRAFT_WHOLE_ART_AND_DEPENDENCIES_HELD",
+  "distinct_use": "Three original heavy discarded repair material offcuts \u2014 paver, coved quarry ceramic and thin fired-clay corner \u2014 set in a compact fan at a service threshold. No household refuse or equipment geometry.",
+  "receiver_pivot_m": [
+    1.42,
+    0.1,
+    -1.27
+  ],
+  "components": [
+    {
+      "name": "Eldermere",
+      "asset_id": "F-CONCRETE-007",
+      "source_scene": "work/map001/assets/04/F-CONCRETE-007/r11/production/F-CONCRETE-007.tscn",
+      "local_position_m": [
+        -0.05116704331795091,
+        0.0,
+        -0.027584491785642016
+      ],
+      "yaw_deg": 13.0,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Farthill",
+      "asset_id": "F-TILE-004",
+      "source_scene": "work/map001/assets/04/F-TILE-004/r11/production/F-TILE-004.tscn",
+      "local_position_m": [
+        0.06042474414337191,
+        0.0,
+        -0.06651469560680624
+      ],
+      "yaw_deg": -46.0,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Kilnmere",
+      "asset_id": "F-BRICK-005",
+      "source_scene": "work/map001/assets/04/F-BRICK-005/r2/production/F-BRICK-005.tscn",
+      "local_position_m": [
+        -0.029540684737388245,
+        0.0,
+        0.10849683544729168
+      ],
+      "yaw_deg": 74.0,
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "actual_source_plan_width_depth_m": [
+    0.29577226810034885,
+    0.3128564222028998
+  ],
+  "predicted_actual_source_convex_hull_gaps": {
+    "Eldermere__Farthill": {
+      "actual_union_hull_sep_lower_bound_mm": 4.000000000016465,
+      "mixed_tier_sep_lower_bound_mm": {
+        "Far/Far": 4.308500823931957,
+        "Far/Near": 4.308401798663408,
+        "Near/Far": 4.000098133682793,
+        "Near/Near": 4.000000000016465
+      }
+    },
+    "Eldermere__Kilnmere": {
+      "actual_union_hull_sep_lower_bound_mm": 4.000000000010596,
+      "mixed_tier_sep_lower_bound_mm": {
+        "Far/Far": 4.296962603128858,
+        "Far/Near": 4.297040848230744,
+        "Near/Far": 4.000000000010596,
+        "Near/Near": 4.000079521384866
+      }
+    },
+    "Farthill__Kilnmere": {
+      "actual_union_hull_sep_lower_bound_mm": 119.96564942708203,
+      "mixed_tier_sep_lower_bound_mm": {
+        "Far/Far": 119.86535482431093,
+        "Far/Near": 119.86553244110962,
+        "Near/Far": 119.96564942708203,
+        "Near/Near": 119.96588052321016
+      }
+    }
+  },
+  "original_source_geometry_edited": false,
+  "new_source_mesh_bytes": 0,
+  "new_texture_bytes": 0,
+  "new_collision_bytes": 0,
+  "baseline_candidate_only": true
+}

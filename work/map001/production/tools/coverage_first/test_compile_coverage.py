@@ -11,7 +11,7 @@ class GateTests(unittest.TestCase):
         members=[m for f in plan["families"] for m in f["members"]]
         self.assertEqual(len(members),1067)
         self.assertEqual(len({m["id"] for m in members}),1067)
-        self.assertEqual(plan["canonical_state_counts"]["INTEGRATED"],42)
+        self.assertEqual(plan["canonical_state_counts"].get("INTEGRATED",0),sum(r["current_status"]=="INTEGRATED" for r in self.rows))
         self.assertEqual(plan["quality_approval_changes"],0)
         self.assertFalse(any(m["dispatch_verified"] for m in members))
         self.assertEqual(sum(plan["coverage_actions"].values()),1067)

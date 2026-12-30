@@ -1,0 +1,80 @@
+{
+  "asset_id": "F-MIXED_GARBAGE-002",
+  "name": "Bramblecourt domestic bin spill",
+  "map": "Map001",
+  "category": "F-MIXED_GARBAGE",
+  "revision": "r1-family-draft",
+  "status": "DRAFT_HELD_PENDING_VISUAL_AND_ORIGINAL_COMPONENT_REVIEWS",
+  "baseline_candidate_only": true,
+  "completed": false,
+  "integrated": false,
+  "source_components": [
+    {
+      "source_manifest_sha256": "e7218da77ad753ba81e9fed0707a1c93535b1795e1f56e214c3075ace24eee36",
+      "source_manifest_name": "brindle-final.json",
+      "asset_id": "F-TRASH_BAG-004",
+      "revision": "r1",
+      "whole_art_hold": true,
+      "source_name": "Brindle",
+      "scene": "work/map001/assets/04/F-TRASH_BAG-004/r1/production/F-TRASH_BAG-004.tscn"
+    },
+    {
+      "source_manifest_sha256": "d6060145fcf03fc93261d17164f1d907a73593c9c6331f323a179f143b8083f0",
+      "source_manifest_name": "larkwell-final.json",
+      "asset_id": "F-FABRIC_SCRAP-001",
+      "revision": "r2-recovery",
+      "whole_art_hold": true,
+      "source_name": "Larkwell",
+      "scene": "work/map001/assets/04/F-FABRIC_SCRAP-001/r2-recovery/production/F-FABRIC_SCRAP-001.tscn"
+    },
+    {
+      "source_manifest_sha256": "caf6908cd18762e90b8eb7e6be858e7e33b0855497cbbe987dc76f8586921266",
+      "source_manifest_name": "alderkin-final.json",
+      "asset_id": "F-CAN_BOTTLE-006",
+      "revision": "r1",
+      "whole_art_hold": true,
+      "source_name": "Alderkin",
+      "scene": "work/map001/assets/04/F-CAN_BOTTLE-006/r1/production/F-CAN_BOTTLE-006.tscn"
+    }
+  ],
+  "use": "Loose partly deflated refuse sack, discarded utility linen and flattened empty tin beside a contemporary residential waste area. No bottle or transit-transfer grouping; irregular bag is dominant silhouette.",
+  "static_environment_decoration": true,
+  "new_mesh_material_texture_collider_bytes": 0,
+  "licensing": "Reuse of exact original licensed project components; no new donor. See original source manifest receipts and per-path SHA pins.",
+  "production_asset": "work/map001/assets/04/F-MIXED_GARBAGE-002/r1-family-draft/production/F-MIXED_GARBAGE-002.tscn",
+  "editable_source": "author/layout.json and native PackedScene placements in production scene; no separate duplicate geometry",
+  "shared_family_authoring_directory": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author",
+  "actual_scene_sha256": "39de0f42a1c4fa10ed4807015ba73c1eac29340d10ddd07fafc59de664b91308",
+  "actual_native_proof": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/actual-native-family-assemblies.json",
+  "actual_native_checks": {
+    "passed": 89,
+    "total": 89,
+    "failed": []
+  },
+  "all_mixed_LOD_pair_hulls_passed": true,
+  "actual_min_mixed_LOD_hull_separation_mm": 5.00619411468506,
+  "actual_native_tested_foot_vertices": 3239.0,
+  "actual_native_supported_foot_vertices": 3239,
+  "actual_receiver_misses": 0,
+  "actual_source_under_receiver_count": 0,
+  "conservative_native_AABB_width_depth_m": [
+    0.557595133781433,
+    0.598398089408875
+  ],
+  "actual_source_plan_width_depth_m": [
+    0.4347347911879978,
+    0.5637617557482015
+  ],
+  "receiver_test_world_grade_pivot_m": [
+    1.42,
+    0.1,
+    -1.27
+  ],
+  "visual_gate": "NOT RUN; no preview, no visual acceptance, original three component art/dependency gates remain held; final review still required.",
+  "runtime_performance": "Not profiled; source meshes and LOD distances remain unchanged; no integration or performance claim.",
+  "review_history": [
+    "Original source exact pinned paths; actual native geometry fixture batch tested unit transforms, original source arrays and materials, original mesh LOD tiers, all actual foot/receiver contacts, pair hull separation for all mixed LODs, and controlled negative translations.",
+    "Initial inverse-yaw serialization failure corrected and evidence preserved.",
+    "No native failure in the final scoped batch; original component and whole visual gates remain held."
+  ]
+}
