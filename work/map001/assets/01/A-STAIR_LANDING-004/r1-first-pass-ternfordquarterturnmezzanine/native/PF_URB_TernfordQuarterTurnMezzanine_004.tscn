@@ -1,0 +1,68 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="concrete"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Powder.tres" id="coat"]
+[ext_resource type="Mesh" path="SM_URB_TernfordQuarterTurnMezzanineCore_004.obj" id="Core"]
+[ext_resource type="Mesh" path="SM_URB_TernfordQuarterTurnMezzanineNear_004.obj" id="Near"]
+[ext_resource type="Mesh" path="SM_URB_TernfordQuarterTurnMezzanineFar_004.obj" id="Far"]
+[ext_resource type="Mesh" path="SM_URB_TernfordQuarterTurnMezzanineRail_004.obj" id="Rail"]
+[ext_resource type="Shape3D" path="COL_URB_TernfordQuarterTurnMezzanineActualDecorativeRail_004.tres" id="RailCol"]
+[sub_resource type="ConvexPolygonShape3D" id="C0"]
+margin = 0.0
+points = PackedVector3Array(0.00000000,-0.18000000,0.15000000,0.00000000,0.00000000,0.15000000,1.50000000,-0.18000000,0.15000000,1.50000000,0.00000000,0.15000000,0.00000000,0.82000000,-1.65000000,0.00000000,1.00000000,-1.65000000,1.50000000,0.82000000,-1.65000000,1.50000000,1.00000000,-1.65000000)
+[sub_resource type="ConvexPolygonShape3D" id="C1"]
+margin = 0.0
+points = PackedVector3Array(0.00000000,0.82000000,-1.65000000,0.00000000,1.00000000,-1.65000000,1.50000000,0.82000000,-1.65000000,1.50000000,1.00000000,-1.65000000,0.00000000,0.82000000,-1.80000000,0.00000000,1.00000000,-1.80000000,1.50000000,0.82000000,-1.80000000,1.50000000,1.00000000,-1.80000000)
+[sub_resource type="ConvexPolygonShape3D" id="C2"]
+margin = 0.0
+points = PackedVector3Array(1.35000000,0.82000000,-3.30000000,1.35000000,1.00000000,-3.30000000,1.35000000,0.82000000,-1.80000000,1.35000000,1.00000000,-1.80000000,3.15000000,1.82000000,-3.30000000,3.15000000,2.00000000,-3.30000000,3.15000000,1.82000000,-1.80000000,3.15000000,2.00000000,-1.80000000)
+[sub_resource type="ConvexPolygonShape3D" id="C3"]
+margin = 0.0
+points = PackedVector3Array(3.15000000,1.82000000,-3.30000000,3.15000000,2.00000000,-3.30000000,3.15000000,1.82000000,-1.80000000,3.15000000,2.00000000,-1.80000000,3.30000000,1.82000000,-3.30000000,3.30000000,2.00000000,-3.30000000,3.30000000,1.82000000,-1.80000000,3.30000000,2.00000000,-1.80000000)
+[sub_resource type="BoxShape3D" id="C4"]
+size = Vector3(1.5,0.18,0.5)
+[sub_resource type="BoxShape3D" id="C5"]
+size = Vector3(1.5,0.18,1.4999999999999998)
+[sub_resource type="BoxShape3D" id="C6"]
+size = Vector3(0.7000000000000002,0.18,1.4999999999999998)
+[node name="TernfordQuarterTurnMezzanine" type="Node3D"]
+metadata/id = "A-STAIR_LANDING-004"
+metadata/role = "Static game art. Real visible steps; independently documented pedestrian incline collision approximation. No real construction certification."
+[node name="Core" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Core")
+material_override = ExtResource("concrete")
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near")
+material_override = ExtResource("concrete")
+visibility_range_end = 7.0
+[node name="Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far")
+material_override = ExtResource("concrete")
+visibility_range_begin = 7.0
+[node name="Rail" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Rail")
+material_override = ExtResource("coat")
+[node name="WalkProxy" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="ContinuousRun1_0" type="CollisionShape3D" parent="WalkProxy"]
+shape = SubResource("C0")
+[node name="ContinuousRun1_1" type="CollisionShape3D" parent="WalkProxy"]
+shape = SubResource("C1")
+[node name="ContinuousRun2_0" type="CollisionShape3D" parent="WalkProxy"]
+shape = SubResource("C2")
+[node name="ContinuousRun2_1" type="CollisionShape3D" parent="WalkProxy"]
+shape = SubResource("C3")
+[node name="Landing1" type="CollisionShape3D" parent="WalkProxy"]
+shape = SubResource("C4")
+position = Vector3(0.75,-0.09,0.25)
+[node name="Landing2" type="CollisionShape3D" parent="WalkProxy"]
+shape = SubResource("C5")
+position = Vector3(0.75,0.91,-2.55)
+[node name="Landing3" type="CollisionShape3D" parent="WalkProxy"]
+shape = SubResource("C6")
+position = Vector3(3.65,1.91,-2.55)
+[node name="ActualRailCollision" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="Rail" type="CollisionShape3D" parent="ActualRailCollision"]
+shape = ExtResource("RailCol")

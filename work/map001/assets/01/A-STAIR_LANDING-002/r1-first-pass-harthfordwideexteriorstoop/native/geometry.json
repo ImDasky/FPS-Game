@@ -1,0 +1,481 @@
+{
+  "recipe": {
+    "id": "A-STAIR_LANDING-002",
+    "name": "HarthfordWideExteriorStoop",
+    "width": 2.0,
+    "total_treads": 3,
+    "total_rise": 0.5,
+    "flights": [
+      {
+        "origin": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          -1
+        ],
+        "right": [
+          1,
+          0
+        ],
+        "height": 0,
+        "count": 3,
+        "run": 0.34,
+        "rise": 0.16666666666666666
+      }
+    ],
+    "landings": [
+      {
+        "rect": [
+          0,
+          0,
+          2,
+          0.5
+        ],
+        "y": 0
+      },
+      {
+        "rect": [
+          0,
+          -2,
+          2,
+          -1.02
+        ],
+        "y": 0.5
+      }
+    ],
+    "floor_lower": [
+      0,
+      0,
+      0.5
+    ],
+    "floor_upper": [
+      0,
+      0.5,
+      -4
+    ],
+    "waypoints": [
+      [
+        1,
+        0,
+        1.35
+      ],
+      [
+        1,
+        0.5,
+        -2.8
+      ]
+    ],
+    "independent_bbox": [
+      [
+        0,
+        -0.18,
+        -2
+      ],
+      [
+        2,
+        0.5,
+        0.5
+      ]
+    ],
+    "rail": false,
+    "description": "Wide three-step exterior plinth/entry stoop, 0.5m height, true modeled slab, beveled nosing and tactile source depth, useful for sidewalk-to-building threshold."
+  },
+  "roles": {
+    "Core": {
+      "file": "SM_URB_HarthfordWideExteriorStoopCore_002.obj",
+      "sha256": "42677f50a01851f82dbfe29bbcd775d5a53abfd7fec30b2908ad24f89fcaf0ee",
+      "triangles": 52,
+      "vertices": 32,
+      "components": [
+        {
+          "name": "closed_single_formed_stair_flight_1",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.4658,
+          "bounds_m": [
+            [
+              0.0,
+              -0.18,
+              -1.02
+            ],
+            [
+              2.0,
+              0.46499999999999997,
+              0.0
+            ]
+          ]
+        },
+        {
+          "name": "closed_landing_subslab_1",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 0.145,
+          "bounds_m": [
+            [
+              0.0,
+              -0.18,
+              0.0
+            ],
+            [
+              2.0,
+              -0.035,
+              0.5
+            ]
+          ]
+        },
+        {
+          "name": "closed_landing_subslab_2",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 0.28419999999999995,
+          "bounds_m": [
+            [
+              0.0,
+              0.32,
+              -2.0
+            ],
+            [
+              2.0,
+              0.46499999999999997,
+              -1.02
+            ]
+          ]
+        }
+      ]
+    },
+    "Near": {
+      "file": "SM_URB_HarthfordWideExteriorStoopNear_002.obj",
+      "sha256": "faa7eb694269088da008040288b2796db1730c0fbea85737bb0bbe90fc82c3ad",
+      "triangles": 1820,
+      "vertices": 920,
+      "components": [
+        {
+          "name": "actual_individual_nosed_tread_1_1",
+          "triangles": 322,
+          "vertices": 163,
+          "volume_m3": 0.024171181239834902,
+          "bounds_m": [
+            [
+              0.0,
+              0.13166666666666665,
+              -0.34
+            ],
+            [
+              2.0,
+              0.16679994215753394,
+              0.006
+            ]
+          ]
+        },
+        {
+          "name": "actual_individual_nosed_tread_1_2",
+          "triangles": 322,
+          "vertices": 163,
+          "volume_m3": 0.02420459798579508,
+          "bounds_m": [
+            [
+              0.0,
+              0.29833333333333334,
+              -0.68
+            ],
+            [
+              2.0,
+              0.33365827599573006,
+              -0.334
+            ]
+          ]
+        },
+        {
+          "name": "actual_individual_nosed_tread_1_3",
+          "triangles": 322,
+          "vertices": 163,
+          "volume_m3": 0.02418118552215387,
+          "bounds_m": [
+            [
+              0.0,
+              0.46499999999999997,
+              -1.02
+            ],
+            [
+              2.0,
+              0.5001887939073085,
+              -0.674
+            ]
+          ]
+        },
+        {
+          "name": "actual_landing_top_1",
+          "triangles": 364,
+          "vertices": 184,
+          "volume_m3": 0.0349596149938684,
+          "bounds_m": [
+            [
+              0.0,
+              -0.035,
+              0.0
+            ],
+            [
+              2.0,
+              0.00018341968535215557,
+              0.5
+            ]
+          ]
+        },
+        {
+          "name": "actual_landing_top_2",
+          "triangles": 490,
+          "vertices": 247,
+          "volume_m3": 0.06856195209934864,
+          "bounds_m": [
+            [
+              0.0,
+              0.46499999999999997,
+              -2.0
+            ],
+            [
+              2.0,
+              0.5003144526334845,
+              -1.02
+            ]
+          ]
+        }
+      ]
+    },
+    "Far": {
+      "file": "SM_URB_HarthfordWideExteriorStoopFar_002.obj",
+      "sha256": "148cc6febc6f6fa9acda9a67b8134d660b89c5656db47d2095784acd0d0c38f4",
+      "triangles": 410,
+      "vertices": 215,
+      "components": [
+        {
+          "name": "actual_individual_nosed_tread_1_1",
+          "triangles": 70,
+          "vertices": 37,
+          "volume_m3": 0.02420032720000001,
+          "bounds_m": [
+            [
+              0.0,
+              0.13166666666666665,
+              -0.34
+            ],
+            [
+              2.0,
+              0.16666666666666666,
+              0.006
+            ]
+          ]
+        },
+        {
+          "name": "actual_individual_nosed_tread_1_2",
+          "triangles": 70,
+          "vertices": 37,
+          "volume_m3": 0.024200327199999972,
+          "bounds_m": [
+            [
+              0.0,
+              0.29833333333333334,
+              -0.68
+            ],
+            [
+              2.0,
+              0.3333333333333333,
+              -0.334
+            ]
+          ]
+        },
+        {
+          "name": "actual_individual_nosed_tread_1_3",
+          "triangles": 70,
+          "vertices": 37,
+          "volume_m3": 0.02420032720000012,
+          "bounds_m": [
+            [
+              0.0,
+              0.46499999999999997,
+              -1.02
+            ],
+            [
+              2.0,
+              0.5,
+              -0.674
+            ]
+          ]
+        },
+        {
+          "name": "actual_landing_top_1",
+          "triangles": 90,
+          "vertices": 47,
+          "volume_m3": 0.03497903360000001,
+          "bounds_m": [
+            [
+              0.0,
+              -0.035,
+              0.0
+            ],
+            [
+              2.0,
+              0.0,
+              0.5
+            ]
+          ]
+        },
+        {
+          "name": "actual_landing_top_2",
+          "triangles": 110,
+          "vertices": 57,
+          "volume_m3": 0.06857500160000017,
+          "bounds_m": [
+            [
+              0.0,
+              0.46499999999999997,
+              -2.0
+            ],
+            [
+              2.0,
+              0.5,
+              -1.02
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "source_relief_m": {
+    "Near": [
+      -0.0006225204860447808,
+      0.00032494266239674866
+    ],
+    "Far": [
+      0.0,
+      0.0
+    ]
+  },
+  "colliders": [
+    {
+      "name": "ContinuousRun1_0",
+      "kind": "convex",
+      "points": [
+        [
+          0.0,
+          -0.18,
+          0.17
+        ],
+        [
+          0.0,
+          0,
+          0.17
+        ],
+        [
+          2.0,
+          -0.18,
+          0.17
+        ],
+        [
+          2.0,
+          0,
+          0.17
+        ],
+        [
+          0.0,
+          0.32,
+          -0.85
+        ],
+        [
+          0.0,
+          0.5,
+          -0.85
+        ],
+        [
+          2.0,
+          0.32,
+          -0.85
+        ],
+        [
+          2.0,
+          0.5,
+          -0.85
+        ]
+      ]
+    },
+    {
+      "name": "ContinuousRun1_1",
+      "kind": "convex",
+      "points": [
+        [
+          0.0,
+          0.32,
+          -0.85
+        ],
+        [
+          0.0,
+          0.5,
+          -0.85
+        ],
+        [
+          2.0,
+          0.32,
+          -0.85
+        ],
+        [
+          2.0,
+          0.5,
+          -0.85
+        ],
+        [
+          0.0,
+          0.32,
+          -1.02
+        ],
+        [
+          0.0,
+          0.5,
+          -1.02
+        ],
+        [
+          2.0,
+          0.32,
+          -1.02
+        ],
+        [
+          2.0,
+          0.5,
+          -1.02
+        ]
+      ]
+    },
+    {
+      "name": "Landing1",
+      "kind": "box",
+      "size": [
+        2,
+        0.18,
+        0.5
+      ],
+      "center": [
+        1.0,
+        -0.09,
+        0.25
+      ]
+    },
+    {
+      "name": "Landing2",
+      "kind": "box",
+      "size": [
+        2,
+        0.18,
+        0.98
+      ],
+      "center": [
+        1.0,
+        0.41000000000000003,
+        -1.51
+      ]
+    }
+  ],
+  "prefab": "PF_URB_HarthfordWideExteriorStoop_002.tscn",
+  "prefab_sha256": "906362f725dd466aa9d127a859f9ff96c0f5ddd907b673848d3eb4c571f1e01d",
+  "rail_collision_output": null,
+  "generation_seconds": 0.04735872900346294
+}

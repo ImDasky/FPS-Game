@@ -1,0 +1,42 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="res://MAT_URB_Concrete_Cast_001.tres" id="concrete"]
+[ext_resource type="Mesh" path="SM_URB_HarthfordWideExteriorStoopCore_002.obj" id="Core"]
+[ext_resource type="Mesh" path="SM_URB_HarthfordWideExteriorStoopNear_002.obj" id="Near"]
+[ext_resource type="Mesh" path="SM_URB_HarthfordWideExteriorStoopFar_002.obj" id="Far"]
+[sub_resource type="ConvexPolygonShape3D" id="C0"]
+margin = 0.0
+points = PackedVector3Array(0.00000000,-0.18000000,0.17000000,0.00000000,0.00000000,0.17000000,2.00000000,-0.18000000,0.17000000,2.00000000,0.00000000,0.17000000,0.00000000,0.32000000,-0.85000000,0.00000000,0.50000000,-0.85000000,2.00000000,0.32000000,-0.85000000,2.00000000,0.50000000,-0.85000000)
+[sub_resource type="ConvexPolygonShape3D" id="C1"]
+margin = 0.0
+points = PackedVector3Array(0.00000000,0.32000000,-0.85000000,0.00000000,0.50000000,-0.85000000,2.00000000,0.32000000,-0.85000000,2.00000000,0.50000000,-0.85000000,0.00000000,0.32000000,-1.02000000,0.00000000,0.50000000,-1.02000000,2.00000000,0.32000000,-1.02000000,2.00000000,0.50000000,-1.02000000)
+[sub_resource type="BoxShape3D" id="C2"]
+size = Vector3(2,0.18,0.5)
+[sub_resource type="BoxShape3D" id="C3"]
+size = Vector3(2,0.18,0.98)
+[node name="HarthfordWideExteriorStoop" type="Node3D"]
+metadata/id = "A-STAIR_LANDING-002"
+metadata/role = "Static game art. Real visible steps; independently documented pedestrian incline collision approximation. No real construction certification."
+[node name="Core" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Core")
+material_override = ExtResource("concrete")
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near")
+material_override = ExtResource("concrete")
+visibility_range_end = 7.0
+[node name="Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far")
+material_override = ExtResource("concrete")
+visibility_range_begin = 7.0
+[node name="WalkProxy" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="ContinuousRun1_0" type="CollisionShape3D" parent="WalkProxy"]
+shape = SubResource("C0")
+[node name="ContinuousRun1_1" type="CollisionShape3D" parent="WalkProxy"]
+shape = SubResource("C1")
+[node name="Landing1" type="CollisionShape3D" parent="WalkProxy"]
+shape = SubResource("C2")
+position = Vector3(1.0,-0.09,0.25)
+[node name="Landing2" type="CollisionShape3D" parent="WalkProxy"]
+shape = SubResource("C3")
+position = Vector3(1.0,0.41000000000000003,-1.51)
