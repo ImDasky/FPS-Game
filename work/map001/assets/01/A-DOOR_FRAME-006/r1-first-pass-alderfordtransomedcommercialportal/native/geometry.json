@@ -1,0 +1,221 @@
+{
+  "recipe": {
+    "id": "A-DOOR_FRAME-006",
+    "name": "AlderfordTransomedCommercialPortal",
+    "kind": "frame",
+    "description": "Physically mitered open fixed commercial upper transom portal fitted original 1248\u00d72224mm rough opening, true separately glazed fixed upper light and three depth-profile crossbar sections. Distinct overhead transom, no phantom lower closure."
+  },
+  "roles": {
+    "Frame": {
+      "file": "SM_URB_AlderfordTransomedCommercialPortalFrame_006.obj",
+      "sha256": "77c8e3289319728e74481cd46e29e08b39dc98f73c7691d9a6f920d2cfee8cbc",
+      "triangles": 156,
+      "vertices": 84,
+      "components": [
+        {
+          "name": "actual_physical_perimeter_with_leaf_rebate_left_exact_miter",
+          "triangles": 52,
+          "vertices": 28,
+          "volume_m3": 0.007644260013333332,
+          "bounds_m": [
+            [
+              -0.032,
+              0.0,
+              -0.018
+            ],
+            [
+              0.024,
+              2.2560000000000002,
+              0.169
+            ]
+          ]
+        },
+        {
+          "name": "actual_physical_perimeter_with_leaf_rebate_right_exact_miter",
+          "triangles": 52,
+          "vertices": 28,
+          "volume_m3": 0.007644260013333359,
+          "bounds_m": [
+            [
+              1.224,
+              0.0,
+              -0.018
+            ],
+            [
+              1.28,
+              2.2560000000000002,
+              0.169
+            ]
+          ]
+        },
+        {
+          "name": "actual_physical_perimeter_with_leaf_rebate_head_exact_miter",
+          "triangles": 52,
+          "vertices": 28,
+          "volume_m3": 0.004282120026666628,
+          "bounds_m": [
+            [
+              -0.032,
+              2.2,
+              -0.018
+            ],
+            [
+              1.28,
+              2.2560000000000002,
+              0.169
+            ]
+          ]
+        }
+      ],
+      "material": "coat",
+      "collision": true
+    },
+    "Transom": {
+      "file": "SM_URB_AlderfordTransomedCommercialPortalTransom_006.obj",
+      "sha256": "2f3e4c36f010aab562c07c1740ed2d22762a6f044371ee6a5aecbd33fa8dffd1",
+      "triangles": 36,
+      "vertices": 24,
+      "components": [
+        {
+          "name": "real_depth_profile_transom_front",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 0.00361296320000001,
+          "bounds_m": [
+            [
+              0.008,
+              1.99,
+              0.006
+            ],
+            [
+              1.24,
+              2.052,
+              0.0533
+            ]
+          ]
+        },
+        {
+          "name": "real_depth_profile_transom_stop",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 0.0016144800000000151,
+          "bounds_m": [
+            [
+              0.024,
+              1.99,
+              0.0533
+            ],
+            [
+              1.224,
+              2.052,
+              0.075
+            ]
+          ]
+        },
+        {
+          "name": "real_depth_profile_transom_rear",
+          "triangles": 12,
+          "vertices": 8,
+          "volume_m3": 0.004132920000000002,
+          "bounds_m": [
+            [
+              0.018,
+              1.99,
+              0.075
+            ],
+            [
+              1.23,
+              2.052,
+              0.13
+            ]
+          ]
+        }
+      ],
+      "material": "coat",
+      "collision": true
+    },
+    "Glass": {
+      "file": "SM_URB_AlderfordTransomedCommercialPortalGlass_006.obj",
+      "sha256": "e83794732d6d7a99ec8b902323b46adb73c8a24362c20991337c3b5ee557aab6",
+      "triangles": 28,
+      "vertices": 16,
+      "components": [
+        {
+          "name": "actual_fixed_six_mm_upper_transom_glass",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0010546919999999695,
+          "bounds_m": [
+            [
+              0.022,
+              2.056,
+              0.096
+            ],
+            [
+              1.226,
+              2.202,
+              0.102
+            ]
+          ]
+        }
+      ],
+      "material": "glass",
+      "collision": true
+    },
+    "Gaskets": {
+      "file": "SM_URB_AlderfordTransomedCommercialPortalGaskets_006.obj",
+      "sha256": "bda7f7095fa74599da7c51bfab2379bc78f3e69833814a9358b41eeecb42fb40",
+      "triangles": 128,
+      "vertices": 64,
+      "components": [
+        {
+          "name": "actual_transom_seal_front",
+          "triangles": 64,
+          "vertices": 32,
+          "volume_m3": 5.841617999999125e-05,
+          "bounds_m": [
+            [
+              0.0178,
+              2.0518,
+              0.093
+            ],
+            [
+              1.2302,
+              2.2062,
+              0.096
+            ]
+          ]
+        },
+        {
+          "name": "actual_transom_seal_back",
+          "triangles": 64,
+          "vertices": 32,
+          "volume_m3": 5.841618000003386e-05,
+          "bounds_m": [
+            [
+              0.0178,
+              2.0518,
+              0.102
+            ],
+            [
+              1.2302,
+              2.2062,
+              0.105
+            ]
+          ]
+        }
+      ],
+      "material": "seal",
+      "collision": false
+    }
+  },
+  "original_pull_references": [],
+  "prefab": "PF_URB_AlderfordTransomedCommercialPortal_006.tscn",
+  "prefab_sha256": "79b091e28315c1c650a8b3cdc4b3aab896b5deaf7c98e7d494e17183a4119db7",
+  "collision_outputs": {
+    "Frame": "COL_URB_AlderfordTransomedCommercialPortalFrame_006.tres",
+    "Transom": "COL_URB_AlderfordTransomedCommercialPortalTransom_006.tres",
+    "Glass": "COL_URB_AlderfordTransomedCommercialPortalGlass_006.tres"
+  },
+  "generation_seconds": 0.01497276101144962
+}

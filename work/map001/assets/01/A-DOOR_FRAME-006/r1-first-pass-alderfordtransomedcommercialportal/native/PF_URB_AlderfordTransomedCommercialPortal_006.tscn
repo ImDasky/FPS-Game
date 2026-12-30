@@ -1,0 +1,36 @@
+[gd_scene format=3]
+[ext_resource type="Mesh" path="SM_URB_AlderfordTransomedCommercialPortalFrame_006.obj" id="Frame"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Powder.tres" id="MFrame"]
+[ext_resource type="Shape3D" path="COL_URB_AlderfordTransomedCommercialPortalFrame_006.tres" id="CFrame"]
+[ext_resource type="Mesh" path="SM_URB_AlderfordTransomedCommercialPortalTransom_006.obj" id="Transom"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Powder.tres" id="MTransom"]
+[ext_resource type="Shape3D" path="COL_URB_AlderfordTransomedCommercialPortalTransom_006.tres" id="CTransom"]
+[ext_resource type="Mesh" path="SM_URB_AlderfordTransomedCommercialPortalGlass_006.obj" id="Glass"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-WALL-006/MAT_URB_SeatedCommercialGlass_006.tres" id="MGlass"]
+[ext_resource type="Shape3D" path="COL_URB_AlderfordTransomedCommercialPortalGlass_006.tres" id="CGlass"]
+[ext_resource type="Mesh" path="SM_URB_AlderfordTransomedCommercialPortalGaskets_006.obj" id="Gaskets"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Buffer.tres" id="MGaskets"]
+[node name="AlderfordTransomedCommercialPortal" type="Node3D"]
+metadata/id = "A-DOOR_FRAME-006"
+metadata/role = "Physically mitered open fixed commercial upper transom portal fitted original 1248×2224mm rough opening, true separately glazed fixed upper light and three depth-profile crossbar sections. Distinct overhead transom, no phantom lower closure."
+[node name="Frame" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Frame")
+material_override = ExtResource("MFrame")
+[node name="Transom" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Transom")
+material_override = ExtResource("MTransom")
+[node name="Glass" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Glass")
+material_override = ExtResource("MGlass")
+[node name="Gaskets" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Gaskets")
+material_override = ExtResource("MGaskets")
+[node name="ActualStaticCollision" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="Frame" type="CollisionShape3D" parent="ActualStaticCollision"]
+shape = ExtResource("CFrame")
+[node name="Transom" type="CollisionShape3D" parent="ActualStaticCollision"]
+shape = ExtResource("CTransom")
+[node name="Glass" type="CollisionShape3D" parent="ActualStaticCollision"]
+shape = ExtResource("CGlass")

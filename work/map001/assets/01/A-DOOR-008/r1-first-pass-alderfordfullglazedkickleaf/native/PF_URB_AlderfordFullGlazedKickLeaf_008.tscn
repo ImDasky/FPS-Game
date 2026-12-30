@@ -1,0 +1,39 @@
+[gd_scene format=3]
+[ext_resource type="Mesh" path="SM_URB_AlderfordFullGlazedKickLeafBody_008.obj" id="Body"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Powder.tres" id="MBody"]
+[ext_resource type="Shape3D" path="COL_URB_AlderfordFullGlazedKickLeafBody_008.tres" id="CBody"]
+[ext_resource type="Mesh" path="SM_URB_AlderfordFullGlazedKickLeafGlass_008.obj" id="Glass"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-WALL-006/MAT_URB_SeatedCommercialGlass_006.tres" id="MGlass"]
+[ext_resource type="Shape3D" path="COL_URB_AlderfordFullGlazedKickLeafGlass_008.tres" id="CGlass"]
+[ext_resource type="Mesh" path="SM_URB_AlderfordFullGlazedKickLeafGaskets_008.obj" id="Gaskets"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-DOOR_FRAME-002/material/MAT_Frame_Buffer.tres" id="MGaskets"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-DOOR-004/RavenscourtUpperGlazedLeaf/SM_URB_RavenscourtUpperGlazedLeafNearPull_004.obj" id="NearPull"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-DOOR-004/RavenscourtUpperGlazedLeaf/SM_URB_RavenscourtUpperGlazedLeafFarPull_004.obj" id="FarPull"]
+[ext_resource type="Material" path="res://MAT_URB_Zinc_Weathered_001.tres" id="OriginalPullMaterial"]
+[node name="AlderfordFullGlazedKickLeaf" type="Node3D"]
+metadata/id = "A-DOOR-008"
+metadata/role = "Original complementary short commercial large glazed leaf with real closed bevel shell, true large through aperture, actual separate 6mm glass and dimensional edge seals, lower opaque kick rail and original decorative pull. Fits actual new transom lower clearance when closed."
+[node name="Body" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Body")
+material_override = ExtResource("MBody")
+[node name="Glass" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Glass")
+material_override = ExtResource("MGlass")
+[node name="Gaskets" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Gaskets")
+material_override = ExtResource("MGaskets")
+[node name="NearPull" type="MeshInstance3D" parent="."]
+mesh = ExtResource("NearPull")
+material_override = ExtResource("OriginalPullMaterial")
+visibility_range_end = 9.0
+[node name="FarPull" type="MeshInstance3D" parent="."]
+mesh = ExtResource("FarPull")
+material_override = ExtResource("OriginalPullMaterial")
+visibility_range_begin = 9.0
+[node name="ActualStaticCollision" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="Body" type="CollisionShape3D" parent="ActualStaticCollision"]
+shape = ExtResource("CBody")
+[node name="Glass" type="CollisionShape3D" parent="ActualStaticCollision"]
+shape = ExtResource("CGlass")

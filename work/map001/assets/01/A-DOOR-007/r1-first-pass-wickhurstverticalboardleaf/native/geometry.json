@@ -1,0 +1,428 @@
+{
+  "recipe": {
+    "id": "A-DOOR-007",
+    "name": "WickhurstVerticalBoardLeaf",
+    "kind": "planks",
+    "description": "Original static full-height vertical board leaf with ten physically separate beveled boards on each face, real recessed solid-backed seams and exact authentic Wood092 grain along length; prior original decorative pull reused, no mechanism."
+  },
+  "roles": {
+    "Core": {
+      "file": "SM_URB_WickhurstVerticalBoardLeafCore_007.obj",
+      "sha256": "4481edeba2d2103c9cac9e9c99a353eea2c40a04be321ac18726bae9c50a9d7f",
+      "triangles": 28,
+      "vertices": 16,
+      "components": [
+        {
+          "name": "actual_closed_solid_backing_vertical_leaf",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.089173138,
+          "bounds_m": [
+            [
+              0.0115,
+              0.006,
+              0.012
+            ],
+            [
+              1.2365,
+              2.212,
+              0.045
+            ]
+          ]
+        }
+      ],
+      "material": "wood",
+      "collision": false
+    },
+    "Boards": {
+      "file": "SM_URB_WickhurstVerticalBoardLeafBoards_007.obj",
+      "sha256": "6ea1e653d43a75002bb3ea80080a4e1fa0e5cd62af8ff1607ff282335790ebb0",
+      "triangles": 560,
+      "vertices": 320,
+      "components": [
+        {
+          "name": "actual_physical_board_front_0",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0015409155599999998,
+          "bounds_m": [
+            [
+              0.0135,
+              0.008,
+              0.00632
+            ],
+            [
+              0.13299999999999998,
+              2.21,
+              0.0122
+            ]
+          ]
+        },
+        {
+          "name": "actual_physical_board_rear_0",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0017093245199999994,
+          "bounds_m": [
+            [
+              0.0135,
+              0.008,
+              0.0448
+            ],
+            [
+              0.13299999999999998,
+              2.21,
+              0.05132
+            ]
+          ]
+        },
+        {
+          "name": "actual_physical_board_front_1",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0015538633199999995,
+          "bounds_m": [
+            [
+              0.13499999999999998,
+              0.008,
+              0.00632
+            ],
+            [
+              0.25549999999999995,
+              2.21,
+              0.0122
+            ]
+          ]
+        },
+        {
+          "name": "actual_physical_board_rear_1",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0017236815600000007,
+          "bounds_m": [
+            [
+              0.13499999999999998,
+              0.008,
+              0.0448
+            ],
+            [
+              0.25549999999999995,
+              2.21,
+              0.05132
+            ]
+          ]
+        },
+        {
+          "name": "actual_physical_board_front_2",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0015538633199999995,
+          "bounds_m": [
+            [
+              0.25749999999999995,
+              0.008,
+              0.00632
+            ],
+            [
+              0.37799999999999995,
+              2.21,
+              0.0122
+            ]
+          ]
+        },
+        {
+          "name": "actual_physical_board_rear_2",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.001723681559999999,
+          "bounds_m": [
+            [
+              0.25749999999999995,
+              0.008,
+              0.0448
+            ],
+            [
+              0.37799999999999995,
+              2.21,
+              0.05132
+            ]
+          ]
+        },
+        {
+          "name": "actual_physical_board_front_3",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0015538633199999989,
+          "bounds_m": [
+            [
+              0.37999999999999995,
+              0.008,
+              0.00632
+            ],
+            [
+              0.5005,
+              2.21,
+              0.0122
+            ]
+          ]
+        },
+        {
+          "name": "actual_physical_board_rear_3",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0017236815599999953,
+          "bounds_m": [
+            [
+              0.37999999999999995,
+              0.008,
+              0.0448
+            ],
+            [
+              0.5005,
+              2.21,
+              0.05132
+            ]
+          ]
+        },
+        {
+          "name": "actual_physical_board_front_4",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0015538633199999998,
+          "bounds_m": [
+            [
+              0.5025,
+              0.008,
+              0.00632
+            ],
+            [
+              0.6229999999999999,
+              2.21,
+              0.0122
+            ]
+          ]
+        },
+        {
+          "name": "actual_physical_board_rear_4",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.001723681560000001,
+          "bounds_m": [
+            [
+              0.5025,
+              0.008,
+              0.0448
+            ],
+            [
+              0.6229999999999999,
+              2.21,
+              0.05132
+            ]
+          ]
+        },
+        {
+          "name": "actual_physical_board_front_5",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.001553863319999998,
+          "bounds_m": [
+            [
+              0.6249999999999999,
+              0.008,
+              0.00632
+            ],
+            [
+              0.7454999999999998,
+              2.21,
+              0.0122
+            ]
+          ]
+        },
+        {
+          "name": "actual_physical_board_rear_5",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0017236815599999957,
+          "bounds_m": [
+            [
+              0.6249999999999999,
+              0.008,
+              0.0448
+            ],
+            [
+              0.7454999999999998,
+              2.21,
+              0.05132
+            ]
+          ]
+        },
+        {
+          "name": "actual_physical_board_front_6",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0015538633200000006,
+          "bounds_m": [
+            [
+              0.7474999999999998,
+              0.008,
+              0.00632
+            ],
+            [
+              0.8679999999999999,
+              2.21,
+              0.0122
+            ]
+          ]
+        },
+        {
+          "name": "actual_physical_board_rear_6",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.001723681560000005,
+          "bounds_m": [
+            [
+              0.7474999999999998,
+              0.008,
+              0.0448
+            ],
+            [
+              0.8679999999999999,
+              2.21,
+              0.05132
+            ]
+          ]
+        },
+        {
+          "name": "actual_physical_board_front_7",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0015538633200000004,
+          "bounds_m": [
+            [
+              0.8699999999999999,
+              0.008,
+              0.00632
+            ],
+            [
+              0.9904999999999998,
+              2.21,
+              0.0122
+            ]
+          ]
+        },
+        {
+          "name": "actual_physical_board_rear_7",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0017236815600000048,
+          "bounds_m": [
+            [
+              0.8699999999999999,
+              0.008,
+              0.0448
+            ],
+            [
+              0.9904999999999998,
+              2.21,
+              0.05132
+            ]
+          ]
+        },
+        {
+          "name": "actual_physical_board_front_8",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0015538633200000004,
+          "bounds_m": [
+            [
+              0.9924999999999998,
+              0.008,
+              0.00632
+            ],
+            [
+              1.113,
+              2.21,
+              0.0122
+            ]
+          ]
+        },
+        {
+          "name": "actual_physical_board_rear_8",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0017236815600000035,
+          "bounds_m": [
+            [
+              0.9924999999999998,
+              0.008,
+              0.0448
+            ],
+            [
+              1.113,
+              2.21,
+              0.05132
+            ]
+          ]
+        },
+        {
+          "name": "actual_physical_board_front_9",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.0015409155600000024,
+          "bounds_m": [
+            [
+              1.1149999999999998,
+              0.008,
+              0.00632
+            ],
+            [
+              1.2345,
+              2.21,
+              0.0122
+            ]
+          ]
+        },
+        {
+          "name": "actual_physical_board_rear_9",
+          "triangles": 28,
+          "vertices": 16,
+          "volume_m3": 0.001709324520000004,
+          "bounds_m": [
+            [
+              1.1149999999999998,
+              0.008,
+              0.0448
+            ],
+            [
+              1.2345,
+              2.21,
+              0.05132
+            ]
+          ]
+        }
+      ],
+      "material": "wood",
+      "collision": false
+    }
+  },
+  "original_pull_references": [
+    {
+      "node": "NearPull",
+      "runtime_source": "assets/map001/architecture/A-DOOR-001/WrenfordVeneerLeaf/SM_URB_WrenfordVeneerLeafNearPull_001.obj",
+      "material": "metal",
+      "tier": "Near",
+      "actual_source_sha256": "5bd9063e5f0825a8b6d2caf1a6bb20db46a326638eadf2d2b031259e4ffd3870"
+    },
+    {
+      "node": "FarPull",
+      "runtime_source": "assets/map001/architecture/A-DOOR-001/WrenfordVeneerLeaf/SM_URB_WrenfordVeneerLeafFarPull_001.obj",
+      "material": "metal",
+      "tier": "Far",
+      "actual_source_sha256": "c9ad73de7dcfed6918421589180263b051efd37d867bd6e503bf123549583cc4"
+    }
+  ],
+  "prefab": "PF_URB_WickhurstVerticalBoardLeaf_007.tscn",
+  "prefab_sha256": "f6d74a860202a81b82ff68daa6613a5c43d724fb9468bf5f6e6888d3bffe201a",
+  "collision_outputs": {},
+  "generation_seconds": 0.021504969001398422
+}

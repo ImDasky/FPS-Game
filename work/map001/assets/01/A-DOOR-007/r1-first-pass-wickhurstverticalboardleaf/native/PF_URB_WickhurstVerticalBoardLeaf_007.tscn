@@ -1,0 +1,33 @@
+[gd_scene format=3]
+[ext_resource type="Mesh" path="SM_URB_WickhurstVerticalBoardLeafCore_007.obj" id="Core"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-INT-008/Briarwell/MAT_URB_BriarwellWood092Varnish_008.tres" id="MCore"]
+[ext_resource type="Mesh" path="SM_URB_WickhurstVerticalBoardLeafBoards_007.obj" id="Boards"]
+[ext_resource type="Material" path="res://assets/map001/architecture/A-INT-008/Briarwell/MAT_URB_BriarwellWood092Varnish_008.tres" id="MBoards"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-DOOR-001/WrenfordVeneerLeaf/SM_URB_WrenfordVeneerLeafNearPull_001.obj" id="NearPull"]
+[ext_resource type="Mesh" path="res://assets/map001/architecture/A-DOOR-001/WrenfordVeneerLeaf/SM_URB_WrenfordVeneerLeafFarPull_001.obj" id="FarPull"]
+[ext_resource type="Material" path="res://MAT_URB_Zinc_Weathered_001.tres" id="OriginalPullMaterial"]
+[sub_resource type="BoxShape3D" id="NominalClosedLeaf"]
+size = Vector3(1.225,2.206,0.045)
+[node name="WickhurstVerticalBoardLeaf" type="Node3D"]
+metadata/id = "A-DOOR-007"
+metadata/role = "Original static full-height vertical board leaf with ten physically separate beveled boards on each face, real recessed solid-backed seams and exact authentic Wood092 grain along length; prior original decorative pull reused, no mechanism."
+[node name="Core" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Core")
+material_override = ExtResource("MCore")
+[node name="Boards" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Boards")
+material_override = ExtResource("MBoards")
+[node name="NearPull" type="MeshInstance3D" parent="."]
+mesh = ExtResource("NearPull")
+material_override = ExtResource("OriginalPullMaterial")
+visibility_range_end = 9.0
+[node name="FarPull" type="MeshInstance3D" parent="."]
+mesh = ExtResource("FarPull")
+material_override = ExtResource("OriginalPullMaterial")
+visibility_range_begin = 9.0
+[node name="ActualStaticCollision" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="NominalClosedLeaf" type="CollisionShape3D" parent="ActualStaticCollision"]
+position = Vector3(0.624,1.109,0.02882)
+shape = SubResource("NominalClosedLeaf")
