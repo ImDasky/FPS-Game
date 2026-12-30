@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" load_steps=5 format=3]
+[ext_resource type="Shader" path="res://work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-001/draft02-explicit-shader-mip-guard/native/SH_URB_PaleMasonryTrimAtlas_ExplicitMipGuard_001.gdshader" id="shader"]
+[ext_resource type="Texture2D" path="res://work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-001/draft01/native/TEX_URB_PaleMasonryTrimAtlas_Color_001.png" id="col"]
+[ext_resource type="Texture2D" path="res://work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-001/draft01/native/TEX_URB_PaleMasonryTrimAtlas_ResidualNormalGL_001.png" id="norm"]
+[ext_resource type="Texture2D" path="res://work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-001/draft01/native/TEX_URB_PaleMasonryTrimAtlas_ORM_001.png" id="orm"]
+[resource]
+resource_name="Shared pale masonry trim Near explicit 0..4 LOD guard draft"
+shader=ExtResource("shader")
+shader_parameter/atlas_color=ExtResource("col")
+shader_parameter/atlas_normal=ExtResource("norm")
+shader_parameter/atlas_orm=ExtResource("orm")
+shader_parameter/guarded_max_lod=4.0

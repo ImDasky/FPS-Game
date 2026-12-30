@@ -1,0 +1,14 @@
+[gd_scene load_steps=5 format=3]
+[ext_resource type="Mesh" path="res://work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-001/draft01/native/SM_URB_PaleMasonryTrimAtlas_Near_Diagnostic.obj" id="mNear"]
+[ext_resource type="Material" path="res://work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-001/draft01/native/MAT_URB_PaleMasonryTrimAtlas_Near_001.tres" id="tNear"]
+[ext_resource type="Mesh" path="res://work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-001/draft01/native/SM_URB_PaleMasonryTrimAtlas_Raw_Diagnostic.obj" id="mRaw"]
+[ext_resource type="Material" path="res://work/map001/assets/03/K-ARCHITECTURAL_TRIM_SHEET-001/draft01/native/MAT_URB_PaleMasonryTrimAtlas_Raw_001.tres" id="tRaw"]
+[node name="PaleMasonryTrimAtlasSharedDiagnostic" type="Node3D"]
+metadata/scope="One shared native material surface per physical/raw diagnostic; no collider/actual live geometry or extra baseline assembly"
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh=ExtResource("mNear")
+material_override=ExtResource("tNear")
+[node name="RawControl" type="MeshInstance3D" parent="."]
+position=Vector3(.24,0,0)
+mesh=ExtResource("mRaw")
+material_override=ExtResource("tRaw")
