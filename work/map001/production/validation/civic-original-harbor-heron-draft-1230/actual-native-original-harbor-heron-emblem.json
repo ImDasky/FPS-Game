@@ -1,0 +1,232 @@
+{
+  "actual_motif": {
+    "fraction": 0.180095663265306,
+    "major_colors": [
+      [
+        "b68b53",
+        10423
+      ],
+      [
+        "466569",
+        226
+      ],
+      [
+        "47666a",
+        13168
+      ],
+      [
+        "bbb7a1",
+        1017
+      ]
+    ],
+    "nonzero_alpha": 28239,
+    "old_growhere_IoU": 0.167028243547373,
+    "old_river_IoU": 0.148991801462442
+  },
+  "actual_physical_footprint": [
+    {
+      "actual_native_uv_count": 12000,
+      "actual_physical_footprint_hits": 117,
+      "lod": "Tile11Near",
+      "max_metric_uv_error": 0.000000337174782316652,
+      "relief_range_m": [
+        -0.000409136211062212,
+        0.00287330773747833
+      ]
+    },
+    {
+      "actual_native_uv_count": 2962,
+      "actual_physical_footprint_hits": 117,
+      "lod": "Tile11Far",
+      "max_metric_uv_error": 0.000000266560078898692,
+      "relief_range_m": [
+        -0.000315522360557063,
+        0.00271719640127531
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "check": "actual authored SVG native decoded RGBA8 exact with 9 lower mips",
+      "observed": [
+        true,
+        "(560, 280)",
+        9
+      ],
+      "pass": true
+    },
+    {
+      "check": "actual vector-derived opaque motif occupancy and transparent outside border",
+      "observed": [
+        28239,
+        0.180095663265306,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "check": "actual independent authored paint at least three substantial RGB code colors",
+      "observed": [
+        [
+          "b68b53",
+          10423
+        ],
+        [
+          "466569",
+          226
+        ],
+        [
+          "47666a",
+          13168
+        ],
+        [
+          "bbb7a1",
+          1017
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "check": "actual prior original same-size vector source alpha overlaps distinct <.55",
+      "observed": [
+        0.167028243547373,
+        0.148991801462442
+      ],
+      "pass": true
+    },
+    {
+      "check": "actual authored original SVG explicit lossless mips alpha border no modification",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "actual native material and source receiver 8 mesh nodes, stock root pose retained",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "actual new original vector material center and measured source metric extent",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Tile00Near exact original actual native mesh pose/LOD and source materials",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Tile00Far exact original actual native mesh pose/LOD and source materials",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Tile10Near exact original actual native mesh pose/LOD and source materials",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Tile10Far exact original actual native mesh pose/LOD and source materials",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Tile01Near exact original actual native mesh pose/LOD and source materials",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Tile01Far exact original actual native mesh pose/LOD and source materials",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Tile11Near exact original actual native mesh pose/LOD and source materials",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Tile11Near actual native meter UV correspondence all vertices within .2mm",
+      "observed": [
+        12000,
+        0.000000337174782316652
+      ],
+      "pass": true
+    },
+    {
+      "check": "Tile11Near actual original physical receiver covers full 117 sample artwork extent",
+      "observed": [
+        117,
+        -0.000409136211062212,
+        0.00287330773747833,
+        181
+      ],
+      "pass": true
+    },
+    {
+      "check": "Tile11Far exact original actual native mesh pose/LOD and source materials",
+      "observed": null,
+      "pass": true
+    },
+    {
+      "check": "Tile11Far actual native meter UV correspondence all vertices within .2mm",
+      "observed": [
+        2962,
+        0.000000266560078898692
+      ],
+      "pass": true
+    },
+    {
+      "check": "Tile11Far actual original physical receiver covers full 117 sample artwork extent",
+      "observed": [
+        117,
+        -0.000315522360557063,
+        0.00271719640127531,
+        76
+      ],
+      "pass": true
+    },
+    {
+      "check": "base_color actual original native source texture RGB8 byte exact and actual mips",
+      "observed": [
+        "(2048, 2048)",
+        11
+      ],
+      "pass": true
+    },
+    {
+      "check": "base_normal actual original native source texture RGB8 byte exact and actual mips",
+      "observed": [
+        "(2048, 2048)",
+        11
+      ],
+      "pass": true
+    },
+    {
+      "check": "base_orm actual original native source texture RGB8 byte exact and actual mips",
+      "observed": [
+        "(2048, 2048)",
+        11
+      ],
+      "pass": true
+    },
+    {
+      "check": "actual detached receiver introduces no new collision",
+      "observed": null,
+      "pass": true
+    }
+  ],
+  "engine": {
+    "build": "official",
+    "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+    "hex": 264192,
+    "major": 4,
+    "minor": 8,
+    "patch": 0,
+    "status": "stable",
+    "string": "4.8-stable (official)",
+    "timestamp": 0
+  },
+  "passed": 23,
+  "scope": "Actual native authored SVG direct raster codes and actual stock physical source native mesh/UV/material bindings. No image preview or GPU/visual approval.",
+  "total": 23
+}
