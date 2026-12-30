@@ -1,0 +1,1315 @@
+{
+  "checks": [
+    {
+      "name": "Actual relocated original linen role material",
+      "observed": "res://Map001/Shared/K-FABRIC-001/MAT_URB_CurtainLinen_SharedBinding.tres",
+      "pass": true
+    },
+    {
+      "name": "All four actual existing original linen PBR resources, 2048x2052",
+      "observed": [
+        [
+          "res://Map001/Shared/K-FABRIC-001/textures/TEX_URB_RoughLinen_001_BaseColor.png",
+          2048,
+          2052
+        ],
+        [
+          "res://Map001/Shared/K-FABRIC-001/textures/TEX_URB_RoughLinen_001_Roughness.png",
+          2048,
+          2052
+        ],
+        [
+          "res://Map001/Shared/K-FABRIC-001/textures/TEX_URB_RoughLinen_001_NormalGL.png",
+          2048,
+          2052
+        ],
+        [
+          "res://Map001/Shared/K-FABRIC-001/textures/TEX_URB_RoughLinen_001_AO.png",
+          2048,
+          2052
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "name": "Exact existing wood cut-end shader and fittings bound",
+      "observed": [
+        "res://Map001/Props/C-TABLE-003/MAT_SellaWood.tres",
+        "res://Map001/Props/C-TABLE-003/MAT_SellaFittings.tres"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001 actual native scene load",
+      "observed": "res://Map001/Props/C-CURTAIN_BLIND-001/C-CURTAIN_BLIND-001.tscn",
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001 intentionally passive native role assembly with no collider",
+      "observed": 4,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Near/fitting same exact material role, one native surface",
+      "observed": [
+        1,
+        "res://Map001/Props/C-TABLE-003/MAT_SellaFittings.tres"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Near/fitting exact original source triangles",
+      "observed": 928,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Near/fitting actual native indexed triangle/UV nondegenerate",
+      "observed": {
+        "geometry_degenerate": 0,
+        "uv_degenerate": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Near/fitting native full finite normal/tangent/UV",
+      "observed": {
+        "nonfinite": 0,
+        "norm": 0,
+        "verts": 1186
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Near/fitting source inherited wood cut marker faces retained",
+      "observed": {
+        "actual": 0,
+        "expected": 0,
+        "mixed": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Near/fitting LOD native stated switch and cull",
+      "observed": [
+        0.0,
+        6.5
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Near/linen same exact material role, one native surface",
+      "observed": [
+        1,
+        "res://Map001/Shared/K-FABRIC-001/MAT_URB_CurtainLinen_SharedBinding.tres"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Near/linen exact original source triangles",
+      "observed": 17712,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Near/linen actual native indexed triangle/UV nondegenerate",
+      "observed": {
+        "geometry_degenerate": 0,
+        "uv_degenerate": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Near/linen native full finite normal/tangent/UV",
+      "observed": {
+        "nonfinite": 0,
+        "norm": 0,
+        "verts": 13349
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Near/linen source inherited wood cut marker faces retained",
+      "observed": {
+        "actual": 0,
+        "expected": 0,
+        "mixed": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Near/linen LOD native stated switch and cull",
+      "observed": [
+        0.0,
+        6.5
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Near/ actual source flat wall contact surface Z0",
+      "observed": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Near/ deliberate 5mm lifted wall seat rejected",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Near/ actual source open aperture/independent slat gaps",
+      "observed": [
+        0,
+        0,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Near/ deliberate solid surface open-gap control detected",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Near/ actual physically thick front/back linen or slat surfaces",
+      "observed": [
+        0.00100430823396715,
+        0.00148511297652523,
+        0.00510802579033222,
+        0.0049656553431309
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Far/fitting same exact material role, one native surface",
+      "observed": [
+        1,
+        "res://Map001/Props/C-TABLE-003/MAT_SellaFittings.tres"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Far/fitting exact original source triangles",
+      "observed": 528,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Far/fitting actual native indexed triangle/UV nondegenerate",
+      "observed": {
+        "geometry_degenerate": 0,
+        "uv_degenerate": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Far/fitting native full finite normal/tangent/UV",
+      "observed": {
+        "nonfinite": 0,
+        "norm": 0,
+        "verts": 662
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Far/fitting source inherited wood cut marker faces retained",
+      "observed": {
+        "actual": 0,
+        "expected": 0,
+        "mixed": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Far/fitting LOD native stated switch and cull",
+      "observed": [
+        6.5,
+        38.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Far/linen same exact material role, one native surface",
+      "observed": [
+        1,
+        "res://Map001/Shared/K-FABRIC-001/MAT_URB_CurtainLinen_SharedBinding.tres"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Far/linen exact original source triangles",
+      "observed": 10400,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Far/linen actual native indexed triangle/UV nondegenerate",
+      "observed": {
+        "geometry_degenerate": 0,
+        "uv_degenerate": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Far/linen native full finite normal/tangent/UV",
+      "observed": {
+        "nonfinite": 0,
+        "norm": 0,
+        "verts": 8235
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Far/linen source inherited wood cut marker faces retained",
+      "observed": {
+        "actual": 0,
+        "expected": 0,
+        "mixed": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Far/linen LOD native stated switch and cull",
+      "observed": [
+        6.5,
+        38.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Far/ actual source flat wall contact surface Z0",
+      "observed": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Far/ deliberate 5mm lifted wall seat rejected",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Far/ actual source open aperture/independent slat gaps",
+      "observed": [
+        0,
+        0,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Far/ deliberate solid surface open-gap control detected",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-001/Far/ actual physically thick front/back linen or slat surfaces",
+      "observed": [
+        0.00107355593026895,
+        0.00132899520628281,
+        0.00508710031854653,
+        0.00491420923901169
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002 actual native scene load",
+      "observed": "res://Map001/Props/C-CURTAIN_BLIND-002/C-CURTAIN_BLIND-002.tscn",
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002 intentionally passive native role assembly with no collider",
+      "observed": 6,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Near/fitting same exact material role, one native surface",
+      "observed": [
+        1,
+        "res://Map001/Props/C-TABLE-003/MAT_SellaFittings.tres"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Near/fitting exact original source triangles",
+      "observed": 320,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Near/fitting actual native indexed triangle/UV nondegenerate",
+      "observed": {
+        "geometry_degenerate": 0,
+        "uv_degenerate": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Near/fitting native full finite normal/tangent/UV",
+      "observed": {
+        "nonfinite": 0,
+        "norm": 0,
+        "verts": 404
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Near/fitting source inherited wood cut marker faces retained",
+      "observed": {
+        "actual": 0,
+        "expected": 0,
+        "mixed": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Near/fitting LOD native stated switch and cull",
+      "observed": [
+        0.0,
+        6.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Near/linen same exact material role, one native surface",
+      "observed": [
+        1,
+        "res://Map001/Shared/K-FABRIC-001/MAT_URB_CurtainLinen_SharedBinding.tres"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Near/linen exact original source triangles",
+      "observed": 8728,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Near/linen actual native indexed triangle/UV nondegenerate",
+      "observed": {
+        "geometry_degenerate": 0,
+        "uv_degenerate": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Near/linen native full finite normal/tangent/UV",
+      "observed": {
+        "nonfinite": 0,
+        "norm": 0,
+        "verts": 5204
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Near/linen source inherited wood cut marker faces retained",
+      "observed": {
+        "actual": 0,
+        "expected": 0,
+        "mixed": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Near/linen LOD native stated switch and cull",
+      "observed": [
+        0.0,
+        6.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Near/wood same exact material role, one native surface",
+      "observed": [
+        1,
+        "res://Map001/Props/C-TABLE-003/MAT_SellaWood.tres"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Near/wood exact original source triangles",
+      "observed": 320,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Near/wood actual native indexed triangle/UV nondegenerate",
+      "observed": {
+        "geometry_degenerate": 0,
+        "uv_degenerate": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Near/wood native full finite normal/tangent/UV",
+      "observed": {
+        "nonfinite": 0,
+        "norm": 0,
+        "verts": 404
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Near/wood source inherited wood cut marker faces retained",
+      "observed": {
+        "actual": 88,
+        "expected": 88,
+        "mixed": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Near/wood LOD native stated switch and cull",
+      "observed": [
+        0.0,
+        6.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Near/ actual source flat wall contact surface Z0",
+      "observed": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Near/ deliberate 5mm lifted wall seat rejected",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Near/ actual source open aperture/independent slat gaps",
+      "observed": [
+        0,
+        0,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Near/ deliberate solid surface open-gap control detected",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Near/ actual physically thick front/back linen or slat surfaces",
+      "observed": [
+        0.00268413777466449,
+        0.0014175060093228,
+        0.00140207955576515
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Far/fitting same exact material role, one native surface",
+      "observed": [
+        1,
+        "res://Map001/Props/C-TABLE-003/MAT_SellaFittings.tres"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Far/fitting exact original source triangles",
+      "observed": 192,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Far/fitting actual native indexed triangle/UV nondegenerate",
+      "observed": {
+        "geometry_degenerate": 0,
+        "uv_degenerate": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Far/fitting native full finite normal/tangent/UV",
+      "observed": {
+        "nonfinite": 0,
+        "norm": 0,
+        "verts": 276
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Far/fitting source inherited wood cut marker faces retained",
+      "observed": {
+        "actual": 0,
+        "expected": 0,
+        "mixed": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Far/fitting LOD native stated switch and cull",
+      "observed": [
+        6.0,
+        38.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Far/linen same exact material role, one native surface",
+      "observed": [
+        1,
+        "res://Map001/Shared/K-FABRIC-001/MAT_URB_CurtainLinen_SharedBinding.tres"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Far/linen exact original source triangles",
+      "observed": 2276,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Far/linen actual native indexed triangle/UV nondegenerate",
+      "observed": {
+        "geometry_degenerate": 0,
+        "uv_degenerate": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Far/linen native full finite normal/tangent/UV",
+      "observed": {
+        "nonfinite": 0,
+        "norm": 0,
+        "verts": 1526
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Far/linen source inherited wood cut marker faces retained",
+      "observed": {
+        "actual": 0,
+        "expected": 0,
+        "mixed": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Far/linen LOD native stated switch and cull",
+      "observed": [
+        6.0,
+        38.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Far/wood same exact material role, one native surface",
+      "observed": [
+        1,
+        "res://Map001/Props/C-TABLE-003/MAT_SellaWood.tres"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Far/wood exact original source triangles",
+      "observed": 192,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Far/wood actual native indexed triangle/UV nondegenerate",
+      "observed": {
+        "geometry_degenerate": 0,
+        "uv_degenerate": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Far/wood native full finite normal/tangent/UV",
+      "observed": {
+        "nonfinite": 0,
+        "norm": 0,
+        "verts": 244
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Far/wood source inherited wood cut marker faces retained",
+      "observed": {
+        "actual": 72,
+        "expected": 72,
+        "mixed": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Far/wood LOD native stated switch and cull",
+      "observed": [
+        6.0,
+        38.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Far/ actual source flat wall contact surface Z0",
+      "observed": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Far/ deliberate 5mm lifted wall seat rejected",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Far/ actual source open aperture/independent slat gaps",
+      "observed": [
+        0,
+        0,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Far/ deliberate solid surface open-gap control detected",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-002/Far/ actual physically thick front/back linen or slat surfaces",
+      "observed": [
+        0.00210876726740453,
+        0.00132747662389737,
+        0.00140153174319127
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003 actual native scene load",
+      "observed": "res://Map001/Props/C-CURTAIN_BLIND-003/C-CURTAIN_BLIND-003.tscn",
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003 intentionally passive native role assembly with no collider",
+      "observed": 6,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Near/fitting same exact material role, one native surface",
+      "observed": [
+        1,
+        "res://Map001/Props/C-TABLE-003/MAT_SellaFittings.tres"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Near/fitting exact original source triangles",
+      "observed": 320,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Near/fitting actual native indexed triangle/UV nondegenerate",
+      "observed": {
+        "geometry_degenerate": 0,
+        "uv_degenerate": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Near/fitting native full finite normal/tangent/UV",
+      "observed": {
+        "nonfinite": 0,
+        "norm": 0,
+        "verts": 436
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Near/fitting source inherited wood cut marker faces retained",
+      "observed": {
+        "actual": 0,
+        "expected": 0,
+        "mixed": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Near/fitting LOD native stated switch and cull",
+      "observed": [
+        0.0,
+        6.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Near/linen same exact material role, one native surface",
+      "observed": [
+        1,
+        "res://Map001/Shared/K-FABRIC-001/MAT_URB_CurtainLinen_SharedBinding.tres"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Near/linen exact original source triangles",
+      "observed": 640,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Near/linen actual native indexed triangle/UV nondegenerate",
+      "observed": {
+        "geometry_degenerate": 0,
+        "uv_degenerate": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Near/linen native full finite normal/tangent/UV",
+      "observed": {
+        "nonfinite": 0,
+        "norm": 0,
+        "verts": 840
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Near/linen source inherited wood cut marker faces retained",
+      "observed": {
+        "actual": 0,
+        "expected": 0,
+        "mixed": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Near/linen LOD native stated switch and cull",
+      "observed": [
+        0.0,
+        6.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Near/wood same exact material role, one native surface",
+      "observed": [
+        1,
+        "res://Map001/Props/C-TABLE-003/MAT_SellaWood.tres"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Near/wood exact original source triangles",
+      "observed": 3200,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Near/wood actual native indexed triangle/UV nondegenerate",
+      "observed": {
+        "geometry_degenerate": 0,
+        "uv_degenerate": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Near/wood native full finite normal/tangent/UV",
+      "observed": {
+        "nonfinite": 0,
+        "norm": 0,
+        "verts": 3904
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Near/wood source inherited wood cut marker faces retained",
+      "observed": {
+        "actual": 800,
+        "expected": 800,
+        "mixed": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Near/wood LOD native stated switch and cull",
+      "observed": [
+        0.0,
+        6.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Near/ actual source flat wall contact surface Z0",
+      "observed": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Near/ deliberate 5mm lifted wall seat rejected",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Near/ actual source open aperture/independent slat gaps",
+      "observed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Near/ deliberate solid surface open-gap control detected",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Near/ actual physically thick front/back linen or slat surfaces",
+      "observed": [
+        0.0118012112375162,
+        0.0118012522430087,
+        0.0118012093661728,
+        0.0118013177398336,
+        0.0118013177398231,
+        0.0118012093661036,
+        0.0118011830035169,
+        0.0118013177398325,
+        0.0118013177398225,
+        0.0118012093661226,
+        0.0118012357289671,
+        0.0118012357289566,
+        0.0118011848742617,
+        0.0118014016211355,
+        0.0118014016211249,
+        0.0118011848742353,
+        0.0118012338576381,
+        0.0118012338576275
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Far/fitting same exact material role, one native surface",
+      "observed": [
+        1,
+        "res://Map001/Props/C-TABLE-003/MAT_SellaFittings.tres"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Far/fitting exact original source triangles",
+      "observed": 192,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Far/fitting actual native indexed triangle/UV nondegenerate",
+      "observed": {
+        "geometry_degenerate": 0,
+        "uv_degenerate": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Far/fitting native full finite normal/tangent/UV",
+      "observed": {
+        "nonfinite": 0,
+        "norm": 0,
+        "verts": 252
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Far/fitting source inherited wood cut marker faces retained",
+      "observed": {
+        "actual": 0,
+        "expected": 0,
+        "mixed": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Far/fitting LOD native stated switch and cull",
+      "observed": [
+        6.0,
+        38.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Far/linen same exact material role, one native surface",
+      "observed": [
+        1,
+        "res://Map001/Shared/K-FABRIC-001/MAT_URB_CurtainLinen_SharedBinding.tres"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Far/linen exact original source triangles",
+      "observed": 384,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Far/linen actual native indexed triangle/UV nondegenerate",
+      "observed": {
+        "geometry_degenerate": 0,
+        "uv_degenerate": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Far/linen native full finite normal/tangent/UV",
+      "observed": {
+        "nonfinite": 0,
+        "norm": 0,
+        "verts": 552
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Far/linen source inherited wood cut marker faces retained",
+      "observed": {
+        "actual": 0,
+        "expected": 0,
+        "mixed": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Far/linen LOD native stated switch and cull",
+      "observed": [
+        6.0,
+        38.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Far/wood same exact material role, one native surface",
+      "observed": [
+        1,
+        "res://Map001/Props/C-TABLE-003/MAT_SellaWood.tres"
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Far/wood exact original source triangles",
+      "observed": 1920,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Far/wood actual native indexed triangle/UV nondegenerate",
+      "observed": {
+        "geometry_degenerate": 0,
+        "uv_degenerate": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Far/wood native full finite normal/tangent/UV",
+      "observed": {
+        "nonfinite": 0,
+        "norm": 0,
+        "verts": 2492
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Far/wood source inherited wood cut marker faces retained",
+      "observed": {
+        "actual": 720,
+        "expected": 720,
+        "mixed": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Far/wood LOD native stated switch and cull",
+      "observed": [
+        6.0,
+        38.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Far/ actual source flat wall contact surface Z0",
+      "observed": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Far/ deliberate 5mm lifted wall seat rejected",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Far/ actual source open aperture/independent slat gaps",
+      "observed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Far/ deliberate solid surface open-gap control detected",
+      "observed": 0,
+      "pass": true
+    },
+    {
+      "name": "C-CURTAIN_BLIND-003/Far/ actual physically thick front/back linen or slat surfaces",
+      "observed": [
+        0.0118012112375162,
+        0.0118012522430087,
+        0.0118012093661728,
+        0.0118013177398336,
+        0.0118013177398231,
+        0.0118012093661036,
+        0.0118011830035169,
+        0.0118013177398325,
+        0.0118013177398225,
+        0.0118012093661226,
+        0.0118012357289671,
+        0.0118012357289566,
+        0.0118011848742617,
+        0.0118014016211355,
+        0.0118014016211249,
+        0.0118011848742353,
+        0.0118012338576381,
+        0.0118012338576275
+      ],
+      "pass": true
+    }
+  ],
+  "checks_failed": 0,
+  "checks_total": 135,
+  "engine": "4.8-stable (official)",
+  "results": [
+    {
+      "actual_cut_end_triangles": 0,
+      "actual_native_surface_count": 1,
+      "actual_triangles": 928,
+      "bounds": [
+        "(-0.737, 1.596, 0.0)",
+        "(0.737, 1.644, 0.113)"
+      ],
+      "id": "C-CURTAIN_BLIND-001",
+      "lod": "Near",
+      "native_vertices": 1186,
+      "role": "fitting"
+    },
+    {
+      "actual_cut_end_triangles": 0,
+      "actual_native_surface_count": 1,
+      "actual_triangles": 17712,
+      "bounds": [
+        "(-0.707577, 0.064879, 0.053161)",
+        "(0.707553, 1.637, 0.155639)"
+      ],
+      "id": "C-CURTAIN_BLIND-001",
+      "lod": "Near",
+      "native_vertices": 13349,
+      "role": "linen"
+    },
+    {
+      "actual_cut_end_triangles": 0,
+      "actual_native_surface_count": 1,
+      "actual_triangles": 528,
+      "bounds": [
+        "(-0.737, 1.596, 0.0)",
+        "(0.737, 1.644, 0.112818)"
+      ],
+      "id": "C-CURTAIN_BLIND-001",
+      "lod": "Far",
+      "native_vertices": 662,
+      "role": "fitting"
+    },
+    {
+      "actual_cut_end_triangles": 0,
+      "actual_native_surface_count": 1,
+      "actual_triangles": 10400,
+      "bounds": [
+        "(-0.707567, 0.064892, 0.054594)",
+        "(0.707532, 1.637, 0.153418)"
+      ],
+      "id": "C-CURTAIN_BLIND-001",
+      "lod": "Far",
+      "native_vertices": 8235,
+      "role": "linen"
+    },
+    {
+      "actual_cut_end_triangles": 0,
+      "actual_native_surface_count": 1,
+      "actual_triangles": 320,
+      "bounds": [
+        "(-0.515, 1.555, 0.0)",
+        "(0.515, 1.593, 0.04)"
+      ],
+      "id": "C-CURTAIN_BLIND-002",
+      "lod": "Near",
+      "native_vertices": 404,
+      "role": "fitting"
+    },
+    {
+      "actual_cut_end_triangles": 0,
+      "actual_native_surface_count": 1,
+      "actual_triangles": 8728,
+      "bounds": [
+        "(-0.588, 0.780893, 0.050352)",
+        "(0.588, 1.562084, 0.117408)"
+      ],
+      "id": "C-CURTAIN_BLIND-002",
+      "lod": "Near",
+      "native_vertices": 5204,
+      "role": "linen"
+    },
+    {
+      "actual_cut_end_triangles": 88,
+      "actual_native_surface_count": 1,
+      "actual_triangles": 320,
+      "bounds": [
+        "(-0.606, 0.776, 0.028)",
+        "(0.606, 1.596, 0.103)"
+      ],
+      "id": "C-CURTAIN_BLIND-002",
+      "lod": "Near",
+      "native_vertices": 404,
+      "role": "wood"
+    },
+    {
+      "actual_cut_end_triangles": 0,
+      "actual_native_surface_count": 1,
+      "actual_triangles": 192,
+      "bounds": [
+        "(-0.515, 1.555, 0.0)",
+        "(0.515, 1.593, 0.04)"
+      ],
+      "id": "C-CURTAIN_BLIND-002",
+      "lod": "Far",
+      "native_vertices": 276,
+      "role": "fitting"
+    },
+    {
+      "actual_cut_end_triangles": 0,
+      "actual_native_surface_count": 1,
+      "actual_triangles": 2276,
+      "bounds": [
+        "(-0.588, 0.780659, 0.050352)",
+        "(0.588, 1.562084, 0.117459)"
+      ],
+      "id": "C-CURTAIN_BLIND-002",
+      "lod": "Far",
+      "native_vertices": 1526,
+      "role": "linen"
+    },
+    {
+      "actual_cut_end_triangles": 72,
+      "actual_native_surface_count": 1,
+      "actual_triangles": 192,
+      "bounds": [
+        "(-0.606, 0.776, 0.028)",
+        "(0.606, 1.596, 0.103)"
+      ],
+      "id": "C-CURTAIN_BLIND-002",
+      "lod": "Far",
+      "native_vertices": 244,
+      "role": "wood"
+    },
+    {
+      "actual_cut_end_triangles": 0,
+      "actual_native_surface_count": 1,
+      "actual_triangles": 320,
+      "bounds": [
+        "(-0.522, 1.563, 0.0)",
+        "(0.522, 1.611, 0.044)"
+      ],
+      "id": "C-CURTAIN_BLIND-003",
+      "lod": "Near",
+      "native_vertices": 436,
+      "role": "fitting"
+    },
+    {
+      "actual_cut_end_triangles": 0,
+      "actual_native_surface_count": 1,
+      "actual_triangles": 640,
+      "bounds": [
+        "(-0.415, 0.284, 0.07275)",
+        "(0.415, 1.59, 0.12725)"
+      ],
+      "id": "C-CURTAIN_BLIND-003",
+      "lod": "Near",
+      "native_vertices": 840,
+      "role": "linen"
+    },
+    {
+      "actual_cut_end_triangles": 800,
+      "actual_native_surface_count": 1,
+      "actual_triangles": 3200,
+      "bounds": [
+        "(-0.592, 0.2705, 0.04)",
+        "(0.592, 1.613, 0.1355)"
+      ],
+      "id": "C-CURTAIN_BLIND-003",
+      "lod": "Near",
+      "native_vertices": 3904,
+      "role": "wood"
+    },
+    {
+      "actual_cut_end_triangles": 0,
+      "actual_native_surface_count": 1,
+      "actual_triangles": 192,
+      "bounds": [
+        "(-0.522, 1.563, 0.0)",
+        "(0.522, 1.611, 0.044)"
+      ],
+      "id": "C-CURTAIN_BLIND-003",
+      "lod": "Far",
+      "native_vertices": 252,
+      "role": "fitting"
+    },
+    {
+      "actual_cut_end_triangles": 0,
+      "actual_native_surface_count": 1,
+      "actual_triangles": 384,
+      "bounds": [
+        "(-0.415, 0.284, 0.07275)",
+        "(0.415, 1.59, 0.12725)"
+      ],
+      "id": "C-CURTAIN_BLIND-003",
+      "lod": "Far",
+      "native_vertices": 552,
+      "role": "linen"
+    },
+    {
+      "actual_cut_end_triangles": 720,
+      "actual_native_surface_count": 1,
+      "actual_triangles": 1920,
+      "bounds": [
+        "(-0.592, 0.2705, 0.04)",
+        "(0.592, 1.613, 0.1355)"
+      ],
+      "id": "C-CURTAIN_BLIND-003",
+      "lod": "Far",
+      "native_vertices": 2492,
+      "role": "wood"
+    }
+  ],
+  "scope": "Actual native source role meshes, original material links, physical wall contact, true openings, deliberate blockers and thick source surfaces. No rendered visual, actual receiving wall, GPU/performance or approval."
+}
