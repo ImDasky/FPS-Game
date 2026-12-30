@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" load_steps=4 format=3]
+[ext_resource type="Texture2D" path="TEX_Bexley_CastAtlas_Albedo.png" id="c"]
+[ext_resource type="Texture2D" path="TEX_Bexley_CastAtlas_NormalGL.png" id="n"]
+[ext_resource type="Texture2D" path="TEX_Bexley_CastAtlas_ORM.png" id="o"]
+[resource]
+resource_name = "Bexley fine cast panel finish | FlatAtlas paired authentic atlas"
+albedo_texture = ExtResource("c")
+metallic = 0.0
+metallic_specular = 0.41
+normal_enabled = true
+normal_texture = ExtResource("n")
+roughness_texture = ExtResource("o")
+roughness_texture_channel = 1
+ao_enabled = true
+ao_texture = ExtResource("o")
+ao_texture_channel = 0
+texture_repeat = false
+texture_filter = 5

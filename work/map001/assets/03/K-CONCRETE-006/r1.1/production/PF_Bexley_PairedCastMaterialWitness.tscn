@@ -1,0 +1,41 @@
+[gd_scene format=3]
+[ext_resource type="Material" path="MAT_Bexley_Physical.tres" id="m"]
+[ext_resource type="Mesh" path="SM_Bexley_CastFace_0_Near.obj" id="s0"]
+[ext_resource type="Mesh" path="SM_Bexley_CastFace_0_Far.obj" id="s1"]
+[ext_resource type="Mesh" path="SM_Bexley_CastFace_1_Near.obj" id="s2"]
+[ext_resource type="Mesh" path="SM_Bexley_CastFace_1_Far.obj" id="s3"]
+[ext_resource type="Mesh" path="SM_Bexley_CastReturn_0.obj" id="s4"]
+[ext_resource type="Mesh" path="SM_Bexley_CastReturn_1.obj" id="s5"]
+[node name="BexleyCastPanelMaterialWitness" type="Node3D"]
+metadata/asset_id = "K-CONCRETE-006"
+metadata/scope = "Two distinct authentic measured surface specimens, no structural gameplay change."
+[node name="Panel0Near" type="MeshInstance3D" parent="."]
+position = Vector3(0.0, 0, 0)
+mesh = ExtResource("s0")
+material_override = ExtResource("m")
+visibility_range_end = 2.7
+[node name="Panel0Far" type="MeshInstance3D" parent="."]
+position = Vector3(0.0, 0, 0)
+mesh = ExtResource("s1")
+material_override = ExtResource("m")
+visibility_range_begin = 2.7
+visibility_range_end = 36.0
+[node name="Panel1Near" type="MeshInstance3D" parent="."]
+position = Vector3(0.808, 0, 0)
+mesh = ExtResource("s2")
+material_override = ExtResource("m")
+visibility_range_end = 2.7
+[node name="Panel1Far" type="MeshInstance3D" parent="."]
+position = Vector3(0.808, 0, 0)
+mesh = ExtResource("s3")
+material_override = ExtResource("m")
+visibility_range_begin = 2.7
+visibility_range_end = 36.0
+[node name="Panel0Return" type="MeshInstance3D" parent="."]
+position = Vector3(0.0, 0, 0)
+mesh = ExtResource("s4")
+material_override = ExtResource("m")
+[node name="Panel1Return" type="MeshInstance3D" parent="."]
+position = Vector3(0.808, 0, 0)
+mesh = ExtResource("s5")
+material_override = ExtResource("m")
