@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "scope": "Verified new candidate coverage only; no final acceptance",
-  "as_of": "2026-12-30T19:53Z",
-  "actual_distinct_new_drafts": 106,
+  "as_of": "2026-12-30T19:59Z",
+  "actual_distinct_new_drafts": 115,
   "actual_drafts_with_revision_required": 5,
   "additional_fully_accepted": 0,
   "additional_integrated": 0,
@@ -16662,6 +16662,1863 @@
       "actual_scope": "37/37 native and 14/14 actual source/math scopes, exact original physical Near/Far meshes and 143 actual footprint probes/tier, source-neutral luminance absorption and roughness clamp documented, tiny unique premult data derivative. No actual rendered material identity claim.",
       "source_provenance": "Actual exact original photographed tile stain donor crop and original Greystone recipient geometry/material, raw hue confound preserved, source files unchanged.",
       "final_gate_status": "HELD: final visual/independent full quality review, GPU/performance and applicable full receiver/game integration gates.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "C-SOFA-002",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "f92ddbeab1a2fb1545008a9ff7285a2973e5467c",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/02/C-SOFA-002/r1-firstpass/production/Map001/Props/C-SOFA-002/C-SOFA-002.tscn",
+          "sha": "56e64c7465ea5a7b0a52814e31653d95e9470016",
+          "bytes": 2783
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-002/r1-firstpass/production/Map001/Props/C-SOFA-002/meshes/SM_DunwickHighbackWingChair_cloth_Far.obj",
+          "sha": "06ac2e6c772fd1e22d87c93912628ef4ecc424ff",
+          "bytes": 264051
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-002/r1-firstpass/production/Map001/Props/C-SOFA-002/meshes/SM_DunwickHighbackWingChair_cloth_Far.obj.import",
+          "sha": "feaefadacf82fc78dd29fb64e187dfef397d71ce",
+          "bytes": 874
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-002/r1-firstpass/production/Map001/Props/C-SOFA-002/meshes/SM_DunwickHighbackWingChair_cloth_Near.obj",
+          "sha": "20a7250862fa3cfebd4cf7525dfa2797d5070193",
+          "bytes": 570097
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-002/r1-firstpass/production/Map001/Props/C-SOFA-002/meshes/SM_DunwickHighbackWingChair_cloth_Near.obj.import",
+          "sha": "bca455420fc9f38ecb686a3ef91de7e7b118bc25",
+          "bytes": 879
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-002/r1-firstpass/production/Map001/Props/C-SOFA-002/meshes/SM_DunwickHighbackWingChair_wood_Far.obj",
+          "sha": "b7655ab045beeaf51d5d77e86b0588f2d315af09",
+          "bytes": 28405
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-002/r1-firstpass/production/Map001/Props/C-SOFA-002/meshes/SM_DunwickHighbackWingChair_wood_Far.obj.import",
+          "sha": "a79b0ee9f6c16fa001f00e98eddf37f1eb77af08",
+          "bytes": 869
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-002/r1-firstpass/production/Map001/Props/C-SOFA-002/meshes/SM_DunwickHighbackWingChair_wood_Near.obj",
+          "sha": "2ffbf09cb2eb1ff1015dc5c70dceb47012dbc483",
+          "bytes": 50037
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-002/r1-firstpass/production/Map001/Props/C-SOFA-002/meshes/SM_DunwickHighbackWingChair_wood_Near.obj.import",
+          "sha": "bdd0013eb6012463bd59db28c48cc8fc7c806413",
+          "bytes": 874
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-002/r1-firstpass/USAGE.md",
+          "sha": "5ee46e863e4483742955f68ac260568322bca1a3",
+          "bytes": 2817
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/author.py",
+          "sha": "63dafeef8ed784afa34f7e2133e431b6ff17572b",
+          "bytes": 13415
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/shared-existing-stock-lock.json",
+          "sha": "9a4646691297b0b649535be5a8a8b4a623d2a738",
+          "bytes": 23005
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/source-geometry-checks.json",
+          "sha": "b8b4de49252522040cccfc77983933672e848ec9",
+          "bytes": 133170
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/actual-source-parts-proof.json",
+          "sha": "85e8a6395916e1fe959687407997fc8e5927b852",
+          "bytes": 62135
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/host/project.godot",
+          "sha": "bcd9da4b97615f9e854b8c60e31d856400a7fcb9",
+          "bytes": 190
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/host/native_cfg.json",
+          "sha": "d6ddbaf67d67f4157ae4d0aa7b67a40055bd7eda",
+          "bytes": 114940
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/host/verify_upholstery.gd",
+          "sha": "7c53f91791cbce3db6ead6d061ce57bd4c27bcf6",
+          "bytes": 12880
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/native-receipt.json",
+          "sha": "c92b28ea01a489956d19a56d473fd9e5c07d57db",
+          "bytes": 82802
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/cold-native-cache-exact.json",
+          "sha": "9acbd1f8d916627a7ac501b524ab7b8b2c6a12ce",
+          "bytes": 10061
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/family-firstpass-disposition.json",
+          "sha": "f9f168f512d5f0a31484cadd028dbf768cfe8c19",
+          "bytes": 12378
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/rejected-initial-author.py",
+          "sha": "410fe0fce82e43a1fa058fe00c9b45fa6787e716",
+          "bytes": 13415
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/rejected-initial-source-geometry-checks.json",
+          "sha": "2693e8f79a39fb64763150b092eab437b4a05c31",
+          "bytes": 133172
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/rejected-initial-source-parts-proof.json",
+          "sha": "10fba8cc780ae9ef48c838f1c2f34c3e19c0a7b8",
+          "bytes": 62132
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/rejected-initial-native-compression-receipt.json",
+          "sha": "12a06e0007e0c7014c429a36a57118a8414bfa8e",
+          "bytes": 80321
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/daybed-native-uv-failed-audit.json",
+          "sha": "4c5b0e9434dbb4806764df57537676985422675a",
+          "bytes": 4374
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/host/audit_daybed_uv.gd",
+          "sha": "072ff24ce91edfc06d5edd113e9739a87aca93c6",
+          "bytes": 734
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/02/C-SOFA-002/r1-firstpass/production/Map001/Props/C-SOFA-002/C-SOFA-002.tscn",
+        "work/map001/assets/02/C-SOFA-002/r1-firstpass/production/Map001/Props/C-SOFA-002/meshes/SM_DunwickHighbackWingChair_cloth_Far.obj",
+        "work/map001/assets/02/C-SOFA-002/r1-firstpass/production/Map001/Props/C-SOFA-002/meshes/SM_DunwickHighbackWingChair_cloth_Near.obj",
+        "work/map001/assets/02/C-SOFA-002/r1-firstpass/production/Map001/Props/C-SOFA-002/meshes/SM_DunwickHighbackWingChair_wood_Far.obj",
+        "work/map001/assets/02/C-SOFA-002/r1-firstpass/production/Map001/Props/C-SOFA-002/meshes/SM_DunwickHighbackWingChair_wood_Near.obj",
+        "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/author.py",
+        "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/shared-existing-stock-lock.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/02/C-SOFA-002/r1-firstpass/production/Map001/Props/C-SOFA-002/C-SOFA-002.tscn",
+        "work/map001/assets/02/C-SOFA-002/r1-firstpass/production/Map001/Props/C-SOFA-002/meshes/SM_DunwickHighbackWingChair_cloth_Far.obj",
+        "work/map001/assets/02/C-SOFA-002/r1-firstpass/production/Map001/Props/C-SOFA-002/meshes/SM_DunwickHighbackWingChair_cloth_Near.obj",
+        "work/map001/assets/02/C-SOFA-002/r1-firstpass/production/Map001/Props/C-SOFA-002/meshes/SM_DunwickHighbackWingChair_wood_Far.obj",
+        "work/map001/assets/02/C-SOFA-002/r1-firstpass/production/Map001/Props/C-SOFA-002/meshes/SM_DunwickHighbackWingChair_wood_Near.obj"
+      ],
+      "validation_proof": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/native-receipt.json",
+      "actual_scope": "139/139 native twice exact cold import,132 actual closed solids/130 source joins; initial real L sectional joins and stale cache UV fail retained; selected actual original Harecroft receiver foot and whole footprint; actual no source texture copy. Final art/profile held.",
+      "source_provenance": "Exact existing Idra authored original hopsack and Sella Wood092 actual registered materials, original receiver.",
+      "final_gate_status": "HELD: actual full visual, independent rubric, runtime GPU and applicable full acceptance.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "C-SOFA-003",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "f92ddbeab1a2fb1545008a9ff7285a2973e5467c",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/02/C-SOFA-003/r1-firstpass/production/Map001/Props/C-SOFA-003/C-SOFA-003.tscn",
+          "sha": "d5f102d2a0c742650baa4dca961294d2346c5486",
+          "bytes": 2581
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-003/r1-firstpass/production/Map001/Props/C-SOFA-003/meshes/SM_BrookfieldAsymmetricDaybed_cloth_Far.obj",
+          "sha": "77ea886a872993041248d69a4c79d62589487d3c",
+          "bytes": 182579
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-003/r1-firstpass/production/Map001/Props/C-SOFA-003/meshes/SM_BrookfieldAsymmetricDaybed_cloth_Far.obj.import",
+          "sha": "2fcf05149cefda96bd54e4ce65aae39e874993a6",
+          "bytes": 884
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-003/r1-firstpass/production/Map001/Props/C-SOFA-003/meshes/SM_BrookfieldAsymmetricDaybed_cloth_Near.obj",
+          "sha": "65d1e0cd8062f6a9cfec185a9ee60509f54efd03",
+          "bytes": 400057
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-003/r1-firstpass/production/Map001/Props/C-SOFA-003/meshes/SM_BrookfieldAsymmetricDaybed_cloth_Near.obj.import",
+          "sha": "855ddbdba4cf526e887996edb7ffcf7e78fa89b4",
+          "bytes": 889
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-003/r1-firstpass/production/Map001/Props/C-SOFA-003/meshes/SM_BrookfieldAsymmetricDaybed_wood_Far.obj",
+          "sha": "ad3e9f0289d5fbcfd09dddaa10b2db6084105d08",
+          "bytes": 36542
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-003/r1-firstpass/production/Map001/Props/C-SOFA-003/meshes/SM_BrookfieldAsymmetricDaybed_wood_Far.obj.import",
+          "sha": "b33e6368d9bc55b6d59d791e4206988e7ce4bfcd",
+          "bytes": 878
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-003/r1-firstpass/production/Map001/Props/C-SOFA-003/meshes/SM_BrookfieldAsymmetricDaybed_wood_Near.obj",
+          "sha": "36c8f10e28f5e92776d6fc26d01bbecd77fcd2d1",
+          "bytes": 62262
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-003/r1-firstpass/production/Map001/Props/C-SOFA-003/meshes/SM_BrookfieldAsymmetricDaybed_wood_Near.obj.import",
+          "sha": "be40e805db78b1991b493e9fa0ecbfc63e91d4e2",
+          "bytes": 883
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-003/r1-firstpass/USAGE.md",
+          "sha": "66fff1674cfa20a73090f9fa1368a7803dce92dc",
+          "bytes": 2783
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/author.py",
+          "sha": "63dafeef8ed784afa34f7e2133e431b6ff17572b",
+          "bytes": 13415
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/shared-existing-stock-lock.json",
+          "sha": "9a4646691297b0b649535be5a8a8b4a623d2a738",
+          "bytes": 23005
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/source-geometry-checks.json",
+          "sha": "b8b4de49252522040cccfc77983933672e848ec9",
+          "bytes": 133170
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/actual-source-parts-proof.json",
+          "sha": "85e8a6395916e1fe959687407997fc8e5927b852",
+          "bytes": 62135
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/host/project.godot",
+          "sha": "bcd9da4b97615f9e854b8c60e31d856400a7fcb9",
+          "bytes": 190
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/host/native_cfg.json",
+          "sha": "d6ddbaf67d67f4157ae4d0aa7b67a40055bd7eda",
+          "bytes": 114940
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/host/verify_upholstery.gd",
+          "sha": "7c53f91791cbce3db6ead6d061ce57bd4c27bcf6",
+          "bytes": 12880
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/native-receipt.json",
+          "sha": "c92b28ea01a489956d19a56d473fd9e5c07d57db",
+          "bytes": 82802
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/cold-native-cache-exact.json",
+          "sha": "9acbd1f8d916627a7ac501b524ab7b8b2c6a12ce",
+          "bytes": 10061
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/family-firstpass-disposition.json",
+          "sha": "f9f168f512d5f0a31484cadd028dbf768cfe8c19",
+          "bytes": 12378
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/rejected-initial-author.py",
+          "sha": "410fe0fce82e43a1fa058fe00c9b45fa6787e716",
+          "bytes": 13415
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/rejected-initial-source-geometry-checks.json",
+          "sha": "2693e8f79a39fb64763150b092eab437b4a05c31",
+          "bytes": 133172
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/rejected-initial-source-parts-proof.json",
+          "sha": "10fba8cc780ae9ef48c838f1c2f34c3e19c0a7b8",
+          "bytes": 62132
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/rejected-initial-native-compression-receipt.json",
+          "sha": "12a06e0007e0c7014c429a36a57118a8414bfa8e",
+          "bytes": 80321
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/daybed-native-uv-failed-audit.json",
+          "sha": "4c5b0e9434dbb4806764df57537676985422675a",
+          "bytes": 4374
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/host/audit_daybed_uv.gd",
+          "sha": "072ff24ce91edfc06d5edd113e9739a87aca93c6",
+          "bytes": 734
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/02/C-SOFA-003/r1-firstpass/production/Map001/Props/C-SOFA-003/C-SOFA-003.tscn",
+        "work/map001/assets/02/C-SOFA-003/r1-firstpass/production/Map001/Props/C-SOFA-003/meshes/SM_BrookfieldAsymmetricDaybed_cloth_Far.obj",
+        "work/map001/assets/02/C-SOFA-003/r1-firstpass/production/Map001/Props/C-SOFA-003/meshes/SM_BrookfieldAsymmetricDaybed_cloth_Near.obj",
+        "work/map001/assets/02/C-SOFA-003/r1-firstpass/production/Map001/Props/C-SOFA-003/meshes/SM_BrookfieldAsymmetricDaybed_wood_Far.obj",
+        "work/map001/assets/02/C-SOFA-003/r1-firstpass/production/Map001/Props/C-SOFA-003/meshes/SM_BrookfieldAsymmetricDaybed_wood_Near.obj",
+        "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/author.py",
+        "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/shared-existing-stock-lock.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/02/C-SOFA-003/r1-firstpass/production/Map001/Props/C-SOFA-003/C-SOFA-003.tscn",
+        "work/map001/assets/02/C-SOFA-003/r1-firstpass/production/Map001/Props/C-SOFA-003/meshes/SM_BrookfieldAsymmetricDaybed_cloth_Far.obj",
+        "work/map001/assets/02/C-SOFA-003/r1-firstpass/production/Map001/Props/C-SOFA-003/meshes/SM_BrookfieldAsymmetricDaybed_cloth_Near.obj",
+        "work/map001/assets/02/C-SOFA-003/r1-firstpass/production/Map001/Props/C-SOFA-003/meshes/SM_BrookfieldAsymmetricDaybed_wood_Far.obj",
+        "work/map001/assets/02/C-SOFA-003/r1-firstpass/production/Map001/Props/C-SOFA-003/meshes/SM_BrookfieldAsymmetricDaybed_wood_Near.obj"
+      ],
+      "validation_proof": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/native-receipt.json",
+      "actual_scope": "139/139 native twice exact cold import,132 actual closed solids/130 source joins; initial real L sectional joins and stale cache UV fail retained; selected actual original Harecroft receiver foot and whole footprint; actual no source texture copy. Final art/profile held.",
+      "source_provenance": "Exact existing Idra authored original hopsack and Sella Wood092 actual registered materials, original receiver.",
+      "final_gate_status": "HELD: actual full visual, independent rubric, runtime GPU and applicable full acceptance.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "C-SOFA-004",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "f92ddbeab1a2fb1545008a9ff7285a2973e5467c",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/02/C-SOFA-004/r1-firstpass/production/Map001/Props/C-SOFA-004/C-SOFA-004.tscn",
+          "sha": "da16e5a193f5c2cb948f7f61838f2817fd04a911",
+          "bytes": 3305
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-004/r1-firstpass/production/Map001/Props/C-SOFA-004/meshes/SM_HenswickCornerChaiseSofa_cloth_Far.obj",
+          "sha": "98ffb3b43bd5ad936414cdf64f55d2a732915409",
+          "bytes": 344574
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-004/r1-firstpass/production/Map001/Props/C-SOFA-004/meshes/SM_HenswickCornerChaiseSofa_cloth_Far.obj.import",
+          "sha": "b46487c2fe18c7fa5de66fc6a2e43bc758685c6e",
+          "bytes": 874
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-004/r1-firstpass/production/Map001/Props/C-SOFA-004/meshes/SM_HenswickCornerChaiseSofa_cloth_Near.obj",
+          "sha": "daaacf85f45163841c1d74376880e529bf34ef8a",
+          "bytes": 739191
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-004/r1-firstpass/production/Map001/Props/C-SOFA-004/meshes/SM_HenswickCornerChaiseSofa_cloth_Near.obj.import",
+          "sha": "b5f62cd69a61392d92095bfd8a2cc5fab03c4a43",
+          "bytes": 879
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-004/r1-firstpass/production/Map001/Props/C-SOFA-004/meshes/SM_HenswickCornerChaiseSofa_wood_Far.obj",
+          "sha": "25fdb004bd6cf62ea58f559a12dd034d3cc603d9",
+          "bytes": 55346
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-004/r1-firstpass/production/Map001/Props/C-SOFA-004/meshes/SM_HenswickCornerChaiseSofa_wood_Far.obj.import",
+          "sha": "ce5f5423b3d3d86d2a0109bbb951d2e0519b3e17",
+          "bytes": 869
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-004/r1-firstpass/production/Map001/Props/C-SOFA-004/meshes/SM_HenswickCornerChaiseSofa_wood_Near.obj",
+          "sha": "07c5a5f0ff9a0101259022c6b5983c37c02648c4",
+          "bytes": 94576
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-004/r1-firstpass/production/Map001/Props/C-SOFA-004/meshes/SM_HenswickCornerChaiseSofa_wood_Near.obj.import",
+          "sha": "551726140f4e5f3b4c37fefbbf7f6e9d1614d263",
+          "bytes": 874
+        },
+        {
+          "path": "work/map001/assets/02/C-SOFA-004/r1-firstpass/USAGE.md",
+          "sha": "f2785162cb274b4af8ad19de9e2a1f0347439182",
+          "bytes": 2774
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/author.py",
+          "sha": "63dafeef8ed784afa34f7e2133e431b6ff17572b",
+          "bytes": 13415
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/shared-existing-stock-lock.json",
+          "sha": "9a4646691297b0b649535be5a8a8b4a623d2a738",
+          "bytes": 23005
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/source-geometry-checks.json",
+          "sha": "b8b4de49252522040cccfc77983933672e848ec9",
+          "bytes": 133170
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/actual-source-parts-proof.json",
+          "sha": "85e8a6395916e1fe959687407997fc8e5927b852",
+          "bytes": 62135
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/host/project.godot",
+          "sha": "bcd9da4b97615f9e854b8c60e31d856400a7fcb9",
+          "bytes": 190
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/host/native_cfg.json",
+          "sha": "d6ddbaf67d67f4157ae4d0aa7b67a40055bd7eda",
+          "bytes": 114940
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/host/verify_upholstery.gd",
+          "sha": "7c53f91791cbce3db6ead6d061ce57bd4c27bcf6",
+          "bytes": 12880
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/native-receipt.json",
+          "sha": "c92b28ea01a489956d19a56d473fd9e5c07d57db",
+          "bytes": 82802
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/cold-native-cache-exact.json",
+          "sha": "9acbd1f8d916627a7ac501b524ab7b8b2c6a12ce",
+          "bytes": 10061
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/family-firstpass-disposition.json",
+          "sha": "f9f168f512d5f0a31484cadd028dbf768cfe8c19",
+          "bytes": 12378
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/rejected-initial-author.py",
+          "sha": "410fe0fce82e43a1fa058fe00c9b45fa6787e716",
+          "bytes": 13415
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/rejected-initial-source-geometry-checks.json",
+          "sha": "2693e8f79a39fb64763150b092eab437b4a05c31",
+          "bytes": 133172
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/rejected-initial-source-parts-proof.json",
+          "sha": "10fba8cc780ae9ef48c838f1c2f34c3e19c0a7b8",
+          "bytes": 62132
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/rejected-initial-native-compression-receipt.json",
+          "sha": "12a06e0007e0c7014c429a36a57118a8414bfa8e",
+          "bytes": 80321
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/daybed-native-uv-failed-audit.json",
+          "sha": "4c5b0e9434dbb4806764df57537676985422675a",
+          "bytes": 4374
+        },
+        {
+          "path": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/host/audit_daybed_uv.gd",
+          "sha": "072ff24ce91edfc06d5edd113e9739a87aca93c6",
+          "bytes": 734
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/02/C-SOFA-004/r1-firstpass/production/Map001/Props/C-SOFA-004/C-SOFA-004.tscn",
+        "work/map001/assets/02/C-SOFA-004/r1-firstpass/production/Map001/Props/C-SOFA-004/meshes/SM_HenswickCornerChaiseSofa_cloth_Far.obj",
+        "work/map001/assets/02/C-SOFA-004/r1-firstpass/production/Map001/Props/C-SOFA-004/meshes/SM_HenswickCornerChaiseSofa_cloth_Near.obj",
+        "work/map001/assets/02/C-SOFA-004/r1-firstpass/production/Map001/Props/C-SOFA-004/meshes/SM_HenswickCornerChaiseSofa_wood_Far.obj",
+        "work/map001/assets/02/C-SOFA-004/r1-firstpass/production/Map001/Props/C-SOFA-004/meshes/SM_HenswickCornerChaiseSofa_wood_Near.obj",
+        "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/author.py",
+        "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/shared-existing-stock-lock.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/02/C-SOFA-004/r1-firstpass/production/Map001/Props/C-SOFA-004/C-SOFA-004.tscn",
+        "work/map001/assets/02/C-SOFA-004/r1-firstpass/production/Map001/Props/C-SOFA-004/meshes/SM_HenswickCornerChaiseSofa_cloth_Far.obj",
+        "work/map001/assets/02/C-SOFA-004/r1-firstpass/production/Map001/Props/C-SOFA-004/meshes/SM_HenswickCornerChaiseSofa_cloth_Near.obj",
+        "work/map001/assets/02/C-SOFA-004/r1-firstpass/production/Map001/Props/C-SOFA-004/meshes/SM_HenswickCornerChaiseSofa_wood_Far.obj",
+        "work/map001/assets/02/C-SOFA-004/r1-firstpass/production/Map001/Props/C-SOFA-004/meshes/SM_HenswickCornerChaiseSofa_wood_Near.obj"
+      ],
+      "validation_proof": "work/map001/supplemental/production/idra-upholstery-family-firstpass-001/proof/native-receipt.json",
+      "actual_scope": "139/139 native twice exact cold import,132 actual closed solids/130 source joins; initial real L sectional joins and stale cache UV fail retained; selected actual original Harecroft receiver foot and whole footprint; actual no source texture copy. Final art/profile held.",
+      "source_provenance": "Exact existing Idra authored original hopsack and Sella Wood092 actual registered materials, original receiver.",
+      "final_gate_status": "HELD: actual full visual, independent rubric, runtime GPU and applicable full acceptance.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "L-ORIGINAL_GRAFFITI-003",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "3001eccdb845d07f00ada3b604d6bd51eb7f0381",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/03/L-ORIGINAL_GRAFFITI-003/draft01/README.md",
+          "sha": "abdcd075dad559249bef96c3efdabd7ab11d2a6a",
+          "bytes": 775
+        },
+        {
+          "path": "work/map001/assets/03/L-ORIGINAL_GRAFFITI-003/draft01/native/MAT_URB_HarborHeronPaintedEmblem_003.tres",
+          "sha": "7f25623093340158ab12ddcf5f5ec17461292162",
+          "bytes": 1447
+        },
+        {
+          "path": "work/map001/assets/03/L-ORIGINAL_GRAFFITI-003/draft01/native/PF_URB_HarborHeronPaintedEmblem_DraftFixture.tscn",
+          "sha": "fb7ce842c94a274939585f06d125175bb7b9af26",
+          "bytes": 715
+        },
+        {
+          "path": "work/map001/assets/03/L-ORIGINAL_GRAFFITI-003/draft01/native/TEX_URB_HarborHeron_OriginalPaintedEmblem_003.svg",
+          "sha": "93e79d374aad5727a15bcfeb9fba396705c54289",
+          "bytes": 2371
+        },
+        {
+          "path": "work/map001/assets/03/L-ORIGINAL_GRAFFITI-003/draft01/native/TEX_URB_HarborHeron_OriginalPaintedEmblem_003.svg.import",
+          "sha": "d85cf696c7a09f8815fa4fadbf05ad902bf041e2",
+          "bytes": 1302
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/production/validation/civic-original-harbor-heron-draft-1230/pinned-source-and-art-comparison-closure.json",
+          "sha": "b00dd0bbe0344ee8d6872c7702bd7035ea2644ad",
+          "bytes": 11431
+        },
+        {
+          "path": "work/map001/production/validation/civic-original-harbor-heron-draft-1230/predeclared-art-and-receiver-native-gates.json",
+          "sha": "2c19d7acee491f586aa61aecf19fa6516d06abcd",
+          "bytes": 848
+        },
+        {
+          "path": "work/map001/production/validation/civic-original-harbor-heron-draft-1230/actual-native-original-harbor-heron-emblem.json",
+          "sha": "182ea24b1b15a4dd28ca67addcdd5282c8a1e798",
+          "bytes": 5672
+        },
+        {
+          "path": "work/map001/production/validation/civic-original-harbor-heron-draft-1230/actual-native-original-harbor-heron-emblem.log",
+          "sha": "ce164545c2c4ada4224d73bd3be4c26791cdbbbc",
+          "bytes": 1560
+        },
+        {
+          "path": "work/map001/production/validation/civic-original-harbor-heron-draft-1230/actual-original-art-explicit-policy-import.log",
+          "sha": "f83b7d78045c2552f5d18e52f135570135fd59c8",
+          "bytes": 1661
+        },
+        {
+          "path": "work/map001/production/validation/civic-original-harbor-heron-draft-1230/actual-original-art-initial-import.log",
+          "sha": "f83b7d78045c2552f5d18e52f135570135fd59c8",
+          "bytes": 1661
+        },
+        {
+          "path": "work/map001/production/validation/civic-original-harbor-heron-draft-1230/actual-original-emblem-summary.json",
+          "sha": "88d2b1e3b326a04ab08fbbc7b9cecd00b7469196",
+          "bytes": 1830
+        },
+        {
+          "path": "work/map001/production/validation/civic-original-harbor-heron-draft-1230/initial-default-svg-policy.txt",
+          "sha": "f907d61560f64fb4389bdb32fcd98a7bc3146f92",
+          "bytes": 129
+        },
+        {
+          "path": "work/map001/production/validation/civic-original-harbor-heron-draft-1230/verify_actual_native_heron_emblem.gd",
+          "sha": "aa3576a9620eb4f4cf76b39b024fba46af00f255",
+          "bytes": 7445
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/03/L-ORIGINAL_GRAFFITI-003/draft01/native/MAT_URB_HarborHeronPaintedEmblem_003.tres",
+        "work/map001/assets/03/L-ORIGINAL_GRAFFITI-003/draft01/native/PF_URB_HarborHeronPaintedEmblem_DraftFixture.tscn",
+        "work/map001/assets/03/L-ORIGINAL_GRAFFITI-003/draft01/native/TEX_URB_HarborHeron_OriginalPaintedEmblem_003.svg",
+        "work/map001/production/validation/civic-original-harbor-heron-draft-1230/pinned-source-and-art-comparison-closure.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/03/L-ORIGINAL_GRAFFITI-003/draft01/native/MAT_URB_HarborHeronPaintedEmblem_003.tres",
+        "work/map001/assets/03/L-ORIGINAL_GRAFFITI-003/draft01/native/PF_URB_HarborHeronPaintedEmblem_DraftFixture.tscn",
+        "work/map001/assets/03/L-ORIGINAL_GRAFFITI-003/draft01/native/TEX_URB_HarborHeron_OriginalPaintedEmblem_003.svg"
+      ],
+      "validation_proof": "work/map001/production/validation/civic-original-harbor-heron-draft-1230/actual-native-original-harbor-heron-emblem.json",
+      "actual_scope": "23/23 native, actual SVG 560×280 exact decoded native RGBA+9 mips, actual distinct shape IoU and actual original Near/Far 117/117 physical receiver points, actual source UV relief preserved. No actual rendered art claim.",
+      "source_provenance": "Original newly authored original vector motif; exact shared prior registered physical wall/source materials, no new donor.",
+      "final_gate_status": "HELD: actual full visual, independent rubric, runtime GPU and applicable full acceptance.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "I-ROCK-006",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "3001eccdb845d07f00ada3b604d6bd51eb7f0381",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/05/I-ROCK-006/draft-r1/I-ROCK-006-draft-registry-candidate.json",
+          "sha": "2a1a9d5d731c1a9ce28f08bb3b87469d77d3da50",
+          "bytes": 3210
+        },
+        {
+          "path": "work/map001/assets/05/I-ROCK-006/draft-r1/native/PF_URB_BlackmereSplitSlab.tscn",
+          "sha": "693795e2311bc79a7a5e6c3b679ed78eaa6a312d",
+          "bytes": 222
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/README.md",
+          "sha": "37b1cb251ef3a75ef60c0b1b8165165a08dccba1",
+          "bytes": 1390
+        },
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/evidence/actual-native-layered-stones-report.json",
+          "sha": "175c2f1ea81fb4ef21f0f06127d9711ce44e7277",
+          "bytes": 16196
+        },
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/evidence/actual-native-layered-stones-run1.log",
+          "sha": "00032c171ffee60fac38cb938286b0db065bdc77",
+          "bytes": 127
+        },
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/evidence/actual-throughput-and-final-hold.json",
+          "sha": "331514db85375c82e77951b130ad958c42bdceaa",
+          "bytes": 1482
+        },
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/evidence/fresh-archive-native-replay-receipt.json",
+          "sha": "778c17ee516fc65754d1e3542d967b6d67cce036",
+          "bytes": 789
+        },
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/evidence/fresh-archive-native-replay.log",
+          "sha": "4137dc4fd9e8140b4a5bf35e227761ba8af4011d",
+          "bytes": 127
+        },
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/evidence/started-at.txt",
+          "sha": "a4042f6116c02d4c2bd5f1cca80783345e997623",
+          "bytes": 21
+        },
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/evidence/unique-draft-members.json",
+          "sha": "54482349cb7ee8d3de5aa980aaf96dfd981619ca",
+          "bytes": 2505
+        },
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/production/native-install-map.json",
+          "sha": "7bb22210a59d0bf38d8519f120bbbd8e3be39caa",
+          "bytes": 2541
+        },
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/source/exact-live-backlog-snapshot-and-brief.json",
+          "sha": "90a52be46e84934a641c9e02103fac44841ba8f3",
+          "bytes": 954
+        },
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/source/exact-source-stock-role-lock.json",
+          "sha": "0333fbea0437ce694fb111552e5d36d4e86aa781",
+          "bytes": 12460
+        },
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/source/layered_stone_family.gd",
+          "sha": "00e1d7a5ab0d424252789b57ba2f8dc78d9a5484",
+          "bytes": 5206
+        },
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/source/predeclared-native-layered-stone-gates.json",
+          "sha": "3ca01f758b59fe327306709eadcd0789e9425667",
+          "bytes": 1173
+        },
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/tests/verify_native_layered_stones.gd",
+          "sha": "befddead040c26d20fb3be9a17431c3e6939acbc",
+          "bytes": 12264
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/05/I-ROCK-006/draft-r1/native/PF_URB_BlackmereSplitSlab.tscn",
+        "work/map001/production/families/CivicLayeredStoneDrafts001/source/exact-live-backlog-snapshot-and-brief.json",
+        "work/map001/production/families/CivicLayeredStoneDrafts001/source/exact-source-stock-role-lock.json",
+        "work/map001/production/families/CivicLayeredStoneDrafts001/source/layered_stone_family.gd",
+        "work/map001/production/families/CivicLayeredStoneDrafts001/source/predeclared-native-layered-stone-gates.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/05/I-ROCK-006/draft-r1/native/PF_URB_BlackmereSplitSlab.tscn"
+      ],
+      "validation_proof": "work/map001/production/families/CivicLayeredStoneDrafts001/evidence/actual-native-layered-stones-report.json",
+      "actual_scope": "274/274 actual native twice; true physical sloped fracture/terraced shoulder, original natural source metric displacement, real mixed native hardscape seat, 234 original route ticks, wrong25mm lift. Exact production encoded compaction .1258% only, no inflated performance claim.",
+      "source_provenance": "Exact existing licensed natural photograph/height source and actual hardscape receiver, original shape distinct.",
+      "final_gate_status": "HELD: actual full visual, independent rubric, runtime GPU and applicable full acceptance.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "I-ROCK-007",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "3001eccdb845d07f00ada3b604d6bd51eb7f0381",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/05/I-ROCK-007/draft-r1/I-ROCK-007-draft-registry-candidate.json",
+          "sha": "bff7e5fe066f157ebcc9bbc835efdcc9d2e2ba66",
+          "bytes": 3326
+        },
+        {
+          "path": "work/map001/assets/05/I-ROCK-007/draft-r1/native/PF_URB_RidgefenTerracedLedge.tscn",
+          "sha": "d31d227bffce781724a8c7a5d4d519e68a462069",
+          "bytes": 225
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/README.md",
+          "sha": "37b1cb251ef3a75ef60c0b1b8165165a08dccba1",
+          "bytes": 1390
+        },
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/evidence/actual-native-layered-stones-report.json",
+          "sha": "175c2f1ea81fb4ef21f0f06127d9711ce44e7277",
+          "bytes": 16196
+        },
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/evidence/actual-native-layered-stones-run1.log",
+          "sha": "00032c171ffee60fac38cb938286b0db065bdc77",
+          "bytes": 127
+        },
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/evidence/actual-throughput-and-final-hold.json",
+          "sha": "331514db85375c82e77951b130ad958c42bdceaa",
+          "bytes": 1482
+        },
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/evidence/fresh-archive-native-replay-receipt.json",
+          "sha": "778c17ee516fc65754d1e3542d967b6d67cce036",
+          "bytes": 789
+        },
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/evidence/fresh-archive-native-replay.log",
+          "sha": "4137dc4fd9e8140b4a5bf35e227761ba8af4011d",
+          "bytes": 127
+        },
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/evidence/started-at.txt",
+          "sha": "a4042f6116c02d4c2bd5f1cca80783345e997623",
+          "bytes": 21
+        },
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/evidence/unique-draft-members.json",
+          "sha": "54482349cb7ee8d3de5aa980aaf96dfd981619ca",
+          "bytes": 2505
+        },
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/production/native-install-map.json",
+          "sha": "7bb22210a59d0bf38d8519f120bbbd8e3be39caa",
+          "bytes": 2541
+        },
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/source/exact-live-backlog-snapshot-and-brief.json",
+          "sha": "90a52be46e84934a641c9e02103fac44841ba8f3",
+          "bytes": 954
+        },
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/source/exact-source-stock-role-lock.json",
+          "sha": "0333fbea0437ce694fb111552e5d36d4e86aa781",
+          "bytes": 12460
+        },
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/source/layered_stone_family.gd",
+          "sha": "00e1d7a5ab0d424252789b57ba2f8dc78d9a5484",
+          "bytes": 5206
+        },
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/source/predeclared-native-layered-stone-gates.json",
+          "sha": "3ca01f758b59fe327306709eadcd0789e9425667",
+          "bytes": 1173
+        },
+        {
+          "path": "work/map001/production/families/CivicLayeredStoneDrafts001/tests/verify_native_layered_stones.gd",
+          "sha": "befddead040c26d20fb3be9a17431c3e6939acbc",
+          "bytes": 12264
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/05/I-ROCK-007/draft-r1/native/PF_URB_RidgefenTerracedLedge.tscn",
+        "work/map001/production/families/CivicLayeredStoneDrafts001/source/exact-live-backlog-snapshot-and-brief.json",
+        "work/map001/production/families/CivicLayeredStoneDrafts001/source/exact-source-stock-role-lock.json",
+        "work/map001/production/families/CivicLayeredStoneDrafts001/source/layered_stone_family.gd",
+        "work/map001/production/families/CivicLayeredStoneDrafts001/source/predeclared-native-layered-stone-gates.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/05/I-ROCK-007/draft-r1/native/PF_URB_RidgefenTerracedLedge.tscn"
+      ],
+      "validation_proof": "work/map001/production/families/CivicLayeredStoneDrafts001/evidence/actual-native-layered-stones-report.json",
+      "actual_scope": "274/274 actual native twice; true physical sloped fracture/terraced shoulder, original natural source metric displacement, real mixed native hardscape seat, 234 original route ticks, wrong25mm lift. Exact production encoded compaction .1258% only, no inflated performance claim.",
+      "source_provenance": "Exact existing licensed natural photograph/height source and actual hardscape receiver, original shape distinct.",
+      "final_gate_status": "HELD: actual full visual, independent rubric, runtime GPU and applicable full acceptance.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "A-STOREFRONT-001",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "642c81e2ca7cf7ce9444ff147383238d6038ce90",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/COL_URB_BramleyCenteredPictureShopFar_001.tres",
+          "sha": "31334cd7f3e8a3f7d5312f3fbda97c5ed01c9370",
+          "bytes": 30434
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/COL_URB_BramleyCenteredPictureShopRear_001.tres",
+          "sha": "a900236be146d55102f63b2e0832da33823f45d2",
+          "bytes": 28028
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/COL_URB_BramleyCenteredPictureShopTrim_001.tres",
+          "sha": "627159e1b32f695e7520795e0219fcf45a796722",
+          "bytes": 4370
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/PF_URB_BramleyCenteredPictureShop_001.tscn",
+          "sha": "0e59821509b37f3f4d607f96a8ba129c0a7608da",
+          "bytes": 3146
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopFar_001.obj",
+          "sha": "2a9808f9b84e1885dc9d25ade5c7bb7cf960e869",
+          "bytes": 19582
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopFar_001.obj.import",
+          "sha": "b9f4853925e59696e0a990675344220b7674bc36",
+          "bytes": 930
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopNear_001.obj",
+          "sha": "39e8b5a9f7e6bacd96fa851868d059c61cecb7ed",
+          "bytes": 76780
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopNear_001.obj.import",
+          "sha": "96899737ba261a653244e2d41eb8c28c366c9346",
+          "bytes": 935
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopRear_001.obj",
+          "sha": "185adcac3e47fe0a31222afafaeee49489dc682d",
+          "bytes": 19644
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopRear_001.obj.import",
+          "sha": "625d4d291bea185e215a76f4771befed84cfb94a",
+          "bytes": 935
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopTrim_001.obj",
+          "sha": "db031ae77af6f551319d5925e6693462cc294245",
+          "bytes": 4115
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopTrim_001.obj.import",
+          "sha": "5bddba18fff81b1d7ee259461b5f5a2126594848",
+          "bytes": 935
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/geometry.json",
+          "sha": "8fba4bcd6e4c5cbccf1172c23fd984e8c1a29726",
+          "bytes": 4941
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/COL_URB_BramleyCenteredPictureShopFar_001.tres",
+          "sha": "58e326e0b31f32f88b6ce4a02b13da8574a9970e",
+          "bytes": 30758
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/COL_URB_BramleyCenteredPictureShopRear_001.tres",
+          "sha": "a900236be146d55102f63b2e0832da33823f45d2",
+          "bytes": 28028
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/COL_URB_BramleyCenteredPictureShopTrim_001.tres",
+          "sha": "627159e1b32f695e7520795e0219fcf45a796722",
+          "bytes": 4370
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/PF_URB_BramleyCenteredPictureShop_001.tscn",
+          "sha": "0e59821509b37f3f4d607f96a8ba129c0a7608da",
+          "bytes": 3146
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopFar_001.obj",
+          "sha": "2a9808f9b84e1885dc9d25ade5c7bb7cf960e869",
+          "bytes": 19582
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopFar_001.obj.import",
+          "sha": "459490b18ead6af30ef6b7db16e54974391bfbbd",
+          "bytes": 929
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopNear_001.obj",
+          "sha": "39e8b5a9f7e6bacd96fa851868d059c61cecb7ed",
+          "bytes": 76780
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopNear_001.obj.import",
+          "sha": "7a3cf520c4b6d0296dde168ed14045705c96abd8",
+          "bytes": 934
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopRear_001.obj",
+          "sha": "185adcac3e47fe0a31222afafaeee49489dc682d",
+          "bytes": 19644
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopRear_001.obj.import",
+          "sha": "625d4d291bea185e215a76f4771befed84cfb94a",
+          "bytes": 935
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopTrim_001.obj",
+          "sha": "db031ae77af6f551319d5925e6693462cc294245",
+          "bytes": 4115
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopTrim_001.obj.import",
+          "sha": "5bddba18fff81b1d7ee259461b5f5a2126594848",
+          "bytes": 935
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/geometry.json",
+          "sha": "84ce1fb2add356e466de4c03934635bfd7e73d04",
+          "bytes": 5368
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/README.md",
+          "sha": "14cfa48f35e663d39873d2f6a83708ce7527b025",
+          "bytes": 2835
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/actual-native-source-sidecar-pins.json",
+          "sha": "969823f35faa9af895f51acbea493e7a0a35b02c",
+          "bytes": 14999
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/actual-native-storefront-collision.json",
+          "sha": "6bf179ad64cebf1e1a1e81c67769d24966727ce8",
+          "bytes": 3892
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/actual-native-storefront-collision.log",
+          "sha": "7ba00acefd461804d2e8f757a63578601039610b",
+          "bytes": 3631
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/actual-negative-door-exact-source-import.log",
+          "sha": "8c5a6d9806d4f08e852c33c6b8043e1b2be3cb12",
+          "bytes": 3913
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/actual-original-storefront-receivers.json",
+          "sha": "1633dcd6d098e7d50e807ab9fe8a899c41ee18d0",
+          "bytes": 6807
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/actual-rough-door-probe-native.json",
+          "sha": "a9edf8d4a6f74a6c0f904f99f1dedec7d9c32a9a",
+          "bytes": 78020
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/actual-rough-door-probe-native.log",
+          "sha": "7524b9f3276a7d802b65b3381d0f369f15c822dd",
+          "bytes": 2562
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/family-draft-disposition.json",
+          "sha": "e3c59086f17d224db9d29b130af616c8322f1037",
+          "bytes": 17218
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/generation.log",
+          "sha": "ee1de737c5695b35ce3dab0bb0aa72347d290b4e",
+          "bytes": 391
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/initial-stage-missing-dependency.txt",
+          "sha": "df256a911d16828cedbf27c80abb0533d2c7254e",
+          "bytes": 332
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-family-a-timing.json",
+          "sha": "2082bc9458ace38b3c8a380505798cf8aa973e7a",
+          "bytes": 43
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-family-a.json",
+          "sha": "3218893b19acbd172046a89f82aec38734bd6d94",
+          "bytes": 201074
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-family-a.log",
+          "sha": "c2c3bd9717c776f333b2135c3672cdf60b6147d1",
+          "bytes": 831
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-family-import-timing.json",
+          "sha": "6171db5cf161843307600fa56125651c82a52570",
+          "bytes": 42
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-family-import.log",
+          "sha": "93cb5542a9ad927df893e00fea2a5f33b8d69fd1",
+          "bytes": 5373
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-r11-family-a.json",
+          "sha": "576a7cd5e5386d63999d5b8b45bd00bedcd3046a",
+          "bytes": 200291
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-r11-family-a.log",
+          "sha": "4391efa3e26556f9e11ceb8bfc5316abe2f3b49a",
+          "bytes": 108
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-r11-family-b.log",
+          "sha": "4391efa3e26556f9e11ceb8bfc5316abe2f3b49a",
+          "bytes": 108
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-r11-repeat-timing.json",
+          "sha": "df88c3a0ec7e0ac4b60947cab3a7cccf9ec1da25",
+          "bytes": 283
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/original-cold-import.log",
+          "sha": "b60806a47df443cd1f11d3830b17ea3689785e78",
+          "bytes": 15086
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/uncompressed-001-active-source-sidecar-revision.json",
+          "sha": "f8b2b7ba0affdc66ed77720fcd8306fb6f44ffec",
+          "bytes": 4259
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/uncompressed-001-actual-rough-door-probe.json",
+          "sha": "cd4117dc6a496fd9b345b9d57bce3e86afca10a8",
+          "bytes": 75080
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/uncompressed-001-actual-rough-door-probe.log",
+          "sha": "19247be23c53873e6466a15906d596a5f3c30e36",
+          "bytes": 2562
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/uncompressed-001-native-collision-rebuild.log",
+          "sha": "641c7ae2e901c9faf15de1980b85e800eaa9d00e",
+          "bytes": 131
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/uncompressed-001-native-import.log",
+          "sha": "e5ac048eb1a65ae3134365c8153bb50886b2f95f",
+          "bytes": 2167
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/uncompressed-001-trial-after.json",
+          "sha": "c17ae8c8a2b0f28f8fb10220244a931b91b172b2",
+          "bytes": 1494
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/uncompressed-001-trial-before.json",
+          "sha": "5e88885475b0cc3c8871e8f29d136c7202c06be9",
+          "bytes": 1040
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/fixtures/PF_StorefrontFamilyActualReceiver.tscn",
+          "sha": "8f27081e2c466211b0b4f1ed97a669537a1d4920",
+          "bytes": 3149
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/fixtures/build_001_uncompressed_collision.gd",
+          "sha": "45b3b23e8c5e914467c5a6c5ba5197387c0d5c62",
+          "bytes": 667
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/fixtures/build_actual_storefront_collision.gd",
+          "sha": "caf97fca4ef8f8627dc51a487a85cfca3f26cd2d",
+          "bytes": 979
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/fixtures/preflight_actual_storefront_receivers.gd",
+          "sha": "cfb680ba4ec2f55704acefdfd47d91836dc6c4b2",
+          "bytes": 1913
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/fixtures/probe_actual_rough_door_rays.gd",
+          "sha": "c2227e215e36e56a8547b047a4bab9c725d3b791",
+          "bytes": 1929
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/fixtures/verify_storefront_family.gd",
+          "sha": "90b5e9a3003ae22abfd9cb81107561a3db3d7a7e",
+          "bytes": 13136
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/source/actual-original-negative-leaf-stock-lock.json",
+          "sha": "696a827fd0457b8509d8f475b8b5d679c446338a",
+          "bytes": 2317
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/source/build_storefront_family.py",
+          "sha": "708624f8d6ad94935f0627aac452a41286382cad",
+          "bytes": 9125
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/source/exact-existing-source-lock.json",
+          "sha": "75a6206e1e2b8f8211d372d9ac246bd747afa746",
+          "bytes": 17826
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/source/finalize_actual_storefront_sidecars.py",
+          "sha": "c8204566a92101b44b67cd28480d5db484d71a16",
+          "bytes": 1546
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/source/prepare_uncompressed_001_native_trial.py",
+          "sha": "bb28e434e6e412bbcecefd9a21f5700be52e5b47",
+          "bytes": 1142
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/source/protect_001_uncompressed_revision.py",
+          "sha": "b3fb9cc28369c82f3a2582afe5158d39206db30c",
+          "bytes": 2492
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/source/stage_storefront_family.py",
+          "sha": "0a8e503cfef446b66da347301e07e261aa6709a9",
+          "bytes": 3045
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/source/storefront-family-recipe.json",
+          "sha": "e534c1d1efd90e06a8225cfd3636adc1a548907d",
+          "bytes": 2612
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/COL_URB_BramleyCenteredPictureShopFar_001.tres",
+        "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/COL_URB_BramleyCenteredPictureShopRear_001.tres",
+        "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/COL_URB_BramleyCenteredPictureShopTrim_001.tres",
+        "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/PF_URB_BramleyCenteredPictureShop_001.tscn",
+        "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopFar_001.obj",
+        "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopNear_001.obj",
+        "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopRear_001.obj",
+        "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopTrim_001.obj",
+        "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/geometry.json",
+        "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/COL_URB_BramleyCenteredPictureShopFar_001.tres",
+        "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/COL_URB_BramleyCenteredPictureShopRear_001.tres",
+        "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/COL_URB_BramleyCenteredPictureShopTrim_001.tres",
+        "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/PF_URB_BramleyCenteredPictureShop_001.tscn",
+        "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopFar_001.obj",
+        "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopNear_001.obj",
+        "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopRear_001.obj",
+        "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopTrim_001.obj",
+        "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/geometry.json",
+        "work/map001/supplemental/architecture/storefront-family-pilot-001/source/actual-original-negative-leaf-stock-lock.json",
+        "work/map001/supplemental/architecture/storefront-family-pilot-001/source/build_storefront_family.py",
+        "work/map001/supplemental/architecture/storefront-family-pilot-001/source/exact-existing-source-lock.json",
+        "work/map001/supplemental/architecture/storefront-family-pilot-001/source/finalize_actual_storefront_sidecars.py",
+        "work/map001/supplemental/architecture/storefront-family-pilot-001/source/prepare_uncompressed_001_native_trial.py",
+        "work/map001/supplemental/architecture/storefront-family-pilot-001/source/protect_001_uncompressed_revision.py",
+        "work/map001/supplemental/architecture/storefront-family-pilot-001/source/stage_storefront_family.py",
+        "work/map001/supplemental/architecture/storefront-family-pilot-001/source/storefront-family-recipe.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/COL_URB_BramleyCenteredPictureShopFar_001.tres",
+        "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/COL_URB_BramleyCenteredPictureShopRear_001.tres",
+        "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/COL_URB_BramleyCenteredPictureShopTrim_001.tres",
+        "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/PF_URB_BramleyCenteredPictureShop_001.tscn",
+        "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopFar_001.obj",
+        "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopNear_001.obj",
+        "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopRear_001.obj",
+        "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopTrim_001.obj"
+      ],
+      "validation_proof": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-r11-family-a.json",
+      "actual_scope": "1197/1197 native twice; genuine original A001 1187/1197 native aperture precision failure corrected by actual force_disable_mesh_compression only, original source unchanged; six original controller legs all grounded, wrong closed entry blocked. Actual detached receiver seam and physical aperture.",
+      "source_provenance": "Exact original Ridgemere/Harecroft stock geometry and reused registered frame/glazing components; inherited optical glass hold.",
+      "final_gate_status": "HELD: actual full visual, independent rubric, runtime GPU and applicable full acceptance.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "A-STOREFRONT-002",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "642c81e2ca7cf7ce9444ff147383238d6038ce90",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/COL_URB_HarrowgateSideEntryGridDisplayFar_002.tres",
+          "sha": "49ecb6aac2a586a127c7295280578b1d04058a2f",
+          "bytes": 28742
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/COL_URB_HarrowgateSideEntryGridDisplayRear_002.tres",
+          "sha": "82f7cfceaac57207d92f493655e1bd0f4c1a1c3c",
+          "bytes": 27488
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/COL_URB_HarrowgateSideEntryGridDisplayTrim_002.tres",
+          "sha": "2d4af394e80dc48377ba4254abeaac4368ae777c",
+          "bytes": 4614
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/PF_URB_HarrowgateSideEntryGridDisplay_002.tscn",
+          "sha": "bb4aee10693754bd55be161a662fb3702db07626",
+          "bytes": 3220
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/SM_URB_HarrowgateSideEntryGridDisplayFar_002.obj",
+          "sha": "6d1c45463008778af4dd7417029ee02ad86f6148",
+          "bytes": 19717
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/SM_URB_HarrowgateSideEntryGridDisplayFar_002.obj.import",
+          "sha": "99dfbbb30670e4d1db2378a355253be64a99c1ad",
+          "bytes": 954
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/SM_URB_HarrowgateSideEntryGridDisplayNear_002.obj",
+          "sha": "50ea81727576efb16772f02ff50bb1f5a740239b",
+          "bytes": 81511
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/SM_URB_HarrowgateSideEntryGridDisplayNear_002.obj.import",
+          "sha": "75af1fb0783d331982bea87de551187fdebe91ea",
+          "bytes": 959
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/SM_URB_HarrowgateSideEntryGridDisplayRear_002.obj",
+          "sha": "b60a1d35340bda41981cd166b9a36b724e57c0a0",
+          "bytes": 19785
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/SM_URB_HarrowgateSideEntryGridDisplayRear_002.obj.import",
+          "sha": "1e233469d6df7f94ecb974af83e39a249a1c6932",
+          "bytes": 958
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/SM_URB_HarrowgateSideEntryGridDisplayTrim_002.obj",
+          "sha": "956d66f04790e5fbf28ebfb50985cfab0e595a18",
+          "bytes": 4330
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/SM_URB_HarrowgateSideEntryGridDisplayTrim_002.obj.import",
+          "sha": "598067a5a38db741cdf8f2fc4a91ad520bc41ab0",
+          "bytes": 958
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/geometry.json",
+          "sha": "700349e5a6ccd7fb9907f9c254ecae9fc850e69d",
+          "bytes": 4960
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/README.md",
+          "sha": "14cfa48f35e663d39873d2f6a83708ce7527b025",
+          "bytes": 2835
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/actual-native-source-sidecar-pins.json",
+          "sha": "969823f35faa9af895f51acbea493e7a0a35b02c",
+          "bytes": 14999
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/actual-native-storefront-collision.json",
+          "sha": "6bf179ad64cebf1e1a1e81c67769d24966727ce8",
+          "bytes": 3892
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/actual-native-storefront-collision.log",
+          "sha": "7ba00acefd461804d2e8f757a63578601039610b",
+          "bytes": 3631
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/actual-negative-door-exact-source-import.log",
+          "sha": "8c5a6d9806d4f08e852c33c6b8043e1b2be3cb12",
+          "bytes": 3913
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/actual-original-storefront-receivers.json",
+          "sha": "1633dcd6d098e7d50e807ab9fe8a899c41ee18d0",
+          "bytes": 6807
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/actual-rough-door-probe-native.json",
+          "sha": "a9edf8d4a6f74a6c0f904f99f1dedec7d9c32a9a",
+          "bytes": 78020
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/actual-rough-door-probe-native.log",
+          "sha": "7524b9f3276a7d802b65b3381d0f369f15c822dd",
+          "bytes": 2562
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/family-draft-disposition.json",
+          "sha": "e3c59086f17d224db9d29b130af616c8322f1037",
+          "bytes": 17218
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/generation.log",
+          "sha": "ee1de737c5695b35ce3dab0bb0aa72347d290b4e",
+          "bytes": 391
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/initial-stage-missing-dependency.txt",
+          "sha": "df256a911d16828cedbf27c80abb0533d2c7254e",
+          "bytes": 332
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-family-a-timing.json",
+          "sha": "2082bc9458ace38b3c8a380505798cf8aa973e7a",
+          "bytes": 43
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-family-a.json",
+          "sha": "3218893b19acbd172046a89f82aec38734bd6d94",
+          "bytes": 201074
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-family-a.log",
+          "sha": "c2c3bd9717c776f333b2135c3672cdf60b6147d1",
+          "bytes": 831
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-family-import-timing.json",
+          "sha": "6171db5cf161843307600fa56125651c82a52570",
+          "bytes": 42
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-family-import.log",
+          "sha": "93cb5542a9ad927df893e00fea2a5f33b8d69fd1",
+          "bytes": 5373
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-r11-family-a.json",
+          "sha": "576a7cd5e5386d63999d5b8b45bd00bedcd3046a",
+          "bytes": 200291
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-r11-family-a.log",
+          "sha": "4391efa3e26556f9e11ceb8bfc5316abe2f3b49a",
+          "bytes": 108
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-r11-family-b.log",
+          "sha": "4391efa3e26556f9e11ceb8bfc5316abe2f3b49a",
+          "bytes": 108
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-r11-repeat-timing.json",
+          "sha": "df88c3a0ec7e0ac4b60947cab3a7cccf9ec1da25",
+          "bytes": 283
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/original-cold-import.log",
+          "sha": "b60806a47df443cd1f11d3830b17ea3689785e78",
+          "bytes": 15086
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/uncompressed-001-active-source-sidecar-revision.json",
+          "sha": "f8b2b7ba0affdc66ed77720fcd8306fb6f44ffec",
+          "bytes": 4259
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/uncompressed-001-actual-rough-door-probe.json",
+          "sha": "cd4117dc6a496fd9b345b9d57bce3e86afca10a8",
+          "bytes": 75080
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/uncompressed-001-actual-rough-door-probe.log",
+          "sha": "19247be23c53873e6466a15906d596a5f3c30e36",
+          "bytes": 2562
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/uncompressed-001-native-collision-rebuild.log",
+          "sha": "641c7ae2e901c9faf15de1980b85e800eaa9d00e",
+          "bytes": 131
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/uncompressed-001-native-import.log",
+          "sha": "e5ac048eb1a65ae3134365c8153bb50886b2f95f",
+          "bytes": 2167
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/uncompressed-001-trial-after.json",
+          "sha": "c17ae8c8a2b0f28f8fb10220244a931b91b172b2",
+          "bytes": 1494
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/uncompressed-001-trial-before.json",
+          "sha": "5e88885475b0cc3c8871e8f29d136c7202c06be9",
+          "bytes": 1040
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/fixtures/PF_StorefrontFamilyActualReceiver.tscn",
+          "sha": "8f27081e2c466211b0b4f1ed97a669537a1d4920",
+          "bytes": 3149
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/fixtures/build_001_uncompressed_collision.gd",
+          "sha": "45b3b23e8c5e914467c5a6c5ba5197387c0d5c62",
+          "bytes": 667
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/fixtures/build_actual_storefront_collision.gd",
+          "sha": "caf97fca4ef8f8627dc51a487a85cfca3f26cd2d",
+          "bytes": 979
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/fixtures/preflight_actual_storefront_receivers.gd",
+          "sha": "cfb680ba4ec2f55704acefdfd47d91836dc6c4b2",
+          "bytes": 1913
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/fixtures/probe_actual_rough_door_rays.gd",
+          "sha": "c2227e215e36e56a8547b047a4bab9c725d3b791",
+          "bytes": 1929
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/fixtures/verify_storefront_family.gd",
+          "sha": "90b5e9a3003ae22abfd9cb81107561a3db3d7a7e",
+          "bytes": 13136
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/source/actual-original-negative-leaf-stock-lock.json",
+          "sha": "696a827fd0457b8509d8f475b8b5d679c446338a",
+          "bytes": 2317
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/source/build_storefront_family.py",
+          "sha": "708624f8d6ad94935f0627aac452a41286382cad",
+          "bytes": 9125
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/source/exact-existing-source-lock.json",
+          "sha": "75a6206e1e2b8f8211d372d9ac246bd747afa746",
+          "bytes": 17826
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/source/finalize_actual_storefront_sidecars.py",
+          "sha": "c8204566a92101b44b67cd28480d5db484d71a16",
+          "bytes": 1546
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/source/prepare_uncompressed_001_native_trial.py",
+          "sha": "bb28e434e6e412bbcecefd9a21f5700be52e5b47",
+          "bytes": 1142
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/source/protect_001_uncompressed_revision.py",
+          "sha": "b3fb9cc28369c82f3a2582afe5158d39206db30c",
+          "bytes": 2492
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/source/stage_storefront_family.py",
+          "sha": "0a8e503cfef446b66da347301e07e261aa6709a9",
+          "bytes": 3045
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/source/storefront-family-recipe.json",
+          "sha": "e534c1d1efd90e06a8225cfd3636adc1a548907d",
+          "bytes": 2612
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/COL_URB_HarrowgateSideEntryGridDisplayFar_002.tres",
+        "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/COL_URB_HarrowgateSideEntryGridDisplayRear_002.tres",
+        "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/COL_URB_HarrowgateSideEntryGridDisplayTrim_002.tres",
+        "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/PF_URB_HarrowgateSideEntryGridDisplay_002.tscn",
+        "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/SM_URB_HarrowgateSideEntryGridDisplayFar_002.obj",
+        "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/SM_URB_HarrowgateSideEntryGridDisplayNear_002.obj",
+        "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/SM_URB_HarrowgateSideEntryGridDisplayRear_002.obj",
+        "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/SM_URB_HarrowgateSideEntryGridDisplayTrim_002.obj",
+        "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/geometry.json",
+        "work/map001/supplemental/architecture/storefront-family-pilot-001/source/actual-original-negative-leaf-stock-lock.json",
+        "work/map001/supplemental/architecture/storefront-family-pilot-001/source/build_storefront_family.py",
+        "work/map001/supplemental/architecture/storefront-family-pilot-001/source/exact-existing-source-lock.json",
+        "work/map001/supplemental/architecture/storefront-family-pilot-001/source/finalize_actual_storefront_sidecars.py",
+        "work/map001/supplemental/architecture/storefront-family-pilot-001/source/prepare_uncompressed_001_native_trial.py",
+        "work/map001/supplemental/architecture/storefront-family-pilot-001/source/protect_001_uncompressed_revision.py",
+        "work/map001/supplemental/architecture/storefront-family-pilot-001/source/stage_storefront_family.py",
+        "work/map001/supplemental/architecture/storefront-family-pilot-001/source/storefront-family-recipe.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/COL_URB_HarrowgateSideEntryGridDisplayFar_002.tres",
+        "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/COL_URB_HarrowgateSideEntryGridDisplayRear_002.tres",
+        "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/COL_URB_HarrowgateSideEntryGridDisplayTrim_002.tres",
+        "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/PF_URB_HarrowgateSideEntryGridDisplay_002.tscn",
+        "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/SM_URB_HarrowgateSideEntryGridDisplayFar_002.obj",
+        "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/SM_URB_HarrowgateSideEntryGridDisplayNear_002.obj",
+        "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/SM_URB_HarrowgateSideEntryGridDisplayRear_002.obj",
+        "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/SM_URB_HarrowgateSideEntryGridDisplayTrim_002.obj"
+      ],
+      "validation_proof": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-r11-family-a.json",
+      "actual_scope": "1197/1197 native twice; genuine original A001 1187/1197 native aperture precision failure corrected by actual force_disable_mesh_compression only, original source unchanged; six original controller legs all grounded, wrong closed entry blocked. Actual detached receiver seam and physical aperture.",
+      "source_provenance": "Exact original Ridgemere/Harecroft stock geometry and reused registered frame/glazing components; inherited optical glass hold.",
+      "final_gate_status": "HELD: actual full visual, independent rubric, runtime GPU and applicable full acceptance.",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "A-STOREFRONT-003",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "642c81e2ca7cf7ce9444ff147383238d6038ce90",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/COL_URB_CresswellRecessedArchShopFar_003.tres",
+          "sha": "9ace1a0bc0b8674b461b9f183d6cdefc24a6c3a0",
+          "bytes": 30434
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/COL_URB_CresswellRecessedArchShopRear_003.tres",
+          "sha": "7d9e52ee16a0b4abbd4e22969b0b9c11b2435d0c",
+          "bytes": 28508
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/COL_URB_CresswellRecessedArchShopReveal_003.tres",
+          "sha": "0133a497b48004135d197ded8f03b544163e27b5",
+          "bytes": 3682
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/COL_URB_CresswellRecessedArchShopTrim_003.tres",
+          "sha": "745381593ddee7a39334989ef8c0dcb26ca2eb3e",
+          "bytes": 5246
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/PF_URB_CresswellRecessedArchShop_003.tscn",
+          "sha": "2d5368dc1fe2cf7d16dc7537989fe99003c94929",
+          "bytes": 3555
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopFar_003.obj",
+          "sha": "5e381b2cf55dcb637f9de07996a36df245bb3bd9",
+          "bytes": 19582
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopFar_003.obj.import",
+          "sha": "741d13890475a7b22184183024bedb7257bdeb15",
+          "bytes": 924
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopNear_003.obj",
+          "sha": "093b37a6f808ac34fa444d71618fc0629ad949bf",
+          "bytes": 76780
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopNear_003.obj.import",
+          "sha": "ca4ac6071f9ccb88a13aaea9af0dd3de14a3a309",
+          "bytes": 929
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopRear_003.obj",
+          "sha": "726941294797f8838a3d3fd9581d44f139170723",
+          "bytes": 19582
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopRear_003.obj.import",
+          "sha": "c4f0c49ecb9c63810e4c9c62926c3b9bb785d5c1",
+          "bytes": 929
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopReveal_003.obj",
+          "sha": "170b282cdddac21c979685d4da1d4899a92aac28",
+          "bytes": 3838
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopReveal_003.obj.import",
+          "sha": "53fc62752c936567c6b9a63d362c6cdf6f6ea03e",
+          "bytes": 939
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopTrim_003.obj",
+          "sha": "8c3d7dbe21862f64cbd574440b0ec76e655e9f0a",
+          "bytes": 4925
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopTrim_003.obj.import",
+          "sha": "4ea0f1126ca7fb8f2e0d84729fa32227cd8a2e94",
+          "bytes": 929
+        },
+        {
+          "path": "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/geometry.json",
+          "sha": "a1027f0a840a0ce1a6782e0f5b11e0580455d598",
+          "bytes": 6492
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/README.md",
+          "sha": "14cfa48f35e663d39873d2f6a83708ce7527b025",
+          "bytes": 2835
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/actual-native-source-sidecar-pins.json",
+          "sha": "969823f35faa9af895f51acbea493e7a0a35b02c",
+          "bytes": 14999
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/actual-native-storefront-collision.json",
+          "sha": "6bf179ad64cebf1e1a1e81c67769d24966727ce8",
+          "bytes": 3892
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/actual-native-storefront-collision.log",
+          "sha": "7ba00acefd461804d2e8f757a63578601039610b",
+          "bytes": 3631
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/actual-negative-door-exact-source-import.log",
+          "sha": "8c5a6d9806d4f08e852c33c6b8043e1b2be3cb12",
+          "bytes": 3913
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/actual-original-storefront-receivers.json",
+          "sha": "1633dcd6d098e7d50e807ab9fe8a899c41ee18d0",
+          "bytes": 6807
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/actual-rough-door-probe-native.json",
+          "sha": "a9edf8d4a6f74a6c0f904f99f1dedec7d9c32a9a",
+          "bytes": 78020
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/actual-rough-door-probe-native.log",
+          "sha": "7524b9f3276a7d802b65b3381d0f369f15c822dd",
+          "bytes": 2562
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/family-draft-disposition.json",
+          "sha": "e3c59086f17d224db9d29b130af616c8322f1037",
+          "bytes": 17218
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/generation.log",
+          "sha": "ee1de737c5695b35ce3dab0bb0aa72347d290b4e",
+          "bytes": 391
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/initial-stage-missing-dependency.txt",
+          "sha": "df256a911d16828cedbf27c80abb0533d2c7254e",
+          "bytes": 332
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-family-a-timing.json",
+          "sha": "2082bc9458ace38b3c8a380505798cf8aa973e7a",
+          "bytes": 43
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-family-a.json",
+          "sha": "3218893b19acbd172046a89f82aec38734bd6d94",
+          "bytes": 201074
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-family-a.log",
+          "sha": "c2c3bd9717c776f333b2135c3672cdf60b6147d1",
+          "bytes": 831
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-family-import-timing.json",
+          "sha": "6171db5cf161843307600fa56125651c82a52570",
+          "bytes": 42
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-family-import.log",
+          "sha": "93cb5542a9ad927df893e00fea2a5f33b8d69fd1",
+          "bytes": 5373
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-r11-family-a.json",
+          "sha": "576a7cd5e5386d63999d5b8b45bd00bedcd3046a",
+          "bytes": 200291
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-r11-family-a.log",
+          "sha": "4391efa3e26556f9e11ceb8bfc5316abe2f3b49a",
+          "bytes": 108
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-r11-family-b.log",
+          "sha": "4391efa3e26556f9e11ceb8bfc5316abe2f3b49a",
+          "bytes": 108
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-r11-repeat-timing.json",
+          "sha": "df88c3a0ec7e0ac4b60947cab3a7cccf9ec1da25",
+          "bytes": 283
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/original-cold-import.log",
+          "sha": "b60806a47df443cd1f11d3830b17ea3689785e78",
+          "bytes": 15086
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/uncompressed-001-active-source-sidecar-revision.json",
+          "sha": "f8b2b7ba0affdc66ed77720fcd8306fb6f44ffec",
+          "bytes": 4259
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/uncompressed-001-actual-rough-door-probe.json",
+          "sha": "cd4117dc6a496fd9b345b9d57bce3e86afca10a8",
+          "bytes": 75080
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/uncompressed-001-actual-rough-door-probe.log",
+          "sha": "19247be23c53873e6466a15906d596a5f3c30e36",
+          "bytes": 2562
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/uncompressed-001-native-collision-rebuild.log",
+          "sha": "641c7ae2e901c9faf15de1980b85e800eaa9d00e",
+          "bytes": 131
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/uncompressed-001-native-import.log",
+          "sha": "e5ac048eb1a65ae3134365c8153bb50886b2f95f",
+          "bytes": 2167
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/uncompressed-001-trial-after.json",
+          "sha": "c17ae8c8a2b0f28f8fb10220244a931b91b172b2",
+          "bytes": 1494
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/uncompressed-001-trial-before.json",
+          "sha": "5e88885475b0cc3c8871e8f29d136c7202c06be9",
+          "bytes": 1040
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/fixtures/PF_StorefrontFamilyActualReceiver.tscn",
+          "sha": "8f27081e2c466211b0b4f1ed97a669537a1d4920",
+          "bytes": 3149
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/fixtures/build_001_uncompressed_collision.gd",
+          "sha": "45b3b23e8c5e914467c5a6c5ba5197387c0d5c62",
+          "bytes": 667
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/fixtures/build_actual_storefront_collision.gd",
+          "sha": "caf97fca4ef8f8627dc51a487a85cfca3f26cd2d",
+          "bytes": 979
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/fixtures/preflight_actual_storefront_receivers.gd",
+          "sha": "cfb680ba4ec2f55704acefdfd47d91836dc6c4b2",
+          "bytes": 1913
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/fixtures/probe_actual_rough_door_rays.gd",
+          "sha": "c2227e215e36e56a8547b047a4bab9c725d3b791",
+          "bytes": 1929
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/fixtures/verify_storefront_family.gd",
+          "sha": "90b5e9a3003ae22abfd9cb81107561a3db3d7a7e",
+          "bytes": 13136
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/source/actual-original-negative-leaf-stock-lock.json",
+          "sha": "696a827fd0457b8509d8f475b8b5d679c446338a",
+          "bytes": 2317
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/source/build_storefront_family.py",
+          "sha": "708624f8d6ad94935f0627aac452a41286382cad",
+          "bytes": 9125
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/source/exact-existing-source-lock.json",
+          "sha": "75a6206e1e2b8f8211d372d9ac246bd747afa746",
+          "bytes": 17826
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/source/finalize_actual_storefront_sidecars.py",
+          "sha": "c8204566a92101b44b67cd28480d5db484d71a16",
+          "bytes": 1546
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/source/prepare_uncompressed_001_native_trial.py",
+          "sha": "bb28e434e6e412bbcecefd9a21f5700be52e5b47",
+          "bytes": 1142
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/source/protect_001_uncompressed_revision.py",
+          "sha": "b3fb9cc28369c82f3a2582afe5158d39206db30c",
+          "bytes": 2492
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/source/stage_storefront_family.py",
+          "sha": "0a8e503cfef446b66da347301e07e261aa6709a9",
+          "bytes": 3045
+        },
+        {
+          "path": "work/map001/supplemental/architecture/storefront-family-pilot-001/source/storefront-family-recipe.json",
+          "sha": "e534c1d1efd90e06a8225cfd3636adc1a548907d",
+          "bytes": 2612
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/COL_URB_CresswellRecessedArchShopFar_003.tres",
+        "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/COL_URB_CresswellRecessedArchShopRear_003.tres",
+        "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/COL_URB_CresswellRecessedArchShopReveal_003.tres",
+        "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/COL_URB_CresswellRecessedArchShopTrim_003.tres",
+        "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/PF_URB_CresswellRecessedArchShop_003.tscn",
+        "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopFar_003.obj",
+        "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopNear_003.obj",
+        "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopRear_003.obj",
+        "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopReveal_003.obj",
+        "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopTrim_003.obj",
+        "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/geometry.json",
+        "work/map001/supplemental/architecture/storefront-family-pilot-001/source/actual-original-negative-leaf-stock-lock.json",
+        "work/map001/supplemental/architecture/storefront-family-pilot-001/source/build_storefront_family.py",
+        "work/map001/supplemental/architecture/storefront-family-pilot-001/source/exact-existing-source-lock.json",
+        "work/map001/supplemental/architecture/storefront-family-pilot-001/source/finalize_actual_storefront_sidecars.py",
+        "work/map001/supplemental/architecture/storefront-family-pilot-001/source/prepare_uncompressed_001_native_trial.py",
+        "work/map001/supplemental/architecture/storefront-family-pilot-001/source/protect_001_uncompressed_revision.py",
+        "work/map001/supplemental/architecture/storefront-family-pilot-001/source/stage_storefront_family.py",
+        "work/map001/supplemental/architecture/storefront-family-pilot-001/source/storefront-family-recipe.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/COL_URB_CresswellRecessedArchShopFar_003.tres",
+        "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/COL_URB_CresswellRecessedArchShopRear_003.tres",
+        "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/COL_URB_CresswellRecessedArchShopReveal_003.tres",
+        "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/COL_URB_CresswellRecessedArchShopTrim_003.tres",
+        "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/PF_URB_CresswellRecessedArchShop_003.tscn",
+        "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopFar_003.obj",
+        "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopNear_003.obj",
+        "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopRear_003.obj",
+        "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopReveal_003.obj",
+        "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopTrim_003.obj"
+      ],
+      "validation_proof": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-r11-family-a.json",
+      "actual_scope": "1197/1197 native twice; genuine original A001 1187/1197 native aperture precision failure corrected by actual force_disable_mesh_compression only, original source unchanged; six original controller legs all grounded, wrong closed entry blocked. Actual detached receiver seam and physical aperture.",
+      "source_provenance": "Exact original Ridgemere/Harecroft stock geometry and reused registered frame/glazing components; inherited optical glass hold.",
+      "final_gate_status": "HELD: actual full visual, independent rubric, runtime GPU and applicable full acceptance.",
       "visual_quality_score": null,
       "preview_paths": [],
       "integrated": false

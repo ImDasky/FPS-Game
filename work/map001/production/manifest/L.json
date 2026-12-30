@@ -2029,7 +2029,7 @@
     ],
     "technical_specifications": "Original decal masks with appropriate roughness and normal channels; true native bound decal or specific renderer blocker.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source and engine-compatible output where applicable",
       "real preview evidence",
@@ -2045,9 +2045,25 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:59Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "23/23 native, actual SVG 560×280 exact decoded native RGBA+9 mips, actual distinct shape IoU and actual original Near/Far 117/117 physical receiver points, actual source UV relief preserved. No actual rendered art claim. Exact source checkpoint 3001eccdb845d07f00ada3b604d6bd51eb7f0381"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/03/L-ORIGINAL_GRAFFITI-003/draft01/native/MAT_URB_HarborHeronPaintedEmblem_003.tres",
+      "work/map001/assets/03/L-ORIGINAL_GRAFFITI-003/draft01/native/PF_URB_HarborHeronPaintedEmblem_DraftFixture.tscn",
+      "work/map001/assets/03/L-ORIGINAL_GRAFFITI-003/draft01/native/TEX_URB_HarborHeron_OriginalPaintedEmblem_003.svg",
+      "work/map001/production/validation/civic-original-harbor-heron-draft-1230/pinned-source-and-art-comparison-closure.json"
+    ],
+    "production_paths": [
+      "work/map001/assets/03/L-ORIGINAL_GRAFFITI-003/draft01/native/MAT_URB_HarborHeronPaintedEmblem_003.tres",
+      "work/map001/assets/03/L-ORIGINAL_GRAFFITI-003/draft01/native/PF_URB_HarborHeronPaintedEmblem_DraftFixture.tscn",
+      "work/map001/assets/03/L-ORIGINAL_GRAFFITI-003/draft01/native/TEX_URB_HarborHeron_OriginalPaintedEmblem_003.svg"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -2058,13 +2074,20 @@
     "destruction_compatibility": null,
     "producing_agent": "03",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "3001eccdb845d07f00ada3b604d6bd51eb7f0381",
+    "licensing_provenance": "Original newly authored original vector motif; exact shared prior registered physical wall/source materials, no new donor.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/production/validation/civic-original-harbor-heron-draft-1230/actual-native-original-harbor-heron-emblem.json",
+      "source_commit": "3001eccdb845d07f00ada3b604d6bd51eb7f0381",
+      "final_gate_status": "HELD: actual full visual, independent rubric, runtime GPU and applicable full acceptance.",
+      "integrated": false
+    }
   },
   {
     "id": "L-ORIGINAL_GRAFFITI-004",

@@ -6922,7 +6922,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -6941,9 +6941,52 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:59Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "1197/1197 native twice; genuine original A001 1187/1197 native aperture precision failure corrected by actual force_disable_mesh_compression only, original source unchanged; six original controller legs all grounded, wrong closed entry blocked. Actual detached receiver seam and physical aperture. Exact source checkpoint 642c81e2ca7cf7ce9444ff147383238d6038ce90"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/COL_URB_BramleyCenteredPictureShopFar_001.tres",
+      "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/COL_URB_BramleyCenteredPictureShopRear_001.tres",
+      "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/COL_URB_BramleyCenteredPictureShopTrim_001.tres",
+      "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/PF_URB_BramleyCenteredPictureShop_001.tscn",
+      "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopFar_001.obj",
+      "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopNear_001.obj",
+      "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopRear_001.obj",
+      "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopTrim_001.obj",
+      "work/map001/assets/01/A-STOREFRONT-001/r1-first-pass-bramleycenteredpictureshop/native/geometry.json",
+      "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/COL_URB_BramleyCenteredPictureShopFar_001.tres",
+      "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/COL_URB_BramleyCenteredPictureShopRear_001.tres",
+      "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/COL_URB_BramleyCenteredPictureShopTrim_001.tres",
+      "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/PF_URB_BramleyCenteredPictureShop_001.tscn",
+      "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopFar_001.obj",
+      "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopNear_001.obj",
+      "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopRear_001.obj",
+      "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopTrim_001.obj",
+      "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/geometry.json",
+      "work/map001/supplemental/architecture/storefront-family-pilot-001/source/actual-original-negative-leaf-stock-lock.json",
+      "work/map001/supplemental/architecture/storefront-family-pilot-001/source/build_storefront_family.py",
+      "work/map001/supplemental/architecture/storefront-family-pilot-001/source/exact-existing-source-lock.json",
+      "work/map001/supplemental/architecture/storefront-family-pilot-001/source/finalize_actual_storefront_sidecars.py",
+      "work/map001/supplemental/architecture/storefront-family-pilot-001/source/prepare_uncompressed_001_native_trial.py",
+      "work/map001/supplemental/architecture/storefront-family-pilot-001/source/protect_001_uncompressed_revision.py",
+      "work/map001/supplemental/architecture/storefront-family-pilot-001/source/stage_storefront_family.py",
+      "work/map001/supplemental/architecture/storefront-family-pilot-001/source/storefront-family-recipe.json"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/COL_URB_BramleyCenteredPictureShopFar_001.tres",
+      "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/COL_URB_BramleyCenteredPictureShopRear_001.tres",
+      "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/COL_URB_BramleyCenteredPictureShopTrim_001.tres",
+      "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/PF_URB_BramleyCenteredPictureShop_001.tscn",
+      "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopFar_001.obj",
+      "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopNear_001.obj",
+      "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopRear_001.obj",
+      "work/map001/assets/01/A-STOREFRONT-001/r11-first-pass-bramleycenteredpictureshop/native/SM_URB_BramleyCenteredPictureShopTrim_001.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -6954,13 +6997,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "642c81e2ca7cf7ce9444ff147383238d6038ce90",
+    "licensing_provenance": "Exact original Ridgemere/Harecroft stock geometry and reused registered frame/glazing components; inherited optical glass hold.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-r11-family-a.json",
+      "source_commit": "642c81e2ca7cf7ce9444ff147383238d6038ce90",
+      "final_gate_status": "HELD: actual full visual, independent rubric, runtime GPU and applicable full acceptance.",
+      "integrated": false
+    }
   },
   {
     "id": "A-STOREFRONT-002",
@@ -6978,7 +7028,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -6997,9 +7047,43 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:59Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "1197/1197 native twice; genuine original A001 1187/1197 native aperture precision failure corrected by actual force_disable_mesh_compression only, original source unchanged; six original controller legs all grounded, wrong closed entry blocked. Actual detached receiver seam and physical aperture. Exact source checkpoint 642c81e2ca7cf7ce9444ff147383238d6038ce90"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/COL_URB_HarrowgateSideEntryGridDisplayFar_002.tres",
+      "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/COL_URB_HarrowgateSideEntryGridDisplayRear_002.tres",
+      "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/COL_URB_HarrowgateSideEntryGridDisplayTrim_002.tres",
+      "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/PF_URB_HarrowgateSideEntryGridDisplay_002.tscn",
+      "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/SM_URB_HarrowgateSideEntryGridDisplayFar_002.obj",
+      "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/SM_URB_HarrowgateSideEntryGridDisplayNear_002.obj",
+      "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/SM_URB_HarrowgateSideEntryGridDisplayRear_002.obj",
+      "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/SM_URB_HarrowgateSideEntryGridDisplayTrim_002.obj",
+      "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/geometry.json",
+      "work/map001/supplemental/architecture/storefront-family-pilot-001/source/actual-original-negative-leaf-stock-lock.json",
+      "work/map001/supplemental/architecture/storefront-family-pilot-001/source/build_storefront_family.py",
+      "work/map001/supplemental/architecture/storefront-family-pilot-001/source/exact-existing-source-lock.json",
+      "work/map001/supplemental/architecture/storefront-family-pilot-001/source/finalize_actual_storefront_sidecars.py",
+      "work/map001/supplemental/architecture/storefront-family-pilot-001/source/prepare_uncompressed_001_native_trial.py",
+      "work/map001/supplemental/architecture/storefront-family-pilot-001/source/protect_001_uncompressed_revision.py",
+      "work/map001/supplemental/architecture/storefront-family-pilot-001/source/stage_storefront_family.py",
+      "work/map001/supplemental/architecture/storefront-family-pilot-001/source/storefront-family-recipe.json"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/COL_URB_HarrowgateSideEntryGridDisplayFar_002.tres",
+      "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/COL_URB_HarrowgateSideEntryGridDisplayRear_002.tres",
+      "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/COL_URB_HarrowgateSideEntryGridDisplayTrim_002.tres",
+      "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/PF_URB_HarrowgateSideEntryGridDisplay_002.tscn",
+      "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/SM_URB_HarrowgateSideEntryGridDisplayFar_002.obj",
+      "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/SM_URB_HarrowgateSideEntryGridDisplayNear_002.obj",
+      "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/SM_URB_HarrowgateSideEntryGridDisplayRear_002.obj",
+      "work/map001/assets/01/A-STOREFRONT-002/r1-first-pass-harrowgatesideentrygriddisplay/native/SM_URB_HarrowgateSideEntryGridDisplayTrim_002.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -7010,13 +7094,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "642c81e2ca7cf7ce9444ff147383238d6038ce90",
+    "licensing_provenance": "Exact original Ridgemere/Harecroft stock geometry and reused registered frame/glazing components; inherited optical glass hold.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-r11-family-a.json",
+      "source_commit": "642c81e2ca7cf7ce9444ff147383238d6038ce90",
+      "final_gate_status": "HELD: actual full visual, independent rubric, runtime GPU and applicable full acceptance.",
+      "integrated": false
+    }
   },
   {
     "id": "A-STOREFRONT-003",
@@ -7034,7 +7125,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -7053,9 +7144,47 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:59Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "1197/1197 native twice; genuine original A001 1187/1197 native aperture precision failure corrected by actual force_disable_mesh_compression only, original source unchanged; six original controller legs all grounded, wrong closed entry blocked. Actual detached receiver seam and physical aperture. Exact source checkpoint 642c81e2ca7cf7ce9444ff147383238d6038ce90"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/COL_URB_CresswellRecessedArchShopFar_003.tres",
+      "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/COL_URB_CresswellRecessedArchShopRear_003.tres",
+      "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/COL_URB_CresswellRecessedArchShopReveal_003.tres",
+      "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/COL_URB_CresswellRecessedArchShopTrim_003.tres",
+      "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/PF_URB_CresswellRecessedArchShop_003.tscn",
+      "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopFar_003.obj",
+      "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopNear_003.obj",
+      "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopRear_003.obj",
+      "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopReveal_003.obj",
+      "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopTrim_003.obj",
+      "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/geometry.json",
+      "work/map001/supplemental/architecture/storefront-family-pilot-001/source/actual-original-negative-leaf-stock-lock.json",
+      "work/map001/supplemental/architecture/storefront-family-pilot-001/source/build_storefront_family.py",
+      "work/map001/supplemental/architecture/storefront-family-pilot-001/source/exact-existing-source-lock.json",
+      "work/map001/supplemental/architecture/storefront-family-pilot-001/source/finalize_actual_storefront_sidecars.py",
+      "work/map001/supplemental/architecture/storefront-family-pilot-001/source/prepare_uncompressed_001_native_trial.py",
+      "work/map001/supplemental/architecture/storefront-family-pilot-001/source/protect_001_uncompressed_revision.py",
+      "work/map001/supplemental/architecture/storefront-family-pilot-001/source/stage_storefront_family.py",
+      "work/map001/supplemental/architecture/storefront-family-pilot-001/source/storefront-family-recipe.json"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/COL_URB_CresswellRecessedArchShopFar_003.tres",
+      "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/COL_URB_CresswellRecessedArchShopRear_003.tres",
+      "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/COL_URB_CresswellRecessedArchShopReveal_003.tres",
+      "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/COL_URB_CresswellRecessedArchShopTrim_003.tres",
+      "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/PF_URB_CresswellRecessedArchShop_003.tscn",
+      "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopFar_003.obj",
+      "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopNear_003.obj",
+      "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopRear_003.obj",
+      "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopReveal_003.obj",
+      "work/map001/assets/01/A-STOREFRONT-003/r1-first-pass-cresswellrecessedarchshop/native/SM_URB_CresswellRecessedArchShopTrim_003.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -7066,13 +7195,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "642c81e2ca7cf7ce9444ff147383238d6038ce90",
+    "licensing_provenance": "Exact original Ridgemere/Harecroft stock geometry and reused registered frame/glazing components; inherited optical glass hold.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/storefront-family-pilot-001/checks/native-r11-family-a.json",
+      "source_commit": "642c81e2ca7cf7ce9444ff147383238d6038ce90",
+      "final_gate_status": "HELD: actual full visual, independent rubric, runtime GPU and applicable full acceptance.",
+      "integrated": false
+    }
   },
   {
     "id": "A-STOREFRONT-004",
