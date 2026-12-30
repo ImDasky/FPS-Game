@@ -1849,7 +1849,7 @@
     ],
     "technical_specifications": "Original decal masks with appropriate roughness and normal channels; true native bound decal or specific renderer blocker.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source and engine-compatible output where applicable",
       "real preview evidence",
@@ -1865,9 +1865,29 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T18:55:00Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "44/44 native and 10/10 analytic; glass angular proxy not true refraction, SVG wall graphics actual imported mip0 and source; no GPU/visual approval. Exact source verified at 7d118ea1edef595f17f76e6b44a687fb850d3d8b."
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/03/shared-wall-graphics-draft01/DraftWallGraphicBind.gd",
+      "work/map001/assets/03/shared-wall-graphics-draft01/SH_URB_WallGraphicRegistered_Draft01.gdshader",
+      "work/map001/production/validation/civic-wall-glass-drafts-1230/author_original_wall_graphics.py",
+      "work/map001/production/validation/civic-wall-glass-drafts-1230/draft-recipes-and-frozen-gates.json",
+      "work/map001/production/validation/civic-wall-glass-drafts-1230/pinned-original-closure.json",
+      "work/map001/assets/03/L-ORIGINAL_GRAFFITI-001/draft01/native/MAT_URB_GrowHereStencil_001.tres",
+      "work/map001/assets/03/L-ORIGINAL_GRAFFITI-001/draft01/native/PF_URB_GrowHereStencil_DraftFixture.tscn",
+      "work/map001/assets/03/L-ORIGINAL_GRAFFITI-001/draft01/native/TEX_URB_GrowHere_OriginalStencil_001.svg"
+    ],
+    "production_paths": [
+      "work/map001/assets/03/L-ORIGINAL_GRAFFITI-001/draft01/native/MAT_URB_GrowHereStencil_001.tres",
+      "work/map001/assets/03/L-ORIGINAL_GRAFFITI-001/draft01/native/PF_URB_GrowHereStencil_DraftFixture.tscn",
+      "work/map001/assets/03/L-ORIGINAL_GRAFFITI-001/draft01/native/TEX_URB_GrowHere_OriginalStencil_001.svg"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -1878,13 +1898,20 @@
     "destruction_compatibility": null,
     "producing_agent": "03",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "7d118ea1edef595f17f76e6b44a687fb850d3d8b",
+    "licensing_provenance": "35 exact canonical prior source paths, font provenance and original editable vector artwork, no new donor.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/production/validation/civic-wall-glass-drafts-1230/actual-native-civic-wall-glass.json",
+      "source_commit": "7d118ea1edef595f17f76e6b44a687fb850d3d8b",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "integrated": false
+    }
   },
   {
     "id": "L-ORIGINAL_GRAFFITI-002",
@@ -2379,7 +2406,7 @@
     ],
     "technical_specifications": "Original decal masks with appropriate roughness and normal channels; true native bound decal or specific renderer blocker.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source and engine-compatible output where applicable",
       "real preview evidence",
@@ -2395,9 +2422,29 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T18:55:00Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "44/44 native and 10/10 analytic; glass angular proxy not true refraction, SVG wall graphics actual imported mip0 and source; no GPU/visual approval. Exact source verified at 7d118ea1edef595f17f76e6b44a687fb850d3d8b."
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/03/shared-wall-graphics-draft01/DraftWallGraphicBind.gd",
+      "work/map001/assets/03/shared-wall-graphics-draft01/SH_URB_WallGraphicRegistered_Draft01.gdshader",
+      "work/map001/production/validation/civic-wall-glass-drafts-1230/author_original_wall_graphics.py",
+      "work/map001/production/validation/civic-wall-glass-drafts-1230/draft-recipes-and-frozen-gates.json",
+      "work/map001/production/validation/civic-wall-glass-drafts-1230/pinned-original-closure.json",
+      "work/map001/assets/03/L-ORIGINAL_POSTER-001/draft01/native/MAT_URB_RepairDayNotice_001.tres",
+      "work/map001/assets/03/L-ORIGINAL_POSTER-001/draft01/native/PF_URB_RepairDayNotice_DraftFixture.tscn",
+      "work/map001/assets/03/L-ORIGINAL_POSTER-001/draft01/native/TEX_URB_RepairDay_OriginalNotice_001.svg"
+    ],
+    "production_paths": [
+      "work/map001/assets/03/L-ORIGINAL_POSTER-001/draft01/native/MAT_URB_RepairDayNotice_001.tres",
+      "work/map001/assets/03/L-ORIGINAL_POSTER-001/draft01/native/PF_URB_RepairDayNotice_DraftFixture.tscn",
+      "work/map001/assets/03/L-ORIGINAL_POSTER-001/draft01/native/TEX_URB_RepairDay_OriginalNotice_001.svg"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -2408,13 +2455,20 @@
     "destruction_compatibility": null,
     "producing_agent": "03",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "7d118ea1edef595f17f76e6b44a687fb850d3d8b",
+    "licensing_provenance": "35 exact canonical prior source paths, font provenance and original editable vector artwork, no new donor.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/production/validation/civic-wall-glass-drafts-1230/actual-native-civic-wall-glass.json",
+      "source_commit": "7d118ea1edef595f17f76e6b44a687fb850d3d8b",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "integrated": false
+    }
   },
   {
     "id": "L-ORIGINAL_POSTER-002",
@@ -2803,7 +2857,7 @@
     ],
     "technical_specifications": "Original decal masks with appropriate roughness and normal channels; true native bound decal or specific renderer blocker.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "VALIDATING",
+    "current_status": "REVISION_REQUIRED",
     "expected_deliverables": [
       "editable source and engine-compatible output where applicable",
       "real preview evidence",
@@ -2825,6 +2879,12 @@
         "event": "DRAFT_NATIVE_SCOPE_PASS",
         "previous": "BACKLOG",
         "note": "Family native 45/45 and mask numeric 12/12; no raster/GPU verification. Original geometry/texture data unchanged. Final approval unchanged; exact source verified GitHub 5048c7d355486b6e37962858b4bb602a9d662d11; see work/map001/production/validation/urban-markings-first-drafts-1230/actual-native-draft-slots.json"
+      },
+      {
+        "at": "2026-12-30T18:55:00Z",
+        "event": "DRAFT_INDEPENDENT_SOURCE_QA",
+        "previous": "VALIDATING",
+        "note": "At +8m moved fixture, intended center mask 1→0 for both; quarter-turn arrow off-center samples 0→1 and 1→0. No change to source geometry; fixed world anchor rejected. Exact source verified at 5048c7d355486b6e37962858b4bb602a9d662d11."
       }
     ],
     "source_paths": [
@@ -2849,7 +2909,7 @@
     "destruction_compatibility": null,
     "producing_agent": "03",
     "reviewing_agent": null,
-    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
+    "validation_status": "COVERAGE_FIRST_DRAFT_REAL_TECHNICAL_FAILURE_RETAINED",
     "visual_quality_score": null,
     "preview_paths": [],
     "git_commit": "5048c7d355486b6e37962858b4bb602a9d662d11",
@@ -2860,8 +2920,9 @@
       "actual_editable_native_candidate": true,
       "proof": "work/map001/production/validation/urban-markings-first-drafts-1230/actual-native-draft-slots.json",
       "source_commit": "5048c7d355486b6e37962858b4bb602a9d662d11",
-      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
-      "integrated": false
+      "final_gate_status": "HELD: actual independently confirmed instance translation/rotation bug; shared correction queued; no visual/quality approval.",
+      "integrated": false,
+      "independent_scoped_qa": "work/map001/production/validation/coverage-first-independent-12-20261230/actual-first12-independent-source-closure-and-relocation.json"
     }
   },
   {
@@ -2880,7 +2941,7 @@
     ],
     "technical_specifications": "Original decal masks with appropriate roughness and normal channels; true native bound decal or specific renderer blocker.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "VALIDATING",
+    "current_status": "REVISION_REQUIRED",
     "expected_deliverables": [
       "editable source and engine-compatible output where applicable",
       "real preview evidence",
@@ -2902,6 +2963,12 @@
         "event": "DRAFT_NATIVE_SCOPE_PASS",
         "previous": "BACKLOG",
         "note": "Family native 45/45 and mask numeric 12/12; no raster/GPU verification. Original geometry/texture data unchanged. Final approval unchanged; exact source verified GitHub 5048c7d355486b6e37962858b4bb602a9d662d11; see work/map001/production/validation/urban-markings-first-drafts-1230/actual-native-draft-slots.json"
+      },
+      {
+        "at": "2026-12-30T18:55:00Z",
+        "event": "DRAFT_INDEPENDENT_SOURCE_QA",
+        "previous": "VALIDATING",
+        "note": "At +8m moved fixture, intended center mask 1→0 for both; quarter-turn arrow off-center samples 0→1 and 1→0. No change to source geometry; fixed world anchor rejected. Exact source verified at 5048c7d355486b6e37962858b4bb602a9d662d11."
       }
     ],
     "source_paths": [
@@ -2926,7 +2993,7 @@
     "destruction_compatibility": null,
     "producing_agent": "03",
     "reviewing_agent": null,
-    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
+    "validation_status": "COVERAGE_FIRST_DRAFT_REAL_TECHNICAL_FAILURE_RETAINED",
     "visual_quality_score": null,
     "preview_paths": [],
     "git_commit": "5048c7d355486b6e37962858b4bb602a9d662d11",
@@ -2937,8 +3004,9 @@
       "actual_editable_native_candidate": true,
       "proof": "work/map001/production/validation/urban-markings-first-drafts-1230/actual-native-draft-slots.json",
       "source_commit": "5048c7d355486b6e37962858b4bb602a9d662d11",
-      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
-      "integrated": false
+      "final_gate_status": "HELD: actual independently confirmed instance translation/rotation bug; shared correction queued; no visual/quality approval.",
+      "integrated": false,
+      "independent_scoped_qa": "work/map001/production/validation/coverage-first-independent-12-20261230/actual-first12-independent-source-closure-and-relocation.json"
     }
   },
   {

@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
   "scope": "Verified new candidate coverage after coverage-first change; not final acceptance",
-  "as_of": "2026-12-30T18:46Z",
-  "actual_distinct_new_drafts": 12,
+  "as_of": "2026-12-30T18:55Z",
+  "actual_distinct_new_drafts": 27,
+  "actual_drafts_with_revision_required": 3,
   "additional_fully_accepted": 0,
   "additional_integrated": 0,
   "records": [
@@ -111,7 +112,9 @@
       "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
       "visual_quality_score": null,
       "preview_paths": [],
-      "integrated": false
+      "integrated": false,
+      "independent_qa_state": "INDEPENDENT_ACTUAL_SOURCE_CLOSURE_AND_DISTINCTNESS_PASS_SCOPED; no whole approval",
+      "independent_qa_proof": "work/map001/production/validation/coverage-first-independent-12-20261230/actual-first12-independent-source-closure-and-relocation.json"
     },
     {
       "asset_id": "A-ARCHITECTURAL_TRIM-005",
@@ -218,7 +221,9 @@
       "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
       "visual_quality_score": null,
       "preview_paths": [],
-      "integrated": false
+      "integrated": false,
+      "independent_qa_state": "INDEPENDENT_ACTUAL_SOURCE_CLOSURE_AND_DISTINCTNESS_PASS_SCOPED; no whole approval",
+      "independent_qa_proof": "work/map001/production/validation/coverage-first-independent-12-20261230/actual-first12-independent-source-closure-and-relocation.json"
     },
     {
       "asset_id": "A-ARCHITECTURAL_TRIM-006",
@@ -325,7 +330,9 @@
       "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
       "visual_quality_score": null,
       "preview_paths": [],
-      "integrated": false
+      "integrated": false,
+      "independent_qa_state": "INDEPENDENT_ACTUAL_SOURCE_CLOSURE_AND_DISTINCTNESS_PASS_SCOPED; no whole approval",
+      "independent_qa_proof": "work/map001/production/validation/coverage-first-independent-12-20261230/actual-first12-independent-source-closure-and-relocation.json"
     },
     {
       "asset_id": "C-PLATE_CUP_BOTTLE-002",
@@ -429,7 +436,9 @@
       "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
       "visual_quality_score": null,
       "preview_paths": [],
-      "integrated": false
+      "integrated": false,
+      "independent_qa_state": "INDEPENDENT_ACTUAL_SOURCE_CLOSURE_AND_DISTINCTNESS_PASS_SCOPED; no whole approval",
+      "independent_qa_proof": "work/map001/production/validation/coverage-first-independent-12-20261230/actual-first12-independent-source-closure-and-relocation.json"
     },
     {
       "asset_id": "C-PLATE_CUP_BOTTLE-003",
@@ -533,7 +542,9 @@
       "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
       "visual_quality_score": null,
       "preview_paths": [],
-      "integrated": false
+      "integrated": false,
+      "independent_qa_state": "INDEPENDENT_ACTUAL_SOURCE_CLOSURE_AND_DISTINCTNESS_PASS_SCOPED; no whole approval",
+      "independent_qa_proof": "work/map001/production/validation/coverage-first-independent-12-20261230/actual-first12-independent-source-closure-and-relocation.json"
     },
     {
       "asset_id": "C-PLATE_CUP_BOTTLE-004",
@@ -637,7 +648,9 @@
       "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
       "visual_quality_score": null,
       "preview_paths": [],
-      "integrated": false
+      "integrated": false,
+      "independent_qa_state": "INDEPENDENT_ACTUAL_SOURCE_CLOSURE_AND_DISTINCTNESS_PASS_SCOPED; no whole approval",
+      "independent_qa_proof": "work/map001/production/validation/coverage-first-independent-12-20261230/actual-first12-independent-source-closure-and-relocation.json"
     },
     {
       "asset_id": "K-WOOD-004",
@@ -739,10 +752,6 @@
         }
       ],
       "source_paths": [
-        "work/map001/assets/03/shared-road-paint-draft01/DraftRoadReceiverBind.gd",
-        "work/map001/assets/03/shared-road-paint-draft01/SH_URB_RoadPaintBoundReceiver_Draft01.gdshader",
-        "work/map001/production/validation/urban-markings-first-drafts-1230/draft-recipes-and-frozen-gates.json",
-        "work/map001/production/validation/urban-markings-first-drafts-1230/pinned-original-native-source-closure.json",
         "work/map001/assets/03/K-WOOD-004/draft01/native/MAT_URB_Wood_WeatheredPaintedExterior_004.tres"
       ],
       "production_paths": [
@@ -754,12 +763,40 @@
       "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
       "visual_quality_score": null,
       "preview_paths": [],
-      "integrated": false
+      "integrated": false,
+      "direct_material_texture_dependencies": [
+        "work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k/distressed_painted_planks_basecolor_sRGB_2k.png",
+        "work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k/distressed_painted_planks_normalGL_2k.png",
+        "work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k/distressed_painted_planks_roughness_2k.png",
+        "work/map001/assets/03/shared-source/polyhaven/distressed_painted_planks/runtime-2k/distressed_painted_planks_AO_2k.png"
+      ],
+      "shared_receipt_paths_not_dependencies": [
+        "work/map001/assets/03/shared-road-paint-draft01/DraftRoadReceiverBind.gd",
+        "work/map001/assets/03/shared-road-paint-draft01/SH_URB_RoadPaintBoundReceiver_Draft01.gdshader",
+        "work/map001/production/validation/urban-markings-first-drafts-1230/draft-recipes-and-frozen-gates.json",
+        "work/map001/production/validation/urban-markings-first-drafts-1230/pinned-original-native-source-closure.json",
+        "work/map001/production/validation/urban-markings-first-drafts-1230/actual-independent-mask-math.json",
+        "work/map001/production/validation/urban-markings-first-drafts-1230/actual-independent-mask-math.log",
+        "work/map001/production/validation/urban-markings-first-drafts-1230/actual-independent-mask-math_initial_json_failure.txt",
+        "work/map001/production/validation/urban-markings-first-drafts-1230/actual-independent-mask-math_initial_rotation_index_failure.json",
+        "work/map001/production/validation/urban-markings-first-drafts-1230/actual-independent-mask-math_initial_rotation_index_failure.log",
+        "work/map001/production/validation/urban-markings-first-drafts-1230/actual-native-draft-slots.json",
+        "work/map001/production/validation/urban-markings-first-drafts-1230/actual-native-draft-slots.log",
+        "work/map001/production/validation/urban-markings-first-drafts-1230/actual-native-import.log",
+        "work/map001/production/validation/urban-markings-first-drafts-1230/actual-three-draft-custody-summary.json",
+        "work/map001/production/validation/urban-markings-first-drafts-1230/verify_actual_draft_slots.gd",
+        "work/map001/production/validation/urban-markings-first-drafts-1230/verify_draft_mask_math.py",
+        "work/map001/production/validation/urban-markings-first-drafts-1230/verify_draft_mask_math_initial_json_checker.py",
+        "work/map001/production/validation/urban-markings-first-drafts-1230/verify_draft_mask_math_initial_rotation_index_checker.py"
+      ],
+      "independent_qa": "Exact native material direct deps are .tres and four texture maps; unrelated road paint evidence must not invalidate wood.",
+      "independent_qa_state": "INDEPENDENT_ACTUAL_SOURCE_CLOSURE_AND_DISTINCTNESS_PASS_SCOPED; no whole approval",
+      "independent_qa_proof": "work/map001/production/validation/coverage-first-independent-12-20261230/actual-first12-independent-source-closure-and-relocation.json"
     },
     {
       "asset_id": "L-ROAD_MARKING-001",
       "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
-      "canonical_status": "VALIDATING",
+      "canonical_status": "REVISION_REQUIRED",
       "source_commit": "5048c7d355486b6e37962858b4bb602a9d662d11",
       "own_paths": [
         {
@@ -875,15 +912,18 @@
       "validation_proof": "work/map001/production/validation/urban-markings-first-drafts-1230/actual-native-draft-slots.json",
       "actual_scope": "Family native 45/45 and mask numeric 12/12; no raster/GPU verification. Original geometry/texture data unchanged.",
       "source_provenance": "Exact original CC0 photographed Distressed Painted Planks and existing Halewick receiver/maps, separate authored masks.",
-      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "final_gate_status": "HELD: actual independently confirmed instance translation/rotation bug; shared correction queued; no visual/quality approval.",
       "visual_quality_score": null,
       "preview_paths": [],
-      "integrated": false
+      "integrated": false,
+      "independent_qa": "At +8m moved fixture, intended center mask 1→0 for both; quarter-turn arrow off-center samples 0→1 and 1→0. No change to source geometry; fixed world anchor rejected.",
+      "independent_qa_state": "INDEPENDENT_ACTUAL_SOURCE_CLOSURE_AND_DISTINCTNESS_PASS_SCOPED; no whole approval",
+      "independent_qa_proof": "work/map001/production/validation/coverage-first-independent-12-20261230/actual-first12-independent-source-closure-and-relocation.json"
     },
     {
       "asset_id": "L-ROAD_MARKING-002",
       "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
-      "canonical_status": "VALIDATING",
+      "canonical_status": "REVISION_REQUIRED",
       "source_commit": "5048c7d355486b6e37962858b4bb602a9d662d11",
       "own_paths": [
         {
@@ -999,10 +1039,13 @@
       "validation_proof": "work/map001/production/validation/urban-markings-first-drafts-1230/actual-native-draft-slots.json",
       "actual_scope": "Family native 45/45 and mask numeric 12/12; no raster/GPU verification. Original geometry/texture data unchanged.",
       "source_provenance": "Exact original CC0 photographed Distressed Painted Planks and existing Halewick receiver/maps, separate authored masks.",
-      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "final_gate_status": "HELD: actual independently confirmed instance translation/rotation bug; shared correction queued; no visual/quality approval.",
       "visual_quality_score": null,
       "preview_paths": [],
-      "integrated": false
+      "integrated": false,
+      "independent_qa": "At +8m moved fixture, intended center mask 1→0 for both; quarter-turn arrow off-center samples 0→1 and 1→0. No change to source geometry; fixed world anchor rejected.",
+      "independent_qa_state": "INDEPENDENT_ACTUAL_SOURCE_CLOSURE_AND_DISTINCTNESS_PASS_SCOPED; no whole approval",
+      "independent_qa_proof": "work/map001/production/validation/coverage-first-independent-12-20261230/actual-first12-independent-source-closure-and-relocation.json"
     },
     {
       "asset_id": "D-METAL_FENCE-004",
@@ -1120,7 +1163,9 @@
       "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
       "visual_quality_score": null,
       "preview_paths": [],
-      "integrated": false
+      "integrated": false,
+      "independent_qa_state": "INDEPENDENT_ACTUAL_SOURCE_CLOSURE_AND_DISTINCTNESS_PASS_SCOPED; no whole approval",
+      "independent_qa_proof": "work/map001/production/validation/coverage-first-independent-12-20261230/actual-first12-independent-source-closure-and-relocation.json"
     },
     {
       "asset_id": "D-METAL_FENCE-005",
@@ -1238,7 +1283,9 @@
       "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
       "visual_quality_score": null,
       "preview_paths": [],
-      "integrated": false
+      "integrated": false,
+      "independent_qa_state": "INDEPENDENT_ACTUAL_SOURCE_CLOSURE_AND_DISTINCTNESS_PASS_SCOPED; no whole approval",
+      "independent_qa_proof": "work/map001/production/validation/coverage-first-independent-12-20261230/actual-first12-independent-source-closure-and-relocation.json"
     },
     {
       "asset_id": "D-METAL_FENCE-006",
@@ -1353,6 +1400,2102 @@
       "validation_proof": "work/map001/production/families/CivicFenceFamilyDrafts001/evidence/actual-family-native-report.json",
       "actual_scope": "Family native 711/711 twice; existing stock seating, mixed join, 234 controller ticks. Retained initial failure; no final visual, UV2/export/GPU acceptance.",
       "source_provenance": "Existing exact original authored zinc PBR and stock decorative game receiver; native mesh recipe, no new donor.",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false,
+      "independent_qa_state": "INDEPENDENT_ACTUAL_SOURCE_CLOSURE_AND_DISTINCTNESS_PASS_SCOPED; no whole approval",
+      "independent_qa_proof": "work/map001/production/validation/coverage-first-independent-12-20261230/actual-first12-independent-source-closure-and-relocation.json"
+    },
+    {
+      "asset_id": "F-MIXED_GARBAGE-002",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "0e563b2eb24373a3b2b2e7d47bacb60ad89c9f49",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/04/F-MIXED_GARBAGE-002/r1-family-draft/README.md",
+          "sha": "492a8b38f5c1d7be204b4d9860565085e000f287",
+          "bytes": 664
+        },
+        {
+          "path": "work/map001/assets/04/F-MIXED_GARBAGE-002/r1-family-draft/asset_metadata.json",
+          "sha": "b5bdb0ea6e9f7d66637b450e1ff86056df481b3e",
+          "bytes": 3981
+        },
+        {
+          "path": "work/map001/assets/04/F-MIXED_GARBAGE-002/r1-family-draft/author/layout.json",
+          "sha": "a516d020bbdfe3a826855d8758590c09a9e84c5b",
+          "bytes": 2787
+        },
+        {
+          "path": "work/map001/assets/04/F-MIXED_GARBAGE-002/r1-family-draft/production/F-MIXED_GARBAGE-002.tscn",
+          "sha": "a50572eaa3bbe2510fb4edcbff9b778995f77a56",
+          "bytes": 1587
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/README.md",
+          "sha": "61cbe2a3f35c36911381fee8f68fb0c642c4e884",
+          "bytes": 2005
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/assembly-brief.json",
+          "sha": "ebad17a6f912bb1a0c9b6c092748dab5bbb8a3af",
+          "bytes": 3239
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/build_assemblies.py",
+          "sha": "19e9b5c998ebc63967dc64f99706de9ba360a036",
+          "bytes": 6807
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/native_export.gd",
+          "sha": "1540c2311a2a69fb58e2ae0384e095f9bfc9b135",
+          "bytes": 3758
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/receiver_grade_station_search.gd",
+          "sha": "707d56c3b86ca2bd3ed59689518d71ba5c5fc1c3",
+          "bytes": 3057
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/run_assemblies.py",
+          "sha": "bc5febb3e8f65b2d491f978276d454f80ac0b9af",
+          "bytes": 4311
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/source-pins.json",
+          "sha": "032e8e3bc2946a13007d86798ccdb2a649a3ff7e",
+          "bytes": 47489
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/stage_native.py",
+          "sha": "471c9740bde0ace70c184f3b7ee278c80adafc2e",
+          "bytes": 3626
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/ternwick-foot-threshold-diagnostic.gd",
+          "sha": "27294771d539f102fbf16a688f4b103f9910d0c6",
+          "bytes": 1434
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/verify_assemblies.gd",
+          "sha": "d1ccfebd0ba02d957ef9f06cce23451efb30c48c",
+          "bytes": 10426
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/actual-bounded-receiver-grade-station-search.json",
+          "sha": "2a18042757f821e9a7065729b68c659a72479706",
+          "bytes": 3226
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/actual-initial-corrected-yaw-ternwick-foot-diagnostic.json",
+          "sha": "c438aa3b27b30d7aff8e14e38f4a5e78d9b4cc27",
+          "bytes": 2862
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/actual-native-family-assemblies.json",
+          "sha": "201c93a3c7bbf2d5b1ea25a08bf87a08df184d23",
+          "bytes": 77805
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/corrected-yaw-real-receiver-contact-diagnostic.json",
+          "sha": "84ca2f49e779103b33883832758328ba0def2508",
+          "bytes": 77926
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/initial-fixture-sidecar-diagnostic.txt",
+          "sha": "6863445a87154fb11aa1868743a49d3630810475",
+          "bytes": 646
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/initial-inverse-yaw-native-failure.json",
+          "sha": "9ba230dfa5279f29e88683007e2edcb4bf47774d",
+          "bytes": 81254
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/initial-inverse-yaw-serialization-diagnostic.json",
+          "sha": "3fca521914b1ce8f1b9bd3bf36b77531252bd3ed",
+          "bytes": 3085
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/layout-summary.json",
+          "sha": "825cb62bef62e8eeb8a7df646fc8c57cb6259d23",
+          "bytes": 10520
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/native-original-source-hulls.json",
+          "sha": "196e133494f5271dbf05dbe5af57bc19f4f8da04",
+          "bytes": 81561
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/pinned-original-runtime-git-identity.json",
+          "sha": "596b88ce08a4064c08fb28f7721a4ed73ec0392b",
+          "bytes": 41162
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/production-measurement.json",
+          "sha": "b7d896cb1ade624d33bdb895d324273b3b2ce2aa",
+          "bytes": 2239
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/rapid-draft-batch-summary.json",
+          "sha": "97320e0ca75307f3e924104f50af933235164bc0",
+          "bytes": 4734
+        }
+      ],
+      "source_paths": [
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/assembly-brief.json",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/build_assemblies.py",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/native_export.gd",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/receiver_grade_station_search.gd",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/run_assemblies.py",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/source-pins.json",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/stage_native.py",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/ternwick-foot-threshold-diagnostic.gd",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/verify_assemblies.gd",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/pinned-original-runtime-git-identity.json",
+        "work/map001/assets/04/F-MIXED_GARBAGE-002/r1-family-draft/author/layout.json",
+        "work/map001/assets/04/F-MIXED_GARBAGE-002/r1-family-draft/production/F-MIXED_GARBAGE-002.tscn"
+      ],
+      "production_paths": [
+        "work/map001/assets/04/F-MIXED_GARBAGE-002/r1-family-draft/production/F-MIXED_GARBAGE-002.tscn"
+      ],
+      "validation_proof": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/actual-native-family-assemblies.json",
+      "actual_scope": "89/89 actual native; exact source contact and mixed-LOD gaps; no visual approval.",
+      "source_provenance": "Nine exact existing child assets across three distinct arrangements and actual receiver pins.",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "F-MIXED_GARBAGE-003",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "0e563b2eb24373a3b2b2e7d47bacb60ad89c9f49",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/04/F-MIXED_GARBAGE-003/r1-family-draft/README.md",
+          "sha": "8686483f611cad84357c5c95128d4addbdaeba56",
+          "bytes": 657
+        },
+        {
+          "path": "work/map001/assets/04/F-MIXED_GARBAGE-003/r1-family-draft/asset_metadata.json",
+          "sha": "5aa38b284b22d23a8057c062306a4afca614efbf",
+          "bytes": 3931
+        },
+        {
+          "path": "work/map001/assets/04/F-MIXED_GARBAGE-003/r1-family-draft/author/layout.json",
+          "sha": "53db132607f302fbb172fc1ace4f047bd7d8d9a2",
+          "bytes": 2746
+        },
+        {
+          "path": "work/map001/assets/04/F-MIXED_GARBAGE-003/r1-family-draft/production/F-MIXED_GARBAGE-003.tscn",
+          "sha": "b67eadab45edf6a5097fb813b6c97b3e145d6b93",
+          "bytes": 1546
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/README.md",
+          "sha": "61cbe2a3f35c36911381fee8f68fb0c642c4e884",
+          "bytes": 2005
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/assembly-brief.json",
+          "sha": "ebad17a6f912bb1a0c9b6c092748dab5bbb8a3af",
+          "bytes": 3239
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/build_assemblies.py",
+          "sha": "19e9b5c998ebc63967dc64f99706de9ba360a036",
+          "bytes": 6807
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/native_export.gd",
+          "sha": "1540c2311a2a69fb58e2ae0384e095f9bfc9b135",
+          "bytes": 3758
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/receiver_grade_station_search.gd",
+          "sha": "707d56c3b86ca2bd3ed59689518d71ba5c5fc1c3",
+          "bytes": 3057
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/run_assemblies.py",
+          "sha": "bc5febb3e8f65b2d491f978276d454f80ac0b9af",
+          "bytes": 4311
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/source-pins.json",
+          "sha": "032e8e3bc2946a13007d86798ccdb2a649a3ff7e",
+          "bytes": 47489
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/stage_native.py",
+          "sha": "471c9740bde0ace70c184f3b7ee278c80adafc2e",
+          "bytes": 3626
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/ternwick-foot-threshold-diagnostic.gd",
+          "sha": "27294771d539f102fbf16a688f4b103f9910d0c6",
+          "bytes": 1434
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/verify_assemblies.gd",
+          "sha": "d1ccfebd0ba02d957ef9f06cce23451efb30c48c",
+          "bytes": 10426
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/actual-bounded-receiver-grade-station-search.json",
+          "sha": "2a18042757f821e9a7065729b68c659a72479706",
+          "bytes": 3226
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/actual-initial-corrected-yaw-ternwick-foot-diagnostic.json",
+          "sha": "c438aa3b27b30d7aff8e14e38f4a5e78d9b4cc27",
+          "bytes": 2862
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/actual-native-family-assemblies.json",
+          "sha": "201c93a3c7bbf2d5b1ea25a08bf87a08df184d23",
+          "bytes": 77805
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/corrected-yaw-real-receiver-contact-diagnostic.json",
+          "sha": "84ca2f49e779103b33883832758328ba0def2508",
+          "bytes": 77926
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/initial-fixture-sidecar-diagnostic.txt",
+          "sha": "6863445a87154fb11aa1868743a49d3630810475",
+          "bytes": 646
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/initial-inverse-yaw-native-failure.json",
+          "sha": "9ba230dfa5279f29e88683007e2edcb4bf47774d",
+          "bytes": 81254
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/initial-inverse-yaw-serialization-diagnostic.json",
+          "sha": "3fca521914b1ce8f1b9bd3bf36b77531252bd3ed",
+          "bytes": 3085
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/layout-summary.json",
+          "sha": "825cb62bef62e8eeb8a7df646fc8c57cb6259d23",
+          "bytes": 10520
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/native-original-source-hulls.json",
+          "sha": "196e133494f5271dbf05dbe5af57bc19f4f8da04",
+          "bytes": 81561
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/pinned-original-runtime-git-identity.json",
+          "sha": "596b88ce08a4064c08fb28f7721a4ed73ec0392b",
+          "bytes": 41162
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/production-measurement.json",
+          "sha": "b7d896cb1ade624d33bdb895d324273b3b2ce2aa",
+          "bytes": 2239
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/rapid-draft-batch-summary.json",
+          "sha": "97320e0ca75307f3e924104f50af933235164bc0",
+          "bytes": 4734
+        }
+      ],
+      "source_paths": [
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/assembly-brief.json",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/build_assemblies.py",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/native_export.gd",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/receiver_grade_station_search.gd",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/run_assemblies.py",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/source-pins.json",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/stage_native.py",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/ternwick-foot-threshold-diagnostic.gd",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/verify_assemblies.gd",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/pinned-original-runtime-git-identity.json",
+        "work/map001/assets/04/F-MIXED_GARBAGE-003/r1-family-draft/author/layout.json",
+        "work/map001/assets/04/F-MIXED_GARBAGE-003/r1-family-draft/production/F-MIXED_GARBAGE-003.tscn"
+      ],
+      "production_paths": [
+        "work/map001/assets/04/F-MIXED_GARBAGE-003/r1-family-draft/production/F-MIXED_GARBAGE-003.tscn"
+      ],
+      "validation_proof": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/actual-native-family-assemblies.json",
+      "actual_scope": "89/89 actual native; exact source contact and mixed-LOD gaps; no visual approval.",
+      "source_provenance": "Nine exact existing child assets across three distinct arrangements and actual receiver pins.",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "F-MIXED_GARBAGE-004",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "REVISION_REQUIRED",
+      "source_commit": "0e563b2eb24373a3b2b2e7d47bacb60ad89c9f49",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/04/F-MIXED_GARBAGE-004/r1-family-draft/README.md",
+          "sha": "f6f290d442ad8c9c40c93def23881657d60c8d63",
+          "bytes": 649
+        },
+        {
+          "path": "work/map001/assets/04/F-MIXED_GARBAGE-004/r1-family-draft/asset_metadata.json",
+          "sha": "ac10216e42e1f7f93235d1f66a40928aa3bb8736",
+          "bytes": 4167
+        },
+        {
+          "path": "work/map001/assets/04/F-MIXED_GARBAGE-004/r1-family-draft/author/layout.json",
+          "sha": "a94b7a50b3d76cb6b6817b110abe1a59a5be0e79",
+          "bytes": 2786
+        },
+        {
+          "path": "work/map001/assets/04/F-MIXED_GARBAGE-004/r1-family-draft/production/F-MIXED_GARBAGE-004.tscn",
+          "sha": "62317bb9dce5700441b082cacc706d626b3efd1a",
+          "bytes": 1588
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/README.md",
+          "sha": "61cbe2a3f35c36911381fee8f68fb0c642c4e884",
+          "bytes": 2005
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/assembly-brief.json",
+          "sha": "ebad17a6f912bb1a0c9b6c092748dab5bbb8a3af",
+          "bytes": 3239
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/build_assemblies.py",
+          "sha": "19e9b5c998ebc63967dc64f99706de9ba360a036",
+          "bytes": 6807
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/native_export.gd",
+          "sha": "1540c2311a2a69fb58e2ae0384e095f9bfc9b135",
+          "bytes": 3758
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/receiver_grade_station_search.gd",
+          "sha": "707d56c3b86ca2bd3ed59689518d71ba5c5fc1c3",
+          "bytes": 3057
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/run_assemblies.py",
+          "sha": "bc5febb3e8f65b2d491f978276d454f80ac0b9af",
+          "bytes": 4311
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/source-pins.json",
+          "sha": "032e8e3bc2946a13007d86798ccdb2a649a3ff7e",
+          "bytes": 47489
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/stage_native.py",
+          "sha": "471c9740bde0ace70c184f3b7ee278c80adafc2e",
+          "bytes": 3626
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/ternwick-foot-threshold-diagnostic.gd",
+          "sha": "27294771d539f102fbf16a688f4b103f9910d0c6",
+          "bytes": 1434
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/verify_assemblies.gd",
+          "sha": "d1ccfebd0ba02d957ef9f06cce23451efb30c48c",
+          "bytes": 10426
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/actual-bounded-receiver-grade-station-search.json",
+          "sha": "2a18042757f821e9a7065729b68c659a72479706",
+          "bytes": 3226
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/actual-initial-corrected-yaw-ternwick-foot-diagnostic.json",
+          "sha": "c438aa3b27b30d7aff8e14e38f4a5e78d9b4cc27",
+          "bytes": 2862
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/actual-native-family-assemblies.json",
+          "sha": "201c93a3c7bbf2d5b1ea25a08bf87a08df184d23",
+          "bytes": 77805
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/corrected-yaw-real-receiver-contact-diagnostic.json",
+          "sha": "84ca2f49e779103b33883832758328ba0def2508",
+          "bytes": 77926
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/initial-fixture-sidecar-diagnostic.txt",
+          "sha": "6863445a87154fb11aa1868743a49d3630810475",
+          "bytes": 646
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/initial-inverse-yaw-native-failure.json",
+          "sha": "9ba230dfa5279f29e88683007e2edcb4bf47774d",
+          "bytes": 81254
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/initial-inverse-yaw-serialization-diagnostic.json",
+          "sha": "3fca521914b1ce8f1b9bd3bf36b77531252bd3ed",
+          "bytes": 3085
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/layout-summary.json",
+          "sha": "825cb62bef62e8eeb8a7df646fc8c57cb6259d23",
+          "bytes": 10520
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/native-original-source-hulls.json",
+          "sha": "196e133494f5271dbf05dbe5af57bc19f4f8da04",
+          "bytes": 81561
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/pinned-original-runtime-git-identity.json",
+          "sha": "596b88ce08a4064c08fb28f7721a4ed73ec0392b",
+          "bytes": 41162
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/production-measurement.json",
+          "sha": "b7d896cb1ade624d33bdb895d324273b3b2ce2aa",
+          "bytes": 2239
+        },
+        {
+          "path": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/rapid-draft-batch-summary.json",
+          "sha": "97320e0ca75307f3e924104f50af933235164bc0",
+          "bytes": 4734
+        }
+      ],
+      "source_paths": [
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/assembly-brief.json",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/build_assemblies.py",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/native_export.gd",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/receiver_grade_station_search.gd",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/run_assemblies.py",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/source-pins.json",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/stage_native.py",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/ternwick-foot-threshold-diagnostic.gd",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/author/verify_assemblies.gd",
+        "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/pinned-original-runtime-git-identity.json",
+        "work/map001/assets/04/F-MIXED_GARBAGE-004/r1-family-draft/author/layout.json",
+        "work/map001/assets/04/F-MIXED_GARBAGE-004/r1-family-draft/production/F-MIXED_GARBAGE-004.tscn"
+      ],
+      "production_paths": [
+        "work/map001/assets/04/F-MIXED_GARBAGE-004/r1-family-draft/production/F-MIXED_GARBAGE-004.tscn"
+      ],
+      "validation_proof": "work/map001/supplemental/production/clutter-family-rapid-assemblies-001/proof/actual-native-family-assemblies.json",
+      "actual_scope": "88/89 native; 2176/2178 contact points; actual two far contact failures retained.",
+      "source_provenance": "Nine exact existing child assets across three distinct arrangements and actual receiver pins.",
+      "final_gate_status": "HELD: two actual source contact samples fail; final visual and independent full gates also outstanding",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "D-PIPE_CONDUIT-003",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "bf3fba815e5dc6b9d5ee6f98c302ae58324fbc6e",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/05/D-PIPE_CONDUIT-003/draft-r1/D-PIPE_CONDUIT-003-draft-registry-candidate.json",
+          "sha": "6c6e6050a95df483686474e8818c6e302e0052c2",
+          "bytes": 2200
+        },
+        {
+          "path": "work/map001/assets/05/D-PIPE_CONDUIT-003/draft-r1/native/PF_URB_BramleyTripleSculpture.tscn",
+          "sha": "514aa3f320f3a4fe897a65980e2bd2bff0810260",
+          "bytes": 230
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/README.md",
+          "sha": "f3b13587d8d8b6bf9610f32a3ab671a9a5f86335",
+          "bytes": 2227
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/evidence/actual-throughput-and-hold.json",
+          "sha": "15d070b52e9987cd0553a65765a213689371b768",
+          "bytes": 601
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/evidence/fresh-archive-native-replay-receipt.json",
+          "sha": "5ba5ddd40c5f443f9687230f767c0341d6dfa8db",
+          "bytes": 634
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/evidence/native-draft-report.json",
+          "sha": "0253e661b432ef6d375fb163000c9c2d5c5061b9",
+          "bytes": 12685
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/evidence/native-draft-run1.log",
+          "sha": "c675f24384de1ee1106ea1e7dc6f492c7473c765",
+          "bytes": 124
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/evidence/unique-draft-members.json",
+          "sha": "0216d1d34d8ea8de299eab6d589c6ff4b0fc2f59",
+          "bytes": 3005
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/production/native-install-map.json",
+          "sha": "bae626a0f5532d9356e2d29f5711fbd68f3ffb95",
+          "bytes": 1553
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/source/conduit_family_mesh.gd",
+          "sha": "2daa58a4809bd6c82fde7ee56de5951bcb9ffdc8",
+          "bytes": 6085
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/source/exact-existing-native-source-pins.json",
+          "sha": "470ab67f2578afb925b5de9967dff592a6f80ccd",
+          "bytes": 20088
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/source/exact-live-backlog-snapshot-and-brief.json",
+          "sha": "c546d65d8411f12fc90624d08df6ee90bc930d99",
+          "bytes": 8331
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/source/predeclared-native-draft-gates.json",
+          "sha": "4a871f167c89c109fb73b637254d84fcfee814ba",
+          "bytes": 1513
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/tests/verify_native_conduit_family.gd",
+          "sha": "cb6fdc9b23a54ee98c3d69b2779b7c4364531cb9",
+          "bytes": 9436
+        }
+      ],
+      "source_paths": [
+        "work/map001/production/families/CivicDecorativeConduitDrafts001/source/conduit_family_mesh.gd",
+        "work/map001/production/families/CivicDecorativeConduitDrafts001/source/exact-existing-native-source-pins.json",
+        "work/map001/production/families/CivicDecorativeConduitDrafts001/source/exact-live-backlog-snapshot-and-brief.json",
+        "work/map001/production/families/CivicDecorativeConduitDrafts001/source/predeclared-native-draft-gates.json",
+        "work/map001/assets/05/D-PIPE_CONDUIT-003/draft-r1/D-PIPE_CONDUIT-003-draft-registry-candidate.json",
+        "work/map001/assets/05/D-PIPE_CONDUIT-003/draft-r1/native/PF_URB_BramleyTripleSculpture.tscn"
+      ],
+      "production_paths": [
+        "work/map001/assets/05/D-PIPE_CONDUIT-003/draft-r1/native/PF_URB_BramleyTripleSculpture.tscn"
+      ],
+      "validation_proof": "work/map001/production/families/CivicDecorativeConduitDrafts001/evidence/native-draft-report.json",
+      "actual_scope": "798/798 twice, 216 actual native wall probes, original doorway and body rays unchanged; inert art only; final visual/GPU/optimization held.",
+      "source_provenance": "42 exact stock native dependencies; original authored material and Wiklow receiver.",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "D-PIPE_CONDUIT-004",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "bf3fba815e5dc6b9d5ee6f98c302ae58324fbc6e",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/05/D-PIPE_CONDUIT-004/draft-r1/D-PIPE_CONDUIT-004-draft-registry-candidate.json",
+          "sha": "e16b173573707c97b94f4e587753cbbb294ae7ee",
+          "bytes": 2147
+        },
+        {
+          "path": "work/map001/assets/05/D-PIPE_CONDUIT-004/draft-r1/native/PF_URB_MerewardRibbedSwag.tscn",
+          "sha": "4d96ec5dfd1f50fd9772a5e2e02e397506f22bef",
+          "bytes": 226
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/README.md",
+          "sha": "f3b13587d8d8b6bf9610f32a3ab671a9a5f86335",
+          "bytes": 2227
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/evidence/actual-throughput-and-hold.json",
+          "sha": "15d070b52e9987cd0553a65765a213689371b768",
+          "bytes": 601
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/evidence/fresh-archive-native-replay-receipt.json",
+          "sha": "5ba5ddd40c5f443f9687230f767c0341d6dfa8db",
+          "bytes": 634
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/evidence/native-draft-report.json",
+          "sha": "0253e661b432ef6d375fb163000c9c2d5c5061b9",
+          "bytes": 12685
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/evidence/native-draft-run1.log",
+          "sha": "c675f24384de1ee1106ea1e7dc6f492c7473c765",
+          "bytes": 124
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/evidence/unique-draft-members.json",
+          "sha": "0216d1d34d8ea8de299eab6d589c6ff4b0fc2f59",
+          "bytes": 3005
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/production/native-install-map.json",
+          "sha": "bae626a0f5532d9356e2d29f5711fbd68f3ffb95",
+          "bytes": 1553
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/source/conduit_family_mesh.gd",
+          "sha": "2daa58a4809bd6c82fde7ee56de5951bcb9ffdc8",
+          "bytes": 6085
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/source/exact-existing-native-source-pins.json",
+          "sha": "470ab67f2578afb925b5de9967dff592a6f80ccd",
+          "bytes": 20088
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/source/exact-live-backlog-snapshot-and-brief.json",
+          "sha": "c546d65d8411f12fc90624d08df6ee90bc930d99",
+          "bytes": 8331
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/source/predeclared-native-draft-gates.json",
+          "sha": "4a871f167c89c109fb73b637254d84fcfee814ba",
+          "bytes": 1513
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/tests/verify_native_conduit_family.gd",
+          "sha": "cb6fdc9b23a54ee98c3d69b2779b7c4364531cb9",
+          "bytes": 9436
+        }
+      ],
+      "source_paths": [
+        "work/map001/production/families/CivicDecorativeConduitDrafts001/source/conduit_family_mesh.gd",
+        "work/map001/production/families/CivicDecorativeConduitDrafts001/source/exact-existing-native-source-pins.json",
+        "work/map001/production/families/CivicDecorativeConduitDrafts001/source/exact-live-backlog-snapshot-and-brief.json",
+        "work/map001/production/families/CivicDecorativeConduitDrafts001/source/predeclared-native-draft-gates.json",
+        "work/map001/assets/05/D-PIPE_CONDUIT-004/draft-r1/D-PIPE_CONDUIT-004-draft-registry-candidate.json",
+        "work/map001/assets/05/D-PIPE_CONDUIT-004/draft-r1/native/PF_URB_MerewardRibbedSwag.tscn"
+      ],
+      "production_paths": [
+        "work/map001/assets/05/D-PIPE_CONDUIT-004/draft-r1/native/PF_URB_MerewardRibbedSwag.tscn"
+      ],
+      "validation_proof": "work/map001/production/families/CivicDecorativeConduitDrafts001/evidence/native-draft-report.json",
+      "actual_scope": "798/798 twice, 216 actual native wall probes, original doorway and body rays unchanged; inert art only; final visual/GPU/optimization held.",
+      "source_provenance": "42 exact stock native dependencies; original authored material and Wiklow receiver.",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "D-PIPE_CONDUIT-005",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "bf3fba815e5dc6b9d5ee6f98c302ae58324fbc6e",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/05/D-PIPE_CONDUIT-005/draft-r1/D-PIPE_CONDUIT-005-draft-registry-candidate.json",
+          "sha": "bf9316c64a858c386c3a50267e22759ef53c48da",
+          "bytes": 2296
+        },
+        {
+          "path": "work/map001/assets/05/D-PIPE_CONDUIT-005/draft-r1/native/PF_URB_LindenreachFlattenedOffset.tscn",
+          "sha": "7be9220872f2146a5545474cb9cc9640e762083b",
+          "bytes": 234
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/README.md",
+          "sha": "f3b13587d8d8b6bf9610f32a3ab671a9a5f86335",
+          "bytes": 2227
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/evidence/actual-throughput-and-hold.json",
+          "sha": "15d070b52e9987cd0553a65765a213689371b768",
+          "bytes": 601
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/evidence/fresh-archive-native-replay-receipt.json",
+          "sha": "5ba5ddd40c5f443f9687230f767c0341d6dfa8db",
+          "bytes": 634
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/evidence/native-draft-report.json",
+          "sha": "0253e661b432ef6d375fb163000c9c2d5c5061b9",
+          "bytes": 12685
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/evidence/native-draft-run1.log",
+          "sha": "c675f24384de1ee1106ea1e7dc6f492c7473c765",
+          "bytes": 124
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/evidence/unique-draft-members.json",
+          "sha": "0216d1d34d8ea8de299eab6d589c6ff4b0fc2f59",
+          "bytes": 3005
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/production/native-install-map.json",
+          "sha": "bae626a0f5532d9356e2d29f5711fbd68f3ffb95",
+          "bytes": 1553
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/source/conduit_family_mesh.gd",
+          "sha": "2daa58a4809bd6c82fde7ee56de5951bcb9ffdc8",
+          "bytes": 6085
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/source/exact-existing-native-source-pins.json",
+          "sha": "470ab67f2578afb925b5de9967dff592a6f80ccd",
+          "bytes": 20088
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/source/exact-live-backlog-snapshot-and-brief.json",
+          "sha": "c546d65d8411f12fc90624d08df6ee90bc930d99",
+          "bytes": 8331
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/source/predeclared-native-draft-gates.json",
+          "sha": "4a871f167c89c109fb73b637254d84fcfee814ba",
+          "bytes": 1513
+        },
+        {
+          "path": "work/map001/production/families/CivicDecorativeConduitDrafts001/tests/verify_native_conduit_family.gd",
+          "sha": "cb6fdc9b23a54ee98c3d69b2779b7c4364531cb9",
+          "bytes": 9436
+        }
+      ],
+      "source_paths": [
+        "work/map001/production/families/CivicDecorativeConduitDrafts001/source/conduit_family_mesh.gd",
+        "work/map001/production/families/CivicDecorativeConduitDrafts001/source/exact-existing-native-source-pins.json",
+        "work/map001/production/families/CivicDecorativeConduitDrafts001/source/exact-live-backlog-snapshot-and-brief.json",
+        "work/map001/production/families/CivicDecorativeConduitDrafts001/source/predeclared-native-draft-gates.json",
+        "work/map001/assets/05/D-PIPE_CONDUIT-005/draft-r1/D-PIPE_CONDUIT-005-draft-registry-candidate.json",
+        "work/map001/assets/05/D-PIPE_CONDUIT-005/draft-r1/native/PF_URB_LindenreachFlattenedOffset.tscn"
+      ],
+      "production_paths": [
+        "work/map001/assets/05/D-PIPE_CONDUIT-005/draft-r1/native/PF_URB_LindenreachFlattenedOffset.tscn"
+      ],
+      "validation_proof": "work/map001/production/families/CivicDecorativeConduitDrafts001/evidence/native-draft-report.json",
+      "actual_scope": "798/798 twice, 216 actual native wall probes, original doorway and body rays unchanged; inert art only; final visual/GPU/optimization held.",
+      "source_provenance": "42 exact stock native dependencies; original authored material and Wiklow receiver.",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "A-FND-002",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "7d118ea1edef595f17f76e6b44a687fb850d3d8b",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/01/A-FND-002/r1-first-pass-brackenfootcornerreturn/native/PF_URB_BrackenfootCornerReturn_002.tscn",
+          "sha": "64204f3e607da5b0bfe946daa9388547db1e18bb",
+          "bytes": 1322
+        },
+        {
+          "path": "work/map001/assets/01/A-FND-002/r1-first-pass-brackenfootcornerreturn/native/SM_URB_BrackenfootCornerReturnFar_002.obj",
+          "sha": "7872e545d16f502fb90bfb9fe3b377ba89f5f65e",
+          "bytes": 22938
+        },
+        {
+          "path": "work/map001/assets/01/A-FND-002/r1-first-pass-brackenfootcornerreturn/native/SM_URB_BrackenfootCornerReturnFar_002.obj.import",
+          "sha": "1f2e900e4a3812490306639cae560f7f5720c9db",
+          "bytes": 905
+        },
+        {
+          "path": "work/map001/assets/01/A-FND-002/r1-first-pass-brackenfootcornerreturn/native/SM_URB_BrackenfootCornerReturnNear_002.obj",
+          "sha": "a60759ed9a7ff6543fdec135a5a5f9bde62578ce",
+          "bytes": 50844
+        },
+        {
+          "path": "work/map001/assets/01/A-FND-002/r1-first-pass-brackenfootcornerreturn/native/SM_URB_BrackenfootCornerReturnNear_002.obj.import",
+          "sha": "3114cb93a0f31ceefb9592733f5fade6858dba2f",
+          "bytes": 910
+        },
+        {
+          "path": "work/map001/assets/01/A-FND-002/r1-first-pass-brackenfootcornerreturn/native/geometry.json",
+          "sha": "f1e589ea3a479c68a999f1290a2c3a3ae8e57a33",
+          "bytes": 3913
+        },
+        {
+          "path": "work/map001/assets/01/A-FND-002/r11-first-pass-brackenfootcornerreturn/native/SM_URB_BrackenfootCornerReturnNear_002.obj",
+          "sha": "a77f86ef247b715d4678e2f0fb98791586e770a8",
+          "bytes": 50852
+        },
+        {
+          "path": "work/map001/assets/01/A-FND-002/r11-first-pass-brackenfootcornerreturn/native/SM_URB_BrackenfootCornerReturnNear_002.obj.import",
+          "sha": "a403d4d5aacfe1d43f0fdbb5a207b8bf618c95d5",
+          "bytes": 909
+        },
+        {
+          "path": "work/map001/assets/01/A-FND-002/r11-first-pass-brackenfootcornerreturn/native/geometry.json",
+          "sha": "0e923d9047cd561320454c176713cbc6a50a9000",
+          "bytes": 3994
+        },
+        {
+          "path": "work/map001/assets/01/A-FND-002/r11-first-pass-brackenfootcornerreturn/native/source-aliases.json",
+          "sha": "8244a8cb154b2ed18ff18862e775819d32b3465d",
+          "bytes": 954
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/actual-original-support.json",
+          "sha": "7ccd860d672e3b2d1c96fb46e5e45b8b5dd73c9c",
+          "bytes": 44860
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/corrected-cold-native-import-timing.json",
+          "sha": "bb6d661bfdb8d6542a4668f0ec16a82c25352bbd",
+          "bytes": 235
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/family-draft-disposition.json",
+          "sha": "1dad2406e3502e3e3b5f3eaecdd84df9b9f50bbd",
+          "bytes": 7184
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/native-family-a-timing.json",
+          "sha": "434a0b8bb2d21c39094684465b165826c4deb752",
+          "bytes": 60
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/native-family-a.json",
+          "sha": "4fe71a6e5b583ea60bbf72be9a7ef8d3e95fa0d0",
+          "bytes": 188007
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/native-family-r11-a.json",
+          "sha": "c0545951649eafe1702289d34d52c9c76edfffed",
+          "bytes": 187944
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/native-family-r11-repeat-timing.json",
+          "sha": "39dce5eec2ecc50f9c15e8dc0ca78cc2f9b15f12",
+          "bytes": 646
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/shared-cold-native-import-timing.json",
+          "sha": "f7aed81f968288e17d49c82e0e2e1fa8cf5508f2",
+          "bytes": 218
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/fixtures/PF_FoundationDraftActualReceiver.tscn",
+          "sha": "1a9a8e9373a291543608e224338f4f77bfdaf6f8",
+          "bytes": 2397
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/fixtures/probe_actual_original_support.gd",
+          "sha": "cdc9f9f27e6dfbb12be42a01b3e3fef3cd329543",
+          "bytes": 4133
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/fixtures/verify_foundation_family.gd",
+          "sha": "60aa03ae3f3c0ba51f6d2f0f3e1c97f21ddd0eb4",
+          "bytes": 12324
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/source/build_corner_cap_uv_correction.py",
+          "sha": "3c0275254cd988f3d5966b4df64b75fef5c7ee5b",
+          "bytes": 9793
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/source/build_foundation_family.py",
+          "sha": "0c4792b2c5689731b26899e168bc28a67eac575e",
+          "bytes": 9646
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/source/exact-original-support-lock-r11.json",
+          "sha": "c1f436c05d8c5dbf054a1bc8850c43c5f2036af0",
+          "bytes": 14102
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/source/exact-original-support-lock.json",
+          "sha": "8aebb303149cbd65515491db8b779fbf9e746eb6",
+          "bytes": 13921
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/source/foundation-recipe.json",
+          "sha": "f3f1f9b4cf4035d49f57b086ab866b152c904dca",
+          "bytes": 2550
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/source/stage_foundation_family.py",
+          "sha": "d2cdc8554c52f4671971f77d1a7b2a25c2ed767d",
+          "bytes": 3917
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/source/stage_foundation_family_r11.py",
+          "sha": "621ac156bd1b382c621b3aa808cdf94a2081c522",
+          "bytes": 5010
+        }
+      ],
+      "source_paths": [
+        "work/map001/supplemental/architecture/foundation-family-pilot-001/source/build_corner_cap_uv_correction.py",
+        "work/map001/supplemental/architecture/foundation-family-pilot-001/source/build_foundation_family.py",
+        "work/map001/supplemental/architecture/foundation-family-pilot-001/source/exact-original-support-lock-r11.json",
+        "work/map001/supplemental/architecture/foundation-family-pilot-001/source/exact-original-support-lock.json",
+        "work/map001/supplemental/architecture/foundation-family-pilot-001/source/foundation-recipe.json",
+        "work/map001/supplemental/architecture/foundation-family-pilot-001/source/stage_foundation_family.py",
+        "work/map001/supplemental/architecture/foundation-family-pilot-001/source/stage_foundation_family_r11.py",
+        "work/map001/assets/01/A-FND-002/r1-first-pass-brackenfootcornerreturn/native/PF_URB_BrackenfootCornerReturn_002.tscn",
+        "work/map001/assets/01/A-FND-002/r1-first-pass-brackenfootcornerreturn/native/SM_URB_BrackenfootCornerReturnFar_002.obj",
+        "work/map001/assets/01/A-FND-002/r1-first-pass-brackenfootcornerreturn/native/SM_URB_BrackenfootCornerReturnNear_002.obj",
+        "work/map001/assets/01/A-FND-002/r1-first-pass-brackenfootcornerreturn/native/geometry.json",
+        "work/map001/assets/01/A-FND-002/r11-first-pass-brackenfootcornerreturn/native/SM_URB_BrackenfootCornerReturnNear_002.obj",
+        "work/map001/assets/01/A-FND-002/r11-first-pass-brackenfootcornerreturn/native/geometry.json",
+        "work/map001/assets/01/A-FND-002/r11-first-pass-brackenfootcornerreturn/native/source-aliases.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/01/A-FND-002/r1-first-pass-brackenfootcornerreturn/native/PF_URB_BrackenfootCornerReturn_002.tscn",
+        "work/map001/assets/01/A-FND-002/r1-first-pass-brackenfootcornerreturn/native/SM_URB_BrackenfootCornerReturnFar_002.obj",
+        "work/map001/assets/01/A-FND-002/r11-first-pass-brackenfootcornerreturn/native/SM_URB_BrackenfootCornerReturnNear_002.obj"
+      ],
+      "validation_proof": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/native-family-r11-a.json",
+      "actual_scope": "1399/1399 twice; real original wall/threshold contacts, actual mixed LOD and capsule clearance negative. R1 failed cap UV retained, R1.1 actual correction; no real load/visual approval.",
+      "source_provenance": "Exact original licensed Concrete040 and measured native original support interfaces.",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "A-FND-003",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "7d118ea1edef595f17f76e6b44a687fb850d3d8b",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/01/A-FND-003/r1-first-pass-aldermeadservicerecessfooting/native/PF_URB_AldermeadServiceRecessFooting_003.tscn",
+          "sha": "b1894644120697ba65f42c22d3ed58a981c5118e",
+          "bytes": 1119
+        },
+        {
+          "path": "work/map001/assets/01/A-FND-003/r1-first-pass-aldermeadservicerecessfooting/native/SM_URB_AldermeadServiceRecessFootingFar_003.obj",
+          "sha": "94925c7dfde095c680a4d87212d9fd0aa77671b3",
+          "bytes": 35818
+        },
+        {
+          "path": "work/map001/assets/01/A-FND-003/r1-first-pass-aldermeadservicerecessfooting/native/SM_URB_AldermeadServiceRecessFootingFar_003.obj.import",
+          "sha": "b5faaaf20c264e1fb55a62dd4d12a9888b6e4180",
+          "bytes": 941
+        },
+        {
+          "path": "work/map001/assets/01/A-FND-003/r1-first-pass-aldermeadservicerecessfooting/native/SM_URB_AldermeadServiceRecessFootingNear_003.obj",
+          "sha": "204fc3d380d0bede7d7c86f713457702fa8e2da0",
+          "bytes": 152702
+        },
+        {
+          "path": "work/map001/assets/01/A-FND-003/r1-first-pass-aldermeadservicerecessfooting/native/SM_URB_AldermeadServiceRecessFootingNear_003.obj.import",
+          "sha": "a630589384c855afd5d5deab876da50e82a12d3e",
+          "bytes": 946
+        },
+        {
+          "path": "work/map001/assets/01/A-FND-003/r1-first-pass-aldermeadservicerecessfooting/native/geometry.json",
+          "sha": "b599a48f3e4d451b282b097b502964cef587b184",
+          "bytes": 3718
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/actual-original-support.json",
+          "sha": "7ccd860d672e3b2d1c96fb46e5e45b8b5dd73c9c",
+          "bytes": 44860
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/corrected-cold-native-import-timing.json",
+          "sha": "bb6d661bfdb8d6542a4668f0ec16a82c25352bbd",
+          "bytes": 235
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/family-draft-disposition.json",
+          "sha": "1dad2406e3502e3e3b5f3eaecdd84df9b9f50bbd",
+          "bytes": 7184
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/native-family-a-timing.json",
+          "sha": "434a0b8bb2d21c39094684465b165826c4deb752",
+          "bytes": 60
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/native-family-a.json",
+          "sha": "4fe71a6e5b583ea60bbf72be9a7ef8d3e95fa0d0",
+          "bytes": 188007
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/native-family-r11-a.json",
+          "sha": "c0545951649eafe1702289d34d52c9c76edfffed",
+          "bytes": 187944
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/native-family-r11-repeat-timing.json",
+          "sha": "39dce5eec2ecc50f9c15e8dc0ca78cc2f9b15f12",
+          "bytes": 646
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/shared-cold-native-import-timing.json",
+          "sha": "f7aed81f968288e17d49c82e0e2e1fa8cf5508f2",
+          "bytes": 218
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/fixtures/PF_FoundationDraftActualReceiver.tscn",
+          "sha": "1a9a8e9373a291543608e224338f4f77bfdaf6f8",
+          "bytes": 2397
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/fixtures/probe_actual_original_support.gd",
+          "sha": "cdc9f9f27e6dfbb12be42a01b3e3fef3cd329543",
+          "bytes": 4133
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/fixtures/verify_foundation_family.gd",
+          "sha": "60aa03ae3f3c0ba51f6d2f0f3e1c97f21ddd0eb4",
+          "bytes": 12324
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/source/build_corner_cap_uv_correction.py",
+          "sha": "3c0275254cd988f3d5966b4df64b75fef5c7ee5b",
+          "bytes": 9793
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/source/build_foundation_family.py",
+          "sha": "0c4792b2c5689731b26899e168bc28a67eac575e",
+          "bytes": 9646
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/source/exact-original-support-lock-r11.json",
+          "sha": "c1f436c05d8c5dbf054a1bc8850c43c5f2036af0",
+          "bytes": 14102
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/source/exact-original-support-lock.json",
+          "sha": "8aebb303149cbd65515491db8b779fbf9e746eb6",
+          "bytes": 13921
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/source/foundation-recipe.json",
+          "sha": "f3f1f9b4cf4035d49f57b086ab866b152c904dca",
+          "bytes": 2550
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/source/stage_foundation_family.py",
+          "sha": "d2cdc8554c52f4671971f77d1a7b2a25c2ed767d",
+          "bytes": 3917
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/source/stage_foundation_family_r11.py",
+          "sha": "621ac156bd1b382c621b3aa808cdf94a2081c522",
+          "bytes": 5010
+        }
+      ],
+      "source_paths": [
+        "work/map001/supplemental/architecture/foundation-family-pilot-001/source/build_corner_cap_uv_correction.py",
+        "work/map001/supplemental/architecture/foundation-family-pilot-001/source/build_foundation_family.py",
+        "work/map001/supplemental/architecture/foundation-family-pilot-001/source/exact-original-support-lock-r11.json",
+        "work/map001/supplemental/architecture/foundation-family-pilot-001/source/exact-original-support-lock.json",
+        "work/map001/supplemental/architecture/foundation-family-pilot-001/source/foundation-recipe.json",
+        "work/map001/supplemental/architecture/foundation-family-pilot-001/source/stage_foundation_family.py",
+        "work/map001/supplemental/architecture/foundation-family-pilot-001/source/stage_foundation_family_r11.py",
+        "work/map001/assets/01/A-FND-003/r1-first-pass-aldermeadservicerecessfooting/native/PF_URB_AldermeadServiceRecessFooting_003.tscn",
+        "work/map001/assets/01/A-FND-003/r1-first-pass-aldermeadservicerecessfooting/native/SM_URB_AldermeadServiceRecessFootingFar_003.obj",
+        "work/map001/assets/01/A-FND-003/r1-first-pass-aldermeadservicerecessfooting/native/SM_URB_AldermeadServiceRecessFootingNear_003.obj",
+        "work/map001/assets/01/A-FND-003/r1-first-pass-aldermeadservicerecessfooting/native/geometry.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/01/A-FND-003/r1-first-pass-aldermeadservicerecessfooting/native/PF_URB_AldermeadServiceRecessFooting_003.tscn",
+        "work/map001/assets/01/A-FND-003/r1-first-pass-aldermeadservicerecessfooting/native/SM_URB_AldermeadServiceRecessFootingFar_003.obj",
+        "work/map001/assets/01/A-FND-003/r1-first-pass-aldermeadservicerecessfooting/native/SM_URB_AldermeadServiceRecessFootingNear_003.obj"
+      ],
+      "validation_proof": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/native-family-r11-a.json",
+      "actual_scope": "1399/1399 twice; real original wall/threshold contacts, actual mixed LOD and capsule clearance negative. R1 failed cap UV retained, R1.1 actual correction; no real load/visual approval.",
+      "source_provenance": "Exact original licensed Concrete040 and measured native original support interfaces.",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "A-FND-004",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "7d118ea1edef595f17f76e6b44a687fb850d3d8b",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/01/A-FND-004/r1-first-pass-wicklowthresholdbearingsaddle/native/PF_URB_WicklowThresholdBearingSaddle_004.tscn",
+          "sha": "3ea70b3dbb199a6b891106580a8d274b1ec9e6af",
+          "bytes": 1768
+        },
+        {
+          "path": "work/map001/assets/01/A-FND-004/r1-first-pass-wicklowthresholdbearingsaddle/native/SM_URB_WicklowThresholdBearingSaddleFar_004.obj",
+          "sha": "49e04ac9798682aa233f20a021d947c0d367a1a5",
+          "bytes": 51214
+        },
+        {
+          "path": "work/map001/assets/01/A-FND-004/r1-first-pass-wicklowthresholdbearingsaddle/native/SM_URB_WicklowThresholdBearingSaddleFar_004.obj.import",
+          "sha": "8a46e188153ae053f6b2cd33b409e10cc6d2543b",
+          "bytes": 941
+        },
+        {
+          "path": "work/map001/assets/01/A-FND-004/r1-first-pass-wicklowthresholdbearingsaddle/native/SM_URB_WicklowThresholdBearingSaddleNear_004.obj",
+          "sha": "c3e44c680e355a76e16c06ebf9c5aac42dc221a6",
+          "bytes": 234096
+        },
+        {
+          "path": "work/map001/assets/01/A-FND-004/r1-first-pass-wicklowthresholdbearingsaddle/native/SM_URB_WicklowThresholdBearingSaddleNear_004.obj.import",
+          "sha": "e9ed24687882b14e1687dcccb063432cccdf6ecf",
+          "bytes": 945
+        },
+        {
+          "path": "work/map001/assets/01/A-FND-004/r1-first-pass-wicklowthresholdbearingsaddle/native/geometry.json",
+          "sha": "f3044cf1acd21310427015c6e6ead82eddeb9e0e",
+          "bytes": 6603
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/actual-original-support.json",
+          "sha": "7ccd860d672e3b2d1c96fb46e5e45b8b5dd73c9c",
+          "bytes": 44860
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/corrected-cold-native-import-timing.json",
+          "sha": "bb6d661bfdb8d6542a4668f0ec16a82c25352bbd",
+          "bytes": 235
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/family-draft-disposition.json",
+          "sha": "1dad2406e3502e3e3b5f3eaecdd84df9b9f50bbd",
+          "bytes": 7184
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/native-family-a-timing.json",
+          "sha": "434a0b8bb2d21c39094684465b165826c4deb752",
+          "bytes": 60
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/native-family-a.json",
+          "sha": "4fe71a6e5b583ea60bbf72be9a7ef8d3e95fa0d0",
+          "bytes": 188007
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/native-family-r11-a.json",
+          "sha": "c0545951649eafe1702289d34d52c9c76edfffed",
+          "bytes": 187944
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/native-family-r11-repeat-timing.json",
+          "sha": "39dce5eec2ecc50f9c15e8dc0ca78cc2f9b15f12",
+          "bytes": 646
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/shared-cold-native-import-timing.json",
+          "sha": "f7aed81f968288e17d49c82e0e2e1fa8cf5508f2",
+          "bytes": 218
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/fixtures/PF_FoundationDraftActualReceiver.tscn",
+          "sha": "1a9a8e9373a291543608e224338f4f77bfdaf6f8",
+          "bytes": 2397
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/fixtures/probe_actual_original_support.gd",
+          "sha": "cdc9f9f27e6dfbb12be42a01b3e3fef3cd329543",
+          "bytes": 4133
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/fixtures/verify_foundation_family.gd",
+          "sha": "60aa03ae3f3c0ba51f6d2f0f3e1c97f21ddd0eb4",
+          "bytes": 12324
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/source/build_corner_cap_uv_correction.py",
+          "sha": "3c0275254cd988f3d5966b4df64b75fef5c7ee5b",
+          "bytes": 9793
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/source/build_foundation_family.py",
+          "sha": "0c4792b2c5689731b26899e168bc28a67eac575e",
+          "bytes": 9646
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/source/exact-original-support-lock-r11.json",
+          "sha": "c1f436c05d8c5dbf054a1bc8850c43c5f2036af0",
+          "bytes": 14102
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/source/exact-original-support-lock.json",
+          "sha": "8aebb303149cbd65515491db8b779fbf9e746eb6",
+          "bytes": 13921
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/source/foundation-recipe.json",
+          "sha": "f3f1f9b4cf4035d49f57b086ab866b152c904dca",
+          "bytes": 2550
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/source/stage_foundation_family.py",
+          "sha": "d2cdc8554c52f4671971f77d1a7b2a25c2ed767d",
+          "bytes": 3917
+        },
+        {
+          "path": "work/map001/supplemental/architecture/foundation-family-pilot-001/source/stage_foundation_family_r11.py",
+          "sha": "621ac156bd1b382c621b3aa808cdf94a2081c522",
+          "bytes": 5010
+        }
+      ],
+      "source_paths": [
+        "work/map001/supplemental/architecture/foundation-family-pilot-001/source/build_corner_cap_uv_correction.py",
+        "work/map001/supplemental/architecture/foundation-family-pilot-001/source/build_foundation_family.py",
+        "work/map001/supplemental/architecture/foundation-family-pilot-001/source/exact-original-support-lock-r11.json",
+        "work/map001/supplemental/architecture/foundation-family-pilot-001/source/exact-original-support-lock.json",
+        "work/map001/supplemental/architecture/foundation-family-pilot-001/source/foundation-recipe.json",
+        "work/map001/supplemental/architecture/foundation-family-pilot-001/source/stage_foundation_family.py",
+        "work/map001/supplemental/architecture/foundation-family-pilot-001/source/stage_foundation_family_r11.py",
+        "work/map001/assets/01/A-FND-004/r1-first-pass-wicklowthresholdbearingsaddle/native/PF_URB_WicklowThresholdBearingSaddle_004.tscn",
+        "work/map001/assets/01/A-FND-004/r1-first-pass-wicklowthresholdbearingsaddle/native/SM_URB_WicklowThresholdBearingSaddleFar_004.obj",
+        "work/map001/assets/01/A-FND-004/r1-first-pass-wicklowthresholdbearingsaddle/native/SM_URB_WicklowThresholdBearingSaddleNear_004.obj",
+        "work/map001/assets/01/A-FND-004/r1-first-pass-wicklowthresholdbearingsaddle/native/geometry.json"
+      ],
+      "production_paths": [
+        "work/map001/assets/01/A-FND-004/r1-first-pass-wicklowthresholdbearingsaddle/native/PF_URB_WicklowThresholdBearingSaddle_004.tscn",
+        "work/map001/assets/01/A-FND-004/r1-first-pass-wicklowthresholdbearingsaddle/native/SM_URB_WicklowThresholdBearingSaddleFar_004.obj",
+        "work/map001/assets/01/A-FND-004/r1-first-pass-wicklowthresholdbearingsaddle/native/SM_URB_WicklowThresholdBearingSaddleNear_004.obj"
+      ],
+      "validation_proof": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/native-family-r11-a.json",
+      "actual_scope": "1399/1399 twice; real original wall/threshold contacts, actual mixed LOD and capsule clearance negative. R1 failed cap UV retained, R1.1 actual correction; no real load/visual approval.",
+      "source_provenance": "Exact original licensed Concrete040 and measured native original support interfaces.",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "C-BATHROOM_FIXTURE-002",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "7d118ea1edef595f17f76e6b44a687fb850d3d8b",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/02/C-BATHROOM_FIXTURE-002/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-002/C-BATHROOM_FIXTURE-002.tscn",
+          "sha": "7987cf6e116c183ac5da8efa6337d383a2b89869",
+          "bytes": 1983
+        },
+        {
+          "path": "work/map001/assets/02/C-BATHROOM_FIXTURE-002/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-002/meshes/SM_FenwickOpenBowlToilet_Far.obj",
+          "sha": "9d214a9cf81ab87bebd4b46ccf3c00731e6d882d",
+          "bytes": 324739
+        },
+        {
+          "path": "work/map001/assets/02/C-BATHROOM_FIXTURE-002/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-002/meshes/SM_FenwickOpenBowlToilet_Far.obj.import",
+          "sha": "f720bfce9096fdd9b53d7f9135f4bccfe18f46f4",
+          "bytes": 842
+        },
+        {
+          "path": "work/map001/assets/02/C-BATHROOM_FIXTURE-002/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-002/meshes/SM_FenwickOpenBowlToilet_Near.obj",
+          "sha": "5934f4fc9fe1d30c3371b5c76d77e11af436752e",
+          "bytes": 672200
+        },
+        {
+          "path": "work/map001/assets/02/C-BATHROOM_FIXTURE-002/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-002/meshes/SM_FenwickOpenBowlToilet_Near.obj.import",
+          "sha": "969e639fa0d16f4326aa92231684c2ea8b9c74e4",
+          "bytes": 847
+        },
+        {
+          "path": "work/map001/assets/02/C-BATHROOM_FIXTURE-002/r1-firstpass/USAGE.md",
+          "sha": "a29202f256ea1775a6c29f5edae047f0419748dd",
+          "bytes": 1906
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/author.py",
+          "sha": "4f165c3bd27395721300637285d3fdf48f5acc02",
+          "bytes": 14116
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/verify_component_joins.py",
+          "sha": "af1d197322db19bc636fa1d5eb926f869939828a",
+          "bytes": 3459
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/verify_source_bvh.py",
+          "sha": "e0546e0b84d9b0a2ea62effae1f965eb5dd534e1",
+          "bytes": 1683
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/shared-original-stock-lock.json",
+          "sha": "1b21ae66daf22c7b418eb915b3fec99ffb4da697",
+          "bytes": 4443
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/source-geometry-checks.json",
+          "sha": "9a1b606992323510112af8a4dddefbb179a159bf",
+          "bytes": 78405
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/source-bvh-proof.json",
+          "sha": "893f778d9279cf16b2249e16c3495c4306e6537c",
+          "bytes": 10806
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/source-component-joins.json",
+          "sha": "8ca808e9759c3e0509d506e0dc0fd84a6bc14dd2",
+          "bytes": 43077
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/host/project.godot",
+          "sha": "fb3727d3ee6674df2ad1b0edb4cdd7c85ddc557b",
+          "bytes": 205
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/host/native_cfg.json",
+          "sha": "5f1e0cbf1c8366e4d744590c6a0fd50c6c8d2733",
+          "bytes": 5146
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/host/verify_fixture_family.gd",
+          "sha": "434e24d8a6deeb7fe95ab89efb611dd33513e783",
+          "bytes": 8190
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/native-receipt.json",
+          "sha": "3b9d73ecaf701066a929a807e74a3313dbd1cffd",
+          "bytes": 20683
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/family-firstpass-disposition.json",
+          "sha": "421c389dd303436999f3005d3672c5b0e20a594a",
+          "bytes": 13866
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/rejected-initial-author.py",
+          "sha": "717e4d1524483991b78fb548803272156f478974",
+          "bytes": 13640
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/rejected-initial-source-geometry-checks.json",
+          "sha": "d1ff916c9729a61075d15d3b2da39e77159a4f06",
+          "bytes": 59640
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/rejected-initial-source-component-joins.json",
+          "sha": "f223750d6e6ee841ac7a7e0383bd3f3cf0acb5e5",
+          "bytes": 21096
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/rejected-initial-native-receipt.json",
+          "sha": "07b790da25424ec494aea8de3ef0e22b975509cd",
+          "bytes": 19794
+        }
+      ],
+      "source_paths": [
+        "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/author.py",
+        "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/shared-original-stock-lock.json",
+        "work/map001/assets/02/C-BATHROOM_FIXTURE-002/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-002/C-BATHROOM_FIXTURE-002.tscn",
+        "work/map001/assets/02/C-BATHROOM_FIXTURE-002/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-002/meshes/SM_FenwickOpenBowlToilet_Far.obj",
+        "work/map001/assets/02/C-BATHROOM_FIXTURE-002/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-002/meshes/SM_FenwickOpenBowlToilet_Near.obj"
+      ],
+      "production_paths": [
+        "work/map001/assets/02/C-BATHROOM_FIXTURE-002/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-002/C-BATHROOM_FIXTURE-002.tscn",
+        "work/map001/assets/02/C-BATHROOM_FIXTURE-002/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-002/meshes/SM_FenwickOpenBowlToilet_Far.obj",
+        "work/map001/assets/02/C-BATHROOM_FIXTURE-002/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-002/meshes/SM_FenwickOpenBowlToilet_Near.obj"
+      ],
+      "validation_proof": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/native-receipt.json",
+      "actual_scope": "98/98 native twice; 66 source joins, 52 component topology records. Actual original rejected shower source preserved, current corrected. No optical/performance.",
+      "source_provenance": "Exact existing FenCivicCeramic original material atlas; no new donor.",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "C-BATHROOM_FIXTURE-003",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "7d118ea1edef595f17f76e6b44a687fb850d3d8b",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/02/C-BATHROOM_FIXTURE-003/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-003/C-BATHROOM_FIXTURE-003.tscn",
+          "sha": "a6cbff374a43a2f806e8a8d1e29f55b889afc557",
+          "bytes": 2120
+        },
+        {
+          "path": "work/map001/assets/02/C-BATHROOM_FIXTURE-003/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-003/meshes/SM_AverwickDeepBath_Far.obj",
+          "sha": "534a5433281f6f95c2687202ffd421f010f7e6c7",
+          "bytes": 230643
+        },
+        {
+          "path": "work/map001/assets/02/C-BATHROOM_FIXTURE-003/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-003/meshes/SM_AverwickDeepBath_Far.obj.import",
+          "sha": "96a0ad925e335fadda4c713e6ec8277e0a24befa",
+          "bytes": 817
+        },
+        {
+          "path": "work/map001/assets/02/C-BATHROOM_FIXTURE-003/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-003/meshes/SM_AverwickDeepBath_Near.obj",
+          "sha": "229cd2a519c817cbeb99225f4b9786bf9ec2a78f",
+          "bytes": 480259
+        },
+        {
+          "path": "work/map001/assets/02/C-BATHROOM_FIXTURE-003/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-003/meshes/SM_AverwickDeepBath_Near.obj.import",
+          "sha": "29d2d0c84760ad070333111e411002eeb83c8dcf",
+          "bytes": 822
+        },
+        {
+          "path": "work/map001/assets/02/C-BATHROOM_FIXTURE-003/r1-firstpass/USAGE.md",
+          "sha": "bc041fd7833d500c35e624e393bdb38c246ee43e",
+          "bytes": 1924
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/author.py",
+          "sha": "4f165c3bd27395721300637285d3fdf48f5acc02",
+          "bytes": 14116
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/verify_component_joins.py",
+          "sha": "af1d197322db19bc636fa1d5eb926f869939828a",
+          "bytes": 3459
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/verify_source_bvh.py",
+          "sha": "e0546e0b84d9b0a2ea62effae1f965eb5dd534e1",
+          "bytes": 1683
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/shared-original-stock-lock.json",
+          "sha": "1b21ae66daf22c7b418eb915b3fec99ffb4da697",
+          "bytes": 4443
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/source-geometry-checks.json",
+          "sha": "9a1b606992323510112af8a4dddefbb179a159bf",
+          "bytes": 78405
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/source-bvh-proof.json",
+          "sha": "893f778d9279cf16b2249e16c3495c4306e6537c",
+          "bytes": 10806
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/source-component-joins.json",
+          "sha": "8ca808e9759c3e0509d506e0dc0fd84a6bc14dd2",
+          "bytes": 43077
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/host/project.godot",
+          "sha": "fb3727d3ee6674df2ad1b0edb4cdd7c85ddc557b",
+          "bytes": 205
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/host/native_cfg.json",
+          "sha": "5f1e0cbf1c8366e4d744590c6a0fd50c6c8d2733",
+          "bytes": 5146
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/host/verify_fixture_family.gd",
+          "sha": "434e24d8a6deeb7fe95ab89efb611dd33513e783",
+          "bytes": 8190
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/native-receipt.json",
+          "sha": "3b9d73ecaf701066a929a807e74a3313dbd1cffd",
+          "bytes": 20683
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/family-firstpass-disposition.json",
+          "sha": "421c389dd303436999f3005d3672c5b0e20a594a",
+          "bytes": 13866
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/rejected-initial-author.py",
+          "sha": "717e4d1524483991b78fb548803272156f478974",
+          "bytes": 13640
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/rejected-initial-source-geometry-checks.json",
+          "sha": "d1ff916c9729a61075d15d3b2da39e77159a4f06",
+          "bytes": 59640
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/rejected-initial-source-component-joins.json",
+          "sha": "f223750d6e6ee841ac7a7e0383bd3f3cf0acb5e5",
+          "bytes": 21096
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/rejected-initial-native-receipt.json",
+          "sha": "07b790da25424ec494aea8de3ef0e22b975509cd",
+          "bytes": 19794
+        }
+      ],
+      "source_paths": [
+        "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/author.py",
+        "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/shared-original-stock-lock.json",
+        "work/map001/assets/02/C-BATHROOM_FIXTURE-003/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-003/C-BATHROOM_FIXTURE-003.tscn",
+        "work/map001/assets/02/C-BATHROOM_FIXTURE-003/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-003/meshes/SM_AverwickDeepBath_Far.obj",
+        "work/map001/assets/02/C-BATHROOM_FIXTURE-003/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-003/meshes/SM_AverwickDeepBath_Near.obj"
+      ],
+      "production_paths": [
+        "work/map001/assets/02/C-BATHROOM_FIXTURE-003/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-003/C-BATHROOM_FIXTURE-003.tscn",
+        "work/map001/assets/02/C-BATHROOM_FIXTURE-003/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-003/meshes/SM_AverwickDeepBath_Far.obj",
+        "work/map001/assets/02/C-BATHROOM_FIXTURE-003/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-003/meshes/SM_AverwickDeepBath_Near.obj"
+      ],
+      "validation_proof": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/native-receipt.json",
+      "actual_scope": "98/98 native twice; 66 source joins, 52 component topology records. Actual original rejected shower source preserved, current corrected. No optical/performance.",
+      "source_provenance": "Exact existing FenCivicCeramic original material atlas; no new donor.",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "C-BATHROOM_FIXTURE-004",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "7d118ea1edef595f17f76e6b44a687fb850d3d8b",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/02/C-BATHROOM_FIXTURE-004/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-004/C-BATHROOM_FIXTURE-004.tscn",
+          "sha": "d5445f0ea6fe209f078c98dfe5536571e426f297",
+          "bytes": 2147
+        },
+        {
+          "path": "work/map001/assets/02/C-BATHROOM_FIXTURE-004/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-004/meshes/SM_MellwickRecessedShowerTray_Far.obj",
+          "sha": "e2e755422122e71d770f1ca908e1e7ffbae22941",
+          "bytes": 372138
+        },
+        {
+          "path": "work/map001/assets/02/C-BATHROOM_FIXTURE-004/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-004/meshes/SM_MellwickRecessedShowerTray_Far.obj.import",
+          "sha": "b5c3c036033fa44c88ba5fdc8378893811c75cc6",
+          "bytes": 866
+        },
+        {
+          "path": "work/map001/assets/02/C-BATHROOM_FIXTURE-004/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-004/meshes/SM_MellwickRecessedShowerTray_Near.obj",
+          "sha": "8a72b24fac33adc8d12ebbedcf54f2c296c02efd",
+          "bytes": 712400
+        },
+        {
+          "path": "work/map001/assets/02/C-BATHROOM_FIXTURE-004/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-004/meshes/SM_MellwickRecessedShowerTray_Near.obj.import",
+          "sha": "bb7b4a6e4fc99ffe779f2f53c04c471e63786a9d",
+          "bytes": 872
+        },
+        {
+          "path": "work/map001/assets/02/C-BATHROOM_FIXTURE-004/r1-firstpass/USAGE.md",
+          "sha": "a82e4abc21a71e0bf9f6f537d8f0e19eaeb727a0",
+          "bytes": 1934
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/author.py",
+          "sha": "4f165c3bd27395721300637285d3fdf48f5acc02",
+          "bytes": 14116
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/verify_component_joins.py",
+          "sha": "af1d197322db19bc636fa1d5eb926f869939828a",
+          "bytes": 3459
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/verify_source_bvh.py",
+          "sha": "e0546e0b84d9b0a2ea62effae1f965eb5dd534e1",
+          "bytes": 1683
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/shared-original-stock-lock.json",
+          "sha": "1b21ae66daf22c7b418eb915b3fec99ffb4da697",
+          "bytes": 4443
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/source-geometry-checks.json",
+          "sha": "9a1b606992323510112af8a4dddefbb179a159bf",
+          "bytes": 78405
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/source-bvh-proof.json",
+          "sha": "893f778d9279cf16b2249e16c3495c4306e6537c",
+          "bytes": 10806
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/source-component-joins.json",
+          "sha": "8ca808e9759c3e0509d506e0dc0fd84a6bc14dd2",
+          "bytes": 43077
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/host/project.godot",
+          "sha": "fb3727d3ee6674df2ad1b0edb4cdd7c85ddc557b",
+          "bytes": 205
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/host/native_cfg.json",
+          "sha": "5f1e0cbf1c8366e4d744590c6a0fd50c6c8d2733",
+          "bytes": 5146
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/host/verify_fixture_family.gd",
+          "sha": "434e24d8a6deeb7fe95ab89efb611dd33513e783",
+          "bytes": 8190
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/native-receipt.json",
+          "sha": "3b9d73ecaf701066a929a807e74a3313dbd1cffd",
+          "bytes": 20683
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/family-firstpass-disposition.json",
+          "sha": "421c389dd303436999f3005d3672c5b0e20a594a",
+          "bytes": 13866
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/rejected-initial-author.py",
+          "sha": "717e4d1524483991b78fb548803272156f478974",
+          "bytes": 13640
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/rejected-initial-source-geometry-checks.json",
+          "sha": "d1ff916c9729a61075d15d3b2da39e77159a4f06",
+          "bytes": 59640
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/rejected-initial-source-component-joins.json",
+          "sha": "f223750d6e6ee841ac7a7e0383bd3f3cf0acb5e5",
+          "bytes": 21096
+        },
+        {
+          "path": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/rejected-initial-native-receipt.json",
+          "sha": "07b790da25424ec494aea8de3ef0e22b975509cd",
+          "bytes": 19794
+        }
+      ],
+      "source_paths": [
+        "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/author.py",
+        "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/shared-original-stock-lock.json",
+        "work/map001/assets/02/C-BATHROOM_FIXTURE-004/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-004/C-BATHROOM_FIXTURE-004.tscn",
+        "work/map001/assets/02/C-BATHROOM_FIXTURE-004/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-004/meshes/SM_MellwickRecessedShowerTray_Far.obj",
+        "work/map001/assets/02/C-BATHROOM_FIXTURE-004/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-004/meshes/SM_MellwickRecessedShowerTray_Near.obj"
+      ],
+      "production_paths": [
+        "work/map001/assets/02/C-BATHROOM_FIXTURE-004/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-004/C-BATHROOM_FIXTURE-004.tscn",
+        "work/map001/assets/02/C-BATHROOM_FIXTURE-004/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-004/meshes/SM_MellwickRecessedShowerTray_Far.obj",
+        "work/map001/assets/02/C-BATHROOM_FIXTURE-004/r1-firstpass/production/Map001/Props/C-BATHROOM_FIXTURE-004/meshes/SM_MellwickRecessedShowerTray_Near.obj"
+      ],
+      "validation_proof": "work/map001/supplemental/production/fen-bathroom-fixture-family-firstpass-001/proof/native-receipt.json",
+      "actual_scope": "98/98 native twice; 66 source joins, 52 component topology records. Actual original rejected shower source preserved, current corrected. No optical/performance.",
+      "source_provenance": "Exact existing FenCivicCeramic original material atlas; no new donor.",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "K-GLASS-001",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "7d118ea1edef595f17f76e6b44a687fb850d3d8b",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/03/K-GLASS-001/draft01/native/MAT_URB_ClearGlazingAngular_001.tres",
+          "sha": "b7f6d61d77a365293ea2c0046c29cf8c0e51595a",
+          "bytes": 550
+        },
+        {
+          "path": "work/map001/assets/03/K-GLASS-001/draft01/native/PF_URB_ClearGlazing_DraftFixture.tscn",
+          "sha": "aa223c14a3319d9034a91e82c9b579eee09f6a10",
+          "bytes": 1118
+        },
+        {
+          "path": "work/map001/assets/03/K-GLASS-001/draft01/native/SH_URB_ClearGlassAngularProxy_001.gdshader",
+          "sha": "faabb66c4e8f4780d526e7eef1e9213ae720582f",
+          "bytes": 1076
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/assets/03/shared-wall-graphics-draft01/DraftWallGraphicBind.gd",
+          "sha": "dc58895f1acf01b0e0d87303d5ffe92b98a79914",
+          "bytes": 323
+        },
+        {
+          "path": "work/map001/assets/03/shared-wall-graphics-draft01/SH_URB_WallGraphicRegistered_Draft01.gdshader",
+          "sha": "3a05c7bdecc12222e8c123871e5caff3ffa9ce40",
+          "bytes": 1806
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/FONT-NOTICE.txt",
+          "sha": "20cd4dcb52b78a9b86b284c75f55802c27689e11",
+          "bytes": 2734
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/actual-original-vector-author.log",
+          "sha": "725926f3faf8ec211549c990ee346c3a33d7cb20",
+          "bytes": 223
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/author_original_wall_graphics.py",
+          "sha": "de59405b94bd78602e7d3bba292c2490115a1891",
+          "bytes": 3883
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/draft-recipes-and-frozen-gates.json",
+          "sha": "733cae6e625734e26bbe54d8f5f27cc98a4aab58",
+          "bytes": 5755
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/pinned-original-closure.json",
+          "sha": "b442dcd82072ffd718aeb40ff5ea159116c57965",
+          "bytes": 12613
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/actual-civic-wall-glass-draft-summary.json",
+          "sha": "8847caee2749468ea0fd63a6c2e735b9cc5dee2a",
+          "bytes": 3639
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/actual-civic-wall-glass-math.json",
+          "sha": "eb575e96580eae4af40ae9710c0a0bdbc47bbf77",
+          "bytes": 1176
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/actual-civic-wall-glass-math.log",
+          "sha": "729f823a4a9bdf991c0afb4e2f5a307f549aecbf",
+          "bytes": 1066
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/actual-native-civic-wall-glass.json",
+          "sha": "5c436faedf98703e81486d4193615646c16ac354",
+          "bytes": 9598
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/actual-native-civic-wall-glass.log",
+          "sha": "c280ecb38fcc043566773260f2e6b00b6038b069",
+          "bytes": 108
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/final-native-art-policy-import.log",
+          "sha": "cb2249a0f35b28fe9253416ec4a5a112eb9a9896",
+          "bytes": 2149
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/initial-default-svg-import-flags.json",
+          "sha": "d6cf97da20cdd51639558009b60c3c5a5f97d9ee",
+          "bytes": 2789
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/initial-native-import.log",
+          "sha": "d6995b581007de3b5f233480066667d53e16854c",
+          "bytes": 5582
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/verify_actual_civic_wall_glass.gd",
+          "sha": "71325edc9f8498ab6b143010add7c96652c212d2",
+          "bytes": 10160
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/verify_civic_wall_glass_math.py",
+          "sha": "ae44d9d46905330b2604b6f7b7430344cdba0f86",
+          "bytes": 1925
+        }
+      ],
+      "source_paths": [
+        "work/map001/production/validation/civic-wall-glass-drafts-1230/draft-recipes-and-frozen-gates.json",
+        "work/map001/production/validation/civic-wall-glass-drafts-1230/pinned-original-closure.json",
+        "work/map001/assets/03/K-GLASS-001/draft01/native/MAT_URB_ClearGlazingAngular_001.tres",
+        "work/map001/assets/03/K-GLASS-001/draft01/native/PF_URB_ClearGlazing_DraftFixture.tscn",
+        "work/map001/assets/03/K-GLASS-001/draft01/native/SH_URB_ClearGlassAngularProxy_001.gdshader"
+      ],
+      "production_paths": [
+        "work/map001/assets/03/K-GLASS-001/draft01/native/MAT_URB_ClearGlazingAngular_001.tres",
+        "work/map001/assets/03/K-GLASS-001/draft01/native/PF_URB_ClearGlazing_DraftFixture.tscn",
+        "work/map001/assets/03/K-GLASS-001/draft01/native/SH_URB_ClearGlassAngularProxy_001.gdshader"
+      ],
+      "validation_proof": "work/map001/production/validation/civic-wall-glass-drafts-1230/actual-native-civic-wall-glass.json",
+      "actual_scope": "44/44 native and 10/10 analytic; glass angular proxy not true refraction, SVG wall graphics actual imported mip0 and source; no GPU/visual approval.",
+      "source_provenance": "35 exact canonical prior source paths, font provenance and original editable vector artwork, no new donor.",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "L-ORIGINAL_GRAFFITI-001",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "7d118ea1edef595f17f76e6b44a687fb850d3d8b",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/03/L-ORIGINAL_GRAFFITI-001/draft01/native/MAT_URB_GrowHereStencil_001.tres",
+          "sha": "69f82341846f083601a7e6377137ddc4b7a36b17",
+          "bytes": 1427
+        },
+        {
+          "path": "work/map001/assets/03/L-ORIGINAL_GRAFFITI-001/draft01/native/PF_URB_GrowHereStencil_DraftFixture.tscn",
+          "sha": "7e7e8ebe7e4fae9621c07a51d378f57eb5279c6c",
+          "bytes": 697
+        },
+        {
+          "path": "work/map001/assets/03/L-ORIGINAL_GRAFFITI-001/draft01/native/TEX_URB_GrowHere_OriginalStencil_001.svg",
+          "sha": "93e050964dfb4e1480ba8080d3467d22cb6fe866",
+          "bytes": 2513
+        },
+        {
+          "path": "work/map001/assets/03/L-ORIGINAL_GRAFFITI-001/draft01/native/TEX_URB_GrowHere_OriginalStencil_001.svg.import",
+          "sha": "87dca609b6837c3b43c23802a712790d2c401ecd",
+          "bytes": 1275
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/assets/03/shared-wall-graphics-draft01/DraftWallGraphicBind.gd",
+          "sha": "dc58895f1acf01b0e0d87303d5ffe92b98a79914",
+          "bytes": 323
+        },
+        {
+          "path": "work/map001/assets/03/shared-wall-graphics-draft01/SH_URB_WallGraphicRegistered_Draft01.gdshader",
+          "sha": "3a05c7bdecc12222e8c123871e5caff3ffa9ce40",
+          "bytes": 1806
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/FONT-NOTICE.txt",
+          "sha": "20cd4dcb52b78a9b86b284c75f55802c27689e11",
+          "bytes": 2734
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/actual-original-vector-author.log",
+          "sha": "725926f3faf8ec211549c990ee346c3a33d7cb20",
+          "bytes": 223
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/author_original_wall_graphics.py",
+          "sha": "de59405b94bd78602e7d3bba292c2490115a1891",
+          "bytes": 3883
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/draft-recipes-and-frozen-gates.json",
+          "sha": "733cae6e625734e26bbe54d8f5f27cc98a4aab58",
+          "bytes": 5755
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/pinned-original-closure.json",
+          "sha": "b442dcd82072ffd718aeb40ff5ea159116c57965",
+          "bytes": 12613
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/actual-civic-wall-glass-draft-summary.json",
+          "sha": "8847caee2749468ea0fd63a6c2e735b9cc5dee2a",
+          "bytes": 3639
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/actual-civic-wall-glass-math.json",
+          "sha": "eb575e96580eae4af40ae9710c0a0bdbc47bbf77",
+          "bytes": 1176
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/actual-civic-wall-glass-math.log",
+          "sha": "729f823a4a9bdf991c0afb4e2f5a307f549aecbf",
+          "bytes": 1066
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/actual-native-civic-wall-glass.json",
+          "sha": "5c436faedf98703e81486d4193615646c16ac354",
+          "bytes": 9598
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/actual-native-civic-wall-glass.log",
+          "sha": "c280ecb38fcc043566773260f2e6b00b6038b069",
+          "bytes": 108
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/final-native-art-policy-import.log",
+          "sha": "cb2249a0f35b28fe9253416ec4a5a112eb9a9896",
+          "bytes": 2149
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/initial-default-svg-import-flags.json",
+          "sha": "d6cf97da20cdd51639558009b60c3c5a5f97d9ee",
+          "bytes": 2789
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/initial-native-import.log",
+          "sha": "d6995b581007de3b5f233480066667d53e16854c",
+          "bytes": 5582
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/verify_actual_civic_wall_glass.gd",
+          "sha": "71325edc9f8498ab6b143010add7c96652c212d2",
+          "bytes": 10160
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/verify_civic_wall_glass_math.py",
+          "sha": "ae44d9d46905330b2604b6f7b7430344cdba0f86",
+          "bytes": 1925
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/03/shared-wall-graphics-draft01/DraftWallGraphicBind.gd",
+        "work/map001/assets/03/shared-wall-graphics-draft01/SH_URB_WallGraphicRegistered_Draft01.gdshader",
+        "work/map001/production/validation/civic-wall-glass-drafts-1230/author_original_wall_graphics.py",
+        "work/map001/production/validation/civic-wall-glass-drafts-1230/draft-recipes-and-frozen-gates.json",
+        "work/map001/production/validation/civic-wall-glass-drafts-1230/pinned-original-closure.json",
+        "work/map001/assets/03/L-ORIGINAL_GRAFFITI-001/draft01/native/MAT_URB_GrowHereStencil_001.tres",
+        "work/map001/assets/03/L-ORIGINAL_GRAFFITI-001/draft01/native/PF_URB_GrowHereStencil_DraftFixture.tscn",
+        "work/map001/assets/03/L-ORIGINAL_GRAFFITI-001/draft01/native/TEX_URB_GrowHere_OriginalStencil_001.svg"
+      ],
+      "production_paths": [
+        "work/map001/assets/03/L-ORIGINAL_GRAFFITI-001/draft01/native/MAT_URB_GrowHereStencil_001.tres",
+        "work/map001/assets/03/L-ORIGINAL_GRAFFITI-001/draft01/native/PF_URB_GrowHereStencil_DraftFixture.tscn",
+        "work/map001/assets/03/L-ORIGINAL_GRAFFITI-001/draft01/native/TEX_URB_GrowHere_OriginalStencil_001.svg"
+      ],
+      "validation_proof": "work/map001/production/validation/civic-wall-glass-drafts-1230/actual-native-civic-wall-glass.json",
+      "actual_scope": "44/44 native and 10/10 analytic; glass angular proxy not true refraction, SVG wall graphics actual imported mip0 and source; no GPU/visual approval.",
+      "source_provenance": "35 exact canonical prior source paths, font provenance and original editable vector artwork, no new donor.",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "visual_quality_score": null,
+      "preview_paths": [],
+      "integrated": false
+    },
+    {
+      "asset_id": "L-ORIGINAL_POSTER-001",
+      "draft_status": "ACTUAL_EDITABLE_NATIVE_CANDIDATE_VERIFIED",
+      "canonical_status": "VALIDATING",
+      "source_commit": "7d118ea1edef595f17f76e6b44a687fb850d3d8b",
+      "own_paths": [
+        {
+          "path": "work/map001/assets/03/L-ORIGINAL_POSTER-001/draft01/native/MAT_URB_RepairDayNotice_001.tres",
+          "sha": "80b3271f865bb46d78bf085d186ea3c577ba5579",
+          "bytes": 1426
+        },
+        {
+          "path": "work/map001/assets/03/L-ORIGINAL_POSTER-001/draft01/native/PF_URB_RepairDayNotice_DraftFixture.tscn",
+          "sha": "2e3d4c5b8366585cdbe2615297f0c477fcac010b",
+          "bytes": 693
+        },
+        {
+          "path": "work/map001/assets/03/L-ORIGINAL_POSTER-001/draft01/native/TEX_URB_RepairDay_OriginalNotice_001.svg",
+          "sha": "230d448b1f159314662b24cab721bac3f83293df",
+          "bytes": 31648
+        },
+        {
+          "path": "work/map001/assets/03/L-ORIGINAL_POSTER-001/draft01/native/TEX_URB_RepairDay_OriginalNotice_001.svg.import",
+          "sha": "7f68f874a0be21088995077144804f3505894084",
+          "bytes": 1273
+        }
+      ],
+      "shared_paths": [
+        {
+          "path": "work/map001/assets/03/shared-wall-graphics-draft01/DraftWallGraphicBind.gd",
+          "sha": "dc58895f1acf01b0e0d87303d5ffe92b98a79914",
+          "bytes": 323
+        },
+        {
+          "path": "work/map001/assets/03/shared-wall-graphics-draft01/SH_URB_WallGraphicRegistered_Draft01.gdshader",
+          "sha": "3a05c7bdecc12222e8c123871e5caff3ffa9ce40",
+          "bytes": 1806
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/FONT-NOTICE.txt",
+          "sha": "20cd4dcb52b78a9b86b284c75f55802c27689e11",
+          "bytes": 2734
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/actual-original-vector-author.log",
+          "sha": "725926f3faf8ec211549c990ee346c3a33d7cb20",
+          "bytes": 223
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/author_original_wall_graphics.py",
+          "sha": "de59405b94bd78602e7d3bba292c2490115a1891",
+          "bytes": 3883
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/draft-recipes-and-frozen-gates.json",
+          "sha": "733cae6e625734e26bbe54d8f5f27cc98a4aab58",
+          "bytes": 5755
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/pinned-original-closure.json",
+          "sha": "b442dcd82072ffd718aeb40ff5ea159116c57965",
+          "bytes": 12613
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/actual-civic-wall-glass-draft-summary.json",
+          "sha": "8847caee2749468ea0fd63a6c2e735b9cc5dee2a",
+          "bytes": 3639
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/actual-civic-wall-glass-math.json",
+          "sha": "eb575e96580eae4af40ae9710c0a0bdbc47bbf77",
+          "bytes": 1176
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/actual-civic-wall-glass-math.log",
+          "sha": "729f823a4a9bdf991c0afb4e2f5a307f549aecbf",
+          "bytes": 1066
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/actual-native-civic-wall-glass.json",
+          "sha": "5c436faedf98703e81486d4193615646c16ac354",
+          "bytes": 9598
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/actual-native-civic-wall-glass.log",
+          "sha": "c280ecb38fcc043566773260f2e6b00b6038b069",
+          "bytes": 108
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/final-native-art-policy-import.log",
+          "sha": "cb2249a0f35b28fe9253416ec4a5a112eb9a9896",
+          "bytes": 2149
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/initial-default-svg-import-flags.json",
+          "sha": "d6cf97da20cdd51639558009b60c3c5a5f97d9ee",
+          "bytes": 2789
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/initial-native-import.log",
+          "sha": "d6995b581007de3b5f233480066667d53e16854c",
+          "bytes": 5582
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/verify_actual_civic_wall_glass.gd",
+          "sha": "71325edc9f8498ab6b143010add7c96652c212d2",
+          "bytes": 10160
+        },
+        {
+          "path": "work/map001/production/validation/civic-wall-glass-drafts-1230/verify_civic_wall_glass_math.py",
+          "sha": "ae44d9d46905330b2604b6f7b7430344cdba0f86",
+          "bytes": 1925
+        }
+      ],
+      "source_paths": [
+        "work/map001/assets/03/shared-wall-graphics-draft01/DraftWallGraphicBind.gd",
+        "work/map001/assets/03/shared-wall-graphics-draft01/SH_URB_WallGraphicRegistered_Draft01.gdshader",
+        "work/map001/production/validation/civic-wall-glass-drafts-1230/author_original_wall_graphics.py",
+        "work/map001/production/validation/civic-wall-glass-drafts-1230/draft-recipes-and-frozen-gates.json",
+        "work/map001/production/validation/civic-wall-glass-drafts-1230/pinned-original-closure.json",
+        "work/map001/assets/03/L-ORIGINAL_POSTER-001/draft01/native/MAT_URB_RepairDayNotice_001.tres",
+        "work/map001/assets/03/L-ORIGINAL_POSTER-001/draft01/native/PF_URB_RepairDayNotice_DraftFixture.tscn",
+        "work/map001/assets/03/L-ORIGINAL_POSTER-001/draft01/native/TEX_URB_RepairDay_OriginalNotice_001.svg"
+      ],
+      "production_paths": [
+        "work/map001/assets/03/L-ORIGINAL_POSTER-001/draft01/native/MAT_URB_RepairDayNotice_001.tres",
+        "work/map001/assets/03/L-ORIGINAL_POSTER-001/draft01/native/PF_URB_RepairDayNotice_DraftFixture.tscn",
+        "work/map001/assets/03/L-ORIGINAL_POSTER-001/draft01/native/TEX_URB_RepairDay_OriginalNotice_001.svg"
+      ],
+      "validation_proof": "work/map001/production/validation/civic-wall-glass-drafts-1230/actual-native-civic-wall-glass.json",
+      "actual_scope": "44/44 native and 10/10 analytic; glass angular proxy not true refraction, SVG wall graphics actual imported mip0 and source; no GPU/visual approval.",
+      "source_provenance": "35 exact canonical prior source paths, font provenance and original editable vector artwork, no new donor.",
       "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
       "visual_quality_score": null,
       "preview_paths": [],

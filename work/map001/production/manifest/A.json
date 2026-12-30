@@ -6646,7 +6646,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -6665,9 +6665,35 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T18:55:00Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "1399/1399 twice; real original wall/threshold contacts, actual mixed LOD and capsule clearance negative. R1 failed cap UV retained, R1.1 actual correction; no real load/visual approval. Exact source verified at 7d118ea1edef595f17f76e6b44a687fb850d3d8b."
+      }
+    ],
+    "source_paths": [
+      "work/map001/supplemental/architecture/foundation-family-pilot-001/source/build_corner_cap_uv_correction.py",
+      "work/map001/supplemental/architecture/foundation-family-pilot-001/source/build_foundation_family.py",
+      "work/map001/supplemental/architecture/foundation-family-pilot-001/source/exact-original-support-lock-r11.json",
+      "work/map001/supplemental/architecture/foundation-family-pilot-001/source/exact-original-support-lock.json",
+      "work/map001/supplemental/architecture/foundation-family-pilot-001/source/foundation-recipe.json",
+      "work/map001/supplemental/architecture/foundation-family-pilot-001/source/stage_foundation_family.py",
+      "work/map001/supplemental/architecture/foundation-family-pilot-001/source/stage_foundation_family_r11.py",
+      "work/map001/assets/01/A-FND-002/r1-first-pass-brackenfootcornerreturn/native/PF_URB_BrackenfootCornerReturn_002.tscn",
+      "work/map001/assets/01/A-FND-002/r1-first-pass-brackenfootcornerreturn/native/SM_URB_BrackenfootCornerReturnFar_002.obj",
+      "work/map001/assets/01/A-FND-002/r1-first-pass-brackenfootcornerreturn/native/SM_URB_BrackenfootCornerReturnNear_002.obj",
+      "work/map001/assets/01/A-FND-002/r1-first-pass-brackenfootcornerreturn/native/geometry.json",
+      "work/map001/assets/01/A-FND-002/r11-first-pass-brackenfootcornerreturn/native/SM_URB_BrackenfootCornerReturnNear_002.obj",
+      "work/map001/assets/01/A-FND-002/r11-first-pass-brackenfootcornerreturn/native/geometry.json",
+      "work/map001/assets/01/A-FND-002/r11-first-pass-brackenfootcornerreturn/native/source-aliases.json"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-FND-002/r1-first-pass-brackenfootcornerreturn/native/PF_URB_BrackenfootCornerReturn_002.tscn",
+      "work/map001/assets/01/A-FND-002/r1-first-pass-brackenfootcornerreturn/native/SM_URB_BrackenfootCornerReturnFar_002.obj",
+      "work/map001/assets/01/A-FND-002/r11-first-pass-brackenfootcornerreturn/native/SM_URB_BrackenfootCornerReturnNear_002.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -6678,13 +6704,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "7d118ea1edef595f17f76e6b44a687fb850d3d8b",
+    "licensing_provenance": "Exact original licensed Concrete040 and measured native original support interfaces.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/native-family-r11-a.json",
+      "source_commit": "7d118ea1edef595f17f76e6b44a687fb850d3d8b",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "integrated": false
+    }
   },
   {
     "id": "A-FND-003",
@@ -6702,7 +6735,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -6721,9 +6754,32 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T18:55:00Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "1399/1399 twice; real original wall/threshold contacts, actual mixed LOD and capsule clearance negative. R1 failed cap UV retained, R1.1 actual correction; no real load/visual approval. Exact source verified at 7d118ea1edef595f17f76e6b44a687fb850d3d8b."
+      }
+    ],
+    "source_paths": [
+      "work/map001/supplemental/architecture/foundation-family-pilot-001/source/build_corner_cap_uv_correction.py",
+      "work/map001/supplemental/architecture/foundation-family-pilot-001/source/build_foundation_family.py",
+      "work/map001/supplemental/architecture/foundation-family-pilot-001/source/exact-original-support-lock-r11.json",
+      "work/map001/supplemental/architecture/foundation-family-pilot-001/source/exact-original-support-lock.json",
+      "work/map001/supplemental/architecture/foundation-family-pilot-001/source/foundation-recipe.json",
+      "work/map001/supplemental/architecture/foundation-family-pilot-001/source/stage_foundation_family.py",
+      "work/map001/supplemental/architecture/foundation-family-pilot-001/source/stage_foundation_family_r11.py",
+      "work/map001/assets/01/A-FND-003/r1-first-pass-aldermeadservicerecessfooting/native/PF_URB_AldermeadServiceRecessFooting_003.tscn",
+      "work/map001/assets/01/A-FND-003/r1-first-pass-aldermeadservicerecessfooting/native/SM_URB_AldermeadServiceRecessFootingFar_003.obj",
+      "work/map001/assets/01/A-FND-003/r1-first-pass-aldermeadservicerecessfooting/native/SM_URB_AldermeadServiceRecessFootingNear_003.obj",
+      "work/map001/assets/01/A-FND-003/r1-first-pass-aldermeadservicerecessfooting/native/geometry.json"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-FND-003/r1-first-pass-aldermeadservicerecessfooting/native/PF_URB_AldermeadServiceRecessFooting_003.tscn",
+      "work/map001/assets/01/A-FND-003/r1-first-pass-aldermeadservicerecessfooting/native/SM_URB_AldermeadServiceRecessFootingFar_003.obj",
+      "work/map001/assets/01/A-FND-003/r1-first-pass-aldermeadservicerecessfooting/native/SM_URB_AldermeadServiceRecessFootingNear_003.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -6734,13 +6790,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "7d118ea1edef595f17f76e6b44a687fb850d3d8b",
+    "licensing_provenance": "Exact original licensed Concrete040 and measured native original support interfaces.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/native-family-r11-a.json",
+      "source_commit": "7d118ea1edef595f17f76e6b44a687fb850d3d8b",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "integrated": false
+    }
   },
   {
     "id": "A-FND-004",
@@ -6758,7 +6821,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -6777,9 +6840,32 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T18:55:00Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "1399/1399 twice; real original wall/threshold contacts, actual mixed LOD and capsule clearance negative. R1 failed cap UV retained, R1.1 actual correction; no real load/visual approval. Exact source verified at 7d118ea1edef595f17f76e6b44a687fb850d3d8b."
+      }
+    ],
+    "source_paths": [
+      "work/map001/supplemental/architecture/foundation-family-pilot-001/source/build_corner_cap_uv_correction.py",
+      "work/map001/supplemental/architecture/foundation-family-pilot-001/source/build_foundation_family.py",
+      "work/map001/supplemental/architecture/foundation-family-pilot-001/source/exact-original-support-lock-r11.json",
+      "work/map001/supplemental/architecture/foundation-family-pilot-001/source/exact-original-support-lock.json",
+      "work/map001/supplemental/architecture/foundation-family-pilot-001/source/foundation-recipe.json",
+      "work/map001/supplemental/architecture/foundation-family-pilot-001/source/stage_foundation_family.py",
+      "work/map001/supplemental/architecture/foundation-family-pilot-001/source/stage_foundation_family_r11.py",
+      "work/map001/assets/01/A-FND-004/r1-first-pass-wicklowthresholdbearingsaddle/native/PF_URB_WicklowThresholdBearingSaddle_004.tscn",
+      "work/map001/assets/01/A-FND-004/r1-first-pass-wicklowthresholdbearingsaddle/native/SM_URB_WicklowThresholdBearingSaddleFar_004.obj",
+      "work/map001/assets/01/A-FND-004/r1-first-pass-wicklowthresholdbearingsaddle/native/SM_URB_WicklowThresholdBearingSaddleNear_004.obj",
+      "work/map001/assets/01/A-FND-004/r1-first-pass-wicklowthresholdbearingsaddle/native/geometry.json"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-FND-004/r1-first-pass-wicklowthresholdbearingsaddle/native/PF_URB_WicklowThresholdBearingSaddle_004.tscn",
+      "work/map001/assets/01/A-FND-004/r1-first-pass-wicklowthresholdbearingsaddle/native/SM_URB_WicklowThresholdBearingSaddleFar_004.obj",
+      "work/map001/assets/01/A-FND-004/r1-first-pass-wicklowthresholdbearingsaddle/native/SM_URB_WicklowThresholdBearingSaddleNear_004.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -6790,13 +6876,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "7d118ea1edef595f17f76e6b44a687fb850d3d8b",
+    "licensing_provenance": "Exact original licensed Concrete040 and measured native original support interfaces.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/supplemental/architecture/foundation-family-pilot-001/checks/native-family-r11-a.json",
+      "source_commit": "7d118ea1edef595f17f76e6b44a687fb850d3d8b",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "integrated": false
+    }
   },
   {
     "id": "A-ARCHITECTURAL_TRIM-001",
@@ -7126,6 +7219,12 @@
         "event": "DRAFT_NATIVE_SCOPE_PASS",
         "previous": "BACKLOG",
         "note": "Family native 1306/1306 twice; real receiver seats, pair negative, distinct geometry. No final optical/LOD/performance approval. Final approval unchanged; exact source verified GitHub 1e45721d8a76f9a61af3366bdb75a65d7260d88a; see work/map001/supplemental/architecture/cast-trim-family-pilot-001/checks/native-family-a.json"
+      },
+      {
+        "at": "2026-12-30T18:55:00Z",
+        "event": "DRAFT_INDEPENDENT_SOURCE_QA",
+        "previous": "VALIDATING",
+        "note": "Actual independent 12-slot source/native closure and distinctness verified; final gates held. Exact source verified at 1e45721d8a76f9a61af3366bdb75a65d7260d88a."
       }
     ],
     "source_paths": [
@@ -7165,7 +7264,8 @@
       "proof": "work/map001/supplemental/architecture/cast-trim-family-pilot-001/checks/native-family-a.json",
       "source_commit": "1e45721d8a76f9a61af3366bdb75a65d7260d88a",
       "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
-      "integrated": false
+      "integrated": false,
+      "independent_scoped_qa": "work/map001/production/validation/coverage-first-independent-12-20261230/actual-first12-independent-source-closure-and-relocation.json"
     }
   },
   {
@@ -7209,6 +7309,12 @@
         "event": "DRAFT_NATIVE_SCOPE_PASS",
         "previous": "BACKLOG",
         "note": "Family native 1306/1306 twice; real receiver seats, pair negative, distinct geometry. No final optical/LOD/performance approval. Final approval unchanged; exact source verified GitHub 1e45721d8a76f9a61af3366bdb75a65d7260d88a; see work/map001/supplemental/architecture/cast-trim-family-pilot-001/checks/native-family-a.json"
+      },
+      {
+        "at": "2026-12-30T18:55:00Z",
+        "event": "DRAFT_INDEPENDENT_SOURCE_QA",
+        "previous": "VALIDATING",
+        "note": "Actual independent 12-slot source/native closure and distinctness verified; final gates held. Exact source verified at 1e45721d8a76f9a61af3366bdb75a65d7260d88a."
       }
     ],
     "source_paths": [
@@ -7248,7 +7354,8 @@
       "proof": "work/map001/supplemental/architecture/cast-trim-family-pilot-001/checks/native-family-a.json",
       "source_commit": "1e45721d8a76f9a61af3366bdb75a65d7260d88a",
       "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
-      "integrated": false
+      "integrated": false,
+      "independent_scoped_qa": "work/map001/production/validation/coverage-first-independent-12-20261230/actual-first12-independent-source-closure-and-relocation.json"
     }
   },
   {
@@ -7292,6 +7399,12 @@
         "event": "DRAFT_NATIVE_SCOPE_PASS",
         "previous": "BACKLOG",
         "note": "Family native 1306/1306 twice; real receiver seats, pair negative, distinct geometry. No final optical/LOD/performance approval. Final approval unchanged; exact source verified GitHub 1e45721d8a76f9a61af3366bdb75a65d7260d88a; see work/map001/supplemental/architecture/cast-trim-family-pilot-001/checks/native-family-a.json"
+      },
+      {
+        "at": "2026-12-30T18:55:00Z",
+        "event": "DRAFT_INDEPENDENT_SOURCE_QA",
+        "previous": "VALIDATING",
+        "note": "Actual independent 12-slot source/native closure and distinctness verified; final gates held. Exact source verified at 1e45721d8a76f9a61af3366bdb75a65d7260d88a."
       }
     ],
     "source_paths": [
@@ -7331,7 +7444,8 @@
       "proof": "work/map001/supplemental/architecture/cast-trim-family-pilot-001/checks/native-family-a.json",
       "source_commit": "1e45721d8a76f9a61af3366bdb75a65d7260d88a",
       "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
-      "integrated": false
+      "integrated": false,
+      "independent_scoped_qa": "work/map001/production/validation/coverage-first-independent-12-20261230/actual-first12-independent-source-closure-and-relocation.json"
     }
   },
   {

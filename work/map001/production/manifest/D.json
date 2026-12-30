@@ -2613,6 +2613,12 @@
         "event": "DRAFT_NATIVE_SCOPE_PASS",
         "previous": "BACKLOG",
         "note": "Family native 711/711 twice; existing stock seating, mixed join, 234 controller ticks. Retained initial failure; no final visual, UV2/export/GPU acceptance. Final approval unchanged; exact source verified GitHub 114c378d62d3a5249fba5ca6e48e680b1161c634; see work/map001/production/families/CivicFenceFamilyDrafts001/evidence/actual-family-native-report.json"
+      },
+      {
+        "at": "2026-12-30T18:55:00Z",
+        "event": "DRAFT_INDEPENDENT_SOURCE_QA",
+        "previous": "VALIDATING",
+        "note": "Actual independent 12-slot source/native closure and distinctness verified; final gates held. Exact source verified at 114c378d62d3a5249fba5ca6e48e680b1161c634."
       }
     ],
     "source_paths": [
@@ -2648,7 +2654,8 @@
       "proof": "work/map001/production/families/CivicFenceFamilyDrafts001/evidence/actual-family-native-report.json",
       "source_commit": "114c378d62d3a5249fba5ca6e48e680b1161c634",
       "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
-      "integrated": false
+      "integrated": false,
+      "independent_scoped_qa": "work/map001/production/validation/coverage-first-independent-12-20261230/actual-first12-independent-source-closure-and-relocation.json"
     }
   },
   {
@@ -2692,6 +2699,12 @@
         "event": "DRAFT_NATIVE_SCOPE_PASS",
         "previous": "BACKLOG",
         "note": "Family native 711/711 twice; existing stock seating, mixed join, 234 controller ticks. Retained initial failure; no final visual, UV2/export/GPU acceptance. Final approval unchanged; exact source verified GitHub 114c378d62d3a5249fba5ca6e48e680b1161c634; see work/map001/production/families/CivicFenceFamilyDrafts001/evidence/actual-family-native-report.json"
+      },
+      {
+        "at": "2026-12-30T18:55:00Z",
+        "event": "DRAFT_INDEPENDENT_SOURCE_QA",
+        "previous": "VALIDATING",
+        "note": "Actual independent 12-slot source/native closure and distinctness verified; final gates held. Exact source verified at 114c378d62d3a5249fba5ca6e48e680b1161c634."
       }
     ],
     "source_paths": [
@@ -2727,7 +2740,8 @@
       "proof": "work/map001/production/families/CivicFenceFamilyDrafts001/evidence/actual-family-native-report.json",
       "source_commit": "114c378d62d3a5249fba5ca6e48e680b1161c634",
       "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
-      "integrated": false
+      "integrated": false,
+      "independent_scoped_qa": "work/map001/production/validation/coverage-first-independent-12-20261230/actual-first12-independent-source-closure-and-relocation.json"
     }
   },
   {
@@ -2771,6 +2785,12 @@
         "event": "DRAFT_NATIVE_SCOPE_PASS",
         "previous": "BACKLOG",
         "note": "Family native 711/711 twice; existing stock seating, mixed join, 234 controller ticks. Retained initial failure; no final visual, UV2/export/GPU acceptance. Final approval unchanged; exact source verified GitHub 114c378d62d3a5249fba5ca6e48e680b1161c634; see work/map001/production/families/CivicFenceFamilyDrafts001/evidence/actual-family-native-report.json"
+      },
+      {
+        "at": "2026-12-30T18:55:00Z",
+        "event": "DRAFT_INDEPENDENT_SOURCE_QA",
+        "previous": "VALIDATING",
+        "note": "Actual independent 12-slot source/native closure and distinctness verified; final gates held. Exact source verified at 114c378d62d3a5249fba5ca6e48e680b1161c634."
       }
     ],
     "source_paths": [
@@ -2806,7 +2826,8 @@
       "proof": "work/map001/production/families/CivicFenceFamilyDrafts001/evidence/actual-family-native-report.json",
       "source_commit": "114c378d62d3a5249fba5ca6e48e680b1161c634",
       "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
-      "integrated": false
+      "integrated": false,
+      "independent_scoped_qa": "work/map001/production/validation/coverage-first-independent-12-20261230/actual-first12-independent-source-closure-and-relocation.json"
     }
   },
   {
@@ -3952,7 +3973,7 @@
     ],
     "technical_specifications": "12m street cross-section (8m carriageway + two 2m sidewalks), 4m longitudinal grid; exact joins and level walkable proxy only where applicable.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -3971,9 +3992,25 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T18:55:00Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "798/798 twice, 216 actual native wall probes, original doorway and body rays unchanged; inert art only; final visual/GPU/optimization held. Exact source verified at bf3fba815e5dc6b9d5ee6f98c302ae58324fbc6e."
+      }
+    ],
+    "source_paths": [
+      "work/map001/production/families/CivicDecorativeConduitDrafts001/source/conduit_family_mesh.gd",
+      "work/map001/production/families/CivicDecorativeConduitDrafts001/source/exact-existing-native-source-pins.json",
+      "work/map001/production/families/CivicDecorativeConduitDrafts001/source/exact-live-backlog-snapshot-and-brief.json",
+      "work/map001/production/families/CivicDecorativeConduitDrafts001/source/predeclared-native-draft-gates.json",
+      "work/map001/assets/05/D-PIPE_CONDUIT-003/draft-r1/D-PIPE_CONDUIT-003-draft-registry-candidate.json",
+      "work/map001/assets/05/D-PIPE_CONDUIT-003/draft-r1/native/PF_URB_BramleyTripleSculpture.tscn"
+    ],
+    "production_paths": [
+      "work/map001/assets/05/D-PIPE_CONDUIT-003/draft-r1/native/PF_URB_BramleyTripleSculpture.tscn"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -3984,13 +4021,20 @@
     "destruction_compatibility": null,
     "producing_agent": "05",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "bf3fba815e5dc6b9d5ee6f98c302ae58324fbc6e",
+    "licensing_provenance": "42 exact stock native dependencies; original authored material and Wiklow receiver.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/production/families/CivicDecorativeConduitDrafts001/evidence/native-draft-report.json",
+      "source_commit": "bf3fba815e5dc6b9d5ee6f98c302ae58324fbc6e",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "integrated": false
+    }
   },
   {
     "id": "D-PIPE_CONDUIT-004",
@@ -4008,7 +4052,7 @@
     ],
     "technical_specifications": "12m street cross-section (8m carriageway + two 2m sidewalks), 4m longitudinal grid; exact joins and level walkable proxy only where applicable.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -4027,9 +4071,25 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T18:55:00Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "798/798 twice, 216 actual native wall probes, original doorway and body rays unchanged; inert art only; final visual/GPU/optimization held. Exact source verified at bf3fba815e5dc6b9d5ee6f98c302ae58324fbc6e."
+      }
+    ],
+    "source_paths": [
+      "work/map001/production/families/CivicDecorativeConduitDrafts001/source/conduit_family_mesh.gd",
+      "work/map001/production/families/CivicDecorativeConduitDrafts001/source/exact-existing-native-source-pins.json",
+      "work/map001/production/families/CivicDecorativeConduitDrafts001/source/exact-live-backlog-snapshot-and-brief.json",
+      "work/map001/production/families/CivicDecorativeConduitDrafts001/source/predeclared-native-draft-gates.json",
+      "work/map001/assets/05/D-PIPE_CONDUIT-004/draft-r1/D-PIPE_CONDUIT-004-draft-registry-candidate.json",
+      "work/map001/assets/05/D-PIPE_CONDUIT-004/draft-r1/native/PF_URB_MerewardRibbedSwag.tscn"
+    ],
+    "production_paths": [
+      "work/map001/assets/05/D-PIPE_CONDUIT-004/draft-r1/native/PF_URB_MerewardRibbedSwag.tscn"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -4040,13 +4100,20 @@
     "destruction_compatibility": null,
     "producing_agent": "05",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "bf3fba815e5dc6b9d5ee6f98c302ae58324fbc6e",
+    "licensing_provenance": "42 exact stock native dependencies; original authored material and Wiklow receiver.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/production/families/CivicDecorativeConduitDrafts001/evidence/native-draft-report.json",
+      "source_commit": "bf3fba815e5dc6b9d5ee6f98c302ae58324fbc6e",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "integrated": false
+    }
   },
   {
     "id": "D-PIPE_CONDUIT-005",
@@ -4064,7 +4131,7 @@
     ],
     "technical_specifications": "12m street cross-section (8m carriageway + two 2m sidewalks), 4m longitudinal grid; exact joins and level walkable proxy only where applicable.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -4083,9 +4150,25 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T18:55:00Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "798/798 twice, 216 actual native wall probes, original doorway and body rays unchanged; inert art only; final visual/GPU/optimization held. Exact source verified at bf3fba815e5dc6b9d5ee6f98c302ae58324fbc6e."
+      }
+    ],
+    "source_paths": [
+      "work/map001/production/families/CivicDecorativeConduitDrafts001/source/conduit_family_mesh.gd",
+      "work/map001/production/families/CivicDecorativeConduitDrafts001/source/exact-existing-native-source-pins.json",
+      "work/map001/production/families/CivicDecorativeConduitDrafts001/source/exact-live-backlog-snapshot-and-brief.json",
+      "work/map001/production/families/CivicDecorativeConduitDrafts001/source/predeclared-native-draft-gates.json",
+      "work/map001/assets/05/D-PIPE_CONDUIT-005/draft-r1/D-PIPE_CONDUIT-005-draft-registry-candidate.json",
+      "work/map001/assets/05/D-PIPE_CONDUIT-005/draft-r1/native/PF_URB_LindenreachFlattenedOffset.tscn"
+    ],
+    "production_paths": [
+      "work/map001/assets/05/D-PIPE_CONDUIT-005/draft-r1/native/PF_URB_LindenreachFlattenedOffset.tscn"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -4096,13 +4179,20 @@
     "destruction_compatibility": null,
     "producing_agent": "05",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "bf3fba815e5dc6b9d5ee6f98c302ae58324fbc6e",
+    "licensing_provenance": "42 exact stock native dependencies; original authored material and Wiklow receiver.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/production/families/CivicDecorativeConduitDrafts001/evidence/native-draft-report.json",
+      "source_commit": "bf3fba815e5dc6b9d5ee6f98c302ae58324fbc6e",
+      "final_gate_status": "HELD: actual final visual/independent full rubric, applicable performance and unresolved specialized gates",
+      "integrated": false
+    }
   },
   {
     "id": "D-PIPE_CONDUIT-006",
