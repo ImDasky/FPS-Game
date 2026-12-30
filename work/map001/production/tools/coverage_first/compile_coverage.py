@@ -2,6 +2,9 @@
 """Compile a coverage-first dispatch overlay; never mutate the canonical manifest.
 Draft breadth is not asset acceptance. A reservation requires exact source/interface
 verification by the worker. Symbolic dependencies are not automatically satisfied.
+Canonical category A–S manifests remain the queue/task-state inputs. This compiler does
+not read draft-coverage-registry.json (retained historical under normalized-only); current
+actual draft record readers must use registry_normalization_pilot/read_current_draft_registry.py.
 """
 import argparse, collections, hashlib, json
 from pathlib import Path

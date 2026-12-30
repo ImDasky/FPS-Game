@@ -1,0 +1,62 @@
+{
+  "asset_id": "C-KITCHEN_COUNTER-002",
+  "display_name": "Bramwick Open Prep Island",
+  "category": "C",
+  "subcategory": "kitchen-counter",
+  "baseline_candidate": true,
+  "current_status": "VALIDATING",
+  "integrated": false,
+  "producing_agent": "04 (Agent02 release and root authorization)",
+  "assignment_manifest_blob": "ca97b485d6c13ff38481fa417d1a3b62d19c9e97",
+  "description": "Original high freestanding two-sided residential/service prep worktop, open cross-under space, structurally distinct four post frame, genuine separate slatted lower storage shelf, separate pressed laminate cap and solid wood substrate. No appliances or plumbing.",
+  "dimensions_m": [
+    1.2,
+    0.903,
+    0.68
+  ],
+  "lod_triangles": {
+    "Near": 3520,
+    "Far": 2112
+  },
+  "physical_components": 22,
+  "native_scene": "Map001/Props/C-KITCHEN_COUNTER-002/C-KITCHEN_COUNTER-002.tscn",
+  "material_roles": [
+    "Original exact Sella Wood092 CC0 registered wood/endcut",
+    "Exact unchanged registered Linton pressed laminate 0.48m phase; original current Elsen existing normal sidecar exact. Three original Linton .import absent; candidate held separately."
+  ],
+  "collision": "Original source-aligned 22 static boxes preserve actual 8 shelf air gaps and open two-sided center.",
+  "source_files": [
+    "author/layout.json",
+    "work/map001/supplemental/production/ashwick-kitchen-counter-siblings-001/author/build.py"
+  ],
+  "validation": {
+    "actual_native_asset_checks": 80,
+    "shared_original_source_checks": 14,
+    "actual_native_family_total": "149/149",
+    "actual_native_butt_joints": 82,
+    "actual_native_butt_samples": 738,
+    "actual_shifted_3mm_negative_per_joint": 82,
+    "actual_original_receiver_soles": 72,
+    "actual_receiver_gap_mm": [
+      -0.11401667838982,
+      0.331260828592992
+    ],
+    "actual_full_footprint_samples": 242,
+    "actual_selected_detached_fixture_xz_m": [
+      0.0,
+      0.61
+    ],
+    "original_center_pose_failure_preserved": false,
+    "fixture_only_relocation_explanation": null,
+    "whole_visual_held": true
+  },
+  "visual_quality_score": null,
+  "preview_paths": [],
+  "proof_paths": [
+    "work/map001/supplemental/production/ashwick-kitchen-counter-siblings-001/proof/actual-native-counter-family-validation.json",
+    "work/map001/supplemental/production/ashwick-kitchen-counter-siblings-001/proof/actual-native-counter-family-joints.json",
+    "work/map001/supplemental/production/ashwick-kitchen-counter-siblings-001/proof/initial-fixed-center-score-joint-failure.json",
+    "work/map001/supplemental/production/ashwick-kitchen-counter-siblings-001/proof/actual-native-bounded-L-placement-search.json"
+  ],
+  "usage": "Native original detached static candidate only, actual selected Harecroft source grade. No appliance/plumbing/operating or structural/load assertion, no full map fit or performance assurance. Actual optics unavailable; no approved/integrated claim."
+}

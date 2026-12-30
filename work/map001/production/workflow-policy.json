@@ -69,12 +69,10 @@
     "master_first_scope": "required before family-wide final acceptance; verified distinct provisional drafts may precede acceptance",
     "registry_normalization": {
       "pilot": "work/map001/production/tools/coverage_first/registry_normalization_pilot/",
-      "current_expanded_authoritative": true,
+      "current_expanded_authoritative": false,
       "default_buckets": 64,
       "actual_roundtrip_required": true,
       "compatible_reader_modes": [
-        "expanded",
-        "verify-both",
         "normalized-only"
       ],
       "normalize_only_with_pinned_exact_source": true,
@@ -85,7 +83,31 @@
       "measured_77_expanded_bytes": 622252,
       "measured_77_normalized_bytes": 325186,
       "measured_67_to_77_changed_shards_bytes": 228259,
-      "adoption": "Keep expanded registry synchronized for existing readers; migrate only after current exact projection and explicit compatible readers; no net write saving claim until migration."
+      "adoption": "Root-elected v2 normalized-only draft authority after actual coherent publication/readback; retained physical expanded is historical only, no fallback or rewrite/delete; exact current projection and historical blob identities must match. Preserve source/quality/approval gates and ordinary no-paid-storage workflow. Metadata byte measurements only.",
+      "historical_dual_reader_modes": [
+        "expanded",
+        "verify-both",
+        "normalized-only"
+      ],
+      "registry_authority": "normalized-only",
+      "authority_scope": "draft coverage metadata only; current when same-commit index/receipt and all active shard remote readback verified",
+      "current_index": "work/map001/production/manifest/index.json",
+      "current_normalized_receipt": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "current_reader": "work/map001/production/tools/coverage_first/registry_normalization_pilot/read_current_draft_registry.py",
+      "root_transition": "work/map001/production/tools/coverage_first/registry_normalization_pilot/prepare_explicit_v2_projection_transition.py",
+      "historical_physical_expanded_path": "work/map001/production/manifest/draft-coverage-registry.json",
+      "historical_physical_expanded_state": "HISTORICAL_NOT_CURRENT; preserve exact actual Git blob, never delete or report as current",
+      "current_reader_required_identity_inputs": [
+        "same_commit_current_index_Git_blob",
+        "same_commit_v2_receipt_Git_blob",
+        "all_active_normalized_shard_raw_exact",
+        "actual_historical_physical_expanded_Git_blob",
+        "exact_current_projected_expanded_Git_blob"
+      ],
+      "known_root_callers_explicitly_migrated_only": true,
+      "unknown_external_readers_migrated": false,
+      "category_manifest_task_and_approval_authority_unchanged": true,
+      "older_per_asset_draft_coverage_registry_pointer": "historical provenance only; current metadata authority is same-commit index and strict current reader; never mass-rewrite old evidence pointers"
     }
   },
   "storage": {

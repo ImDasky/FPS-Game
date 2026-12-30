@@ -1,5 +1,7 @@
 # Opt-in legacy reader projection, 67-to-77 pilot
 
+**Historical v1 dual-snapshot instructions:** the original dual-reader examples below and their evidence remain valid for historical v1 snapshots only. For the root-elected current normalized-only v2 mode use [read_current_draft_registry.py](read_current_draft_registry.py), [explicit normalized authority contract](NORMALIZED-AUTHORITY-FUTURE-MODE.md) and actual same-commit root receipt/index/active-shard verification. The retained expanded physical file is historical, not current. Current category/acceptance authority is unchanged. No unknown external-reader migration or implicit fallback.
+
 Do not change the authoritative expanded registry pointer, branch workflow, asset source, acceptance state or reporting cadence. Current index refers to expanded JSON directly; repository/external readers have not been exhaustively migrated. A caller explicitly opts into one mode.
 
 - `expanded`: exact current canonical body, independently pinned expected Git blob.

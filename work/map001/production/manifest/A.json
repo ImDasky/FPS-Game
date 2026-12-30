@@ -3381,7 +3381,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "REVISION_REQUIRED",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -3400,9 +3400,45 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:11Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "420/426 native twice; six strict restoration physics coordinates held; direct native visual indexed 6/6; actual collision-source 0/6 frozen visual target. Six open-leg controller runs grounded; distinct timber, stone and fixed sidelight. Exact source checkpoint ccb92a86665d9b82d260f050ba1e2773e6f6ef91"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-DOOR_FRAME-003/r1-first-pass-ashfordmiteredtimberlining/native/COL_URB_AshfordMiteredTimberLiningFar_003.tres",
+      "work/map001/assets/01/A-DOOR_FRAME-003/r1-first-pass-ashfordmiteredtimberlining/native/PF_URB_AshfordMiteredTimberLining_003.tscn",
+      "work/map001/assets/01/A-DOOR_FRAME-003/r1-first-pass-ashfordmiteredtimberlining/native/SM_URB_AshfordMiteredTimberLiningFar_003.obj",
+      "work/map001/assets/01/A-DOOR_FRAME-003/r1-first-pass-ashfordmiteredtimberlining/native/SM_URB_AshfordMiteredTimberLiningNear_003.obj",
+      "work/map001/assets/01/A-DOOR_FRAME-003/r1-first-pass-ashfordmiteredtimberlining/native/geometry.json",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/fixtures/PF_DoorFrameActualFamilyReceiver.tscn",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/fixtures/build_native_collision.gd",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/fixtures/native_restoration_direct_evidence.gd",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/fixtures/native_restoration_face_api_evidence.gd",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/fixtures/preflight_frame_receivers.gd",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/fixtures/probe_direct_native_profile.gd",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/fixtures/verify_native_frame_family.gd",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/fixtures/verify_native_frame_family_initial.gd",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/build_frame_family.py",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/direct_indexed_native_restoration_check.py",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/direct_native_restoration_check.py",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/direct_native_restoration_check_initial_serialization.py",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/exact-existing-stock-lock.json",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/finalize_frame_family.py",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/frame-family-recipe.json",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/generation-initial-profile-index.py",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/set_exact_mesh_import.py",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/stage_frame_family.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-DOOR_FRAME-003/r1-first-pass-ashfordmiteredtimberlining/native/COL_URB_AshfordMiteredTimberLiningFar_003.tres",
+      "work/map001/assets/01/A-DOOR_FRAME-003/r1-first-pass-ashfordmiteredtimberlining/native/PF_URB_AshfordMiteredTimberLining_003.tscn",
+      "work/map001/assets/01/A-DOOR_FRAME-003/r1-first-pass-ashfordmiteredtimberlining/native/SM_URB_AshfordMiteredTimberLiningFar_003.obj",
+      "work/map001/assets/01/A-DOOR_FRAME-003/r1-first-pass-ashfordmiteredtimberlining/native/SM_URB_AshfordMiteredTimberLiningNear_003.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -3413,13 +3449,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_STRICT_FAILURE_RETAINED",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "ccb92a86665d9b82d260f050ba1e2773e6f6ef91",
+    "licensing_provenance": "Exact original Bramley/Harrowgate receiver and stock; rejected Cresswell preflight preserved; no compression sidecars exact.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "ccb92a86665d9b82d260f050ba1e2773e6f6ef91",
+      "validation_proof": "work/map001/supplemental/architecture/doorframe-family-pilot-001/checks/actual-family-a.json",
+      "actual_scope": "420/426 native twice; six strict restoration physics coordinates held; direct native visual indexed 6/6; actual collision-source 0/6 frozen visual target. Six open-leg controller runs grounded; distinct timber, stone and fixed sidelight.",
+      "final_gate_status": "HELD: actual full visual, independent rubric, runtime GPU and applicable full acceptance; retain any strict native failures."
+    }
   },
   {
     "id": "A-DOOR_FRAME-004",
@@ -3437,7 +3480,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "REVISION_REQUIRED",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -3456,9 +3499,49 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:11Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "420/426 native twice; six strict restoration physics coordinates held; direct native visual indexed 6/6; actual collision-source 0/6 frozen visual target. Six open-leg controller runs grounded; distinct timber, stone and fixed sidelight. Exact source checkpoint ccb92a86665d9b82d260f050ba1e2773e6f6ef91"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-DOOR_FRAME-004/r1-first-pass-ravenleighdressedstoneportal/native/COL_URB_RavenleighDressedStonePortalBacking_004.tres",
+      "work/map001/assets/01/A-DOOR_FRAME-004/r1-first-pass-ravenleighdressedstoneportal/native/COL_URB_RavenleighDressedStonePortalFar_004.tres",
+      "work/map001/assets/01/A-DOOR_FRAME-004/r1-first-pass-ravenleighdressedstoneportal/native/PF_URB_RavenleighDressedStonePortal_004.tscn",
+      "work/map001/assets/01/A-DOOR_FRAME-004/r1-first-pass-ravenleighdressedstoneportal/native/SM_URB_RavenleighDressedStonePortalBacking_004.obj",
+      "work/map001/assets/01/A-DOOR_FRAME-004/r1-first-pass-ravenleighdressedstoneportal/native/SM_URB_RavenleighDressedStonePortalFar_004.obj",
+      "work/map001/assets/01/A-DOOR_FRAME-004/r1-first-pass-ravenleighdressedstoneportal/native/SM_URB_RavenleighDressedStonePortalNear_004.obj",
+      "work/map001/assets/01/A-DOOR_FRAME-004/r1-first-pass-ravenleighdressedstoneportal/native/geometry.json",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/fixtures/PF_DoorFrameActualFamilyReceiver.tscn",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/fixtures/build_native_collision.gd",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/fixtures/native_restoration_direct_evidence.gd",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/fixtures/native_restoration_face_api_evidence.gd",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/fixtures/preflight_frame_receivers.gd",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/fixtures/probe_direct_native_profile.gd",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/fixtures/verify_native_frame_family.gd",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/fixtures/verify_native_frame_family_initial.gd",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/build_frame_family.py",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/direct_indexed_native_restoration_check.py",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/direct_native_restoration_check.py",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/direct_native_restoration_check_initial_serialization.py",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/exact-existing-stock-lock.json",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/finalize_frame_family.py",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/frame-family-recipe.json",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/generation-initial-profile-index.py",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/set_exact_mesh_import.py",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/stage_frame_family.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-DOOR_FRAME-004/r1-first-pass-ravenleighdressedstoneportal/native/COL_URB_RavenleighDressedStonePortalBacking_004.tres",
+      "work/map001/assets/01/A-DOOR_FRAME-004/r1-first-pass-ravenleighdressedstoneportal/native/COL_URB_RavenleighDressedStonePortalFar_004.tres",
+      "work/map001/assets/01/A-DOOR_FRAME-004/r1-first-pass-ravenleighdressedstoneportal/native/PF_URB_RavenleighDressedStonePortal_004.tscn",
+      "work/map001/assets/01/A-DOOR_FRAME-004/r1-first-pass-ravenleighdressedstoneportal/native/SM_URB_RavenleighDressedStonePortalBacking_004.obj",
+      "work/map001/assets/01/A-DOOR_FRAME-004/r1-first-pass-ravenleighdressedstoneportal/native/SM_URB_RavenleighDressedStonePortalFar_004.obj",
+      "work/map001/assets/01/A-DOOR_FRAME-004/r1-first-pass-ravenleighdressedstoneportal/native/SM_URB_RavenleighDressedStonePortalNear_004.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -3469,13 +3552,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_STRICT_FAILURE_RETAINED",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "ccb92a86665d9b82d260f050ba1e2773e6f6ef91",
+    "licensing_provenance": "Exact original Bramley/Harrowgate receiver and stock; rejected Cresswell preflight preserved; no compression sidecars exact.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "ccb92a86665d9b82d260f050ba1e2773e6f6ef91",
+      "validation_proof": "work/map001/supplemental/architecture/doorframe-family-pilot-001/checks/actual-family-a.json",
+      "actual_scope": "420/426 native twice; six strict restoration physics coordinates held; direct native visual indexed 6/6; actual collision-source 0/6 frozen visual target. Six open-leg controller runs grounded; distinct timber, stone and fixed sidelight.",
+      "final_gate_status": "HELD: actual full visual, independent rubric, runtime GPU and applicable full acceptance; retain any strict native failures."
+    }
   },
   {
     "id": "A-DOOR_FRAME-005",
@@ -3493,7 +3583,7 @@
     ],
     "technical_specifications": "Grid 4/2/1/.5m, nominal 3m residential/4m service floor, .25m wall visual default, unique interfaces, visible backing. Design slot-specific interface before assignment.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "REVISION_REQUIRED",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -3512,9 +3602,53 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:11Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "420/426 native twice; six strict restoration physics coordinates held; direct native visual indexed 6/6; actual collision-source 0/6 frozen visual target. Six open-leg controller runs grounded; distinct timber, stone and fixed sidelight. Exact source checkpoint ccb92a86665d9b82d260f050ba1e2773e6f6ef91"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/01/A-DOOR_FRAME-005/r1-first-pass-harrowmerefixedsidelightportal/native/COL_URB_HarrowmereFixedSidelightPortalFar_005.tres",
+      "work/map001/assets/01/A-DOOR_FRAME-005/r1-first-pass-harrowmerefixedsidelightportal/native/COL_URB_HarrowmereFixedSidelightPortalPane_005.tres",
+      "work/map001/assets/01/A-DOOR_FRAME-005/r1-first-pass-harrowmerefixedsidelightportal/native/COL_URB_HarrowmereFixedSidelightPortalSeal_005.tres",
+      "work/map001/assets/01/A-DOOR_FRAME-005/r1-first-pass-harrowmerefixedsidelightportal/native/PF_URB_HarrowmereFixedSidelightPortal_005.tscn",
+      "work/map001/assets/01/A-DOOR_FRAME-005/r1-first-pass-harrowmerefixedsidelightportal/native/SM_URB_HarrowmereFixedSidelightPortalFar_005.obj",
+      "work/map001/assets/01/A-DOOR_FRAME-005/r1-first-pass-harrowmerefixedsidelightportal/native/SM_URB_HarrowmereFixedSidelightPortalNear_005.obj",
+      "work/map001/assets/01/A-DOOR_FRAME-005/r1-first-pass-harrowmerefixedsidelightportal/native/SM_URB_HarrowmereFixedSidelightPortalPane_005.obj",
+      "work/map001/assets/01/A-DOOR_FRAME-005/r1-first-pass-harrowmerefixedsidelightportal/native/SM_URB_HarrowmereFixedSidelightPortalSeal_005.obj",
+      "work/map001/assets/01/A-DOOR_FRAME-005/r1-first-pass-harrowmerefixedsidelightportal/native/geometry.json",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/fixtures/PF_DoorFrameActualFamilyReceiver.tscn",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/fixtures/build_native_collision.gd",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/fixtures/native_restoration_direct_evidence.gd",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/fixtures/native_restoration_face_api_evidence.gd",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/fixtures/preflight_frame_receivers.gd",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/fixtures/probe_direct_native_profile.gd",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/fixtures/verify_native_frame_family.gd",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/fixtures/verify_native_frame_family_initial.gd",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/build_frame_family.py",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/direct_indexed_native_restoration_check.py",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/direct_native_restoration_check.py",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/direct_native_restoration_check_initial_serialization.py",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/exact-existing-stock-lock.json",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/finalize_frame_family.py",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/frame-family-recipe.json",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/generation-initial-profile-index.py",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/set_exact_mesh_import.py",
+      "work/map001/supplemental/architecture/doorframe-family-pilot-001/source/stage_frame_family.py"
+    ],
+    "production_paths": [
+      "work/map001/assets/01/A-DOOR_FRAME-005/r1-first-pass-harrowmerefixedsidelightportal/native/COL_URB_HarrowmereFixedSidelightPortalFar_005.tres",
+      "work/map001/assets/01/A-DOOR_FRAME-005/r1-first-pass-harrowmerefixedsidelightportal/native/COL_URB_HarrowmereFixedSidelightPortalPane_005.tres",
+      "work/map001/assets/01/A-DOOR_FRAME-005/r1-first-pass-harrowmerefixedsidelightportal/native/COL_URB_HarrowmereFixedSidelightPortalSeal_005.tres",
+      "work/map001/assets/01/A-DOOR_FRAME-005/r1-first-pass-harrowmerefixedsidelightportal/native/PF_URB_HarrowmereFixedSidelightPortal_005.tscn",
+      "work/map001/assets/01/A-DOOR_FRAME-005/r1-first-pass-harrowmerefixedsidelightportal/native/SM_URB_HarrowmereFixedSidelightPortalFar_005.obj",
+      "work/map001/assets/01/A-DOOR_FRAME-005/r1-first-pass-harrowmerefixedsidelightportal/native/SM_URB_HarrowmereFixedSidelightPortalNear_005.obj",
+      "work/map001/assets/01/A-DOOR_FRAME-005/r1-first-pass-harrowmerefixedsidelightportal/native/SM_URB_HarrowmereFixedSidelightPortalPane_005.obj",
+      "work/map001/assets/01/A-DOOR_FRAME-005/r1-first-pass-harrowmerefixedsidelightportal/native/SM_URB_HarrowmereFixedSidelightPortalSeal_005.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -3525,13 +3659,20 @@
     "destruction_compatibility": null,
     "producing_agent": "01",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_STRICT_FAILURE_RETAINED",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "ccb92a86665d9b82d260f050ba1e2773e6f6ef91",
+    "licensing_provenance": "Exact original Bramley/Harrowgate receiver and stock; rejected Cresswell preflight preserved; no compression sidecars exact.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "ccb92a86665d9b82d260f050ba1e2773e6f6ef91",
+      "validation_proof": "work/map001/supplemental/architecture/doorframe-family-pilot-001/checks/actual-family-a.json",
+      "actual_scope": "420/426 native twice; six strict restoration physics coordinates held; direct native visual indexed 6/6; actual collision-source 0/6 frozen visual target. Six open-leg controller runs grounded; distinct timber, stone and fixed sidelight.",
+      "final_gate_status": "HELD: actual full visual, independent rubric, runtime GPU and applicable full acceptance; retain any strict native failures."
+    }
   },
   {
     "id": "A-DOOR_FRAME-006",

@@ -2677,7 +2677,7 @@
     ],
     "technical_specifications": "Real metric furnishing; grounded feet/mating surfaces; tiled/atlas budget; room use.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -2696,9 +2696,33 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:11Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "58/58 actual native; 60 board joins and 540 source contacts; fixture Linton mip omission retained, current original normal policy distinct. Exact source checkpoint 921d8cdfc710c18525a9d102fe5ab9d87253877b"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/02/C-KITCHEN_COUNTER-001/r1-worktop-native-draft/author/build.py",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-001/r1-worktop-native-draft/author/source-pins.json",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-001/r1-worktop-native-draft/author/stage_and_run.py",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-001/r1-worktop-native-draft/author/verify.gd",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-001/r1-worktop-native-draft/author/verify_native_joints.py",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-001/r1-worktop-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-001/C-KITCHEN_COUNTER-001.tscn",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-001/r1-worktop-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-001/meshes/SM_AshwickOpenBayWorktop_laminate_Far.obj",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-001/r1-worktop-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-001/meshes/SM_AshwickOpenBayWorktop_laminate_Near.obj",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-001/r1-worktop-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-001/meshes/SM_AshwickOpenBayWorktop_wood_Far.obj",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-001/r1-worktop-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-001/meshes/SM_AshwickOpenBayWorktop_wood_Near.obj"
+    ],
+    "production_paths": [
+      "work/map001/assets/02/C-KITCHEN_COUNTER-001/r1-worktop-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-001/C-KITCHEN_COUNTER-001.tscn",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-001/r1-worktop-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-001/meshes/SM_AshwickOpenBayWorktop_laminate_Far.obj",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-001/r1-worktop-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-001/meshes/SM_AshwickOpenBayWorktop_laminate_Near.obj",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-001/r1-worktop-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-001/meshes/SM_AshwickOpenBayWorktop_wood_Far.obj",
+      "work/map001/assets/02/C-KITCHEN_COUNTER-001/r1-worktop-native-draft/production/Map001/Props/C-KITCHEN_COUNTER-001/meshes/SM_AshwickOpenBayWorktop_wood_Near.obj"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -2707,15 +2731,22 @@
     "collision": null,
     "lod": null,
     "destruction_compatibility": null,
-    "producing_agent": "02",
+    "producing_agent": "04",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "921d8cdfc710c18525a9d102fe5ab9d87253877b",
+    "licensing_provenance": "Exact old Sella wood, Linton laminate and original floor receiver.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "921d8cdfc710c18525a9d102fe5ab9d87253877b",
+      "validation_proof": "work/map001/assets/02/C-KITCHEN_COUNTER-001/r1-worktop-native-draft/proof/actual-native-counter-validation.json",
+      "actual_scope": "58/58 actual native; 60 board joins and 540 source contacts; fixture Linton mip omission retained, current original normal policy distinct.",
+      "final_gate_status": "HELD: actual full visual, independent rubric, runtime GPU and applicable full acceptance; retain any strict native failures."
+    }
   },
   {
     "id": "C-KITCHEN_COUNTER-002",

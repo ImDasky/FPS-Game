@@ -1,0 +1,139 @@
+[gd_scene load_steps=28 format=3]
+[ext_resource type="Material" path="../C-TABLE-003/MAT_SellaWood.tres" id="m_wood"]
+[ext_resource type="ArrayMesh" path="meshes/SM_CairnwickJointedLReturn_wood_Near.obj" id="Near_wood"]
+[ext_resource type="ArrayMesh" path="meshes/SM_CairnwickJointedLReturn_wood_Far.obj" id="Far_wood"]
+[ext_resource type="Material" path="../C-TABLE-006/materials/MAT_Linton_laminate.tres" id="m_laminate"]
+[ext_resource type="ArrayMesh" path="meshes/SM_CairnwickJointedLReturn_laminate_Near.obj" id="Near_laminate"]
+[ext_resource type="ArrayMesh" path="meshes/SM_CairnwickJointedLReturn_laminate_Far.obj" id="Far_laminate"]
+[sub_resource type="BoxShape3D" id="MainRunnerLProxy"]
+size = Vector3(0.080000,0.120000,0.440000)
+[sub_resource type="BoxShape3D" id="MainRunnerMProxy"]
+size = Vector3(0.080000,0.120000,0.440000)
+[sub_resource type="BoxShape3D" id="MainRunnerRProxy"]
+size = Vector3(0.080000,0.120000,0.440000)
+[sub_resource type="BoxShape3D" id="MainDeckProxy"]
+size = Vector3(1.460000,0.025000,0.520000)
+[sub_resource type="BoxShape3D" id="MainOuterSideLProxy"]
+size = Vector3(0.024000,0.727000,0.520000)
+[sub_resource type="BoxShape3D" id="MainOuterSideRProxy"]
+size = Vector3(0.024000,0.727000,0.520000)
+[sub_resource type="BoxShape3D" id="MainBackProxy"]
+size = Vector3(1.412000,0.727000,0.024000)
+[sub_resource type="BoxShape3D" id="MainDividerProxy"]
+size = Vector3(0.022000,0.727000,0.496000)
+[sub_resource type="BoxShape3D" id="MainOpenShelfLProxy"]
+size = Vector3(0.555000,0.027000,0.496000)
+[sub_resource type="BoxShape3D" id="MainOpenShelfRProxy"]
+size = Vector3(0.835000,0.027000,0.496000)
+[sub_resource type="BoxShape3D" id="ReturnRunnerBProxy"]
+size = Vector3(0.500000,0.120000,0.080000)
+[sub_resource type="BoxShape3D" id="ReturnRunnerFProxy"]
+size = Vector3(0.500000,0.120000,0.080000)
+[sub_resource type="BoxShape3D" id="ReturnDeckProxy"]
+size = Vector3(0.570000,0.025000,0.755000)
+[sub_resource type="BoxShape3D" id="ReturnEndBProxy"]
+size = Vector3(0.570000,0.727000,0.024000)
+[sub_resource type="BoxShape3D" id="ReturnEndFProxy"]
+size = Vector3(0.570000,0.727000,0.024000)
+[sub_resource type="BoxShape3D" id="ReturnBackProxy"]
+size = Vector3(0.024000,0.727000,0.707000)
+[sub_resource type="BoxShape3D" id="ReturnOpenShelfProxy"]
+size = Vector3(0.546000,0.027000,0.707000)
+[sub_resource type="BoxShape3D" id="MainSubstrateProxy"]
+size = Vector3(1.520000,0.027000,0.600000)
+[sub_resource type="BoxShape3D" id="ReturnSubstrateProxy"]
+size = Vector3(0.620000,0.027000,0.800000)
+[sub_resource type="BoxShape3D" id="MainLaminateCapProxy"]
+size = Vector3(1.520000,0.003000,0.600000)
+[sub_resource type="BoxShape3D" id="ReturnLaminateCapProxy"]
+size = Vector3(0.620000,0.003000,0.800000)
+[node name="CairnwickJointedLReturn" type="Node3D"]
+metadata/asset_id = "C-KITCHEN_COUNTER-003"
+metadata/seat_mode = "Detached original Harecroft native floor; local ground zero."
+metadata/approval = "Source-native draft only; actual optics, gameplay, performance and integration held."
+metadata/baseline_candidate_only = true
+metadata/integrated = false
+[node name="Near_wood" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near_wood")
+material_override = ExtResource("m_wood")
+visibility_range_end = 7.0
+[node name="Near_laminate" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Near_laminate")
+material_override = ExtResource("m_laminate")
+visibility_range_end = 7.0
+[node name="Far_wood" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far_wood")
+material_override = ExtResource("m_wood")
+visibility_range_end = 38.0
+visibility_range_begin = 7.0
+[node name="Far_laminate" type="MeshInstance3D" parent="."]
+mesh = ExtResource("Far_laminate")
+material_override = ExtResource("m_laminate")
+visibility_range_end = 38.0
+visibility_range_begin = 7.0
+[node name="StaticFurnitureProxy" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="MainRunnerLProxy" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(-0.650000,0.060000,0.270000)
+shape = SubResource("MainRunnerLProxy")
+[node name="MainRunnerMProxy" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.000000,0.060000,0.270000)
+shape = SubResource("MainRunnerMProxy")
+[node name="MainRunnerRProxy" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.650000,0.060000,0.270000)
+shape = SubResource("MainRunnerRProxy")
+[node name="MainDeckProxy" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.000000,0.132500,0.270000)
+shape = SubResource("MainDeckProxy")
+[node name="MainOuterSideLProxy" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(-0.718000,0.508500,0.270000)
+shape = SubResource("MainOuterSideLProxy")
+[node name="MainOuterSideRProxy" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.718000,0.508500,0.270000)
+shape = SubResource("MainOuterSideRProxy")
+[node name="MainBackProxy" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.000000,0.508500,0.022000)
+shape = SubResource("MainBackProxy")
+[node name="MainDividerProxy" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(-0.140000,0.508500,0.282000)
+shape = SubResource("MainDividerProxy")
+[node name="MainOpenShelfLProxy" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(-0.428500,0.430000,0.282000)
+shape = SubResource("MainOpenShelfLProxy")
+[node name="MainOpenShelfRProxy" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.288500,0.510000,0.282000)
+shape = SubResource("MainOpenShelfRProxy")
+[node name="ReturnRunnerBProxy" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(-0.450000,0.060000,-0.700000)
+shape = SubResource("ReturnRunnerBProxy")
+[node name="ReturnRunnerFProxy" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(-0.450000,0.060000,-0.120000)
+shape = SubResource("ReturnRunnerFProxy")
+[node name="ReturnDeckProxy" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(-0.450000,0.132500,-0.412500)
+shape = SubResource("ReturnDeckProxy")
+[node name="ReturnEndBProxy" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(-0.450000,0.508500,-0.778000)
+shape = SubResource("ReturnEndBProxy")
+[node name="ReturnEndFProxy" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(-0.450000,0.508500,-0.047000)
+shape = SubResource("ReturnEndFProxy")
+[node name="ReturnBackProxy" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(-0.723000,0.508500,-0.412500)
+shape = SubResource("ReturnBackProxy")
+[node name="ReturnOpenShelfProxy" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(-0.438000,0.460000,-0.412500)
+shape = SubResource("ReturnOpenShelfProxy")
+[node name="MainSubstrateProxy" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.000000,0.885500,0.280000)
+shape = SubResource("MainSubstrateProxy")
+[node name="ReturnSubstrateProxy" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(-0.450000,0.885500,-0.420000)
+shape = SubResource("ReturnSubstrateProxy")
+[node name="MainLaminateCapProxy" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(0.000000,0.900500,0.280000)
+shape = SubResource("MainLaminateCapProxy")
+[node name="ReturnLaminateCapProxy" type="CollisionShape3D" parent="StaticFurnitureProxy"]
+position = Vector3(-0.450000,0.900500,-0.420000)
+shape = SubResource("ReturnLaminateCapProxy")

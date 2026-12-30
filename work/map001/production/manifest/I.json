@@ -587,7 +587,7 @@
     ],
     "technical_specifications": "World-metre visual ground contact, true formations, coherent terrain transitions. Do not infer walkability.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -606,9 +606,26 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T20:11Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "146/146 actual native twice, physical scoop, matching concave collider and 234 grounded ticks. Soil/visual held. Exact source checkpoint 921d8cdfc710c18525a9d102fe5ab9d87253877b"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/05/I-ROCK-008/draft-r1/native/PF_URB_HollowmereErodedStone.tscn",
+      "work/map001/production/families/CivicHollowStoneDraft001/production/native-install-map.json",
+      "work/map001/production/families/CivicHollowStoneDraft001/source/exact-live-backlog-snapshot-and-brief.json",
+      "work/map001/production/families/CivicHollowStoneDraft001/source/exact-source-stock-role-lock.json",
+      "work/map001/production/families/CivicHollowStoneDraft001/source/hollow_stone.gd",
+      "work/map001/production/families/CivicHollowStoneDraft001/source/predeclared-native-hollow-stone-gates.json",
+      "work/map001/production/families/CivicHollowStoneDraft001/tests/verify_native_hollow_stone.gd"
+    ],
+    "production_paths": [
+      "work/map001/assets/05/I-ROCK-008/draft-r1/native/PF_URB_HollowmereErodedStone.tscn"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -619,13 +636,20 @@
     "destruction_compatibility": null,
     "producing_agent": "05",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "921d8cdfc710c18525a9d102fe5ab9d87253877b",
+    "licensing_provenance": "Exact existing Poly Haven Worn Rock Natural01 and original hardscape; compact encoded candidate exact.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "registry": "work/map001/production/manifest/draft-coverage-normalized-receipt.json",
+      "source_commit": "921d8cdfc710c18525a9d102fe5ab9d87253877b",
+      "validation_proof": "work/map001/production/families/CivicHollowStoneDraft001/evidence/actual-native-hollow-stone-report.json",
+      "actual_scope": "146/146 actual native twice, physical scoop, matching concave collider and 234 grounded ticks. Soil/visual held.",
+      "final_gate_status": "HELD: actual full visual, independent rubric, runtime GPU and applicable full acceptance; retain any strict native failures."
+    }
   },
   {
     "id": "I-DIRT_MOUND-001",
