@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" load_steps=5 format=3]
+[ext_resource type="Texture2D" path="res://work/map001/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_Color.png" id="col"]
+[ext_resource type="Texture2D" path="res://work/map001/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_NormalGL.png" id="nrm"]
+[ext_resource type="Texture2D" path="res://work/map001/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_Roughness.png" id="rgh"]
+[ext_resource type="Texture2D" path="res://work/map001/assets/04/F-TWISTED_METAL-003/r2/author/stock/aluminum_0_Metalness.png" id="mtl"]
+[resource]
+resource_name = "K-METAL-007 elongated non-repeating scratched aluminum trim, licensed procedural draft"
+albedo_color = Color(1,1,1,1)
+albedo_texture = ExtResource("col")
+metallic = 1.0
+metallic_texture = ExtResource("mtl")
+metallic_texture_channel = 0
+roughness = 1.0
+roughness_texture = ExtResource("rgh")
+roughness_texture_channel = 0
+normal_enabled = true
+normal_texture = ExtResource("nrm")
+normal_scale = 1.0
+texture_repeat = false
+texture_filter = 5

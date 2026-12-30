@@ -1,0 +1,13 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="Material" path="res://work/map001/assets/03/K-GLASS-003/draft01/native/MAT_URB_EtchedPrivacyScreenProxy_003.tres" id="mat"]
+[ext_resource type="Mesh" path="res://work/map001/assets/01/A-WINDOW_FRAME-003/r1-holbeck/native/SM_URB_HolbeckGlassCassette1_003.obj" id="pane1"]
+[ext_resource type="Mesh" path="res://work/map001/assets/01/A-WINDOW_FRAME-003/r1-holbeck/native/SM_URB_HolbeckGlassCassette2_003.obj" id="pane2"]
+[node name="Original6mmPrivacyProxyDetachedFixture" type="Node3D"]
+metadata/asset_id = "K-GLASS-003"
+metadata/scope = "Actual source native pane geometry retained, approximate screen proxy only, graphical hold"
+[node name="Pane1" type="MeshInstance3D" parent="."]
+mesh = ExtResource("pane1")
+material_override = ExtResource("mat")
+[node name="Pane2" type="MeshInstance3D" parent="."]
+mesh = ExtResource("pane2")
+material_override = ExtResource("mat")

@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+[ext_resource type="Shader" path="res://work/map001/assets/03/K-GLASS-003/draft01/native/SH_URB_EtchedPrivacyScreenProxy_003.gdshader" id="sh"]
+[resource]
+resource_name = "K-GLASS-003 translucent etched privacy screen-space proxy; draft only"
+shader = ExtResource("sh")
+shader_parameter/blur_lod = 3.5
+shader_parameter/dielectric_ior = 1.52
+shader_parameter/diffuse_transmission_weight = 0.78
+shader_parameter/surface_roughness = 0.60
+shader_parameter/milk_tint = Color(0.84,0.88,0.86,1)
