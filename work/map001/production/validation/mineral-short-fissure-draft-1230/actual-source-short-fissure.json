@@ -1,0 +1,94 @@
+{
+  "scope": "Exact source-local microscopic mineral depression candidate (not certified crack recognition, no structural fracture, no actual receiver geometry deformation). Existing exact original height/c/n/r/a source; local profile derived true height; original source encoded 8-bit raw height kept. No target optical/GPU claim.",
+  "source_crop_xyxy": [
+    214,
+    18,
+    294,
+    82
+  ],
+  "dimension_px": [
+    80,
+    64
+  ],
+  "pixel_m": 0.00048828125,
+  "extent_m": [
+    0.0390625,
+    0.03125
+  ],
+  "source_component_pixels": 163,
+  "source_component_span_mm": 22.76144925938802,
+  "source_gain_m": 0.03861145601031546,
+  "source_gain_cosine": 0.957886307938858,
+  "local_height_min_mm": -1.6312271323086214,
+  "active_pixels": 736,
+  "native_data_raw_sha256": "828f3f5f930e22035adc26918d2f63a03308f0a3895d1a1ba54efefc4ca36899",
+  "native_normal_raw_sha256": "ed7f79fe067a99735b3417dc951232c0e123fc34fedc65141d76c072398e107b",
+  "checks": [
+    {
+      "check": "exact source grayscale 8bit height as retained crop; no invented 16bit",
+      "passed": true,
+      "observed": null
+    },
+    {
+      "check": "frozen actual single connected source dark/depressed elongated feature",
+      "passed": true,
+      "observed": [
+        163,
+        [
+          235,
+          36,
+          273,
+          63
+        ],
+        9.15993682413687,
+        46.61544808322666,
+        0.042247231802727714,
+        0.6939519148637296
+      ]
+    },
+    {
+      "check": "actual source local original height slope / original XYZ normal association; authored gain not physical survey",
+      "passed": true,
+      "observed": [
+        0.03861145601031546,
+        0.957886307938858,
+        418
+      ]
+    },
+    {
+      "check": "all derived supported normal RG physically valid, source-derived normal no arbitrary noise",
+      "passed": true,
+      "observed": 0
+    },
+    {
+      "check": "source depression after selection is genuine nonzero downward and never raised",
+      "passed": true,
+      "observed": [
+        -1.6312271323086214,
+        -0.0
+      ]
+    },
+    {
+      "check": "data source alpha, neutral border, no active colour brighten or alpha-double darkening",
+      "passed": true,
+      "observed": [
+        736,
+        26,
+        116,
+        145
+      ]
+    },
+    {
+      "check": "source component has measured variable true normal/roughness and source color roles",
+      "passed": true,
+      "observed": [
+        10.318926322072885,
+        13.71889142148197,
+        116,
+        145
+      ]
+    }
+  ],
+  "passed": 7,
+  "total": 7
+}

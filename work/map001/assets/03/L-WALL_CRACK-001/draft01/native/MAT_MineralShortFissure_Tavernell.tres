@@ -1,0 +1,19 @@
+[gd_resource type="ShaderMaterial" load_steps=7 format=3]
+[ext_resource type="Shader" path="SH_MineralShortFissure_RegisteredReceiver.gdshader" id="s"]
+[ext_resource type="Texture2D" path="res://work/map001/assets/03/K-CONCRETE-007/r1/production/TEX_Tavernell_CastPanelAlbedo.jpg" id="c"]
+[ext_resource type="Texture2D" path="res://work/map001/assets/03/K-CONCRETE-007/r1/production/TEX_Tavernell_ResidualNormalGL.png" id="n"]
+[ext_resource type="Texture2D" path="res://work/map001/assets/03/K-CONCRETE-007/r1/production/TEX_Tavernell_ORM.png" id="o"]
+[ext_resource type="Texture2D" path="TEX_MineralShortFissure_Data.png" id="d"]
+[ext_resource type="Texture2D" path="TEX_MineralShortFissure_NormalGL.png" id="fn"]
+[resource]
+resource_name="Mineral Short Fissure | original source-derived local candidate"
+shader=ExtResource("s")
+shader_parameter/base_color=ExtResource("c")
+shader_parameter/base_normal=ExtResource("n")
+shader_parameter/base_orm=ExtResource("o")
+shader_parameter/fissure_data=ExtResource("d")
+shader_parameter/fissure_normal=ExtResource("fn")
+shader_parameter/receiver_period_m=Vector2(2.1023159,2.1023159)
+shader_parameter/stamp_center_uv=Vector2(0.32,0.278)
+shader_parameter/stamp_extent_m=Vector2(0.0390625,0.03125)
+shader_parameter/stamp_strength=1.0

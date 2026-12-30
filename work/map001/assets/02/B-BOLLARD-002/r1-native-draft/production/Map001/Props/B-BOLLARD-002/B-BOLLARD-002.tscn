@@ -1,0 +1,25 @@
+[gd_scene load_steps=5 format=3]
+[ext_resource type="ArrayMesh" path="meshes/SM_URB_BrackenwickTaperedSquareCastMarker_Near.obj" id="near"]
+[ext_resource type="ArrayMesh" path="meshes/SM_URB_BrackenwickTaperedSquareCastMarker_Far.obj" id="far"]
+[ext_resource type="Material" path="res://Map001/Props/B-PLANTER-005/materials/MAT_URB_Stonemere_Concrete040.tres" id="mat"]
+[sub_resource type="ConvexPolygonShape3D" id="proxy"]
+points = PackedVector3Array(0.1050000,0.0000000,0.0798000,0.0987000,0.0000000,0.0987000,0.0798000,0.0000000,0.1050000,-0.0798000,0.0000000,0.1050000,-0.0987000,0.0000000,0.0987000,-0.1050000,0.0000000,0.0798000,-0.1050000,0.0000000,-0.0798000,-0.0987000,0.0000000,-0.0987000,-0.0798000,0.0000000,-0.1050000,0.0798000,0.0000000,-0.1050000,0.0987000,0.0000000,-0.0987000,0.1050000,0.0000000,-0.0798000,0.1193729,0.0309855,0.0904556,0.0904333,0.0310063,0.1188388,-0.0301467,0.0310092,0.1187569,-0.1119893,0.0309908,0.1119893,-0.1190736,0.0309972,0.0301467,-0.1191340,0.0309948,-0.0904456,-0.0904536,0.0309874,-0.1193241,0.0301467,0.0309896,-0.1192758,0.1120520,0.0309864,-0.1120520,0.1189257,0.0310028,-0.0301467,0.0912151,0.7310098,0.0691690,0.0691640,0.7310044,0.0910966,-0.0230533,0.7310089,0.0912024,-0.0856629,0.7310102,0.0856629,-0.0913195,0.7310140,0.0230533,-0.0908161,0.7309917,-0.0691523,-0.0691759,0.7310172,-0.0913801,0.0230533,0.7309980,-0.0909553,0.0852891,0.7309793,-0.0852891,0.0913316,0.7310146,-0.0230533,0.0830461,0.7840215,0.0630819,0.0630846,0.7840514,0.0831102,-0.0210267,0.7841445,0.0833194,-0.0776462,0.7836821,0.0776462,-0.0831505,0.7840681,0.0210267,-0.0831436,0.7840670,-0.0630860,-0.0630845,0.7840507,-0.0831087,0.0210267,0.7841307,-0.0832888,0.0781834,0.7841390,-0.0781834,0.0828270,0.7839217,-0.0210267,0.0550000,0.8200000,0.0418000,0.0517000,0.8200000,0.0517000,0.0418000,0.8200000,0.0550000,-0.0418000,0.8200000,0.0550000,-0.0517000,0.8200000,0.0517000,-0.0550000,0.8200000,0.0418000,-0.0550000,0.8200000,-0.0418000,-0.0517000,0.8200000,-0.0517000,-0.0418000,0.8200000,-0.0550000,0.0418000,0.8200000,-0.0550000,0.0517000,0.8200000,-0.0517000,0.0550000,0.8200000,-0.0418000)
+[node name="BrackenwickTaperedSquareCastMarker" type="Node3D"]
+metadata/asset_id = "B-BOLLARD-002"
+metadata/baseline_candidate_only = true
+metadata/integrated = false
+metadata/approval = "Original static decorative civic marker, no real barrier/safety rating. Actual whole appearance and gameplay/integration held."
+[node name="Near" type="MeshInstance3D" parent="."]
+mesh = ExtResource("near")
+material_override = ExtResource("mat")
+visibility_range_end = 8.0
+[node name="Far" type="MeshInstance3D" parent="."]
+mesh = ExtResource("far")
+material_override = ExtResource("mat")
+visibility_range_begin = 8.0
+visibility_range_end = 35.0
+[node name="StaticMarkerProxy" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+[node name="SourceDerivedConvexProxy" type="CollisionShape3D" parent="StaticMarkerProxy"]
+shape = SubResource("proxy")
