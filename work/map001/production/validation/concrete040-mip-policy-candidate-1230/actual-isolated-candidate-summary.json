@@ -1,0 +1,99 @@
+{
+  "scope": "Isolated shared Concrete040 native mip policy candidate only. No original source/metadata overwrite, no live propagation, no new binary assets/texture bodies, no production renderer, target GPU memory/frame or visual claim.",
+  "original_strict_mip_failure": {
+    "prior_r12_strict_native": "38/42; 4 existing zero-mip failures held",
+    "actual_original_raw_source_decode4_of4": 4,
+    "actual_original_mips_each": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "candidate_native": {
+    "passed": 20,
+    "total": 20,
+    "original_mip0_byte_exact4_of4": true,
+    "44_actual_lower_native_mips_byte_exact_direct_role_native_reference": true,
+    "mip0_native_payload_bytes": 33554432,
+    "additional_actual_native_uncompressed_lower_mip_bytes": 11184808,
+    "full_native_uncompressed_CPU_image_payload_bytes": 44739240,
+    "note": "Exact native CPU Image data byte amounts, not GPU memory/residency or timing."
+  },
+  "independent_native_mip_math": {
+    "passed": 5,
+    "total": 5,
+    "actual_sample_count": 884,
+    "roles": [
+      {
+        "role": "BaseColor",
+        "actual_independent_pixel_samples": 221,
+        "max_abs_code_error": 0.5,
+        "normal_decoded_lengths_range": null,
+        "actual_bad_samples": 0
+      },
+      {
+        "role": "NormalGL",
+        "actual_independent_pixel_samples": 221,
+        "max_abs_code_error": 0.944762791074794,
+        "normal_decoded_lengths_range": [
+          0.9965029202029904,
+          1.0033929368003918
+        ],
+        "actual_bad_samples": 0
+      },
+      {
+        "role": "Roughness",
+        "actual_independent_pixel_samples": 221,
+        "max_abs_code_error": 0.5,
+        "normal_decoded_lengths_range": null,
+        "actual_bad_samples": 0
+      },
+      {
+        "role": "AO",
+        "actual_independent_pixel_samples": 221,
+        "max_abs_code_error": 0.5,
+        "normal_decoded_lengths_range": null,
+        "actual_bad_samples": 0
+      }
+    ]
+  },
+  "candidate_sidecar_text_receipts": [
+    {
+      "original_canonical_source": "work/map001/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_BaseColor.png",
+      "original_canonical_import_blob": "aa751efd4ac59c65457bf865e20362ab6a0f17eb",
+      "candidate_metadata_receipt": "work/map001/production/validation/concrete040-mip-policy-candidate-1230/candidate-imports/TEX_URB_Concrete_Cast_001_BaseColor.png.import.candidate.txt",
+      "sha256": "af02db0ff9bd108cd839b77000120301cd6cb7f12d41e9ac6a5001ba69c53fd1",
+      "candidate_only": true,
+      "apply_only_if_authorized": true
+    },
+    {
+      "original_canonical_source": "work/map001/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_NormalGL.png",
+      "original_canonical_import_blob": "f3724a67bb65c953f5c03305359b92ee9a1b6260",
+      "candidate_metadata_receipt": "work/map001/production/validation/concrete040-mip-policy-candidate-1230/candidate-imports/TEX_URB_Concrete_Cast_001_NormalGL.png.import.candidate.txt",
+      "sha256": "4f08cc5d87eca70fd70eadc5eabe9f844acd1de49c0f649879e0e4dc5ed7191c",
+      "candidate_only": true,
+      "apply_only_if_authorized": true
+    },
+    {
+      "original_canonical_source": "work/map001/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_Roughness.png",
+      "original_canonical_import_blob": "98b2d73d11e8f40d8044c7eeacbe598058f4dc80",
+      "candidate_metadata_receipt": "work/map001/production/validation/concrete040-mip-policy-candidate-1230/candidate-imports/TEX_URB_Concrete_Cast_001_Roughness.png.import.candidate.txt",
+      "sha256": "3d7ffb65a8eec3c556e0892566d39ac52a7897e60c32017f6e225587fab61fe0",
+      "candidate_only": true,
+      "apply_only_if_authorized": true
+    },
+    {
+      "original_canonical_source": "work/map001/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_AO.png",
+      "original_canonical_import_blob": "24c492b0415dff6076f2f7d18be2c91cebf6c514",
+      "candidate_metadata_receipt": "work/map001/production/validation/concrete040-mip-policy-candidate-1230/candidate-imports/TEX_URB_Concrete_Cast_001_AO.png.import.candidate.txt",
+      "sha256": "a4f0b0decb12017d70f2f5b75f4cd9129916a3416d5bad0c2d8fd4a617e3aeda",
+      "candidate_only": true,
+      "apply_only_if_authorized": true
+    }
+  ],
+  "remaining_gates": [
+    "Root to explicitly authorize any real canonical metadata change after review, no automatic propagation",
+    "Actual native graphical shader/visual, scene performance and target GPU timing unverified"
+  ]
+}

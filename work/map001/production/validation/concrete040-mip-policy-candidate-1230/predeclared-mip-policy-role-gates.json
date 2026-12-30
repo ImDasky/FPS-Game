@@ -1,0 +1,72 @@
+{
+  "scope": "Isolated candidate importer policy only; exact original canonical source and old sidecars remain unchanged. Actual render/GPU/streaming not measured. No source duplication/no new asset credit.",
+  "canonical_pin": "96bbb854892c58f5505473b73567bf15e7cc7ec0",
+  "acceptance": [
+    "Four original direct decoded mip0 exact byte code equality; 2048x2048 with 11 actual lower mips in isolated candidate; retain strict original zero-mip failure separately.",
+    "All actual native lower dimensions complete; actual bytes match direct source native image-generated chain using correct scalar vs normal renormalization, or report exact behavior difference as held.",
+    "Independently inspect actual lower mip native data samples at known coordinates for scalar arithmetic average and normal vector lengths/directions; do not adjust tolerances to hide mismatch.",
+    "No original file or sidecar changes, no live propagation/no actual rendered or target-GPU performance claim."
+  ],
+  "candidate_roles": [
+    {
+      "role": "BaseColor",
+      "canonical_source": "work/map001/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_BaseColor.png",
+      "source_sha256": "36a1a1ae05b7f6f7021b89a6a5f89d990e6eb395e922ce9d076397b55e15e142",
+      "canonical_old_import_blob": "aa751efd4ac59c65457bf865e20362ab6a0f17eb",
+      "canonical_old_import_sha256": "b47b73c12fb6764ed107bf29ad16de8764b2f6e43cb781d6b0a4a2606d5ca7ff",
+      "candidate_patch": {
+        "compress/mode": 0,
+        "compress/normal_map": 2,
+        "mipmaps/generate": true,
+        "detect_3d/compress_to": 0
+      },
+      "source_roles": "sRGB color only",
+      "original_sidecar_unchanged": true
+    },
+    {
+      "role": "NormalGL",
+      "canonical_source": "work/map001/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_NormalGL.png",
+      "source_sha256": "9248761505af800b948f4c654246a432711903379d24e096d244ce3a4b791bab",
+      "canonical_old_import_blob": "f3724a67bb65c953f5c03305359b92ee9a1b6260",
+      "canonical_old_import_sha256": "a07b4d4c54ab72aa71c041810b6050d04226e3607d20f3644fddc77d87aa3736",
+      "candidate_patch": {
+        "compress/mode": 0,
+        "compress/normal_map": 1,
+        "mipmaps/generate": true,
+        "detect_3d/compress_to": 0
+      },
+      "source_roles": "non-color normalGL vector with normalization",
+      "original_sidecar_unchanged": true
+    },
+    {
+      "role": "Roughness",
+      "canonical_source": "work/map001/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_Roughness.png",
+      "source_sha256": "997f26f4e6ac9ae580ba6e517f9dd4989f1fc52d955fd48b5b2f910f9b6f36a5",
+      "canonical_old_import_blob": "98b2d73d11e8f40d8044c7eeacbe598058f4dc80",
+      "canonical_old_import_sha256": "e48cd9710a76864300f6834d6cde65c06f116869d0d0365c8c10a0e823142f7c",
+      "candidate_patch": {
+        "compress/mode": 0,
+        "compress/normal_map": 2,
+        "mipmaps/generate": true,
+        "detect_3d/compress_to": 0
+      },
+      "source_roles": "noncolor scalar data",
+      "original_sidecar_unchanged": true
+    },
+    {
+      "role": "AO",
+      "canonical_source": "work/map001/assets/03/K-CONCRETE-001/revision/production/textures/TEX_URB_Concrete_Cast_001_AO.png",
+      "source_sha256": "ef97602421c7ab47d15be5c9e80586b927c69b8800ff098e42aea3da88885b25",
+      "canonical_old_import_blob": "24c492b0415dff6076f2f7d18be2c91cebf6c514",
+      "canonical_old_import_sha256": "d42e348ef09f5e13f4ffd9f55631671a50728f58458c69df33eb3ea6ce402bfc",
+      "candidate_patch": {
+        "compress/mode": 0,
+        "compress/normal_map": 2,
+        "mipmaps/generate": true,
+        "detect_3d/compress_to": 0
+      },
+      "source_roles": "noncolor scalar data",
+      "original_sidecar_unchanged": true
+    }
+  ]
+}

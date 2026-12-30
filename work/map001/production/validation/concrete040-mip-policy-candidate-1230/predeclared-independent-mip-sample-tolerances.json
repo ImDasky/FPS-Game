@@ -1,0 +1,8 @@
+{
+  "scope": "Predeclared independent arithmetic check on actual native lower mip sampled code values; no GPU or images.",
+  "scalar_and_color_expected_code_error_max": 1.01,
+  "normal_normalized_expected_code_error_max": 2.01,
+  "normal_decoded_vector_length_range": [0.98, 1.02],
+  "sample_counts_per_level": "up to 25 distinct points at fractions 0, .25, .50, .75, 1 of each dimension",
+  "note": "Expected scalar/color 2x2 encoded-code averages; normal vector decoded average then unit renormalization and 8-bit requantization. Actual low-level comparison also uses direct native source reference chain, not an independent GPU or optimal color-space filter claim. Preserve all observed strict failures."
+}
