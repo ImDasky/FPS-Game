@@ -1,0 +1,400 @@
+{
+  "scope": "Independent actual original serialized source to native coordinate triangles, closed topology and exact guarded UV correspondence. No actual optics or performance approval.",
+  "native_array_sha256": "2f46a4ef16f9bda3df4c4304a62a63385e9337586b6f57a94c6d72d25e022ceb",
+  "checks_total": 24,
+  "checks_failed": 0,
+  "checks": [
+    {
+      "name": "C-PLATE_CUP_BOTTLE-005/Near/Dish native coordinates exact serialized positions within 0.2\u00b5m",
+      "pass": true,
+      "observed": [
+        7.834340116262652e-09,
+        7.834340116262652e-09
+      ]
+    },
+    {
+      "name": "C-PLATE_CUP_BOTTLE-005/Near/Dish actual coordinate triangle multiset exact",
+      "pass": true,
+      "observed": [
+        4576,
+        4576
+      ]
+    },
+    {
+      "name": "C-PLATE_CUP_BOTTLE-005/Near/Dish independent actual serialized and native closed topology, Euler 2",
+      "pass": true,
+      "observed": [
+        {
+          "actual_closed_oriented_edge_count": 6864,
+          "actual_all_edges_opposite_two_incident": true,
+          "Euler": 2,
+          "actual_oriented_volume_m3": 0.0004050345609674344
+        },
+        {
+          "actual_closed_oriented_edge_count": 6864,
+          "actual_all_edges_opposite_two_incident": true,
+          "Euler": 2,
+          "actual_oriented_volume_m3": -0.00040503456096743453
+        }
+      ]
+    },
+    {
+      "name": "C-PLATE_CUP_BOTTLE-005/Near/Dish actual original per-corner native UV role coordinates exact including OBJ V flip",
+      "pass": true,
+      "observed": [
+        2.942230203917262e-08,
+        0,
+        13728
+      ]
+    },
+    {
+      "name": "C-PLATE_CUP_BOTTLE-005/Far/Dish native coordinates exact serialized positions within 0.2\u00b5m",
+      "pass": true,
+      "observed": [
+        7.55921379784935e-09,
+        7.55921379784935e-09
+      ]
+    },
+    {
+      "name": "C-PLATE_CUP_BOTTLE-005/Far/Dish actual coordinate triangle multiset exact",
+      "pass": true,
+      "observed": [
+        1408,
+        1408
+      ]
+    },
+    {
+      "name": "C-PLATE_CUP_BOTTLE-005/Far/Dish independent actual serialized and native closed topology, Euler 2",
+      "pass": true,
+      "observed": [
+        {
+          "actual_closed_oriented_edge_count": 2112,
+          "actual_all_edges_opposite_two_incident": true,
+          "Euler": 2,
+          "actual_oriented_volume_m3": 0.00041682304660181684
+        },
+        {
+          "actual_closed_oriented_edge_count": 2112,
+          "actual_all_edges_opposite_two_incident": true,
+          "Euler": 2,
+          "actual_oriented_volume_m3": -0.00041682304660181684
+        }
+      ]
+    },
+    {
+      "name": "C-PLATE_CUP_BOTTLE-005/Far/Dish actual original per-corner native UV role coordinates exact including OBJ V flip",
+      "pass": true,
+      "observed": [
+        2.9568938963997482e-08,
+        0,
+        4224
+      ]
+    },
+    {
+      "name": "C-PLATE_CUP_BOTTLE-006/Near/Body native coordinates exact serialized positions within 0.2\u00b5m",
+      "pass": true,
+      "observed": [
+        4.4376114048580714e-09,
+        4.4376114048580714e-09
+      ]
+    },
+    {
+      "name": "C-PLATE_CUP_BOTTLE-006/Near/Body actual coordinate triangle multiset exact",
+      "pass": true,
+      "observed": [
+        4640,
+        4640
+      ]
+    },
+    {
+      "name": "C-PLATE_CUP_BOTTLE-006/Near/Body independent actual serialized and native closed topology, Euler 2",
+      "pass": true,
+      "observed": [
+        {
+          "actual_closed_oriented_edge_count": 6960,
+          "actual_all_edges_opposite_two_incident": true,
+          "Euler": 2,
+          "actual_oriented_volume_m3": 0.00030624188744572835
+        },
+        {
+          "actual_closed_oriented_edge_count": 6960,
+          "actual_all_edges_opposite_two_incident": true,
+          "Euler": 2,
+          "actual_oriented_volume_m3": -0.0003062418874457284
+        }
+      ]
+    },
+    {
+      "name": "C-PLATE_CUP_BOTTLE-006/Near/Body actual original per-corner native UV role coordinates exact including OBJ V flip",
+      "pass": true,
+      "observed": [
+        2.9754638974921477e-08,
+        0,
+        13920
+      ]
+    },
+    {
+      "name": "C-PLATE_CUP_BOTTLE-006/Far/Body native coordinates exact serialized positions within 0.2\u00b5m",
+      "pass": true,
+      "observed": [
+        3.939396498767219e-09,
+        3.939396498767219e-09
+      ]
+    },
+    {
+      "name": "C-PLATE_CUP_BOTTLE-006/Far/Body actual coordinate triangle multiset exact",
+      "pass": true,
+      "observed": [
+        1440,
+        1440
+      ]
+    },
+    {
+      "name": "C-PLATE_CUP_BOTTLE-006/Far/Body independent actual serialized and native closed topology, Euler 2",
+      "pass": true,
+      "observed": [
+        {
+          "actual_closed_oriented_edge_count": 2160,
+          "actual_all_edges_opposite_two_incident": true,
+          "Euler": 2,
+          "actual_oriented_volume_m3": 0.0003084945600157545
+        },
+        {
+          "actual_closed_oriented_edge_count": 2160,
+          "actual_all_edges_opposite_two_incident": true,
+          "Euler": 2,
+          "actual_oriented_volume_m3": -0.0003084945600157545
+        }
+      ]
+    },
+    {
+      "name": "C-PLATE_CUP_BOTTLE-006/Far/Body actual original per-corner native UV role coordinates exact including OBJ V flip",
+      "pass": true,
+      "observed": [
+        2.965927103915078e-08,
+        0,
+        4320
+      ]
+    },
+    {
+      "name": "C-PLATE_CUP_BOTTLE-006/Near/Lid native coordinates exact serialized positions within 0.2\u00b5m",
+      "pass": true,
+      "observed": [
+        4.2759311050254184e-09,
+        4.2759311050254184e-09
+      ]
+    },
+    {
+      "name": "C-PLATE_CUP_BOTTLE-006/Near/Lid actual coordinate triangle multiset exact",
+      "pass": true,
+      "observed": [
+        3840,
+        3840
+      ]
+    },
+    {
+      "name": "C-PLATE_CUP_BOTTLE-006/Near/Lid independent actual serialized and native closed topology, Euler 2",
+      "pass": true,
+      "observed": [
+        {
+          "actual_closed_oriented_edge_count": 5760,
+          "actual_all_edges_opposite_two_incident": true,
+          "Euler": 2,
+          "actual_oriented_volume_m3": 0.00018064328306930817
+        },
+        {
+          "actual_closed_oriented_edge_count": 5760,
+          "actual_all_edges_opposite_two_incident": true,
+          "Euler": 2,
+          "actual_oriented_volume_m3": -0.00018064328306930817
+        }
+      ]
+    },
+    {
+      "name": "C-PLATE_CUP_BOTTLE-006/Near/Lid actual original per-corner native UV role coordinates exact including OBJ V flip",
+      "pass": true,
+      "observed": [
+        2.978256197216922e-08,
+        0,
+        11520
+      ]
+    },
+    {
+      "name": "C-PLATE_CUP_BOTTLE-006/Far/Lid native coordinates exact serialized positions within 0.2\u00b5m",
+      "pass": true,
+      "observed": [
+        4.106607598476242e-09,
+        4.106607598476242e-09
+      ]
+    },
+    {
+      "name": "C-PLATE_CUP_BOTTLE-006/Far/Lid actual coordinate triangle multiset exact",
+      "pass": true,
+      "observed": [
+        1360,
+        1360
+      ]
+    },
+    {
+      "name": "C-PLATE_CUP_BOTTLE-006/Far/Lid independent actual serialized and native closed topology, Euler 2",
+      "pass": true,
+      "observed": [
+        {
+          "actual_closed_oriented_edge_count": 2040,
+          "actual_all_edges_opposite_two_incident": true,
+          "Euler": 2,
+          "actual_oriented_volume_m3": 0.00017813055786633644
+        },
+        {
+          "actual_closed_oriented_edge_count": 2040,
+          "actual_all_edges_opposite_two_incident": true,
+          "Euler": 2,
+          "actual_oriented_volume_m3": -0.00017813055786633665
+        }
+      ]
+    },
+    {
+      "name": "C-PLATE_CUP_BOTTLE-006/Far/Lid actual original per-corner native UV role coordinates exact including OBJ V flip",
+      "pass": true,
+      "observed": [
+        2.9746246021922218e-08,
+        0,
+        4080
+      ]
+    }
+  ],
+  "actual_meshes": [
+    {
+      "asset": "C-PLATE_CUP_BOTTLE-005",
+      "lod": "Near",
+      "part": "Dish",
+      "source_triangles": 4576,
+      "native_triangles": 4576,
+      "source_topology": {
+        "actual_closed_oriented_edge_count": 6864,
+        "actual_all_edges_opposite_two_incident": true,
+        "Euler": 2,
+        "actual_oriented_volume_m3": 0.0004050345609674344
+      },
+      "native_topology": {
+        "actual_closed_oriented_edge_count": 6864,
+        "actual_all_edges_opposite_two_incident": true,
+        "Euler": 2,
+        "actual_oriented_volume_m3": -0.00040503456096743453
+      },
+      "source_native_coordinate_max_error_m": 7.834340116262652e-09,
+      "native_UV_max_error": 2.942230203917262e-08,
+      "native_UV_corner_count": 13728
+    },
+    {
+      "asset": "C-PLATE_CUP_BOTTLE-005",
+      "lod": "Far",
+      "part": "Dish",
+      "source_triangles": 1408,
+      "native_triangles": 1408,
+      "source_topology": {
+        "actual_closed_oriented_edge_count": 2112,
+        "actual_all_edges_opposite_two_incident": true,
+        "Euler": 2,
+        "actual_oriented_volume_m3": 0.00041682304660181684
+      },
+      "native_topology": {
+        "actual_closed_oriented_edge_count": 2112,
+        "actual_all_edges_opposite_two_incident": true,
+        "Euler": 2,
+        "actual_oriented_volume_m3": -0.00041682304660181684
+      },
+      "source_native_coordinate_max_error_m": 7.55921379784935e-09,
+      "native_UV_max_error": 2.9568938963997482e-08,
+      "native_UV_corner_count": 4224
+    },
+    {
+      "asset": "C-PLATE_CUP_BOTTLE-006",
+      "lod": "Near",
+      "part": "Body",
+      "source_triangles": 4640,
+      "native_triangles": 4640,
+      "source_topology": {
+        "actual_closed_oriented_edge_count": 6960,
+        "actual_all_edges_opposite_two_incident": true,
+        "Euler": 2,
+        "actual_oriented_volume_m3": 0.00030624188744572835
+      },
+      "native_topology": {
+        "actual_closed_oriented_edge_count": 6960,
+        "actual_all_edges_opposite_two_incident": true,
+        "Euler": 2,
+        "actual_oriented_volume_m3": -0.0003062418874457284
+      },
+      "source_native_coordinate_max_error_m": 4.4376114048580714e-09,
+      "native_UV_max_error": 2.9754638974921477e-08,
+      "native_UV_corner_count": 13920
+    },
+    {
+      "asset": "C-PLATE_CUP_BOTTLE-006",
+      "lod": "Far",
+      "part": "Body",
+      "source_triangles": 1440,
+      "native_triangles": 1440,
+      "source_topology": {
+        "actual_closed_oriented_edge_count": 2160,
+        "actual_all_edges_opposite_two_incident": true,
+        "Euler": 2,
+        "actual_oriented_volume_m3": 0.0003084945600157545
+      },
+      "native_topology": {
+        "actual_closed_oriented_edge_count": 2160,
+        "actual_all_edges_opposite_two_incident": true,
+        "Euler": 2,
+        "actual_oriented_volume_m3": -0.0003084945600157545
+      },
+      "source_native_coordinate_max_error_m": 3.939396498767219e-09,
+      "native_UV_max_error": 2.965927103915078e-08,
+      "native_UV_corner_count": 4320
+    },
+    {
+      "asset": "C-PLATE_CUP_BOTTLE-006",
+      "lod": "Near",
+      "part": "Lid",
+      "source_triangles": 3840,
+      "native_triangles": 3840,
+      "source_topology": {
+        "actual_closed_oriented_edge_count": 5760,
+        "actual_all_edges_opposite_two_incident": true,
+        "Euler": 2,
+        "actual_oriented_volume_m3": 0.00018064328306930817
+      },
+      "native_topology": {
+        "actual_closed_oriented_edge_count": 5760,
+        "actual_all_edges_opposite_two_incident": true,
+        "Euler": 2,
+        "actual_oriented_volume_m3": -0.00018064328306930817
+      },
+      "source_native_coordinate_max_error_m": 4.2759311050254184e-09,
+      "native_UV_max_error": 2.978256197216922e-08,
+      "native_UV_corner_count": 11520
+    },
+    {
+      "asset": "C-PLATE_CUP_BOTTLE-006",
+      "lod": "Far",
+      "part": "Lid",
+      "source_triangles": 1360,
+      "native_triangles": 1360,
+      "source_topology": {
+        "actual_closed_oriented_edge_count": 2040,
+        "actual_all_edges_opposite_two_incident": true,
+        "Euler": 2,
+        "actual_oriented_volume_m3": 0.00017813055786633644
+      },
+      "native_topology": {
+        "actual_closed_oriented_edge_count": 2040,
+        "actual_all_edges_opposite_two_incident": true,
+        "Euler": 2,
+        "actual_oriented_volume_m3": -0.00017813055786633665
+      },
+      "source_native_coordinate_max_error_m": 4.106607598476242e-09,
+      "native_UV_max_error": 2.9746246021922218e-08,
+      "native_UV_corner_count": 4080
+    }
+  ]
+}
