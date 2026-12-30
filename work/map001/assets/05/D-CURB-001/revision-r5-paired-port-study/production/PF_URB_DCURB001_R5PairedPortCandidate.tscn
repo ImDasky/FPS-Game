@@ -1,0 +1,6 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://D-CURB-001.tscn" id="orig"]
+[ext_resource type="Script" path="res://curb-lip-r5/curblip_r5_candidate.gd" id="patch"]
+[node name="DCurb001_R5PairedPortCandidate" instance=ExtResource("orig")]
+script=ExtResource("patch")
+metadata/scope="Paired-only external mortar half-joint visual candidate. Both neighboring ports must use same R5; old R4 partner forbidden; source interior and collider retained; inherits unchanged original curb collider, transforms and materials; not real-world construction."
