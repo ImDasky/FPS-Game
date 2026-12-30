@@ -3369,7 +3369,7 @@
     ],
     "technical_specifications": "Real metric prop; stable source/pivot; physical support and believable construction.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source",
       "production GLB/native prefab",
@@ -3388,9 +3388,35 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:53Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "126/126 actual final native scoped, original actual edge chamfer probe retained,9 true floor probes/tier, real hollow geometry, actual source height vs zero-height 1.7mm relief, measured grade and wrong lift controls, no actual plant/soil. Exact source checkpoint a079958e84ed411863341dff1ae8807aa11d6311"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/02/B-PLANTER-005/r1-faceted-native-draft/author/build.py",
+      "work/map001/assets/02/B-PLANTER-005/r1-faceted-native-draft/author/source-pins.json",
+      "work/map001/assets/02/B-PLANTER-005/r1-faceted-native-draft/author/stage_and_run.py",
+      "work/map001/assets/02/B-PLANTER-005/r1-faceted-native-draft/author/verify.gd",
+      "work/map001/assets/02/B-PLANTER-005/r1-faceted-native-draft/author/verify_native_relief.py",
+      "work/map001/assets/02/B-PLANTER-005/r1-faceted-native-draft/production/Map001/Props/B-PLANTER-005/B-PLANTER-005.tscn",
+      "work/map001/assets/02/B-PLANTER-005/r1-faceted-native-draft/production/Map001/Props/B-PLANTER-005/materials/MAT_URB_Stonemere_Concrete040.tres",
+      "work/map001/assets/02/B-PLANTER-005/r1-faceted-native-draft/production/Map001/Props/B-PLANTER-005/meshes/SM_URB_StonemereOctagonalPlanter_Far.obj",
+      "work/map001/assets/02/B-PLANTER-005/r1-faceted-native-draft/production/Map001/Props/B-PLANTER-005/meshes/SM_URB_StonemereOctagonalPlanter_Near.obj",
+      "work/map001/assets/02/B-PLANTER-005/r1-faceted-native-draft/production/Map001/Props/B-PLANTER-005/planting_collision.gd",
+      "work/map001/assets/02/B-PLANTER-005/r1-faceted-native-draft/proof/authored-geometry.json"
+    ],
+    "production_paths": [
+      "work/map001/assets/02/B-PLANTER-005/r1-faceted-native-draft/author/verify.gd",
+      "work/map001/assets/02/B-PLANTER-005/r1-faceted-native-draft/production/Map001/Props/B-PLANTER-005/B-PLANTER-005.tscn",
+      "work/map001/assets/02/B-PLANTER-005/r1-faceted-native-draft/production/Map001/Props/B-PLANTER-005/materials/MAT_URB_Stonemere_Concrete040.tres",
+      "work/map001/assets/02/B-PLANTER-005/r1-faceted-native-draft/production/Map001/Props/B-PLANTER-005/meshes/SM_URB_StonemereOctagonalPlanter_Far.obj",
+      "work/map001/assets/02/B-PLANTER-005/r1-faceted-native-draft/production/Map001/Props/B-PLANTER-005/meshes/SM_URB_StonemereOctagonalPlanter_Near.obj",
+      "work/map001/assets/02/B-PLANTER-005/r1-faceted-native-draft/production/Map001/Props/B-PLANTER-005/planting_collision.gd"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -3401,13 +3427,20 @@
     "destruction_compatibility": null,
     "producing_agent": "02",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "a079958e84ed411863341dff1ae8807aa11d6311",
+    "licensing_provenance": "Exact original registered Concrete040 PBR and authentic original source height, no stock duplicated.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/assets/02/B-PLANTER-005/r1-faceted-native-draft/proof/actual-native-planter-validation.json",
+      "source_commit": "a079958e84ed411863341dff1ae8807aa11d6311",
+      "final_gate_status": "HELD: final visual/independent full quality review, GPU/performance and applicable full receiver/game integration gates.",
+      "integrated": false
+    }
   },
   {
     "id": "B-AC_UNIT-001",

@@ -923,7 +923,7 @@
     ],
     "technical_specifications": "Original decal masks with appropriate roughness and normal channels; true native bound decal or specific renderer blocker.",
     "visual_acceptance_criteria": "Original, credible scale and construction; matched beauty/alternate/neutral; where applicable clay, topology, contact/wrong-control and scale; no noise shortcut or fabricated image; score ≥90/100 no critical issue; rendered review distinct from data checks.",
-    "current_status": "BACKLOG",
+    "current_status": "VALIDATING",
     "expected_deliverables": [
       "editable source and engine-compatible output where applicable",
       "real preview evidence",
@@ -939,9 +939,25 @@
       "independent review and no critical failure"
     ],
     "retry_count": 0,
-    "review_history": [],
-    "source_paths": [],
-    "production_paths": [],
+    "review_history": [
+      {
+        "at": "2026-12-30T19:53Z",
+        "event": "DRAFT_NATIVE_SCOPE_RECORDED",
+        "previous": "BACKLOG",
+        "note": "37/37 native and 14/14 actual source/math scopes, exact original physical Near/Far meshes and 143 actual footprint probes/tier, source-neutral luminance absorption and roughness clamp documented, tiny unique premult data derivative. No actual rendered material identity claim. Exact source checkpoint a079958e84ed411863341dff1ae8807aa11d6311"
+      }
+    ],
+    "source_paths": [
+      "work/map001/assets/03/L-DIRT_STAIN-002/draft01/native/MAT_URB_GreystoneRegisteredDryDeposit_002.tres",
+      "work/map001/assets/03/L-DIRT_STAIN-002/draft01/native/PF_URB_GreystoneRegisteredDryDeposit_002.tscn",
+      "work/map001/assets/03/L-DIRT_STAIN-002/draft01/native/SH_URB_GreystoneRegisteredDryDeposit_002.gdshader",
+      "work/map001/assets/03/L-DIRT_STAIN-002/draft01/native/TEX_URB_RegisteredNeutralDryDepositData_002.png"
+    ],
+    "production_paths": [
+      "work/map001/assets/03/L-DIRT_STAIN-002/draft01/native/MAT_URB_GreystoneRegisteredDryDeposit_002.tres",
+      "work/map001/assets/03/L-DIRT_STAIN-002/draft01/native/PF_URB_GreystoneRegisteredDryDeposit_002.tscn",
+      "work/map001/assets/03/L-DIRT_STAIN-002/draft01/native/SH_URB_GreystoneRegisteredDryDeposit_002.gdshader"
+    ],
     "texture_dependencies": [],
     "prefab_references": [],
     "dimensions": null,
@@ -952,13 +968,20 @@
     "destruction_compatibility": null,
     "producing_agent": "03",
     "reviewing_agent": null,
-    "validation_status": "NOT_RUN",
+    "validation_status": "COVERAGE_FIRST_DRAFT_NATIVE_SCOPE_PASSED_FINAL_GATES_HELD",
     "visual_quality_score": null,
     "preview_paths": [],
-    "git_commit": null,
-    "licensing_provenance": null,
+    "git_commit": "a079958e84ed411863341dff1ae8807aa11d6311",
+    "licensing_provenance": "Actual exact original photographed tile stain donor crop and original Greystone recipient geometry/material, raw hue confound preserved, source files unchanged.",
     "usage_instructions": null,
-    "revision_history": []
+    "revision_history": [],
+    "draft_coverage": {
+      "actual_editable_native_candidate": true,
+      "proof": "work/map001/production/validation/greystone-localized-dry-grime-draft-1230/actual-native-greystone-dry-deposit.json",
+      "source_commit": "a079958e84ed411863341dff1ae8807aa11d6311",
+      "final_gate_status": "HELD: final visual/independent full quality review, GPU/performance and applicable full receiver/game integration gates.",
+      "integrated": false
+    }
   },
   {
     "id": "L-DIRT_STAIN-003",
