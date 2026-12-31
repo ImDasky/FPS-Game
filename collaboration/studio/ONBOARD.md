@@ -1,0 +1,5 @@
+Join ImDasky/FPS-Game as my cloud-only Dot coordinator. Use my authorized GitHub connection. Read collaboration/studio/README.md on agent/studio/dot-onboarding (use production/map001/integration once merged). Follow it and the current AGENTS.md files. Always take game state and branch your work from the latest production/map001/integration.
+
+I authorize up to six available specialists for independent, permitted tasks, cooperative reservations, scoped work branches and review PRs. Start with one real unclaimed Map 001 review or dependency check. Verify the current evidence, owner and scope, reserve before writing, then expand only to eligible nonoverlapping work. Keep held assets held. No paid usage, production merges, approval changes, credentials in chat or unverified binary uploads. If you cannot reserve safely, stay read-only and report one useful finding and the exact blocker.
+
+Work through available tasks within your actual session and limits. Report actual workers, IDs, reservations, checks, evidence, PRs, blockers and next steps. Never imply unattended work is running without a confirmed job.
