@@ -5,6 +5,191 @@ if [[ $EUID != 0 && ${1:-} != --check ]]; then echo 'Use sudo bash fps-debian.sh
 stage=$(mktemp -d)
 trap 'rm -rf -- "$stage"' EXIT
 cd "$stage"
+cat > drive.sh <<'END_FPS_ITEM'
+# Sourced by setup and backup. Accept only the explicitly selected mounted filesystem.
+check_disk() {
+  local root=/mnt/game-storage
+  [[ ${1:-} =~ ^[0-9a-fA-F-]{8,64}$ ]] || { echo "Supply the verified filesystem UUID"; return 1; }
+  [[ $(realpath -e "$root") == "$root" ]] && mountpoint -q "$root" &&
+    [[ $(findmnt -nro UUID -M "$root") == "$1" ]] &&
+    [[ $(findmnt -nro FSTYPE -M "$root") =~ ^(ext4|xfs|btrfs)$ ]] &&
+    [[ $(stat -c %d "$root") != $(stat -c %d /) ]] &&
+    [[ $(stat -c %u "$root") == 0 && $(stat -c %a "$root") =~ [0-7][0145][0145]$ ]] ||
+    { echo "Expected the specified separate root-owned Linux volume at $root. Stopping."; return 1; }
+  df -h "$root"
+}
+END_FPS_ITEM
+cat > team.py <<'END_FPS_ITEM'
+"""Mac/Linux coordinator for the private, dedicated FPS-Game-Assets repository."""
+import argparse
+import concurrent.futures
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import secrets
+import shutil
+import subprocess
+import tempfile
+import unicodedata
+
+REMOTE = 'http://127.0.0.1:3310/fpsowner/FPS-Game-Assets.git'
+
+def git(cwd, *args, skip=False):
+    env = dict(os.environ, GIT_LFS_SKIP_SMUDGE='1' if skip else '0')
+    return subprocess.run(['git', *args], cwd=cwd, env=env, check=True,
+                          stdout=subprocess.PIPE, text=True).stdout.strip()
+
+def label(value):
+    if not re.fullmatch('[a-z0-9][a-z0-9_-]{0,90}', value):
+        raise ValueError('Expected a lowercase assignment ID, letters, digits, _ or -')
+    return value
+
+def digest(path):
+    h = hashlib.sha256()
+    with path.open('rb') as stream:
+        for chunk in iter(lambda: stream.read(1024*1024), b''):
+            h.update(chunk)
+    return h.hexdigest()
+
+def inventory(root):
+    result = {}
+    names = set()
+    if root.is_symlink() or not root.is_dir():
+        raise ValueError('Expected a payload folder')
+    for folder, dirs, files in os.walk(root, onerror=lambda e: (_ for _ in ()).throw(e)):
+        for name in dirs + files:
+            path = Path(folder)/name
+            relative = path.relative_to(root).as_posix()
+            normalized = unicodedata.normalize('NFC', relative).casefold()
+            if (name.startswith('.') or name.lower().endswith(('.pem','.key','.p12','.env','.pfx'))
+                or any(ord(c)<32 or c in ':\\' for c in name)
+                or path.is_symlink() or normalized in names):
+                raise ValueError('Unsafe or ambiguous payload path: '+relative)
+            names.add(normalized)
+            if name in files:
+                if not path.is_file() or path.stat().st_nlink != 1:
+                    raise ValueError('Expected standalone regular file')
+                result[relative] = digest(path)
+    if not result:
+        raise ValueError('No files to upload')
+    return result
+
+def claim(root, job, actor, remote=REMOTE):
+    branch = 'jobs/'+label(job)
+    label(actor)
+    root = root/job
+    root.mkdir(mode=0o700)
+    repo = root/'control'
+    git(root,'init','-q','-b',branch,'control')
+    git(repo,'config','user.name',actor)
+    git(repo,'config','user.email',actor+'@fps.invalid')
+    git(repo,'lfs','install','--local')
+    git(repo,'remote','add','origin',remote)
+    (repo/'claim.json').write_text(json.dumps(dict(job=job, actor=actor, nonce=secrets.token_hex(16))))
+    (repo/'.gitattributes').write_text('payload/** filter=lfs diff=lfs merge=lfs -text\n')
+    git(repo,'add','claim.json','.gitattributes')
+    git(repo,'commit','-qm','Reserve '+job)
+    # Independent root commits cannot fast-forward an existing reservation.
+    git(repo,'push','-q','origin','HEAD:refs/heads/'+branch)
+    (root/'input').mkdir()
+    return root/'input'
+
+def verify(repo, job, commit):
+    if git(repo,'rev-parse','HEAD') != commit:
+        raise ValueError('Unexpected remote revision')
+    git(repo,'lfs','install','--local')
+    git(repo,'lfs','pull','--include=payload/**','--exclude=')
+    git(repo,'lfs','fsck')
+    actual = inventory(repo/'payload')
+    if actual != json.loads((repo/'sha256.json').read_text()):
+        raise ValueError('Remote payload failed digest verification')
+    return dict(job=job, revision=commit, files=len(actual), state='REVIEW_PENDING')
+
+def restore(root, job, commit, remote=REMOTE):
+    if not re.fullmatch('[a-f0-9]{40}',commit):
+        raise ValueError('Require a full Git revision')
+    branch = 'jobs/'+label(job)
+    git(root,'clone','-q','--no-checkout','--single-branch','--branch',branch,remote,job,skip=True)
+    dest = root/job
+    git(dest,'checkout','-q','--detach',commit,skip=True)
+    return verify(dest,job,commit)
+
+def publish(root, job, remote=REMOTE):
+    loc = root/label(job)
+    repo = loc/'control'
+    branch = 'jobs/'+job
+    if git(repo,'remote','get-url','--push','origin') != remote or git(repo,'branch','--show-current') != branch:
+        raise ValueError('Unexpected remote or branch')
+    head = git(repo,'rev-parse','HEAD')
+    remote_head = git(repo,'ls-remote','origin','refs/heads/'+branch).split()[0]
+    if not (repo/'sha256.json').exists():
+        if head != remote_head or git(repo,'status','--porcelain'):
+            raise ValueError('Inspect conflicting reservation')
+        expected = inventory(loc/'input')
+        shutil.copytree(loc/'input',repo/'payload',symlinks=True)
+        if inventory(repo/'payload') != expected:
+            raise ValueError('Input changed while copying')
+        (repo/'sha256.json').write_text(json.dumps(expected,sort_keys=True))
+        git(repo,'add','-f','--','sha256.json','payload')
+        tracked = git(repo,'lfs','ls-files','-n').splitlines()
+        if len(tracked) != len(expected):
+            raise ValueError('Missing LFS pointer. Check for empty files.')
+        git(repo,'commit','-qm','Submit '+job+' for review')
+        head = git(repo,'rev-parse','HEAD')
+    if not git(repo,'ls-tree','HEAD','sha256.json') or git(repo,'status','--porcelain'):
+        raise ValueError('Incomplete local submission, inspect before retry')
+    git(repo,'push','-q','origin','HEAD:refs/heads/'+branch)
+    with tempfile.TemporaryDirectory() as check:
+        receipt = restore(Path(check),job,head,remote)
+    (loc/'receipt.json').write_text(json.dumps(receipt,indent=2))
+    return receipt
+
+def demo(root,remote):
+    prefix='probe-'+secrets.token_hex(5)
+    def worker(i):
+        job=prefix+'-'+str(i)
+        target=claim(root,job,'pilot-'+str(i),remote)
+        (target/'sample.bin').write_bytes(os.urandom(65536))
+        return publish(root,job,remote)
+    with concurrent.futures.ThreadPoolExecutor(6) as pool:
+        return list(pool.map(worker,range(1,7)))
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    cmd=parser.add_subparsers(dest='command',required=True)
+    for name,params in {'claim':['job','actor'],'publish':['job'],'restore':['job','commit'],'probe':[],'selftest':[]}.items():
+        sub=cmd.add_parser(name)
+        for param in params:
+            sub.add_argument(param)
+    args=parser.parse_args()
+    root=Path.cwd()
+    if args.command=='selftest':
+        with tempfile.TemporaryDirectory() as path:
+            root=Path(path)
+            git(root,'init','-q','--bare','remote.git')
+            remote=(root/'remote.git').as_uri()
+            results=demo(root,remote)
+            other=root/'duplicate'
+            other.mkdir()
+            try:
+                claim(other,results[0]['job'],'contender',remote)
+            except subprocess.CalledProcessError as err:
+                if err.cmd[1]!='push' or (other/results[0]['job']/'input').exists():
+                    raise
+            else:
+                raise RuntimeError('Duplicate accepted')
+            print('PASS: six isolated LFS restores and duplicate blocked')
+    elif args.command=='probe':
+        print(json.dumps(demo(root,REMOTE),indent=2))
+    elif args.command=='claim':
+        print(claim(root,args.job,args.actor))
+    elif args.command=='publish':
+        print(json.dumps(publish(root,args.job),indent=2))
+    else:
+        print(json.dumps(restore(root,args.job,args.commit),indent=2))
+END_FPS_ITEM
 cat > compose.yaml <<'END_FPS_ITEM'
 name: fps-vault
 services:
@@ -40,7 +225,11 @@ services:
     ports:
       - "127.0.0.1:3310:3000"
     volumes:
-      - ./data:/var/lib/gitea
+      - type: bind
+        source: /mnt/game-storage/fps-vault/data
+        target: /var/lib/gitea
+        bind:
+          create_host_path: false
       - ./config:/etc/gitea
     environment:
       GITEA__database__DB_TYPE: postgres
@@ -66,8 +255,13 @@ cat > setup.sh <<'END_FPS_ITEM'
 set -euo pipefail
 umask 077
 cd -- "$(dirname -- "$0")"
-[[ $EUID == 0 && $# == 1 && $1 == /* && $1 != / ]] || { echo "Run sudo bash setup.sh /absolute/existing/storage-parent"; exit 1; }
+[[ $EUID == 0 && $# == 2 && $1 == /srv ]] || { echo "Run sudo bash setup.sh /srv FILESYSTEM_UUID"; exit 1; }
 for tool in docker openssl curl realpath; do command -v "$tool" >/dev/null; done
+source ./drive.sh
+check_disk "$2"
+volume=/mnt/game-storage/fps-vault
+[[ ! -e "$volume" && ! -L "$volume" ]] || { echo "Existing asset directory, stopping."; exit 1; }
+(( $(df -B1 --output=avail /mnt/game-storage | tail -1) >= 100*1024**3 )) || exit 1
 docker compose version
 docker info >/dev/null
 [[ $(docker context inspect --format '{{.Endpoints.docker.Host}}') == unix:///var/run/docker.sock && -z ${DOCKER_HOST:-} ]] || { echo "Local default Docker socket required"; exit 1; }
@@ -92,10 +286,13 @@ image_digest() {
 db=$(image_digest postgres:17-alpine)
 app=$(image_digest docker.gitea.com/gitea:latest-rootless)
 mkdir -m 700 -- "$target"
-cp compose.yaml queue.sql verify-queue.sh backup.sh "$target/"
+cp drive.sh compose.yaml queue.sql verify-queue.sh backup.sh "$target/"
 cd "$target"
-mkdir postgres data config
-chown 1000:1000 data config
+printf '%s\n' "$2" > disk.uuid
+check_disk "$2"
+mkdir -m 700 "$volume"
+mkdir postgres config "$volume/data"
+chown 1000:1000 "$volume/data" config
 password=$(openssl rand -hex 32)
 cat > .env <<ENV
 DB_IMAGE=$db
@@ -189,13 +386,15 @@ cat > backup.sh <<'END_FPS_ITEM'
 # Operator-only cold backup to an existing encrypted Restic repository.
 set -euo pipefail
 umask 077
-[[ $EUID == 0 && -f queue.sql && -d postgres && -d data && -d config && -f .env ]] || exit 1
+[[ $EUID == 0 && -f queue.sql && -d postgres && -d /mnt/game-storage/fps-vault/data && -d config && -f .env ]] || exit 1
 : "${RESTIC_REPOSITORY:?Set an independent backup target}"
 : "${RESTIC_PASSWORD_FILE:?Set the path to a private password file outside the vault}"
+source ./drive.sh
+check_disk "$(cat disk.uuid)"
 restic snapshots >/dev/null
 docker compose stop vault database
 trap 'docker compose up -d' EXIT
-restic backup --tag fps-vault "$PWD"
+restic backup --tag fps-vault "$PWD" /mnt/game-storage/fps-vault
 docker compose up -d
 trap - EXIT
 restic check
@@ -239,55 +438,47 @@ sha256sum -c ../digest
 echo "Verified synthetic LFS object in a separate checkout."
 END_FPS_ITEM
 cat > README.md <<'END_FPS_ITEM'
-# FPS Game private asset vault · Debian pilot
+# Map 001 storage and six-worker pilot
 
-This creates a separate private Gitea LFS service and a paused PostgreSQL staging queue. GitHub remains authoritative for code and production approvals. No history rewrite, GitHub LFS download, paid service, external listener, migration, or automatic assignment. The queue is a snapshot, not a second live planner.
+Use only the private infrastructure branch. No change to production, its planner, existing LFS remotes, or art holds. The packaged database seed is a historical fixture from the original infrastructure branch point. Production advanced since then. Never open this snapshot for live dispatch.
 
-## Debian 13 single-file pilot
+## Storage
 
-The generated release in infra/releases includes a copy of the scripts plus a task snapshot from this branch. Rebuild with python3 infra/fps-vault/bundle.py from a clean checkout. Verify its digest against the maintainer-provided value before execution. It installs into /srv/fps-vault and runs the disposable test and paused snapshot import. It will not replace an existing vault. A startup check requires at least 80 GiB available, not a continuous quota. Watch df -h /srv and stop ingestion well before disk exhaustion. The password stays in the root-only installation directory. Follow Verify storage below after installation. Do not repeat the manual installation.
+Use a trusted Debian host with local rootful Docker 28+, Compose, Python 3, curl, OpenSSL, Git and git-lfs. Confirm the drive and inventory any existing files first. Mount the intended Linux filesystem persistently by UUID at /mnt/game-storage. Check findmnt -M /mnt/game-storage. Do not format a drive to run this pilot. The installer requires a separate, root-owned mount without group or other write permission, a matching UUID and at least 100 GiB free. It creates a new fps-vault folder only. System files and PostgreSQL stay on /srv/fps-vault with an 80 GiB free preflight. If a prior pilot exists, stop and plan migration. Do not delete it.
 
-## Before installation
+The infra/releases/fps-debian.sh bundle is generated by python3 infra/fps-vault/bundle.py. Verify the downloaded digest and review it before running. Run bash fps-debian.sh --check first, then sudo bash fps-debian.sh YOUR_VERIFIED_FILESYSTEM_UUID. Images are resolved to digests on install. Setup runs a disposable 60-client SQL exercise. This is independent of file transfers. Inspect local logs privately if setup stops. Never paste credentials or .env. The admin login is fpsowner. Get the initial password locally with sudo cat /srv/fps-vault/first-login.txt and remove the file after changing the password.
 
-Use a trusted single-admin Debian host with local rootful Docker Engine 28 or newer, Compose v2 with --wait, OpenSSL, curl, Python 3, Git and git-lfs. Check Docker context is local, TCP 3310 unused, and that the storage disk is mounted and persistent across reboot. Use a root-owned local Linux filesystem directory outside any checkout. Do not use a public proxy, shared host or port forwarding to the internet. The entire install lives under the chosen parent in fps-vault. Restrict Docker access as root-equivalent. Review scripts before running with sudo.
+The bind mount forbids automatic creation of missing host folders. The UUID is checked during install and backup, not continuously. Stop Compose before unmounting. If the drive is missing or wrong, do not restart until verified. Check df -h /srv /mnt/game-storage regularly. No automatic disk formatting, public port forwarding or data migration.
 
-From the project root on this branch, with LFS smudge skipped, run the following. Change /srv to your verified storage parent. The install pulls stable Gitea rootless and PostgreSQL 17 Alpine once and records the fetched digests. Check upstream advisories before deployment. Generated credentials stay under the root-only install directory. Do not send .env, config files, Compose output with interpolated variables, admin passwords, or access tokens to chat.
+## Mac pilot
 
-```bash
-cd infra/fps-vault
-df -h /srv
-docker compose version
-python3 manifest.py | tail -n 2
-sudo bash setup.sh /srv
-sudo bash -c 'cd /srv/fps-vault && bash verify-queue.sh'
-python3 manifest.py | sudo bash -c 'cd /srv/fps-vault && docker compose exec -T database psql -X -U postgres -d fps_queue -v ON_ERROR_STOP=1'
-```
+Run ssh -N -L 127.0.0.1:3310:127.0.0.1:3310 user@10.0.0.200 from your Mac and leave that terminal open. Gitea listens on the server loopback interface only. Open http://127.0.0.1:3310/ locally. Create a private FPS-Game-Assets repository as fpsowner initialized with a README on main. Protect main, prohibit force pushes and deletion on jobs/**, and keep registration closed. Create individual non-admin accounts with access only to this asset repository. Do not share host logins or admin credentials. Use unique local forwarding accounts limited to this endpoint for future collaborators or separately provision a private HTTPS route. The tunnel here is for the owner only.
 
-The import requires an empty paused queue. Compare the counts with the branch manifest. The real queue stays on hold even if the synthetic 60-client pgbench test passes. Do not publish a database port. Jobs require a validated dependency graph, scoped authenticated gateway, independent review and fenced completion against the active lease before live use. Expired jobs require reconciliation. No Dot has been granted access.
+On macOS with Homebrew install git-lfs and python if missing. Run git lfs install. Download team.py from this branch to ~/Downloads. Give it a clean workspace. Run these commands in a second terminal.
 
-## Verify storage
+    mkdir -p ~/FPS-Pilot
+    cd ~/FPS-Pilot
+    python3 ~/Downloads/team.py selftest
 
-Use an SSH tunnel on your own computer (substitute your login and host).
+Selftest uses a disposable local remote. One rejected push is intentional. To test the installed service, authenticate as a non-admin with a private repository token using the macOS credential helper. Keep tokens out of commands and chat. Run git -c credential.helper=osxkeychain ls-remote http://127.0.0.1:3310/fpsowner/FPS-Game-Assets.git first and ensure the same credential helper is configured for the pilot commands.
 
-```bash
-ssh -N -L 127.0.0.1:3310:127.0.0.1:3310 user@server
-```
+    python3 ~/Downloads/team.py probe
 
-Open http://127.0.0.1:3310/ locally. Read the initial password locally with `sudo cat /srv/fps-vault/first-login.txt`. Change the one-time fpsowner password, then remove that temporary credential file. Create an empty private fps-lfs-probe repository owned by fpsowner with no initial files. Run the following from infra/fps-vault on Debian as a normal user. Use a short-lived repository token at the password prompts and revoke it after verification. The synthetic probe remains in the test repository.
+This writes six small random test objects on six unique probe branches, restores them separately and prints six receipts. Keep the probe receipts for the independent backup test. No AI agents are started by this command. Avoid cloud-synced working directories.
 
-```bash
-bash roundtrip.sh
-```
+## Coordinator instructions for a local Dot
 
-A successful result checks a 1 MiB LFS pointer, separate clone, fsck and file digest. The --local option exercises only a temporary file remote. Create a separate private FPS-Game-Assets repository after the server test. Keep administrative access separate from per-person accounts. Pilot two users before broad rollout. Keep credentials outside remote URLs. Do not give collaborators access to private historical transcripts without review.
+One trusted coordinator per person runs team.py from the Mac, with a separate workspace per person. Only give each specialist its own input folder, never a credential, database connection, .git object store, shared working tree or shared output folder. Folder separation is cooperative. Use isolated OS accounts or containers for untrusted workers. Require explicit permission for local computer access. No direct cloud access is assumed.
 
-## Recovery and migration
+1. Start with an authorized batch of at most six independent jobs from the current production coordinator. Check dependency readiness, rights, scope, relevant handoff contract, overlapping paths and any holds first. Use the same globally assigned lowercase ID on every machine, e.g. map001-a-wall-002-r9. Do not suffix a competing claim with a worker name. A revision number needs explicit allocation. Production code and shared manifest edits still require the repository reservation protocol.
+2. For each job run python3 ~/Downloads/team.py claim JOB ACTOR from ~/FPS-Pilot, substituting the agreed identifiers. The winning push creates a unique jobs/JOB branch. If rejected, stop that job. Never force-push, merge, delete or take over another claim. Resolve abandoned jobs manually. This is a cooperative Git reservation per revision, not an enforced per-worker ACL or a database lease. Keep the coordinator's local claim checkout.
+3. If your runtime supports parallel work and it is authorized, launch one specialist per successful claim, at most six. Give each its own absolute printed input path, job brief, reference pins and acceptance tests. Have it write only the intended deliverables there, including editable source, dependencies, preview, rights and validation evidence. Exclude hidden files, secrets, symlinks, hard links and empty files. Do not edit Gitea, main or shared indexes. Report actual worker count and blockers. No launch capability means no claim of active work.
+4. After each specialist stops, review its files and run python3 ~/Downloads/team.py publish JOB. The coordinator copies the payload, pushes LFS pointers to its job branch and verifies a fresh checkout by SHA-256. Allow space for input, staging, caches and verification. Publish large results one at a time until throughput is measured. A missing receipt is unresolved. Keep the originals, inspect errors, never overwrite. Provide receipt.json to the reviewer. A receipt verifies bytes at that revision, not artistic acceptance or a disaster recovery backup.
+5. From another empty Mac folder run python3 ~/Downloads/team.py restore JOB FULL_COMMIT using the reviewed receipt. Open JOB/payload in Finder. Recheck native import before use. Only the designated integrator records accepted commit IDs and file hashes in the current production project. The pilot keeps these submissions separate from the paused SQL fixture.
 
-Set up an independent encrypted Restic repository and keep its recovery password separately. From /srv/fps-vault as root, set RESTIC_REPOSITORY and RESTIC_PASSWORD_FILE outside the installation and run bash backup.sh during an agreed outage. This stops both services while copying the full directory including keys and database. It does not back up the separate GitHub repo or Library. Restore the snapshot on an isolated spare machine with the same Docker architecture and pinned images, start Compose from the restored folder and repeat the clone and digest check for the original probe. Schedule backups only after a successful restore.
+## Backup and recovery
 
-Inventory exact sources, full archives and dependent deltas first, especially A-WALL-002. Compare each to recorded SHA-256 values. Use verified local copies first. Check bandwidth before fetching historical LFS objects. Keep original paths, rights and dependencies, record each new asset commit and digest in a review branch, and prove a clean Godot import before switching any reference. Preserve all originals and holds.
-
-For partial setup, inspect sudo docker compose ps from the installed directory and local service logs privately. Never rerun over existing data. To pause, run docker compose stop from the installation as root. Resume using docker compose up -d. Do not remove volumes or directories. No changes to main or production are needed to stop this pilot.
+Use an independent encrypted Restic destination and retain the recovery key separately. From /srv/fps-vault as root set RESTIC_REPOSITORY and RESTIC_PASSWORD_FILE outside both installations. Run bash backup.sh during an agreed outage. Both services stop while copying both storage paths. Restore into an isolated test host with equivalent mount paths, verify the UUID configuration, start the pinned images and repeat restore for an earlier probe receipt. GitHub history, Library archives and unsubmitted files need separate preservation. Keep production paused until testing, restore, migration review and authorization are complete.
 END_FPS_ITEM
 cat > seed.sql <<'END_FPS_ITEM'
 BEGIN;
@@ -1371,10 +1562,10 @@ if [[ ${1:-} == --check ]]; then
   bash roundtrip.sh --local
   exit 0
 fi
-[[ $# == 0 ]] || exit 1
+[[ $# == 1 ]] || { echo "Pass the verified drive UUID"; exit 1; }
 test -d /srv
-bash setup.sh /srv
-cp README.md roundtrip.sh seed.sql /srv/fps-vault/
+bash setup.sh /srv "$1"
+cp team.py README.md roundtrip.sh seed.sql /srv/fps-vault/
 cd /srv/fps-vault
 docker compose exec -T database psql -X -U postgres -d fps_queue -v ON_ERROR_STOP=1 < seed.sql
 bash verify-queue.sh

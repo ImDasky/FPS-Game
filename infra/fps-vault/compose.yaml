@@ -32,7 +32,11 @@ services:
     ports:
       - "127.0.0.1:3310:3000"
     volumes:
-      - ./data:/var/lib/gitea
+      - type: bind
+        source: /mnt/game-storage/fps-vault/data
+        target: /var/lib/gitea
+        bind:
+          create_host_path: false
       - ./config:/etc/gitea
     environment:
       GITEA__database__DB_TYPE: postgres

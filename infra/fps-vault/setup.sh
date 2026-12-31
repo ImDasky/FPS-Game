@@ -2,8 +2,13 @@
 set -euo pipefail
 umask 077
 cd -- "$(dirname -- "$0")"
-[[ $EUID == 0 && $# == 1 && $1 == /* && $1 != / ]] || { echo "Run sudo bash setup.sh /absolute/existing/storage-parent"; exit 1; }
+[[ $EUID == 0 && $# == 2 && $1 == /srv ]] || { echo "Run sudo bash setup.sh /srv FILESYSTEM_UUID"; exit 1; }
 for tool in docker openssl curl realpath; do command -v "$tool" >/dev/null; done
+source ./drive.sh
+check_disk "$2"
+volume=/mnt/game-storage/fps-vault
+[[ ! -e "$volume" && ! -L "$volume" ]] || { echo "Existing asset directory, stopping."; exit 1; }
+(( $(df -B1 --output=avail /mnt/game-storage | tail -1) >= 100*1024**3 )) || exit 1
 docker compose version
 docker info >/dev/null
 [[ $(docker context inspect --format '{{.Endpoints.docker.Host}}') == unix:///var/run/docker.sock && -z ${DOCKER_HOST:-} ]] || { echo "Local default Docker socket required"; exit 1; }
@@ -28,10 +33,13 @@ image_digest() {
 db=$(image_digest postgres:17-alpine)
 app=$(image_digest docker.gitea.com/gitea:latest-rootless)
 mkdir -m 700 -- "$target"
-cp compose.yaml queue.sql verify-queue.sh backup.sh "$target/"
+cp drive.sh compose.yaml queue.sql verify-queue.sh backup.sh "$target/"
 cd "$target"
-mkdir postgres data config
-chown 1000:1000 data config
+printf '%s\n' "$2" > disk.uuid
+check_disk "$2"
+mkdir -m 700 "$volume"
+mkdir postgres config "$volume/data"
+chown 1000:1000 "$volume/data" config
 password=$(openssl rand -hex 32)
 cat > .env <<ENV
 DB_IMAGE=$db
