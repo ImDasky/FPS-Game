@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 umask 077
-if [[ $EUID != 0 && ${1:-} != --check ]]; then echo 'Use sudo bash fps-debian.sh or bash fps-debian.sh --check'; exit 1; fi
+if [[ $EUID != 0 && ${1:-} != --check && ${1:-} != --inspect ]]; then echo 'Use sudo bash fps-debian.sh or bash fps-debian.sh --check'; exit 1; fi
 stage=$(mktemp -d)
 trap 'rm -rf -- "$stage"' EXIT
 cd "$stage"
@@ -137,9 +137,9 @@ Debian runs one Gitea container. It handles logins, Git operations, file transfe
 
 ## Fresh install
 
-Review the bundle in infra/releases/fps-debian.sh, generated with python3 infra/fps-vault/bundle.py. Do not run over an existing installation. Identify the disk with lsblk -f and inspect contents before mounting. Never assume a disk is empty. Mount the intended filesystem persistently by UUID at /mnt/game-storage. Confirm with findmnt -M /mnt/game-storage. Use a dedicated root-owned ext4, xfs or btrfs mount with no group or other write access. The installer checks for a matching UUID, a separate filesystem, at least 100 GiB available on the drive and 80 GiB on /srv. These are pilot preflight margins, not quotas. No formatting or partitioning is performed.
+Review the bundle in infra/releases/fps-debian.sh, generated with python3 infra/fps-vault/bundle.py. Do not run over an existing installation. Identify the disk with lsblk -f and inspect contents before mounting. Never assume a disk is empty. Use a persistent mount such as /mnt/game-storage. Substitute the existing /mnt/NAME in every command. Inspect it with sudo bash fps-debian.sh --inspect /mnt/NAME UUID. Keep the existing mount and permissions intact. If another service has access to the whole volume, review isolation and available space first. Never expose the repository to a media scanner or grant Gitea the entire disk. Confirm with findmnt -M /mnt/game-storage. Use a dedicated root-owned ext4, xfs or btrfs mount with no group or other write access. The installer checks for a matching UUID, a separate filesystem, at least 100 GiB available on the drive and 80 GiB on /srv. These are pilot preflight margins, not quotas. No formatting or partitioning is performed.
 
-On a trusted Debian host with local rootful Docker 28+, Compose, Python 3, curl and OpenSSL, check the release digest against the supplied value. Run bash fps-debian.sh --check for shell syntax only. Then run sudo bash fps-debian.sh YOUR_VERIFIED_FILESYSTEM_UUID. The installer pins the pulled image digest and creates /srv/fps-vault and /mnt/game-storage/fps-vault. Read the login locally with sudo cat /srv/fps-vault/first-login.txt. Change the fpsowner password and remove that temporary credential file. Keep credentials private. Stop Compose before unmounting. The UUID check runs at install and backup, not continuously. The asset bind mount disables automatic folder creation.
+On a trusted Debian host with local rootful Docker 28+, Compose, Python 3, curl and OpenSSL, check the release digest against the supplied value. Run bash fps-debian.sh --check for shell syntax only. Then run sudo bash fps-debian.sh /mnt/game-storage YOUR_VERIFIED_FILESYSTEM_UUID. The installer pins the pulled image digest and creates /srv/fps-vault and /mnt/game-storage/fps-vault. Read the login locally with sudo cat /srv/fps-vault/first-login.txt. Change the fpsowner password and remove that temporary credential file. Keep credentials private. Stop Compose before unmounting. The UUID check runs at install and backup, not continuously. The asset bind mount disables automatic folder creation.
 
 ## Owner and Mac access
 
@@ -165,9 +165,31 @@ if [[ ${1:-} == --check ]]; then
   echo "Bundle extracted and shell syntax checked. No installation performed."
   exit 0
 fi
-[[ $# == 1 ]] || { echo "Pass the verified drive UUID"; exit 1; }
+if [[ ${1:-} == --inspect ]]; then
+  [[ $# == 3 ]] || { echo "Usage: --inspect MOUNT UUID"; exit 1; }
+  inspect=yes
+  shift
+else
+  inspect=no
+fi
+[[ $# == 2 ]] || { echo "Pass the existing mount path and verified UUID"; exit 1; }
+disk=$1
+[[ $disk =~ ^/mnt/[a-zA-Z0-9_-]+$ ]] || { echo "Expected /mnt/NAME"; exit 1; }
+for item in drive.sh setup.sh compose.yaml backup.sh README.md; do
+  sed -i "s|/mnt/game-storage|$disk|g" "$item"
+done
+source ./drive.sh
+check_disk "$2"
+if [[ $inspect == yes ]]; then
+  echo "Verified filesystem. Check existing uses before installing."
+  if [[ -e $disk/fps-vault || -L $disk/fps-vault || -e /srv/fps-vault ]]; then
+    echo "Existing installation path detected. Do not reinstall."
+    exit 1
+  fi
+  exit 0
+fi
 test -d /srv
-bash setup.sh /srv "$1"
+bash setup.sh /srv "$2"
 cp README.md /srv/fps-vault/
 cd /srv/fps-vault
 docker compose ps
