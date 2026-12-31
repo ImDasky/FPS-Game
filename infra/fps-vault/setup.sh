@@ -30,36 +30,24 @@ image_digest() {
   docker pull "$1" >&2
   docker image inspect --format '{{index .RepoDigests 0}}' "$1"
 }
-db=$(image_digest postgres:17-alpine)
 app=$(image_digest docker.gitea.com/gitea:latest-rootless)
 mkdir -m 700 -- "$target"
-cp drive.sh compose.yaml queue.sql verify-queue.sh backup.sh "$target/"
+cp drive.sh compose.yaml backup.sh "$target/"
 cd "$target"
 printf '%s\n' "$2" > disk.uuid
 check_disk "$2"
 mkdir -m 700 "$volume"
-mkdir postgres config "$volume/data"
-chown 1000:1000 "$volume/data" config
-password=$(openssl rand -hex 32)
+mkdir metadata config "$volume/data"
+chown 1000:1000 "$volume/data" config metadata
 cat > .env <<ENV
-DB_IMAGE=$db
 VAULT_IMAGE=$app
-DB_PASSWORD=$(openssl rand -hex 32)
-APP_PASSWORD=$password
 LFS_KEY=$(openssl rand -base64 32 | tr '+/' '-_' | tr -d '=')
 SECRET_KEY=$(openssl rand -hex 32)
 INTERNAL_TOKEN=$(openssl rand -hex 64)
 ENV
 docker compose config -q
-docker compose up -d --wait database
-docker compose exec -T database psql -U postgres -d gitea -v ON_ERROR_STOP=1 <<SQL
-CREATE ROLE vault LOGIN PASSWORD '$password';
-ALTER DATABASE gitea OWNER TO vault;
-CREATE DATABASE fps_queue;
-SQL
-docker compose exec -T database psql -U postgres -d fps_queue -v ON_ERROR_STOP=1 < queue.sql
 docker compose up -d vault
 curl -fsS --retry 45 --retry-delay 2 --retry-all-errors http://127.0.0.1:3310/api/healthz
 echo "Creating local admin. Password output will be in $target/first-login.txt (root only)."
 docker compose exec -T vault gitea --config /etc/gitea/app.ini admin user create --username fpsowner --email fpsowner@localhost.invalid --admin --random-password --random-password-length 24 --must-change-password=true > first-login.txt
-echo "Vault ready on loopback. No assets migrated. Queue on HOLD."
+echo "Vault ready on loopback. No assets migrated."

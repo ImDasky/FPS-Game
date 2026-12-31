@@ -1,4 +1,4 @@
-"""Debian operator interface. Use a dedicated unprivileged account, never the vault admin."""
+"""Client-only batch helper. Run in the authorized Dot workspace, never as vault admin."""
 from pathlib import Path
 import argparse
 import json
@@ -78,11 +78,12 @@ if __name__=='__main__':
     if args.action=='selftest':
         test()
         sys.exit(0)
-    if sys.platform!='linux' or os.geteuid()==0:
-        sys.exit('Run on the Debian server as an unprivileged coordinator.')
-    root=Path('/mnt/game-storage/fps-staging')
-    if not root.parent.is_mount() or not root.is_dir() or root.is_symlink() or root.stat().st_uid!=os.geteuid():
-        sys.exit('Check the asset mount and staging account first.')
+    if os.geteuid()==0:
+        sys.exit('Use a non-root client account.')
+    root=Path.cwd()/'fps-staging'
+    root.mkdir(mode=0o700,exist_ok=True)
+    if root.is_symlink() or root.stat().st_uid!=os.geteuid():
+        sys.exit('Choose a private workspace.')
     if args.action=='publish':
         print(json.dumps(team.publish(root/team.label(args.dot),args.job)))
     else:

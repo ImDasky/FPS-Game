@@ -1,4 +1,4 @@
-"""Debian transfer helper and Mac restore client for the private, dedicated FPS-Game-Assets repository."""
+"""Client-side transfer helper for Dots and Macs for the private, dedicated FPS-Game-Assets repository."""
 import argparse
 import concurrent.futures
 import hashlib
@@ -12,7 +12,9 @@ import subprocess
 import tempfile
 import unicodedata
 
-REMOTE = 'http://127.0.0.1:3310/fpsowner/FPS-Game-Assets.git'
+REMOTE = os.environ.get('FPS_ASSET_REMOTE','http://127.0.0.1:3310/fpsowner/FPS-Game-Assets.git')
+if not re.fullmatch(r'(?:http://127[.]0[.]0[.]1:3310|https://[a-zA-Z0-9.-]+(?::[0-9]+)?)/fpsowner/FPS-Game-Assets[.]git', REMOTE):
+    raise ValueError('Use an approved HTTPS asset origin or the local tunnel, without credentials')
 
 def git(cwd, *args, skip=False):
     env = dict(os.environ, GIT_LFS_SKIP_SMUDGE='1' if skip else '0')
