@@ -1,8 +1,0 @@
-[gd_scene load_steps=2 format=3]
-[sub_resource type="ConvexPolygonShape3D" id="CanopySimple"]
-points = PackedVector3Array(-1.20, 0.508, 0.068, 1.20, 0.508, 0.068, -1.20, 0.477, 0.068, 1.20, 0.477, 0.068, -1.20, 0.18975, 1.018, 1.20, 0.18975, 1.018, -1.20, 0.15875, 1.018, 1.20, 0.15875, 1.018)
-[node name="OptionalFabricEnvelope" type="StaticBody3D"]
-collision_layer = 1
-collision_mask = 0
-[node name="CoarseRoofOnly" type="CollisionShape3D" parent="."]
-shape = SubResource("CanopySimple")

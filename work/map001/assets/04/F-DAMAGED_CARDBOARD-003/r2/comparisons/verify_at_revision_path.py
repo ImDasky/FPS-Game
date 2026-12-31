@@ -1,3 +1,0 @@
-"""Re-run the fresh corrected receipt under this revision's own native resource path, not the prior checkout's original path."""
-from pathlib import Path
-P=Path(__file__).resolve().parents[1];fin=(P/'recovery/verify_with_receiver.py').read_text();fin=fin.replace("source+=' var report=", "source=source.replace('/r1/production/', '/r2/production/')\nsource+=' var report=").replace("root='work/map001/assets/04/F-DAMAGED_CARDBOARD-003/r1/production'","root='work/map001/assets/04/F-DAMAGED_CARDBOARD-003/r2/production'").replace("('receiver-a','receiver-b')","('relocated-a','relocated-b')");import runpy;exec(compile(fin,'<fresh-cold-revision>','exec'),{'__file__':str(P/'recovery/verify_with_receiver.py'),'__name__':'__main__'})

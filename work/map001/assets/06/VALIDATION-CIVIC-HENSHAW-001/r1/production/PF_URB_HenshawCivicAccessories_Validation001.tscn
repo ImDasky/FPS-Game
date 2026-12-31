@@ -1,9 +1,0 @@
-[gd_scene load_steps=3 format=3]
-[ext_resource type="PackedScene" path="res://Map001/Props/B-STREET_SIGN-002/PF_CanalWalkDistrictMarker.tscn" id="1"]
-[ext_resource type="PackedScene" path="res://Map001/Props/B-TRASH_CAN_DUMPSTER-005/PF_BranwickSquare.tscn" id="2"]
-[node name="CivicAccessoriesReceivingValidation001" type="Node3D"]
-metadata/scope="Detached source-ready validation group; art-held original stock dependencies; not new baseline, map or gameplay."
-[node name="CanalWalkMarker" parent="." instance=ExtResource("1")]
-position=Vector3(1.44,0.10,-2.55)
-[node name="BranwickBin" parent="." instance=ExtResource("2")]
-position=Vector3(1.44,0.10,-1.05)

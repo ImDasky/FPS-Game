@@ -1,7 +1,0 @@
-# Pause checkpoint — December 23, 2026
-
-**Do not resume automatically.** Ben asked to save all work and pause at 07:21 PST. Both project-specific schedules are disabled. Existing private asset packages, source review archives, all six saved task lanes and rejects are preserved. Nothing is approved for main, defaults, deployment or installation.
-
-Current best detached source candidates: G216/G219 verified 23/32 source pair with G221 plan and verified private desktop source handoff v2 (source-only) plus newer G231/G255 stage and G256 option planner. Both stock and optional native two-client scored tests passed; no real desktop pixels. G255 combined exact existing optical files without experimental host/wire state, default keyboard/mute preserved. G256 is plan-only, Windows remains unverified. G258 is a hold on interpolating feet-only updates: current wire lacks authoritative timing/generation, and a checkpoint moved a remote actor without motion. G252/G254 host/replica prototype and atomic checkpoint fence are separate research, not approved game networking.
-
-All six workstreams' exact latest state is recorded in the queue. Held original and new visual-only masters remain separate; no later task should replace missing art hosts or loosen the brick benchmark. A2 layout uses frozen candidate collider study only; G236 original visual apertures held, G241/G250 standalone size-class screen modules do not establish install. Preserve the original stock and old cap. 

@@ -1,6 +1,0 @@
-"""Keep identical real source photo surroundings, scenes and neutral exposure for the full R1/R2 match. Two original 4m straight neighbors. Do not manufacture a game screenshot; these are Cycles CPU views of the actual masters."""
-from pathlib import Path
-import argparse,sys
-p=argparse.ArgumentParser(add_help=False);p.add_argument('--original-photographer',type=Path,required=True);args,others=p.parse_known_args(sys.argv[sys.argv.index('--')+1:]);code=args.original_photographer.read_text();code=code.replace('assert len(src)==6','assert len(src)in [6,7]');at="reg={}";assert code.count(at)==1
-code=code.replace(at,'''cams.update({'local-player':((3.05,8.52,1.68),(2.425,11.8,.13),47,940,610),'reverse-player':((4.38,14.67,1.68),(2.31,11.47,.075),46,870,565),'reset-contact':((2.77,10.55,.46),(2.11,11.16,.060),49,850,575),'neutral-join':((2.90,10.45,.55),(2.20,11.45,.070),47,800,530),'wire-join':((2.90,10.45,.55),(2.20,11.45,.070),47,800,530)})\nreg={}''')
-code=code.replace("name=='neutral'","name in ['neutral','neutral-join']").replace("name=='topology'","name in ['topology','wire-join']");sys.argv=sys.argv[:sys.argv.index('--')+1]+others;exec(compile(code,str(args.original_photographer),'exec'))

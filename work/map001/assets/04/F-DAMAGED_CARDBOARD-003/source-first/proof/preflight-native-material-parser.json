@@ -1,5 +1,0 @@
-{
-  "scope": "Actual first independent Godot per-corner import, before successful checks.",
-  "problem": "Godot resource text parser rejected Core and Adhesive materials serialized with leading-decimal RGB literals. Source PNGs, Blender inspection, and mesh witnesses alone did not catch this.",
-  "action": "Emit conventional 0.79/0.70/0.56 and 0.69/0.50/0.31 floats; regenerate resources then demand fresh native imports. Do not promote an image-only candidate."
-}

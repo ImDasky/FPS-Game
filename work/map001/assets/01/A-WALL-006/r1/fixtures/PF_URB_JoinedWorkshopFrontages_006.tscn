@@ -1,6 +1,0 @@
-[gd_scene load_steps=2 format=3]
-[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-WALL-006/PF_URB_WorkshopRibbonFrontage_006.tscn" id="wall"]
-[node name="TwoWorkshopBays" type="Node3D"]
-[node name="BayOne" parent="." instance=ExtResource("wall")]
-[node name="BayTwo" parent="." instance=ExtResource("wall")]
-position = Vector3(4,0,0)

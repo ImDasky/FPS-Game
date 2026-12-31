@@ -1,9 +1,0 @@
-[gd_scene load_steps=3 format=3]
-[ext_resource type="PackedScene" path="res://work/map001/assets/03/K-CONCRETE-007/r1/production/PF_Tavernell_PhysicalSurfacePeriod.tscn" id="1"]
-[ext_resource type="Material" path="MAT_MineralShortFissure_Tavernell.tres" id="2"]
-[node name="MineralShortFissureActualReceiver" instance=ExtResource("1")]
-metadata/inspection_only=true
-[node name="Tile00Near" parent="." index="0"]
-material_override=ExtResource("2")
-[node name="Tile00Far" parent="." index="1"]
-material_override=ExtResource("2")

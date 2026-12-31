@@ -1,8 +1,0 @@
-[gd_scene format=3]
-[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-INT-005/PF_URB_ServiceInspectionPartition_005.tscn" id="b"]
-[ext_resource type="Script" path="res://joined_pose.gd" id="p"]
-[node name="OriginalTwoBayInspection" type="Node3D"]
-script = ExtResource("p")
-[node name="ClosedBay" parent="." instance=ExtResource("b")]
-[node name="OpenBay" parent="." instance=ExtResource("b")]
-position = Vector3(4,0,0)

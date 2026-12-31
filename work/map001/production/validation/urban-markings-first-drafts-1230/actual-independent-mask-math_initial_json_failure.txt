@@ -1,1 +1,0 @@
-Initial numeric checker ran computations but failed when serializing Python bool mixed with NumPy bool_: TypeError: Object of type bool is not JSON serializable (json.dumps(report)). Original initial checker retained. Correct only conversion to built-in bool for JSON serialization; mask equations, thresholds and assets unchanged.

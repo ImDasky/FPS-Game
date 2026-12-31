@@ -1,5 +1,0 @@
-# Oriel Reach | K-STONE-003
-
-Original modern civic doorway/pier accent: two unequal lengths of split weathered buff stone within one nominal 800 × 240 mm course, with *selectively dressed*, calmer construction margins. Do not present this material as a floor, random rough noise, the existing K-STONE-001 plinth or a simulated bedrock wall. Future uses: adjoining sill-free narrow facade bands or a window return; extend by selecting fresh compatible stock rather than repeating the two blocks indefinitely. Local +Y up, +Z outward. No changes to existing collision, routes, other architecture or player mechanics.
-
-Source: Rob Tuytel, [Rock 06](https://polyhaven.com/a/rock_06), [CC0](https://polyhaven.com/license). The provider describes weathered, yellow-brown, striated exposed rock and reports 1.5 m physical width. Do not claim a geologically tested rock species, actual rain exposure or measured height range. Independent nonoverlapping source rectangles preserve five real co-registered channels including native 16-bit displacement. Initial sources only; separate authored geometry, Godot import and in-engine/optical review are still required.

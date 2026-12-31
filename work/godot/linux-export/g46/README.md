@@ -1,5 +1,0 @@
-# G46 — exact G44 package verification
-
-Tested pin: 4901f8f5c66e9c969b442ec3aea746e37d8a96c77caaced5ca68c8c16ab859d0. Driver-free normal Linux release boots the default Godot map with one loopback authority and two correctly assigned camera/player owners. A separate diagnostic release pack completed both ordinary Ready-order arms and scored/acknowledged two rounds in both, with no ghost roster. Its resource audit failed production rules as expected. No package, templates, or private approval receipt are committed. Graphical/human, packaged departure at this pin, WAN and 20-player gameplay remain open.
-
-To dry-run from the review checkout, explicitly pass the canonical receiver with --receiver, a detached f26b6b9 checkout's receiver with --baseline and this folder's parent with --g33. Use --preflight and a fresh report. Only run --build with the actual separately approved exact-pin receipt, both G45 review files, matching official template pair, and an empty output destination. The earlier G35 package remains a distinct verified baseline.

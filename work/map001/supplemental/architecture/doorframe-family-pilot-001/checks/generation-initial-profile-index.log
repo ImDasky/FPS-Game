@@ -1,8 +1,0 @@
-Traceback (most recent call last):
-  File "/workspace/scratch/2843040516df/arch-recovery/doorframe-draft-family-1230/work/map001/supplemental/architecture/doorframe-family-pilot-001/source/build_frame_family.py", line 80, in <module>
-    t=time.monotonic();out,g=gen(a);g['generation_seconds']=time.monotonic()-t;(out/'geometry.json').write_text(json.dumps(g,indent=2)+'\n');print(a['id'],g['generation_seconds'],[(k,r['triangles'])for k,r in g['roles'].items()],flush=True)
-                             ^^^^^^
-  File "/workspace/scratch/2843040516df/arch-recovery/doorframe-draft-family-1230/work/map001/supplemental/architecture/doorframe-family-pilot-001/source/build_frame_family.py", line 34, in gen
-    if not near:p=[p[i]for i in [0,2,4,5,7,8,9,10,11,13,15,16,17,18,19,20,21]]
-                   ~^^^
-IndexError: list index out of range

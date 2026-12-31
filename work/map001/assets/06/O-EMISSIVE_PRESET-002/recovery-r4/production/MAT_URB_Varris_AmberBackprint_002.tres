@@ -1,9 +1,0 @@
-[gd_resource type="ShaderMaterial" load_steps=3 format=3]
-[ext_resource type="Shader" path="opal_backprint.gdshader" id="mat"]
-[ext_resource type="Texture2D" path="TX_URB_VarrisStairIndex04_Control.png" id="mask"]
-[resource]
-resource_name = "Varris • warm opal backprint • emitted mask only"
-resource_local_to_scene = true
-shader = ExtResource("mat")
-shader_parameter/index_mask = ExtResource("mask")
-shader_parameter/illumination = 0.80

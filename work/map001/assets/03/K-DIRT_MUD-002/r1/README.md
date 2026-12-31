@@ -1,5 +1,0 @@
-# Ashdown | K-DIRT_MUD-002
-
-A finite and subdued rain-garden soil surface for the known 570 × 970 mm urban planting aperture. Photographed mud plates and fissures do not repeat within the zone. The bed grades away from its margins; a small quantity of deposited silt gathers only in the lowest fissures. It is not a duplicate of the utility-alley packed soil, D-SIDEWALK-005 Brown Mud, K-ASPHALT-002's rainwater or a tiled desert terrain. The historic bay and all its own source and collision remain intact. Do not lay both opaque soil surfaces over one another.
-
-All original received regions are from Poly Haven **Mud Cracked Dry Riverbed 002** (Dimitrios Savva, photography; Dario Barresi, processing; CC0). These are unmodified bounded crop pixels at the vendor's nominal physical scale. Authored displacement amplitude is for the game; it is not a measurement of a real site or the vendor's true relief. The renderer, import and visual gates are separate and must not be inferred merely from a material file.

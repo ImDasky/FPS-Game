@@ -1,4 +1,0 @@
-import bpy
-for n in ('Cooler','Housing.003','Mill / Air handler 1404','Mill / Air handler 1404.003','Upper pane','Dispatch pane','Enamel cladding','Rolling steel','Internal louvre'):
- o=bpy.context.scene.objects[n];print(n,len(o.data.vertices),o.parent,tuple(o.location),tuple(o.scale),tuple(o.rotation_euler),o.data.users)
-print([(i.name,i.type) for i in bpy.context.scene.world.node_tree.nodes]);print(bpy.context.scene.cycles.max_bounces,bpy.context.scene.cycles.transparent_max_bounces)

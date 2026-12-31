@@ -1,3 +1,0 @@
-# L-ORIGINAL_GRAFFITI-003 Harbor Heron painted wall emblem, draft
-
-Original 560×280 editable vector art, original freeform coastal heron/dawn/water motif with authored broken brush-edge marks, three muted pigment colors. Not a duplicate word stencil, chalk lettering, poster, photogrammetry, existing logo, or real trademark. 0.4×0.2m environmental painted mark; no rectangle/paper backing, no added geometry or physical paint thickness claim. Actual existing Tavernell native cast wall material, original source normal/roughness/AO and mesh/LOD preserved using already registered shared receiver shader. Isolated proof only, no live installation, no actual GPU or visual validation. Palette and physical appearance remain subject to close rendered and independent review.

@@ -1,9 +1,0 @@
-[gd_scene load_steps=3 format=3]
-[ext_resource type="Material" path="res://work/map001/assets/03/K-DETAIL_DAMAGE-002/draft01/native/MAT_URB_Detail_AgedFiredClayFace_002.tres" id="mat"]
-[ext_resource type="Mesh" path="res://work/map001/assets/03/K-DETAIL_DAMAGE-002/draft01/native/SM_AgedFiredClayFace_MetricDataCoupon.obj" id="mesh"]
-[node name="AgedFiredClayFaceMetricDataCoupon" type="Node3D"]
-metadata/asset_id = "K-DETAIL_DAMAGE-002"
-metadata/scope = "Actual native meter UV data fixture only; flat control not an actual damaged surface or optical evidence"
-[node name="MetricUV" type="MeshInstance3D" parent="."]
-mesh = ExtResource("mesh")
-material_override = ExtResource("mat")

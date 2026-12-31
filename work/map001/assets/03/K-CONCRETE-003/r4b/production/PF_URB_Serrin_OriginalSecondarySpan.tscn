@@ -1,7 +1,0 @@
-[gd_scene format=3]
-[ext_resource type="PackedScene" path="res://Map001/Materials/K-CONCRETE-003/PF_URB_Serrin_BoardCast_003.tscn" id="a"]
-[ext_resource type="PackedScene" path="res://Map001/Materials/K-CONCRETE-003-B/PF_URB_Serrin_BoardCast_003.tscn" id="b"]
-[node name="SerrinTwoDistinctFormFaces" type="Node3D"]
-[node name="OriginalFormFace" parent="." instance=ExtResource("a")]
-[node name="SecondFormFace" parent="." instance=ExtResource("b")]
-position = Vector3(0.768, 0.0, 0.0)

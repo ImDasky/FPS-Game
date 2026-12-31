@@ -1,5 +1,0 @@
-# N-INTERIOR_AMBIENT-002 — quiet stairwell-like room tone
-
-Original 28-second stereo 48 kHz PCM16 diffuse audio, deterministic seed 319291. Quiet lower-mid shared field and independently drawn narrow stereo sides are distinct from the existing brighter lobby air, outside road/plaza beds and localized tones. This is fictional sonic art, not a real room measurement, recording, acoustic impulse response, or physical room simulation. Playback is intentionally disabled by default, with a nonpositional prefab for an explicitly owning local review scene.
-
-Review in a scratch Godot 4.8 project using `production/` (preserve the audio path and explicit PCM `.wav.import` descriptor) and separate XDG data/config/cache directories. Cold import `godot --headless --editor --path production --quit`, then `godot --headless --path production --script res://verify_audio.gd`. Actual source, decoded WAV, waveform, wrong stereo/gap controls and native evidence are supplied. Do not include generated `.godot` or XDG caches in the asset. Native Dummy digital samples are not device audition, target hardware or actual game-map placement. Independent acceptance is separate.

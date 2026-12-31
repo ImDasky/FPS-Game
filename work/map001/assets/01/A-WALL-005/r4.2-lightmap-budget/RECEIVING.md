@@ -1,5 +1,0 @@
-# Sablewick R4.2: production lightmap-density correction
-
-Install as an overlay **after R4.1** in the same receiving directory. R4 held the untouched source of the rebuilt façade; R4.1 restored the original Near ceramic faces and mipped imports. R4.2 changes only ten inherited OBJ import descriptors, using 8 mm bake spacing for four Near parts and 14 mm for six Far parts. It does not replace a texture, change primary UVs, change the visual geometry, edit a collision, or imply an approval score.
-
-The original engine-reported largest individual hint was 14,658 × 14,586. With the correction every affected hint is at most 794 × 774. The two correctly charted R4.1 meshes keep their separate 2K and 1K hints. The sum of hints fell from 575,110,571 to 7,444,416 pixels (98.7%). These are resource requests, **not** actual allocated bytes, GPU frame time, or proof that an entire map was baked successfully. Actual full 106 native resource and collision tests passed again; full visual/target device acceptance remains held.

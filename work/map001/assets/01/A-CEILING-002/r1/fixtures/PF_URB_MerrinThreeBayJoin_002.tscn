@@ -1,8 +1,0 @@
-[gd_scene format=3]
-[ext_resource type="PackedScene" path="res://assets/map001/architecture/A-CEILING-002/PF_URB_MerrinRoundServiceCeiling_002.tscn" id="b"]
-[node name="OriginalThreeBaySoffit" type="Node3D"]
-[node name="Middle" parent="." instance=ExtResource("b")]
-[node name="East" parent="." instance=ExtResource("b")]
-position = Vector3(4,0,0)
-[node name="North" parent="." instance=ExtResource("b")]
-position = Vector3(0,0,4)

@@ -1,8 +1,0 @@
-Traceback (most recent call last):
-  File "/workspace/scratch/2843040516df/world-recovery-3/source/D-RAIL-004/r1-optimized/tests/prove_hollinwick_actual_glb.py", line 39, in <module>
-    m=read(p);rows[T][part]=validate(m,part,T);M[(part,T)]={k:actual(m,k)for k in m}
-                            ^^^^^^^^^^^^^^^^^^
-  File "/workspace/scratch/2843040516df/world-recovery-3/source/D-RAIL-004/r1-optimized/tests/prove_hollinwick_actual_glb.py", line 26, in validate
-    v=a['POSITION'][f];area=np.linalg.norm(np.cross(v[:,1]-v[:,0],v[:,2]-v[:,0]),axis=1);assert min(area)>1.e-12,(part,t,role,'geometry',min(area));min_area=min(min_area,min(area))
-                                                                                                ^^^^^^^^^^^^^^^^
-AssertionError: ('Panel', 'Far', 'CastFittingZinc', 'geometry', np.float32(0.0))

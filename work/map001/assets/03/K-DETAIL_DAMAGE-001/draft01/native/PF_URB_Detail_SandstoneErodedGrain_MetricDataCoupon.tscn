@@ -1,9 +1,0 @@
-[gd_scene load_steps=3 format=3]
-[ext_resource type="Material" path="res://work/map001/assets/03/K-DETAIL_DAMAGE-001/draft01/native/MAT_URB_Detail_SandstoneErodedGrain_001.tres" id="mat"]
-[ext_resource type="Mesh" path="res://work/map001/assets/03/K-DETAIL_DAMAGE-001/draft01/native/SM_SandstoneErodedGrain_MetricDataCoupon.obj" id="mesh"]
-[node name="SandstoneErodedGrainMetricDataCoupon" type="Node3D"]
-metadata/asset_id = "K-DETAIL_DAMAGE-001"
-metadata/scope = "Actual native meter UV data fixture only; flat control not an actual damaged surface or optical evidence"
-[node name="MetricUV" type="MeshInstance3D" parent="."]
-mesh = ExtResource("mesh")
-material_override = ExtResource("mat")

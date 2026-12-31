@@ -1,6 +1,0 @@
-[gd_scene load_steps=3 format=3]
-[ext_resource type="PackedScene" path="../../O-ILIGHT-005/production/inspection/real_service_recess.tscn" id="r"]
-[ext_resource type="Script" path="driver.gd" id="d"]
-[node name="DetachedSlowServiceReturn" type="Node3D"]
-script = ExtResource("d")
-[node name="ActualServiceRecess" parent="." instance=ExtResource("r")]

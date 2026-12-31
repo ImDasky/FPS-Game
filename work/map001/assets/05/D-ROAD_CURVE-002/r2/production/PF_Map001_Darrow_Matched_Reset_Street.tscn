@@ -1,9 +1,0 @@
-[gd_scene load_steps=3 format=3]
-[ext_resource type="PackedScene" path="res://darrow-reset/PF_URB_Darrow_GraniteReset.tscn" id="s"]
-[ext_resource type="PackedScene" path="res://StreetSegment_001.tscn" id="base"]
-[node name="DarrowActualStreet" type="Node3D"]
-[node name="OriginalSouth" parent="." instance=ExtResource("base")]
-position = Vector3(0,0,4)
-[node name="Darrow" parent="." instance=ExtResource("s")]
-[node name="OriginalNorth" parent="." instance=ExtResource("base")]
-position = Vector3(4,0,-20)

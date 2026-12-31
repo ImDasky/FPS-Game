@@ -1,9 +1,0 @@
-[gd_scene format=3]
-[ext_resource type="ArrayMesh" path="SM_URB_Serein_ExposedBed.obj" id="n"]
-[ext_resource type="ShaderMaterial" path="MAT_URB_Serein_NoRainWitness.tres" id="m"]
-[ext_resource type="StandardMaterial3D" path="MAT_URB_Serein_DarkCut.tres" id="c"]
-[node name="SereinWitness" type="Node3D"]
-[node name="Near" type="MeshInstance3D" parent="."]
-mesh = ExtResource("n")
-surface_material_override/0 = ExtResource("m")
-surface_material_override/1 = ExtResource("c")
