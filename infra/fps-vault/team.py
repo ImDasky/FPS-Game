@@ -1,4 +1,4 @@
-"""Mac/Linux coordinator for the private, dedicated FPS-Game-Assets repository."""
+"""Debian transfer helper and Mac restore client for the private, dedicated FPS-Game-Assets repository."""
 import argparse
 import concurrent.futures
 import hashlib

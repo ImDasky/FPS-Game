@@ -15,7 +15,7 @@ stage=$(mktemp -d)
 trap 'rm -rf -- "$stage"' EXIT
 cd "$stage"
 """]
-for name in ['drive.sh','team.py','compose.yaml','setup.sh','queue.sql','verify-queue.sh','backup.sh','roundtrip.sh','README.md','seed.sql']:
+for name in ['coordinator.py','drive.sh','team.py','compose.yaml','setup.sh','queue.sql','verify-queue.sh','backup.sh','roundtrip.sh','README.md','seed.sql']:
     body = seed if name=='seed.sql' else (base/name).read_text()
     assert body.endswith('\n') and 'END_FPS_ITEM' not in body
     parts.append(f"cat > {name} <<'END_FPS_ITEM'\n{body}END_FPS_ITEM\n")
@@ -28,7 +28,7 @@ fi
 [[ $# == 1 ]] || { echo "Pass the verified drive UUID"; exit 1; }
 test -d /srv
 bash setup.sh /srv "$1"
-cp team.py README.md roundtrip.sh seed.sql /srv/fps-vault/
+cp coordinator.py team.py README.md roundtrip.sh seed.sql /srv/fps-vault/
 cd /srv/fps-vault
 docker compose exec -T database psql -X -U postgres -d fps_queue -v ON_ERROR_STOP=1 < seed.sql
 bash verify-queue.sh
